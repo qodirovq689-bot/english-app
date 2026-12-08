@@ -1,0 +1,748 @@
+{
+  "lesson_id": "A2_U08_L07",
+  "level": "A2",
+  "unit_id": "A2_U08",
+  "lesson_number": 7,
+  "title_en": "Making an Appointment",
+  "title_uz": "Uchrashuv belgilash",
+  "duration_minutes": 12,
+  "topic": "Appointments",
+  "learning_objectives": [
+    {
+      "en": "Review and use: appointments",
+      "uz": "Takrorlash va qo'llash: appointments"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your A1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "A2_U08_L06"
+  ],
+  "communication_outcome": "You can handle a real-life situation: appointments.",
+  "vocabulary": [
+    {
+      "vocab_id": "A2_U08_L07_V01",
+      "en": "appointment",
+      "ipa": "/əˈpɔɪntmənt/",
+      "pronunciation_uz": "epoyntment",
+      "uz": "uchrashuv",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Appointments",
+      "example_en": "I have an appointment.",
+      "example_uz": "Mening uchrashuvim bor.",
+      "collocations": "make an appointment",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L07_V02",
+      "en": "available",
+      "ipa": "/əˈveɪləbl/",
+      "pronunciation_uz": "eveylebl",
+      "uz": "bo'sh, mavjud",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Appointments",
+      "example_en": "Is Monday available?",
+      "example_uz": "Dushanba bo'shmi?",
+      "collocations": "not available",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L07_V03",
+      "en": "doctor",
+      "ipa": "/ˈdɒktə/",
+      "pronunciation_uz": "dokte",
+      "uz": "shifokor",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Appointments",
+      "example_en": "I'm seeing the doctor.",
+      "example_uz": "Shifokorga boraman.",
+      "collocations": "see a doctor",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L07_V04",
+      "en": "dentist",
+      "ipa": "/ˈdentɪst/",
+      "pronunciation_uz": "dentist",
+      "uz": "tish shifokori",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Appointments",
+      "example_en": "The dentist is busy.",
+      "example_uz": "Tish shifokori band.",
+      "collocations": "go to the dentist",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L07_V05",
+      "en": "receptionist",
+      "ipa": "/rɪˈsepʃənɪst/",
+      "pronunciation_uz": "risepshenist",
+      "uz": "qabulxona xodimi",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Appointments",
+      "example_en": "The receptionist helps me.",
+      "example_uz": "Qabulxona xodimi menga yordam beradi.",
+      "collocations": "a hotel receptionist",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L07_V06",
+      "en": "spell",
+      "ipa": "/spel/",
+      "pronunciation_uz": "spel",
+      "uz": "harflab aytmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Appointments",
+      "example_en": "Could you spell that?",
+      "example_uz": "Harflab bera olasizmi?",
+      "collocations": "spell a name",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L07_V07",
+      "en": "cancel",
+      "ipa": "/ˈkænsl/",
+      "pronunciation_uz": "kensl",
+      "uz": "bekor qilmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Appointments",
+      "example_en": "I'd like to cancel.",
+      "example_uz": "Bekor qilmoqchiman.",
+      "collocations": "cancel a booking",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L07_V08",
+      "en": "morning",
+      "ipa": "/ˈmɔːnɪŋ/",
+      "pronunciation_uz": "moning",
+      "uz": "ertalab",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Appointments",
+      "example_en": "Is the morning free?",
+      "example_uz": "Ertalab bo'shmi?",
+      "collocations": "in the morning",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L07_V09",
+      "en": "afternoon",
+      "ipa": "/ˌɑːftəˈnuːn/",
+      "pronunciation_uz": "aafteniun",
+      "uz": "tushdan keyin",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Appointments",
+      "example_en": "In the afternoon.",
+      "example_uz": "Tushdan keyin.",
+      "collocations": "this afternoon",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L07_V10",
+      "en": "check-up",
+      "ipa": "/ˈtʃek ʌp/",
+      "pronunciation_uz": "chek ap",
+      "uz": "tekshiruv",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Appointments",
+      "example_en": "I'm having a check-up.",
+      "example_uz": "Tekshiruvdan o'tyapman.",
+      "collocations": "a medical check-up",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L07_V11",
+      "en": "reminder",
+      "ipa": "/rɪˈmaɪndə/",
+      "pronunciation_uz": "rimaynde",
+      "uz": "eslatma",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Appointments",
+      "example_en": "I got a reminder.",
+      "example_uz": "Eslatma oldim.",
+      "collocations": "a reminder text",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L07_V12",
+      "en": "on time",
+      "ipa": "/ɒn taɪm/",
+      "pronunciation_uz": "on taym",
+      "uz": "o'z vaqtida",
+      "part_of_speech": "phrase",
+      "level": "A2",
+      "topic": "Appointments",
+      "example_en": "Please arrive on time.",
+      "example_uz": "Iltimos o'z vaqtida keling.",
+      "collocations": "be on time",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A patient calls a clinic to make an appointment.",
+    "context_uz": "Bemor klinikaga uchrashuv belgilash uchun qo'ng'iroq qiladi.",
+    "speakers": [
+      {
+        "name": "Receptionist",
+        "role": "receptionist"
+      },
+      {
+        "name": "Patient",
+        "role": "patient"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Receptionist",
+        "en": "Good morning, City Clinic. How can I help you?",
+        "uz": "Xayrli tong, City klinikasi. Qanday yordam bera olaman?"
+      },
+      {
+        "line": 2,
+        "speaker": "Patient",
+        "en": "I'd like to make an appointment with Dr Lee, please.",
+        "uz": "Doktor Li bilan uchrashuv belgilamoqchiman, iltimos."
+      },
+      {
+        "line": 3,
+        "speaker": "Receptionist",
+        "en": "Is Thursday morning OK? Ten o'clock is available.",
+        "uz": "Payshanba ertalab bo'ladimi? Soat o'n bo'sh."
+      },
+      {
+        "line": 4,
+        "speaker": "Patient",
+        "en": "That's fine. I'm working in the afternoon, so the morning is better.",
+        "uz": "Yaxshi. Tushdan keyin ishlayman, shuning uchun ertalab yaxshiroq."
+      },
+      {
+        "line": 5,
+        "speaker": "Receptionist",
+        "en": "Could you spell your surname, please?",
+        "uz": "Familiyangizni harflab bera olasizmi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Patient",
+        "en": "Yes, K-A-R-I-M-O-V. Thank you. I'll be on time.",
+        "uz": "Ha, K-A-R-I-M-O-V. Rahmat. O'z vaqtida kelaman."
+      }
+    ],
+    "key_expressions": [
+      "I'd like to make an appointment.",
+      "Is Thursday available?",
+      "Could you spell your surname?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Who is the patient seeing?",
+        "answer": "Dr Lee."
+      },
+      {
+        "q": "What day and time?",
+        "answer": "Thursday at ten."
+      },
+      {
+        "q": "Why is the morning better?",
+        "answer": "He works in the afternoon."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A2_G063",
+      "pattern": "I'd like to make an appointment; Is ... available? ; for + time; on + day; Present Continuous for arranged times",
+      "explanation_uz": "Qabul va yozilish: I'd like to make an appointment with Dr Lee. Is Thursday at ten available? I'm seeing the dentist on Monday. The doctor can see you at half past two. Tasdiq: That's fine. Could you spell your name? Bekor qilish: I'd like to cancel my appointment.",
+      "forms": {
+        "positive": "I'm seeing the doctor on Monday. That's fine.",
+        "negative": "Thursday isn't available.",
+        "question": "Is ten o'clock available? Could you spell your name?"
+      },
+      "examples": [
+        {
+          "en": "I'd like to make an appointment with Dr Lee.",
+          "uz": "Doktor Li bilan uchrashuv belgilamoqchiman."
+        },
+        {
+          "en": "Is Thursday at ten available?",
+          "uz": "Payshanba soat o'nda bo'shmi?"
+        },
+        {
+          "en": "Could you spell your name, please?",
+          "uz": "Ismingizni harflab bera olasizmi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I want make an appointment.",
+          "correct": "I'd like to make an appointment.",
+          "note_uz": "I'd like to."
+        },
+        {
+          "incorrect": "Is the Thursday available?",
+          "correct": "Is Thursday available?",
+          "note_uz": "the yo'q."
+        },
+        {
+          "incorrect": "On the ten o'clock.",
+          "correct": "At ten o'clock.",
+          "note_uz": "Soat: at."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "like / I'd / make / to / an / appointment",
+          "answer": "I'd like to make an appointment."
+        },
+        {
+          "prompt": "available / is / Thursday",
+          "answer": "Is Thursday available?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: I'd like to cancel my appointment on Monday. B: Of course. Would you like to make a new one? A: Yes, is Wednesday available? B: Yes, at three. A: That's fine.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A2_audio_p02_b.zip",
+      "file": "A2_U08_L07_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What does A want?",
+        "options": [
+          "Cancel",
+          "Confirm",
+          "Skip",
+          "Pay"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "cancel."
+      },
+      {
+        "q": "New day?",
+        "options": [
+          "Monday",
+          "Wednesday",
+          "Friday",
+          "Tuesday"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Wednesday."
+      },
+      {
+        "q": "Time?",
+        "options": [
+          "5",
+          "9",
+          "3",
+          "10"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "three."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "I'd like to make an appointment with Dr Lee.",
+        "uz": "Doktor Li bilan uchrashuv belgilamoqchiman."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Good morning, City Clinic. How can I help you?",
+      "I'd like to make an appointment.",
+      "Is Thursday available?"
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "Who is the patient seeing?",
+        "model_answer": "Dr Lee."
+      },
+      {
+        "q": "What day and time?",
+        "model_answer": "Thursday at ten."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: make or cancel an appointment"
+  },
+  "reading": {
+    "title": "At the Dentist",
+    "text_en": "Yesterday I called the dentist and made an appointment for Monday at half past three. The receptionist asked me to spell my name. I'm seeing the dentist for a check-up. I got a reminder text this morning, so I won't forget. I'll arrive ten minutes early. After the appointment I am going to buy some toothpaste and walk home. My dentist is very gentle, so I am not afraid. I will brush my teeth twice a day and visit again in six months.",
+    "text_uz": "Kecha tish shifokoriga qo'ng'iroq qilib, dushanba kuni uch yarimga uchrashuv belgiladim. Qabulxona xodimi ismimni harflab berishni so'radi. Tekshiruv uchun tish shifokoriga boryapman. Bugun ertalab eslatma xabari oldim, shuning uchun unutmayman. O'n daqiqa erta kelaman. Uchrashuvdan keyin tish pastasi sotib olib, uyga piyoda ketmoqchiman. Tish shifokorim juda muloyim, shuning uchun qo'rqmayman. Kuniga ikki marta tish yuvaman va olti oydan keyin yana boraman.",
+    "key_vocabulary": [
+      "receptionist",
+      "check-up",
+      "reminder"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "At the dentist."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "When is the appointment?",
+        "answer": "Monday at half past three."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What did the receptionist ask?",
+        "answer": "To spell his name."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A2_reading_v2_p04.zip",
+      "file": "A2_U08_L07_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write a phone dialogue making an appointment (8 lines).",
+    "model_answer": "R: Hello, City Clinic. P: I'd like to make an appointment. R: Is Friday at ten OK? P: That's fine. R: Could you spell your name? P: Yes. R: Thank you. P: I'll be on time.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "I want make an appointment.",
+      "Is the Thursday available?"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A2_U08_L07_MC1",
+        "q": "I'd like to ___ an appointment.",
+        "options": [
+          "make",
+          "put",
+          "do",
+          "take"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "make."
+      },
+      {
+        "id": "A2_U08_L07_MC2",
+        "q": "Is Thursday ___?",
+        "options": [
+          "availably",
+          "available",
+          "avail",
+          "availables"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "available."
+      },
+      {
+        "id": "A2_U08_L07_MC3",
+        "q": "Could you ___ your name?",
+        "options": [
+          "spelled",
+          "speller",
+          "spell",
+          "spelling"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "spell."
+      },
+      {
+        "id": "A2_U08_L07_MC4",
+        "q": "I'd like to ___ my appointment.",
+        "options": [
+          "cancels",
+          "cancelled",
+          "cancelling",
+          "cancel"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "cancel."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A2_U08_L07_FB1",
+        "sentence": "I'd like to ____ an appointment.",
+        "answer": "make",
+        "explanation_uz": "make."
+      },
+      {
+        "id": "A2_U08_L07_FB2",
+        "sentence": "Is Monday ____?",
+        "answer": "available",
+        "explanation_uz": "available."
+      },
+      {
+        "id": "A2_U08_L07_FB3",
+        "sentence": "Could you ____ it?",
+        "answer": "spell",
+        "explanation_uz": "spell."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A2_U08_L07_SB1",
+        "words": [
+          "I'd",
+          "like",
+          "to",
+          "make",
+          "an",
+          "appointment",
+          "."
+        ],
+        "answer": "I'd like to make an appointment.",
+        "explanation_uz": "I'd like to + verb"
+      },
+      {
+        "id": "A2_U08_L07_SB2",
+        "words": [
+          "Is",
+          "Thursday",
+          "available",
+          "?"
+        ],
+        "answer": "Is Thursday available?",
+        "explanation_uz": "Is ... available?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A2_U08_L07_TR1",
+        "direction": "en-uz",
+        "source": "I'd like to cancel my appointment.",
+        "answer": "Uchrashuvimni bekor qilmoqchiman."
+      },
+      {
+        "id": "A2_U08_L07_TR2",
+        "direction": "uz-en",
+        "source": "Familiyangizni harflab bera olasizmi?",
+        "answer": "Could you spell your surname?"
+      }
+    ],
+    "listening_task": {
+      "id": "A2_U08_L07_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "A2_U08_L07_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "A2_U08_L07_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "R: Hello, City Clinic."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A2_U08_L07_RP1",
+      "scenario": "Clinic",
+      "ai_role": "Receptionist",
+      "learner_role": "You",
+      "goal": "Make an appointment",
+      "useful_expressions": [
+        "I'd like to make ...",
+        "Is ... available?",
+        "That's fine."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked politely",
+        "agreed a time"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A2_U08_L07_RP2",
+      "scenario": "Cancel",
+      "ai_role": "Receptionist",
+      "learner_role": "You",
+      "goal": "Cancel or change",
+      "useful_expressions": [
+        "I'd like to cancel ...",
+        "Can I change ...?",
+        "Thank you."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "cancelled",
+        "rescheduled"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "appointment",
+      "available",
+      "doctor",
+      "dentist",
+      "receptionist",
+      "spell",
+      "cancel",
+      "morning",
+      "afternoon",
+      "check-up",
+      "reminder",
+      "on time"
+    ],
+    "main_grammar": "make / cancel an appointment; available; spell; on time.",
+    "useful_expressions": [
+      "I'd like to make an appointment.",
+      "Is Thursday available?",
+      "Could you spell your name?"
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

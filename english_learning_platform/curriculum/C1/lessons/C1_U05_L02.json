@@ -1,0 +1,795 @@
+{
+  "lesson_id": "C1_U05_L02",
+  "level": "C1",
+  "unit_id": "C1_U05",
+  "lesson_number": 2,
+  "title_en": "Were-Subjunctive",
+  "title_uz": "Were-subjunktiv",
+  "duration_minutes": 12,
+  "topic": "were-subjunctive: wishes, as if and suppose",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: were-subjunctive: wishes, as if and suppose",
+      "uz": "Grammatikani qo'llash: were-subjunctive: wishes, as if and suppose"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U05_L01"
+  ],
+  "communication_outcome": "You can talk and write about: were-subjunctive: wishes, as if and suppose.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U05_L02_V01",
+      "en": "regret",
+      "ipa": "/rɪˈɡret/",
+      "pronunciation_uz": "rigret",
+      "uz": "afsuslanmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "were-subjunctive: wishes, as if and suppose",
+      "example_en": "Regret the decision.",
+      "example_uz": "Qaror uchun afsuslaning.",
+      "collocations": "bitterly regret",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L02_V02",
+      "en": "hypothetical",
+      "ipa": "/ˌhaɪpəˈθetɪkl/",
+      "pronunciation_uz": "haypetetikl",
+      "uz": "gipotetik",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "were-subjunctive: wishes, as if and suppose",
+      "example_en": "A hypothetical case.",
+      "example_uz": "Gipotetik holat.",
+      "collocations": "purely hypothetical",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L02_V03",
+      "en": "reproach",
+      "ipa": "/rɪˈprəʊtʃ/",
+      "pronunciation_uz": "riprouch",
+      "uz": "ta'na",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "were-subjunctive: wishes, as if and suppose",
+      "example_en": "A look of reproach.",
+      "example_uz": "Ta'na nigohi.",
+      "collocations": "beyond reproach",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L02_V04",
+      "en": "pretend",
+      "ipa": "/prɪˈtend/",
+      "pronunciation_uz": "pritend",
+      "uz": "o'zini ko'rsatmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "were-subjunctive: wishes, as if and suppose",
+      "example_en": "Pretend to care.",
+      "example_uz": "Qayg'urgandek ko'rinish.",
+      "collocations": "pretend not to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L02_V05",
+      "en": "deceive",
+      "ipa": "/dɪˈsiːv/",
+      "pronunciation_uz": "disiiv",
+      "uz": "aldamoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "were-subjunctive: wishes, as if and suppose",
+      "example_en": "Deceive the public.",
+      "example_uz": "Jamoatchilikni aldang.",
+      "collocations": "deliberately deceive",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L02_V06",
+      "en": "grievance",
+      "ipa": "/ˈɡriːvns/",
+      "pronunciation_uz": "griivns",
+      "uz": "norozilik",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "were-subjunctive: wishes, as if and suppose",
+      "example_en": "Air a grievance.",
+      "example_uz": "Noroziligingizni bildiring.",
+      "collocations": "deep grievance",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L02_V07",
+      "en": "resent",
+      "ipa": "/rɪˈzent/",
+      "pronunciation_uz": "rizent",
+      "uz": "ranjimoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "were-subjunctive: wishes, as if and suppose",
+      "example_en": "Resent criticism.",
+      "example_uz": "Tanqiddan ranjing.",
+      "collocations": "bitterly resent",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L02_V08",
+      "en": "wishful",
+      "ipa": "/ˈwɪʃfl/",
+      "pronunciation_uz": "wishfl",
+      "uz": "orzuga asoslangan",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "were-subjunctive: wishes, as if and suppose",
+      "example_en": "Wishful thinking.",
+      "example_uz": "Orzuga asoslangan fikr.",
+      "collocations": "pure wishful thinking",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L02_V09",
+      "en": "impractical",
+      "ipa": "/ɪmˈpræktɪkl/",
+      "pronunciation_uz": "impræktikl",
+      "uz": "amaliy bo'lmagan",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "were-subjunctive: wishes, as if and suppose",
+      "example_en": "An impractical idea.",
+      "example_uz": "Amaliy bo'lmagan g'oya.",
+      "collocations": "wildly impractical",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L02_V10",
+      "en": "irresponsible",
+      "ipa": "/ˌɪrɪˈspɒnsəbl/",
+      "pronunciation_uz": "irisponsebl",
+      "uz": "mas'uliyatsiz",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "were-subjunctive: wishes, as if and suppose",
+      "example_en": "Irresponsible behaviour.",
+      "example_uz": "Mas'uliyatsiz xatti-harakat.",
+      "collocations": "grossly irresponsible",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L02_V11",
+      "en": "overdue",
+      "ipa": "/ˌəʊvəˈdjuː/",
+      "pronunciation_uz": "ouvedyuu",
+      "uz": "muddati o'tgan",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "were-subjunctive: wishes, as if and suppose",
+      "example_en": "Long overdue.",
+      "example_uz": "Anchadan beri kutilgan.",
+      "collocations": "long overdue",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L02_V12",
+      "en": "sulk",
+      "ipa": "/sʌlk/",
+      "pronunciation_uz": "salk",
+      "uz": "pixini ortirib o'tirmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "were-subjunctive: wishes, as if and suppose",
+      "example_en": "Stop sulking.",
+      "example_uz": "Mungayishni to'xtating.",
+      "collocations": "sulk silently",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L02_V13",
+      "en": "assume",
+      "ipa": "/əˈsjuːm/",
+      "pronunciation_uz": "esyuum",
+      "uz": "o'ylamoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "were-subjunctive: wishes, as if and suppose",
+      "example_en": "Assume responsibility.",
+      "example_uz": "Mas'uliyatni oling.",
+      "collocations": "wrongly assume",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L02_V14",
+      "en": "hindsight",
+      "ipa": "/ˈhaɪndsaɪt/",
+      "pronunciation_uz": "hayndsayt",
+      "uz": "keyin anglash",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "were-subjunctive: wishes, as if and suppose",
+      "example_en": "With hindsight.",
+      "example_uz": "Keyinroq anglab.",
+      "collocations": "benefit of hindsight",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two friends talk about a decision.",
+    "context_uz": "Ikki do'st qarordan so'z yuritadi.",
+    "speakers": [
+      {
+        "name": "Ria",
+        "role": "friend"
+      },
+      {
+        "name": "Sol",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Ria",
+        "en": "I wish I had accepted that job offer.",
+        "uz": "Qaniydi o'sha ish taklifini qabul qilganimda."
+      },
+      {
+        "line": 2,
+        "speaker": "Sol",
+        "en": "If I were you, I wouldn't dwell on it.",
+        "uz": "Sizning o'rningizda bo'lsam, bunga o'ylanmasdim."
+      },
+      {
+        "line": 3,
+        "speaker": "Ria",
+        "en": "You talk as if it were easy.",
+        "uz": "Siz xuddi oson bo'lgandek gapirasiz."
+      },
+      {
+        "line": 4,
+        "speaker": "Sol",
+        "en": "It's high time you stopped blaming yourself.",
+        "uz": "O'zingizni ayblashni to'xtatadigan payt allaqachon keldi."
+      },
+      {
+        "line": 5,
+        "speaker": "Ria",
+        "en": "I'd rather you didn't lecture me.",
+        "uz": "Menga nasihat qilmasangiz ma'qul."
+      },
+      {
+        "line": 6,
+        "speaker": "Sol",
+        "en": "If only I could help. Suppose you called them now?",
+        "uz": "Qaniydi yordam bera olsam. Hozir ularga qo'ng'iroq qilsangiz-chi?"
+      }
+    ],
+    "key_expressions": [
+      "I wish I had accepted that job offer.",
+      "You talk as if it were easy.",
+      "I'd rather you didn't lecture me."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What does Ria wish?",
+        "answer": "She had accepted the job."
+      },
+      {
+        "q": "What is high time?",
+        "answer": "Stopping self-blame."
+      },
+      {
+        "q": "What does Ria prefer?",
+        "answer": "No lectures."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G578",
+      "pattern": "were-subjunctive and unreal pasts: If I were you; as if/as though he were; wish/if only + past perfect; it's high time + past; would rather + past",
+      "explanation_uz": "Were: If I were you, ..., as if he were the boss. Wish/if only: I wish I had known (o'tmish), I wish she would stop (hozir/odat). It's (high) time we left. I'd rather you didn't. Suppose/supposing + past.",
+      "forms": {
+        "positive": "I wish I had known earlier.",
+        "negative": "He behaves as if he were not responsible.",
+        "question": "Would you rather I stayed?"
+      },
+      "examples": [
+        {
+          "en": "If I were you, I'd apologise.",
+          "uz": "Sizning o'rningizda bo'lsam, uzr so'rardim."
+        },
+        {
+          "en": "He talks as if he were the boss.",
+          "uz": "U xuddi boshliqdek gapiradi."
+        },
+        {
+          "en": "It's high time we left.",
+          "uz": "Ketadigan vaqt allaqachon bo'ldi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "If I was you, I'd go.",
+          "correct": "If I were you, I'd go.",
+          "note_uz": "were."
+        },
+        {
+          "incorrect": "I wish I knew yesterday.",
+          "correct": "I wish I had known yesterday.",
+          "note_uz": "had known."
+        },
+        {
+          "incorrect": "It's time we leave.",
+          "correct": "It's time we left.",
+          "note_uz": "past."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "were / if / you / i / apologise / i'd",
+          "answer": "if i were you i'd apologise"
+        },
+        {
+          "prompt": "left / time / high / we / it's",
+          "answer": "it's high time we left"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "If I were you, I wouldn't dwell on it. It's high time you stopped blaming yourself. If only I could help. Suppose you called them now?",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p01_c.zip",
+      "file": "C1_U05_L02_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Wish?",
+        "options": [
+          "Quit",
+          "Travel",
+          "Accepted job",
+          "Sing"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "accepted."
+      },
+      {
+        "q": "Sol's view?",
+        "options": [
+          "Dwell",
+          "Panic",
+          "Hide",
+          "Don't dwell"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "dwell."
+      },
+      {
+        "q": "High time?",
+        "options": [
+          "Stop blaming",
+          "Sleep",
+          "Leave",
+          "Start blaming"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "stop."
+      },
+      {
+        "q": "Suggestion?",
+        "options": [
+          "Cry",
+          "Call them",
+          "Wait a year",
+          "Ignore"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "call."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "If I were you, I'd apologise.",
+        "uz": "Sizning o'rningizda bo'lsam, uzr so'rardim."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "I wish I had accepted that job offer.",
+      "I wish I had ...",
+      "If I were you, ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What does Ria wish?",
+        "model_answer": "She had accepted the job."
+      },
+      {
+        "q": "What is high time?",
+        "model_answer": "Stopping self-blame."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: express regret and preference"
+  },
+  "reading": {
+    "title": "Talking About Unreal Situations",
+    "text_en": "English uses past forms to express unreal or hypothetical meaning. After wish and if only, past perfect conveys regret about the past, whereas would expresses annoyance at present behaviour. The were-subjunctive appears in if I were you and as if he were the owner. Expressions such as it's high time and would rather also take a past form with present reference. Mastery of these patterns allows speakers to convey regret, criticism and polite preference. It is also worth remembering that these forms do not refer to the time they appear to suggest, which is precisely why learners find them challenging. Reading widely and noticing how skilled writers handle hypothetical meaning is therefore one of the most reliable ways of internalising them.",
+    "text_uz": "Ingliz tili noreal yoki gipotetik ma'noni ifodalash uchun o'tgan shakllardan foydalanadi. Wish va if only dan keyin past perfect o'tmish haqida afsusni bildiradi, would esa hozirgi xatti-harakatdan norozilikni. Were-subjunktiv if I were you va as if he were the owner da uchraydi. It's high time va would rather kabi iboralar ham hozirgi ma'noda o'tgan shakl oladi. Bu shakllarni o'zlashtirish afsus, tanqid va xushmuomala afzallikni ifodalash imkonini beradi. Shuni ham eslash lozimki, bu shakllar ko'rinadigan vaqtga emas, boshqa vaqtga ishora qiladi va aynan shu sababli o'quvchilarga qiyin tuyuladi. Shuning uchun keng o'qish va tajribali yozuvchilar faraziy ma'noni qanday ishlatishini kuzatish ularni o'zlashtirishning eng ishonchli yo'llaridan biridir.",
+    "key_vocabulary": [
+      "hypothetical",
+      "annoyance",
+      "preference"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Unreal situations."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What expresses regret about the past?",
+        "answer": "Wish plus past perfect."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What does would express?",
+        "answer": "Annoyance at present behaviour."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p03.zip",
+      "file": "C1_U05_L02_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 5 sentences with wish, as if, high time and would rather.",
+    "model_answer": "I wish I had known. If only she would listen. He talks as if he were rich. It's high time we left. I'd rather you stayed.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "If I was you, I'd go.",
+      "I wish I knew yesterday."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U05_L02_MC1",
+        "q": "I wish I ___ earlier.",
+        "options": [
+          "know",
+          "have known",
+          "had known",
+          "knew to"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "past perfect."
+      },
+      {
+        "id": "C1_U05_L02_MC2",
+        "q": "If I ___ you, I'd go.",
+        "options": [
+          "was to",
+          "be",
+          "am",
+          "were"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "were."
+      },
+      {
+        "id": "C1_U05_L02_MC3",
+        "q": "It's high time we ___.",
+        "options": [
+          "left",
+          "will leave",
+          "leave",
+          "have left to"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "past."
+      },
+      {
+        "id": "C1_U05_L02_MC4",
+        "q": "I'd rather you ___ stay.",
+        "options": [
+          "would to",
+          "did",
+          "do",
+          "will"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "past."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U05_L02_FB1",
+        "sentence": "I wish I ____ earlier. (know)",
+        "answer": "had known",
+        "explanation_uz": "had known."
+      },
+      {
+        "id": "C1_U05_L02_FB2",
+        "sentence": "It's high time we ____. (leave)",
+        "answer": "left",
+        "explanation_uz": "left."
+      },
+      {
+        "id": "C1_U05_L02_FB3",
+        "sentence": "If I ____ you, I'd go. (be)",
+        "answer": "were",
+        "explanation_uz": "were."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U05_L02_SB1",
+        "words": [
+          "I",
+          "wish",
+          "I",
+          "had",
+          "known",
+          "earlier",
+          "."
+        ],
+        "answer": "I wish I had known earlier.",
+        "explanation_uz": "wish"
+      },
+      {
+        "id": "C1_U05_L02_SB2",
+        "words": [
+          "It's",
+          "high",
+          "time",
+          "we",
+          "left",
+          "."
+        ],
+        "answer": "It's high time we left.",
+        "explanation_uz": "high time"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U05_L02_TR1",
+        "direction": "en-uz",
+        "source": "If I were you, I'd apologise.",
+        "answer": "Sizning o'rningizda bo'lsam, uzr so'rardim."
+      },
+      {
+        "id": "C1_U05_L02_TR2",
+        "direction": "uz-en",
+        "source": "Qaniydi oldinroq bilganimda.",
+        "answer": "I wish I had known earlier."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U05_L02_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U05_L02_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U05_L02_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "I wish I had known."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U05_L02_RP1",
+      "scenario": "Chat",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Express regret",
+      "useful_expressions": [
+        "I wish I had",
+        "if only",
+        "it's high time"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "natural"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U05_L02_RP2",
+      "scenario": "Chat",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Comfort",
+      "useful_expressions": [
+        "if I were you",
+        "I'd rather",
+        "suppose"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "kind"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "regret",
+      "hypothetical",
+      "reproach",
+      "pretend",
+      "deceive",
+      "grievance",
+      "resent",
+      "wishful",
+      "impractical",
+      "irresponsible",
+      "overdue",
+      "sulk",
+      "assume",
+      "hindsight"
+    ],
+    "main_grammar": "were-subjunctive and unreal pasts.",
+    "useful_expressions": [
+      "I wish I had ...",
+      "If I were you, ...",
+      "It's high time we ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

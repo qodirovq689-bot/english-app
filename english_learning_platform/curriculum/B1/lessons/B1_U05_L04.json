@@ -1,0 +1,752 @@
+{
+  "lesson_id": "B1_U05_L04",
+  "level": "B1",
+  "unit_id": "B1_U05",
+  "lesson_number": 4,
+  "title_en": "Where Is My Order?",
+  "title_uz": "Buyurtmam qayerda?",
+  "duration_minutes": 12,
+  "topic": "Complaining about services and delivery",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: complaining about services and delivery",
+      "uz": "Grammatikani qo'llash: complaining about services and delivery"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B1_U05_L03"
+  ],
+  "communication_outcome": "You can talk and write about: complaining about services and delivery.",
+  "vocabulary": [
+    {
+      "vocab_id": "B1_U05_L04_V01",
+      "en": "order",
+      "ipa": "/ˈɔːdə/",
+      "pronunciation_uz": "oode",
+      "uz": "buyurtma",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Complaining about services and delivery",
+      "example_en": "Where is my order?",
+      "example_uz": "Buyurtmam qayerda?",
+      "collocations": "place an order",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U05_L04_V02",
+      "en": "delivery",
+      "ipa": "/dɪˈlɪvəri/",
+      "pronunciation_uz": "dilivari",
+      "uz": "yetkazib berish",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Complaining about services and delivery",
+      "example_en": "The delivery is late.",
+      "example_uz": "Yetkazib berish kechikdi.",
+      "collocations": "free delivery",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U05_L04_V03",
+      "en": "parcel",
+      "ipa": "/ˈpɑːsl/",
+      "pronunciation_uz": "paasl",
+      "uz": "posilka",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Complaining about services and delivery",
+      "example_en": "The parcel hasn't arrived.",
+      "example_uz": "Posilka yetib kelmadi.",
+      "collocations": "send a parcel",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U05_L04_V04",
+      "en": "track",
+      "ipa": "/træk/",
+      "pronunciation_uz": "trek",
+      "uz": "kuzatmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Complaining about services and delivery",
+      "example_en": "I can't track my parcel.",
+      "example_uz": "Posilkamni kuzata olmayapman.",
+      "collocations": "track an order",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U05_L04_V05",
+      "en": "customer service",
+      "ipa": "/ˈkʌstəmə ˈsɜːvɪs/",
+      "pronunciation_uz": "kastemə sovis",
+      "uz": "mijozlarga xizmat",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Complaining about services and delivery",
+      "example_en": "I called customer service.",
+      "example_uz": "Men mijozlar xizmatiga qo'ng'iroq qildim.",
+      "collocations": "customer service team",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U05_L04_V06",
+      "en": "supposed to",
+      "ipa": "/səˈpəʊzd tuː/",
+      "pronunciation_uz": "sepouzd tuu",
+      "uz": "kerak edi",
+      "part_of_speech": "phrase",
+      "level": "B1",
+      "topic": "Complaining about services and delivery",
+      "example_en": "It was supposed to come today.",
+      "example_uz": "U bugun kelishi kerak edi.",
+      "collocations": "be supposed to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U05_L04_V07",
+      "en": "status",
+      "ipa": "/ˈsteɪtəs/",
+      "pronunciation_uz": "steytes",
+      "uz": "holat",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Complaining about services and delivery",
+      "example_en": "What is the status of my order?",
+      "example_uz": "Buyurtmam holati qanday?",
+      "collocations": "order status",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U05_L04_V08",
+      "en": "tracking number",
+      "ipa": "/ˈtrækɪŋ ˈnʌmbə/",
+      "pronunciation_uz": "trekking nambe",
+      "uz": "kuzatuv raqami",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Complaining about services and delivery",
+      "example_en": "Here is my tracking number.",
+      "example_uz": "Mana kuzatuv raqamim.",
+      "collocations": "a tracking number",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U05_L04_V09",
+      "en": "cancel",
+      "ipa": "/ˈkænsl/",
+      "pronunciation_uz": "kensl",
+      "uz": "bekor qilmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Complaining about services and delivery",
+      "example_en": "I'd like to cancel the order.",
+      "example_uz": "Buyurtmani bekor qilmoqchiman.",
+      "collocations": "cancel a booking",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U05_L04_V10",
+      "en": "reply",
+      "ipa": "/rɪˈplaɪ/",
+      "pronunciation_uz": "riplay",
+      "uz": "javob bermoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Complaining about services and delivery",
+      "example_en": "Nobody has replied.",
+      "example_uz": "Hech kim javob bermadi.",
+      "collocations": "reply to an email",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U05_L04_V11",
+      "en": "urgent",
+      "ipa": "/ˈɜːdʒənt/",
+      "pronunciation_uz": "ojent",
+      "uz": "shoshilinch",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Complaining about services and delivery",
+      "example_en": "It's urgent.",
+      "example_uz": "Bu shoshilinch.",
+      "collocations": "an urgent matter",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U05_L04_V12",
+      "en": "resolve",
+      "ipa": "/rɪˈzɒlv/",
+      "pronunciation_uz": "rizolv",
+      "uz": "hal qilmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Complaining about services and delivery",
+      "example_en": "Can you resolve this?",
+      "example_uz": "Buni hal qila olasizmi?",
+      "collocations": "resolve a problem",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A customer phones customer service about a missing order.",
+    "context_uz": "Mijoz yo'qolgan buyurtma haqida mijozlar xizmatiga qo'ng'iroq qiladi.",
+    "speakers": [
+      {
+        "name": "Agent",
+        "role": "customer service"
+      },
+      {
+        "name": "Ulugbek",
+        "role": "customer"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Ulugbek",
+        "en": "Hello. I'd like to make a complaint. I haven't received my order yet.",
+        "uz": "Salom. Shikoyat bildirmoqchiman. Buyurtmamni hali olmadim."
+      },
+      {
+        "line": 2,
+        "speaker": "Agent",
+        "en": "I'm sorry about that. When did you place the order?",
+        "uz": "Bundan afsusdaman. Buyurtmani qachon bergan edingiz?"
+      },
+      {
+        "line": 3,
+        "speaker": "Ulugbek",
+        "en": "Two weeks ago. It was supposed to arrive on Monday, and I have already called three times.",
+        "uz": "Ikki hafta oldin. Dushanba kuni yetib kelishi kerak edi va uch marta qo'ng'iroq qilganman."
+      },
+      {
+        "line": 4,
+        "speaker": "Agent",
+        "en": "Could you give me your tracking number, please?",
+        "uz": "Kuzatuv raqamingizni bera olasizmi?"
+      },
+      {
+        "line": 5,
+        "speaker": "Ulugbek",
+        "en": "Yes, it's 4782. Nobody has replied to my emails either.",
+        "uz": "Ha, 4782. Elektron xatlarimga ham hech kim javob bermadi."
+      },
+      {
+        "line": 6,
+        "speaker": "Agent",
+        "en": "I apologise. I'll resolve this today, and I'll call you back this afternoon.",
+        "uz": "Uzr so'rayman. Buni bugun hal qilaman va tushdan keyin sizga qo'ng'iroq qilaman."
+      }
+    ],
+    "key_expressions": [
+      "I haven't received my order yet.",
+      "It was supposed to arrive on Monday.",
+      "I'll call you back this afternoon."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "When was the order placed?",
+        "answer": "Two weeks ago."
+      },
+      {
+        "q": "How many times has he called?",
+        "answer": "Three."
+      },
+      {
+        "q": "When will the agent call back?",
+        "answer": "This afternoon."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B1_G196",
+      "pattern": "Present Perfect for unresolved problems: haven't received, has been waiting",
+      "explanation_uz": "Hal bo'lmagan muammo: I haven't received my order yet. It was supposed to arrive on Monday. I have called three times. The parcel hasn't arrived. Talab: I'd like you to ... / Could you check ...? Oxirgi chora: Otherwise I will ...",
+      "forms": {
+        "positive": "I have called three times.",
+        "negative": "I haven't received my order.",
+        "question": "Could you check the status?"
+      },
+      "examples": [
+        {
+          "en": "I haven't received my order yet.",
+          "uz": "Men buyurtmamni hali olmadim."
+        },
+        {
+          "en": "It was supposed to arrive on Monday.",
+          "uz": "U dushanba kuni yetib kelishi kerak edi."
+        },
+        {
+          "en": "I have called three times this week.",
+          "uz": "Bu hafta uch marta qo'ng'iroq qildim."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I don't receive my order yet.",
+          "correct": "I haven't received my order yet.",
+          "note_uz": "PP + yet."
+        },
+        {
+          "incorrect": "It supposed to arrive.",
+          "correct": "It was supposed to arrive.",
+          "note_uz": "was supposed to."
+        },
+        {
+          "incorrect": "I called three times since Monday.",
+          "correct": "I have called three times since Monday.",
+          "note_uz": "since - PP."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "received / haven't / order / my / I",
+          "answer": "I haven't received my order."
+        },
+        {
+          "prompt": "arrive / supposed / to / was / it",
+          "answer": "It was supposed to arrive."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: I'd like to cancel my order. B: May I ask why? A: It's two weeks late and nobody has answered my emails. B: I'm very sorry. I'll refund you today.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B1_audio_p01_c.zip",
+      "file": "B1_U05_L04_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Wants?",
+        "options": [
+          "Change",
+          "Cancel",
+          "Buy more",
+          "Delay"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "cancel."
+      },
+      {
+        "q": "Late?",
+        "options": [
+          "Two days",
+          "Month",
+          "Two weeks",
+          "One hour"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "two weeks."
+      },
+      {
+        "q": "Result?",
+        "options": [
+          "Nothing",
+          "Discount",
+          "Call later",
+          "Refund today"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "refund."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "I haven't received my order yet.",
+        "uz": "Men buyurtmamni hali olmadim."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Hello. I'd like to make a complaint. I haven't received my order yet.",
+      "I haven't received my order.",
+      "It was supposed to arrive on Monday."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "When was the order placed?",
+        "model_answer": "Two weeks ago."
+      },
+      {
+        "q": "How many times has he called?",
+        "model_answer": "Three."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: complain about a late delivery"
+  },
+  "reading": {
+    "title": "Delivery Delays",
+    "text_en": "Online shopping is convenient, but delays are common. If your parcel is late, first check the tracking number. Then contact customer service and explain what has happened. Keep a record of the dates and the names of the people you spoke to. If the problem is not resolved, you can ask for a refund or cancel the order. It also helps to stay polite, even if you feel frustrated, because the staff are more willing to help friendly customers. Before you order anything, read the reviews and the delivery conditions carefully. In this way you can avoid many problems and save both time and money.",
+    "text_uz": "Onlayn xarid qulay, lekin kechikishlar tez-tez uchraydi. Posilkangiz kechiksa, avval kuzatuv raqamini tekshiring. Keyin mijozlar xizmatiga murojaat qilib, nima bo'lganini tushuntiring. Sanalar va gaplashgan odamlar ismlarini yozib boring. Muammo hal bo'lmasa, pulni qaytarishni so'rashingiz yoki buyurtmani bekor qilishingiz mumkin. Ranjigan bo'lsangiz ham, xushmuomala bo'lish yordam beradi, chunki xodimlar samimiy mijozlarga ko'proq yordam berishga tayyor bo'ladi. Biror narsa buyurtma qilishdan oldin sharhlar va yetkazib berish shartlarini diqqat bilan o'qing. Shu tarzda siz ko'p muammolardan qochib, vaqt va pulni tejaysiz.",
+    "key_vocabulary": [
+      "convenient",
+      "record",
+      "contact"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Delivery Delays"
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "The tracking number.",
+        "answer": "Customer service."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Dates and names.",
+        "answer": "Refund or cancel."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B1_reading_v2_p03.zip",
+      "file": "B1_U05_L04_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write an email (8 sentences) complaining about a late delivery.",
+    "model_answer": "Dear Sir or Madam, I am writing about my order number 5521. I placed it on 2 November, and it was supposed to arrive last week. I haven't received it yet. I have called your office twice, but nobody has helped me. I would like you to check the status and send it immediately. Otherwise I will cancel the order. I look forward to your reply. Yours faithfully, A. Karimov.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "I don't receive my order yet.",
+      "It supposed to arrive."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B1_U05_L04_MC1",
+        "q": "I ___ received my order.",
+        "options": [
+          "hasn't",
+          "haven't",
+          "don't",
+          "didn't"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "haven't."
+      },
+      {
+        "id": "B1_U05_L04_MC2",
+        "q": "It was ___ to arrive on Monday.",
+        "options": [
+          "hoped",
+          "expected",
+          "supposed",
+          "said"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "supposed."
+      },
+      {
+        "id": "B1_U05_L04_MC3",
+        "q": "I ___ called three times.",
+        "options": [
+          "has",
+          "am",
+          "did",
+          "have"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "have."
+      },
+      {
+        "id": "B1_U05_L04_MC4",
+        "q": "Could you ___ the status?",
+        "options": [
+          "check",
+          "checked",
+          "checking",
+          "checks"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "check."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B1_U05_L04_FB1",
+        "sentence": "I haven't ____ it yet.",
+        "answer": "received",
+        "explanation_uz": "received."
+      },
+      {
+        "id": "B1_U05_L04_FB2",
+        "sentence": "It was ____ to come on Monday.",
+        "answer": "supposed",
+        "explanation_uz": "supposed."
+      },
+      {
+        "id": "B1_U05_L04_FB3",
+        "sentence": "Nobody has ____.",
+        "answer": "replied",
+        "explanation_uz": "replied."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B1_U05_L04_SB1",
+        "words": [
+          "I",
+          "haven't",
+          "received",
+          "my",
+          "order",
+          "yet",
+          "."
+        ],
+        "answer": "I haven't received my order yet.",
+        "explanation_uz": "PP"
+      },
+      {
+        "id": "B1_U05_L04_SB2",
+        "words": [
+          "It",
+          "was",
+          "supposed",
+          "to",
+          "arrive",
+          "on",
+          "Monday",
+          "."
+        ],
+        "answer": "It was supposed to arrive on Monday.",
+        "explanation_uz": "supposed to"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B1_U05_L04_TR1",
+        "direction": "en-uz",
+        "source": "What is the status of my order?",
+        "answer": "Buyurtmam holati qanday?"
+      },
+      {
+        "id": "B1_U05_L04_TR2",
+        "direction": "uz-en",
+        "source": "Hech kim javob bermadi.",
+        "answer": "Nobody has replied."
+      }
+    ],
+    "listening_task": {
+      "id": "B1_U05_L04_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B1_U05_L04_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B1_U05_L04_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Dear Sir or Madam, I am writing about my order number 5521."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B1_U05_L04_RP1",
+      "scenario": "Phone",
+      "ai_role": "Agent",
+      "learner_role": "You",
+      "goal": "Complain about a delay",
+      "useful_expressions": [
+        "I haven't received ...",
+        "It was supposed to ...",
+        "I'd like you to ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "gave facts",
+        "stated request"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B1_U05_L04_RP2",
+      "scenario": "Email",
+      "ai_role": "Company",
+      "learner_role": "You",
+      "goal": "Write a complaint",
+      "useful_expressions": [
+        "I am writing about ...",
+        "I have called ...",
+        "Otherwise I will ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "formal tone",
+        "clear demand"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "order",
+      "delivery",
+      "parcel",
+      "track",
+      "customer service",
+      "supposed to",
+      "status",
+      "tracking number",
+      "cancel",
+      "reply",
+      "urgent",
+      "resolve"
+    ],
+    "main_grammar": "Present Perfect for unresolved problems.",
+    "useful_expressions": [
+      "I haven't received my order.",
+      "It was supposed to arrive on Monday.",
+      "Could you check the status?"
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

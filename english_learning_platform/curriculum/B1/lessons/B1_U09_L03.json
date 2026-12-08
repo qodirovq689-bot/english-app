@@ -1,0 +1,751 @@
+{
+  "lesson_id": "B1_U09_L03",
+  "level": "B1",
+  "unit_id": "B1_U09",
+  "lesson_number": 3,
+  "title_en": "Are We Allowed To...?",
+  "title_uz": "Biz ... ga ruxsat etilganmizmi?",
+  "duration_minutes": 12,
+  "topic": "Permission: allowed to and can",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: permission: allowed to and can",
+      "uz": "Grammatikani qo'llash: permission: allowed to and can"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B1_U09_L02"
+  ],
+  "communication_outcome": "You can talk and write about: permission: allowed to and can.",
+  "vocabulary": [
+    {
+      "vocab_id": "B1_U09_L03_V01",
+      "en": "allow",
+      "ipa": "/əˈlaʊ/",
+      "pronunciation_uz": "alau",
+      "uz": "ruxsat bermoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Permission: allowed to and can",
+      "example_en": "They don't allow dogs.",
+      "example_uz": "Ular itlarga ruxsat bermaydi.",
+      "collocations": "allow someone to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U09_L03_V02",
+      "en": "permit",
+      "ipa": "/pəˈmɪt/",
+      "pronunciation_uz": "pemit",
+      "uz": "ruxsat bermoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Permission: allowed to and can",
+      "example_en": "Photography is not permitted.",
+      "example_uz": "Suratga olishga ruxsat yo'q.",
+      "collocations": "not permitted",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U09_L03_V03",
+      "en": "entry",
+      "ipa": "/ˈentri/",
+      "pronunciation_uz": "entri",
+      "uz": "kirish",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Permission: allowed to and can",
+      "example_en": "No entry without a ticket.",
+      "example_uz": "Chiptasiz kirish yo'q.",
+      "collocations": "free entry",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U09_L03_V04",
+      "en": "dress code",
+      "ipa": "/dres kəʊd/",
+      "pronunciation_uz": "dres koud",
+      "uz": "kiyinish qoidasi",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Permission: allowed to and can",
+      "example_en": "There is a dress code.",
+      "example_uz": "Kiyinish qoidasi bor.",
+      "collocations": "follow the dress code",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U09_L03_V05",
+      "en": "guest",
+      "ipa": "/ɡest/",
+      "pronunciation_uz": "gest",
+      "uz": "mehmon",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Permission: allowed to and can",
+      "example_en": "Guests are allowed after six.",
+      "example_uz": "Mehmonlarga oltidan keyin ruxsat.",
+      "collocations": "a hotel guest",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U09_L03_V06",
+      "en": "pet",
+      "ipa": "/pet/",
+      "pronunciation_uz": "pet",
+      "uz": "uy hayvoni",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Permission: allowed to and can",
+      "example_en": "Pets aren't allowed.",
+      "example_uz": "Uy hayvonlariga ruxsat yo'q.",
+      "collocations": "a pet dog",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U09_L03_V07",
+      "en": "sign",
+      "ipa": "/saɪn/",
+      "pronunciation_uz": "sayn",
+      "uz": "belgi",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Permission: allowed to and can",
+      "example_en": "Check the sign.",
+      "example_uz": "Belgini tekshiring.",
+      "collocations": "read the sign",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U09_L03_V08",
+      "en": "borrow",
+      "ipa": "/ˈbɒrəʊ/",
+      "pronunciation_uz": "borou",
+      "uz": "qarzga olmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Permission: allowed to and can",
+      "example_en": "Can I borrow your pen?",
+      "example_uz": "Ruchkangizni olsam bo'ladimi?",
+      "collocations": "borrow a book",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U09_L03_V09",
+      "en": "lend",
+      "ipa": "/lend/",
+      "pronunciation_uz": "lend",
+      "uz": "qarz bermoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Permission: allowed to and can",
+      "example_en": "Can you lend me a pen?",
+      "example_uz": "Menga ruchka bera olasizmi?",
+      "collocations": "lend money",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U09_L03_V10",
+      "en": "visitor",
+      "ipa": "/ˈvɪzɪtə/",
+      "pronunciation_uz": "vizite",
+      "uz": "mehmon, tashrif buyuruvchi",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Permission: allowed to and can",
+      "example_en": "Visitors must sign in.",
+      "example_uz": "Tashrif buyuruvchilar ro'yxatdan o'tishi kerak.",
+      "collocations": "a visitor",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U09_L03_V11",
+      "en": "exhibit",
+      "ipa": "/ɪɡˈzɪbɪt/",
+      "pronunciation_uz": "igzibit",
+      "uz": "eksponat",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Permission: allowed to and can",
+      "example_en": "Don't touch the exhibit.",
+      "example_uz": "Eksponatga tegmang.",
+      "collocations": "a museum exhibit",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U09_L03_V12",
+      "en": "lawn",
+      "ipa": "/lɔːn/",
+      "pronunciation_uz": "loon",
+      "uz": "maysazor",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Permission: allowed to and can",
+      "example_en": "Don't walk on the lawn.",
+      "example_uz": "Maysazorda yurmang.",
+      "collocations": "a green lawn",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A hotel guest asks about the rules at reception.",
+    "context_uz": "Mehmon qabulxonada qoidalar haqida so'raydi.",
+    "speakers": [
+      {
+        "name": "Receptionist",
+        "role": "receptionist"
+      },
+      {
+        "name": "Guest",
+        "role": "guest"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Guest",
+        "en": "Excuse me, are we allowed to bring our dog into the hotel?",
+        "uz": "Kechirasiz, itimizni mehmonxonaga olib kirishga ruxsat bormi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Receptionist",
+        "en": "Yes, small dogs are allowed, but they aren't allowed in the restaurant.",
+        "uz": "Ha, kichik itlarga ruxsat bor, lekin restoranga kirishga ruxsat yo'q."
+      },
+      {
+        "line": 3,
+        "speaker": "Guest",
+        "en": "Understood. Can we use the pool after ten?",
+        "uz": "Tushundim. Soat o'ndan keyin basseyndan foydalansak bo'ladimi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Receptionist",
+        "en": "I'm afraid not. You're not allowed to swim after ten for safety reasons.",
+        "uz": "Afsuski, yo'q. Xavfsizlik sabablariga ko'ra o'ndan keyin suzishga ruxsat yo'q."
+      },
+      {
+        "line": 5,
+        "speaker": "Guest",
+        "en": "And are visitors allowed in the rooms?",
+        "uz": "Mehmonlarga xonalarga kirishga ruxsat bormi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Receptionist",
+        "en": "Yes, until nine in the evening. They have to sign in at reception.",
+        "uz": "Ha, kechqurun to'qqizgacha. Ular qabulxonada ro'yxatdan o'tishi kerak."
+      }
+    ],
+    "key_expressions": [
+      "Are we allowed to bring our dog?",
+      "You're not allowed to swim after ten.",
+      "Are visitors allowed in the rooms?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Are small dogs allowed?",
+        "answer": "Yes."
+      },
+      {
+        "q": "When must the pool close?",
+        "answer": "After ten."
+      },
+      {
+        "q": "Until when can visitors stay?",
+        "answer": "Nine in the evening."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B1_G227",
+      "pattern": "can / be allowed to / be permitted to for permission",
+      "explanation_uz": "Ruxsat: You can park here. = You are allowed to park here. Taqiq: You can't / aren't allowed to enter. Savol: Are we allowed to take photos? Can I borrow your pen? May I come in? (rasmiy). Passiv shakl: be allowed to + V1. Rasmiy: be permitted to.",
+      "forms": {
+        "positive": "We are allowed to take photos.",
+        "negative": "You aren't allowed to enter.",
+        "question": "Are we allowed to use phones here?"
+      },
+      "examples": [
+        {
+          "en": "We are allowed to take photos.",
+          "uz": "Bizga surat olishga ruxsat berilgan."
+        },
+        {
+          "en": "You aren't allowed to enter without a ticket.",
+          "uz": "Chiptasiz kirishga ruxsat yo'q."
+        },
+        {
+          "en": "Are we allowed to use phones here?",
+          "uz": "Bu yerda telefondan foydalanishga ruxsat bormi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "We allowed to take photos.",
+          "correct": "We are allowed to take photos.",
+          "note_uz": "are."
+        },
+        {
+          "incorrect": "You aren't allow to enter.",
+          "correct": "You aren't allowed to enter.",
+          "note_uz": "allowed."
+        },
+        {
+          "incorrect": "Are we allowed use phones?",
+          "correct": "Are we allowed to use phones?",
+          "note_uz": "to."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "allowed / photos / are / take / to / we",
+          "answer": "We are allowed to take photos."
+        },
+        {
+          "prompt": "allowed / enter / aren't / to / you",
+          "answer": "You aren't allowed to enter."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Can I use your phone? B: Sure. A: Am I allowed to take photos in here? B: Not in this room, but you can in the garden.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B1_audio_p02_c.zip",
+      "file": "B1_U09_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Asks?",
+        "options": [
+          "Pen",
+          "Car",
+          "Book",
+          "Phone"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "phone."
+      },
+      {
+        "q": "Photos?",
+        "options": [
+          "Not in room",
+          "Anywhere",
+          "Always",
+          "Never"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "not."
+      },
+      {
+        "q": "Garden?",
+        "options": [
+          "Forbidden",
+          "Allowed",
+          "Paid",
+          "Closed"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "can."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "We are allowed to take photos.",
+        "uz": "Bizga surat olishga ruxsat berilgan."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Excuse me, are we allowed to bring our dog into the hotel?",
+      "We are allowed to take photos.",
+      "You aren't allowed to enter."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "Are small dogs allowed?",
+        "model_answer": "Yes."
+      },
+      {
+        "q": "When must the pool close?",
+        "model_answer": "After ten."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: ask about and explain permission"
+  },
+  "reading": {
+    "title": "Know the Rules",
+    "text_en": "When you visit a new place, it is wise to check what you are allowed to do. In some parks you are allowed to have a picnic but not allowed to light a fire. In some museums you can take photos but you may not use a flash. Signs usually tell you, but if you are not sure, ask a member of staff politely: 'Are we allowed to ...?' Rules are not there to spoil your fun but to protect people, animals and the place itself. If everyone follows them, everybody can enjoy the visit.",
+    "text_uz": "Yangi joyga borganingizda nima qilishga ruxsat borligini tekshirish dono ish. Ba'zi bog'larda piknik qilishga ruxsat bor, lekin olov yoqishga ruxsat yo'q. Ba'zi muzeylarda surat olish mumkin, lekin chaqmoqdan foydalanib bo'lmaydi. Belgilar odatda aytib turadi, lekin ishonchingiz komil bo'lmasa, xodimdan muloyim so'rang: 'Biz ... ga ruxsat etilganmizmi?' Qoidalar zavqingizni buzish uchun emas, balki odamlarni, hayvonlarni va joyning o'zini asrash uchun mavjud. Agar hamma ularga amal qilsa, har kim sayohatdan bahramand bo'ladi.",
+    "key_vocabulary": [
+      "wise",
+      "light a fire",
+      "member of staff"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Know the Rules"
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Check.",
+        "answer": "Picnic."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Flash.",
+        "answer": "Ask politely."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B1_reading_v2_p05.zip",
+      "file": "B1_U09_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 8 sentences about what you are and aren't allowed to do at school, work or in your city.",
+    "model_answer": "We are allowed to use our phones in the break. We aren't allowed to eat in the classroom. Students are allowed to borrow books for two weeks. Visitors aren't allowed in the labs. You are allowed to park here on Sundays. Pets aren't allowed in the shop. Are we allowed to take photos? You are not allowed to run in the corridor.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "We allowed to take photos.",
+      "You aren't allow to enter."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B1_U09_L03_MC1",
+        "q": "We ___ allowed to take photos.",
+        "options": [
+          "is",
+          "do",
+          "have",
+          "are"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "are."
+      },
+      {
+        "id": "B1_U09_L03_MC2",
+        "q": "You aren't allowed ___ enter.",
+        "options": [
+          "to",
+          "at",
+          "for",
+          "in"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "to."
+      },
+      {
+        "id": "B1_U09_L03_MC3",
+        "q": "___ we allowed to use phones?",
+        "options": [
+          "Do",
+          "Are",
+          "Is",
+          "Have"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Are."
+      },
+      {
+        "id": "B1_U09_L03_MC4",
+        "q": "You ___ park here on Sundays.",
+        "options": [
+          "can to",
+          "are",
+          "can",
+          "must to"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "can."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B1_U09_L03_FB1",
+        "sentence": "We are ____ to take photos.",
+        "answer": "allowed",
+        "explanation_uz": "allowed."
+      },
+      {
+        "id": "B1_U09_L03_FB2",
+        "sentence": "You aren't allowed ____ enter.",
+        "answer": "to",
+        "explanation_uz": "to."
+      },
+      {
+        "id": "B1_U09_L03_FB3",
+        "sentence": "Are we allowed to ____ phones?",
+        "answer": "use",
+        "explanation_uz": "use."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B1_U09_L03_SB1",
+        "words": [
+          "We",
+          "are",
+          "allowed",
+          "to",
+          "take",
+          "photos",
+          "."
+        ],
+        "answer": "We are allowed to take photos.",
+        "explanation_uz": "allowed"
+      },
+      {
+        "id": "B1_U09_L03_SB2",
+        "words": [
+          "Are",
+          "we",
+          "allowed",
+          "to",
+          "use",
+          "phones",
+          "?"
+        ],
+        "answer": "Are we allowed to use phones?",
+        "explanation_uz": "question"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B1_U09_L03_TR1",
+        "direction": "en-uz",
+        "source": "Pets aren't allowed.",
+        "answer": "Uy hayvonlariga ruxsat yo'q."
+      },
+      {
+        "id": "B1_U09_L03_TR2",
+        "direction": "uz-en",
+        "source": "Bu yerga to'xtashga ruxsat bor.",
+        "answer": "You are allowed to park here."
+      }
+    ],
+    "listening_task": {
+      "id": "B1_U09_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B1_U09_L03_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B1_U09_L03_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "We are allowed to use our phones in the break."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B1_U09_L03_RP1",
+      "scenario": "Hotel",
+      "ai_role": "Guest",
+      "learner_role": "You",
+      "goal": "Ask about rules",
+      "useful_expressions": [
+        "Are we allowed to ...?",
+        "Can we ...?",
+        "What about ...?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 questions",
+        "polite"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B1_U09_L03_RP2",
+      "scenario": "Hotel",
+      "ai_role": "Receptionist",
+      "learner_role": "You",
+      "goal": "Explain rules",
+      "useful_expressions": [
+        "You are allowed to ...",
+        "You aren't allowed to ...",
+        "You have to ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 rules",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "allow",
+      "permit",
+      "entry",
+      "dress code",
+      "guest",
+      "pet",
+      "sign",
+      "borrow",
+      "lend",
+      "visitor",
+      "exhibit",
+      "lawn"
+    ],
+    "main_grammar": "can / be allowed to for permission and prohibition.",
+    "useful_expressions": [
+      "We are allowed to take photos.",
+      "You aren't allowed to enter.",
+      "Are we allowed to use phones?"
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

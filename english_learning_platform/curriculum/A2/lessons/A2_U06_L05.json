@@ -1,0 +1,750 @@
+{
+  "lesson_id": "A2_U06_L05",
+  "level": "A2",
+  "unit_id": "A2_U06",
+  "lesson_number": 5,
+  "title_en": "My Favourite Things",
+  "title_uz": "Mening sevimli narsalarim",
+  "duration_minutes": 12,
+  "topic": "Favourite things",
+  "learning_objectives": [
+    {
+      "en": "Review and use: favourite things",
+      "uz": "Takrorlash va qo'llash: favourite things"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your A1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "A2_U06_L04"
+  ],
+  "communication_outcome": "You can handle a real-life situation: favourite things.",
+  "vocabulary": [
+    {
+      "vocab_id": "A2_U06_L05_V01",
+      "en": "favourite",
+      "ipa": "/ˈfeɪvərɪt/",
+      "pronunciation_uz": "feyverit",
+      "uz": "sevimli",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Favourite things",
+      "example_en": "Blue is my favourite colour.",
+      "example_uz": "Ko'k mening sevimli rangim.",
+      "collocations": "favourite food",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U06_L05_V02",
+      "en": "season",
+      "ipa": "/ˈsiːzn/",
+      "pronunciation_uz": "siizn",
+      "uz": "fasl",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Favourite things",
+      "example_en": "Spring is my favourite season.",
+      "example_uz": "Bahor mening sevimli faslim.",
+      "collocations": "the best season",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U06_L05_V03",
+      "en": "colour",
+      "ipa": "/ˈkʌlə/",
+      "pronunciation_uz": "kale",
+      "uz": "rang",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Favourite things",
+      "example_en": "What's your favourite colour?",
+      "example_uz": "Sevimli rangingiz qaysi?",
+      "collocations": "a bright colour",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U06_L05_V04",
+      "en": "relaxing",
+      "ipa": "/rɪˈlæksɪŋ/",
+      "pronunciation_uz": "rilaksing",
+      "uz": "tinchlantiruvchi",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Favourite things",
+      "example_en": "It's very relaxing.",
+      "example_uz": "Bu juda tinchlantiradi.",
+      "collocations": "a relaxing day",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U06_L05_V05",
+      "en": "exciting",
+      "ipa": "/ɪkˈsaɪtɪŋ/",
+      "pronunciation_uz": "iksayting",
+      "uz": "hayajonli",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Favourite things",
+      "example_en": "It's exciting.",
+      "example_uz": "Bu hayajonli.",
+      "collocations": "an exciting game",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U06_L05_V06",
+      "en": "sport",
+      "ipa": "/spɔːt/",
+      "pronunciation_uz": "spoot",
+      "uz": "sport",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Favourite things",
+      "example_en": "Football is my favourite sport.",
+      "example_uz": "Futbol mening sevimli sportim.",
+      "collocations": "play a sport",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U06_L05_V07",
+      "en": "subject",
+      "ipa": "/ˈsʌbdʒɪkt/",
+      "pronunciation_uz": "sabjekt",
+      "uz": "fan",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Favourite things",
+      "example_en": "Maths is my favourite subject.",
+      "example_uz": "Matematika mening sevimli fanim.",
+      "collocations": "a school subject",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U06_L05_V08",
+      "en": "singer",
+      "ipa": "/ˈsɪŋə/",
+      "pronunciation_uz": "singe",
+      "uz": "qo'shiqchi",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Favourite things",
+      "example_en": "She's my favourite singer.",
+      "example_uz": "U mening sevimli qo'shiqchim.",
+      "collocations": "a famous singer",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U06_L05_V09",
+      "en": "book",
+      "ipa": "/bʊk/",
+      "pronunciation_uz": "buk",
+      "uz": "kitob",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Favourite things",
+      "example_en": "It's my favourite book.",
+      "example_uz": "Bu mening sevimli kitobim.",
+      "collocations": "a good book",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U06_L05_V10",
+      "en": "because",
+      "ipa": "/bɪˈkɒz/",
+      "pronunciation_uz": "bikoz",
+      "uz": "chunki",
+      "part_of_speech": "conjunction",
+      "level": "A2",
+      "topic": "Favourite things",
+      "example_en": "I like it because it's fun.",
+      "example_uz": "Menga yoqadi, chunki qiziq.",
+      "collocations": "because of",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U06_L05_V11",
+      "en": "reason",
+      "ipa": "/ˈriːzn/",
+      "pronunciation_uz": "riizn",
+      "uz": "sabab",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Favourite things",
+      "example_en": "What's the reason?",
+      "example_uz": "Sababi nima?",
+      "collocations": "the main reason",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U06_L05_V12",
+      "en": "hobby",
+      "ipa": "/ˈhɒbi/",
+      "pronunciation_uz": "hobi",
+      "uz": "hobbi",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Favourite things",
+      "example_en": "Reading is my hobby.",
+      "example_uz": "O'qish mening hobbim.",
+      "collocations": "an interesting hobby",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two classmates interview each other about their favourite things.",
+    "context_uz": "Ikki sinfdosh bir-biridan sevimli narsalari haqida so'raydi.",
+    "speakers": [
+      {
+        "name": "Gina",
+        "role": "classmate"
+      },
+      {
+        "name": "Paul",
+        "role": "classmate"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Gina",
+        "en": "What's your favourite season, Paul?",
+        "uz": "Paul, sevimli faslingiz qaysi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Paul",
+        "en": "Summer. It's the most exciting season because I can swim.",
+        "uz": "Yoz. U eng hayajonli fasl, chunki suzishim mumkin."
+      },
+      {
+        "line": 3,
+        "speaker": "Gina",
+        "en": "Mine is autumn. It's the most relaxing and the most colourful.",
+        "uz": "Meniki kuz. U eng tinch va eng rang-barang."
+      },
+      {
+        "line": 4,
+        "speaker": "Paul",
+        "en": "What's your favourite school subject?",
+        "uz": "Sevimli maktab faningiz qaysi?"
+      },
+      {
+        "line": 5,
+        "speaker": "Gina",
+        "en": "English! It's the best subject because I love speaking it.",
+        "uz": "Ingliz tili! U eng yaxshi fan, chunki unda gapirishni yaxshi ko'raman."
+      },
+      {
+        "line": 6,
+        "speaker": "Paul",
+        "en": "I prefer maths, but English is my second favourite.",
+        "uz": "Men matematikani afzal ko'raman, lekin ingliz tili ikkinchi sevimlim."
+      }
+    ],
+    "key_expressions": [
+      "What's your favourite season?",
+      "It's the most relaxing season.",
+      "English is the best subject."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is Paul's favourite season?",
+        "answer": "Summer."
+      },
+      {
+        "q": "Why does Gina like autumn?",
+        "answer": "It's relaxing and colourful."
+      },
+      {
+        "q": "What is Gina's favourite subject?",
+        "answer": "English."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A2_G045",
+      "pattern": "my favourite + noun; the best ... I know; Why? Because ...; What's your favourite ...?",
+      "explanation_uz": "Sevimli narsalar: What's your favourite colour/food/song? My favourite is ... Sabab: because. Eng yaxshi: It's the best ... I know. Tavsif: It's my favourite because it's the most relaxing. Savol: Why do you like it?",
+      "forms": {
+        "positive": "My favourite colour is blue. It's the most relaxing.",
+        "negative": "It isn't my favourite. I don't like the colour.",
+        "question": "What's your favourite season? Why do you like it?"
+      },
+      "examples": [
+        {
+          "en": "My favourite season is spring.",
+          "uz": "Mening sevimli faslim bahor."
+        },
+        {
+          "en": "I like it because it's the most beautiful.",
+          "uz": "Menga yoqadi, chunki u eng go'zal."
+        },
+        {
+          "en": "What's your favourite song?",
+          "uz": "Sevimli qo'shig'ingiz qaysi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "My favourite is the spring season.",
+          "correct": "My favourite season is spring.",
+          "note_uz": "favourite + ot."
+        },
+        {
+          "incorrect": "I like because beautiful.",
+          "correct": "I like it because it's beautiful.",
+          "note_uz": "because + gap."
+        },
+        {
+          "incorrect": "My favourite colour are blue.",
+          "correct": "My favourite colour is blue.",
+          "note_uz": "is."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "favourite / my / blue / colour / is",
+          "answer": "My favourite colour is blue."
+        },
+        {
+          "prompt": "because / like / I / beautiful / it's / it",
+          "answer": "I like it because it's beautiful."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: What's your favourite sport? B: Tennis. It's the most exciting sport for me. A: Why? B: Because it's fast and you play with a friend. A: Mine is swimming. It's very relaxing.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A2_audio_p02_a.zip",
+      "file": "A2_U06_L05_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "B's favourite sport?",
+        "options": [
+          "Swimming",
+          "Tennis",
+          "Chess",
+          "Football"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "tennis."
+      },
+      {
+        "q": "Why?",
+        "options": [
+          "Easy",
+          "Relaxing",
+          "Fast and with a friend",
+          "Cheap"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "fast and with a friend."
+      },
+      {
+        "q": "A's favourite?",
+        "options": [
+          "Running",
+          "Dancing",
+          "Tennis",
+          "Swimming"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "swimming."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "My favourite season is spring.",
+        "uz": "Mening sevimli faslim bahor."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "What's your favourite season, Paul?",
+      "What's your favourite season?",
+      "My favourite colour is blue."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What is Paul's favourite season?",
+        "model_answer": "Summer."
+      },
+      {
+        "q": "Why does Gina like autumn?",
+        "model_answer": "It's relaxing and colourful."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: talk about your favourite things and give reasons"
+  },
+  "reading": {
+    "title": "My Favourite Things",
+    "text_en": "My favourite season is spring because the weather is the most pleasant. My favourite colour is green and my favourite food is plov. My favourite book is a story about a long journey. I like it because it's the most exciting book I know. Reading is my favourite hobby. I read it again every spring in the garden. My sister says it is a little boring, but I will always love it.",
+    "text_uz": "Sevimli faslim bahor, chunki ob-havo eng yoqimli. Sevimli rangim yashil, sevimli ovqatim palov. Sevimli kitobim uzoq safar haqidagi hikoya. Menga yoqadi, chunki bu men bilgan eng qiziqarli kitob. O'qish mening sevimli hobbim. Men uni har bahorda bog'da yana o'qiyman. Opam bu biroz zerikarli deydi, lekin men uni doim yaxshi ko'raman.",
+    "key_vocabulary": [
+      "pleasant",
+      "journey",
+      "green"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "My favourite things."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What is the favourite season?",
+        "answer": "Spring."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Why does he like the book?",
+        "answer": "It's the most exciting."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A2_reading_v2_p03.zip",
+      "file": "A2_U06_L05_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write about your favourite things and why (8 sentences).",
+    "model_answer": "My favourite season is summer. It's the most exciting because I can swim. My favourite colour is blue. My favourite food is soup. My favourite subject is English because I like speaking. My favourite sport is football. I play it with friends. It's the best hobby.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "My favourite is the spring season.",
+      "I like because beautiful."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A2_U06_L05_MC1",
+        "q": "My ___ colour is blue.",
+        "options": [
+          "favourites",
+          "favourite",
+          "favourited",
+          "favour"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "favourite."
+      },
+      {
+        "id": "A2_U06_L05_MC2",
+        "q": "I like it ___ it's fun.",
+        "options": [
+          "then",
+          "so",
+          "because",
+          "but"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "because."
+      },
+      {
+        "id": "A2_U06_L05_MC3",
+        "q": "What ___ your favourite song?",
+        "options": [
+          "are",
+          "do",
+          "does",
+          "is"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "is."
+      },
+      {
+        "id": "A2_U06_L05_MC4",
+        "q": "It's the ___ exciting season.",
+        "options": [
+          "most",
+          "very",
+          "more",
+          "mostly"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "most."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A2_U06_L05_FB1",
+        "sentence": "My ____ colour is blue.",
+        "answer": "favourite",
+        "explanation_uz": "favourite."
+      },
+      {
+        "id": "A2_U06_L05_FB2",
+        "sentence": "I like it ____ it's fun.",
+        "answer": "because",
+        "explanation_uz": "because."
+      },
+      {
+        "id": "A2_U06_L05_FB3",
+        "sentence": "It's the ____ relaxing.",
+        "answer": "most",
+        "explanation_uz": "most."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A2_U06_L05_SB1",
+        "words": [
+          "My",
+          "favourite",
+          "colour",
+          "is",
+          "blue",
+          "."
+        ],
+        "answer": "My favourite colour is blue.",
+        "explanation_uz": "my favourite + noun"
+      },
+      {
+        "id": "A2_U06_L05_SB2",
+        "words": [
+          "I",
+          "like",
+          "it",
+          "because",
+          "it's",
+          "fun",
+          "."
+        ],
+        "answer": "I like it because it's fun.",
+        "explanation_uz": "because + clause"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A2_U06_L05_TR1",
+        "direction": "en-uz",
+        "source": "What's your favourite season?",
+        "answer": "Sevimli faslingiz qaysi?"
+      },
+      {
+        "id": "A2_U06_L05_TR2",
+        "direction": "uz-en",
+        "source": "Bu eng yaxshi fan.",
+        "answer": "It's the best subject."
+      }
+    ],
+    "listening_task": {
+      "id": "A2_U06_L05_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "A2_U06_L05_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "A2_U06_L05_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "My favourite season is summer."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A2_U06_L05_RP1",
+      "scenario": "Interview",
+      "ai_role": "Classmate",
+      "learner_role": "You",
+      "goal": "Ask about favourites",
+      "useful_expressions": [
+        "What's your favourite ...?",
+        "Why do you like it?",
+        "It's the most ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 3 questions",
+        "gave reasons"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A2_U06_L05_RP2",
+      "scenario": "Share",
+      "ai_role": "Classmate",
+      "learner_role": "You",
+      "goal": "Describe your favourites",
+      "useful_expressions": [
+        "My favourite ... is ...",
+        "I like it because ...",
+        "It's the best ... I know."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "gave 3 favourites",
+        "used because"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "favourite",
+      "season",
+      "colour",
+      "relaxing",
+      "exciting",
+      "sport",
+      "subject",
+      "singer",
+      "book",
+      "because",
+      "reason",
+      "hobby"
+    ],
+    "main_grammar": "my favourite + noun; because; the most + adjective.",
+    "useful_expressions": [
+      "What's your favourite season?",
+      "My favourite colour is blue.",
+      "I like it because it's relaxing."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

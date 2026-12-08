@@ -1,0 +1,731 @@
+{
+  "lesson_id": "A1_U06_L04",
+  "level": "A1",
+  "unit_id": "A1_U06",
+  "lesson_number": 4,
+  "title_en": "What's on the Menu?",
+  "title_uz": "Menyuda nima bor?",
+  "duration_minutes": 12,
+  "topic": "Menu items and prices",
+  "learning_objectives": [
+    {
+      "en": "Read a simple café menu",
+      "uz": "Oddiy kafe menyusini o'qish"
+    },
+    {
+      "en": "Say prices with numbers",
+      "uz": "Narxlarni raqamlar bilan aytish"
+    },
+    {
+      "en": "Ask How much is ...?",
+      "uz": "How much is ...? deb so'rash"
+    }
+  ],
+  "prerequisites": [
+    "A1_U06_L03"
+  ],
+  "communication_outcome": "You can read a menu and ask about prices.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U06_L04_V01",
+      "en": "menu",
+      "ipa": "/ˈmenjuː/",
+      "pronunciation_uz": "menyu",
+      "uz": "menyu",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Menu items and prices",
+      "example_en": "What's on the menu today?",
+      "example_uz": "Bugun menyuda nima bor?",
+      "collocations": "a long menu",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L04_V02",
+      "en": "price",
+      "ipa": "/praɪs/",
+      "pronunciation_uz": "prays",
+      "uz": "narx",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Menu items and prices",
+      "example_en": "The price is low.",
+      "example_uz": "Narx past.",
+      "collocations": "a good price",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L04_V03",
+      "en": "dollar",
+      "ipa": "/ˈdɒlə/",
+      "pronunciation_uz": "dole",
+      "uz": "dollar",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Menu items and prices",
+      "example_en": "It's two dollars.",
+      "example_uz": "U ikki dollar.",
+      "collocations": "five dollars",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L04_V04",
+      "en": "cost",
+      "ipa": "/kɒst/",
+      "pronunciation_uz": "kost",
+      "uz": "turmoq (narxi)",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Menu items and prices",
+      "example_en": "The cake costs four dollars.",
+      "example_uz": "Tort to'rt dollar turadi.",
+      "collocations": "cost a lot",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L04_V05",
+      "en": "how much",
+      "ipa": "/haʊ ˈmʌtʃ/",
+      "pronunciation_uz": "hau mach",
+      "uz": "qancha",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Menu items and prices",
+      "example_en": "How much is the tea?",
+      "example_uz": "Choy qancha turadi?",
+      "collocations": "how much is it",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L04_V06",
+      "en": "sandwich",
+      "ipa": "/ˈsænwɪdʒ/",
+      "pronunciation_uz": "senwidj",
+      "uz": "sendvich",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Menu items and prices",
+      "example_en": "A cheese sandwich costs five dollars.",
+      "example_uz": "Pishloqli sendvich besh dollar.",
+      "collocations": "a ham sandwich",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L04_V07",
+      "en": "salad",
+      "ipa": "/ˈsæləd/",
+      "pronunciation_uz": "seled",
+      "uz": "salat",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Menu items and prices",
+      "example_en": "The salad is six dollars.",
+      "example_uz": "Salat olti dollar.",
+      "collocations": "a green salad",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L04_V08",
+      "en": "soup of the day",
+      "ipa": "/suːp əv ðə deɪ/",
+      "pronunciation_uz": "suup ev dhe dey",
+      "uz": "kunning sho'rvasi",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Menu items and prices",
+      "example_en": "The soup of the day is tomato.",
+      "example_uz": "Kunning sho'rvasi - pomidorli.",
+      "collocations": "soup of the day",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L04_V09",
+      "en": "special",
+      "ipa": "/ˈspeʃl/",
+      "pronunciation_uz": "speshl",
+      "uz": "maxsus taklif",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Menu items and prices",
+      "example_en": "Today's special is fish.",
+      "example_uz": "Bugungi maxsus taklif - baliq.",
+      "collocations": "a daily special",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L04_V10",
+      "en": "cheap",
+      "ipa": "/tʃiːp/",
+      "pronunciation_uz": "chiip",
+      "uz": "arzon",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Menu items and prices",
+      "example_en": "The tea is cheap.",
+      "example_uz": "Choy arzon.",
+      "collocations": "a cheap lunch",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two friends read the café menu.",
+    "context_uz": "Ikki do'st kafe menyusini o'qimoqda.",
+    "speakers": [
+      {
+        "name": "Rita",
+        "role": "friend"
+      },
+      {
+        "name": "Sam",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Rita",
+        "en": "What's on the menu today?",
+        "uz": "Bugun menyuda nima bor?"
+      },
+      {
+        "line": 2,
+        "speaker": "Sam",
+        "en": "There's soup of the day and a special.",
+        "uz": "Kunning sho'rvasi va maxsus taklif bor."
+      },
+      {
+        "line": 3,
+        "speaker": "Rita",
+        "en": "How much is the soup?",
+        "uz": "Sho'rva qancha?"
+      },
+      {
+        "line": 4,
+        "speaker": "Sam",
+        "en": "It's four dollars. The sandwich is five dollars.",
+        "uz": "To'rt dollar. Sendvich besh dollar."
+      },
+      {
+        "line": 5,
+        "speaker": "Rita",
+        "en": "And how much is the salad?",
+        "uz": "Salat-chi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Sam",
+        "en": "The salad costs six dollars. It's the most expensive.",
+        "uz": "Salat olti dollar. Eng qimmati shu."
+      },
+      {
+        "line": 7,
+        "speaker": "Rita",
+        "en": "Then I'd like the soup and a tea.",
+        "uz": "Unda men sho'rva va choy olaman."
+      },
+      {
+        "line": 8,
+        "speaker": "Sam",
+        "en": "The tea is two dollars. That's six dollars in total.",
+        "uz": "Choy ikki dollar. Jami olti dollar."
+      }
+    ],
+    "key_expressions": [
+      "How much is ...?",
+      "It's ... dollars.",
+      "That's ... in total."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "How much is the soup?",
+        "answer": "Four dollars."
+      },
+      {
+        "q": "How much is the salad?",
+        "answer": "Six dollars."
+      },
+      {
+        "q": "How much is Rita's order?",
+        "answer": "Six dollars."
+      }
+    ],
+    "shadowing_task": "Say: How much is the ...? It's ... dollars."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G044",
+      "pattern": "How much is/are + noun? It's/They're + price.",
+      "explanation_uz": "Narx so'rash: How much is the soup? (birlik) / How much are the biscuits? (ko'plik). Javob: It's four dollars. / They're three dollars. Narxdan keyin 'dollar' ko'plikda -s oladi (2 dollars), lekin 1 dollar. Eslatma: 'how much' narx va miqdor uchun, 'how many' faqat sanaladigan ko'plik uchun. 'It costs ...' ham ishlatiladi: The soup costs four dollars.",
+      "forms": {
+        "positive": "It's four dollars.",
+        "negative": "It isn't expensive.",
+        "question": "How much is the soup?"
+      },
+      "examples": [
+        {
+          "en": "How much is the tea?",
+          "uz": "Choy qancha turadi?"
+        },
+        {
+          "en": "It's two dollars.",
+          "uz": "U ikki dollar."
+        },
+        {
+          "en": "How much are the biscuits?",
+          "uz": "Pechenyelar qancha turadi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "How much cost the tea?",
+          "correct": "How much is the tea?",
+          "note_uz": "Savolda 'is' ishlatiladi."
+        },
+        {
+          "incorrect": "It's two dollar.",
+          "correct": "It's two dollars.",
+          "note_uz": "2 va undan ko'p - dollars."
+        },
+        {
+          "incorrect": "How many is the tea?",
+          "correct": "How much is the tea?",
+          "note_uz": "Narx uchun how much."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Ask the price: the coffee",
+          "answer": "How much is the coffee?"
+        },
+        {
+          "prompt": "Answer: 3 dollars",
+          "answer": "It's three dollars."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Waiter: Today's special is fish and rice. It's seven dollars. Guest: How much is the soup? Waiter: The soup is three dollars. Guest: And the tea? Waiter: Two dollars. Guest: I'd like the soup and a tea, please. Waiter: That's five dollars.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U06_L04_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "How much is the special?",
+        "options": [
+          "3 dollars",
+          "5 dollars",
+          "7 dollars",
+          "2 dollars"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Yetti dollar."
+      },
+      {
+        "q": "How much is the soup?",
+        "options": [
+          "5 dollars",
+          "2 dollars",
+          "7 dollars",
+          "3 dollars"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Uch dollar."
+      },
+      {
+        "q": "How much is the total?",
+        "options": [
+          "5 dollars",
+          "10 dollars",
+          "3 dollars",
+          "7 dollars"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Jami besh dollar."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "total",
+        "uz": "jami"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "How much is the tea?",
+      "It's two dollars.",
+      "The soup costs four dollars.",
+      "That's six dollars.",
+      "It's cheap."
+    ],
+    "pronunciation_focus": "Raqamlar: 2 - tuu, 3 - thrii, 4 - foo, 5 - fayv, 6 - siks, 7 - seven. 'dollars' - 'dolez'.",
+    "question_answer": [
+      {
+        "q": "How much is the coffee?",
+        "model_answer": "It's three dollars."
+      },
+      {
+        "q": "How much is the cake?",
+        "model_answer": "It's four dollars."
+      }
+    ],
+    "sentence_construction": [
+      "Ask for 4 prices on a menu.",
+      "Say all prices aloud."
+    ],
+    "short_monologue": "Create a mini menu with 5 items and prices; read it aloud.",
+    "ai_tutor_conversation": "The AI tutor is a café worker. Ask about prices and order."
+  },
+  "reading": {
+    "title": "The Cheapest Lunch",
+    "text_en": "Daniel has only ten dollars for lunch. The soup costs four dollars. The sandwich costs five dollars. The salad is six dollars, so it is too expensive. A tea is two dollars. Daniel orders the soup and a tea. The total is six dollars. He is happy.",
+    "text_uz": "Daniyelda tushlikka faqat o'n dollar bor. Sho'rva to'rt dollar. Sendvich besh dollar. Salat olti dollar, shuning uchun juda qimmat. Choy ikki dollar. Daniyel sho'rva va choy buyurtma qiladi. Jami olti dollar. U xursand.",
+    "key_vocabulary": [
+      "only",
+      "total",
+      "too expensive"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Daniel chooses a cheap lunch."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "How much is the sandwich?",
+        "answer": "Five dollars."
+      },
+      {
+        "q": "What does Daniel order?",
+        "answer": "The soup and a tea."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Does Daniel pay more than ten dollars?",
+        "answer": "No, he doesn't."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U06_L04_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Kafe menyusidan 5 ta narsa va narxini yozing.",
+    "model_answer": "The soup is four dollars. The sandwich is five dollars. The salad is six dollars. The tea is two dollars. The cake is three dollars.",
+    "assessment_criteria": [
+      "Uses It's/The ... is",
+      "Prices with dollars"
+    ],
+    "common_mistakes": [
+      "two dollar",
+      "How many is"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U06_L04_MC1",
+        "q": "How ___ is the tea?",
+        "options": [
+          "long",
+          "old",
+          "much",
+          "many"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "narx - how much."
+      },
+      {
+        "id": "A1_U06_L04_MC2",
+        "q": "It's three ___.",
+        "options": [
+          "a dollar",
+          "dollaring",
+          "dollar",
+          "dollars"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "3 - dollars."
+      },
+      {
+        "id": "A1_U06_L04_MC3",
+        "q": "How much ___ the biscuits?",
+        "options": [
+          "are",
+          "is",
+          "do",
+          "does"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "biscuits - ko'plik."
+      },
+      {
+        "id": "A1_U06_L04_MC4",
+        "q": "The soup ___ four dollars.",
+        "options": [
+          "is cost",
+          "costs",
+          "cost",
+          "costing"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "the soup + costs."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U06_L04_FB1",
+        "sentence": "How ____ is the tea?",
+        "answer": "much",
+        "explanation_uz": "narx - much."
+      },
+      {
+        "id": "A1_U06_L04_FB2",
+        "sentence": "It's two ____.",
+        "answer": "dollars",
+        "explanation_uz": "2 - dollars."
+      },
+      {
+        "id": "A1_U06_L04_FB3",
+        "sentence": "The cake ____ four dollars.",
+        "answer": "costs",
+        "explanation_uz": "he/she/it + -s."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U06_L04_SB1",
+        "words": [
+          "is",
+          "How",
+          "much",
+          "the",
+          "soup",
+          "?"
+        ],
+        "answer": "How much is the soup?",
+        "explanation_uz": "How much is the + ot?"
+      },
+      {
+        "id": "A1_U06_L04_SB2",
+        "words": [
+          "dollars",
+          "It's",
+          "five",
+          "."
+        ],
+        "answer": "It's five dollars.",
+        "explanation_uz": "It's + son + dollars."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U06_L04_TR1",
+        "direction": "en-uz",
+        "source": "How much is the salad?",
+        "answer": "Salat qancha turadi?"
+      },
+      {
+        "id": "A1_U06_L04_TR2",
+        "direction": "uz-en",
+        "source": "Choy ikki dollar.",
+        "answer": "The tea is two dollars."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U06_L04_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va narxlarni yozing."
+    },
+    "speaking_task": {
+      "id": "A1_U06_L04_ST1",
+      "instruction_uz": "Menyudan narxlarni so'rang."
+    },
+    "writing_task": {
+      "id": "A1_U06_L04_WT1",
+      "instruction_uz": "Mini menyu yozing.",
+      "model_answer": "Soup: four dollars. Sandwich: five dollars. Salad: six dollars. Tea: two dollars."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U06_L04_RP1",
+      "scenario": "Reading a menu",
+      "ai_role": "Waiter",
+      "learner_role": "You",
+      "goal": "Ask 3 prices and order",
+      "useful_expressions": [
+        "How much is ...?",
+        "It's ... dollars.",
+        "I'd like ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Asks 3 prices",
+        "Orders"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U06_L04_RP2",
+      "scenario": "Budget lunch",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Choose lunch under 8 dollars",
+      "useful_expressions": [
+        "That's too expensive.",
+        "It's cheap.",
+        "That's ... in total."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Adds the prices",
+        "Decides"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "menu",
+      "price",
+      "dollar",
+      "cost",
+      "how much",
+      "sandwich",
+      "salad",
+      "soup of the day",
+      "special",
+      "cheap"
+    ],
+    "main_grammar": "How much is/are ...? It's/They're ... dollars.",
+    "useful_expressions": [
+      "How much is ...?",
+      "It's ... dollars.",
+      "It's too expensive."
+    ],
+    "checklist": [
+      "I can read a simple menu",
+      "I can ask prices",
+      "I can say prices"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write a menu with prices.",
+    "Ask three prices in English in a shop."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-05"
+  },
+  "content_version": "0.1.0"
+}

@@ -1,0 +1,755 @@
+{
+  "lesson_id": "B1_U24_L01",
+  "level": "B1",
+  "unit_id": "B1_U24",
+  "lesson_number": 1,
+  "title_en": "Tell Me About Yourself",
+  "title_uz": "O'zingiz haqingizda gapirib bering",
+  "duration_minutes": 12,
+  "topic": "Real-life task: a job interview",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: real-life task: a job interview",
+      "uz": "Grammatikani qo'llash: real-life task: a job interview"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B1_U23_L08"
+  ],
+  "communication_outcome": "You can talk and write about: real-life task: a job interview.",
+  "vocabulary": [
+    {
+      "vocab_id": "B1_U24_L01_V01",
+      "en": "interview",
+      "ipa": "/ˈɪntəvjuː/",
+      "pronunciation_uz": "interviyu",
+      "uz": "suhbat",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Real-life task: a job interview",
+      "example_en": "I have an interview today.",
+      "example_uz": "Bugun suhbatim bor.",
+      "collocations": "a job interview",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U24_L01_V02",
+      "en": "experience",
+      "ipa": "/ɪkˈspɪəriəns/",
+      "pronunciation_uz": "ikspierens",
+      "uz": "tajriba",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Real-life task: a job interview",
+      "example_en": "I have a lot of experience.",
+      "example_uz": "Menda ko'p tajriba bor.",
+      "collocations": "work experience",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U24_L01_V03",
+      "en": "strength",
+      "ipa": "/streŋθ/",
+      "pronunciation_uz": "strength",
+      "uz": "kuchli tomon",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Real-life task: a job interview",
+      "example_en": "My strength is patience.",
+      "example_uz": "Mening kuchli tomonim sabr.",
+      "collocations": "a main strength",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U24_L01_V04",
+      "en": "weakness",
+      "ipa": "/ˈwiːknəs/",
+      "pronunciation_uz": "wiiknes",
+      "uz": "zaif tomon",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Real-life task: a job interview",
+      "example_en": "My weakness is shyness.",
+      "example_uz": "Mening zaif tomonim uyatchanlik.",
+      "collocations": "a weakness",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U24_L01_V05",
+      "en": "reliable",
+      "ipa": "/rɪˈlaɪəbl/",
+      "pronunciation_uz": "rilayebl",
+      "uz": "ishonchli",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Real-life task: a job interview",
+      "example_en": "I'm a reliable worker.",
+      "example_uz": "Men ishonchli xodimman.",
+      "collocations": "a reliable person",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U24_L01_V06",
+      "en": "hard-working",
+      "ipa": "/ˌhɑːd ˈwɜːkɪŋ/",
+      "pronunciation_uz": "haad weking",
+      "uz": "mehnatsevar",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Real-life task: a job interview",
+      "example_en": "She's hard-working.",
+      "example_uz": "U mehnatsevar.",
+      "collocations": "a hard-working team",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U24_L01_V07",
+      "en": "manage",
+      "ipa": "/ˈmænɪdʒ/",
+      "pronunciation_uz": "manidj",
+      "uz": "boshqarmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Real-life task: a job interview",
+      "example_en": "I managed a team.",
+      "example_uz": "Men jamoani boshqardim.",
+      "collocations": "manage a team",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U24_L01_V08",
+      "en": "qualification",
+      "ipa": "/ˌkwɒlɪfɪˈkeɪʃn/",
+      "pronunciation_uz": "kwolifikeyshn",
+      "uz": "malaka",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Real-life task: a job interview",
+      "example_en": "I have a qualification.",
+      "example_uz": "Menda malaka bor.",
+      "collocations": "a university qualification",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U24_L01_V09",
+      "en": "responsible for",
+      "ipa": "/rɪˈspɒnsəbl fɔː/",
+      "pronunciation_uz": "rispon'sebl foo",
+      "uz": "...uchun mas'ul",
+      "part_of_speech": "phrase",
+      "level": "B1",
+      "topic": "Real-life task: a job interview",
+      "example_en": "I was responsible for sales.",
+      "example_uz": "Men savdoga mas'ul edim.",
+      "collocations": "be responsible for",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U24_L01_V10",
+      "en": "deadline",
+      "ipa": "/ˈdedlaɪn/",
+      "pronunciation_uz": "dedlayn",
+      "uz": "muddat",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Real-life task: a job interview",
+      "example_en": "I always meet deadlines.",
+      "example_uz": "Men doim muddatga ulguraman.",
+      "collocations": "meet a deadline",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U24_L01_V11",
+      "en": "salary",
+      "ipa": "/ˈsæləri/",
+      "pronunciation_uz": "saleri",
+      "uz": "maosh",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Real-life task: a job interview",
+      "example_en": "What is the salary?",
+      "example_uz": "Maosh qancha?",
+      "collocations": "a good salary",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U24_L01_V12",
+      "en": "candidate",
+      "ipa": "/ˈkændɪdət/",
+      "pronunciation_uz": "kandidet",
+      "uz": "nomzod",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Real-life task: a job interview",
+      "example_en": "He is a strong candidate.",
+      "example_uz": "U kuchli nomzod.",
+      "collocations": "a job candidate",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A manager interviews a candidate.",
+    "context_uz": "Menejer nomzod bilan suhbatlashadi.",
+    "speakers": [
+      {
+        "name": "Manager",
+        "role": "interviewer"
+      },
+      {
+        "name": "Dina",
+        "role": "candidate"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Manager",
+        "en": "Good morning, Dina. Tell me about yourself.",
+        "uz": "Xayrli tong, Dina. O'zingiz haqingizda gapirib bering."
+      },
+      {
+        "line": 2,
+        "speaker": "Dina",
+        "en": "I have worked as a sales assistant for three years. I'm responsible for customers and orders.",
+        "uz": "Uch yildan beri savdo yordamchisi bo'lib ishlayman. Mijozlar va buyurtmalarga mas'ulman."
+      },
+      {
+        "line": 3,
+        "speaker": "Manager",
+        "en": "What's your main strength?",
+        "uz": "Asosiy kuchli tomoningiz nima?"
+      },
+      {
+        "line": 4,
+        "speaker": "Dina",
+        "en": "I'm reliable and good at working in a team. I always meet deadlines.",
+        "uz": "Men ishonchliman va jamoada ishlashda yaxshiman. Doim muddatga ulguraman."
+      },
+      {
+        "line": 5,
+        "speaker": "Manager",
+        "en": "Why are you interested in this job?",
+        "uz": "Nega bu ishga qiziqasiz?"
+      },
+      {
+        "line": 6,
+        "speaker": "Dina",
+        "en": "I'd like to learn new skills, and in five years I'd like to manage a team.",
+        "uz": "Yangi ko'nikmalarni o'rganmoqchiman va besh yildan keyin jamoani boshqarishni istayman."
+      }
+    ],
+    "key_expressions": [
+      "I have worked as a sales assistant for three years.",
+      "I'm reliable and good at teamwork.",
+      "In five years I'd like to manage a team."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "How long has Dina worked?",
+        "answer": "Three years."
+      },
+      {
+        "q": "What is her strength?",
+        "answer": "Reliable."
+      },
+      {
+        "q": "What does she want in five years?",
+        "answer": "To manage a team."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B1_G345",
+      "pattern": "job interview language: present perfect for experience, strengths, future plans",
+      "explanation_uz": "Intervyu: Tell me about yourself. I have worked as a... for three years. I'm good at... My strength is... I'm interested in this job because... In five years I'd like to... Savol: Do you have any questions? Present perfect tajriba uchun: I've managed a small team. Ijobiy sifatlar: reliable, hard-working, organised.",
+      "forms": {
+        "positive": "I have worked as a waiter for two years.",
+        "negative": "I haven't worked in an office.",
+        "question": "Why do you want this job?"
+      },
+      "examples": [
+        {
+          "en": "I have worked here for two years.",
+          "uz": "Men bu yerda ikki yildan beri ishlayman."
+        },
+        {
+          "en": "I'm good at working in a team.",
+          "uz": "Men jamoada ishlashda yaxshiman."
+        },
+        {
+          "en": "In five years, I'd like to be a manager.",
+          "uz": "Besh yildan keyin menejer bo'lishni istayman."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I work here since 2022.",
+          "correct": "I have worked here since 2022.",
+          "note_uz": "present perfect."
+        },
+        {
+          "incorrect": "I'm good in teamwork.",
+          "correct": "I'm good at teamwork.",
+          "note_uz": "good at."
+        },
+        {
+          "incorrect": "I'm interesting in this job.",
+          "correct": "I'm interested in this job.",
+          "note_uz": "interested."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "worked / I / have / years / two / for",
+          "answer": "I have worked for two years"
+        },
+        {
+          "prompt": "good / I'm / at / teamwork",
+          "answer": "I'm good at teamwork"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Do you have any questions? B: Yes. What is the salary? A: It depends on experience. B: Thank you. When will I hear from you?",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B1_audio_p05_c.zip",
+      "file": "B1_U24_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "B asks?",
+        "options": [
+          "The menu",
+          "The salary",
+          "The time",
+          "The bus"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "salary."
+      },
+      {
+        "q": "A says?",
+        "options": [
+          "Is fixed",
+          "Is zero",
+          "Depends on experience",
+          "Is secret"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "depends."
+      },
+      {
+        "q": "B finally?",
+        "options": [
+          "Goodbye",
+          "I quit",
+          "No",
+          "When will I hear?"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "hear."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "I have worked here for two years.",
+        "uz": "Men bu yerda ikki yildan beri ishlayman."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Good morning, Dina. Tell me about yourself.",
+      "I have worked as ... for ... years.",
+      "I'm good at ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "How long has Dina worked?",
+        "model_answer": "Three years."
+      },
+      {
+        "q": "What is her strength?",
+        "model_answer": "Reliable."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: answer job interview questions"
+  },
+  "reading": {
+    "title": "Interview Tips",
+    "text_en": "Preparing for an interview is important. First, read about the company. Then think about your experience: what have you done, and what are you good at? Practise answering common questions such as 'Tell me about yourself' and 'What is your biggest weakness?'. During the interview, speak clearly, smile and be honest. Finally, send a short thank-you email. If you prepare well, you will feel more confident. It also helps to prepare two or three questions about the job, because this shows real interest. Arrive ten minutes early and remember that a calm breathing exercise can reduce your nerves.",
+    "text_uz": "Suhbatga tayyorgarlik ko'rish muhim. Avval kompaniya haqida o'qing. Keyin tajribangiz haqida o'ylang: nima qilgansiz va nimada yaxshisiz? 'O'zingiz haqingizda gapiring' va 'Eng katta zaif tomoningiz nima?' kabi umumiy savollarga javob berishni mashq qiling. Suhbat paytida aniq gapiring, tabassum qiling va rostgo'y bo'ling. Nihoyat, qisqa rahmat xatini yuboring. Yaxshi tayyorlansangiz, o'zingizni ishonchliroq his qilasiz. Ish haqida ikki yoki uchta savol tayyorlash ham foydali, chunki bu haqiqiy qiziqishni ko'rsatadi. O'n daqiqa erta keling va xotirjam nafas olish mashqi asabiylikni kamaytirishi mumkinligini unutmang.",
+    "key_vocabulary": [
+      "honest",
+      "confident",
+      "prepare"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Interview tips."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What should you do first?",
+        "answer": "Read about the company."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What should you send at the end?",
+        "answer": "A thank-you email."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B1_reading_v2_p13.zip",
+      "file": "B1_U24_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 6 sentences: how you would answer 'Tell me about yourself'.",
+    "model_answer": "My name is Ali and I'm twenty-five. I have worked as a waiter for two years. I'm good at working in a team. I'm reliable and hard-working. I'm interested in this job because I want to learn. In five years I'd like to manage a team.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "I work here since 2022.",
+      "I'm good in teamwork."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B1_U24_L01_MC1",
+        "q": "I ___ worked here for two years.",
+        "options": [
+          "am",
+          "have",
+          "did",
+          "was"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "present perfect."
+      },
+      {
+        "id": "B1_U24_L01_MC2",
+        "q": "I'm good ___ teamwork.",
+        "options": [
+          "for",
+          "in",
+          "at",
+          "on"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "good at."
+      },
+      {
+        "id": "B1_U24_L01_MC3",
+        "q": "I'm ___ in this job.",
+        "options": [
+          "interesting",
+          "interests",
+          "interest",
+          "interested"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "interested."
+      },
+      {
+        "id": "B1_U24_L01_MC4",
+        "q": "In five years I'd like ___ a manager.",
+        "options": [
+          "to be",
+          "being",
+          "be",
+          "to being"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "would like to."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B1_U24_L01_FB1",
+        "sentence": "I ____ worked here since 2022.",
+        "answer": "have",
+        "explanation_uz": "have."
+      },
+      {
+        "id": "B1_U24_L01_FB2",
+        "sentence": "I'm responsible ____ sales.",
+        "answer": "for",
+        "explanation_uz": "for."
+      },
+      {
+        "id": "B1_U24_L01_FB3",
+        "sentence": "I'd like ____ learn new skills.",
+        "answer": "to",
+        "explanation_uz": "to."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B1_U24_L01_SB1",
+        "words": [
+          "I",
+          "have",
+          "worked",
+          "as",
+          "a",
+          "waiter",
+          "for",
+          "two",
+          "years",
+          "."
+        ],
+        "answer": "I have worked as a waiter for two years.",
+        "explanation_uz": "present perfect"
+      },
+      {
+        "id": "B1_U24_L01_SB2",
+        "words": [
+          "I'm",
+          "good",
+          "at",
+          "working",
+          "in",
+          "a",
+          "team",
+          "."
+        ],
+        "answer": "I'm good at working in a team.",
+        "explanation_uz": "good at"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B1_U24_L01_TR1",
+        "direction": "en-uz",
+        "source": "I'm reliable and hard-working.",
+        "answer": "Men ishonchli va mehnatsevarman."
+      },
+      {
+        "id": "B1_U24_L01_TR2",
+        "direction": "uz-en",
+        "source": "Besh yildan keyin menejer bo'lishni istayman.",
+        "answer": "In five years, I'd like to be a manager."
+      }
+    ],
+    "listening_task": {
+      "id": "B1_U24_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B1_U24_L01_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B1_U24_L01_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "My name is Ali and I'm twenty-five."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B1_U24_L01_RP1",
+      "scenario": "Office",
+      "ai_role": "Interviewer",
+      "learner_role": "You",
+      "goal": "Take part in a job interview",
+      "useful_expressions": [
+        "I have worked ...",
+        "I'm good at ...",
+        "I'd like to ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "interview"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B1_U24_L01_RP2",
+      "scenario": "Home",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Practise for an interview",
+      "useful_expressions": [
+        "My strength is ...",
+        "I'm interested in ...",
+        "I've ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "practice"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "interview",
+      "experience",
+      "strength",
+      "weakness",
+      "reliable",
+      "hard-working",
+      "manage",
+      "qualification",
+      "responsible for",
+      "deadline",
+      "salary",
+      "candidate"
+    ],
+    "main_grammar": "Job interview language.",
+    "useful_expressions": [
+      "I have worked as ... for ... years.",
+      "I'm good at ...",
+      "In five years I'd like to ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

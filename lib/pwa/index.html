@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="EngUz A1-C1" />
+  <meta name="theme-color" content="#1A56DB" />
+  <title>EngUz A1–C1 | Ingliz tili</title>
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" href="/assets/icons/app_icon.png" />
+  <link rel="stylesheet" href="/app.css" />
+</head>
+<body>
+  <div id="app-shell">
+    <header class="ios-navbar">
+      <button id="nav-back-btn" class="nav-back hidden" type="button" aria-label="Orqaga">
+        <span class="chevron">&#8249;</span> Orqaga
+      </button>
+      <h1 id="nav-title" class="nav-title">EngUz A1–C1</h1>
+      <div id="nav-right" class="nav-right"></div>
+    </header>
+
+    <main id="main-content" class="main-content">
+      <div class="loading-box">Yuklanmoqda...</div>
+    </main>
+
+    <nav id="tab-bar" class="ios-tabbar" aria-label="Asosiy menyu">
+      <button class="tab-btn active" data-tab="home" type="button">
+        <span class="tab-icon">&#127968;</span>
+        <span class="tab-label">Bosh sahifa</span>
+      </button>
+      <button class="tab-btn" data-tab="lessons" type="button">
+        <span class="tab-icon">&#128218;</span>
+        <span class="tab-label">Darslar</span>
+      </button>
+      <button class="tab-btn" data-tab="vocab" type="button">
+        <span class="tab-icon">&#128214;</span>
+        <span class="tab-label">Lug‘at</span>
+      </button>
+      <button class="tab-btn" data-tab="tests" type="button">
+        <span class="tab-icon">&#9989;</span>
+        <span class="tab-label">Testlar</span>
+      </button>
+      <button class="tab-btn" data-tab="profile" type="button">
+        <span class="tab-icon">&#128100;</span>
+        <span class="tab-label">Profil</span>
+      </button>
+    </nav>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="/app.js"></script>
+</body>
+</html>

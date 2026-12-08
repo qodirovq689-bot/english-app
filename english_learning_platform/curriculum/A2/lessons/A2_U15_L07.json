@@ -1,0 +1,748 @@
+{
+  "lesson_id": "A2_U15_L07",
+  "level": "A2",
+  "unit_id": "A2_U15",
+  "lesson_number": 7,
+  "title_en": "Great Hotel, Friendly Staff",
+  "title_uz": "Ajoyib mehmonxona, mehriboncha xodimlar",
+  "duration_minutes": 12,
+  "topic": "Online booking and reviews",
+  "learning_objectives": [
+    {
+      "en": "Review and use: online booking and reviews",
+      "uz": "Takrorlash va qo'llash: online booking and reviews"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your A1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "A2_U15_L06"
+  ],
+  "communication_outcome": "You can handle a real-life situation: online booking and reviews.",
+  "vocabulary": [
+    {
+      "vocab_id": "A2_U15_L07_V01",
+      "en": "review",
+      "ipa": "/rɪˈvjuː/",
+      "pronunciation_uz": "rivyu",
+      "uz": "sharh",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Online booking and reviews",
+      "example_en": "I read the reviews.",
+      "example_uz": "Sharhlarni o'qidim.",
+      "collocations": "write a review",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U15_L07_V02",
+      "en": "star",
+      "ipa": "/stɑː/",
+      "pronunciation_uz": "staa",
+      "uz": "yulduz",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Online booking and reviews",
+      "example_en": "A five-star hotel.",
+      "example_uz": "Besh yulduzli mehmonxona.",
+      "collocations": "four stars",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U15_L07_V03",
+      "en": "rating",
+      "ipa": "/ˈreɪtɪŋ/",
+      "pronunciation_uz": "reyting",
+      "uz": "reyting",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Online booking and reviews",
+      "example_en": "It has a high rating.",
+      "example_uz": "Uning reytingi baland.",
+      "collocations": "a good rating",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U15_L07_V04",
+      "en": "comfortable",
+      "ipa": "/ˈkʌmftəbl/",
+      "pronunciation_uz": "kamftebl",
+      "uz": "qulay",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Online booking and reviews",
+      "example_en": "The bed was comfortable.",
+      "example_uz": "Karavot qulay edi.",
+      "collocations": "a comfortable room",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U15_L07_V05",
+      "en": "helpful",
+      "ipa": "/ˈhelpfl/",
+      "pronunciation_uz": "helpfl",
+      "uz": "yordam beruvchi",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Online booking and reviews",
+      "example_en": "The staff were helpful.",
+      "example_uz": "Xodimlar yordamchan edi.",
+      "collocations": "very helpful",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U15_L07_V06",
+      "en": "friendly",
+      "ipa": "/ˈfrendli/",
+      "pronunciation_uz": "frendli",
+      "uz": "do'stona",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Online booking and reviews",
+      "example_en": "The staff were friendly.",
+      "example_uz": "Xodimlar do'stona edi.",
+      "collocations": "a friendly smile",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U15_L07_V07",
+      "en": "location",
+      "ipa": "/ləʊˈkeɪʃn/",
+      "pronunciation_uz": "loukeyshn",
+      "uz": "joylashuv",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Online booking and reviews",
+      "example_en": "The location is perfect.",
+      "example_uz": "Joylashuvi ajoyib.",
+      "collocations": "a central location",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U15_L07_V08",
+      "en": "value",
+      "ipa": "/ˈvæljuː/",
+      "pronunciation_uz": "velyu",
+      "uz": "qiymat",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Online booking and reviews",
+      "example_en": "Good value for money.",
+      "example_uz": "Pulga arziydi.",
+      "collocations": "value for money",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U15_L07_V09",
+      "en": "recommend",
+      "ipa": "/ˌrekəˈmend/",
+      "pronunciation_uz": "rekemend",
+      "uz": "tavsiya qilmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Online booking and reviews",
+      "example_en": "I'd recommend it.",
+      "example_uz": "Uni tavsiya qilaman.",
+      "collocations": "highly recommend",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U15_L07_V10",
+      "en": "disappointing",
+      "ipa": "/ˌdɪsəˈpɔɪntɪŋ/",
+      "pronunciation_uz": "disepoynting",
+      "uz": "ko'ngilni qoldiruvchi",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Online booking and reviews",
+      "example_en": "The food was disappointing.",
+      "example_uz": "Ovqat ko'nglimni qoldirdi.",
+      "collocations": "a disappointing result",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U15_L07_V11",
+      "en": "worth",
+      "ipa": "/wɜːθ/",
+      "pronunciation_uz": "vorth",
+      "uz": "arziydi",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Online booking and reviews",
+      "example_en": "It's worth the price.",
+      "example_uz": "U narxiga arziydi.",
+      "collocations": "worth it",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U15_L07_V12",
+      "en": "select",
+      "ipa": "/sɪˈlekt/",
+      "pronunciation_uz": "silekt",
+      "uz": "tanlamoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Online booking and reviews",
+      "example_en": "Select your dates.",
+      "example_uz": "Sanalarni tanlang.",
+      "collocations": "select a room",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two friends choose a hotel using online reviews.",
+    "context_uz": "Ikki do'st onlayn sharhlar orqali mehmonxona tanlaydi.",
+    "speakers": [
+      {
+        "name": "Gia",
+        "role": "friend"
+      },
+      {
+        "name": "Omar",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Gia",
+        "en": "Look at this hotel. It has four stars and great reviews.",
+        "uz": "Mana bu mehmonxonaga qara. To'rt yulduzli va sharhlari zo'r."
+      },
+      {
+        "line": 2,
+        "speaker": "Omar",
+        "en": "What do people say?",
+        "uz": "Odamlar nima deyishadi?"
+      },
+      {
+        "line": 3,
+        "speaker": "Gia",
+        "en": "The staff were very helpful and the rooms were clean and comfortable.",
+        "uz": "Xodimlar juda yordamchan, xonalar toza va qulay."
+      },
+      {
+        "line": 4,
+        "speaker": "Omar",
+        "en": "Is the location good? I'd like to be near the centre.",
+        "uz": "Joylashuvi yaxshimi? Markazga yaqin bo'lishni xohlayman."
+      },
+      {
+        "line": 5,
+        "speaker": "Gia",
+        "en": "Yes, it's the closest hotel to the main square. But some people said the breakfast was disappointing.",
+        "uz": "Ha, bosh maydonga eng yaqin mehmonxona. Lekin ba'zilar nonushta ko'nglini qoldirganini aytishgan."
+      },
+      {
+        "line": 6,
+        "speaker": "Omar",
+        "en": "That's OK. It's good value for money. Let's book it online.",
+        "uz": "Mayli. Pulga arziydi. Onlayn band qilaylik."
+      }
+    ],
+    "key_expressions": [
+      "It has four stars.",
+      "The staff were very helpful.",
+      "It's good value for money."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "How many stars?",
+        "answer": "Four."
+      },
+      {
+        "q": "What did people like?",
+        "answer": "Staff, clean rooms."
+      },
+      {
+        "q": "What was disappointing?",
+        "answer": "The breakfast."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A2_G119",
+      "pattern": "Writing reviews: comparatives and superlatives, Past Simple for experience, adjectives (comfortable, helpful), would recommend.",
+      "explanation_uz": "Sharh yozish: The room was clean and comfortable. The staff were very helpful. It was the best hotel I've stayed in. The breakfast could be better. I would recommend it. Reyting: 4 out of 5 stars. Online bron: select dates, choose a room, enter details, pay.",
+      "forms": {
+        "positive": "The staff were very helpful. I would recommend it.",
+        "negative": "The room wasn't big. The Wi-Fi didn't work.",
+        "question": "Would you recommend it? Was it worth the price?"
+      },
+      "examples": [
+        {
+          "en": "The staff were very helpful.",
+          "uz": "Xodimlar juda yordam berdi."
+        },
+        {
+          "en": "It was the best hotel I've stayed in.",
+          "uz": "Bu men bo'lgan eng yaxshi mehmonxona edi."
+        },
+        {
+          "en": "I would recommend it.",
+          "uz": "Uni tavsiya qilaman."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "The staff was helpfull.",
+          "correct": "The staff were helpful.",
+          "note_uz": "staff - ko'plik fe'li."
+        },
+        {
+          "incorrect": "It was more good.",
+          "correct": "It was better.",
+          "note_uz": "good - better."
+        },
+        {
+          "incorrect": "I recommend to you.",
+          "correct": "I'd recommend it.",
+          "note_uz": "recommend + ot."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "recommend / would / I / it",
+          "answer": "I would recommend it."
+        },
+        {
+          "prompt": "hotel / the / was / best / it",
+          "answer": "It was the best hotel."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Would you recommend this hotel? B: Yes, definitely. The location was perfect. A: Was it expensive? B: Not really. It was better than the one last year.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A2_audio_p03.zip",
+      "file": "A2_U15_L07_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Recommend?",
+        "options": [
+          "Yes",
+          "Never",
+          "No",
+          "Maybe"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "yes."
+      },
+      {
+        "q": "Location?",
+        "options": [
+          "Noisy",
+          "Perfect",
+          "Far",
+          "Bad"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "perfect."
+      },
+      {
+        "q": "Price?",
+        "options": [
+          "Very high",
+          "Cheap",
+          "Not expensive",
+          "Free"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "not really."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "The staff were very helpful.",
+        "uz": "Xodimlar juda yordam berdi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Look at this hotel. It has four stars and great reviews.",
+      "The staff were very helpful.",
+      "It was the best hotel."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "How many stars?",
+        "model_answer": "Four."
+      },
+      {
+        "q": "What did people like?",
+        "model_answer": "Staff, clean rooms."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: read and write a hotel review"
+  },
+  "reading": {
+    "title": "My Review",
+    "text_en": "I stayed at the Blue Star Hotel for four nights. The room was big, clean and quiet, and the bed was very comfortable. The staff were friendly and helpful. The breakfast was good, but it could be better. It was the best hotel I've stayed in, and I'd recommend it. Rating: 5 stars. The hotel was also in a good place, near the station and a small park. I slept very well every night and I woke up feeling fresh. Next time I travel to this city, I will stay there again.",
+    "text_uz": "Men Blue Star mehmonxonasida to'rt kecha bo'ldim. Xona katta, toza va tinch edi, karavot juda qulay edi. Xodimlar do'stona va yordamchan edi. Nonushta yaxshi edi, lekin yaxshiroq bo'lishi mumkin. Bu men bo'lgan eng yaxshi mehmonxona edi va uni tavsiya qilaman. Reyting: 5 yulduz. Mehmonxona qulay joyda ham edi, bekat va kichik park yaqinida. Har kecha juda yaxshi uxladim va tetik bo'lib uyg'ondim. Keyingi safar bu shaharga kelsam, yana o'sha yerda qolaman.",
+    "key_vocabulary": [
+      "stayed",
+      "quiet",
+      "rating"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "My review."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "How many nights?",
+        "answer": "Four."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Was the breakfast perfect?",
+        "answer": "Good, but could be better."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A2_reading_v2_p07.zip",
+      "file": "A2_U15_L07_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write a hotel review (7 sentences) using adjectives and superlatives.",
+    "model_answer": "I stayed at the City Hotel last month. The room was clean and comfortable. The staff were very helpful. The location was the best in town. The breakfast was disappointing. The price was good. I would recommend it.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "The staff was helpfull.",
+      "It was more good."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A2_U15_L07_MC1",
+        "q": "The staff ___ helpful.",
+        "options": [
+          "were",
+          "did",
+          "is",
+          "was"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "were."
+      },
+      {
+        "id": "A2_U15_L07_MC2",
+        "q": "It was the ___ hotel.",
+        "options": [
+          "better",
+          "best",
+          "most good",
+          "good"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "best."
+      },
+      {
+        "id": "A2_U15_L07_MC3",
+        "q": "I ___ recommend it.",
+        "options": [
+          "am",
+          "do",
+          "would",
+          "did"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "would."
+      },
+      {
+        "id": "A2_U15_L07_MC4",
+        "q": "It's good ___ for money.",
+        "options": [
+          "valued",
+          "valuing",
+          "values",
+          "value"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "value."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A2_U15_L07_FB1",
+        "sentence": "The staff ____ friendly.",
+        "answer": "were",
+        "explanation_uz": "were."
+      },
+      {
+        "id": "A2_U15_L07_FB2",
+        "sentence": "It was the ____ hotel.",
+        "answer": "best",
+        "explanation_uz": "best."
+      },
+      {
+        "id": "A2_U15_L07_FB3",
+        "sentence": "I'd ____ it.",
+        "answer": "recommend",
+        "explanation_uz": "recommend."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A2_U15_L07_SB1",
+        "words": [
+          "The",
+          "staff",
+          "were",
+          "very",
+          "helpful",
+          "."
+        ],
+        "answer": "The staff were very helpful.",
+        "explanation_uz": "The staff + were"
+      },
+      {
+        "id": "A2_U15_L07_SB2",
+        "words": [
+          "I",
+          "would",
+          "recommend",
+          "it",
+          "."
+        ],
+        "answer": "I would recommend it.",
+        "explanation_uz": "would recommend"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A2_U15_L07_TR1",
+        "direction": "en-uz",
+        "source": "It's good value for money.",
+        "answer": "U pulga arziydi."
+      },
+      {
+        "id": "A2_U15_L07_TR2",
+        "direction": "uz-en",
+        "source": "Joylashuvi ajoyib edi.",
+        "answer": "The location was perfect."
+      }
+    ],
+    "listening_task": {
+      "id": "A2_U15_L07_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "A2_U15_L07_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "A2_U15_L07_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "I stayed at the City Hotel last month."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A2_U15_L07_RP1",
+      "scenario": "Choice",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Choose a hotel",
+      "useful_expressions": [
+        "It has ... stars",
+        "The staff were ...",
+        "It's good value"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "used 3 phrases",
+        "made a decision"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A2_U15_L07_RP2",
+      "scenario": "Review",
+      "ai_role": "Reviewer",
+      "learner_role": "You",
+      "goal": "Write a review",
+      "useful_expressions": [
+        "I stayed ...",
+        "The ... was ...",
+        "I would recommend ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "gave 3 opinions",
+        "gave rating"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "review",
+      "star",
+      "rating",
+      "comfortable",
+      "helpful",
+      "friendly",
+      "location",
+      "value",
+      "recommend",
+      "disappointing",
+      "worth",
+      "select"
+    ],
+    "main_grammar": "hotel reviews with adjectives, comparatives and superlatives.",
+    "useful_expressions": [
+      "The staff were very helpful.",
+      "It was the best hotel.",
+      "I would recommend it."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

@@ -1,0 +1,751 @@
+{
+  "lesson_id": "A1_U04_L06",
+  "level": "A1",
+  "unit_id": "A1_U04",
+  "lesson_number": 6,
+  "title_en": "Months and Dates",
+  "title_uz": "Oylar va sanalar",
+  "duration_minutes": 12,
+  "topic": "Dates and months",
+  "learning_objectives": [
+    {
+      "en": "Say the 12 months",
+      "uz": "12 oyni aytish"
+    },
+    {
+      "en": "Say dates with ordinals",
+      "uz": "Sanalarni tartib sonlari bilan aytish"
+    },
+    {
+      "en": "Ask What's the date today?",
+      "uz": "What's the date today? deb so'rash"
+    }
+  ],
+  "prerequisites": [
+    "A1_U04_L05"
+  ],
+  "communication_outcome": "You can say the month and the date and talk about birthdays.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U04_L06_V01",
+      "en": "January",
+      "ipa": "/ˈdʒænjuəri/",
+      "pronunciation_uz": "janyuari",
+      "uz": "yanvar",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Dates and months",
+      "example_en": "My birthday is in January.",
+      "example_uz": "Mening tug'ilgan kunim yanvarda.",
+      "collocations": "in January",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L06_V02",
+      "en": "March",
+      "ipa": "/mɑːtʃ/",
+      "pronunciation_uz": "maach",
+      "uz": "mart",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Dates and months",
+      "example_en": "Navruz is in March.",
+      "example_uz": "Navro'z martda.",
+      "collocations": "in March",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L06_V03",
+      "en": "June",
+      "ipa": "/dʒuːn/",
+      "pronunciation_uz": "jyuun",
+      "uz": "iyun",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Dates and months",
+      "example_en": "School finishes in June.",
+      "example_uz": "Maktab iyunda tugaydi.",
+      "collocations": "in June",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L06_V04",
+      "en": "September",
+      "ipa": "/sepˈtembə/",
+      "pronunciation_uz": "septembe",
+      "uz": "sentabr",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Dates and months",
+      "example_en": "School starts in September.",
+      "example_uz": "Maktab sentabrda boshlanadi.",
+      "collocations": "in September",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L06_V05",
+      "en": "December",
+      "ipa": "/dɪˈsembə/",
+      "pronunciation_uz": "disembe",
+      "uz": "dekabr",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Dates and months",
+      "example_en": "It's cold in December.",
+      "example_uz": "Dekabrda sovuq.",
+      "collocations": "in December",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L06_V06",
+      "en": "first",
+      "ipa": "/fɜːst/",
+      "pronunciation_uz": "faast",
+      "uz": "birinchi",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Dates and months",
+      "example_en": "It's the first of May.",
+      "example_uz": "Bugun birinchi may.",
+      "collocations": "the first floor",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L06_V07",
+      "en": "second",
+      "ipa": "/ˈsekənd/",
+      "pronunciation_uz": "sekend",
+      "uz": "ikkinchi",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Dates and months",
+      "example_en": "The second of June.",
+      "example_uz": "Ikkinchi iyun.",
+      "collocations": "the second day",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L06_V08",
+      "en": "third",
+      "ipa": "/θɜːd/",
+      "pronunciation_uz": "thaad",
+      "uz": "uchinchi",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Dates and months",
+      "example_en": "My birthday is on the third.",
+      "example_uz": "Tug'ilgan kunim uchinchi sanada.",
+      "collocations": "the third time",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L06_V09",
+      "en": "date",
+      "ipa": "/deɪt/",
+      "pronunciation_uz": "deyt",
+      "uz": "sana",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Dates and months",
+      "example_en": "What's the date today?",
+      "example_uz": "Bugun nechanchi sana?",
+      "collocations": "today's date",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L06_V10",
+      "en": "month",
+      "ipa": "/mʌnθ/",
+      "pronunciation_uz": "mansth",
+      "uz": "oy",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Dates and months",
+      "example_en": "There are twelve months in a year.",
+      "example_uz": "Yilda o'n ikki oy bor.",
+      "collocations": "this month",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L06_V11",
+      "en": "year",
+      "ipa": "/jɪə/",
+      "pronunciation_uz": "yie",
+      "uz": "yil",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Dates and months",
+      "example_en": "It's a new year.",
+      "example_uz": "Yangi yil.",
+      "collocations": "next year",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two colleagues plan a birthday party.",
+    "context_uz": "Ikki hamkasb tug'ilgan kun ziyofatini rejalashtirmoqda.",
+    "speakers": [
+      {
+        "name": "Nora",
+        "role": "colleague"
+      },
+      {
+        "name": "Jasur",
+        "role": "colleague"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Nora",
+        "en": "When is your birthday, Jasur?",
+        "uz": "Jasur, tug'ilgan kuningiz qachon?"
+      },
+      {
+        "line": 2,
+        "speaker": "Jasur",
+        "en": "It's on the twelfth of October.",
+        "uz": "O'n ikkinchi oktabrda."
+      },
+      {
+        "line": 3,
+        "speaker": "Nora",
+        "en": "What's the date today?",
+        "uz": "Bugun nechanchi sana?"
+      },
+      {
+        "line": 4,
+        "speaker": "Jasur",
+        "en": "It's the third of October.",
+        "uz": "Uchinchi oktabr."
+      },
+      {
+        "line": 5,
+        "speaker": "Nora",
+        "en": "So your birthday is in nine days!",
+        "uz": "Demak tug'ilgan kuningizga to'qqiz kun qoldi!"
+      },
+      {
+        "line": 6,
+        "speaker": "Jasur",
+        "en": "Yes. Let's have a party.",
+        "uz": "Ha. Ziyofat qilaylik."
+      },
+      {
+        "line": 7,
+        "speaker": "Nora",
+        "en": "Great. What about Saturday, the eleventh?",
+        "uz": "Zo'r. Shanba, o'n birinchisi qanday?"
+      },
+      {
+        "line": 8,
+        "speaker": "Jasur",
+        "en": "Perfect. Let's start at six.",
+        "uz": "Ajoyib. Oltida boshlaymiz."
+      }
+    ],
+    "key_expressions": [
+      "What's the date today?",
+      "It's the third of October.",
+      "on the twelfth of October"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "When is Jasur's birthday?",
+        "answer": "On the twelfth of October."
+      },
+      {
+        "q": "What's the date today?",
+        "answer": "The third of October."
+      },
+      {
+        "q": "When is the party?",
+        "answer": "On Saturday, the eleventh, at six."
+      }
+    ],
+    "shadowing_task": "Say: My birthday is on the ... of ..."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G030",
+      "pattern": "the + ordinal + of + month: the third of May",
+      "explanation_uz": "Sanalar tartib sonlari bilan aytiladi: 1st first, 2nd second, 3rd third, 4th fourth, ... 12th twelfth, 20th twentieth, 21st twenty-first. Yozilishi: 3 May yoki May 3; aytilishi: the third of May. Savol: What's the date today? Javob: It's the third of May. Tug'ilgan kun: My birthday is on the third of May. Oy bilan 'in': in May. Aniq sana bilan 'on': on the third of May.",
+      "forms": {
+        "positive": "My birthday is on the fifth of May.",
+        "negative": "It isn't the first of June.",
+        "question": "What's the date today?"
+      },
+      "examples": [
+        {
+          "en": "It's the fourth of July.",
+          "uz": "Bugun to'rtinchi iyul."
+        },
+        {
+          "en": "My birthday is on the twentieth of March.",
+          "uz": "Tug'ilgan kunim yigirmanchi martda."
+        },
+        {
+          "en": "The party is in December.",
+          "uz": "Ziyofat dekabrda."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "It's the three of May.",
+          "correct": "It's the third of May.",
+          "note_uz": "Sana uchun tartib son kerak: third."
+        },
+        {
+          "incorrect": "My birthday is in 5th May.",
+          "correct": "My birthday is on the fifth of May.",
+          "note_uz": "Aniq sana bilan 'on'."
+        },
+        {
+          "incorrect": "It's the twelve of June.",
+          "correct": "It's the twelfth of June.",
+          "note_uz": "twelve -> twelfth."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Say 1 May.",
+          "answer": "the first of May"
+        },
+        {
+          "prompt": "Say 22 August.",
+          "answer": "the twenty-second of August"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Clerk",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Hello. This is the school office. The new term starts on the first of September. Parents' day is on the fourteenth of October. The winter holiday starts on the twenty-third of December. School opens again on the ninth of January. Thank you.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U04_L06_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "When does the new term start?",
+        "options": [
+          "1 October",
+          "11 September",
+          "1 September",
+          "14 October"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "The first of September."
+      },
+      {
+        "q": "When is Parents' day?",
+        "options": [
+          "23 December",
+          "14 November",
+          "4 October",
+          "14 October"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "The fourteenth of October."
+      },
+      {
+        "q": "When does school open again after winter?",
+        "options": [
+          "9 January",
+          "1 September",
+          "19 January",
+          "23 December"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "The ninth of January."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "term",
+        "uz": "semestr"
+      },
+      {
+        "en": "parents' day",
+        "uz": "ota-onalar kuni"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "What's the date today?",
+      "It's the first of May.",
+      "My birthday is in June.",
+      "The party is on the fifth of July.",
+      "Happy birthday!"
+    ],
+    "pronunciation_focus": "'th' tovushi: tilni tishlar orasiga qo'ying: 'fourth', 'fifth', 'twelfth'. 'February' - 'FEB-ru-eri'.",
+    "question_answer": [
+      {
+        "q": "When is your birthday?",
+        "model_answer": "My birthday is on the ... of ..."
+      },
+      {
+        "q": "What month is it?",
+        "model_answer": "It's ..."
+      }
+    ],
+    "sentence_construction": [
+      "Say 5 dates.",
+      "Say the months in order."
+    ],
+    "short_monologue": "Say three important dates in your life (6 sentences).",
+    "ai_tutor_conversation": "The AI tutor asks about dates and birthdays."
+  },
+  "reading": {
+    "title": "Birthdays in Our Class",
+    "text_en": "There are twelve students in our class. Anna's birthday is on the second of February. Bek's birthday is in April, on the ninth. My birthday is on the twentieth of June. Lola's birthday is in September and Sam's is in December. In our class we have a birthday party every month. The next party is on the fifth of March.",
+    "text_uz": "Sinfimizda o'n ikki talaba bor. Annaning tug'ilgan kuni ikkinchi fevralda. Bekning tug'ilgan kuni aprelda, to'qqizinchisida. Mening tug'ilgan kunim yigirmanchi iyunda. Lolaniki sentabrda, Semniki dekabrda. Sinfimizda har oy tug'ilgan kun ziyofati bo'ladi. Keyingi ziyofat beshinchi martda.",
+    "key_vocabulary": [
+      "birthday",
+      "party",
+      "next",
+      "every month"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Birthdays in a class."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "When is Anna's birthday?",
+        "answer": "On the second of February."
+      },
+      {
+        "q": "When is the next party?",
+        "answer": "On the fifth of March."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Is there a party only once a year?",
+        "answer": "No, there is a party every month."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U04_L06_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Oilangizdagi 4 kishining tug'ilgan kunini yozing (sana va oy).",
+    "model_answer": "My mother's birthday is on the tenth of March. My father's birthday is on the fifth of August. My brother's birthday is in January. My birthday is on the twentieth of May.",
+    "assessment_criteria": [
+      "Uses ordinal numbers",
+      "Uses on/in correctly",
+      "4 birthdays"
+    ],
+    "common_mistakes": [
+      "on May",
+      "the three of May"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U04_L06_MC1",
+        "q": "1st is ___.",
+        "options": [
+          "oneth",
+          "firstly",
+          "first",
+          "one"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "1st = first."
+      },
+      {
+        "id": "A1_U04_L06_MC2",
+        "q": "3rd is ___.",
+        "options": [
+          "three",
+          "threeth",
+          "thrid",
+          "third"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "3rd = third."
+      },
+      {
+        "id": "A1_U04_L06_MC3",
+        "q": "My birthday is ___ the fifth of May.",
+        "options": [
+          "on",
+          "to",
+          "in",
+          "at"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "aniq sana bilan on."
+      },
+      {
+        "id": "A1_U04_L06_MC4",
+        "q": "The party is ___ December.",
+        "options": [
+          "on",
+          "in",
+          "at",
+          "to"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "oy bilan in."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U04_L06_FB1",
+        "sentence": "It's the ____ of June. (2nd)",
+        "answer": "second",
+        "explanation_uz": "2nd = second."
+      },
+      {
+        "id": "A1_U04_L06_FB2",
+        "sentence": "My birthday is ____ October. (oy)",
+        "answer": "in",
+        "explanation_uz": "in + oy."
+      },
+      {
+        "id": "A1_U04_L06_FB3",
+        "sentence": "What's the ____ today?",
+        "answer": "date",
+        "explanation_uz": "What's the date today?"
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U04_L06_SB1",
+        "words": [
+          "the",
+          "It's",
+          "of",
+          "fifth",
+          "May",
+          "."
+        ],
+        "answer": "It's the fifth of May.",
+        "explanation_uz": "It's the + tartib son + of + oy."
+      },
+      {
+        "id": "A1_U04_L06_SB2",
+        "words": [
+          "date",
+          "What's",
+          "the",
+          "today",
+          "?"
+        ],
+        "answer": "What's the date today?",
+        "explanation_uz": "What's the date today?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U04_L06_TR1",
+        "direction": "en-uz",
+        "source": "My birthday is on the third of April.",
+        "answer": "Tug'ilgan kunim uchinchi aprelda."
+      },
+      {
+        "id": "A1_U04_L06_TR2",
+        "direction": "uz-en",
+        "source": "Bugun birinchi sentabr.",
+        "answer": "It's the first of September."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U04_L06_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va maktab sanalarini yozing."
+    },
+    "speaking_task": {
+      "id": "A1_U04_L06_ST1",
+      "instruction_uz": "Tug'ilgan kuningiz va 3 bayram sanasini ayting."
+    },
+    "writing_task": {
+      "id": "A1_U04_L06_WT1",
+      "instruction_uz": "Do'stlaringizning tug'ilgan kunlari haqida 4 jumla yozing.",
+      "model_answer": "Ali's birthday is on the third of May. Lola's birthday is in June. My birthday is on the tenth of July. Sam's birthday is in December."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U04_L06_RP1",
+      "scenario": "Learning your classmates' birthdays",
+      "ai_role": "Classmate",
+      "learner_role": "You",
+      "goal": "Ask and tell birthdays",
+      "useful_expressions": [
+        "When is your birthday?",
+        "It's on the ... of ...",
+        "Happy birthday!"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Asks birthday",
+        "Says a date correctly"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U04_L06_RP2",
+      "scenario": "Booking a hotel for a date",
+      "ai_role": "Receptionist",
+      "learner_role": "You",
+      "goal": "Give arrival and departure dates",
+      "useful_expressions": [
+        "I'd like a room from the ... of ...",
+        "To the ... of ...",
+        "How much is it?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Says 2 dates",
+        "Uses ordinals"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "January",
+      "March",
+      "June",
+      "September",
+      "December",
+      "first",
+      "second",
+      "third",
+      "date",
+      "month",
+      "year"
+    ],
+    "main_grammar": "Ordinal numbers; the + ordinal + of + month; in + month, on + date.",
+    "useful_expressions": [
+      "What's the date today?",
+      "the first of May",
+      "Happy birthday!"
+    ],
+    "checklist": [
+      "I can say months",
+      "I can say dates",
+      "I can ask What's the date?"
+    ]
+  },
+  "homework": [
+    "Review 10 words with the schedule.",
+    "Write 5 dates with ordinals.",
+    "Ask 3 people their birthday."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-05"
+  },
+  "content_version": "0.1.0"
+}

@@ -1,0 +1,733 @@
+{
+  "lesson_id": "A1_U01_L08",
+  "level": "A1",
+  "unit_id": "A1_U01",
+  "lesson_number": 8,
+  "title_en": "Unit 1 Checkpoint: Real-Life Tasks",
+  "title_uz": "1-bo'lim nazorati: hayotiy topshiriqlar",
+  "duration_minutes": 12,
+  "topic": "Unit Checkpoint",
+  "learning_objectives": [
+    {
+      "en": "Check Unit 1 vocabulary and grammar",
+      "uz": "1-bo'lim lug'at va grammatikasini tekshirish"
+    },
+    {
+      "en": "Complete real-life tasks: greeting, introducing, giving information",
+      "uz": "Hayotiy topshiriqlar: salomlashish, tanishish, ma'lumot berish"
+    },
+    {
+      "en": "Identify your weak points",
+      "uz": "Zaif tomonlaringizni aniqlash"
+    }
+  ],
+  "prerequisites": [
+    "A1_U01_L07"
+  ],
+  "communication_outcome": "You can handle a short first meeting in English and know what to review.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U01_L08_V01",
+      "en": "check",
+      "ipa": "/tʃek/",
+      "pronunciation_uz": "chek",
+      "uz": "tekshirmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Unit Checkpoint",
+      "example_en": "Please check your answers.",
+      "example_uz": "Javoblaringizni tekshiring.",
+      "collocations": "check in, check answers",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L08_V02",
+      "en": "form",
+      "ipa": "/fɔːm/",
+      "pronunciation_uz": "fom",
+      "uz": "anketa, blank",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit Checkpoint",
+      "example_en": "Fill in this form, please.",
+      "example_uz": "Iltimos, shu anketani to'ldiring.",
+      "collocations": "fill in a form",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L08_V03",
+      "en": "address",
+      "ipa": "/əˈdres/",
+      "pronunciation_uz": "edres",
+      "uz": "manzil",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit Checkpoint",
+      "example_en": "What's your address?",
+      "example_uz": "Manzilingiz nima?",
+      "collocations": "email address",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L08_V04",
+      "en": "email",
+      "ipa": "/ˈiːmeɪl/",
+      "pronunciation_uz": "imeyl",
+      "uz": "elektron pochta",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit Checkpoint",
+      "example_en": "What's your email?",
+      "example_uz": "Elektron pochtangiz qanday?",
+      "collocations": "email address",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L08_V05",
+      "en": "spell",
+      "ipa": "/spel/",
+      "pronunciation_uz": "spel",
+      "uz": "harflab aytmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Unit Checkpoint",
+      "example_en": "How do you spell your name?",
+      "example_uz": "Ismingizni qanday harflaysiz?",
+      "collocations": "spell a word",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L08_V06",
+      "en": "please",
+      "ipa": "/pliːz/",
+      "pronunciation_uz": "pliz",
+      "uz": "iltimos",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Unit Checkpoint",
+      "example_en": "Your name, please.",
+      "example_uz": "Ismingiz, iltimos.",
+      "collocations": "yes, please",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L08_V07",
+      "en": "thank you",
+      "ipa": "/ˈθæŋk juː/",
+      "pronunciation_uz": "thenk yu",
+      "uz": "rahmat",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Unit Checkpoint",
+      "example_en": "Thank you very much.",
+      "example_uz": "Katta rahmat.",
+      "collocations": "thank you for",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L08_V08",
+      "en": "sorry",
+      "ipa": "/ˈsɒri/",
+      "pronunciation_uz": "sori",
+      "uz": "uzr, kechirasiz",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Unit Checkpoint",
+      "example_en": "Sorry, I'm late.",
+      "example_uz": "Kechirasiz, kechikdim.",
+      "collocations": "I'm sorry",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L08_V09",
+      "en": "again",
+      "ipa": "/əˈɡen/",
+      "pronunciation_uz": "egen",
+      "uz": "yana, qayta",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Unit Checkpoint",
+      "example_en": "Say it again, please.",
+      "example_uz": "Yana bir marta ayting, iltimos.",
+      "collocations": "once again",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L08_V10",
+      "en": "repeat",
+      "ipa": "/rɪˈpiːt/",
+      "pronunciation_uz": "ripit",
+      "uz": "takrorlamoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Unit Checkpoint",
+      "example_en": "Can you repeat that?",
+      "example_uz": "Buni takrorlay olasizmi?",
+      "collocations": "repeat after me",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A new member joins a language club and fills in a form.",
+    "context_uz": "Yangi a'zo til klubiga qo'shilib, anketani to'ldiradi.",
+    "speakers": [
+      {
+        "name": "Clerk",
+        "role": "club staff"
+      },
+      {
+        "name": "Nargiza",
+        "role": "new member"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Clerk",
+        "en": "Hello. Welcome to the club. Your name, please?",
+        "uz": "Salom. Klubga xush kelibsiz. Ismingiz, iltimos?"
+      },
+      {
+        "line": 2,
+        "speaker": "Nargiza",
+        "en": "Nargiza Yusupova.",
+        "uz": "Nargiza Yusupova."
+      },
+      {
+        "line": 3,
+        "speaker": "Clerk",
+        "en": "How do you spell your last name?",
+        "uz": "Familiyangizni qanday harflaysiz?"
+      },
+      {
+        "line": 4,
+        "speaker": "Nargiza",
+        "en": "Y-U-S-U-P-O-V-A.",
+        "uz": "Y-U-S-U-P-O-V-A."
+      },
+      {
+        "line": 5,
+        "speaker": "Clerk",
+        "en": "Sorry, can you repeat that, please?",
+        "uz": "Kechirasiz, takrorlay olasizmi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Nargiza",
+        "en": "Yes. Y-U-S-U-P-O-V-A.",
+        "uz": "Ha. Y-U-S-U-P-O-V-A."
+      },
+      {
+        "line": 7,
+        "speaker": "Clerk",
+        "en": "Thank you. How old are you?",
+        "uz": "Rahmat. Necha yoshdasiz?"
+      },
+      {
+        "line": 8,
+        "speaker": "Nargiza",
+        "en": "I'm twenty-one.",
+        "uz": "Men yigirma bir yoshdaman."
+      }
+    ],
+    "key_expressions": [
+      "How do you spell ...?",
+      "Can you repeat that?",
+      "Sorry",
+      "Thank you"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is Nargiza's last name?",
+        "answer": "Yusupova."
+      },
+      {
+        "q": "How old is she?",
+        "answer": "Twenty-one."
+      },
+      {
+        "q": "What does the clerk ask her to do?",
+        "answer": "To repeat her last name."
+      }
+    ],
+    "shadowing_task": "Role-play the dialogue with your own name, spelling and age."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G008",
+      "pattern": "Unit 1 review: to be, a/an, numbers, polite requests",
+      "explanation_uz": "Takrorlash: am/is/are; inkor: am not, isn't, aren't; savol: Are you...? Is she...?; a/an kasb oldidan; yosh: I am twenty. Muloyim so'rov: 'Can you repeat that, please?' - 'Can' hozircha tayyor ibora sifatida o'rganing (keyingi bo'limlarda to'liq ko'rib chiqiladi).",
+      "forms": {
+        "positive": "I am a student. She is twenty.",
+        "negative": "I'm not tired. He isn't here.",
+        "question": "Are you a teacher? How old is he?"
+      },
+      "examples": [
+        {
+          "en": "I'm not late.",
+          "uz": "Men kechikmadim."
+        },
+        {
+          "en": "Can you repeat that, please?",
+          "uz": "Takrorlay olasizmi, iltimos?"
+        },
+        {
+          "en": "How do you spell your name?",
+          "uz": "Ismingizni qanday harflaysiz?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I have twenty years.",
+          "correct": "I am twenty.",
+          "note_uz": "Yosh 'to be' bilan aytiladi."
+        },
+        {
+          "incorrect": "I am teacher.",
+          "correct": "I am a teacher.",
+          "note_uz": "Kasb oldida a/an."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Complete: She ___ a nurse.",
+          "answer": "is"
+        },
+        {
+          "prompt": "Complete: How ___ is he? - He is ten.",
+          "answer": "old"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Agent",
+        "accent": "British"
+      },
+      {
+        "name": "Customer",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Agent: Good morning. Your name, please? Customer: Jack Wilson. Agent: How do you spell Wilson? Customer: W-I-L-S-O-N. Agent: Thank you. And your phone number? Customer: It's zero, seven, seven, three, two, one, five. Agent: Sorry, can you say that again? Customer: Zero, seven, seven, three, two, one, five.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U01_L08_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What is the customer's last name?",
+        "options": [
+          "Watson",
+          "Wilson",
+          "Wilkins",
+          "Willson"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "W-I-L-S-O-N."
+      },
+      {
+        "q": "What does the agent ask again?",
+        "options": [
+          "The name",
+          "The age",
+          "The phone number",
+          "The address"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "'Can you say that again?' - telefon raqami."
+      },
+      {
+        "q": "Which number is correct?",
+        "options": [
+          "0772315",
+          "0773251",
+          "0773125",
+          "0773215"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "0-7-7-3-2-1-5."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Can you say that again?",
+        "uz": "Yana ayta olasizmi?"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Can you repeat that, please?",
+      "How do you spell your name?",
+      "Sorry, I'm late.",
+      "Thank you very much.",
+      "Say it again, please."
+    ],
+    "pronunciation_focus": "Harflarni aniq ayting: A /eɪ/, E /iː/, I /aɪ/, O /əʊ/, U /juː/, Y /waɪ/.",
+    "question_answer": [
+      {
+        "q": "How do you spell your name?",
+        "model_answer": "(Spell your name letter by letter.)"
+      },
+      {
+        "q": "What's your phone number?",
+        "model_answer": "It's ..."
+      }
+    ],
+    "sentence_construction": [
+      "Spell your first name.",
+      "Ask someone to repeat something politely."
+    ],
+    "short_monologue": "Say your name, spell it, say your age and your job.",
+    "ai_tutor_conversation": "The AI tutor is a club clerk. Complete a registration: name, spelling, age, phone number."
+  },
+  "reading": {
+    "title": "Registration Form",
+    "text_en": "Name: Kamola Rahimova. Age: 24. Country: Uzbekistan. City: Bukhara. Job: nurse. Phone: 0 9 1 2 3 4 5 6 7. Email: kamola@mail.com. Kamola is a new member of the English club. She is happy and ready for the first class.",
+    "text_uz": "Ism: Kamola Rahimova. Yosh: 24. Davlat: O'zbekiston. Shahar: Buxoro. Kasb: hamshira. Telefon: 091234567. Email: kamola@mail.com. Kamola ingliz tili klubining yangi a'zosi. U xursand va birinchi darsga tayyor.",
+    "key_vocabulary": [
+      "member",
+      "form",
+      "phone",
+      "email"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A new club member's registration form."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What is Kamola's job?",
+        "answer": "A nurse."
+      },
+      {
+        "q": "Where is she from?",
+        "answer": "Bukhara, Uzbekistan."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Is Kamola happy?",
+        "answer": "Yes, she is."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U01_L08_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "O'zingiz uchun anketani to'ldiring: ism, yosh, davlat, shahar, kasb, telefon, email. So'ng 4 jumla yozing.",
+    "model_answer": "Name: Ali Karimov. Age: 20. Country: Uzbekistan. Job: student. I am Ali. I am twenty. I'm from Uzbekistan. I am a student.",
+    "assessment_criteria": [
+      "All fields completed",
+      "Uses to be correctly",
+      "Capital letters"
+    ],
+    "common_mistakes": [
+      "Lowercase names",
+      "Missing a/an"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U01_L08_MC1",
+        "q": "___ do you spell your name?",
+        "options": [
+          "What",
+          "How",
+          "Who",
+          "Where"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "How do you spell ...?"
+      },
+      {
+        "id": "A1_U01_L08_MC2",
+        "q": "She ___ a nurse.",
+        "options": [
+          "be",
+          "am",
+          "is",
+          "are"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "She + is."
+      },
+      {
+        "id": "A1_U01_L08_MC3",
+        "q": "'Takrorlay olasizmi?'",
+        "options": [
+          "How old are you?",
+          "What is that?",
+          "Where are you?",
+          "Can you repeat that?"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Can you repeat that?"
+      },
+      {
+        "id": "A1_U01_L08_MC4",
+        "q": "Which sentence is correct?",
+        "options": [
+          "I am twenty years old.",
+          "I twenty.",
+          "I is twenty.",
+          "I have twenty years."
+        ],
+        "correct_index": 0,
+        "explanation_uz": "I am twenty years old."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U01_L08_FB1",
+        "sentence": "I'm ____ tired. (negative)",
+        "answer": "not",
+        "explanation_uz": "I'm not."
+      },
+      {
+        "id": "A1_U01_L08_FB2",
+        "sentence": "How ____ are you?",
+        "answer": "old",
+        "explanation_uz": "How old are you?"
+      },
+      {
+        "id": "A1_U01_L08_FB3",
+        "sentence": "____ you, Dilya!",
+        "answer": "Thank",
+        "explanation_uz": "Thank you."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U01_L08_SB1",
+        "words": [
+          "your",
+          "spell",
+          "How",
+          "do",
+          "name",
+          "you",
+          "?"
+        ],
+        "answer": "How do you spell your name?",
+        "explanation_uz": "Savol: How + do + you + spell + your name."
+      },
+      {
+        "id": "A1_U01_L08_SB2",
+        "words": [
+          "not",
+          "I'm",
+          "ready"
+        ],
+        "answer": "I'm not ready",
+        "explanation_uz": "Inkor: I'm not + sifat."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U01_L08_TR1",
+        "direction": "en-uz",
+        "source": "Sorry, can you repeat that?",
+        "answer": "Kechirasiz, takrorlay olasizmi?"
+      },
+      {
+        "id": "A1_U01_L08_TR2",
+        "direction": "uz-en",
+        "source": "Men o'n sakkiz yoshdaman.",
+        "answer": "I am eighteen years old."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U01_L08_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va telefon raqamini yozing."
+    },
+    "speaking_task": {
+      "id": "A1_U01_L08_ST1",
+      "instruction_uz": "Anketa savollariga javob bering: name, age, country, job."
+    },
+    "writing_task": {
+      "id": "A1_U01_L08_WT1",
+      "instruction_uz": "Anketani to'ldiring va 3 jumla yozing.",
+      "model_answer": "I am Sam. I am a driver. I am from England."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U01_L08_RP1",
+      "scenario": "Registering at an English club",
+      "ai_role": "Club clerk",
+      "learner_role": "New member",
+      "goal": "Give name, spelling, age and phone number",
+      "useful_expressions": [
+        "My name is ...",
+        "It's spelled ...",
+        "I'm ... years old",
+        "Sorry, can you repeat that?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Gives and spells name",
+        "Gives age",
+        "Gives phone number"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U01_L08_RP2",
+      "scenario": "Meeting a new neighbour",
+      "ai_role": "Neighbour",
+      "learner_role": "You",
+      "goal": "Introduce yourself and ask basic questions",
+      "useful_expressions": [
+        "Nice to meet you",
+        "Where are you from?",
+        "What do you do?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Introduces self",
+        "Asks 2 questions"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "check",
+      "form",
+      "address",
+      "email",
+      "spell",
+      "please",
+      "thank you",
+      "sorry",
+      "again",
+      "repeat"
+    ],
+    "main_grammar": "Unit 1 review: to be, a/an, numbers, polite requests",
+    "useful_expressions": [
+      "How do you spell ...?",
+      "Can you repeat that?",
+      "Sorry",
+      "Thank you"
+    ],
+    "checklist": [
+      "I can introduce myself",
+      "I can ask and answer personal questions",
+      "I can ask someone to repeat",
+      "I know what to review"
+    ]
+  },
+  "homework": [
+    "Review all Unit 1 vocabulary using the review schedule.",
+    "Write a short registration form for yourself and say it aloud.",
+    "List 3 things you find difficult in Unit 1."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

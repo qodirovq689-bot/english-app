@@ -1,0 +1,720 @@
+{
+  "lesson_id": "A1_U18_L06",
+  "level": "A1",
+  "unit_id": "A1_U18",
+  "lesson_number": 6,
+  "title_en": "How Often Do You Exercise?",
+  "title_uz": "Qanchalik tez-tez mashq qilasiz?",
+  "duration_minutes": 12,
+  "topic": "Healthy habits",
+  "learning_objectives": [
+    {
+      "en": "Talk about healthy habits",
+      "uz": "Sog'lom odatlar haqida gapirish"
+    },
+    {
+      "en": "Use frequency adverbs with health",
+      "uz": "Salomatlik bilan takrorlanish ravishlarini ishlatish"
+    },
+    {
+      "en": "Compare healthy and unhealthy habits",
+      "uz": "Sog'lom va nosog'lom odatlarni solishtirish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U18_L05"
+  ],
+  "communication_outcome": "You can talk about healthy and unhealthy habits.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U18_L06_V01",
+      "en": "exercise",
+      "ipa": "/ˈeksəsaɪz/",
+      "pronunciation_uz": "eksesayz",
+      "uz": "mashq qilmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Healthy habits",
+      "example_en": "I exercise every morning.",
+      "example_uz": "Men har ertalab mashq qilaman.",
+      "collocations": "exercise daily",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L06_V02",
+      "en": "walk",
+      "ipa": "/wɔːk/",
+      "pronunciation_uz": "wook",
+      "uz": "sayr qilmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Healthy habits",
+      "example_en": "I walk to school.",
+      "example_uz": "Men maktabga piyoda boraman.",
+      "collocations": "go for a walk",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L06_V03",
+      "en": "vegetables",
+      "ipa": "/ˈvedʒtəblz/",
+      "pronunciation_uz": "vejtablz",
+      "uz": "sabzavotlar",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Healthy habits",
+      "example_en": "I eat vegetables every day.",
+      "example_uz": "Men har kuni sabzavot yeyman.",
+      "collocations": "fresh vegetables",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L06_V04",
+      "en": "sweets",
+      "ipa": "/swiːts/",
+      "pronunciation_uz": "swiits",
+      "uz": "shirinliklar",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Healthy habits",
+      "example_en": "I don't eat many sweets.",
+      "example_uz": "Men ko'p shirinlik yemayman.",
+      "collocations": "too many sweets",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L06_V05",
+      "en": "water",
+      "ipa": "/ˈwɔːtə/",
+      "pronunciation_uz": "woote",
+      "uz": "suv",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Healthy habits",
+      "example_en": "I drink a lot of water.",
+      "example_uz": "Men ko'p suv ichaman.",
+      "collocations": "a glass of water",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L06_V06",
+      "en": "healthy",
+      "ipa": "/ˈhelθi/",
+      "pronunciation_uz": "helthi",
+      "uz": "sog'lom",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Healthy habits",
+      "example_en": "Fruit is healthy.",
+      "example_uz": "Meva sog'lom.",
+      "collocations": "healthy food",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L06_V07",
+      "en": "unhealthy",
+      "ipa": "/ʌnˈhelθi/",
+      "pronunciation_uz": "anhelthi",
+      "uz": "nosog'lom",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Healthy habits",
+      "example_en": "Fast food is unhealthy.",
+      "example_uz": "Fast food nosog'lom.",
+      "collocations": "unhealthy food",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L06_V08",
+      "en": "gym",
+      "ipa": "/dʒɪm/",
+      "pronunciation_uz": "jim",
+      "uz": "sport zali",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Healthy habits",
+      "example_en": "I go to the gym.",
+      "example_uz": "Men sport zaliga boraman.",
+      "collocations": "go to the gym",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L06_V09",
+      "en": "early",
+      "ipa": "/ˈɜːli/",
+      "pronunciation_uz": "eeli",
+      "uz": "erta",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Healthy habits",
+      "example_en": "I go to bed early.",
+      "example_uz": "Men erta yotaman.",
+      "collocations": "get up early",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L06_V10",
+      "en": "smoke",
+      "ipa": "/sməʊk/",
+      "pronunciation_uz": "smouk",
+      "uz": "chekmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Healthy habits",
+      "example_en": "He doesn't smoke.",
+      "example_uz": "U chekmaydi.",
+      "collocations": "don't smoke",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A doctor asks a patient about his habits.",
+    "context_uz": "Shifokor bemordan odatlari haqida so'ramoqda.",
+    "speakers": [
+      {
+        "name": "Doctor",
+        "role": "doctor"
+      },
+      {
+        "name": "Patient",
+        "role": "patient"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Doctor",
+        "en": "How often do you exercise?",
+        "uz": "Qanchalik tez-tez mashq qilasiz?"
+      },
+      {
+        "line": 2,
+        "speaker": "Patient",
+        "en": "I usually walk to work, but I never go to the gym.",
+        "uz": "Odatda ishga piyoda boraman, lekin sport zaliga hech qachon bormayman."
+      },
+      {
+        "line": 3,
+        "speaker": "Doctor",
+        "en": "Do you eat vegetables?",
+        "uz": "Sabzavot yeysizmi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Patient",
+        "en": "Sometimes. I often eat sweets.",
+        "uz": "Ba'zan. Tez-tez shirinlik yeyman."
+      },
+      {
+        "line": 5,
+        "speaker": "Doctor",
+        "en": "You should eat more vegetables and fewer sweets.",
+        "uz": "Ko'proq sabzavot va kamroq shirinlik yeyishingiz kerak."
+      },
+      {
+        "line": 6,
+        "speaker": "Doctor",
+        "en": "Do you drink enough water?",
+        "uz": "Yetarli suv ichasizmi?"
+      }
+    ],
+    "key_expressions": [
+      "How often do you exercise?",
+      "I never go to the gym.",
+      "You should eat more vegetables."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "How does the patient go to work?",
+        "answer": "He walks."
+      },
+      {
+        "q": "Does he go to the gym?",
+        "answer": "No, never."
+      },
+      {
+        "q": "What should he eat more?",
+        "answer": "Vegetables."
+      }
+    ],
+    "shadowing_task": "Say: I walk to work, but I never go to the gym."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G142",
+      "pattern": "How often do you ...? always/usually/often/sometimes/never; more/fewer + noun",
+      "explanation_uz": "Odatlar: I always drink water. I never smoke. How often do you exercise? Ravish fe'ldan oldin. 'more' - ko'proq: more vegetables, more water. 'fewer' - kamroq (sanaladigan): fewer sweets. 'less' - kamroq (sanalmaydigan): less sugar. Sifatlar: healthy - unhealthy (un- inkor). 'a lot of' - ko'p: a lot of water.",
+      "forms": {
+        "positive": "I always drink a lot of water.",
+        "negative": "I never smoke.",
+        "question": "How often do you exercise?"
+      },
+      "examples": [
+        {
+          "en": "I often walk.",
+          "uz": "Men tez-tez sayr qilaman."
+        },
+        {
+          "en": "Fast food is unhealthy.",
+          "uz": "Fast food nosog'lom."
+        },
+        {
+          "en": "You should drink more water.",
+          "uz": "Ko'proq suv ichishingiz kerak."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I exercise never.",
+          "correct": "I never exercise.",
+          "note_uz": "ravish fe'ldan oldin."
+        },
+        {
+          "incorrect": "more sweet",
+          "correct": "fewer sweets",
+          "note_uz": "sweets - sanaladi."
+        },
+        {
+          "incorrect": "I eat unhealthy.",
+          "correct": "I eat unhealthy food.",
+          "note_uz": "unhealthy - sifat."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "I / always / drink / water",
+          "answer": "I always drink water."
+        },
+        {
+          "prompt": "how often / you / exercise",
+          "answer": "How often do you exercise?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Are you healthy? B: I try. I usually eat vegetables and fruit. I walk every day. A: Do you smoke? B: No, I never smoke. A: Do you go to bed early? B: Sometimes.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U18_L06_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What does B usually eat?",
+        "options": [
+          "Sweets",
+          "Only bread",
+          "Vegetables and fruit",
+          "Fast food"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "vegetables and fruit."
+      },
+      {
+        "q": "Does B smoke?",
+        "options": [
+          "Sometimes",
+          "Always",
+          "Often",
+          "Never"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "never."
+      },
+      {
+        "q": "Does B go to bed early?",
+        "options": [
+          "Sometimes",
+          "Never",
+          "Always",
+          "Rarely"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "sometimes."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "try",
+        "uz": "harakat qilmoq"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "How often do you exercise?",
+      "I always drink water.",
+      "I never smoke.",
+      "Fruit is healthy.",
+      "Fast food is unhealthy."
+    ],
+    "pronunciation_focus": "'healthy' - HEL-thi. 'vegetables' - VEJ-te-blz. 'exercise' - EK-se-sayz.",
+    "question_answer": [
+      {
+        "q": "How often do you exercise?",
+        "model_answer": "Three times a week."
+      },
+      {
+        "q": "Do you eat vegetables?",
+        "model_answer": "Yes, every day."
+      }
+    ],
+    "sentence_construction": [
+      "Say 6 sentences about your habits.",
+      "Ask a friend about habits."
+    ],
+    "short_monologue": "Describe your healthy and unhealthy habits (8 sentences).",
+    "ai_tutor_conversation": "The AI tutor asks about your habits. Answer with adverbs."
+  },
+  "reading": {
+    "title": "Healthy Habits",
+    "text_en": "Jasur has healthy habits. He always gets up early and exercises every morning. He eats vegetables and fruit every day and drinks a lot of water. He never smokes and he rarely eats sweets. He goes to bed at ten. He feels strong and happy.",
+    "text_uz": "Jasurning sog'lom odatlari bor. U doim erta turadi va har ertalab mashq qiladi. U har kuni sabzavot va meva yeydi va ko'p suv ichadi. U hech qachon chekmaydi va kamdan-kam shirinlik yeydi. U o'nda yotadi. U o'zini kuchli va xursand his qiladi.",
+    "key_vocabulary": [
+      "rarely",
+      "strong",
+      "happy"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Jasur's healthy habits."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does he do every morning?",
+        "answer": "Exercises."
+      },
+      {
+        "q": "When does he go to bed?",
+        "answer": "At ten."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Does he smoke?",
+        "answer": "No, never."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U18_L06_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Odatlaringiz haqida 8 gap yozing.",
+    "model_answer": "I always drink water. I usually eat fruit. I often walk. I sometimes eat sweets. I never smoke. I go to bed at ten. I exercise twice a week. I feel good.",
+    "assessment_criteria": [
+      "Uses adverbs",
+      "8 sentences"
+    ],
+    "common_mistakes": [
+      "I exercise never",
+      "more sweet"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U18_L06_MC1",
+        "q": "I ___ drink water.",
+        "options": [
+          "is always",
+          "do always",
+          "always",
+          "alway"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "always."
+      },
+      {
+        "id": "A1_U18_L06_MC2",
+        "q": "I ___ smoke.",
+        "options": [
+          "not",
+          "don't never",
+          "isn't",
+          "never"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "never."
+      },
+      {
+        "id": "A1_U18_L06_MC3",
+        "q": "Fruit is ___.",
+        "options": [
+          "healthy",
+          "healthily",
+          "health",
+          "a health"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "healthy."
+      },
+      {
+        "id": "A1_U18_L06_MC4",
+        "q": "How ___ do you exercise?",
+        "options": [
+          "long",
+          "often",
+          "many",
+          "much"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "How often."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U18_L06_FB1",
+        "sentence": "I ____ drink water. (doim)",
+        "answer": "always",
+        "explanation_uz": "always."
+      },
+      {
+        "id": "A1_U18_L06_FB2",
+        "sentence": "I ____ smoke. (hech qachon)",
+        "answer": "never",
+        "explanation_uz": "never."
+      },
+      {
+        "id": "A1_U18_L06_FB3",
+        "sentence": "Fast food is ____.",
+        "answer": "unhealthy",
+        "explanation_uz": "unhealthy."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U18_L06_SB1",
+        "words": [
+          "I",
+          "always",
+          "drink",
+          "water",
+          "."
+        ],
+        "answer": "I always drink water.",
+        "explanation_uz": "always + fe'l."
+      },
+      {
+        "id": "A1_U18_L06_SB2",
+        "words": [
+          "How",
+          "often",
+          "do",
+          "you",
+          "exercise",
+          "?"
+        ],
+        "answer": "How often do you exercise?",
+        "explanation_uz": "How often ...?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U18_L06_TR1",
+        "direction": "en-uz",
+        "source": "I never smoke.",
+        "answer": "Men hech qachon chekmayman."
+      },
+      {
+        "id": "A1_U18_L06_TR2",
+        "direction": "uz-en",
+        "source": "Meva sog'lom.",
+        "answer": "Fruit is healthy."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U18_L06_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va odatlarni toping."
+    },
+    "speaking_task": {
+      "id": "A1_U18_L06_ST1",
+      "instruction_uz": "Odatlaringiz haqida ayting."
+    },
+    "writing_task": {
+      "id": "A1_U18_L06_WT1",
+      "instruction_uz": "Odatlaringizni yozing.",
+      "model_answer": "I always drink water. I never smoke. I exercise twice a week."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U18_L06_RP1",
+      "scenario": "Doctor",
+      "ai_role": "Doctor",
+      "learner_role": "You",
+      "goal": "Talk about habits",
+      "useful_expressions": [
+        "How often do you ...?",
+        "I usually ...",
+        "I never ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "answered 3 questions",
+        "used adverbs"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U18_L06_RP2",
+      "scenario": "Friend",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Compare habits",
+      "useful_expressions": [
+        "I always ... but you ...",
+        "We both ...",
+        "You should ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "compared 2",
+        "gave advice"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "exercise",
+      "walk",
+      "vegetables",
+      "sweets",
+      "water",
+      "healthy",
+      "unhealthy",
+      "gym",
+      "early",
+      "smoke"
+    ],
+    "main_grammar": "How often ...? always/usually/often/sometimes/never. healthy - unhealthy.",
+    "useful_expressions": [
+      "How often do you exercise?",
+      "I always drink water.",
+      "Fast food is unhealthy."
+    ],
+    "checklist": [
+      "I can talk about my habits",
+      "I use adverbs",
+      "I know healthy/unhealthy words"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Make a healthy week plan.",
+    "Ask 3 people about habits."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

@@ -1,0 +1,732 @@
+{
+  "lesson_id": "A1_U01_L02",
+  "level": "A1",
+  "unit_id": "A1_U01",
+  "lesson_number": 2,
+  "title_en": "My Name Is... (I am)",
+  "title_uz": "Mening ismim... (I am)",
+  "duration_minutes": 12,
+  "topic": "Names and Introductions",
+  "learning_objectives": [
+    {
+      "en": "Say your name with 'My name is' and 'I'm'",
+      "uz": "'My name is' va 'I'm' bilan ismingizni aytish"
+    },
+    {
+      "en": "Ask 'What's your name?'",
+      "uz": "'What's your name?' deb so'rash"
+    },
+    {
+      "en": "Use 'Nice to meet you'",
+      "uz": "'Nice to meet you' iborasini ishlatish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U01_L01"
+  ],
+  "communication_outcome": "You can ask someone's name and tell them yours.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U01_L02_V01",
+      "en": "name",
+      "ipa": "/neɪm/",
+      "pronunciation_uz": "neym",
+      "uz": "ism",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Names and Introductions",
+      "example_en": "My name is Dilnoza.",
+      "example_uz": "Mening ismim Dilnoza.",
+      "collocations": "first name, last name",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L02_V02",
+      "en": "my",
+      "ipa": "/maɪ/",
+      "pronunciation_uz": "may",
+      "uz": "mening",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "Names and Introductions",
+      "example_en": "My name is Sam.",
+      "example_uz": "Mening ismim Sam.",
+      "collocations": "my name, my teacher",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L02_V03",
+      "en": "your",
+      "ipa": "/jɔː/",
+      "pronunciation_uz": "yor",
+      "uz": "sizning, sening",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "Names and Introductions",
+      "example_en": "What's your name?",
+      "example_uz": "Ismingiz nima?",
+      "collocations": "your name, your phone",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L02_V04",
+      "en": "what",
+      "ipa": "/wɒt/",
+      "pronunciation_uz": "vot",
+      "uz": "nima",
+      "part_of_speech": "pronoun",
+      "level": "A1",
+      "topic": "Names and Introductions",
+      "example_en": "What is this?",
+      "example_uz": "Bu nima?",
+      "collocations": "what time, what name",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L02_V05",
+      "en": "I",
+      "ipa": "/aɪ/",
+      "pronunciation_uz": "ay",
+      "uz": "men",
+      "part_of_speech": "pronoun",
+      "level": "A1",
+      "topic": "Names and Introductions",
+      "example_en": "I am a student.",
+      "example_uz": "Men talabaman.",
+      "collocations": "I am, I'm",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L02_V06",
+      "en": "you",
+      "ipa": "/juː/",
+      "pronunciation_uz": "yu",
+      "uz": "siz, sen",
+      "part_of_speech": "pronoun",
+      "level": "A1",
+      "topic": "Names and Introductions",
+      "example_en": "You are late.",
+      "example_uz": "Siz kechikdingiz.",
+      "collocations": "you are, you're",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L02_V07",
+      "en": "am",
+      "ipa": "/æm/",
+      "pronunciation_uz": "em",
+      "uz": "(men) -man",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Names and Introductions",
+      "example_en": "I am happy.",
+      "example_uz": "Men xursandman.",
+      "collocations": "I am = I'm",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L02_V08",
+      "en": "is",
+      "ipa": "/ɪz/",
+      "pronunciation_uz": "iz",
+      "uz": "-dir (u)",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Names and Introductions",
+      "example_en": "His name is Tom.",
+      "example_uz": "Uning ismi Tom.",
+      "collocations": "name is",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L02_V09",
+      "en": "are",
+      "ipa": "/ɑː/",
+      "pronunciation_uz": "a",
+      "uz": "-siz, -san",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Names and Introductions",
+      "example_en": "You are my friend.",
+      "example_uz": "Siz mening do'stimsiz.",
+      "collocations": "you are",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L02_V10",
+      "en": "nice",
+      "ipa": "/naɪs/",
+      "pronunciation_uz": "nays",
+      "uz": "yoqimli",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Names and Introductions",
+      "example_en": "Nice to meet you.",
+      "example_uz": "Tanishganimdan xursandman.",
+      "collocations": "nice to meet you",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L02_V11",
+      "en": "meet",
+      "ipa": "/miːt/",
+      "pronunciation_uz": "mit",
+      "uz": "tanishmoq, uchrashmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Names and Introductions",
+      "example_en": "I meet my friend at five.",
+      "example_uz": "Men do'stim bilan beshda uchrashaman.",
+      "collocations": "meet a friend",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two new students meet on the first day at an English course.",
+    "context_uz": "Ikki yangi talaba ingliz tili kursining birinchi kunida tanishadi.",
+    "speakers": [
+      {
+        "name": "Aziza",
+        "role": "student"
+      },
+      {
+        "name": "Chris",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Aziza",
+        "en": "Hello! I'm Aziza.",
+        "uz": "Salom! Men Azizaman."
+      },
+      {
+        "line": 2,
+        "speaker": "Chris",
+        "en": "Hi, Aziza. My name is Chris.",
+        "uz": "Salom, Aziza. Mening ismim Chris."
+      },
+      {
+        "line": 3,
+        "speaker": "Aziza",
+        "en": "Nice to meet you, Chris.",
+        "uz": "Tanishganimdan xursandman, Chris."
+      },
+      {
+        "line": 4,
+        "speaker": "Chris",
+        "en": "Nice to meet you too. What's your last name?",
+        "uz": "Men ham xursandman. Familiyangiz nima?"
+      },
+      {
+        "line": 5,
+        "speaker": "Aziza",
+        "en": "It's Karimova. And you?",
+        "uz": "Karimova. O'zingiz-chi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Chris",
+        "en": "I'm Chris Walker.",
+        "uz": "Men Chris Walkerman."
+      }
+    ],
+    "key_expressions": [
+      "I'm ...",
+      "My name is ...",
+      "Nice to meet you",
+      "What's your last name?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is the girl's name?",
+        "answer": "Aziza."
+      },
+      {
+        "q": "What is Chris's last name?",
+        "answer": "Walker."
+      },
+      {
+        "q": "What is Aziza's last name?",
+        "answer": "Karimova."
+      }
+    ],
+    "shadowing_task": "Repeat the dialogue line by line. Replace 'Aziza' and 'Chris' with your name and a friend's name."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G002",
+      "pattern": "I am / You are / It is + noun or adjective",
+      "explanation_uz": "'To be' fe'li (am, is, are) o'zbekchadagi '-man, -san, -dir' qo'shimchalariga mos keladi. I am (I'm) = men ...man. You are (You're) = siz ...siz. Qisqa shakl: I'm, you're. Inkor: I'm not. Savol: Are you ...? Inglizchada bu so'z gapda doim kerak, tushirib bo'lmaydi.",
+      "forms": {
+        "positive": "I am Sam. / You are late.",
+        "negative": "I am not Sam. / You are not late.",
+        "question": "Are you Sam? - Yes, I am. / No, I'm not."
+      },
+      "examples": [
+        {
+          "en": "I am Aziza.",
+          "uz": "Men Azizaman."
+        },
+        {
+          "en": "You are my friend.",
+          "uz": "Siz mening do'stimsiz."
+        },
+        {
+          "en": "Are you Chris?",
+          "uz": "Siz Chrissizmi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I Aziza.",
+          "correct": "I am Aziza.",
+          "note_uz": "O'zbek tilida fe'l qo'shimcha sifatida keladi; inglizchada 'am' alohida so'z kerak."
+        },
+        {
+          "incorrect": "My name Chris.",
+          "correct": "My name is Chris.",
+          "note_uz": "'is' tushib qolmasligi kerak."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Complete: I ___ Sam.",
+          "answer": "am"
+        },
+        {
+          "prompt": "Complete: You ___ Anna.",
+          "answer": "are"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Receptionist",
+        "accent": "American"
+      },
+      {
+        "name": "Guest",
+        "accent": "American"
+      }
+    ],
+    "accent": "American English",
+    "script": "Receptionist: Hello. What's your name, please? Guest: My name is Leo Martin. Receptionist: How do you spell your last name? Guest: M-A-R-T-I-N. Receptionist: Thank you, Mr Martin. Nice to meet you. Guest: Nice to meet you too.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U01_L02_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What is the guest's first name?",
+        "options": [
+          "Mark",
+          "Martin",
+          "Tom",
+          "Leo"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "'My name is Leo Martin' - first name Leo."
+      },
+      {
+        "q": "What is his last name?",
+        "options": [
+          "Martin",
+          "Marten",
+          "Leo",
+          "Morton"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Last name: M-A-R-T-I-N."
+      },
+      {
+        "q": "Where are they?",
+        "options": [
+          "In a car",
+          "At a hotel desk",
+          "At home",
+          "In a park"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Receptionist bilan suhbat - hotel/ro'yxatga olish joyi."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "How do you spell...?",
+        "uz": "Bu qanday yoziladi?"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "My name is ...",
+      "I'm ...",
+      "What's your name?",
+      "Nice to meet you.",
+      "Nice to meet you too."
+    ],
+    "pronunciation_focus": "'name' /neɪm/ - the vowel is a long 'ey' sound. 'I'm' /aɪm/ - say 'ay-m'.",
+    "question_answer": [
+      {
+        "q": "What's your name?",
+        "model_answer": "My name is ..."
+      },
+      {
+        "q": "Are you a teacher?",
+        "model_answer": "No, I'm not. I'm a student."
+      }
+    ],
+    "sentence_construction": [
+      "Say your first name and last name.",
+      "Say 'Nice to meet you' to a new person."
+    ],
+    "short_monologue": "Introduce yourself: Hello! My name is ... Nice to meet you.",
+    "ai_tutor_conversation": "The AI tutor plays a new classmate. Introduce yourself, ask its name, and say 'Nice to meet you'."
+  },
+  "reading": {
+    "title": "A New Student",
+    "text_en": "Hello. My name is Aziza. I am a student. My teacher is Mr Green. He is nice. My friend is Chris. He is a student too. We are in class A. Our class is big and nice. Chris and I sit together. We like English and we like our school.",
+    "text_uz": "Salom. Mening ismim Aziza. Men talabaman. O'qituvchim janob Grin. U yoqimli odam. Mening do'stim Chris. U ham talaba. Biz A guruhidamiz. Bizning sinf katta va yaxshi. Chris va men birga o'tiramiz. Biz ingliz tilini yaxshi ko'ramiz va maktabimizni yaxshi ko'ramiz.",
+    "key_vocabulary": [
+      "student",
+      "teacher",
+      "friend",
+      "class"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "Who is the text about?",
+        "answer": "About Aziza, a student."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What is the teacher's name?",
+        "answer": "Mr Green."
+      },
+      {
+        "q": "Who is Aziza's friend?",
+        "answer": "Chris."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Are Aziza and Chris in the same class?",
+        "answer": "Yes, they are in class A."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_reading_v2_p01.zip",
+      "file": "A1_U01_L02_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "O'zingiz haqingizda 3 ta jumla yozing: ismingiz, familiyangiz va 'Nice to meet you'.",
+    "model_answer": "Hello! My name is Ali Rahimov. I'm a student. Nice to meet you.",
+    "assessment_criteria": [
+      "Uses 'My name is' or 'I'm'",
+      "Capital letters for names",
+      "3 sentences"
+    ],
+    "common_mistakes": [
+      "Writing names with small letters (ali)",
+      "Omitting 'is'/'am'"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U01_L02_MC1",
+        "q": "My name ___ Tom.",
+        "options": [
+          "are",
+          "am",
+          "be",
+          "is"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "'name' birlik, 'is' kerak."
+      },
+      {
+        "id": "A1_U01_L02_MC2",
+        "q": "I ___ a student.",
+        "options": [
+          "am",
+          "be",
+          "are",
+          "is"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "'I' bilan 'am' ishlatiladi."
+      },
+      {
+        "id": "A1_U01_L02_MC3",
+        "q": "You ___ my friend.",
+        "options": [
+          "is",
+          "are",
+          "am",
+          "be"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "'You' bilan 'are'."
+      },
+      {
+        "id": "A1_U01_L02_MC4",
+        "q": "Which question asks for a name?",
+        "options": [
+          "Where are you?",
+          "How are you?",
+          "What's your name?",
+          "Who are you from?"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Ism so'rash: What's your name?"
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U01_L02_FB1",
+        "sentence": "My ____ is Sara.",
+        "answer": "name",
+        "explanation_uz": "Ism = name."
+      },
+      {
+        "id": "A1_U01_L02_FB2",
+        "sentence": "I ____ Ali.",
+        "answer": "am",
+        "explanation_uz": "I + am."
+      },
+      {
+        "id": "A1_U01_L02_FB3",
+        "sentence": "Nice to ____ you.",
+        "answer": "meet",
+        "explanation_uz": "Nice to meet you - qotgan ibora."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U01_L02_SB1",
+        "words": [
+          "name",
+          "is",
+          "My",
+          "Sam"
+        ],
+        "answer": "My name is Sam",
+        "explanation_uz": "Tartib: My name is + ism."
+      },
+      {
+        "id": "A1_U01_L02_SB2",
+        "words": [
+          "your",
+          "What's",
+          "name",
+          "?"
+        ],
+        "answer": "What's your name?",
+        "explanation_uz": "Savol: What's your name?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U01_L02_TR1",
+        "direction": "en-uz",
+        "source": "Nice to meet you.",
+        "answer": "Tanishganimdan xursandman."
+      },
+      {
+        "id": "A1_U01_L02_TR2",
+        "direction": "uz-en",
+        "source": "Mening ismim Ali.",
+        "answer": "My name is Ali."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U01_L02_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va mehmonning familiyasini harflab yozing."
+    },
+    "speaking_task": {
+      "id": "A1_U01_L02_ST1",
+      "instruction_uz": "Ismingiz va familiyangizni inglizcha ayting: 'My name is ...'."
+    },
+    "writing_task": {
+      "id": "A1_U01_L02_WT1",
+      "instruction_uz": "Do'stingizga o'zingizni tanishtiruvchi 2 jumla yozing.",
+      "model_answer": "Hi! I'm Ali. Nice to meet you."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U01_L02_RP1",
+      "scenario": "First day at an English class",
+      "ai_role": "Classmate",
+      "learner_role": "New student",
+      "goal": "Introduce yourself and ask a name",
+      "useful_expressions": [
+        "I'm ...",
+        "What's your name?",
+        "Nice to meet you"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Says own name",
+        "Asks classmate's name",
+        "Uses 'Nice to meet you'"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U01_L02_RP2",
+      "scenario": "Hotel check-in",
+      "ai_role": "Receptionist",
+      "learner_role": "Guest",
+      "goal": "Say your name and spell it",
+      "useful_expressions": [
+        "My name is ...",
+        "How do you spell...?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Gives name",
+        "Spells last name"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "name",
+      "my",
+      "your",
+      "what",
+      "I",
+      "you",
+      "am",
+      "is",
+      "are",
+      "nice",
+      "meet"
+    ],
+    "main_grammar": "I am / You are / It is; My name is ...",
+    "useful_expressions": [
+      "My name is ...",
+      "I'm ...",
+      "What's your name?",
+      "Nice to meet you"
+    ],
+    "checklist": [
+      "I can say my name",
+      "I can ask a name",
+      "I use am/is/are correctly"
+    ]
+  },
+  "homework": [
+    "Introduce yourself aloud 3 times.",
+    "Write 5 sentences with 'I am'/'You are'."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

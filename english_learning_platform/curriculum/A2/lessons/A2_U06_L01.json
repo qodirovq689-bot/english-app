@@ -1,0 +1,751 @@
+{
+  "lesson_id": "A2_U06_L01",
+  "level": "A2",
+  "unit_id": "A2_U06",
+  "lesson_number": 1,
+  "title_en": "The Tallest, the Biggest",
+  "title_uz": "Eng baland, eng katta",
+  "duration_minutes": 12,
+  "topic": "Superlatives with -est",
+  "learning_objectives": [
+    {
+      "en": "Review and use: superlatives with -est",
+      "uz": "Takrorlash va qo'llash: superlatives with -est"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your A1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "A2_U05_L08"
+  ],
+  "communication_outcome": "You can handle a real-life situation: superlatives with -est.",
+  "vocabulary": [
+    {
+      "vocab_id": "A2_U06_L01_V01",
+      "en": "tall",
+      "ipa": "/tɔːl/",
+      "pronunciation_uz": "tool",
+      "uz": "baland",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Superlatives with -est",
+      "example_en": "This is a tall tower.",
+      "example_uz": "Bu baland minora.",
+      "collocations": "a tall man",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U06_L01_V02",
+      "en": "the tallest",
+      "ipa": "/ðə ˈtɔːlɪst/",
+      "pronunciation_uz": "dhe toolist",
+      "uz": "eng baland",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Superlatives with -est",
+      "example_en": "It's the tallest building.",
+      "example_uz": "Bu eng baland bino.",
+      "collocations": "the tallest tree",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U06_L01_V03",
+      "en": "the longest",
+      "ipa": "/ðə ˈlɒŋɡɪst/",
+      "pronunciation_uz": "dhe longgist",
+      "uz": "eng uzun",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Superlatives with -est",
+      "example_en": "The Nile is the longest river.",
+      "example_uz": "Nil eng uzun daryo.",
+      "collocations": "the longest road",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U06_L01_V04",
+      "en": "the biggest",
+      "ipa": "/ðə ˈbɪɡɪst/",
+      "pronunciation_uz": "dhe bigist",
+      "uz": "eng katta",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Superlatives with -est",
+      "example_en": "It's the biggest city.",
+      "example_uz": "Bu eng katta shahar.",
+      "collocations": "the biggest room",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U06_L01_V05",
+      "en": "the smallest",
+      "ipa": "/ðə ˈsmɔːlɪst/",
+      "pronunciation_uz": "dhe smoolist",
+      "uz": "eng kichik",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Superlatives with -est",
+      "example_en": "It's the smallest room.",
+      "example_uz": "Bu eng kichik xona.",
+      "collocations": "the smallest country",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U06_L01_V06",
+      "en": "the oldest",
+      "ipa": "/ðə ˈəʊldɪst/",
+      "pronunciation_uz": "dhe ouldist",
+      "uz": "eng qadimiy",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Superlatives with -est",
+      "example_en": "It's the oldest mosque.",
+      "example_uz": "Bu eng qadimiy masjid.",
+      "collocations": "the oldest city",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U06_L01_V07",
+      "en": "the youngest",
+      "ipa": "/ðə ˈjʌŋɡɪst/",
+      "pronunciation_uz": "dhe yanggist",
+      "uz": "eng yosh",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Superlatives with -est",
+      "example_en": "He's the youngest.",
+      "example_uz": "U eng yoshi.",
+      "collocations": "the youngest child",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U06_L01_V08",
+      "en": "the cheapest",
+      "ipa": "/ðə ˈtʃiːpɪst/",
+      "pronunciation_uz": "dhe chiipist",
+      "uz": "eng arzon",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Superlatives with -est",
+      "example_en": "This is the cheapest.",
+      "example_uz": "Bu eng arzoni.",
+      "collocations": "the cheapest hotel",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U06_L01_V09",
+      "en": "the easiest",
+      "ipa": "/ðə ˈiːziɪst/",
+      "pronunciation_uz": "dhe iiziist",
+      "uz": "eng oson",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Superlatives with -est",
+      "example_en": "It's the easiest test.",
+      "example_uz": "Bu eng oson test.",
+      "collocations": "the easiest way",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U06_L01_V10",
+      "en": "river",
+      "ipa": "/ˈrɪvə/",
+      "pronunciation_uz": "rive",
+      "uz": "daryo",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Superlatives with -est",
+      "example_en": "The river is long.",
+      "example_uz": "Daryo uzun.",
+      "collocations": "a long river",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U06_L01_V11",
+      "en": "building",
+      "ipa": "/ˈbɪldɪŋ/",
+      "pronunciation_uz": "bilding",
+      "uz": "bino",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Superlatives with -est",
+      "example_en": "It's a tall building.",
+      "example_uz": "Bu baland bino.",
+      "collocations": "an old building",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U06_L01_V12",
+      "en": "in the world",
+      "ipa": "/ɪn ðə wɜːld/",
+      "pronunciation_uz": "in dhe weeld",
+      "uz": "dunyoda",
+      "part_of_speech": "phrase",
+      "level": "A2",
+      "topic": "Superlatives with -est",
+      "example_en": "It's the biggest in the world.",
+      "example_uz": "U dunyodagi eng kattasi.",
+      "collocations": "in the world",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two students prepare a quiz about their city.",
+    "context_uz": "Ikki talaba shahri haqida viktorina tayyorlaydi.",
+    "speakers": [
+      {
+        "name": "Alina",
+        "role": "student"
+      },
+      {
+        "name": "Bek",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Alina",
+        "en": "Let's write a quiz. What's the oldest building in our city?",
+        "uz": "Viktorina yozaylik. Shaharimizdagi eng qadimiy bino qaysi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Bek",
+        "en": "The Kalon Mosque, I think. And the tallest building is the TV tower.",
+        "uz": "Menimcha Kalon masjidi. Eng baland bino esa televizion minora."
+      },
+      {
+        "line": 3,
+        "speaker": "Alina",
+        "en": "What's the longest street?",
+        "uz": "Eng uzun ko'cha qaysi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Bek",
+        "en": "Main Street. It's also the busiest and the noisiest.",
+        "uz": "Asosiy ko'cha. U eng gavjum va eng shovqinli ham."
+      },
+      {
+        "line": 5,
+        "speaker": "Alina",
+        "en": "Which is the cheapest hotel?",
+        "uz": "Qaysi mehmonxona eng arzon?"
+      },
+      {
+        "line": 6,
+        "speaker": "Bek",
+        "en": "The Silk Road Hostel. It's the cheapest and the nicest in the old town.",
+        "uz": "Silk Road hostel. U eng arzon va eski shahardagi eng yoqimlisi."
+      }
+    ],
+    "key_expressions": [
+      "What's the oldest building?",
+      "It's the tallest in the city.",
+      "It's the cheapest and the nicest."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is the oldest building?",
+        "answer": "The Kalon Mosque."
+      },
+      {
+        "q": "What is the busiest street?",
+        "answer": "Main Street."
+      },
+      {
+        "q": "Which hotel is cheapest?",
+        "answer": "The Silk Road Hostel."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A2_G041",
+      "pattern": "the + adjective + -est (+ in/of); spelling: big - biggest, easy - easiest, nice - nicest",
+      "explanation_uz": "Eng yuqori daraja: the + sifat + -est. Qisqa sifatlar: tall - the tallest, long - the longest. Imlo: nice - the nicest, big - the biggest, easy - the easiest. Joy/guruh: in the world, in my class, of all. Doim the bilan.",
+      "forms": {
+        "positive": "This is the tallest building in the city.",
+        "negative": "It isn't the biggest. It isn't the cheapest of all.",
+        "question": "Which is the longest river? Who is the youngest in your family?"
+      },
+      "examples": [
+        {
+          "en": "This is the tallest building in the city.",
+          "uz": "Bu shahardagi eng baland bino."
+        },
+        {
+          "en": "She is the youngest in my family.",
+          "uz": "U oilamizdagi eng kichigi."
+        },
+        {
+          "en": "It's the cheapest shop of all.",
+          "uz": "Bu hammasidan eng arzon do'kon."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "This is the most tall building.",
+          "correct": "This is the tallest building.",
+          "note_uz": "Qisqa: -est."
+        },
+        {
+          "incorrect": "It is tallest.",
+          "correct": "It is the tallest.",
+          "note_uz": "the kerak."
+        },
+        {
+          "incorrect": "The biggest of the city.",
+          "correct": "The biggest in the city.",
+          "note_uz": "in + joy."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "tallest / the / building / this / is",
+          "answer": "This is the tallest building."
+        },
+        {
+          "prompt": "youngest / the / she / in / is / family",
+          "answer": "She is the youngest in the family."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Which is the longest river in the world? B: I think it's the Nile. A: And what's the tallest mountain? B: Everest, of course. A: Which is the biggest country? B: Russia.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A2_audio_p02_a.zip",
+      "file": "A2_U06_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Longest river?",
+        "options": [
+          "The Nile",
+          "The Volga",
+          "The Amazon",
+          "The Danube"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Nile."
+      },
+      {
+        "q": "Tallest mountain?",
+        "options": [
+          "Mont Blanc",
+          "Everest",
+          "K2",
+          "Elbrus"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Everest."
+      },
+      {
+        "q": "Biggest country?",
+        "options": [
+          "China",
+          "USA",
+          "Russia",
+          "Canada"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Russia."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "This is the tallest building in the city.",
+        "uz": "Bu shahardagi eng baland bino."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Let's write a quiz. What's the oldest building in our city?",
+      "What's the tallest building?",
+      "It's the cheapest shop."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What is the oldest building?",
+        "model_answer": "The Kalon Mosque."
+      },
+      {
+        "q": "What is the busiest street?",
+        "model_answer": "Main Street."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: ask and answer quiz questions with superlatives"
+  },
+  "reading": {
+    "title": "My Family",
+    "text_en": "I'm the youngest in my family. My brother is the oldest, and my sister is the tallest. My grandfather is the oldest person in our street. Our house isn't the biggest, but it's the nicest because it has the biggest garden. I think my family is the happiest in the world. My grandfather tells the funniest stories at dinner, and we all laugh a lot. My brother is the strongest, so he carries the heaviest bags. I am the luckiest person because I have such a kind family.",
+    "text_uz": "Men oilamizdagi eng kichigiman. Akam eng kattasi, opam esa eng baland bo'yli. Bobom ko'chamizdagi eng keksa odam. Uyimiz eng katta emas, lekin eng yoqimli, chunki eng katta bog'imiz bor. Menimcha oilam dunyodagi eng baxtli oila. Bobom kechki ovqatda eng kulgili hikoyalarni aytadi va hammamiz ko'p kulamiz. Akam eng kuchli, shuning uchun eng og'ir sumkalarni u ko'taradi. Men eng omadli odamman, chunki mehribon oilam bor.",
+    "key_vocabulary": [
+      "garden",
+      "happiest",
+      "grandfather"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "The writer's family."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Who is the oldest?",
+        "answer": "His brother."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Who is the tallest?",
+        "answer": "His sister."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A2_reading_v2_p03.zip",
+      "file": "A2_U06_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 6 sentences about the tallest, biggest, oldest things you know.",
+    "model_answer": "The tallest building in my city is the TV tower. The oldest mosque is in the old town. The biggest park is in the centre. The longest street is Main Street. The cheapest shop is near my house. My brother is the youngest.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "This is the most tall building.",
+      "It is tallest."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A2_U06_L01_MC1",
+        "q": "It's the ___ building.",
+        "options": [
+          "tallest",
+          "taller",
+          "most tall",
+          "tallest of"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "tallest."
+      },
+      {
+        "id": "A2_U06_L01_MC2",
+        "q": "He's the ___ in my class.",
+        "options": [
+          "younger",
+          "youngest",
+          "young",
+          "most young"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "youngest."
+      },
+      {
+        "id": "A2_U06_L01_MC3",
+        "q": "It's the biggest ___ the world.",
+        "options": [
+          "on",
+          "of",
+          "in",
+          "at"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "in."
+      },
+      {
+        "id": "A2_U06_L01_MC4",
+        "q": "This is the ___ way.",
+        "options": [
+          "easier",
+          "easyest",
+          "most easy",
+          "easiest"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "easiest."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A2_U06_L01_FB1",
+        "sentence": "It's the ____ building.",
+        "answer": "tallest",
+        "explanation_uz": "tallest."
+      },
+      {
+        "id": "A2_U06_L01_FB2",
+        "sentence": "She's the ____ in my family.",
+        "answer": "youngest",
+        "explanation_uz": "youngest."
+      },
+      {
+        "id": "A2_U06_L01_FB3",
+        "sentence": "It's the biggest ____ the city.",
+        "answer": "in",
+        "explanation_uz": "in."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A2_U06_L01_SB1",
+        "words": [
+          "This",
+          "is",
+          "the",
+          "tallest",
+          "building",
+          "."
+        ],
+        "answer": "This is the tallest building.",
+        "explanation_uz": "the + adjective-est"
+      },
+      {
+        "id": "A2_U06_L01_SB2",
+        "words": [
+          "She",
+          "is",
+          "the",
+          "youngest",
+          "in",
+          "my",
+          "family",
+          "."
+        ],
+        "answer": "She is the youngest in my family.",
+        "explanation_uz": "the youngest in"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A2_U06_L01_TR1",
+        "direction": "en-uz",
+        "source": "It's the oldest city in the world.",
+        "answer": "Bu dunyodagi eng qadimiy shahar."
+      },
+      {
+        "id": "A2_U06_L01_TR2",
+        "direction": "uz-en",
+        "source": "U eng arzon do'kon.",
+        "answer": "It's the cheapest shop."
+      }
+    ],
+    "listening_task": {
+      "id": "A2_U06_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "A2_U06_L01_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "A2_U06_L01_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "The tallest building in my city is the TV tower."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A2_U06_L01_RP1",
+      "scenario": "Quiz",
+      "ai_role": "Classmate",
+      "learner_role": "You",
+      "goal": "Ask quiz questions",
+      "useful_expressions": [
+        "What's the tallest ...?",
+        "Which is the oldest ...?",
+        "It's the ... in ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 3 questions",
+        "used the + -est"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A2_U06_L01_RP2",
+      "scenario": "Family",
+      "ai_role": "Classmate",
+      "learner_role": "You",
+      "goal": "Compare family",
+      "useful_expressions": [
+        "I'm the youngest.",
+        "My brother is the oldest.",
+        "She is the tallest."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "used 3 superlatives",
+        "used in"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "tall",
+      "the tallest",
+      "the longest",
+      "the biggest",
+      "the smallest",
+      "the oldest",
+      "the youngest",
+      "the cheapest",
+      "the easiest",
+      "river",
+      "building",
+      "in the world"
+    ],
+    "main_grammar": "Superlatives: the + adjective + -est (in/of).",
+    "useful_expressions": [
+      "What's the tallest building?",
+      "It's the cheapest shop.",
+      "She's the youngest in my family."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

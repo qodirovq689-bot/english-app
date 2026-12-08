@@ -1,0 +1,761 @@
+{
+  "lesson_id": "C1_U19_L02",
+  "level": "C1",
+  "unit_id": "C1_U19",
+  "lesson_number": 2,
+  "title_en": "Implicature and Irony",
+  "title_uz": "Ishora va kinoya",
+  "duration_minutes": 12,
+  "topic": "implicature and irony",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: implicature and irony",
+      "uz": "Grammatikani qo'llash: implicature and irony"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U19_L01"
+  ],
+  "communication_outcome": "You can talk and write about: implicature and irony.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U19_L02_V01",
+      "en": "imply",
+      "ipa": "/ɪmˈplaɪ/",
+      "pronunciation_uz": "implay",
+      "uz": "nazarda tutmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "implicature and irony",
+      "example_en": "What do you imply?",
+      "example_uz": "Nimani nazarda tutyapsiz?",
+      "collocations": "imply criticism",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U19_L02_V02",
+      "en": "infer",
+      "ipa": "/ɪnˈfɜː/",
+      "pronunciation_uz": "infyor",
+      "uz": "xulosa qilmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "implicature and irony",
+      "example_en": "Infer the meaning.",
+      "example_uz": "Ma'noni xulosa qiling.",
+      "collocations": "infer from context",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U19_L02_V03",
+      "en": "irony",
+      "ipa": "/ˈaɪrəni/",
+      "pronunciation_uz": "ayreni",
+      "uz": "kinoya",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "implicature and irony",
+      "example_en": "Heavy irony.",
+      "example_uz": "Kuchli kinoya.",
+      "collocations": "dramatic irony",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U19_L02_V04",
+      "en": "sarcasm",
+      "ipa": "/ˈsɑːkæzəm/",
+      "pronunciation_uz": "saakezm",
+      "uz": "achchiq kesatiq",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "implicature and irony",
+      "example_en": "Dry sarcasm.",
+      "example_uz": "Quruq kesatiq.",
+      "collocations": "biting sarcasm",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U19_L02_V05",
+      "en": "understatement",
+      "ipa": "/ˌʌndəˈsteɪtmənt/",
+      "pronunciation_uz": "anderstetment",
+      "uz": "kamsitib aytish",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "implicature and irony",
+      "example_en": "A classic understatement.",
+      "example_uz": "Klassik kamsitib aytish.",
+      "collocations": "a masterpiece of understatement",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U19_L02_V06",
+      "en": "hint",
+      "ipa": "/hɪnt/",
+      "pronunciation_uz": "xint",
+      "uz": "ishora",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "implicature and irony",
+      "example_en": "Drop a hint.",
+      "example_uz": "Ishora qilmoq.",
+      "collocations": "take the hint",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U19_L02_V07",
+      "en": "tone",
+      "ipa": "/təʊn/",
+      "pronunciation_uz": "toun",
+      "uz": "ohang",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "implicature and irony",
+      "example_en": "Her tone changed.",
+      "example_uz": "Uning ohangi o'zgardi.",
+      "collocations": "tone of voice",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U19_L02_V08",
+      "en": "subtle",
+      "ipa": "/ˈsʌtl/",
+      "pronunciation_uz": "satl",
+      "uz": "nozik",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "implicature and irony",
+      "example_en": "A subtle hint.",
+      "example_uz": "Nozik ishora.",
+      "collocations": "subtle difference",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U19_L02_V09",
+      "en": "deadpan",
+      "ipa": "/ˈdedpæn/",
+      "pronunciation_uz": "dedpen",
+      "uz": "jiddiy qiyofada",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "implicature and irony",
+      "example_en": "Deadpan humour.",
+      "example_uz": "Jiddiy qiyofadagi hazil.",
+      "collocations": "deadpan delivery",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U19_L02_V10",
+      "en": "read between the lines",
+      "ipa": "/riːd bɪˈtwiːn ðə laɪnz/",
+      "pronunciation_uz": "riid bitviin di laynz",
+      "uz": "satr orasini o'qimoq",
+      "part_of_speech": "idiom",
+      "level": "C1",
+      "topic": "implicature and irony",
+      "example_en": "Read between the lines.",
+      "example_uz": "Satr orasini o'qing.",
+      "collocations": "learn to read between the lines",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U19_L02_V11",
+      "en": "literally",
+      "ipa": "/ˈlɪtərəli/",
+      "pronunciation_uz": "literali",
+      "uz": "so'zma-so'z",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "implicature and irony",
+      "example_en": "Take it literally.",
+      "example_uz": "Uni so'zma-so'z oling.",
+      "collocations": "not meant literally",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U19_L02_V12",
+      "en": "diplomatic",
+      "ipa": "/ˌdɪpləˈmætɪk/",
+      "pronunciation_uz": "diplomatik",
+      "uz": "nozik muomalali",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "implicature and irony",
+      "example_en": "A diplomatic answer.",
+      "example_uz": "Nozik muomalali javob.",
+      "collocations": "diplomatic reply",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two friends discuss a disappointing presentation.",
+    "context_uz": "Ikki do'st ko'ngilsiz taqdimotni muhokama qiladi.",
+    "speakers": [
+      {
+        "name": "Nodira",
+        "role": "presenter"
+      },
+      {
+        "name": "Ben",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Nodira",
+        "en": "How was my presentation? Be honest.",
+        "uz": "Taqdimotim qanday edi? Rost ayting."
+      },
+      {
+        "line": 2,
+        "speaker": "Ben",
+        "en": "Well, it was not exactly a triumph, but the slides were nice.",
+        "uz": "Xo'sh, bu aniq g'alaba emas edi, lekin slaydlar yaxshi edi."
+      },
+      {
+        "line": 3,
+        "speaker": "Nodira",
+        "en": "I can read between the lines. You mean it was poor.",
+        "uz": "Satr orasini o'qiy olaman. Yomon edi demoqchisiz."
+      },
+      {
+        "line": 4,
+        "speaker": "Ben",
+        "en": "I would not say that. It could have gone better.",
+        "uz": "Buni aytmagan bo'lardim. Yaxshiroq o'tishi mumkin edi."
+      },
+      {
+        "line": 5,
+        "speaker": "Nodira",
+        "en": "Yes, and the projector failing was a nice touch. Really smooth.",
+        "uz": "Ha, va proyektor ishdan chiqishi chiroyli tus berdi. Juda silliq."
+      },
+      {
+        "line": 6,
+        "speaker": "Ben",
+        "en": "Your deadpan irony is excellent. Next time, we test it first.",
+        "uz": "Sizning jiddiy kinoyangiz a'lo. Keyingi safar avval sinaymiz."
+      }
+    ],
+    "key_expressions": [
+      "How was my presentation? Be honest.",
+      "I can read between the lines. You mean it was poor.",
+      "Yes, and the projector failing was a nice touch. Really smooth."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What did Ben say first?",
+        "answer": "Not exactly a triumph."
+      },
+      {
+        "q": "What can Nodira do?",
+        "answer": "Read between the lines."
+      },
+      {
+        "q": "What failed?",
+        "answer": "The projector."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G690",
+      "pattern": "understanding what is implied rather than said: irony, understatement, hedged criticism; phrases such as not exactly, could be better, that went well, I would not say that",
+      "explanation_uz": "Implicature - aytilmagan, lekin nazarda tutilgan ma'no. Kinoya (irony) aytilganning teskarisini bildiradi: That went well! (aslida yomon). Understatement: Not exactly my best work. Ohangga e'tibor bering.",
+      "forms": {
+        "positive": "That could have gone better.",
+        "negative": "It was not exactly a triumph.",
+        "question": "Would you call that a success?"
+      },
+      "examples": [
+        {
+          "en": "That could have gone better.",
+          "uz": "Bu yaxshiroq o'tishi mumkin edi."
+        },
+        {
+          "en": "It was not exactly a triumph.",
+          "uz": "Bu aniq g'alaba emas edi."
+        },
+        {
+          "en": "Well, that went well!",
+          "uz": "Xo'sh, bu juda yaxshi o'tdi! (kinoya)"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "It was not exact a triumph.",
+          "correct": "It was not exactly a triumph.",
+          "note_uz": "exactly."
+        },
+        {
+          "incorrect": "That could went better.",
+          "correct": "That could have gone better.",
+          "note_uz": "could have gone."
+        },
+        {
+          "incorrect": "I would not saying that.",
+          "correct": "I would not say that.",
+          "note_uz": "say."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "could / that / have / gone / better",
+          "answer": "that could have gone better"
+        },
+        {
+          "prompt": "not / was / exactly / it / a / triumph",
+          "answer": "it was not exactly a triumph"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Well, it was not exactly a triumph, but the slides were nice. I would not say that. It could have gone better. Your deadpan irony is excellent. Next time, we test it first.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p04_c.zip",
+      "file": "C1_U19_L02_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Ben's tone?",
+        "options": [
+          "Rude",
+          "Silent",
+          "Diplomatic",
+          "Angry"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "diplomatic."
+      },
+      {
+        "q": "Nodira's remark was?",
+        "options": [
+          "Formal",
+          "Literal",
+          "Sad",
+          "Ironic"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "ironic."
+      },
+      {
+        "q": "What failed?",
+        "options": [
+          "Projector",
+          "Phone",
+          "Light bulb",
+          "Door"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "projector."
+      },
+      {
+        "q": "Next step?",
+        "options": [
+          "Sleep",
+          "Test first",
+          "Quit",
+          "Cancel"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "test first."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "That could have gone better.",
+        "uz": "Bu yaxshiroq o'tishi mumkin edi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "How was my presentation? Be honest.",
+      "It was not exactly a triumph.",
+      "I would not say that."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What did Ben say first?",
+        "model_answer": "Not exactly a triumph."
+      },
+      {
+        "q": "What can Nodira do?",
+        "model_answer": "Read between the lines."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: read implied meaning"
+  },
+  "reading": {
+    "title": "Meaning Beyond Words",
+    "text_en": "Much of communication depends on what is implied rather than stated. When a colleague calls a poor result not exactly a triumph, the listener must infer that it was disappointing. Irony says the opposite of what is meant, often with a deadpan tone, while understatement plays a problem down. Reading between the lines requires attention to tone, context and what the speaker avoids saying. A similar effect arises when a teacher remarks that a draft has potential, which may politely signal that substantial revision is still required. Competent listeners learn to weigh such remarks against facial expression and past behaviour, because the literal words alone can be seriously misleading. Missing these signals, however, can easily lead to misunderstandings in both personal and professional life.",
+    "text_uz": "Muloqotning katta qismi aytilganidan ko'ra nazarda tutilganga bog'liq. Hamkasb yomon natijani aniq g'alaba emas deb atasa, tinglovchi uning ko'ngilsiz bo'lganini xulosa qilishi kerak. Kinoya nazarda tutilganning teskarisini aytadi, ko'pincha jiddiy ohangda, kamsitib aytish esa muammoni kichraytiradi. Satr orasini o'qish ohangga, kontekstga va so'zlovchi aytishdan qochgan narsaga e'tibor berishni talab qiladi. Shunga o'xshash ta'sir o'qituvchi qoralamada imkoniyat bor desa paydo bo'ladi, bu muloyimlik bilan hali jiddiy qayta ishlash kerakligini bildirishi mumkin. Malakali tinglovchilar bunday izohlarni yuz ifodasi va o'tmishdagi xatti-harakatlarga solishtirishni o'rganadi, chunki faqat so'zlarning o'zi jiddiy adashtirishi mumkin. Biroq bu signallarni o'tkazib yuborish shaxsiy va kasbiy hayotda oson tushunmovchiliklarga olib kelishi mumkin.",
+    "key_vocabulary": [
+      "implied",
+      "infer",
+      "tone"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Implied meaning."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What must the listener do?",
+        "answer": "Infer the meaning."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What does irony do?",
+        "answer": "Says the opposite."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p12.zip",
+      "file": "C1_U19_L02_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 5 sentences using understatement or irony.",
+    "model_answer": "It was not exactly a triumph. That could have gone better. I would not say that. Well, that went well! You must read between the lines.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "It was not exact a triumph.",
+      "That could went better."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U19_L02_MC1",
+        "q": "It was not ___ a triumph.",
+        "options": [
+          "exact",
+          "exacting",
+          "exactly",
+          "exactness"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "exactly."
+      },
+      {
+        "id": "C1_U19_L02_MC2",
+        "q": "That could have ___ better.",
+        "options": [
+          "go",
+          "went",
+          "going",
+          "gone"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "gone."
+      },
+      {
+        "id": "C1_U19_L02_MC3",
+        "q": "Irony says the ___ of the meaning.",
+        "options": [
+          "opposite",
+          "sound",
+          "same",
+          "price"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "opposite."
+      },
+      {
+        "id": "C1_U19_L02_MC4",
+        "q": "Read between the ___.",
+        "options": [
+          "pages",
+          "lines",
+          "walls",
+          "words"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "lines."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U19_L02_FB1",
+        "sentence": "It was not ____ a triumph. (exactly)",
+        "answer": "exactly",
+        "explanation_uz": "exactly."
+      },
+      {
+        "id": "C1_U19_L02_FB2",
+        "sentence": "That could have ____ better. (gone)",
+        "answer": "gone",
+        "explanation_uz": "gone."
+      },
+      {
+        "id": "C1_U19_L02_FB3",
+        "sentence": "I would not ____ that. (say)",
+        "answer": "say",
+        "explanation_uz": "say."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U19_L02_SB1",
+        "words": [
+          "It",
+          "was",
+          "not",
+          "exactly",
+          "a",
+          "triumph",
+          "."
+        ],
+        "answer": "It was not exactly a triumph.",
+        "explanation_uz": "understatement"
+      },
+      {
+        "id": "C1_U19_L02_SB2",
+        "words": [
+          "That",
+          "could",
+          "have",
+          "gone",
+          "better",
+          "."
+        ],
+        "answer": "That could have gone better.",
+        "explanation_uz": "hedge"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U19_L02_TR1",
+        "direction": "en-uz",
+        "source": "It was not exactly a triumph, but the effort was clear.",
+        "answer": "Bu aniq g'alaba emas edi, lekin harakat sezilib turardi."
+      },
+      {
+        "id": "C1_U19_L02_TR2",
+        "direction": "uz-en",
+        "source": "Satr orasini o'qishni o'rganing.",
+        "answer": "Learn to read between the lines."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U19_L02_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U19_L02_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U19_L02_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "It was not exactly a triumph."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U19_L02_RP1",
+      "scenario": "Friends",
+      "ai_role": "Speaker",
+      "learner_role": "You",
+      "goal": "Give a diplomatic opinion",
+      "useful_expressions": [
+        "not exactly",
+        "could have gone better",
+        "I would not say that"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "tactful"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U19_L02_RP2",
+      "scenario": "Friends",
+      "ai_role": "Listener",
+      "learner_role": "You",
+      "goal": "Infer the meaning",
+      "useful_expressions": [
+        "read between the lines",
+        "tone",
+        "infer"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "curious"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "imply",
+      "infer",
+      "irony",
+      "sarcasm",
+      "understatement",
+      "hint",
+      "tone",
+      "subtle",
+      "deadpan",
+      "read between the lines",
+      "literally",
+      "diplomatic"
+    ],
+    "main_grammar": "understanding implied meaning.",
+    "useful_expressions": [
+      "It was not exactly a triumph.",
+      "I would not say that.",
+      "Read between the lines."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

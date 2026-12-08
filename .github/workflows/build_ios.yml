@@ -1,0 +1,39 @@
+name: Build iOS (iPhone IPA)
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build_ios_ipa:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+
+      - name: Install Dart dependencies
+        run: flutter pub get
+
+      - name: Analyze and run Flutter tests
+        run: |
+          flutter analyze --no-fatal-infos --no-fatal-warnings
+          flutter test
+
+      - name: Build unsigned iOS app
+        run: flutter build ios --release --no-codesign
+
+      - name: Package unsigned IPA for sideloading / Xcode signing
+        run: |
+          mkdir -p build/ipa/Payload
+          cp -r build/ios/iphoneos/Runner.app build/ipa/Payload/
+          cd build/ipa
+          zip -r EnglishLearningApp_unsigned.ipa Payload
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: EnglishLearningApp-iOS-IPA
+          path: build/ipa/EnglishLearningApp_unsigned.ipa

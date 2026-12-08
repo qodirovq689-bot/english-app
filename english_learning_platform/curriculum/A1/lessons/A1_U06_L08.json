@@ -1,0 +1,735 @@
+{
+  "lesson_id": "A1_U06_L08",
+  "level": "A1",
+  "unit_id": "A1_U06",
+  "lesson_number": 8,
+  "title_en": "At the Café: Review and Real Life",
+  "title_uz": "Kafeda: takrorlash va hayotiy topshiriq",
+  "duration_minutes": 12,
+  "topic": "Unit review: café tasks",
+  "learning_objectives": [
+    {
+      "en": "Review polite requests and offers",
+      "uz": "Muloyim so'rov va takliflarni takrorlash"
+    },
+    {
+      "en": "Combine ordering, prices and paying",
+      "uz": "Buyurtma, narx va to'lovni birlashtirish"
+    },
+    {
+      "en": "Complete a full café conversation",
+      "uz": "To'liq kafe suhbatini bajarish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U06_L07"
+  ],
+  "communication_outcome": "You can handle a whole visit to a café in English.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U06_L08_V01",
+      "en": "order",
+      "ipa": "/ˈɔːdə/",
+      "pronunciation_uz": "oode",
+      "uz": "buyurtma bermoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Unit review: café tasks",
+      "example_en": "I'd like to order now.",
+      "example_uz": "Men hozir buyurtma bermoqchiman.",
+      "collocations": "place an order",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L08_V02",
+      "en": "menu",
+      "ipa": "/ˈmenjuː/",
+      "pronunciation_uz": "menyu",
+      "uz": "menyu",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit review: café tasks",
+      "example_en": "Could I see the menu?",
+      "example_uz": "Menyuni ko'rsam bo'ladimi?",
+      "collocations": "the menu",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L08_V03",
+      "en": "coffee",
+      "ipa": "/ˈkɒfi/",
+      "pronunciation_uz": "kofi",
+      "uz": "qahva",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit review: café tasks",
+      "example_en": "I'd like a coffee.",
+      "example_uz": "Men qahva xohlayman.",
+      "collocations": "a coffee",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L08_V04",
+      "en": "sandwich",
+      "ipa": "/ˈsænwɪdʒ/",
+      "pronunciation_uz": "senwidj",
+      "uz": "sendvich",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit review: café tasks",
+      "example_en": "I'd like a ham sandwich.",
+      "example_uz": "Men dudlangan go'shtli sendvich xohlayman.",
+      "collocations": "a sandwich",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L08_V05",
+      "en": "how much",
+      "ipa": "/haʊ ˈmʌtʃ/",
+      "pronunciation_uz": "hau mach",
+      "uz": "qancha",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Unit review: café tasks",
+      "example_en": "How much is it?",
+      "example_uz": "U qancha turadi?",
+      "collocations": "how much is",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L08_V06",
+      "en": "please",
+      "ipa": "/pliːz/",
+      "pronunciation_uz": "pliiz",
+      "uz": "iltimos",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Unit review: café tasks",
+      "example_en": "A tea, please.",
+      "example_uz": "Choy, iltimos.",
+      "collocations": "yes, please",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L08_V07",
+      "en": "thank you",
+      "ipa": "/ˈθæŋk juː/",
+      "pronunciation_uz": "thenk yuu",
+      "uz": "rahmat",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Unit review: café tasks",
+      "example_en": "Thank you very much.",
+      "example_uz": "Katta rahmat.",
+      "collocations": "thank you for",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L08_V08",
+      "en": "bill",
+      "ipa": "/bɪl/",
+      "pronunciation_uz": "bil",
+      "uz": "hisob",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit review: café tasks",
+      "example_en": "Can I have the bill?",
+      "example_uz": "Hisobni olsam bo'ladimi?",
+      "collocations": "the bill",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L08_V09",
+      "en": "table",
+      "ipa": "/ˈteɪbl/",
+      "pronunciation_uz": "teybl",
+      "uz": "stol",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit review: café tasks",
+      "example_en": "A table for two, please.",
+      "example_uz": "Ikki kishilik stol, iltimos.",
+      "collocations": "a table",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L08_V10",
+      "en": "delicious",
+      "ipa": "/dɪˈlɪʃəs/",
+      "pronunciation_uz": "dilishes",
+      "uz": "mazali",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Unit review: café tasks",
+      "example_en": "The soup is delicious.",
+      "example_uz": "Sho'rva mazali.",
+      "collocations": "delicious food",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two friends spend an hour at a café.",
+    "context_uz": "Ikki do'st kafeda bir soat o'tkazmoqda.",
+    "speakers": [
+      {
+        "name": "Waiter",
+        "role": "waiter"
+      },
+      {
+        "name": "Lina",
+        "role": "customer"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Lina",
+        "en": "Excuse me. A table for two, please.",
+        "uz": "Kechirasiz. Ikki kishilik stol, iltimos."
+      },
+      {
+        "line": 2,
+        "speaker": "Waiter",
+        "en": "Of course. Here is the menu.",
+        "uz": "Albatta. Mana menyu."
+      },
+      {
+        "line": 3,
+        "speaker": "Lina",
+        "en": "Thank you. I'd like a coffee and a sandwich.",
+        "uz": "Rahmat. Men qahva va sendvich xohlayman."
+      },
+      {
+        "line": 4,
+        "speaker": "Waiter",
+        "en": "Would you like a dessert too?",
+        "uz": "Shirinlik ham xohlaysizmi?"
+      },
+      {
+        "line": 5,
+        "speaker": "Lina",
+        "en": "No, thank you. How much is the sandwich?",
+        "uz": "Yo'q, rahmat. Sendvich qancha?"
+      },
+      {
+        "line": 6,
+        "speaker": "Waiter",
+        "en": "It's five dollars. The coffee is three.",
+        "uz": "Besh dollar. Qahva uch dollar."
+      },
+      {
+        "line": 7,
+        "speaker": "Lina",
+        "en": "Great. Could I have the bill, please?",
+        "uz": "Zo'r. Hisobni olsam bo'ladimi?"
+      },
+      {
+        "line": 8,
+        "speaker": "Waiter",
+        "en": "Here you are. The total is eight dollars.",
+        "uz": "Marhamat. Jami sakkiz dollar."
+      }
+    ],
+    "key_expressions": [
+      "A table for two",
+      "I'd like ...",
+      "Could I have the bill?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "How many people is the table for?",
+        "answer": "Two."
+      },
+      {
+        "q": "Does Lina order a dessert?",
+        "answer": "No, she doesn't."
+      },
+      {
+        "q": "What is the total?",
+        "answer": "Eight dollars."
+      }
+    ],
+    "shadowing_task": "Say a whole café conversation from table to bill."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G048",
+      "pattern": "Review: I'd like, Could I, Would you like, How much, Can I pay.",
+      "explanation_uz": "Takrorlash: Buyurtma - I'd like ...; so'rov - Could I ...? / Can I ...?; taklif - Would you like ...?; narx - How much is ...?; to'lov - Can I pay by card? Har bir gapda 'please' va 'thank you' ishlating. Fe'l o'z asosiy shaklida keladi (to yo'q) modal fe'llardan keyin. Ko'plik: two coffees, three sandwiches.",
+      "forms": {
+        "positive": "I'd like a coffee.",
+        "negative": "I wouldn't like a dessert.",
+        "question": "Could I see the menu?"
+      },
+      "examples": [
+        {
+          "en": "I'd like a coffee, please.",
+          "uz": "Men qahva xohlayman, iltimos."
+        },
+        {
+          "en": "How much is the sandwich?",
+          "uz": "Sendvich qancha?"
+        },
+        {
+          "en": "Could I have the bill?",
+          "uz": "Hisobni olsam bo'ladimi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I want a coffee.",
+          "correct": "I'd like a coffee, please.",
+          "note_uz": "Muloyim: I'd like."
+        },
+        {
+          "incorrect": "How many is the coffee?",
+          "correct": "How much is the coffee?",
+          "note_uz": "Narx - how much."
+        },
+        {
+          "incorrect": "Could I to have the bill?",
+          "correct": "Could I have the bill?",
+          "note_uz": "Could dan keyin to yo'q."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Polite: Give me a tea.",
+          "answer": "Could I have a tea, please?"
+        },
+        {
+          "prompt": "Ask the price: the cake",
+          "answer": "How much is the cake?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Waiter: Hello. What would you like? Customer: I'd like a tea and a cake, please. Waiter: Would you like some milk? Customer: Yes, please. How much is it? Waiter: It's six dollars. Customer: Can I pay by card? Waiter: Yes, of course.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U06_L08_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What does the customer order?",
+        "options": [
+          "soup",
+          "a tea and a cake",
+          "a coffee",
+          "a sandwich"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Choy va tort."
+      },
+      {
+        "q": "How much is it?",
+        "options": [
+          "eight dollars",
+          "five dollars",
+          "six dollars",
+          "four dollars"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Olti dollar."
+      },
+      {
+        "q": "How does the customer pay?",
+        "options": [
+          "by check",
+          "by phone",
+          "by cash",
+          "by card"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Karta bilan."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "milk",
+        "uz": "sut"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "A table for two, please.",
+      "I'd like a coffee.",
+      "Would you like a dessert?",
+      "How much is it?",
+      "Can I have the bill?"
+    ],
+    "pronunciation_focus": "Takrorlash: 'would' - vud; 'could' - kud; 'receipt' - risiit; 'delicious' - dilishes.",
+    "question_answer": [
+      {
+        "q": "What would you like?",
+        "model_answer": "I'd like a coffee, please."
+      },
+      {
+        "q": "Can I help you?",
+        "model_answer": "Could I see the menu?"
+      }
+    ],
+    "sentence_construction": [
+      "Do a full café role-play.",
+      "Record yourself and listen."
+    ],
+    "short_monologue": "Write a full café conversation (8 sentences).",
+    "ai_tutor_conversation": "The AI tutor is a waiter. Complete a whole café visit."
+  },
+  "reading": {
+    "title": "A Perfect Café Visit",
+    "text_en": "Lina and her friend go to a café. They ask for a table for two and read the menu. Lina orders a coffee and a sandwich. The waiter offers a dessert, but Lina says, No, thank you. The sandwich is five dollars and the coffee is three dollars. Lina asks for the bill and pays by card. They say thank you and leave.",
+    "text_uz": "Lina va do'sti kafega boradi. Ular ikki kishilik stol so'raydi va menyuni o'qiydi. Lina qahva va sendvich buyurtma qiladi. Ofitsiant shirinlik taklif qiladi, lekin Lina: 'Yo'q, rahmat', deydi. Sendvich besh dollar, qahva uch dollar. Lina hisob so'raydi va karta bilan to'laydi. Ular rahmat aytib ketadi.",
+    "key_vocabulary": [
+      "leave",
+      "ask for",
+      "read"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A visit to a café."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "How much is the coffee?",
+        "answer": "Three dollars."
+      },
+      {
+        "q": "How does Lina pay?",
+        "answer": "By card."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Does Lina eat dessert?",
+        "answer": "No, she doesn't."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U06_L08_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Kafeda bo'lgan bir kun haqida 6 ta gap yozing.",
+    "model_answer": "I go to a café with a friend. I'd like a coffee and a sandwich. The coffee is three dollars. I ask for the bill. I pay by card. The service is good.",
+    "assessment_criteria": [
+      "Uses I'd like",
+      "Polite words"
+    ],
+    "common_mistakes": [
+      "I want",
+      "Could I to"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U06_L08_MC1",
+        "q": "I'd ___ a coffee.",
+        "options": [
+          "to like",
+          "like",
+          "liking",
+          "likes"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "I'd like."
+      },
+      {
+        "id": "A1_U06_L08_MC2",
+        "q": "___ is the bill?",
+        "options": [
+          "How many",
+          "What",
+          "How much",
+          "Who"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "narx - how much."
+      },
+      {
+        "id": "A1_U06_L08_MC3",
+        "q": "Would you like ___ dessert?",
+        "options": [
+          "an",
+          "any a",
+          "some a",
+          "a"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "a dessert."
+      },
+      {
+        "id": "A1_U06_L08_MC4",
+        "q": "Could I ___ the menu?",
+        "options": [
+          "see",
+          "to see",
+          "sees",
+          "seeing"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Could I + fe'l."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U06_L08_FB1",
+        "sentence": "A table ____ two, please.",
+        "answer": "for",
+        "explanation_uz": "for two."
+      },
+      {
+        "id": "A1_U06_L08_FB2",
+        "sentence": "Can I ____ by card?",
+        "answer": "pay",
+        "explanation_uz": "Can I pay."
+      },
+      {
+        "id": "A1_U06_L08_FB3",
+        "sentence": "Would you ____ a tea?",
+        "answer": "like",
+        "explanation_uz": "Would you like."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U06_L08_SB1",
+        "words": [
+          "like",
+          "I'd",
+          "a",
+          "coffee",
+          "."
+        ],
+        "answer": "I'd like a coffee.",
+        "explanation_uz": "I'd like + a + ot."
+      },
+      {
+        "id": "A1_U06_L08_SB2",
+        "words": [
+          "the",
+          "Could",
+          "bill",
+          "I",
+          "have",
+          "?"
+        ],
+        "answer": "Could I have the bill?",
+        "explanation_uz": "Could I have + the + ot?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U06_L08_TR1",
+        "direction": "en-uz",
+        "source": "Would you like some cake?",
+        "answer": "Tort xohlaysizmi?"
+      },
+      {
+        "id": "A1_U06_L08_TR2",
+        "direction": "uz-en",
+        "source": "Hisobni olsam bo'ladimi?",
+        "answer": "Could I have the bill?"
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U06_L08_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va buyurtmani yozing."
+    },
+    "speaking_task": {
+      "id": "A1_U06_L08_ST1",
+      "instruction_uz": "Butun kafe suhbatini ayting."
+    },
+    "writing_task": {
+      "id": "A1_U06_L08_WT1",
+      "instruction_uz": "Kafe suhbatini yozing.",
+      "model_answer": "A table for two, please. I'd like a coffee. How much is it? Could I have the bill, please? Can I pay by card?"
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U06_L08_RP1",
+      "scenario": "Full café visit",
+      "ai_role": "Waiter",
+      "learner_role": "You",
+      "goal": "Ask for a table, order, ask the price, pay",
+      "useful_expressions": [
+        "A table for ...",
+        "I'd like ...",
+        "How much is ...?",
+        "Can I pay by card?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Orders",
+        "Asks price",
+        "Pays"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U06_L08_RP2",
+      "scenario": "Café with a friend",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Offer, accept, refuse and pay together",
+      "useful_expressions": [
+        "Would you like ...?",
+        "Yes, please.",
+        "No, thank you.",
+        "Let's pay together."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Uses offers",
+        "Pays together"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "order",
+      "menu",
+      "coffee",
+      "sandwich",
+      "how much",
+      "please",
+      "thank you",
+      "bill",
+      "table",
+      "delicious"
+    ],
+    "main_grammar": "Unit review: I'd like, Could I, Would you like, How much, Can I pay.",
+    "useful_expressions": [
+      "I'd like ...",
+      "Could I ...?",
+      "How much is ...?"
+    ],
+    "checklist": [
+      "I can order food and drink",
+      "I can ask prices",
+      "I can pay the bill"
+    ]
+  },
+  "homework": [
+    "Review all Unit 6 words.",
+    "Role-play a café visit with a friend.",
+    "Write a short story about your last café visit."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-05"
+  },
+  "content_version": "0.1.0"
+}

@@ -1,0 +1,736 @@
+{
+  "lesson_id": "A1_U03_L07",
+  "level": "A1",
+  "unit_id": "A1_U03",
+  "lesson_number": 7,
+  "title_en": "Putting It Together: My Day",
+  "title_uz": "Hammasini birlashtiramiz: mening kunim",
+  "duration_minutes": 12,
+  "topic": "Review: Daily routine",
+  "learning_objectives": [
+    {
+      "en": "Describe a full day from morning to night",
+      "uz": "To'liq kunni ertalabdan kechgacha tasvirlash"
+    },
+    {
+      "en": "Combine positive, negative and questions",
+      "uz": "Ijobiy, inkor va savollarni birlashtirish"
+    },
+    {
+      "en": "Use frequency adverbs and linking words",
+      "uz": "Takrorlanish ravishlari va bog'lovchilarni ishlatish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U03_L06"
+  ],
+  "communication_outcome": "You can talk about your whole day with the Present Simple.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U03_L07_V01",
+      "en": "routine",
+      "ipa": "/ruːˈtiːn/",
+      "pronunciation_uz": "ruutiin",
+      "uz": "kundalik tartib",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Review: Daily routine",
+      "example_en": "My routine is simple.",
+      "example_uz": "Mening kundalik tartibim oddiy.",
+      "collocations": "a daily routine",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L07_V02",
+      "en": "busy",
+      "ipa": "/ˈbɪzi/",
+      "pronunciation_uz": "bizi",
+      "uz": "band",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Review: Daily routine",
+      "example_en": "I am busy in the morning.",
+      "example_uz": "Men ertalab bandman.",
+      "collocations": "a busy day",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L07_V03",
+      "en": "quiet",
+      "ipa": "/ˈkwaɪət/",
+      "pronunciation_uz": "kvayet",
+      "uz": "tinch",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Review: Daily routine",
+      "example_en": "The evening is quiet.",
+      "example_uz": "Kechqurun tinch.",
+      "collocations": "a quiet evening",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L07_V04",
+      "en": "afternoon",
+      "ipa": "/ˌɑːftəˈnuːn/",
+      "pronunciation_uz": "afte-nuun",
+      "uz": "tushdan keyin",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Review: Daily routine",
+      "example_en": "I work in the afternoon.",
+      "example_uz": "Men tushdan keyin ishlayman.",
+      "collocations": "in the afternoon",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L07_V05",
+      "en": "tired",
+      "ipa": "/ˈtaɪəd/",
+      "pronunciation_uz": "tayed",
+      "uz": "charchagan",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Review: Daily routine",
+      "example_en": "I am tired at night.",
+      "example_uz": "Men kechqurun charchagan bo'laman.",
+      "collocations": "feel tired",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L07_V06",
+      "en": "free time",
+      "ipa": "/ˌfriː ˈtaɪm/",
+      "pronunciation_uz": "frii taym",
+      "uz": "bo'sh vaqt",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Review: Daily routine",
+      "example_en": "I read in my free time.",
+      "example_uz": "Men bo'sh vaqtimda kitob o'qiyman.",
+      "collocations": "in my free time",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L07_V07",
+      "en": "meet",
+      "ipa": "/miːt/",
+      "pronunciation_uz": "miit",
+      "uz": "uchrashmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Review: Daily routine",
+      "example_en": "I meet friends on Sunday.",
+      "example_uz": "Men yakshanba kuni do'stlar bilan uchrashaman.",
+      "collocations": "meet friends",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L07_V08",
+      "en": "shop",
+      "ipa": "/ʃɒp/",
+      "pronunciation_uz": "shop",
+      "uz": "xarid qilmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Review: Daily routine",
+      "example_en": "We shop on Saturday.",
+      "example_uz": "Biz shanba kuni xarid qilamiz.",
+      "collocations": "shop online",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L07_V09",
+      "en": "also",
+      "ipa": "/ˈɔːlsəʊ/",
+      "pronunciation_uz": "olsou",
+      "uz": "ham, shuningdek",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Review: Daily routine",
+      "example_en": "I also study English.",
+      "example_uz": "Men ingliz tilini ham o'rganaman.",
+      "collocations": "also like",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L07_V10",
+      "en": "day off",
+      "ipa": "/ˌdeɪ ˈɒf/",
+      "pronunciation_uz": "dey of",
+      "uz": "dam olish kuni",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Review: Daily routine",
+      "example_en": "Sunday is my day off.",
+      "example_uz": "Yakshanba mening dam olish kunim.",
+      "collocations": "a day off",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two colleagues describe a normal workday.",
+    "context_uz": "Ikki hamkasb oddiy ish kunini tasvirlaydi.",
+    "speakers": [
+      {
+        "name": "Farida",
+        "role": "colleague"
+      },
+      {
+        "name": "John",
+        "role": "colleague"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "John",
+        "en": "What is your day like, Farida?",
+        "uz": "Kuningiz qanday o'tadi, Farida?"
+      },
+      {
+        "line": 2,
+        "speaker": "Farida",
+        "en": "Busy! I get up at six and I go to work at seven.",
+        "uz": "Band! Oltida turaman va yettida ishga ketaman."
+      },
+      {
+        "line": 3,
+        "speaker": "John",
+        "en": "Do you have lunch at the office?",
+        "uz": "Tushlikni ofisda qilasizmi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Farida",
+        "en": "Yes, I do. I usually have lunch with colleagues.",
+        "uz": "Ha. Odatda hamkasblar bilan tushlik qilaman."
+      },
+      {
+        "line": 5,
+        "speaker": "John",
+        "en": "And in the evening?",
+        "uz": "Kechqurun-chi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Farida",
+        "en": "I come home, cook dinner and relax. I never work at home.",
+        "uz": "Uyga kelaman, kechki ovqat pishiraman va dam olaman. Uyda hech qachon ishlamayman."
+      },
+      {
+        "line": 7,
+        "speaker": "John",
+        "en": "Good! I sometimes work in the evening.",
+        "uz": "Yaxshi! Men ba'zan kechqurun ishlayman."
+      },
+      {
+        "line": 8,
+        "speaker": "Farida",
+        "en": "Then relax at the weekend!",
+        "uz": "Unda dam olish kunlari dam oling!"
+      }
+    ],
+    "key_expressions": [
+      "What is your day like?",
+      "I usually ...",
+      "I never ..."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What time does Farida get up?",
+        "answer": "At six."
+      },
+      {
+        "q": "Does she work at home?",
+        "answer": "No, she never does."
+      },
+      {
+        "q": "Who sometimes works in the evening?",
+        "answer": "John."
+      }
+    ],
+    "shadowing_task": "Describe your day in 6 sentences."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G023",
+      "pattern": "Unit 3 review: Present Simple (I/you/we/they) - positive, negative, questions",
+      "explanation_uz": "Takrorlash. Ijobiy: I get up. Inkor: I don't get up. Savol: Do you get up? Qisqa javob: Yes, I do. / No, I don't. Savol so'zlari: What time...? How often...? Ravishlar fe'ldan oldin: I always get up early. Bog'lovchilar: first, then, after that, but, also.",
+      "forms": {
+        "positive": "I get up at six.",
+        "negative": "I don't get up late.",
+        "question": "Do you get up early? What time do you get up?"
+      },
+      "examples": [
+        {
+          "en": "I usually walk, but I sometimes take the bus.",
+          "uz": "Odatda piyoda boraman, lekin ba'zan avtobusda boraman."
+        },
+        {
+          "en": "Do you work at home? No, I don't.",
+          "uz": "Uyda ishlaysizmi? Yo'q."
+        },
+        {
+          "en": "What time do you have lunch?",
+          "uz": "Soat nechada tushlik qilasiz?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I no work at home.",
+          "correct": "I don't work at home.",
+          "note_uz": "Inkor: don't."
+        },
+        {
+          "incorrect": "Do you works?",
+          "correct": "Do you work?",
+          "note_uz": "Do dan keyin oddiy fe'l."
+        },
+        {
+          "incorrect": "I go always home late.",
+          "correct": "I always go home late.",
+          "note_uz": "Ravish fe'ldan oldin."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Make negative: I work at home.",
+          "answer": "I don't work at home."
+        },
+        {
+          "prompt": "Make a question: You have lunch at one.",
+          "answer": "Do you have lunch at one?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Olivia",
+        "accent": "British"
+      },
+      {
+        "name": "Karim",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Olivia: What is your day like, Karim? Karim: I get up at seven and go to work at eight. I always have lunch at one. In the afternoon I meet clients. I usually come home at six. Olivia: Do you work in the evening? Karim: No, I never do. I relax and watch TV.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U03_L07_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What time does Karim go to work?",
+        "options": [
+          "At eight",
+          "At six",
+          "At nine",
+          "At seven"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Go to work at eight."
+      },
+      {
+        "q": "What does he do in the afternoon?",
+        "options": [
+          "Has lunch",
+          "Meets clients",
+          "Cooks",
+          "Relaxes"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "In the afternoon I meet clients."
+      },
+      {
+        "q": "Does Karim work in the evening?",
+        "options": [
+          "Yes, he always does.",
+          "Sometimes",
+          "No, he never does.",
+          "Often"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "No, I never do."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "clients",
+        "uz": "mijozlar"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "I get up at seven and go to work.",
+      "I always have lunch at one.",
+      "I never work in the evening.",
+      "Do you work at home?",
+      "What time do you come home?"
+    ],
+    "pronunciation_focus": "Gaplarni 'chunk'larga bo'lib ayting: I get up / at seven / and go to work.",
+    "question_answer": [
+      {
+        "q": "What is your day like?",
+        "model_answer": "I get up ... I ... In the evening I ..."
+      },
+      {
+        "q": "Do you work in the evening?",
+        "model_answer": "Yes, I do. / No, I don't."
+      }
+    ],
+    "sentence_construction": [
+      "Tell your day with first/then/after that.",
+      "Ask 2 questions about your partner's day."
+    ],
+    "short_monologue": "Speak for 40 seconds about your day.",
+    "ai_tutor_conversation": "The AI tutor has a conversation: What is your day like? Use 6+ sentences."
+  },
+  "reading": {
+    "title": "A Normal Day",
+    "text_en": "My name is Aziz. I am a driver. I get up at five and have breakfast at home. I go to work at six. I work in the city and I meet many people. I don't have lunch at home. I usually eat in a small café. In the afternoon I am tired, but I never stop early. I come home at seven. After dinner I relax or call my friends. My day off is Sunday.",
+    "text_uz": "Ismim Aziz. Men haydovchiman. Beshda turaman va uyda nonushta qilaman. Oltida ishga ketaman. Shaharda ishlayman va ko'p odam bilan uchrashaman. Tushlikni uyda qilmayman. Odatda kichik kafeda ovqatlanaman. Tushdan keyin charchayman, lekin hech qachon erta to'xtamayman. Yettida uyga kelaman. Kechki ovqatdan keyin dam olaman yoki do'stlarimga qo'ng'iroq qilaman. Dam olish kunim yakshanba.",
+    "key_vocabulary": [
+      "driver",
+      "tired",
+      "day off",
+      "café"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A driver's normal day."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What time does Aziz get up?",
+        "answer": "At five."
+      },
+      {
+        "q": "Where does Aziz usually have lunch?",
+        "answer": "In a small café."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Is Aziz's job easy?",
+        "answer": "No, it is tiring/he works long hours."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U03_L07_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "O'z kuningiz haqida 8 jumlali matn yozing: ijobiy, inkor, ravishlar va before/after bilan.",
+    "model_answer": "I get up at seven. I usually have breakfast at home. I go to work by bus. I don't have lunch at the office. After work I relax. I never watch TV in the morning. Before bed I read. Sunday is my day off.",
+    "assessment_criteria": [
+      "Mixed sentence types",
+      "Frequency adverbs",
+      "Logical order"
+    ],
+    "common_mistakes": [
+      "Do you works",
+      "I always go"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U03_L07_MC1",
+        "q": "I ___ work at home.",
+        "options": [
+          "don't",
+          "no",
+          "doesn't",
+          "not"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "I + don't."
+      },
+      {
+        "id": "A1_U03_L07_MC2",
+        "q": "___ you have lunch at one?",
+        "options": [
+          "Is",
+          "Do",
+          "Are",
+          "Does"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Do you...?"
+      },
+      {
+        "id": "A1_U03_L07_MC3",
+        "q": "I ___ get up late. (0%)",
+        "options": [
+          "often",
+          "always",
+          "never",
+          "usually"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "0% = never."
+      },
+      {
+        "id": "A1_U03_L07_MC4",
+        "q": "Which is correct?",
+        "options": [
+          "I am usually walk.",
+          "Usually I am walk.",
+          "I walk usually to work.",
+          "I usually walk to work."
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Ravish fe'ldan oldin."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U03_L07_FB1",
+        "sentence": "What time ____ you go to bed?",
+        "answer": "do",
+        "explanation_uz": "What time + do + you."
+      },
+      {
+        "id": "A1_U03_L07_FB2",
+        "sentence": "I ____ drink coffee. (negative)",
+        "answer": "don't",
+        "explanation_uz": "I + don't."
+      },
+      {
+        "id": "A1_U03_L07_FB3",
+        "sentence": "I ____ walk to work. (usually)",
+        "answer": "usually",
+        "explanation_uz": "Fe'ldan oldin."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U03_L07_SB1",
+        "words": [
+          "I",
+          "at",
+          "up",
+          "get",
+          "six",
+          "."
+        ],
+        "answer": "I get up at six.",
+        "explanation_uz": "Ega + fe'l + vaqt."
+      },
+      {
+        "id": "A1_U03_L07_SB2",
+        "words": [
+          "you",
+          "Do",
+          "work",
+          "at",
+          "home",
+          "?"
+        ],
+        "answer": "Do you work at home?",
+        "explanation_uz": "Do + you + fe'l."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U03_L07_TR1",
+        "direction": "en-uz",
+        "source": "I never work in the evening.",
+        "answer": "Men kechqurun hech qachon ishlamayman."
+      },
+      {
+        "id": "A1_U03_L07_TR2",
+        "direction": "uz-en",
+        "source": "Siz tushlikni ofisda qilasizmi?",
+        "answer": "Do you have lunch at the office?"
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U03_L07_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va Karimning kunini ketma-ketlikda belgilang."
+    },
+    "speaking_task": {
+      "id": "A1_U03_L07_ST1",
+      "instruction_uz": "Kuningizni 6 jumlada ayting."
+    },
+    "writing_task": {
+      "id": "A1_U03_L07_WT1",
+      "instruction_uz": "Kuningiz haqida 6 jumla yozing.",
+      "model_answer": "I get up at seven. I have breakfast. I go to work at eight. I have lunch at one. I come home at six. I relax after dinner."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U03_L07_RP1",
+      "scenario": "Job interview small talk",
+      "ai_role": "Interviewer",
+      "learner_role": "You",
+      "goal": "Describe your normal workday",
+      "useful_expressions": [
+        "I usually ...",
+        "I never ...",
+        "After work I ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "6 sentences",
+        "Uses time words"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U03_L07_RP2",
+      "scenario": "Making a new friend",
+      "ai_role": "New friend",
+      "learner_role": "You",
+      "goal": "Compare daily routines",
+      "useful_expressions": [
+        "Do you ...?",
+        "Me too.",
+        "I don't ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Asks 2 questions",
+        "Compares 2 things"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "routine",
+      "busy",
+      "quiet",
+      "afternoon",
+      "tired",
+      "free time",
+      "meet",
+      "shop",
+      "also",
+      "day off"
+    ],
+    "main_grammar": "Present Simple: I/you/we/they - ijobiy, inkor, savol.",
+    "useful_expressions": [
+      "I don't ...",
+      "Do you ...?",
+      "I always ...",
+      "What time ...?"
+    ],
+    "checklist": [
+      "I can describe my day",
+      "I can ask and answer about routines",
+      "I can use adverbs"
+    ]
+  },
+  "homework": [
+    "Review all words from Unit 3.",
+    "Write a 100-word text about your day.",
+    "Record a 1-minute audio about your day."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-05"
+  },
+  "content_version": "0.1.0"
+}

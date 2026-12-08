@@ -1,0 +1,761 @@
+{
+  "lesson_id": "C1_U14_L03",
+  "level": "C1",
+  "unit_id": "C1_U14",
+  "lesson_number": 3,
+  "title_en": "Describing Visuals",
+  "title_uz": "Slaydlarni tasvirlash",
+  "duration_minutes": 12,
+  "topic": "describing slides and visuals",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: describing slides and visuals",
+      "uz": "Grammatikani qo'llash: describing slides and visuals"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U14_L02"
+  ],
+  "communication_outcome": "You can talk and write about: describing slides and visuals.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U14_L03_V01",
+      "en": "illustrate",
+      "ipa": "/ˈɪləstreɪt/",
+      "pronunciation_uz": "ilestreyt",
+      "uz": "ko'rsatmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "describing slides and visuals",
+      "example_en": "Illustrate the trend.",
+      "example_uz": "Tendensiyani ko'rsatmoq.",
+      "collocations": "clearly illustrate",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U14_L03_V02",
+      "en": "axis",
+      "ipa": "/ˈæksɪs/",
+      "pronunciation_uz": "aksis",
+      "uz": "o'q",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "describing slides and visuals",
+      "example_en": "The vertical axis.",
+      "example_uz": "Vertikal o'q.",
+      "collocations": "horizontal axis",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U14_L03_V03",
+      "en": "legend",
+      "ipa": "/ˈledʒənd/",
+      "pronunciation_uz": "lejend",
+      "uz": "shartli belgilar",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "describing slides and visuals",
+      "example_en": "Check the legend.",
+      "example_uz": "Shartli belgilarni tekshiring.",
+      "collocations": "chart legend",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U14_L03_V04",
+      "en": "highlight",
+      "ipa": "/ˈhaɪlaɪt/",
+      "pronunciation_uz": "haylayt",
+      "uz": "ajratib ko'rsatmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "describing slides and visuals",
+      "example_en": "Highlight the peak.",
+      "example_uz": "Cho'qqini ajratib ko'rsating.",
+      "collocations": "highlight a point",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U14_L03_V05",
+      "en": "notably",
+      "ipa": "/ˈnəʊtəbli/",
+      "pronunciation_uz": "noutebli",
+      "uz": "ayniqsa",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "describing slides and visuals",
+      "example_en": "Notably, sales rose.",
+      "example_uz": "Ayniqsa, savdo oshdi.",
+      "collocations": "most notably",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U14_L03_V06",
+      "en": "bar chart",
+      "ipa": "/bɑː tʃɑːt/",
+      "pronunciation_uz": "baa chaat",
+      "uz": "ustunli diagramma",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "describing slides and visuals",
+      "example_en": "A bar chart.",
+      "example_uz": "Ustunli diagramma.",
+      "collocations": "stacked bar chart",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U14_L03_V07",
+      "en": "pie chart",
+      "ipa": "/paɪ tʃɑːt/",
+      "pronunciation_uz": "pay chaat",
+      "uz": "doiraviy diagramma",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "describing slides and visuals",
+      "example_en": "A pie chart.",
+      "example_uz": "Doiraviy diagramma.",
+      "collocations": "pie chart of",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U14_L03_V08",
+      "en": "segment",
+      "ipa": "/ˈseɡmənt/",
+      "pronunciation_uz": "segment",
+      "uz": "qism",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "describing slides and visuals",
+      "example_en": "The largest segment.",
+      "example_uz": "Eng katta qism.",
+      "collocations": "market segment",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U14_L03_V09",
+      "en": "label",
+      "ipa": "/ˈleɪbl/",
+      "pronunciation_uz": "leybl",
+      "uz": "yorliq",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "describing slides and visuals",
+      "example_en": "Read the label.",
+      "example_uz": "Yorliqni o'qing.",
+      "collocations": "axis label",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U14_L03_V10",
+      "en": "zoom in",
+      "ipa": "/zuːm ɪn/",
+      "pronunciation_uz": "zuum in",
+      "uz": "kattalashtirmoq",
+      "part_of_speech": "phrasal verb",
+      "level": "C1",
+      "topic": "describing slides and visuals",
+      "example_en": "Zoom in on this.",
+      "example_uz": "Buni kattalashtiring.",
+      "collocations": "zoom in on detail",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U14_L03_V11",
+      "en": "clutter",
+      "ipa": "/ˈklʌtə/",
+      "pronunciation_uz": "klate",
+      "uz": "tartibsizlik",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "describing slides and visuals",
+      "example_en": "Avoid clutter.",
+      "example_uz": "Tartibsizlikdan qoching.",
+      "collocations": "visual clutter",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U14_L03_V12",
+      "en": "readable",
+      "ipa": "/ˈriːdəbl/",
+      "pronunciation_uz": "riidebl",
+      "uz": "o'qilishi oson",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "describing slides and visuals",
+      "example_en": "A readable slide.",
+      "example_uz": "O'qilishi oson slayd.",
+      "collocations": "easily readable",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A presenter explains a chart to a client.",
+    "context_uz": "Taqdimotchi mijozga diagrammani tushuntiradi.",
+    "speakers": [
+      {
+        "name": "Presenter",
+        "role": "presenter"
+      },
+      {
+        "name": "Client",
+        "role": "client"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Presenter",
+        "en": "As you can see, this bar chart shows quarterly sales.",
+        "uz": "Ko'rib turganingizdek, bu ustunli diagramma choraklik savdoni ko'rsatadi."
+      },
+      {
+        "line": 2,
+        "speaker": "Client",
+        "en": "What does the vertical axis represent?",
+        "uz": "Vertikal o'q nimani bildiradi?"
+      },
+      {
+        "line": 3,
+        "speaker": "Presenter",
+        "en": "Revenue in millions. Notably, the second quarter peaks.",
+        "uz": "Daromad million hisobida. Ayniqsa, ikkinchi chorak cho'qqiga chiqadi."
+      },
+      {
+        "line": 4,
+        "speaker": "Client",
+        "en": "And the red segment?",
+        "uz": "Qizil qism-chi?"
+      },
+      {
+        "line": 5,
+        "speaker": "Presenter",
+        "en": "That is online sales. I'd like to draw your attention to its growth.",
+        "uz": "Bu onlayn savdo. Uning o'sishiga e'tiboringizni qaratmoqchiman."
+      },
+      {
+        "line": 6,
+        "speaker": "Client",
+        "en": "The labels are clear. Thank you.",
+        "uz": "Yorliqlar aniq. Rahmat."
+      }
+    ],
+    "key_expressions": [
+      "As you can see, this bar chart shows quarterly sales.",
+      "Revenue in millions. Notably, the second quarter peaks.",
+      "That is online sales. I'd like to draw your attention to its growth."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What does the chart show?",
+        "answer": "Quarterly sales."
+      },
+      {
+        "q": "What is the axis?",
+        "answer": "Revenue."
+      },
+      {
+        "q": "What is red?",
+        "answer": "Online sales."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G651",
+      "pattern": "talking about slides and visuals: as you can see, this chart shows, if you look at, the left-hand axis, highlight, draw your attention to, notably",
+      "explanation_uz": "Vizual tasvir: As you can see..., This chart illustrates..., If you look at the red line..., I'd like to draw your attention to..., Notably, ... Joylashuv: on the left, at the top, in the bottom right.",
+      "forms": {
+        "positive": "This chart illustrates the rise in sales.",
+        "negative": "The graph does not show the full picture.",
+        "question": "Can everyone see the red line?"
+      },
+      "examples": [
+        {
+          "en": "This chart illustrates the rise in sales.",
+          "uz": "Bu diagramma savdo o'sishini ko'rsatadi."
+        },
+        {
+          "en": "If you look at the red line, you will see a peak.",
+          "uz": "Qizil chiziqqa qarasangiz, cho'qqini ko'rasiz."
+        },
+        {
+          "en": "I'd like to draw your attention to this figure.",
+          "uz": "Bu raqamga e'tiboringizni qaratmoqchiman."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "This chart illustrate the rise.",
+          "correct": "This chart illustrates the rise.",
+          "note_uz": "illustrates."
+        },
+        {
+          "incorrect": "Draw your attention at this.",
+          "correct": "Draw your attention to this.",
+          "note_uz": "to."
+        },
+        {
+          "incorrect": "If you look in the red line.",
+          "correct": "If you look at the red line.",
+          "note_uz": "at."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "chart / illustrates / this / rise / the",
+          "answer": "this chart illustrates the rise"
+        },
+        {
+          "prompt": "attention / draw / your / to / this",
+          "answer": "draw your attention to this"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "What does the vertical axis represent? And the red segment? The labels are clear. Thank you.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p03_c.zip",
+      "file": "C1_U14_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Chart?",
+        "options": [
+          "Age",
+          "Quarterly sales",
+          "Weather",
+          "Time"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "sales."
+      },
+      {
+        "q": "Axis?",
+        "options": [
+          "Name",
+          "Colour",
+          "Revenue",
+          "Age"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "revenue."
+      },
+      {
+        "q": "Red?",
+        "options": [
+          "Cost",
+          "Tax",
+          "Shops",
+          "Online"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "online."
+      },
+      {
+        "q": "Peak?",
+        "options": [
+          "Q2",
+          "None",
+          "Q4",
+          "Q1"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "second."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "This chart illustrates the rise in sales.",
+        "uz": "Bu diagramma savdo o'sishini ko'rsatadi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "As you can see, this bar chart shows quarterly sales.",
+      "As you can see ...",
+      "This chart illustrates ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What does the chart show?",
+        "model_answer": "Quarterly sales."
+      },
+      {
+        "q": "What is the axis?",
+        "model_answer": "Revenue."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: present a chart"
+  },
+  "reading": {
+    "title": "Talking Through a Slide",
+    "text_en": "When presenting a chart, speakers guide the eye before they interpret the data. They name the chart type, explain the axes and legend, point to the part that matters with phrases such as if you look at or I'd like to draw your attention to, and only then state the message. Notably and most importantly highlight the key finding. Clear visuals and a spoken interpretation work together. After that, a confident presenter pauses briefly so that the audience can absorb the point, and then moves on to its implications. Phrases such as what this means is or the key takeaway here is help listeners follow the logic. A slide should support the speaker, never replace the speaker, because the audience will quickly lose interest if they are simply asked to read.",
+    "text_uz": "Diagrammani taqdim etganda so'zlovchilar ma'lumotni talqin qilishdan oldin ko'zni yo'naltiradi. Ular diagramma turini ataydi, o'qlar va shartli belgilarni tushuntiradi, if you look at yoki I'd like to draw your attention to kabi iboralar bilan muhim qismni ko'rsatadi va shundan keyingina xabarni aytadi. Notably va most importantly asosiy topilmani ajratadi. Aniq vizuallar va og'zaki talqin birgalikda ishlaydi. Shundan so'ng ishonchli taqdimotchi tomoshabinlar fikrni qabul qilishi uchun qisqa to'xtaydi va keyin uning oqibatlariga o'tadi. What this means is yoki the key takeaway here is kabi iboralar tinglovchilarga mantiqni kuzatishga yordam beradi. Slayd so'zlovchini qo'llab-quvvatlashi kerak, uning o'rnini bosmasligi kerak, chunki tomoshabinlardan shunchaki o'qish so'ralsa, ular tezda qiziqishini yo'qotadi.",
+    "key_vocabulary": [
+      "guide the eye",
+      "interpret",
+      "message"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Talking through a slide."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What do speakers do before interpreting?",
+        "answer": "Guide the eye."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What do notably and most importantly do?",
+        "answer": "Highlight the key finding."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p09.zip",
+      "file": "C1_U14_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 5 sentences describing a chart to an audience.",
+    "model_answer": "As you can see, this bar chart shows sales. The vertical axis represents revenue. If you look at the red segment, you will see online sales. Notably, the second quarter peaks. I'd like to draw your attention to this growth.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "This chart illustrate the rise.",
+      "Draw your attention at this."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U14_L03_MC1",
+        "q": "As you can ___, sales rose.",
+        "options": [
+          "notice at",
+          "see",
+          "watch",
+          "look"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "see."
+      },
+      {
+        "id": "C1_U14_L03_MC2",
+        "q": "Draw your attention ___ this.",
+        "options": [
+          "on",
+          "for",
+          "to",
+          "at"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "to."
+      },
+      {
+        "id": "C1_U14_L03_MC3",
+        "q": "If you look ___ the red line.",
+        "options": [
+          "to",
+          "in",
+          "on",
+          "at"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "look at."
+      },
+      {
+        "id": "C1_U14_L03_MC4",
+        "q": "This chart ___ the trend.",
+        "options": [
+          "illustrates",
+          "illustrate",
+          "illustrated to",
+          "illustrating"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "illustrates."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U14_L03_FB1",
+        "sentence": "As you can ____, sales rose. (see)",
+        "answer": "see",
+        "explanation_uz": "see."
+      },
+      {
+        "id": "C1_U14_L03_FB2",
+        "sentence": "Draw your attention ____ this. (to)",
+        "answer": "to",
+        "explanation_uz": "to."
+      },
+      {
+        "id": "C1_U14_L03_FB3",
+        "sentence": "This chart ____ the trend. (illustrates)",
+        "answer": "illustrates",
+        "explanation_uz": "illustrates."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U14_L03_SB1",
+        "words": [
+          "As",
+          "you",
+          "can",
+          "see",
+          "sales",
+          "rose",
+          "."
+        ],
+        "answer": "As you can see sales rose.",
+        "explanation_uz": "visual"
+      },
+      {
+        "id": "C1_U14_L03_SB2",
+        "words": [
+          "This",
+          "chart",
+          "illustrates",
+          "the",
+          "trend",
+          "."
+        ],
+        "answer": "This chart illustrates the trend.",
+        "explanation_uz": "visual"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U14_L03_TR1",
+        "direction": "en-uz",
+        "source": "This chart illustrates the rise in sales.",
+        "answer": "Bu diagramma savdo o'sishini ko'rsatadi."
+      },
+      {
+        "id": "C1_U14_L03_TR2",
+        "direction": "uz-en",
+        "source": "Bu raqamga e'tiboringizni qaratmoqchiman.",
+        "answer": "I'd like to draw your attention to this figure."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U14_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U14_L03_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U14_L03_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "As you can see, this bar chart shows sales."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U14_L03_RP1",
+      "scenario": "Client meeting",
+      "ai_role": "Presenter",
+      "learner_role": "You",
+      "goal": "Explain a chart",
+      "useful_expressions": [
+        "as you can see",
+        "the vertical axis",
+        "notably"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U14_L03_RP2",
+      "scenario": "Client meeting",
+      "ai_role": "Client",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "what does",
+        "could you explain",
+        "that is clear"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "curious"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "illustrate",
+      "axis",
+      "legend",
+      "highlight",
+      "notably",
+      "bar chart",
+      "pie chart",
+      "segment",
+      "label",
+      "zoom in",
+      "clutter",
+      "readable"
+    ],
+    "main_grammar": "describing slides and charts.",
+    "useful_expressions": [
+      "As you can see ...",
+      "This chart illustrates ...",
+      "I'd like to draw your attention to ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

@@ -1,0 +1,719 @@
+{
+  "lesson_id": "A1_U16_L04",
+  "level": "A1",
+  "unit_id": "A1_U16",
+  "lesson_number": 4,
+  "title_en": "It's Twenty Degrees",
+  "title_uz": "Yigirma daraja",
+  "duration_minutes": 12,
+  "topic": "Temperature and months",
+  "learning_objectives": [
+    {
+      "en": "Say the temperature",
+      "uz": "Haroratni aytish"
+    },
+    {
+      "en": "Name the months",
+      "uz": "Oylarni nomlash"
+    },
+    {
+      "en": "Ask What's the temperature?",
+      "uz": "What's the temperature? deb so'rash"
+    }
+  ],
+  "prerequisites": [
+    "A1_U16_L03"
+  ],
+  "communication_outcome": "You can talk about temperature and months.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U16_L04_V01",
+      "en": "temperature",
+      "ipa": "/ˈtemprətʃə/",
+      "pronunciation_uz": "temprecha",
+      "uz": "harorat",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Temperature and months",
+      "example_en": "The temperature is low.",
+      "example_uz": "Harorat past.",
+      "collocations": "high temperature",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L04_V02",
+      "en": "degree",
+      "ipa": "/dɪˈɡriː/",
+      "pronunciation_uz": "digrii",
+      "uz": "daraja",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Temperature and months",
+      "example_en": "It's ten degrees.",
+      "example_uz": "O'n daraja.",
+      "collocations": "twenty degrees",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L04_V03",
+      "en": "minus",
+      "ipa": "/ˈmaɪnəs/",
+      "pronunciation_uz": "maynes",
+      "uz": "minus",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Temperature and months",
+      "example_en": "It's minus five.",
+      "example_uz": "Minus besh.",
+      "collocations": "minus ten",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L04_V04",
+      "en": "January",
+      "ipa": "/ˈdʒænjuəri/",
+      "pronunciation_uz": "jenyueri",
+      "uz": "yanvar",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Temperature and months",
+      "example_en": "It's cold in January.",
+      "example_uz": "Yanvarda sovuq.",
+      "collocations": "in January",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L04_V05",
+      "en": "April",
+      "ipa": "/ˈeɪprəl/",
+      "pronunciation_uz": "eypral",
+      "uz": "aprel",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Temperature and months",
+      "example_en": "April is warm.",
+      "example_uz": "Aprel iliq.",
+      "collocations": "in April",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L04_V06",
+      "en": "July",
+      "ipa": "/dʒuˈlaɪ/",
+      "pronunciation_uz": "julay",
+      "uz": "iyul",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Temperature and months",
+      "example_en": "July is very hot.",
+      "example_uz": "Iyul juda issiq.",
+      "collocations": "in July",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L04_V07",
+      "en": "October",
+      "ipa": "/ɒkˈtəʊbə/",
+      "pronunciation_uz": "oktoube",
+      "uz": "oktabr",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Temperature and months",
+      "example_en": "October is cool.",
+      "example_uz": "Oktabr salqin.",
+      "collocations": "in October",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L04_V08",
+      "en": "month",
+      "ipa": "/mʌnθ/",
+      "pronunciation_uz": "manth",
+      "uz": "oy",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Temperature and months",
+      "example_en": "There are twelve months.",
+      "example_uz": "O'n ikki oy bor.",
+      "collocations": "this month",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L04_V09",
+      "en": "lowest",
+      "ipa": "/ˈləʊɪst/",
+      "pronunciation_uz": "louist",
+      "uz": "eng past",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Temperature and months",
+      "example_en": "The lowest temperature is minus ten.",
+      "example_uz": "Eng past harorat minus o'n.",
+      "collocations": "the lowest",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L04_V10",
+      "en": "highest",
+      "ipa": "/ˈhaɪɪst/",
+      "pronunciation_uz": "hayist",
+      "uz": "eng baland",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Temperature and months",
+      "example_en": "The highest temperature is forty.",
+      "example_uz": "Eng baland harorat qirq.",
+      "collocations": "the highest",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two students talk about the temperature in different months.",
+    "context_uz": "Ikki o'quvchi turli oylardagi harorat haqida gaplashmoqda.",
+    "speakers": [
+      {
+        "name": "Behzod",
+        "role": "student"
+      },
+      {
+        "name": "Ruxsora",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Behzod",
+        "en": "What's the temperature in January?",
+        "uz": "Yanvarda harorat qancha?"
+      },
+      {
+        "line": 2,
+        "speaker": "Ruxsora",
+        "en": "It's about minus five.",
+        "uz": "Taxminan minus besh."
+      },
+      {
+        "line": 3,
+        "speaker": "Behzod",
+        "en": "And in July?",
+        "uz": "Iyulda-chi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Ruxsora",
+        "en": "It's about forty degrees. Very hot!",
+        "uz": "Taxminan qirq daraja. Juda issiq!"
+      },
+      {
+        "line": 5,
+        "speaker": "Behzod",
+        "en": "What about in April?",
+        "uz": "Aprelda-chi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Ruxsora",
+        "en": "It's twenty degrees. It's perfect.",
+        "uz": "Yigirma daraja. Ajoyib."
+      }
+    ],
+    "key_expressions": [
+      "What's the temperature?",
+      "It's about forty degrees.",
+      "minus five"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is the temperature in January?",
+        "answer": "About minus five."
+      },
+      {
+        "q": "What is it in July?",
+        "answer": "About forty degrees."
+      },
+      {
+        "q": "What is April like?",
+        "answer": "Twenty degrees, perfect."
+      }
+    ],
+    "shadowing_task": "Say: In July it's forty degrees."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G124",
+      "pattern": "What's the temperature? It's + number + degrees. in + month. about, minus.",
+      "explanation_uz": "Harorat: It's twenty degrees (yigirma daraja). Minus - minus five (-5). 'about' - taxminan. Oylar bilan 'in': in January, in July. Oy nomlari bosh harf bilan yoziladi: January, February, March, April, May, June, July, August, September, October, November, December. Savol: What's the temperature? Yoki: How hot/cold is it?",
+      "forms": {
+        "positive": "It's twenty degrees in April.",
+        "negative": "It isn't hot in January.",
+        "question": "What's the temperature? Is it cold in January?"
+      },
+      "examples": [
+        {
+          "en": "It's minus ten.",
+          "uz": "Minus o'n."
+        },
+        {
+          "en": "It's hot in July.",
+          "uz": "Iyulda issiq."
+        },
+        {
+          "en": "It's about thirty degrees.",
+          "uz": "Taxminan o'ttiz daraja."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "on July",
+          "correct": "in July",
+          "note_uz": "oy bilan in."
+        },
+        {
+          "incorrect": "It's twenty degree.",
+          "correct": "It's twenty degrees.",
+          "note_uz": "degrees ko'plik."
+        },
+        {
+          "incorrect": "january",
+          "correct": "January",
+          "note_uz": "oy nomi bosh harf bilan."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "it / twenty / degrees / April",
+          "answer": "It's twenty degrees in April."
+        },
+        {
+          "prompt": "what / temperature",
+          "answer": "What's the temperature?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: What's the weather like in October? B: It's cool, about fifteen degrees. A: Is it rainy? B: Sometimes. A: And in December? B: It's cold, about minus two.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U16_L04_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What is the temperature in October?",
+        "options": [
+          "About thirty",
+          "About forty",
+          "About minus two",
+          "About fifteen degrees"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "fifteen degrees."
+      },
+      {
+        "q": "Is October always rainy?",
+        "options": [
+          "No, sometimes",
+          "Never",
+          "Always",
+          "Yes"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "sometimes."
+      },
+      {
+        "q": "What is December like?",
+        "options": [
+          "Warm",
+          "Cold, about minus two",
+          "Hot",
+          "Windy"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "cold, minus two."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "cool",
+        "uz": "salqin"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "What's the temperature?",
+      "It's twenty degrees.",
+      "It's minus five.",
+      "in January",
+      "in July"
+    ],
+    "pronunciation_focus": "'temperature' - TEM-pre-che. 'degree' - di-GRII. 'January' - JE-nyu-e-ri.",
+    "question_answer": [
+      {
+        "q": "What's the temperature in July?",
+        "model_answer": "About forty degrees."
+      },
+      {
+        "q": "Is it cold in January?",
+        "model_answer": "Yes, it is."
+      }
+    ],
+    "sentence_construction": [
+      "Say the temperature in 4 months.",
+      "Name all 12 months."
+    ],
+    "short_monologue": "Describe the weather and temperature in 4 months (8 sentences).",
+    "ai_tutor_conversation": "The AI tutor asks about months and temperature. Answer."
+  },
+  "reading": {
+    "title": "Temperature in Uzbekistan",
+    "text_en": "In Uzbekistan the temperature changes a lot. In January it is cold, about minus five. In April it is warm, about twenty degrees. In July it is very hot, about forty degrees. In October it is cool, about fifteen degrees. People wear different clothes in each month.",
+    "text_uz": "O'zbekistonda harorat juda o'zgaradi. Yanvarda sovuq, taxminan minus besh. Aprelda iliq, taxminan yigirma daraja. Iyulda juda issiq, taxminan qirq daraja. Oktabrda salqin, taxminan o'n besh daraja. Odamlar har oyda turlicha kiyim kiyishadi.",
+    "key_vocabulary": [
+      "changes",
+      "a lot",
+      "different"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Temperature in Uzbekistan."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What is the temperature in July?",
+        "answer": "About forty degrees."
+      },
+      {
+        "q": "What is it in January?",
+        "answer": "About minus five."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Why do people wear different clothes?",
+        "answer": "The temperature changes."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U16_L04_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "4 oy va ulardagi haroratni yozing (8 gap).",
+    "model_answer": "In January it's minus five. It's very cold. In April it's twenty degrees. It's warm. In July it's forty degrees. It's very hot. In October it's fifteen degrees. It's cool.",
+    "assessment_criteria": [
+      "Uses months and degrees",
+      "8 sentences"
+    ],
+    "common_mistakes": [
+      "on July",
+      "twenty degree"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U16_L04_MC1",
+        "q": "It's hot ___ July.",
+        "options": [
+          "at",
+          "on",
+          "by",
+          "in"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "in July."
+      },
+      {
+        "id": "A1_U16_L04_MC2",
+        "q": "It's twenty ___.",
+        "options": [
+          "degrees",
+          "degree",
+          "degreez",
+          "graded"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "degrees."
+      },
+      {
+        "id": "A1_U16_L04_MC3",
+        "q": "What's the ___?",
+        "options": [
+          "temp",
+          "temperature",
+          "temperatur",
+          "tempature"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "temperature."
+      },
+      {
+        "id": "A1_U16_L04_MC4",
+        "q": "It's ___ five.",
+        "options": [
+          "without",
+          "less",
+          "minus",
+          "negative to"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "minus."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U16_L04_FB1",
+        "sentence": "It's hot ____ July.",
+        "answer": "in",
+        "explanation_uz": "in July."
+      },
+      {
+        "id": "A1_U16_L04_FB2",
+        "sentence": "It's thirty ____.",
+        "answer": "degrees",
+        "explanation_uz": "degrees."
+      },
+      {
+        "id": "A1_U16_L04_FB3",
+        "sentence": "It's ____ ten. (-10)",
+        "answer": "minus",
+        "explanation_uz": "minus."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U16_L04_SB1",
+        "words": [
+          "It",
+          "is",
+          "twenty",
+          "degrees",
+          "."
+        ],
+        "answer": "It is twenty degrees.",
+        "explanation_uz": "degrees."
+      },
+      {
+        "id": "A1_U16_L04_SB2",
+        "words": [
+          "What",
+          "is",
+          "the",
+          "temperature",
+          "?"
+        ],
+        "answer": "What is the temperature?",
+        "explanation_uz": "What is the temperature?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U16_L04_TR1",
+        "direction": "en-uz",
+        "source": "It's minus five in January.",
+        "answer": "Yanvarda minus besh."
+      },
+      {
+        "id": "A1_U16_L04_TR2",
+        "direction": "uz-en",
+        "source": "Iyulda qirq daraja.",
+        "answer": "It's forty degrees in July."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U16_L04_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va oy va haroratni toping."
+    },
+    "speaking_task": {
+      "id": "A1_U16_L04_ST1",
+      "instruction_uz": "Haroratni ayting."
+    },
+    "writing_task": {
+      "id": "A1_U16_L04_WT1",
+      "instruction_uz": "Haroratni yozing.",
+      "model_answer": "In January it's minus five. In July it's forty degrees."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U16_L04_RP1",
+      "scenario": "Forecast",
+      "ai_role": "Reporter",
+      "learner_role": "You",
+      "goal": "Say the temperature",
+      "useful_expressions": [
+        "What's the temperature?",
+        "It's ... degrees.",
+        "It's minus ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 1 question",
+        "said 3 numbers"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U16_L04_RP2",
+      "scenario": "Months",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Compare months",
+      "useful_expressions": [
+        "It's ... in ...",
+        "It's hotter in ...",
+        "It's colder in ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "said 3 months",
+        "used degrees"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "temperature",
+      "degree",
+      "minus",
+      "January",
+      "April",
+      "July",
+      "October",
+      "month",
+      "lowest",
+      "highest"
+    ],
+    "main_grammar": "What's the temperature? It's ... degrees. minus ... in + month.",
+    "useful_expressions": [
+      "What's the temperature?",
+      "It's minus five.",
+      "It's forty degrees in July."
+    ],
+    "checklist": [
+      "I can say temperature",
+      "I know 12 months",
+      "I use in + month"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write the months in order.",
+    "Say the temperature today."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

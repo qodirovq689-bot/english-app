@@ -1,0 +1,749 @@
+{
+  "lesson_id": "A2_U08_L05",
+  "level": "A2",
+  "unit_id": "A2_U08",
+  "lesson_number": 5,
+  "title_en": "Booking a Trip",
+  "title_uz": "Safar band qilish",
+  "duration_minutes": 12,
+  "topic": "Travel arrangements",
+  "learning_objectives": [
+    {
+      "en": "Review and use: travel arrangements",
+      "uz": "Takrorlash va qo'llash: travel arrangements"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your A1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "A2_U08_L04"
+  ],
+  "communication_outcome": "You can handle a real-life situation: travel arrangements.",
+  "vocabulary": [
+    {
+      "vocab_id": "A2_U08_L05_V01",
+      "en": "book",
+      "ipa": "/bʊk/",
+      "pronunciation_uz": "buk",
+      "uz": "band qilmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Travel arrangements",
+      "example_en": "I'm booking a room.",
+      "example_uz": "Xona band qilyapman.",
+      "collocations": "book online",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L05_V02",
+      "en": "reservation",
+      "ipa": "/ˌrezəˈveɪʃn/",
+      "pronunciation_uz": "rezeveyshn",
+      "uz": "band qilish",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Travel arrangements",
+      "example_en": "I have a reservation.",
+      "example_uz": "Mening bandim bor.",
+      "collocations": "make a reservation",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L05_V03",
+      "en": "single",
+      "ipa": "/ˈsɪŋɡl/",
+      "pronunciation_uz": "singl",
+      "uz": "bir kishilik",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Travel arrangements",
+      "example_en": "A single room.",
+      "example_uz": "Bir kishilik xona.",
+      "collocations": "a single ticket",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L05_V04",
+      "en": "double",
+      "ipa": "/ˈdʌbl/",
+      "pronunciation_uz": "dabl",
+      "uz": "ikki kishilik",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Travel arrangements",
+      "example_en": "A double room.",
+      "example_uz": "Ikki kishilik xona.",
+      "collocations": "a double bed",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L05_V05",
+      "en": "return ticket",
+      "ipa": "/rɪˈtɜːn ˈtɪkɪt/",
+      "pronunciation_uz": "riteen tikit",
+      "uz": "borib-kelish chiptasi",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Travel arrangements",
+      "example_en": "I'd like a return ticket.",
+      "example_uz": "Borib-kelish chiptasini xohlayman.",
+      "collocations": "a return ticket",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L05_V06",
+      "en": "departure",
+      "ipa": "/dɪˈpɑːtʃə/",
+      "pronunciation_uz": "dipaache",
+      "uz": "jo'nash",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Travel arrangements",
+      "example_en": "The departure is at six.",
+      "example_uz": "Jo'nash oltida.",
+      "collocations": "departure time",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L05_V07",
+      "en": "arrival",
+      "ipa": "/əˈraɪvl/",
+      "pronunciation_uz": "erayvl",
+      "uz": "kelish",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Travel arrangements",
+      "example_en": "The arrival is at noon.",
+      "example_uz": "Yetib kelish tushda.",
+      "collocations": "arrival time",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L05_V08",
+      "en": "luggage",
+      "ipa": "/ˈlʌɡɪdʒ/",
+      "pronunciation_uz": "lagij",
+      "uz": "yuk",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Travel arrangements",
+      "example_en": "I have two pieces of luggage.",
+      "example_uz": "Mening ikkita yukim bor.",
+      "collocations": "heavy luggage",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L05_V09",
+      "en": "confirm",
+      "ipa": "/kənˈfɜːm/",
+      "pronunciation_uz": "kenfeem",
+      "uz": "tasdiqlamoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Travel arrangements",
+      "example_en": "I'm confirming my booking.",
+      "example_uz": "Bandimni tasdiqlayapman.",
+      "collocations": "confirm a booking",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L05_V10",
+      "en": "seat",
+      "ipa": "/siːt/",
+      "pronunciation_uz": "siit",
+      "uz": "o'rindiq",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Travel arrangements",
+      "example_en": "I'd like a window seat.",
+      "example_uz": "Deraza yonidagi o'rindiqni xohlayman.",
+      "collocations": "a window seat",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L05_V11",
+      "en": "direct",
+      "ipa": "/dɪˈrekt/",
+      "pronunciation_uz": "direkt",
+      "uz": "to'g'ridan-to'g'ri",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Travel arrangements",
+      "example_en": "Is it a direct train?",
+      "example_uz": "U to'g'ridan-to'g'ri poyezdmi?",
+      "collocations": "a direct flight",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L05_V12",
+      "en": "available",
+      "ipa": "/əˈveɪləbl/",
+      "pronunciation_uz": "eveylebl",
+      "uz": "mavjud",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Travel arrangements",
+      "example_en": "Is a room available?",
+      "example_uz": "Xona bormi?",
+      "collocations": "not available",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A traveller books train tickets and a hotel room at an agency.",
+    "context_uz": "Sayohatchi agentlikda poyezd chiptalari va mehmonxona xonasini band qiladi.",
+    "speakers": [
+      {
+        "name": "Agent",
+        "role": "travel agent"
+      },
+      {
+        "name": "Traveller",
+        "role": "customer"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Traveller",
+        "en": "Hello. I'm leaving for Samarkand on Friday. Could you tell me what time the train leaves?",
+        "uz": "Salom. Juma kuni Samarqandga jo'nayman. Poyezd soat nechada jo'nashini ayta olasizmi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Agent",
+        "en": "There's a direct train at eight. It arrives at noon.",
+        "uz": "Soat sakkizda to'g'ridan-to'g'ri poyezd bor. U tushda yetib boradi."
+      },
+      {
+        "line": 3,
+        "speaker": "Traveller",
+        "en": "I'm booking two tickets, a return, please. And a window seat.",
+        "uz": "Ikkita chipta band qilyapman, borib-kelish, iltimos. Deraza yonidagi o'rindiq ham."
+      },
+      {
+        "line": 4,
+        "speaker": "Agent",
+        "en": "Certainly. Do you need a hotel room too?",
+        "uz": "Albatta. Mehmonxona xonasi ham kerakmi?"
+      },
+      {
+        "line": 5,
+        "speaker": "Traveller",
+        "en": "Yes. Is a double room available for three nights?",
+        "uz": "Ha. Uch kechaga ikki kishilik xona bormi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Agent",
+        "en": "Yes, it is. I'm confirming your reservation now. Please keep your luggage with you.",
+        "uz": "Ha, bor. Hozir bandingizni tasdiqlayapman. Iltimos yukingizni o'zingiz bilan olib yuring."
+      }
+    ],
+    "key_expressions": [
+      "What time does the train leave?",
+      "I'm booking two tickets.",
+      "Is a double room available?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "When does the train leave?",
+        "answer": "At eight."
+      },
+      {
+        "q": "What kind of ticket?",
+        "answer": "A return."
+      },
+      {
+        "q": "How many nights?",
+        "answer": "Three."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A2_G061",
+      "pattern": "Present Continuous arrangements with travel: We're leaving at ...; I'm booking ...; Could you tell me ...? polite questions",
+      "explanation_uz": "Sayohat kelishuvlari: We're leaving on Friday. I'm booking two tickets. Is the hotel confirming? Muloyim savol: Could you tell me what time the train leaves? Do you know if there's a room? Savol so'zdan keyin to'g'ri tartib: what time the train leaves (does emas).",
+      "forms": {
+        "positive": "We're leaving on Friday. I'm booking two tickets.",
+        "negative": "We aren't staying at a hotel.",
+        "question": "Could you tell me what time it leaves? Is there a room?"
+      },
+      "examples": [
+        {
+          "en": "We're leaving on Friday morning.",
+          "uz": "Biz juma kuni ertalab jo'naymiz."
+        },
+        {
+          "en": "Could you tell me what time the train leaves?",
+          "uz": "Poyezd soat nechada jo'nashini ayta olasizmi?"
+        },
+        {
+          "en": "I'm booking two tickets.",
+          "uz": "Ikkita chipta band qilyapman."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Could you tell me what time does it leave?",
+          "correct": "Could you tell me what time it leaves?",
+          "note_uz": "Tartib to'g'ri: it leaves."
+        },
+        {
+          "incorrect": "I'm booked two tickets.",
+          "correct": "I'm booking two tickets.",
+          "note_uz": "Continuous."
+        },
+        {
+          "incorrect": "We staying at a hotel.",
+          "correct": "We're staying at a hotel.",
+          "note_uz": "are."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "tell / could / me / you / time / what / leaves / it",
+          "answer": "Could you tell me what time it leaves?"
+        },
+        {
+          "prompt": "booking / I'm / tickets / two",
+          "answer": "I'm booking two tickets."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Could you tell me when the next flight leaves? B: At six in the evening. A: Is it direct? B: Yes. A: I'd like two seats, please. B: I'm confirming them now.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A2_audio_p02_b.zip",
+      "file": "A2_U08_L05_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Departure?",
+        "options": [
+          "6 pm",
+          "noon",
+          "8 pm",
+          "6 am"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "six in the evening."
+      },
+      {
+        "q": "Direct?",
+        "options": [
+          "Maybe",
+          "Yes",
+          "Not known",
+          "No"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "direct."
+      },
+      {
+        "q": "Seats?",
+        "options": [
+          "Four",
+          "One",
+          "Two",
+          "Three"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "two."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "We're leaving on Friday morning.",
+        "uz": "Biz juma kuni ertalab jo'naymiz."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Hello. I'm leaving for Samarkand on Friday. Could you tell me what time the train leaves?",
+      "I'm booking two tickets.",
+      "Could you tell me what time it leaves?"
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "When does the train leave?",
+        "model_answer": "At eight."
+      },
+      {
+        "q": "What kind of ticket?",
+        "model_answer": "A return."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: book a trip and a hotel room"
+  },
+  "reading": {
+    "title": "Our Holiday Booking",
+    "text_en": "We're going to Bukhara next month. I booked two return tickets online and I'm confirming the hotel today. We're leaving on Friday at eight and arriving at noon. We aren't taking much luggage. The hotel has a double room available for four nights. After lunch we are going to walk around the old city and visit the famous market. In the evening we will have dinner in a small restaurant near the hotel.",
+    "text_uz": "Kelasi oy Buxoroga boramiz. Onlayn ikkita borib-kelish chiptasini band qildim va bugun mehmonxonani tasdiqlayapman. Juma kuni sakkizda jo'nab, tushda yetib boramiz. Ko'p yuk olmaymiz. Mehmonxonada to'rt kechaga ikki kishilik xona bor. Tushlikdan keyin biz eski shahar bo'ylab sayr qilamiz va mashhur bozorga boramiz. Kechqurun mehmonxona yaqinidagi kichik restoranda kechki ovqat yeymiz.",
+    "key_vocabulary": [
+      "online",
+      "available",
+      "month"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A holiday booking."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Where are they going?",
+        "answer": "To Bukhara."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "How many nights?",
+        "answer": "Four."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A2_reading_v2_p04.zip",
+      "file": "A2_U08_L05_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write an email to book a hotel room (6 sentences).",
+    "model_answer": "Dear Sir, I'd like to book a double room for three nights from Friday. Could you tell me if a room is available? What time is check-in? I'm arriving at noon. Please confirm my reservation. Thank you.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "Could you tell me what time does it leave?",
+      "I'm booked two tickets."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A2_U08_L05_MC1",
+        "q": "Could you tell me what time ___?",
+        "options": [
+          "it leaves",
+          "leaves it",
+          "does it leave",
+          "it leave"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "it leaves."
+      },
+      {
+        "id": "A2_U08_L05_MC2",
+        "q": "I'm ___ two tickets.",
+        "options": [
+          "booked",
+          "booking",
+          "to book",
+          "book"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "booking."
+      },
+      {
+        "id": "A2_U08_L05_MC3",
+        "q": "Is a room ___?",
+        "options": [
+          "availabled",
+          "avail",
+          "available",
+          "availably"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "available."
+      },
+      {
+        "id": "A2_U08_L05_MC4",
+        "q": "I'd like a ___ ticket.",
+        "options": [
+          "returning",
+          "returned",
+          "returns",
+          "return"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "return."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A2_U08_L05_FB1",
+        "sentence": "I'm ____ two tickets.",
+        "answer": "booking",
+        "explanation_uz": "booking."
+      },
+      {
+        "id": "A2_U08_L05_FB2",
+        "sentence": "Is a room ____?",
+        "answer": "available",
+        "explanation_uz": "available."
+      },
+      {
+        "id": "A2_U08_L05_FB3",
+        "sentence": "A ____ ticket, please.",
+        "answer": "return",
+        "explanation_uz": "return."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A2_U08_L05_SB1",
+        "words": [
+          "I'm",
+          "booking",
+          "two",
+          "tickets",
+          "."
+        ],
+        "answer": "I'm booking two tickets.",
+        "explanation_uz": "be + -ing"
+      },
+      {
+        "id": "A2_U08_L05_SB2",
+        "words": [
+          "Could",
+          "you",
+          "tell",
+          "me",
+          "the",
+          "time",
+          "?"
+        ],
+        "answer": "Could you tell me the time?",
+        "explanation_uz": "Could you tell me ...?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A2_U08_L05_TR1",
+        "direction": "en-uz",
+        "source": "I have a reservation.",
+        "answer": "Mening bandim bor."
+      },
+      {
+        "id": "A2_U08_L05_TR2",
+        "direction": "uz-en",
+        "source": "Xona bormi?",
+        "answer": "Is a room available?"
+      }
+    ],
+    "listening_task": {
+      "id": "A2_U08_L05_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "A2_U08_L05_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "A2_U08_L05_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Dear Sir, I'd like to book a double room for three nights from Friday."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A2_U08_L05_RP1",
+      "scenario": "Agency",
+      "ai_role": "Agent",
+      "learner_role": "You",
+      "goal": "Book a trip",
+      "useful_expressions": [
+        "I'm leaving on ...",
+        "Could you tell me ...?",
+        "I'm booking ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked politely",
+        "gave details"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A2_U08_L05_RP2",
+      "scenario": "Hotel",
+      "ai_role": "Agent",
+      "learner_role": "You",
+      "goal": "Book a room",
+      "useful_expressions": [
+        "Is a ... room available?",
+        "For ... nights",
+        "Please confirm."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked availability",
+        "gave nights"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "book",
+      "reservation",
+      "single",
+      "double",
+      "return ticket",
+      "departure",
+      "arrival",
+      "luggage",
+      "confirm",
+      "seat",
+      "direct",
+      "available"
+    ],
+    "main_grammar": "Travel arrangements; polite indirect questions; book / confirm / available.",
+    "useful_expressions": [
+      "I'm booking two tickets.",
+      "Could you tell me what time it leaves?",
+      "Is a room available?"
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

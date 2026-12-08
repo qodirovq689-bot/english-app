@@ -1,0 +1,766 @@
+{
+  "lesson_id": "C1_U20_L06",
+  "level": "C1",
+  "unit_id": "C1_U20",
+  "lesson_number": 6,
+  "title_en": "Writing: A Formal Report",
+  "title_uz": "Yozish: rasmiy hisobot",
+  "duration_minutes": 12,
+  "topic": "writing: a formal report",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: writing: a formal report",
+      "uz": "Grammatikani qo'llash: writing: a formal report"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U20_L05"
+  ],
+  "communication_outcome": "You can talk and write about: writing: a formal report.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U20_L06_V01",
+      "en": "findings",
+      "ipa": "/ˈfaɪndɪŋz/",
+      "pronunciation_uz": "fayndingz",
+      "uz": "topilmalar",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "writing: a formal report",
+      "example_en": "Key findings.",
+      "example_uz": "Asosiy topilmalar.",
+      "collocations": "summarise the findings",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U20_L06_V02",
+      "en": "recommendation",
+      "ipa": "/ˌrekəmenˈdeɪʃn/",
+      "pronunciation_uz": "rekemendeyshn",
+      "uz": "tavsiya",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "writing: a formal report",
+      "example_en": "Make a recommendation.",
+      "example_uz": "Tavsiya bermoq.",
+      "collocations": "clear recommendation",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U20_L06_V03",
+      "en": "executive summary",
+      "ipa": "/ɪɡˈzekjətɪv ˈsʌməri/",
+      "pronunciation_uz": "igzekyutiv sameri",
+      "uz": "qisqacha mazmun",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "writing: a formal report",
+      "example_en": "Read the executive summary.",
+      "example_uz": "Qisqacha mazmunni o'qing.",
+      "collocations": "write an executive summary",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U20_L06_V04",
+      "en": "methodology",
+      "ipa": "/ˌmeθəˈdɒlədʒi/",
+      "pronunciation_uz": "metedoledji",
+      "uz": "metodologiya",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "writing: a formal report",
+      "example_en": "Explain the methodology.",
+      "example_uz": "Metodologiyani tushuntiring.",
+      "collocations": "research methodology",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U20_L06_V05",
+      "en": "impersonal",
+      "ipa": "/ɪmˈpɜːsənl/",
+      "pronunciation_uz": "impyorsenl",
+      "uz": "shaxssiz",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "writing: a formal report",
+      "example_en": "An impersonal style.",
+      "example_uz": "Shaxssiz uslub.",
+      "collocations": "impersonal tone",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U20_L06_V06",
+      "en": "assess",
+      "ipa": "/əˈses/",
+      "pronunciation_uz": "eses",
+      "uz": "baholamoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "writing: a formal report",
+      "example_en": "Assess the risk.",
+      "example_uz": "Xavfni baholamoq.",
+      "collocations": "assess the impact",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U20_L06_V07",
+      "en": "indicate",
+      "ipa": "/ˈɪndɪkeɪt/",
+      "pronunciation_uz": "indikeyt",
+      "uz": "ko'rsatmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "writing: a formal report",
+      "example_en": "Figures indicate a rise.",
+      "example_uz": "Raqamlar o'sishni ko'rsatadi.",
+      "collocations": "data indicate",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U20_L06_V08",
+      "en": "respondent",
+      "ipa": "/rɪˈspɒndənt/",
+      "pronunciation_uz": "rispondent",
+      "uz": "respondent",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "writing: a formal report",
+      "example_en": "A survey respondent.",
+      "example_uz": "So'rov respondenti.",
+      "collocations": "survey respondent",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U20_L06_V09",
+      "en": "proportion",
+      "ipa": "/prəˈpɔːʃn/",
+      "pronunciation_uz": "preporshn",
+      "uz": "ulush",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "writing: a formal report",
+      "example_en": "A large proportion.",
+      "example_uz": "Katta ulush.",
+      "collocations": "a significant proportion",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U20_L06_V10",
+      "en": "appendix",
+      "ipa": "/əˈpendɪks/",
+      "pronunciation_uz": "ependiks",
+      "uz": "ilova",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "writing: a formal report",
+      "example_en": "See the appendix.",
+      "example_uz": "Ilovaga qarang.",
+      "collocations": "refer to the appendix",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U20_L06_V11",
+      "en": "conclude",
+      "ipa": "/kənˈkluːd/",
+      "pronunciation_uz": "kenkluud",
+      "uz": "xulosa qilmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "writing: a formal report",
+      "example_en": "We conclude that.",
+      "example_uz": "Biz shunday xulosa qilamiz.",
+      "collocations": "conclude that",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U20_L06_V12",
+      "en": "implement",
+      "ipa": "/ˈɪmplɪment/",
+      "pronunciation_uz": "implement",
+      "uz": "joriy qilmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "writing: a formal report",
+      "example_en": "Implement a plan.",
+      "example_uz": "Rejani joriy qilmoq.",
+      "collocations": "implement changes",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A manager asks an analyst to structure a report.",
+    "context_uz": "Menejer tahlilchidan hisobotni tuzishni so'raydi.",
+    "speakers": [
+      {
+        "name": "Hugo",
+        "role": "manager"
+      },
+      {
+        "name": "Nia",
+        "role": "analyst"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Hugo",
+        "en": "Start with an executive summary and the purpose of the report.",
+        "uz": "Qisqacha mazmun va hisobot maqsadidan boshlang."
+      },
+      {
+        "line": 2,
+        "speaker": "Nia",
+        "en": "Then the methodology, and the findings with proportions.",
+        "uz": "Keyin metodologiya va ulushlar bilan topilmalar."
+      },
+      {
+        "line": 3,
+        "speaker": "Hugo",
+        "en": "Keep an impersonal style. Write it was found that.",
+        "uz": "Shaxssiz uslubni saqlang. It was found that deb yozing."
+      },
+      {
+        "line": 4,
+        "speaker": "Nia",
+        "en": "Most respondents indicated support for flexible hours.",
+        "uz": "Respondentlarning ko'pchiligi moslashuvchan soatlarni qo'llab-quvvatlashini ko'rsatdi."
+      },
+      {
+        "line": 5,
+        "speaker": "Hugo",
+        "en": "Good. Finish with recommendations and an appendix.",
+        "uz": "Yaxshi. Tavsiyalar va ilova bilan yakunlang."
+      },
+      {
+        "line": 6,
+        "speaker": "Nia",
+        "en": "It is recommended that we implement a trial.",
+        "uz": "Sinov joriy qilishimiz tavsiya etiladi."
+      }
+    ],
+    "key_expressions": [
+      "Start with an executive summary and the purpose of the report.",
+      "Keep an impersonal style. Write it was found that.",
+      "Good. Finish with recommendations and an appendix."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What comes first?",
+        "answer": "An executive summary."
+      },
+      {
+        "q": "What style?",
+        "answer": "Impersonal."
+      },
+      {
+        "q": "What ends the report?",
+        "answer": "Recommendations and an appendix."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G702",
+      "pattern": "writing a formal report: structure (purpose, findings, recommendations), impersonal style, headings; phrases such as the purpose of this report is, it was found that, it is recommended that",
+      "explanation_uz": "Hisobot tuzilishi: maqsad, topilmalar, tavsiyalar. Uslub shaxssiz: majhul nisbat. Iboralar: The purpose of this report is to..., It was found that..., It is recommended that + fe'lning oddiy shakli.",
+      "forms": {
+        "positive": "It is recommended that the office open earlier.",
+        "negative": "It was not found that sales fell.",
+        "question": "What was the purpose of the report?"
+      },
+      "examples": [
+        {
+          "en": "The purpose of this report is to assess costs.",
+          "uz": "Ushbu hisobot maqsadi xarajatlarni baholash."
+        },
+        {
+          "en": "It was found that sales had risen.",
+          "uz": "Sotuvlar oshgani aniqlandi."
+        },
+        {
+          "en": "It is recommended that the office open earlier.",
+          "uz": "Ofis erta ochilishi tavsiya etiladi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "It is recommended that he opens earlier.",
+          "correct": "It is recommended that he open earlier.",
+          "note_uz": "open."
+        },
+        {
+          "incorrect": "The purpose of this report to assess.",
+          "correct": "The purpose of this report is to assess.",
+          "note_uz": "is."
+        },
+        {
+          "incorrect": "It found that sales rose.",
+          "correct": "It was found that sales rose.",
+          "note_uz": "was."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "purpose / report / of / this / the / is",
+          "answer": "the purpose of this report is"
+        },
+        {
+          "prompt": "found / was / it / that",
+          "answer": "it was found that"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Then the methodology, and the findings with proportions. Most respondents indicated support for flexible hours. It is recommended that we implement a trial.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p05_c.zip",
+      "file": "C1_U20_L06_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Start with?",
+        "options": [
+          "Executive summary",
+          "Appendix",
+          "Jokes",
+          "Photos"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "summary."
+      },
+      {
+        "q": "Style?",
+        "options": [
+          "Poetic",
+          "Impersonal",
+          "Casual",
+          "Angry"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "impersonal."
+      },
+      {
+        "q": "Respondents?",
+        "options": [
+          "Sleep",
+          "Oppose",
+          "Support flexible hours",
+          "Ignore"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "support."
+      },
+      {
+        "q": "Recommend?",
+        "options": [
+          "A sale",
+          "A ban",
+          "A party",
+          "A trial"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "trial."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "The purpose of this report is to assess costs.",
+        "uz": "Ushbu hisobot maqsadi xarajatlarni baholash."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Start with an executive summary and the purpose of the report.",
+      "The purpose of this report is...",
+      "It was found that..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What comes first?",
+        "model_answer": "An executive summary."
+      },
+      {
+        "q": "What style?",
+        "model_answer": "Impersonal."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: write a formal report"
+  },
+  "reading": {
+    "title": "Report: Flexible Hours",
+    "text_en": "The purpose of this report is to assess staff attitudes to flexible working hours. A survey of 120 employees was conducted in March. It was found that a large proportion of respondents, 68 per cent, favoured flexible hours. Productivity figures indicate no decline during the pilot. It is recommended that the company implement a six-month trial. Respondents also reported greater job satisfaction and an improved balance between work and family life. A small number expressed concern about communication with colleagues, which could be addressed by agreeing on core hours. It is further recommended that the results of the trial be reviewed jointly by management and staff representatives.",
+    "text_uz": "Ushbu hisobotning maqsadi xodimlarning moslashuvchan ish soatlariga munosabatini baholash. Mart oyida 120 xodim o'rtasida so'rov o'tkazildi. Respondentlarning katta ulushi, 68 foizi, moslashuvchan soatlarni ma'qullagani aniqlandi. Unumdorlik ko'rsatkichlari sinov davrida pasayish bo'lmaganini ko'rsatadi. Kompaniya olti oylik sinovni joriy qilishi tavsiya etiladi. Respondentlar ishdan ko'proq mamnunlik va ish bilan oilaviy hayot o'rtasida yaxshiroq muvozanatni ham bildirdi. Oz sonlilari hamkasblar bilan muloqot haqida xavotir bildirdi, buni asosiy ish soatlarini kelishib olish orqali hal qilish mumkin. Shuningdek, sinov natijalari rahbariyat va xodimlar vakillari tomonidan birgalikda ko'rib chiqilishi tavsiya etiladi.",
+    "key_vocabulary": [
+      "purpose",
+      "proportion",
+      "trial"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Flexible hours report."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What is the purpose?",
+        "answer": "To assess staff attitudes."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What is recommended?",
+        "answer": "A six-month trial."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p12.zip",
+      "file": "C1_U20_L06_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write a 5-sentence formal report extract about a survey.",
+    "model_answer": "The purpose of this report is to assess satisfaction. A survey was conducted in May. It was found that most staff were satisfied. Figures indicate a rise in morale. It is recommended that the survey be repeated.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "It is recommended that he opens earlier.",
+      "The purpose of this report to assess."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U20_L06_MC1",
+        "q": "The ___ of this report is to assess.",
+        "options": [
+          "purpose",
+          "propose",
+          "porpoise",
+          "purposely"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "purpose."
+      },
+      {
+        "id": "C1_U20_L06_MC2",
+        "q": "It ___ found that sales rose.",
+        "options": [
+          "is been",
+          "was",
+          "has",
+          "did"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "was."
+      },
+      {
+        "id": "C1_U20_L06_MC3",
+        "q": "It is recommended that he ___.",
+        "options": [
+          "acts",
+          "acted",
+          "act",
+          "acting"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "act."
+      },
+      {
+        "id": "C1_U20_L06_MC4",
+        "q": "Figures ___ a rise.",
+        "options": [
+          "indicating",
+          "indicated of",
+          "indicates to",
+          "indicate"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "indicate."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U20_L06_FB1",
+        "sentence": "The ____ of this report is to assess. (purpose)",
+        "answer": "purpose",
+        "explanation_uz": "purpose."
+      },
+      {
+        "id": "C1_U20_L06_FB2",
+        "sentence": "It ____ found that it works. (was)",
+        "answer": "was",
+        "explanation_uz": "was."
+      },
+      {
+        "id": "C1_U20_L06_FB3",
+        "sentence": "Figures ____ a rise. (indicate)",
+        "answer": "indicate",
+        "explanation_uz": "indicate."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U20_L06_SB1",
+        "words": [
+          "The",
+          "purpose",
+          "of",
+          "this",
+          "report",
+          "is",
+          "to",
+          "assess",
+          "costs",
+          "."
+        ],
+        "answer": "The purpose of this report is to assess costs.",
+        "explanation_uz": "report"
+      },
+      {
+        "id": "C1_U20_L06_SB2",
+        "words": [
+          "It",
+          "was",
+          "found",
+          "that",
+          "sales",
+          "had",
+          "risen",
+          "."
+        ],
+        "answer": "It was found that sales had risen.",
+        "explanation_uz": "passive"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U20_L06_TR1",
+        "direction": "en-uz",
+        "source": "It is recommended that the company implement a trial.",
+        "answer": "Kompaniya sinovni joriy qilishi tavsiya etiladi."
+      },
+      {
+        "id": "C1_U20_L06_TR2",
+        "direction": "uz-en",
+        "source": "Hisobot maqsadi xarajatlarni baholash.",
+        "answer": "The purpose of the report is to assess costs."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U20_L06_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U20_L06_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U20_L06_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "The purpose of this report is to assess satisfaction."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U20_L06_RP1",
+      "scenario": "Office",
+      "ai_role": "Manager",
+      "learner_role": "You",
+      "goal": "Brief the analyst",
+      "useful_expressions": [
+        "executive summary",
+        "impersonal",
+        "recommendation"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U20_L06_RP2",
+      "scenario": "Office",
+      "ai_role": "Analyst",
+      "learner_role": "You",
+      "goal": "Present findings",
+      "useful_expressions": [
+        "respondent",
+        "proportion",
+        "indicate"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "findings",
+      "recommendation",
+      "executive summary",
+      "methodology",
+      "impersonal",
+      "assess",
+      "indicate",
+      "respondent",
+      "proportion",
+      "appendix",
+      "conclude",
+      "implement"
+    ],
+    "main_grammar": "writing a formal report.",
+    "useful_expressions": [
+      "The purpose of this report is...",
+      "It was found that...",
+      "It is recommended that..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

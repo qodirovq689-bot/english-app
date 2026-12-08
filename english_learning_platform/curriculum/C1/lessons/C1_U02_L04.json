@@ -1,0 +1,794 @@
+{
+  "lesson_id": "C1_U02_L04",
+  "level": "C1",
+  "unit_id": "C1_U02",
+  "lesson_number": 4,
+  "title_en": "Near-Synonyms",
+  "title_uz": "Yaqin sinonimlar",
+  "duration_minutes": 12,
+  "topic": "near-synonyms: affect, influence, impact, shape",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: near-synonyms: affect, influence, impact, shape",
+      "uz": "Grammatikani qo'llash: near-synonyms: affect, influence, impact, shape"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U02_L03"
+  ],
+  "communication_outcome": "You can talk and write about: near-synonyms: affect, influence, impact, shape.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U02_L04_V01",
+      "en": "affect",
+      "ipa": "/əˈfekt/",
+      "pronunciation_uz": "efekt",
+      "uz": "ta'sir qilmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "near-synonyms: affect, influence, impact, shape",
+      "example_en": "Affect the outcome.",
+      "example_uz": "Natijaga ta'sir qiling.",
+      "collocations": "adversely affect",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U02_L04_V02",
+      "en": "effect",
+      "ipa": "/ɪˈfekt/",
+      "pronunciation_uz": "ifekt",
+      "uz": "ta'sir, natija",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "near-synonyms: affect, influence, impact, shape",
+      "example_en": "Side effect.",
+      "example_uz": "Yon ta'sir.",
+      "collocations": "have an effect",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U02_L04_V03",
+      "en": "imply",
+      "ipa": "/ɪmˈplaɪ/",
+      "pronunciation_uz": "implay",
+      "uz": "ishora qilmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "near-synonyms: affect, influence, impact, shape",
+      "example_en": "Silence implies consent.",
+      "example_uz": "Sukut rozilikni bildiradi.",
+      "collocations": "strongly imply",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U02_L04_V04",
+      "en": "infer",
+      "ipa": "/ɪnˈfɜː/",
+      "pronunciation_uz": "infee",
+      "uz": "xulosa chiqarmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "near-synonyms: affect, influence, impact, shape",
+      "example_en": "Infer meaning.",
+      "example_uz": "Ma'no chiqaring.",
+      "collocations": "safely infer",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U02_L04_V05",
+      "en": "economic",
+      "ipa": "/ˌiːkəˈnɒmɪk/",
+      "pronunciation_uz": "iikenomik",
+      "uz": "iqtisodiy",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "near-synonyms: affect, influence, impact, shape",
+      "example_en": "Economic growth.",
+      "example_uz": "Iqtisodiy o'sish.",
+      "collocations": "economic policy",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U02_L04_V06",
+      "en": "economical",
+      "ipa": "/ˌiːkəˈnɒmɪkl/",
+      "pronunciation_uz": "iikenomikl",
+      "uz": "tejamkor",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "near-synonyms: affect, influence, impact, shape",
+      "example_en": "An economical car.",
+      "example_uz": "Tejamkor mashina.",
+      "collocations": "economical use",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U02_L04_V07",
+      "en": "historic",
+      "ipa": "/hɪˈstɒrɪk/",
+      "pronunciation_uz": "histork",
+      "uz": "tarixiy ahamiyatli",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "near-synonyms: affect, influence, impact, shape",
+      "example_en": "A historic victory.",
+      "example_uz": "Tarixiy g'alaba.",
+      "collocations": "historic moment",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U02_L04_V08",
+      "en": "historical",
+      "ipa": "/hɪˈstɒrɪkl/",
+      "pronunciation_uz": "historikl",
+      "uz": "tarixga oid",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "near-synonyms: affect, influence, impact, shape",
+      "example_en": "Historical records.",
+      "example_uz": "Tarixiy yozuvlar.",
+      "collocations": "historical evidence",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U02_L04_V09",
+      "en": "continual",
+      "ipa": "/kənˈtɪnjuəl/",
+      "pronunciation_uz": "kentinyuel",
+      "uz": "qayta-qayta",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "near-synonyms: affect, influence, impact, shape",
+      "example_en": "Continual interruptions.",
+      "example_uz": "Takroriy to'xtashlar.",
+      "collocations": "continual noise",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U02_L04_V10",
+      "en": "continuous",
+      "ipa": "/kənˈtɪnjuəs/",
+      "pronunciation_uz": "kentinyues",
+      "uz": "uzluksiz",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "near-synonyms: affect, influence, impact, shape",
+      "example_en": "Continuous rain.",
+      "example_uz": "Uzluksiz yomg'ir.",
+      "collocations": "continuous flow",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U02_L04_V11",
+      "en": "disinterested",
+      "ipa": "/dɪsˈɪntrəstɪd/",
+      "pronunciation_uz": "disintrestid",
+      "uz": "xolis",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "near-synonyms: affect, influence, impact, shape",
+      "example_en": "A disinterested judge.",
+      "example_uz": "Xolis sudya.",
+      "collocations": "disinterested party",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U02_L04_V12",
+      "en": "uninterested",
+      "ipa": "/ʌnˈɪntrəstɪd/",
+      "pronunciation_uz": "aninterestid",
+      "uz": "qiziqmaydigan",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "near-synonyms: affect, influence, impact, shape",
+      "example_en": "Uninterested in sport.",
+      "example_uz": "Sportga qiziqmaydi.",
+      "collocations": "completely uninterested",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U02_L04_V13",
+      "en": "elicit",
+      "ipa": "/ɪˈlɪsɪt/",
+      "pronunciation_uz": "ilisit",
+      "uz": "chiqarib olmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "near-synonyms: affect, influence, impact, shape",
+      "example_en": "Elicit a response.",
+      "example_uz": "Javob oling.",
+      "collocations": "elicit information",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U02_L04_V14",
+      "en": "illicit",
+      "ipa": "/ɪˈlɪsɪt/",
+      "pronunciation_uz": "ilisit",
+      "uz": "noqonuniy",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "near-synonyms: affect, influence, impact, shape",
+      "example_en": "Illicit trade.",
+      "example_uz": "Noqonuniy savdo.",
+      "collocations": "illicit activity",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A teacher clarifies commonly confused words.",
+    "context_uz": "O'qituvchi chalkash so'zlarni tushuntiradi.",
+    "speakers": [
+      {
+        "name": "Mr Cole",
+        "role": "teacher"
+      },
+      {
+        "name": "Ana",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Ana",
+        "en": "I never know whether to use affect or effect.",
+        "uz": "Affect yoki effect ni qachon ishlatishni bilmayman."
+      },
+      {
+        "line": 2,
+        "speaker": "Mr Cole",
+        "en": "Affect is usually a verb, effect a noun: the policy affects us, and has an effect.",
+        "uz": "Affect odatda fe'l, effect ot: siyosat bizga ta'sir qiladi va ta'sirga ega."
+      },
+      {
+        "line": 3,
+        "speaker": "Ana",
+        "en": "And imply versus infer?",
+        "uz": "Imply va infer-chi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Mr Cole",
+        "en": "The speaker implies; the listener infers.",
+        "uz": "Gapiruvchi ishora qiladi; tinglovchi xulosa chiqaradi."
+      },
+      {
+        "line": 5,
+        "speaker": "Ana",
+        "en": "What about economic and economical?",
+        "uz": "Economic va economical-chi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Mr Cole",
+        "en": "Economic relates to the economy; economical means cost-saving.",
+        "uz": "Economic iqtisodga oid; economical tejamkorlikni bildiradi."
+      }
+    ],
+    "key_expressions": [
+      "I never know whether to use affect or effect.",
+      "And imply versus infer?",
+      "What about economic and economical?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Which is a verb?",
+        "answer": "Affect."
+      },
+      {
+        "q": "Who infers?",
+        "answer": "The listener."
+      },
+      {
+        "q": "What does economical mean?",
+        "answer": "Cost-saving."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G556",
+      "pattern": "distinguishing near-synonyms by collocation and grammar: affect/effect, rise/raise, lay/lie, imply/infer, economic/economical",
+      "explanation_uz": "Chalkash so'zlar: affect (fe'l) / effect (ot); imply (ishora qilish) / infer (xulosa chiqarish); economic (iqtisodiy) / economical (tejamkor); historic (tarixiy ahamiyatli) / historical (tarixga oid); lay (qo'ymoq, o'tgan: laid) / lie (yotmoq).",
+      "forms": {
+        "positive": "The policy affects thousands.",
+        "negative": "The data do not imply causation.",
+        "question": "What can we infer from this?"
+      },
+      "examples": [
+        {
+          "en": "The policy affects thousands.",
+          "uz": "Siyosat minglab odamga ta'sir qiladi."
+        },
+        {
+          "en": "The speaker implied that we should leave.",
+          "uz": "Ma'ruzachi ketishimiz kerakligiga ishora qildi."
+        },
+        {
+          "en": "We inferred that the deal had collapsed.",
+          "uz": "Biz bitim barbod bo'lgan deb xulosa chiqardik."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "The policy effects thousands.",
+          "correct": "The policy affects thousands.",
+          "note_uz": "affect."
+        },
+        {
+          "incorrect": "I implied from his silence.",
+          "correct": "I inferred from his silence.",
+          "note_uz": "infer."
+        },
+        {
+          "incorrect": "An economical crisis",
+          "correct": "An economic crisis",
+          "note_uz": "economic."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "inferred / we / collapsed / it / that",
+          "answer": "we inferred that it collapsed"
+        },
+        {
+          "prompt": "affects / policy / the / thousands",
+          "answer": "the policy affects thousands"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Affect is usually a verb, effect a noun: the policy affects us, and has an effect. The speaker implies; the listener infers. Economic relates to the economy; economical means cost-saving.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p01_a.zip",
+      "file": "C1_U02_L04_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Verb?",
+        "options": [
+          "Both nouns",
+          "Neither",
+          "Effect",
+          "Affect"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "affect."
+      },
+      {
+        "q": "Infers?",
+        "options": [
+          "Listener",
+          "Speaker",
+          "Both",
+          "None"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "listener."
+      },
+      {
+        "q": "Economical?",
+        "options": [
+          "Loud",
+          "Cost-saving",
+          "Historic",
+          "Relating to economy"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "saving."
+      },
+      {
+        "q": "Implies?",
+        "options": [
+          "Writer only",
+          "Nobody",
+          "Speaker",
+          "Listener"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "speaker."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "The policy affects thousands.",
+        "uz": "Siyosat minglab odamga ta'sir qiladi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "I never know whether to use affect or effect.",
+      "The policy affects ...",
+      "The speaker implied ...; we inferred ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "Which is a verb?",
+        "model_answer": "Affect."
+      },
+      {
+        "q": "Who infers?",
+        "model_answer": "The listener."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: distinguish confusable words"
+  },
+  "reading": {
+    "title": "Treacherous Pairs",
+    "text_en": "English contains many pairs of words that look or sound alike but differ in meaning: affect and effect, imply and infer, historic and historical. A historic event is one of great significance, whereas historical evidence simply belongs to the past. Likewise, a disinterested judge is impartial, while an uninterested one is bored. Mastering these distinctions guards against embarrassing errors and demonstrates the lexical control expected at advanced level. Dictionaries and wide reading are the surest remedy, since context usually reveals the intended nuance. Even native speakers occasionally confuse such pairs, so a measure of humility is advisable when drafting formal prose.",
+    "text_uz": "Ingliz tilida ko'rinishi yoki tovushi o'xshash, ma'nosi farq qiladigan ko'plab juftliklar bor: affect va effect, imply va infer, historic va historical. Historic voqea katta ahamiyatga ega, historical dalil esa shunchaki o'tmishga tegishli. Xuddi shunday, disinterested sudya xolis, uninterested esa zerikkan. Bu farqlarni o'zlashtirish noqulay xatolardan saqlaydi va ilg'or darajada kutiladigan leksik nazoratni ko'rsatadi. Lug'atlar va keng o'qish eng ishonchli davo, chunki kontekst odatda mo'ljallangan nozik ma'noni ochib beradi. Ona tilida so'zlashuvchilar ham ba'zan bunday juftliklarni adashtiradi, shuning uchun rasmiy matn yozishda biroz kamtarlik maqsadga muvofiq.",
+    "key_vocabulary": [
+      "treacherous",
+      "impartial",
+      "lexical control"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Treacherous pairs."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What is a historic event?",
+        "answer": "One of great significance."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What is a disinterested judge?",
+        "answer": "Impartial."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p01.zip",
+      "file": "C1_U02_L04_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 5 sentences using pairs of confusable words correctly.",
+    "model_answer": "The policy affects us. It has a lasting effect. The speaker implied it; we inferred it. It was a historic day. An economical car saves money.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "The policy effects thousands.",
+      "I implied from his silence."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U02_L04_MC1",
+        "q": "The policy ___ thousands.",
+        "options": [
+          "effects",
+          "affected to",
+          "effecting",
+          "affects"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "affect."
+      },
+      {
+        "id": "C1_U02_L04_MC2",
+        "q": "The speaker ___, and we inferred.",
+        "options": [
+          "implied",
+          "inferred",
+          "implicated",
+          "imparted"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "implied."
+      },
+      {
+        "id": "C1_U02_L04_MC3",
+        "q": "A ___ victory changed the nation.",
+        "options": [
+          "historical",
+          "historic",
+          "history",
+          "histories"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "historic."
+      },
+      {
+        "id": "C1_U02_L04_MC4",
+        "q": "An ___ car saves fuel.",
+        "options": [
+          "economist",
+          "economic",
+          "economical",
+          "economy"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "economical."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U02_L04_FB1",
+        "sentence": "The policy ____ us. (affect)",
+        "answer": "affects",
+        "explanation_uz": "affects."
+      },
+      {
+        "id": "C1_U02_L04_FB2",
+        "sentence": "We ____ that he had left. (infer)",
+        "answer": "inferred",
+        "explanation_uz": "inferred."
+      },
+      {
+        "id": "C1_U02_L04_FB3",
+        "sentence": "An ____ car saves money. (economical)",
+        "answer": "economical",
+        "explanation_uz": "economical."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U02_L04_SB1",
+        "words": [
+          "The",
+          "speaker",
+          "implied",
+          "we",
+          "inferred",
+          "."
+        ],
+        "answer": "The speaker implied, we inferred.",
+        "explanation_uz": "imply infer"
+      },
+      {
+        "id": "C1_U02_L04_SB2",
+        "words": [
+          "It",
+          "was",
+          "a",
+          "historic",
+          "day",
+          "."
+        ],
+        "answer": "It was a historic day.",
+        "explanation_uz": "historic"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U02_L04_TR1",
+        "direction": "en-uz",
+        "source": "The speaker implies; the listener infers.",
+        "answer": "Gapiruvchi ishora qiladi; tinglovchi xulosa chiqaradi."
+      },
+      {
+        "id": "C1_U02_L04_TR2",
+        "direction": "uz-en",
+        "source": "Siyosat minglab odamga ta'sir qiladi.",
+        "answer": "The policy affects thousands."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U02_L04_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U02_L04_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U02_L04_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "The policy affects us."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U02_L04_RP1",
+      "scenario": "Class",
+      "ai_role": "Teacher",
+      "learner_role": "You",
+      "goal": "Clarify distinctions",
+      "useful_expressions": [
+        "affect",
+        "imply",
+        "historic"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "accurate"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U02_L04_RP2",
+      "scenario": "Class",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Check understanding",
+      "useful_expressions": [
+        "so does",
+        "does that mean",
+        "for example"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 questions",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "affect",
+      "effect",
+      "imply",
+      "infer",
+      "economic",
+      "economical",
+      "historic",
+      "historical",
+      "continual",
+      "continuous",
+      "disinterested",
+      "uninterested",
+      "elicit",
+      "illicit"
+    ],
+    "main_grammar": "confusable pairs.",
+    "useful_expressions": [
+      "The policy affects ...",
+      "The speaker implied ...; we inferred ...",
+      "a historic day"
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

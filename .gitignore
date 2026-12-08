@@ -1,0 +1,33 @@
+# Build outputs & large compiled APKs (exceed GitHub 100MB file limit)
+release/*.apk
+release/*.ipa
+build/
+.dart_tool/
+.packages
+pubspec.lock
+
+# Native Android Gradle caches & outputs
+native_android/.gradle/
+native_android/build/
+native_android/app/build/
+native_android/local.properties
+
+# Flutter Android generated files
+android/.gradle/
+android/local.properties
+android/app/build/
+
+# iOS CocoaPods & ephemeral Xcode build files
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Flutter/ephemeral/
+ios/Runner/GeneratedPluginRegistrant.*
+
+# Python & OS caches
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

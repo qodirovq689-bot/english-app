@@ -1,0 +1,730 @@
+{
+  "lesson_id": "A1_U03_L01",
+  "level": "A1",
+  "unit_id": "A1_U03",
+  "lesson_number": 1,
+  "title_en": "My Morning: I get up at seven",
+  "title_uz": "Mening ertalabim: Men soat yettida turaman",
+  "duration_minutes": 12,
+  "topic": "Morning routine",
+  "learning_objectives": [
+    {
+      "en": "Name common morning activities",
+      "uz": "Ertalabki odatiy ishlarni nomlash"
+    },
+    {
+      "en": "Say what you do in the morning with I + verb",
+      "uz": "I + fe'l bilan ertalab nima qilishni aytish"
+    },
+    {
+      "en": "Use first, then, after that",
+      "uz": "first, then, after that so'zlarini ishlatish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U02_L08"
+  ],
+  "communication_outcome": "You can describe your morning in 4-5 simple sentences.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U03_L01_V01",
+      "en": "get up",
+      "ipa": "/ˌɡet ˈʌp/",
+      "pronunciation_uz": "get ap",
+      "uz": "o'rnidan turmoq",
+      "part_of_speech": "phrasal verb",
+      "level": "A1",
+      "topic": "Morning routine",
+      "example_en": "I get up at seven.",
+      "example_uz": "Men soat yettida turaman.",
+      "collocations": "get up early",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L01_V02",
+      "en": "wake up",
+      "ipa": "/ˌweɪk ˈʌp/",
+      "pronunciation_uz": "veyk ap",
+      "uz": "uyg'onmoq",
+      "part_of_speech": "phrasal verb",
+      "level": "A1",
+      "topic": "Morning routine",
+      "example_en": "I wake up at six.",
+      "example_uz": "Men oltida uyg'onaman.",
+      "collocations": "wake up late",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L01_V03",
+      "en": "take a shower",
+      "ipa": "/teɪk ə ˈʃaʊə/",
+      "pronunciation_uz": "teyk e shaua",
+      "uz": "dush qabul qilmoq",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Morning routine",
+      "example_en": "I take a shower in the morning.",
+      "example_uz": "Men ertalab dush qabul qilaman.",
+      "collocations": "take a cold shower",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L01_V04",
+      "en": "brush my teeth",
+      "ipa": "/brʌʃ maɪ tiːθ/",
+      "pronunciation_uz": "brash may tiis",
+      "uz": "tishimni yuvmoq",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Morning routine",
+      "example_en": "I brush my teeth.",
+      "example_uz": "Men tishimni yuvaman.",
+      "collocations": "brush my teeth twice a day",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L01_V05",
+      "en": "have breakfast",
+      "ipa": "/hæv ˈbrekfəst/",
+      "pronunciation_uz": "hev brekfast",
+      "uz": "nonushta qilmoq",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Morning routine",
+      "example_en": "I have breakfast at eight.",
+      "example_uz": "Men sakkizda nonushta qilaman.",
+      "collocations": "have a big breakfast",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L01_V06",
+      "en": "get dressed",
+      "ipa": "/ˌɡet ˈdrest/",
+      "pronunciation_uz": "get drest",
+      "uz": "kiyinmoq",
+      "part_of_speech": "phrasal verb",
+      "level": "A1",
+      "topic": "Morning routine",
+      "example_en": "I get dressed quickly.",
+      "example_uz": "Men tez kiyinaman.",
+      "collocations": "get dressed for work",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L01_V07",
+      "en": "go to work",
+      "ipa": "/ɡəʊ tə ˈwɜːk/",
+      "pronunciation_uz": "gou te vork",
+      "uz": "ishga bormoq",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Morning routine",
+      "example_en": "I go to work by bus.",
+      "example_uz": "Men ishga avtobusda boraman.",
+      "collocations": "go to work early",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L01_V08",
+      "en": "go to school",
+      "ipa": "/ɡəʊ tə ˈskuːl/",
+      "pronunciation_uz": "gou te skuul",
+      "uz": "maktabga bormoq",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Morning routine",
+      "example_en": "My son goes to school at eight.",
+      "example_uz": "O'g'lim sakkizda maktabga boradi.",
+      "collocations": "go to school by bus",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L01_V09",
+      "en": "then",
+      "ipa": "/ðen/",
+      "pronunciation_uz": "zen",
+      "uz": "keyin",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Morning routine",
+      "example_en": "I wake up. Then I take a shower.",
+      "example_uz": "Men uyg'onaman. Keyin dush qabul qilaman.",
+      "collocations": "and then",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L01_V10",
+      "en": "morning",
+      "ipa": "/ˈmɔːnɪŋ/",
+      "pronunciation_uz": "moning",
+      "uz": "ertalab",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Morning routine",
+      "example_en": "I am busy in the morning.",
+      "example_uz": "Men ertalab bandman.",
+      "collocations": "in the morning",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two colleagues talk about their mornings.",
+    "context_uz": "Ikki hamkasb ertalabki tartib haqida gaplashmoqda.",
+    "speakers": [
+      {
+        "name": "Sam",
+        "role": "colleague"
+      },
+      {
+        "name": "Dilya",
+        "role": "colleague"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Sam",
+        "en": "Good morning, Dilya! You look awake.",
+        "uz": "Xayrli tong, Dilya! Tetik ko'rinasiz."
+      },
+      {
+        "line": 2,
+        "speaker": "Dilya",
+        "en": "Yes. I get up at six.",
+        "uz": "Ha. Men oltida turaman."
+      },
+      {
+        "line": 3,
+        "speaker": "Sam",
+        "en": "Six! What do you do first?",
+        "uz": "Oltida! Avval nima qilasiz?"
+      },
+      {
+        "line": 4,
+        "speaker": "Dilya",
+        "en": "First I take a shower. Then I brush my teeth.",
+        "uz": "Avval dush qabul qilaman. Keyin tishimni yuvaman."
+      },
+      {
+        "line": 5,
+        "speaker": "Sam",
+        "en": "And then?",
+        "uz": "Keyin-chi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Dilya",
+        "en": "I get dressed and have breakfast.",
+        "uz": "Kiyinaman va nonushta qilaman."
+      },
+      {
+        "line": 7,
+        "speaker": "Sam",
+        "en": "I get up at seven. I have breakfast at work.",
+        "uz": "Men yettida turaman. Nonushtani ishda qilaman."
+      },
+      {
+        "line": 8,
+        "speaker": "Dilya",
+        "en": "Then you go to work early!",
+        "uz": "Demak, siz ishga erta kelasiz!"
+      }
+    ],
+    "key_expressions": [
+      "I get up at ...",
+      "First ... Then ...",
+      "have breakfast",
+      "go to work"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What time does Dilya get up?",
+        "answer": "She gets up at six."
+      },
+      {
+        "q": "What does Dilya do first?",
+        "answer": "She takes a shower."
+      },
+      {
+        "q": "Where does Sam have breakfast?",
+        "answer": "At work."
+      }
+    ],
+    "shadowing_task": "Say your morning in order: First I ... Then I ... After that I ..."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G017",
+      "pattern": "I + verb (Present Simple): I get up. I have breakfast.",
+      "explanation_uz": "Odatiy, har kuni takrorlanadigan ishlar Present Simple'da aytiladi. 'I' dan keyin fe'l o'zgarmaydi: I get up, I brush, I go. Ingliz tilida gapda fe'l (ega + fe'l + qolgan qism) tartibi bor: I (ega) + get up (fe'l) + at seven. O'zbek tilida fe'l oxirida turadi: 'Men soat yettida turaman'. Ingliz tilida fe'l egadan keyin darhol keladi. Vaqt: at + soat (at seven), in the morning.",
+      "forms": {
+        "positive": "I get up. I have breakfast. I go to work.",
+        "negative": "(keyingi darsda)",
+        "question": "(keyingi darslarda)"
+      },
+      "examples": [
+        {
+          "en": "I get up at seven.",
+          "uz": "Men yettida turaman."
+        },
+        {
+          "en": "I take a shower in the morning.",
+          "uz": "Men ertalab dush qabul qilaman."
+        },
+        {
+          "en": "First I brush my teeth. Then I have breakfast.",
+          "uz": "Avval tishimni yuvaman. Keyin nonushta qilaman."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I at seven get up.",
+          "correct": "I get up at seven.",
+          "note_uz": "Fe'l egadan keyin turadi, oxirida emas."
+        },
+        {
+          "incorrect": "I am get up at seven.",
+          "correct": "I get up at seven.",
+          "note_uz": "Present Simple'da 'am' kerak emas."
+        },
+        {
+          "incorrect": "I go to the work.",
+          "correct": "I go to work.",
+          "note_uz": "go to work, go to school - 'the' ishlatilmaydi."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Put in order: up / I / get / at six",
+          "answer": "I get up at six."
+        },
+        {
+          "prompt": "Complete: I ____ breakfast at eight. (have)",
+          "answer": "have"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Tom",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "I get up at half past six. First I take a shower. Then I brush my teeth. After that I get dressed. I have breakfast at seven thirty. Then I go to work.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U03_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What time does Tom get up?",
+        "options": [
+          "7:30",
+          "6:30",
+          "6:00",
+          "7:00"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "I get up at half past six = 6:30."
+      },
+      {
+        "q": "What does Tom do after the shower?",
+        "options": [
+          "Goes to work",
+          "Has breakfast",
+          "Brushes his teeth",
+          "Gets dressed"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "First shower, then brush teeth."
+      },
+      {
+        "q": "When does Tom have breakfast?",
+        "options": [
+          "8:00",
+          "7:00",
+          "6:30",
+          "7:30"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Seven thirty = 7:30."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "half past six",
+        "uz": "olti yarim"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "I get up at seven.",
+      "I take a shower.",
+      "I brush my teeth.",
+      "I have breakfast.",
+      "Then I go to work."
+    ],
+    "pronunciation_focus": "'get up' ni birga ayting: 'getap'. 'brush my teeth' - 'th' tilning uchi tishlar orasida: teeth.",
+    "question_answer": [
+      {
+        "q": "What time do you get up?",
+        "model_answer": "I get up at ..."
+      },
+      {
+        "q": "What do you do first in the morning?",
+        "model_answer": "First I ..."
+      }
+    ],
+    "sentence_construction": [
+      "Say 3 things you do in the morning using then.",
+      "Say when you go to work or school."
+    ],
+    "short_monologue": "Describe your morning in 4 sentences: First I ... Then I ...",
+    "ai_tutor_conversation": "The AI tutor asks about your morning. Answer with I + verb."
+  },
+  "reading": {
+    "title": "A Busy Morning",
+    "text_en": "I get up at six thirty. First I take a shower. Then I brush my teeth and get dressed. I have breakfast at seven. I have tea and bread. At half past seven I go to work. I go by bus. My mornings are busy but I like them.",
+    "text_uz": "Men olti o'ttizda turaman. Avval dush qabul qilaman. Keyin tishimni yuvaman va kiyinaman. Yettida nonushta qilaman. Choy va non ichaman. Yetti yarimda ishga ketaman. Avtobusda boraman. Ertalablarim band, lekin ularni yoqtiraman.",
+    "key_vocabulary": [
+      "get up",
+      "take a shower",
+      "have breakfast",
+      "go to work"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A busy morning."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What time does he/she get up?",
+        "answer": "At six thirty."
+      },
+      {
+        "q": "How does he/she go to work?",
+        "answer": "By bus."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Does he/she like the mornings?",
+        "answer": "Yes, he/she does."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U03_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Ertalabingiz haqida 5 ta jumla yozing. first, then so'zlarini ishlating.",
+    "model_answer": "I get up at seven. First I take a shower. Then I brush my teeth. I have breakfast at eight. I go to work at nine.",
+    "assessment_criteria": [
+      "Uses I + verb",
+      "Uses first/then",
+      "Times with at"
+    ],
+    "common_mistakes": [
+      "I am get up",
+      "I at seven get up"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U03_L01_MC1",
+        "q": "I ___ up at seven.",
+        "options": [
+          "gets",
+          "get",
+          "getting",
+          "am get"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "I + get."
+      },
+      {
+        "id": "A1_U03_L01_MC2",
+        "q": "First I take a shower. ___ I brush my teeth.",
+        "options": [
+          "This",
+          "Than",
+          "Then",
+          "Thus"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Then = keyin."
+      },
+      {
+        "id": "A1_U03_L01_MC3",
+        "q": "I go ___ work.",
+        "options": [
+          "in",
+          "to the",
+          "at",
+          "to"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "go to work."
+      },
+      {
+        "id": "A1_U03_L01_MC4",
+        "q": "Which sentence is correct?",
+        "options": [
+          "I have breakfast at eight.",
+          "I at eight have breakfast.",
+          "Have I breakfast eight.",
+          "I am have breakfast."
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Ega + fe'l + qolgan qism."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U03_L01_FB1",
+        "sentence": "I ____ up at six. (get)",
+        "answer": "get",
+        "explanation_uz": "I + get."
+      },
+      {
+        "id": "A1_U03_L01_FB2",
+        "sentence": "First I ____ a shower. (take)",
+        "answer": "take",
+        "explanation_uz": "take a shower."
+      },
+      {
+        "id": "A1_U03_L01_FB3",
+        "sentence": "I go ____ school.",
+        "answer": "to",
+        "explanation_uz": "go to school."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U03_L01_SB1",
+        "words": [
+          "I",
+          "up",
+          "get",
+          "at",
+          "seven",
+          "."
+        ],
+        "answer": "I get up at seven.",
+        "explanation_uz": "Ega + fe'l + vaqt."
+      },
+      {
+        "id": "A1_U03_L01_SB2",
+        "words": [
+          "have",
+          "I",
+          "breakfast",
+          "."
+        ],
+        "answer": "I have breakfast.",
+        "explanation_uz": "I + have + breakfast."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U03_L01_TR1",
+        "direction": "en-uz",
+        "source": "I brush my teeth.",
+        "answer": "Men tishimni yuvaman."
+      },
+      {
+        "id": "A1_U03_L01_TR2",
+        "direction": "uz-en",
+        "source": "Men ishga boraman.",
+        "answer": "I go to work."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U03_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va tartibni belgilang: nima avval, nima keyin."
+    },
+    "speaking_task": {
+      "id": "A1_U03_L01_ST1",
+      "instruction_uz": "Ertalabingizni 4 jumlada ayting."
+    },
+    "writing_task": {
+      "id": "A1_U03_L01_WT1",
+      "instruction_uz": "Ertalabingiz haqida 4 jumla yozing.",
+      "model_answer": "I get up at six. I take a shower. Then I have breakfast. I go to work at eight."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U03_L01_RP1",
+      "scenario": "Asking a friend about their morning",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Tell the order of your morning",
+      "useful_expressions": [
+        "I get up at ...",
+        "First I ...",
+        "Then I ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Says 3 activities",
+        "Uses then"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U03_L01_RP2",
+      "scenario": "New roommate",
+      "ai_role": "Roommate",
+      "learner_role": "You",
+      "goal": "Agree who uses the bathroom first",
+      "useful_expressions": [
+        "I take a shower at ...",
+        "What time do you get up?",
+        "OK, no problem."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Says a time",
+        "Asks one question"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "get up",
+      "wake up",
+      "take a shower",
+      "brush my teeth",
+      "have breakfast",
+      "get dressed",
+      "go to work",
+      "go to school",
+      "then",
+      "morning"
+    ],
+    "main_grammar": "I + verb: I get up, I have breakfast, I go to work.",
+    "useful_expressions": [
+      "I get up at ...",
+      "First ... Then ...",
+      "I go to work."
+    ],
+    "checklist": [
+      "I can name morning activities",
+      "I can say times with at",
+      "I can order with first/then"
+    ]
+  },
+  "homework": [
+    "Review 10 words with the schedule.",
+    "Write 5 sentences about your morning.",
+    "Record yourself saying your morning in 30 seconds."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-05"
+  },
+  "content_version": "0.1.0"
+}

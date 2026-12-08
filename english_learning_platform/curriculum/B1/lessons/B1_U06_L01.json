@@ -1,0 +1,754 @@
+{
+  "lesson_id": "B1_U06_L01",
+  "level": "B1",
+  "unit_id": "B1_U06",
+  "lesson_number": 1,
+  "title_en": "Could You Tell Me...?",
+  "title_uz": "Ayta olasizmi ...?",
+  "duration_minutes": 12,
+  "topic": "Polite questions for information",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: polite questions for information",
+      "uz": "Grammatikani qo'llash: polite questions for information"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B1_U05_L08"
+  ],
+  "communication_outcome": "You can talk and write about: polite questions for information.",
+  "vocabulary": [
+    {
+      "vocab_id": "B1_U06_L01_V01",
+      "en": "direction",
+      "ipa": "/dəˈrekʃn/",
+      "pronunciation_uz": "direkshn",
+      "uz": "yo'nalish",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Polite questions for information",
+      "example_en": "Which direction is it?",
+      "example_uz": "U qaysi yo'nalishda?",
+      "collocations": "ask for directions",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U06_L01_V02",
+      "en": "station",
+      "ipa": "/ˈsteɪʃn/",
+      "pronunciation_uz": "steyshn",
+      "uz": "bekat",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Polite questions for information",
+      "example_en": "Where is the station?",
+      "example_uz": "Bekat qayerda?",
+      "collocations": "a train station",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U06_L01_V03",
+      "en": "opening hours",
+      "ipa": "/ˈəʊpnɪŋ ˈaʊəz/",
+      "pronunciation_uz": "oupning auez",
+      "uz": "ish vaqti",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Polite questions for information",
+      "example_en": "What are the opening hours?",
+      "example_uz": "Ish vaqti qanday?",
+      "collocations": "opening hours",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U06_L01_V04",
+      "en": "enquiry",
+      "ipa": "/ɪnˈkwaɪəri/",
+      "pronunciation_uz": "inkvayeri",
+      "uz": "so'rov",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Polite questions for information",
+      "example_en": "I have an enquiry.",
+      "example_uz": "Mening so'rovim bor.",
+      "collocations": "make an enquiry",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U06_L01_V05",
+      "en": "information",
+      "ipa": "/ˌɪnfəˈmeɪʃn/",
+      "pronunciation_uz": "infomeyshn",
+      "uz": "ma'lumot",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Polite questions for information",
+      "example_en": "I need some information.",
+      "example_uz": "Menga ma'lumot kerak.",
+      "collocations": "ask for information",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U06_L01_V06",
+      "en": "wonder",
+      "ipa": "/ˈwʌndə/",
+      "pronunciation_uz": "wande",
+      "uz": "qiziqmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Polite questions for information",
+      "example_en": "I wonder where he is.",
+      "example_uz": "U qayerdaligi qiziq.",
+      "collocations": "I wonder if",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U06_L01_V07",
+      "en": "whether",
+      "ipa": "/ˈweðə/",
+      "pronunciation_uz": "vede",
+      "uz": "...yoki yo'qligi",
+      "part_of_speech": "conjunction",
+      "level": "B1",
+      "topic": "Polite questions for information",
+      "example_en": "I don't know whether it's open.",
+      "example_uz": "Ochiq yoki yo'qligini bilmayman.",
+      "collocations": "whether or not",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U06_L01_V08",
+      "en": "exactly",
+      "ipa": "/ɪɡˈzæktli/",
+      "pronunciation_uz": "igzektli",
+      "uz": "aniq",
+      "part_of_speech": "adverb",
+      "level": "B1",
+      "topic": "Polite questions for information",
+      "example_en": "Where exactly is it?",
+      "example_uz": "U aniq qayerda?",
+      "collocations": "exactly right",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U06_L01_V09",
+      "en": "nearest",
+      "ipa": "/ˈnɪərɪst/",
+      "pronunciation_uz": "nierist",
+      "uz": "eng yaqin",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Polite questions for information",
+      "example_en": "Where's the nearest bank?",
+      "example_uz": "Eng yaqin bank qayerda?",
+      "collocations": "the nearest shop",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U06_L01_V10",
+      "en": "pharmacy",
+      "ipa": "/ˈfɑːməsi/",
+      "pronunciation_uz": "faamesi",
+      "uz": "dorixona",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Polite questions for information",
+      "example_en": "Is there a pharmacy near here?",
+      "example_uz": "Bu yerda dorixona bormi?",
+      "collocations": "a night pharmacy",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U06_L01_V11",
+      "en": "cost",
+      "ipa": "/kɒst/",
+      "pronunciation_uz": "kost",
+      "uz": "turmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Polite questions for information",
+      "example_en": "How much does it cost?",
+      "example_uz": "U qancha turadi?",
+      "collocations": "cost a lot",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U06_L01_V12",
+      "en": "polite",
+      "ipa": "/pəˈlaɪt/",
+      "pronunciation_uz": "pelayt",
+      "uz": "xushmuomala",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Polite questions for information",
+      "example_en": "Indirect questions sound polite.",
+      "example_uz": "Bilvosita savollar muloyim eshitiladi.",
+      "collocations": "a polite question",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A tourist asks a passer-by for information.",
+    "context_uz": "Turist yo'lovchidan ma'lumot so'raydi.",
+    "speakers": [
+      {
+        "name": "Tourist",
+        "role": "tourist"
+      },
+      {
+        "name": "Local",
+        "role": "passer-by"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Tourist",
+        "en": "Excuse me. Could you tell me where the nearest pharmacy is?",
+        "uz": "Kechirasiz. Eng yaqin dorixona qayerdaligini ayta olasizmi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Local",
+        "en": "Of course. It's on the corner, next to the bank.",
+        "uz": "Albatta. Burchakda, bankning yonida."
+      },
+      {
+        "line": 3,
+        "speaker": "Tourist",
+        "en": "Thank you. Do you know what time it closes?",
+        "uz": "Rahmat. Soat nechada yopilishini bilasizmi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Local",
+        "en": "I think it closes at eight, but I'm not sure.",
+        "uz": "Menimcha sakkizda, lekin aniq emasman."
+      },
+      {
+        "line": 5,
+        "speaker": "Tourist",
+        "en": "Do you know if it's open on Sundays?",
+        "uz": "Yakshanba kunlari ochiqmi, bilasizmi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Local",
+        "en": "I'm afraid I don't know. You could ask inside.",
+        "uz": "Afsuski, bilmayman. Ichkarida so'rashingiz mumkin."
+      }
+    ],
+    "key_expressions": [
+      "Could you tell me where it is?",
+      "Do you know what time it closes?",
+      "I'm not sure."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is the tourist looking for?",
+        "answer": "A pharmacy."
+      },
+      {
+        "q": "Where is it?",
+        "answer": "On the corner by the bank."
+      },
+      {
+        "q": "Does the local know Sunday hours?",
+        "answer": "No."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B1_G201",
+      "pattern": "Indirect questions: Could you tell me where ...? (no inversion)",
+      "explanation_uz": "Bilvosita savol xushmuomala. Oddiy savol: Where is the station? Bilvosita: Could you tell me where the station is? Tartib gap kabi (subject + verb), do/does/did ishlatilmaydi. Do you know ...? / Can you tell me ...? / I wonder ... Yes/no savolda if yoki whether: Do you know if the bank is open?",
+      "forms": {
+        "positive": "I'd like to know where the station is.",
+        "negative": "I don't know what time it opens.",
+        "question": "Could you tell me where the station is?"
+      },
+      "examples": [
+        {
+          "en": "Could you tell me where the station is?",
+          "uz": "Bekat qayerdaligini ayta olasizmi?"
+        },
+        {
+          "en": "Do you know what time the bank opens?",
+          "uz": "Bank soat nechada ochilishini bilasizmi?"
+        },
+        {
+          "en": "Do you know if the shop is open?",
+          "uz": "Do'kon ochiqmi, bilasizmi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Could you tell me where is the station?",
+          "correct": "Could you tell me where the station is?",
+          "note_uz": "gap tartibi."
+        },
+        {
+          "incorrect": "Do you know what time does it open?",
+          "correct": "Do you know what time it opens?",
+          "note_uz": "do yo'q."
+        },
+        {
+          "incorrect": "Do you know is it open?",
+          "correct": "Do you know if it is open?",
+          "note_uz": "if kerak."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "tell / could / me / you / where / is / station / the",
+          "answer": "Could you tell me where the station is?"
+        },
+        {
+          "prompt": "know / you / do / opens / bank / when / the",
+          "answer": "Do you know when the bank opens?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Excuse me, could you tell me how much a ticket costs? B: It's ten dollars. A: Do you know if there is a student discount? B: Yes, students pay half.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B1_audio_p02_a.zip",
+      "file": "B1_U06_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Asks about?",
+        "options": [
+          "Time",
+          "Place",
+          "Ticket price",
+          "Name"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "price."
+      },
+      {
+        "q": "Price?",
+        "options": [
+          "Five",
+          "Twenty",
+          "Free",
+          "Ten dollars"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "ten."
+      },
+      {
+        "q": "Students?",
+        "options": [
+          "Pay half",
+          "Free",
+          "Pay all",
+          "No"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "half."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Could you tell me where the station is?",
+        "uz": "Bekat qayerdaligini ayta olasizmi?"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Excuse me. Could you tell me where the nearest pharmacy is?",
+      "Could you tell me where it is?",
+      "Do you know what time it opens?"
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What is the tourist looking for?",
+        "model_answer": "A pharmacy."
+      },
+      {
+        "q": "Where is it?",
+        "model_answer": "On the corner by the bank."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: ask for information politely"
+  },
+  "reading": {
+    "title": "Asking Politely",
+    "text_en": "In English, direct questions can sound too sharp with strangers. Instead of 'Where is the bank?' we often say 'Could you tell me where the bank is?' The word order changes: after the question word we use a normal sentence order, without do, does or did. For yes/no questions we add if or whether. Small changes like these make you sound much more polite. Compare Do you know what time the train leaves? with What time does the train leave? and you will notice that the first version feels softer. Many learners forget this rule when they speak quickly, but it becomes natural with regular practice. Try asking three polite questions today, and see how people respond.",
+    "text_uz": "Ingliz tilida to'g'ridan-to'g'ri savollar notanishlar bilan qo'pol eshitilishi mumkin. 'Bank qayerda?' o'rniga ko'pincha 'Bank qayerdaligini ayta olasizmi?' deymiz. So'z tartibi o'zgaradi: so'roq so'zdan keyin do, does, did ishlatilmaydi. Ha/yo'q savollarda if yoki whether qo'shamiz. Shunday kichik o'zgarishlar sizni ancha muloyim ko'rsatadi. Do you know what time the train leaves? ni What time does the train leave? bilan solishtiring, birinchi variant yumshoqroq eshitilishini sezasiz. Ko'p o'rganuvchilar tez gapirganda bu qoidani unutadi, lekin muntazam mashq bilan u tabiiy bo'lib qoladi. Bugun uchta muloyim savol berib ko'ring va odamlar qanday javob berishini kuzating.",
+    "key_vocabulary": [
+      "sharp",
+      "strangers",
+      "order"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Asking Politely"
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Sharp.",
+        "answer": "Could you tell me."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Normal order.",
+        "answer": "If or whether."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B1_reading_v2_p03.zip",
+      "file": "B1_U06_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Change 8 direct questions into indirect questions and write them in full sentences.",
+    "model_answer": "Where is the bank? - Could you tell me where the bank is? What time does it open? - Do you know what time it opens? How much is a ticket? - Could you tell me how much a ticket is? Is the museum open? - Do you know if the museum is open?",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "Could you tell me where is the station?",
+      "Do you know what time does it open?"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B1_U06_L01_MC1",
+        "q": "Could you tell me where the bank ___?",
+        "options": [
+          "is it",
+          "does",
+          "is",
+          "are it"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "is."
+      },
+      {
+        "id": "B1_U06_L01_MC2",
+        "q": "Do you know what time it ___?",
+        "options": [
+          "does open",
+          "opened it",
+          "open",
+          "opens"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "opens."
+      },
+      {
+        "id": "B1_U06_L01_MC3",
+        "q": "Do you know ___ it is open?",
+        "options": [
+          "if",
+          "that",
+          "what",
+          "did"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "if."
+      },
+      {
+        "id": "B1_U06_L01_MC4",
+        "q": "I wonder ___ he lives.",
+        "options": [
+          "where does",
+          "where",
+          "where is",
+          "do"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "where."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B1_U06_L01_FB1",
+        "sentence": "Could you tell me where it ____?",
+        "answer": "is",
+        "explanation_uz": "is."
+      },
+      {
+        "id": "B1_U06_L01_FB2",
+        "sentence": "Do you know ____ it is open?",
+        "answer": "if",
+        "explanation_uz": "if."
+      },
+      {
+        "id": "B1_U06_L01_FB3",
+        "sentence": "I don't know what time it ____.",
+        "answer": "opens",
+        "explanation_uz": "opens."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B1_U06_L01_SB1",
+        "words": [
+          "Could",
+          "you",
+          "tell",
+          "me",
+          "where",
+          "the",
+          "station",
+          "is",
+          "?"
+        ],
+        "answer": "Could you tell me where the station is?",
+        "explanation_uz": "indirect"
+      },
+      {
+        "id": "B1_U06_L01_SB2",
+        "words": [
+          "Do",
+          "you",
+          "know",
+          "if",
+          "it",
+          "is",
+          "open",
+          "?"
+        ],
+        "answer": "Do you know if it is open?",
+        "explanation_uz": "if"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B1_U06_L01_TR1",
+        "direction": "en-uz",
+        "source": "I have an enquiry.",
+        "answer": "Mening so'rovim bor."
+      },
+      {
+        "id": "B1_U06_L01_TR2",
+        "direction": "uz-en",
+        "source": "Bank soat nechada ochilishini bilasizmi?",
+        "answer": "Do you know what time the bank opens?"
+      }
+    ],
+    "listening_task": {
+      "id": "B1_U06_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B1_U06_L01_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B1_U06_L01_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Where is the bank? - Could you tell me where the bank is? What time does it open? - Do you know what time it opens? How much is a ticket? - Could you tell me how much a ticket is? Is the museum open? - Do you know if the museum is open?."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B1_U06_L01_RP1",
+      "scenario": "Street",
+      "ai_role": "Tourist",
+      "learner_role": "You",
+      "goal": "Ask for information",
+      "useful_expressions": [
+        "Could you tell me where ...?",
+        "Do you know if ...?",
+        "Thank you"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "2 indirect questions",
+        "polite tone"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B1_U06_L01_RP2",
+      "scenario": "Info desk",
+      "ai_role": "Clerk",
+      "learner_role": "You",
+      "goal": "Answer enquiries",
+      "useful_expressions": [
+        "It's ...",
+        "I'm afraid I don't know",
+        "You could ask ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "clear answers",
+        "polite"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "direction",
+      "station",
+      "opening hours",
+      "enquiry",
+      "information",
+      "wonder",
+      "whether",
+      "exactly",
+      "nearest",
+      "pharmacy",
+      "cost",
+      "polite"
+    ],
+    "main_grammar": "Indirect questions for polite information requests.",
+    "useful_expressions": [
+      "Could you tell me where it is?",
+      "Do you know what time it opens?",
+      "Do you know if it is open?"
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

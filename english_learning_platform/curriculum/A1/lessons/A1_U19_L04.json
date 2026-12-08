@@ -1,0 +1,722 @@
+{
+  "lesson_id": "A1_U19_L04",
+  "level": "A1",
+  "unit_id": "A1_U19",
+  "lesson_number": 4,
+  "title_en": "What Are You Doing on Saturday?",
+  "title_uz": "Shanba kuni nima qilyapsiz?",
+  "duration_minutes": 12,
+  "topic": "Weekend activities",
+  "learning_objectives": [
+    {
+      "en": "Talk about fixed plans with Present Continuous",
+      "uz": "Present Continuous bilan aniq rejalar haqida gapirish"
+    },
+    {
+      "en": "Use on + day, at + time",
+      "uz": "on + kun, at + vaqt ishlatish"
+    },
+    {
+      "en": "Ask about others' arrangements",
+      "uz": "Boshqalarning kelishuvlari haqida so'rash"
+    }
+  ],
+  "prerequisites": [
+    "A1_U19_L03"
+  ],
+  "communication_outcome": "You can talk about arrangements for the weekend.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U19_L04_V01",
+      "en": "arrangement",
+      "ipa": "/əˈreɪndʒmənt/",
+      "pronunciation_uz": "ereynjment",
+      "uz": "kelishuv",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Weekend activities",
+      "example_en": "I have an arrangement.",
+      "example_uz": "Menda kelishuv bor.",
+      "collocations": "make arrangements",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U19_L04_V02",
+      "en": "meet",
+      "ipa": "/miːt/",
+      "pronunciation_uz": "miit",
+      "uz": "uchrashmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Weekend activities",
+      "example_en": "I'm meeting my friend.",
+      "example_uz": "Men do'stim bilan uchrashayapman.",
+      "collocations": "meet friends",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U19_L04_V03",
+      "en": "cinema",
+      "ipa": "/ˈsɪnəmə/",
+      "pronunciation_uz": "sinema",
+      "uz": "kinoteatr",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Weekend activities",
+      "example_en": "We are going to the cinema.",
+      "example_uz": "Biz kinoga boryapmiz.",
+      "collocations": "go to the cinema",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U19_L04_V04",
+      "en": "concert",
+      "ipa": "/ˈkɒnsət/",
+      "pronunciation_uz": "konset",
+      "uz": "konsert",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Weekend activities",
+      "example_en": "I'm going to a concert.",
+      "example_uz": "Men konsertga boryapman.",
+      "collocations": "a rock concert",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U19_L04_V05",
+      "en": "match",
+      "ipa": "/mætʃ/",
+      "pronunciation_uz": "mech",
+      "uz": "o'yin",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Weekend activities",
+      "example_en": "They are watching a match.",
+      "example_uz": "Ular o'yin ko'ryapti.",
+      "collocations": "a football match",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U19_L04_V06",
+      "en": "shopping",
+      "ipa": "/ˈʃɒpɪŋ/",
+      "pronunciation_uz": "shoping",
+      "uz": "xarid",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Weekend activities",
+      "example_en": "I'm going shopping.",
+      "example_uz": "Men xarid qilgani boryapman.",
+      "collocations": "go shopping",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U19_L04_V07",
+      "en": "lunch",
+      "ipa": "/lʌntʃ/",
+      "pronunciation_uz": "lanch",
+      "uz": "tushlik",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Weekend activities",
+      "example_en": "We are having lunch.",
+      "example_uz": "Biz tushlik qilyapmiz.",
+      "collocations": "have lunch",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U19_L04_V08",
+      "en": "dinner",
+      "ipa": "/ˈdɪnə/",
+      "pronunciation_uz": "dine",
+      "uz": "kechki ovqat",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Weekend activities",
+      "example_en": "We are having dinner.",
+      "example_uz": "Biz kechki ovqat qilyapmiz.",
+      "collocations": "have dinner",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U19_L04_V09",
+      "en": "afternoon",
+      "ipa": "/ˌɑːftəˈnuːn/",
+      "pronunciation_uz": "aaftenuun",
+      "uz": "tushdan keyin",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Weekend activities",
+      "example_en": "In the afternoon I'm free.",
+      "example_uz": "Tushdan keyin bo'shman.",
+      "collocations": "this afternoon",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U19_L04_V10",
+      "en": "evening",
+      "ipa": "/ˈiːvnɪŋ/",
+      "pronunciation_uz": "iivning",
+      "uz": "kechqurun",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Weekend activities",
+      "example_en": "In the evening I'm busy.",
+      "example_uz": "Kechqurun bandman.",
+      "collocations": "this evening",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two colleagues talk about their weekend arrangements.",
+    "context_uz": "Ikki hamkasb dam olish kuni kelishuvlari haqida gaplashmoqda.",
+    "speakers": [
+      {
+        "name": "Azamat",
+        "role": "colleague"
+      },
+      {
+        "name": "Dilorom",
+        "role": "colleague"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Azamat",
+        "en": "What are you doing on Saturday, Dilorom?",
+        "uz": "Dilorom, shanba kuni nima qilyapsan?"
+      },
+      {
+        "line": 2,
+        "speaker": "Dilorom",
+        "en": "I'm meeting my friends at one for lunch.",
+        "uz": "Do'stlarim bilan birda tushlik qilyapman."
+      },
+      {
+        "line": 3,
+        "speaker": "Azamat",
+        "en": "And in the evening?",
+        "uz": "Kechqurun-chi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Dilorom",
+        "en": "We're going to the cinema at eight.",
+        "uz": "Soat sakkizda kinoga boryapmiz."
+      },
+      {
+        "line": 5,
+        "speaker": "Azamat",
+        "en": "I'm going shopping in the afternoon.",
+        "uz": "Men tushdan keyin xarid qilgani boryapman."
+      },
+      {
+        "line": 6,
+        "speaker": "Dilorom",
+        "en": "And on Sunday? Are you working?",
+        "uz": "Yakshanba kuni-chi? Ishlayapsanmi?"
+      }
+    ],
+    "key_expressions": [
+      "What are you doing on Saturday?",
+      "I'm meeting my friends.",
+      "We're going to the cinema."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is Dilorom doing at one?",
+        "answer": "Having lunch with friends."
+      },
+      {
+        "q": "Where is she going at eight?",
+        "answer": "To the cinema."
+      },
+      {
+        "q": "What is Azamat doing in the afternoon?",
+        "answer": "Going shopping."
+      }
+    ],
+    "shadowing_task": "Say: On Saturday I'm meeting my friends for lunch."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G148",
+      "pattern": "Present Continuous for plans: I'm meeting / We're going ... on + day, at + time.",
+      "explanation_uz": "Reja uchun Present Continuous: I'm meeting my friends on Saturday. We're going to the cinema at eight. Kelishilgan, aniq rejalar uchun ishlatiladi. Vaqt belgisi bo'lishi shart: on Saturday, at eight, tomorrow, this evening. Savol: What are you doing on Saturday? Are you meeting anyone? 'going to' - umumiy niyat, Present Continuous - aniq kelishuv.",
+      "forms": {
+        "positive": "I'm meeting my friends at one.",
+        "negative": "I'm not working on Sunday.",
+        "question": "What are you doing on Saturday? Are you working?"
+      },
+      "examples": [
+        {
+          "en": "We're going to the cinema.",
+          "uz": "Biz kinoga boryapmiz."
+        },
+        {
+          "en": "I'm having lunch with my aunt.",
+          "uz": "Men xolam bilan tushlik qilyapman."
+        },
+        {
+          "en": "Are you meeting them?",
+          "uz": "Ular bilan uchrashyapsizmi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I meet my friends on Saturday.",
+          "correct": "I'm meeting my friends on Saturday.",
+          "note_uz": "reja: be + -ing."
+        },
+        {
+          "incorrect": "We going to cinema.",
+          "correct": "We're going to the cinema.",
+          "note_uz": "are va the."
+        },
+        {
+          "incorrect": "on eight",
+          "correct": "at eight",
+          "note_uz": "vaqt bilan at."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "I / meet / friends / Saturday",
+          "answer": "I am meeting my friends on Saturday."
+        },
+        {
+          "prompt": "we / go / cinema / eight",
+          "answer": "We are going to the cinema at eight."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: What are you doing this weekend? B: On Saturday I'm going shopping. In the evening I'm having dinner with my family. A: And Sunday? B: I'm staying at home. I'm not working. A: Lucky you!",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U19_L04_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What is B doing on Saturday?",
+        "options": [
+          "Going to a concert",
+          "Working",
+          "Going shopping",
+          "Watching a match"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "going shopping."
+      },
+      {
+        "q": "Who is B having dinner with?",
+        "options": [
+          "Friends",
+          "Alone",
+          "Colleagues",
+          "His family"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "his family."
+      },
+      {
+        "q": "Is B working on Sunday?",
+        "options": [
+          "No",
+          "At night",
+          "Yes",
+          "Maybe"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "I'm not working."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Lucky you!",
+        "uz": "Omadingiz bor ekan!"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "What are you doing on Saturday?",
+      "I'm meeting my friends.",
+      "We're going to the cinema.",
+      "I'm going shopping.",
+      "I'm not working."
+    ],
+    "pronunciation_focus": "'cinema' - SI-ne-me. 'concert' - KON-set. 'arrangement' - e-REYNJ-ment.",
+    "question_answer": [
+      {
+        "q": "What are you doing on Saturday?",
+        "model_answer": "I'm going shopping."
+      },
+      {
+        "q": "Are you working on Sunday?",
+        "model_answer": "No, I'm not."
+      }
+    ],
+    "sentence_construction": [
+      "Say 5 arrangements for the weekend.",
+      "Ask 3 friends about their plans."
+    ],
+    "short_monologue": "Write your weekend schedule with 6 arrangements.",
+    "ai_tutor_conversation": "The AI tutor asks about your arrangements. Answer with Present Continuous."
+  },
+  "reading": {
+    "title": "My Weekend Schedule",
+    "text_en": "This weekend is busy. On Saturday morning I'm meeting my teacher at ten. At one o'clock I'm having lunch with my friends. In the evening we're going to the cinema. On Sunday I'm visiting my grandmother and I'm not working. I'm very excited!",
+    "text_uz": "Bu dam olish kunlari band. Shanba kuni ertalab o'nda o'qituvchim bilan uchrashyapman. Soat birda do'stlarim bilan tushlik qilyapman. Kechqurun kinoga boryapmiz. Yakshanba kuni buvimnikiga boryapman va ishlamayapman. Men juda xursandman!",
+    "key_vocabulary": [
+      "schedule",
+      "teacher",
+      "excited"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A weekend schedule."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What is the writer doing at one?",
+        "answer": "Having lunch with friends."
+      },
+      {
+        "q": "What is he doing on Sunday?",
+        "answer": "Visiting his grandmother."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Is he working on Sunday?",
+        "answer": "No, he isn't."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U19_L04_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Dam olish kunlari jadvalingizni yozing (6 ta kelishuv).",
+    "model_answer": "On Saturday I'm meeting my friends at ten. At twelve I'm having lunch. In the afternoon I'm going shopping. In the evening I'm going to the cinema. On Sunday I'm visiting my aunt. I'm not working.",
+    "assessment_criteria": [
+      "Uses Present Continuous",
+      "With time expressions"
+    ],
+    "common_mistakes": [
+      "I meet on Saturday",
+      "on eight"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U19_L04_MC1",
+        "q": "I ___ meeting my friends.",
+        "options": [
+          "is",
+          "are",
+          "am",
+          "do"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "I am."
+      },
+      {
+        "id": "A1_U19_L04_MC2",
+        "q": "We ___ going to the cinema.",
+        "options": [
+          "do",
+          "is",
+          "am",
+          "are"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "we are."
+      },
+      {
+        "id": "A1_U19_L04_MC3",
+        "q": "I'm meeting them ___ one.",
+        "options": [
+          "at",
+          "in",
+          "by",
+          "on"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "at one."
+      },
+      {
+        "id": "A1_U19_L04_MC4",
+        "q": "I'm busy ___ Saturday.",
+        "options": [
+          "at",
+          "on",
+          "in",
+          "by"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "on Saturday."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U19_L04_FB1",
+        "sentence": "I ____ meeting my friends.",
+        "answer": "am",
+        "explanation_uz": "I am."
+      },
+      {
+        "id": "A1_U19_L04_FB2",
+        "sentence": "We're going ____ eight.",
+        "answer": "at",
+        "explanation_uz": "at eight."
+      },
+      {
+        "id": "A1_U19_L04_FB3",
+        "sentence": "What ____ you doing on Saturday?",
+        "answer": "are",
+        "explanation_uz": "are."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U19_L04_SB1",
+        "words": [
+          "I",
+          "am",
+          "meeting",
+          "my",
+          "friends",
+          "."
+        ],
+        "answer": "I am meeting my friends.",
+        "explanation_uz": "am + meeting."
+      },
+      {
+        "id": "A1_U19_L04_SB2",
+        "words": [
+          "What",
+          "are",
+          "you",
+          "doing",
+          "on",
+          "Saturday",
+          "?"
+        ],
+        "answer": "What are you doing on Saturday?",
+        "explanation_uz": "What are you doing on ...?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U19_L04_TR1",
+        "direction": "en-uz",
+        "source": "We're going to the cinema.",
+        "answer": "Biz kinoga boryapmiz."
+      },
+      {
+        "id": "A1_U19_L04_TR2",
+        "direction": "uz-en",
+        "source": "Shanba kuni do'stlarim bilan uchrashyapman.",
+        "answer": "I'm meeting my friends on Saturday."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U19_L04_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va jadvalni toping."
+    },
+    "speaking_task": {
+      "id": "A1_U19_L04_ST1",
+      "instruction_uz": "Dam olish kuni jadvalingizni ayting."
+    },
+    "writing_task": {
+      "id": "A1_U19_L04_WT1",
+      "instruction_uz": "Jadvalingizni yozing.",
+      "model_answer": "On Saturday I'm meeting my friends. In the evening I'm going to the cinema."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U19_L04_RP1",
+      "scenario": "Weekend",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Share arrangements",
+      "useful_expressions": [
+        "What are you doing on ...?",
+        "I'm ...ing at ...",
+        "Are you ...ing?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 2 questions",
+        "said 3 arrangements"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U19_L04_RP2",
+      "scenario": "Plan",
+      "ai_role": "Colleague",
+      "learner_role": "You",
+      "goal": "Arrange to meet",
+      "useful_expressions": [
+        "Are you free ...?",
+        "I'm meeting ...",
+        "Let's meet at ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "suggested time",
+        "agreed"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "arrangement",
+      "meet",
+      "cinema",
+      "concert",
+      "match",
+      "shopping",
+      "lunch",
+      "dinner",
+      "afternoon",
+      "evening"
+    ],
+    "main_grammar": "Present Continuous for plans: I'm meeting ... on + day, at + time.",
+    "useful_expressions": [
+      "What are you doing on Saturday?",
+      "I'm meeting my friends.",
+      "We're going to the cinema."
+    ],
+    "checklist": [
+      "I use Present Continuous for plans",
+      "I use on + day, at + time",
+      "I can ask about arrangements"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Plan your weekend in English.",
+    "Ask 3 people their schedule."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

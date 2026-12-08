@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AIRoleplay",
+  "type": "object",
+  "required": ["roleplay_id", "scenario", "ai_role", "learner_role", "goal", "useful_expressions", "difficulty", "completion_criteria", "feedback_rubric"],
+  "properties": {
+    "roleplay_id": { "type": "string" },
+    "scenario": { "type": "string" },
+    "ai_role": { "type": "string" },
+    "learner_role": { "type": "string" },
+    "goal": { "type": "string" },
+    "useful_expressions": { "type": "array", "items": { "type": "string" } },
+    "difficulty": { "type": "string" },
+    "completion_criteria": { "type": "array", "items": { "type": "string" } },
+    "feedback_rubric": { "type": "object" }
+  }
+}

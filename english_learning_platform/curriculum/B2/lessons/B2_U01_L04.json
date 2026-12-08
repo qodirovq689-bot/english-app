@@ -1,0 +1,786 @@
+{
+  "lesson_id": "B2_U01_L04",
+  "level": "B2",
+  "unit_id": "B2_U01",
+  "lesson_number": 4,
+  "title_en": "Whereas One Sells, the Other Rents",
+  "title_uz": "Biri sotsa, ikkinchisi ijaraga beradi",
+  "duration_minutes": 12,
+  "topic": "Contrasting models: whereas, while, in contrast",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: contrasting models: whereas, while, in contrast",
+      "uz": "Grammatikani qo'llash: contrasting models: whereas, while, in contrast"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B2 skills",
+      "uz": "B2 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B2_U01_L03"
+  ],
+  "communication_outcome": "You can talk and write about: contrasting models: whereas, while, in contrast.",
+  "vocabulary": [
+    {
+      "vocab_id": "B2_U01_L04_V01",
+      "en": "subscription",
+      "ipa": "/səbˈskrɪpʃn/",
+      "pronunciation_uz": "sebskripshn",
+      "uz": "obuna",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "Contrasting models: whereas, while, in contrast",
+      "example_en": "A monthly subscription.",
+      "example_uz": "Oylik obuna.",
+      "collocations": "cancel a subscription",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U01_L04_V02",
+      "en": "one-off",
+      "ipa": "/ˌwʌn ˈɒf/",
+      "pronunciation_uz": "wan of",
+      "uz": "bir martalik",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "Contrasting models: whereas, while, in contrast",
+      "example_en": "A one-off payment.",
+      "example_uz": "Bir martalik to'lov.",
+      "collocations": "a one-off fee",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U01_L04_V03",
+      "en": "recurring",
+      "ipa": "/rɪˈkɜːrɪŋ/",
+      "pronunciation_uz": "rikering",
+      "uz": "takrorlanuvchi",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "Contrasting models: whereas, while, in contrast",
+      "example_en": "Recurring revenue.",
+      "example_uz": "Takrorlanuvchi daromad.",
+      "collocations": "recurring payments",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U01_L04_V04",
+      "en": "ownership",
+      "ipa": "/ˈəʊnəʃɪp/",
+      "pronunciation_uz": "ouneship",
+      "uz": "egalik",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "Contrasting models: whereas, while, in contrast",
+      "example_en": "Ownership is transferred.",
+      "example_uz": "Egalik o'tadi.",
+      "collocations": "private ownership",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U01_L04_V05",
+      "en": "rent",
+      "ipa": "/rent/",
+      "pronunciation_uz": "rent",
+      "uz": "ijaraga bermoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "Contrasting models: whereas, while, in contrast",
+      "example_en": "They rent equipment.",
+      "example_uz": "Ular uskuna ijaraga beradi.",
+      "collocations": "rent out",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U01_L04_V06",
+      "en": "lease",
+      "ipa": "/liːs/",
+      "pronunciation_uz": "liis",
+      "uz": "lizing",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "Contrasting models: whereas, while, in contrast",
+      "example_en": "A car lease.",
+      "example_uz": "Mashina lizingi.",
+      "collocations": "lease a vehicle",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U01_L04_V07",
+      "en": "fee",
+      "ipa": "/fiː/",
+      "pronunciation_uz": "fii",
+      "uz": "haq",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "Contrasting models: whereas, while, in contrast",
+      "example_en": "A monthly fee.",
+      "example_uz": "Oylik haq.",
+      "collocations": "an annual fee",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U01_L04_V08",
+      "en": "upfront",
+      "ipa": "/ʌpˈfrʌnt/",
+      "pronunciation_uz": "apfrant",
+      "uz": "oldindan",
+      "part_of_speech": "adverb",
+      "level": "B2",
+      "topic": "Contrasting models: whereas, while, in contrast",
+      "example_en": "Pay upfront.",
+      "example_uz": "Oldindan to'lang.",
+      "collocations": "pay upfront",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U01_L04_V09",
+      "en": "freemium",
+      "ipa": "/ˈfriːmiəm/",
+      "pronunciation_uz": "friimiem",
+      "uz": "freemium",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "Contrasting models: whereas, while, in contrast",
+      "example_en": "A freemium app.",
+      "example_uz": "Freemium ilova.",
+      "collocations": "a freemium model",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U01_L04_V10",
+      "en": "commission",
+      "ipa": "/kəˈmɪʃn/",
+      "pronunciation_uz": "kemishn",
+      "uz": "komissiya",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "Contrasting models: whereas, while, in contrast",
+      "example_en": "They take a commission.",
+      "example_uz": "Ular komissiya oladi.",
+      "collocations": "earn commission",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U01_L04_V11",
+      "en": "platform",
+      "ipa": "/ˈplætfɔːm/",
+      "pronunciation_uz": "platfoom",
+      "uz": "platforma",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "Contrasting models: whereas, while, in contrast",
+      "example_en": "An online platform.",
+      "example_uz": "Onlayn platforma.",
+      "collocations": "a digital platform",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U01_L04_V12",
+      "en": "intermediary",
+      "ipa": "/ˌɪntəˈmiːdiəri/",
+      "pronunciation_uz": "intemiidieri",
+      "uz": "vositachi",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "Contrasting models: whereas, while, in contrast",
+      "example_en": "A platform is an intermediary.",
+      "example_uz": "Platforma vositachi.",
+      "collocations": "act as an intermediary",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U01_L04_V13",
+      "en": "tangible",
+      "ipa": "/ˈtændʒəbl/",
+      "pronunciation_uz": "tanjebl",
+      "uz": "moddiy",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "Contrasting models: whereas, while, in contrast",
+      "example_en": "Tangible goods.",
+      "example_uz": "Moddiy tovarlar.",
+      "collocations": "tangible assets",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U01_L04_V14",
+      "en": "cash flow",
+      "ipa": "/ˈkæʃ fləʊ/",
+      "pronunciation_uz": "kash flou",
+      "uz": "pul oqimi",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "Contrasting models: whereas, while, in contrast",
+      "example_en": "Cash flow is steady.",
+      "example_uz": "Pul oqimi barqaror.",
+      "collocations": "positive cash flow",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two students compare business models in class.",
+    "context_uz": "Ikki talaba sinfda biznes modellarini solishtiradi.",
+    "speakers": [
+      {
+        "name": "Maya",
+        "role": "student"
+      },
+      {
+        "name": "Omar",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Maya",
+        "en": "Traditional shops sell goods once, whereas subscription services earn recurring revenue.",
+        "uz": "An'anaviy do'konlar tovarni bir marta sotadi, obuna xizmatlari esa takrorlanuvchi daromad oladi."
+      },
+      {
+        "line": 2,
+        "speaker": "Omar",
+        "en": "True. Unlike a shop, a subscription business gets steady cash flow.",
+        "uz": "To'g'ri. Do'kondan farqli, obuna biznesi barqaror pul oqimiga ega."
+      },
+      {
+        "line": 3,
+        "speaker": "Maya",
+        "en": "In contrast, platforms like Airbnb own no property. They act as intermediaries.",
+        "uz": "Aksincha, Airbnb kabi platformalar mulkka ega emas. Ular vositachi."
+      },
+      {
+        "line": 4,
+        "speaker": "Omar",
+        "en": "So they earn a commission, whereas hotels need huge upfront investment.",
+        "uz": "Demak, ular komissiya oladi, mehmonxonalarga esa katta oldindan sarmoya kerak."
+      },
+      {
+        "line": 5,
+        "speaker": "Maya",
+        "en": "Compared with hotels, platforms are far more scalable.",
+        "uz": "Mehmonxonalarga nisbatan platformalar ancha kengayuvchan."
+      },
+      {
+        "line": 6,
+        "speaker": "Omar",
+        "en": "On the other hand, they have less control over quality.",
+        "uz": "Boshqa tomondan, sifat ustidan nazorati kamroq."
+      }
+    ],
+    "key_expressions": [
+      "Shops sell once, whereas subscriptions earn recurring revenue.",
+      "Unlike a shop, a subscription gets steady cash flow.",
+      "Platforms earn a commission."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What do subscriptions earn?",
+        "answer": "Recurring revenue."
+      },
+      {
+        "q": "What do platforms earn?",
+        "answer": "A commission."
+      },
+      {
+        "q": "What do platforms lack?",
+        "answer": "Control over quality."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B2_G356",
+      "pattern": "contrast linkers: whereas, while, in contrast, by contrast, unlike, compared with",
+      "explanation_uz": "Qarama-qarshilik bog'lovchilari: whereas / while + gap (ikki taraf): A sells products, whereas B rents them. In contrast / By contrast, + gap (yangi gap boshida). Unlike + ot: Unlike A, B offers a subscription. Compared with / In comparison with + ot: Compared with A, B has lower costs. On the other hand, + gap (ikkinchi nuqtai nazar).",
+      "forms": {
+        "positive": "Company A sells, whereas company B rents.",
+        "negative": "Unlike A, B doesn't own stock.",
+        "question": "How does it compare with the other model?"
+      },
+      "examples": [
+        {
+          "en": "A sells products, whereas B rents them.",
+          "uz": "A mahsulot sotadi, B esa ijaraga beradi."
+        },
+        {
+          "en": "Unlike A, B offers a subscription.",
+          "uz": "A dan farqli, B obuna taklif qiladi."
+        },
+        {
+          "en": "In contrast, B has lower costs.",
+          "uz": "Aksincha, B ning xarajatlari past."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Unlike A sells, B rents.",
+          "correct": "Unlike A, B rents.",
+          "note_uz": "unlike + ot."
+        },
+        {
+          "incorrect": "Whereas, A sells, B rents.",
+          "correct": "A sells, whereas B rents.",
+          "note_uz": "whereas o'rtada."
+        },
+        {
+          "incorrect": "In contrast of A, B rents.",
+          "correct": "In contrast to A, B rents.",
+          "note_uz": "in contrast to."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "whereas / sells / A / B / rents",
+          "answer": "A sells whereas B rents"
+        },
+        {
+          "prompt": "unlike / B / A / subscription / offers",
+          "answer": "Unlike A B offers subscription"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Do you buy or lease your car? B: I lease it, whereas my brother owns his. A: Which is cheaper? B: Leasing needs less upfront, but ownership is cheaper in the long run.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B2_audio_p01_a.zip",
+      "file": "B2_U01_L04_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "B?",
+        "options": [
+          "Leases",
+          "Sells",
+          "Owns",
+          "Rents out"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "leases."
+      },
+      {
+        "q": "Brother?",
+        "options": [
+          "Leases",
+          "Owns",
+          "Sells",
+          "Hires"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "owns."
+      },
+      {
+        "q": "Long run?",
+        "options": [
+          "Same",
+          "Free",
+          "Ownership cheaper",
+          "Lease cheaper"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "ownership."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "A sells products, whereas B rents them.",
+        "uz": "A mahsulot sotadi, B esa ijaraga beradi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Traditional shops sell goods once, whereas subscription services earn recurring revenue.",
+      "A sells, whereas B rents.",
+      "Unlike A, B ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What do subscriptions earn?",
+        "model_answer": "Recurring revenue."
+      },
+      {
+        "q": "What do platforms earn?",
+        "model_answer": "A commission."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: contrast business models"
+  },
+  "reading": {
+    "title": "Selling vs Renting",
+    "text_en": "Some companies earn money by selling a product once, whereas others offer a subscription and earn small amounts every month. A shop that sells tools, for example, receives a one-off payment. In contrast, a tool-rental company receives recurring fees. Unlike a shop, the rental company keeps ownership of its equipment, so its upfront costs are higher. On the other hand, its cash flow is much more predictable. Which model is better depends on the customer and the product. Many businesses now combine both approaches, offering customers the option to buy outright or to rent for a fixed period. This flexibility appeals to people who are uncertain about how often they will use a product. Ultimately, the choice between the two models reflects how a company balances immediate income against long-term stability.",
+    "text_uz": "Ba'zi kompaniyalar mahsulotni bir marta sotib pul topadi, boshqalari obuna taklif qilib, har oy kichik summalar oladi. Masalan, asbob-uskunalar sotadigan do'kon bir martalik to'lov oladi. Aksincha, uskuna ijarasi kompaniyasi takrorlanuvchi to'lovlar oladi. Do'kondan farqli, ijara kompaniyasi uskunalarga egalikni saqlab qoladi, shuning uchun boshlang'ich xarajatlari yuqoriroq. Boshqa tomondan, pul oqimi ancha oldindan aytib bo'ladigan. Qaysi model yaxshiroq ekani mijoz va mahsulotga bog'liq. Hozir ko'plab bizneslar ikkala yondashuvni birlashtirib, mijozlarga sotib olish yoki muayyan muddatga ijaraga olish imkonini taklif qiladi. Bu moslashuvchanlik mahsulotdan qanchalik tez-tez foydalanishiga ishonchi komil bo'lmagan odamlarga yoqadi. Oxir-oqibat, ikki model o'rtasidagi tanlov kompaniya darhol daromadni uzoq muddatli barqarorlik bilan qanday muvozanatlashini aks ettiradi.",
+    "key_vocabulary": [
+      "predictable",
+      "equipment",
+      "depends"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Selling vs renting."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "How does a shop earn?",
+        "answer": "One-off payments."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What is more predictable for rental companies?",
+        "answer": "Cash flow."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B2_reading_v2_p01.zip",
+      "file": "B2_U01_L04_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 6 sentences contrasting two business models with whereas, unlike, in contrast.",
+    "model_answer": "A bookshop sells books, whereas a library lends them. Unlike a bookshop, a library is free. In contrast, a bookshop earns a profit. Compared with libraries, bookshops have higher costs. A library, on the other hand, needs public funding. Both models have value.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "Unlike A sells, B rents.",
+      "Whereas, A sells, B rents."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B2_U01_L04_MC1",
+        "q": "A sells, ___ B rents.",
+        "options": [
+          "whereas",
+          "unlike",
+          "in contrast",
+          "despite"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "whereas."
+      },
+      {
+        "id": "B2_U01_L04_MC2",
+        "q": "___ A, B offers a subscription.",
+        "options": [
+          "However",
+          "Unlike",
+          "Although",
+          "Whereas"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "unlike."
+      },
+      {
+        "id": "B2_U01_L04_MC3",
+        "q": "B has low costs. ___, A has high costs.",
+        "options": [
+          "Whereas",
+          "Unlike",
+          "In contrast",
+          "While of"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "in contrast."
+      },
+      {
+        "id": "B2_U01_L04_MC4",
+        "q": "___ with hotels, platforms are cheaper.",
+        "options": [
+          "Comparison",
+          "Compare",
+          "Comparing of",
+          "Compared"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "compared with."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B2_U01_L04_FB1",
+        "sentence": "A sells, ____ B rents.",
+        "answer": "whereas",
+        "explanation_uz": "whereas."
+      },
+      {
+        "id": "B2_U01_L04_FB2",
+        "sentence": "____ A, B offers a subscription.",
+        "answer": "Unlike",
+        "explanation_uz": "Unlike."
+      },
+      {
+        "id": "B2_U01_L04_FB3",
+        "sentence": "____ contrast, B is cheaper.",
+        "answer": "In",
+        "explanation_uz": "In contrast."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B2_U01_L04_SB1",
+        "words": [
+          "A",
+          "sells",
+          ",",
+          "whereas",
+          "B",
+          "rents",
+          "."
+        ],
+        "answer": "A sells, whereas B rents.",
+        "explanation_uz": "whereas"
+      },
+      {
+        "id": "B2_U01_L04_SB2",
+        "words": [
+          "Unlike",
+          "A",
+          ",",
+          "B",
+          "offers",
+          "a",
+          "subscription",
+          "."
+        ],
+        "answer": "Unlike A, B offers a subscription.",
+        "explanation_uz": "unlike"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B2_U01_L04_TR1",
+        "direction": "en-uz",
+        "source": "Unlike a shop, a subscription gets steady cash flow.",
+        "answer": "Do'kondan farqli, obuna barqaror pul oqimiga ega."
+      },
+      {
+        "id": "B2_U01_L04_TR2",
+        "direction": "uz-en",
+        "source": "A sotadi, B esa ijaraga beradi.",
+        "answer": "A sells, whereas B rents."
+      }
+    ],
+    "listening_task": {
+      "id": "B2_U01_L04_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B2_U01_L04_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B2_U01_L04_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "A bookshop sells books, whereas a library lends them."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B2_U01_L04_RP1",
+      "scenario": "Class",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Contrast two models",
+      "useful_expressions": [
+        "whereas ...",
+        "Unlike ...",
+        "In contrast, ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "contrast"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B2_U01_L04_RP2",
+      "scenario": "Meeting",
+      "ai_role": "Colleague",
+      "learner_role": "You",
+      "goal": "Compare pricing strategies",
+      "useful_expressions": [
+        "Compared with ...",
+        "On the other hand ...",
+        "while ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "contrast"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "subscription",
+      "one-off",
+      "recurring",
+      "ownership",
+      "rent",
+      "lease",
+      "fee",
+      "upfront",
+      "freemium",
+      "commission",
+      "platform",
+      "intermediary",
+      "tangible",
+      "cash flow"
+    ],
+    "main_grammar": "Contrast linkers for business comparison.",
+    "useful_expressions": [
+      "A sells, whereas B rents.",
+      "Unlike A, B ...",
+      "In contrast, ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

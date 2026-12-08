@@ -1,0 +1,720 @@
+{
+  "lesson_id": "A1_U18_L08",
+  "level": "A1",
+  "unit_id": "A1_U18",
+  "lesson_number": 8,
+  "title_en": "My Health Guide",
+  "title_uz": "Mening salomatlik qo'llanmam",
+  "duration_minutes": 12,
+  "topic": "Unit review: health project",
+  "learning_objectives": [
+    {
+      "en": "Review body, illness, doctor, pharmacy and advice",
+      "uz": "Tana, kasallik, shifokor, dorixona va maslahatni takrorlash"
+    },
+    {
+      "en": "Make a short health guide",
+      "uz": "Qisqa salomatlik qo'llanmasini tuzish"
+    },
+    {
+      "en": "Present it to the class",
+      "uz": "Uni sinfga taqdim etish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U18_L07"
+  ],
+  "communication_outcome": "You can talk about health, give advice and ask for help.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U18_L08_V01",
+      "en": "guide",
+      "ipa": "/ɡaɪd/",
+      "pronunciation_uz": "gayd",
+      "uz": "qo'llanma",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit review: health project",
+      "example_en": "Make a health guide.",
+      "example_uz": "Salomatlik qo'llanmasini tuzing.",
+      "collocations": "a travel guide",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L08_V02",
+      "en": "health",
+      "ipa": "/helθ/",
+      "pronunciation_uz": "helth",
+      "uz": "salomatlik",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit review: health project",
+      "example_en": "Health is important.",
+      "example_uz": "Salomatlik muhim.",
+      "collocations": "good health",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L08_V03",
+      "en": "symptom",
+      "ipa": "/ˈsɪmptəm/",
+      "pronunciation_uz": "simptem",
+      "uz": "belgi",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit review: health project",
+      "example_en": "A cough is a symptom.",
+      "example_uz": "Yo'tal - belgi.",
+      "collocations": "a common symptom",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L08_V04",
+      "en": "prevent",
+      "ipa": "/prɪˈvent/",
+      "pronunciation_uz": "privent",
+      "uz": "oldini olmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Unit review: health project",
+      "example_en": "Wash hands to prevent colds.",
+      "example_uz": "Shamollashning oldini olish uchun qo'l yuving.",
+      "collocations": "prevent illness",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L08_V05",
+      "en": "wash",
+      "ipa": "/wɒʃ/",
+      "pronunciation_uz": "wosh",
+      "uz": "yuvmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Unit review: health project",
+      "example_en": "Wash your hands.",
+      "example_uz": "Qo'llaringizni yuving.",
+      "collocations": "wash hands",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L08_V06",
+      "en": "clean",
+      "ipa": "/kliːn/",
+      "pronunciation_uz": "kliin",
+      "uz": "toza",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Unit review: health project",
+      "example_en": "Keep your hands clean.",
+      "example_uz": "Qo'llaringizni toza tuting.",
+      "collocations": "a clean room",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L08_V07",
+      "en": "fresh air",
+      "ipa": "/freʃ eə/",
+      "pronunciation_uz": "fresh ee",
+      "uz": "toza havo",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit review: health project",
+      "example_en": "Go out for fresh air.",
+      "example_uz": "Toza havoga chiqing.",
+      "collocations": "get fresh air",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L08_V08",
+      "en": "balanced",
+      "ipa": "/ˈbælənst/",
+      "pronunciation_uz": "belenst",
+      "uz": "muvozanatli",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Unit review: health project",
+      "example_en": "Eat a balanced diet.",
+      "example_uz": "Muvozanatli ovqatlaning.",
+      "collocations": "balanced diet",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L08_V09",
+      "en": "diet",
+      "ipa": "/ˈdaɪət/",
+      "pronunciation_uz": "dayet",
+      "uz": "ovqatlanish",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit review: health project",
+      "example_en": "A healthy diet.",
+      "example_uz": "Sog'lom ovqatlanish.",
+      "collocations": "a balanced diet",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L08_V10",
+      "en": "feel better",
+      "ipa": "/fiːl ˈbetə/",
+      "pronunciation_uz": "fiil bete",
+      "uz": "o'zini yaxshi his qilmoq",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Unit review: health project",
+      "example_en": "I feel better today.",
+      "example_uz": "Bugun o'zimni yaxshi his qilyapman.",
+      "collocations": "get better",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A student presents a health guide to the class.",
+    "context_uz": "O'quvchi sinfga salomatlik qo'llanmasini taqdim etmoqda.",
+    "speakers": [
+      {
+        "name": "Teacher",
+        "role": "teacher"
+      },
+      {
+        "name": "Zilola",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Teacher",
+        "en": "Zilola, tell us about your health guide.",
+        "uz": "Zilola, salomatlik qo'llanmang haqida ayt."
+      },
+      {
+        "line": 2,
+        "speaker": "Zilola",
+        "en": "First, wash your hands often to prevent colds.",
+        "uz": "Avval shamollashning oldini olish uchun qo'llaringizni tez-tez yuving."
+      },
+      {
+        "line": 3,
+        "speaker": "Teacher",
+        "en": "What else?",
+        "uz": "Yana nima?"
+      },
+      {
+        "line": 4,
+        "speaker": "Zilola",
+        "en": "Eat fruit and vegetables and drink a lot of water.",
+        "uz": "Meva va sabzavot yeng va ko'p suv iching."
+      },
+      {
+        "line": 5,
+        "speaker": "Teacher",
+        "en": "What should you do when you are ill?",
+        "uz": "Kasal bo'lsangiz nima qilishingiz kerak?"
+      },
+      {
+        "line": 6,
+        "speaker": "Zilola",
+        "en": "You should rest, take medicine and see a doctor.",
+        "uz": "Dam olishingiz, dori ichishingiz va shifokorga borishingiz kerak."
+      }
+    ],
+    "key_expressions": [
+      "Wash your hands often.",
+      "You should rest.",
+      "See a doctor."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "How can you prevent colds?",
+        "answer": "Wash your hands often."
+      },
+      {
+        "q": "What should you eat?",
+        "answer": "Fruit and vegetables."
+      },
+      {
+        "q": "What should you do when you are ill?",
+        "answer": "Rest, take medicine, see a doctor."
+      }
+    ],
+    "shadowing_task": "Say: Wash your hands often and drink a lot of water."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G144",
+      "pattern": "Review: body parts; I have a ...; My ... hurts; should/shouldn't; Take/Drink/Wash + noun.",
+      "explanation_uz": "Birlik takrori: 1) Body: head, hand, foot - feet. 2) I have a headache. My throat hurts. 3) What's the matter? How long? since Monday. 4) Do you have anything for ...? Take ... times a day. 5) You should/shouldn't + verb. 6) always/usually/often/sometimes/never. 7) There is an accident. Call an ambulance! Xatolar: My head is hurt, two foots, You should to rest, I have cold.",
+      "forms": {
+        "positive": "You should wash your hands. I have a headache.",
+        "negative": "You shouldn't eat many sweets.",
+        "question": "What's the matter? What should I do?"
+      },
+      "examples": [
+        {
+          "en": "Wash your hands often.",
+          "uz": "Qo'llaringizni tez-tez yuving."
+        },
+        {
+          "en": "You should see a doctor.",
+          "uz": "Siz shifokorga borishingiz kerak."
+        },
+        {
+          "en": "I feel better today.",
+          "uz": "Bugun o'zimni yaxshi his qilyapman."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "My head is hurt.",
+          "correct": "My head hurts.",
+          "note_uz": "hurt - fe'l."
+        },
+        {
+          "incorrect": "You should to see.",
+          "correct": "You should see.",
+          "note_uz": "to yo'q."
+        },
+        {
+          "incorrect": "I have cold.",
+          "correct": "I have a cold.",
+          "note_uz": "a cold."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "wash / your / hands / often",
+          "answer": "Wash your hands often."
+        },
+        {
+          "prompt": "you / should / rest",
+          "answer": "You should rest."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: How do you stay healthy? B: I eat vegetables and fruit every day. I always wash my hands. A: Do you exercise? B: Yes, I walk every morning. A: That's great. You should keep it up.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U18_L08_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What does B eat every day?",
+        "options": [
+          "Fast food",
+          "Vegetables and fruit",
+          "Sweets",
+          "Only rice"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "vegetables and fruit."
+      },
+      {
+        "q": "What does B always do?",
+        "options": [
+          "Sleep late",
+          "Eat sweets",
+          "Wash hands",
+          "Smoke"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "wash my hands."
+      },
+      {
+        "q": "When does B walk?",
+        "options": [
+          "On Sunday",
+          "Never",
+          "Every night",
+          "Every morning"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "every morning."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "keep it up",
+        "uz": "shunday davom eting"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Wash your hands often.",
+      "You should rest.",
+      "I have a headache.",
+      "See a doctor.",
+      "Eat more fruit."
+    ],
+    "pronunciation_focus": "'balanced' - BE-lenst. 'prevent' - pri-VENT. 'guide' - gayd.",
+    "question_answer": [
+      {
+        "q": "What's the matter?",
+        "model_answer": "I have a cold."
+      },
+      {
+        "q": "What should I do?",
+        "model_answer": "You should rest."
+      }
+    ],
+    "sentence_construction": [
+      "Present your health guide (8 sentences).",
+      "Give advice for 3 problems."
+    ],
+    "short_monologue": "Make and present a health guide with 6 pieces of advice.",
+    "ai_tutor_conversation": "The AI tutor asks for health advice. Give it your guide."
+  },
+  "reading": {
+    "title": "My Health Guide",
+    "text_en": "This is my health guide. Wash your hands often. Eat fruit and vegetables every day and drink a lot of water. Exercise three times a week. Sleep eight hours a night. When you are ill, you should rest, take medicine and see a doctor. In an emergency call 103.",
+    "text_uz": "Bu mening salomatlik qo'llanmam. Qo'llaringizni tez-tez yuving. Har kuni meva va sabzavot yeng va ko'p suv iching. Haftasiga uch marta mashq qiling. Kechasi sakkiz soat uxlang. Kasal bo'lsangiz, dam oling, dori iching va shifokorga boring. Favqulodda vaziyatda 103 ga qo'ng'iroq qiling.",
+    "key_vocabulary": [
+      "emergency",
+      "three times",
+      "eight hours"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A health guide."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "How often should you exercise?",
+        "answer": "Three times a week."
+      },
+      {
+        "q": "What number is for an emergency?",
+        "answer": "103."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What should you do when you are ill?",
+        "answer": "Rest, take medicine and see a doctor."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U18_L08_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Salomatlik qo'llanmasini yozing (8 gap).",
+    "model_answer": "Wash your hands often. Eat fruit every day. Drink a lot of water. Exercise twice a week. Sleep eight hours. Don't eat many sweets. See a doctor when you are ill. Call 103 in an emergency.",
+    "assessment_criteria": [
+      "8 sentences",
+      "Uses imperatives and should"
+    ],
+    "common_mistakes": [
+      "You should to",
+      "I have cold"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U18_L08_MC1",
+        "q": "You ___ rest.",
+        "options": [
+          "must to",
+          "should",
+          "should to",
+          "shoulds"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "should."
+      },
+      {
+        "id": "A1_U18_L08_MC2",
+        "q": "My head ___.",
+        "options": [
+          "hurting",
+          "hurt",
+          "hurts",
+          "is hurt"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "hurts."
+      },
+      {
+        "id": "A1_U18_L08_MC3",
+        "q": "I have ___ cold.",
+        "options": [
+          "the",
+          "-",
+          "an",
+          "a"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "a cold."
+      },
+      {
+        "id": "A1_U18_L08_MC4",
+        "q": "Wash ___ hands.",
+        "options": [
+          "your",
+          "you're",
+          "you",
+          "yours"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "your hands."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U18_L08_FB1",
+        "sentence": "You ____ rest.",
+        "answer": "should",
+        "explanation_uz": "should."
+      },
+      {
+        "id": "A1_U18_L08_FB2",
+        "sentence": "My head ____.",
+        "answer": "hurts",
+        "explanation_uz": "hurts."
+      },
+      {
+        "id": "A1_U18_L08_FB3",
+        "sentence": "Wash your ____.",
+        "answer": "hands",
+        "explanation_uz": "hands."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U18_L08_SB1",
+        "words": [
+          "Wash",
+          "your",
+          "hands",
+          "often",
+          "."
+        ],
+        "answer": "Wash your hands often.",
+        "explanation_uz": "Wash + ot."
+      },
+      {
+        "id": "A1_U18_L08_SB2",
+        "words": [
+          "You",
+          "should",
+          "see",
+          "a",
+          "doctor",
+          "."
+        ],
+        "answer": "You should see a doctor.",
+        "explanation_uz": "should + fe'l."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U18_L08_TR1",
+        "direction": "en-uz",
+        "source": "You should rest.",
+        "answer": "Dam olishingiz kerak."
+      },
+      {
+        "id": "A1_U18_L08_TR2",
+        "direction": "uz-en",
+        "source": "Boshim og'riyapti.",
+        "answer": "I have a headache."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U18_L08_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va maslahatni toping."
+    },
+    "speaking_task": {
+      "id": "A1_U18_L08_ST1",
+      "instruction_uz": "Salomatlik qo'llanmangizni taqdim eting."
+    },
+    "writing_task": {
+      "id": "A1_U18_L08_WT1",
+      "instruction_uz": "Qo'llanma yozing.",
+      "model_answer": "Wash your hands. Eat fruit. Drink water. See a doctor."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U18_L08_RP1",
+      "scenario": "Class",
+      "ai_role": "Teacher",
+      "learner_role": "You",
+      "goal": "Present your guide",
+      "useful_expressions": [
+        "First, ...",
+        "You should ...",
+        "You shouldn't ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "said 4 pieces of advice",
+        "used should"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U18_L08_RP2",
+      "scenario": "Friend",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Give advice",
+      "useful_expressions": [
+        "What's the matter?",
+        "You should ...",
+        "See a doctor."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 1 question",
+        "gave advice"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "guide",
+      "health",
+      "symptom",
+      "prevent",
+      "wash",
+      "clean",
+      "fresh air",
+      "balanced",
+      "diet",
+      "feel better"
+    ],
+    "main_grammar": "Review: body, illness, doctor, pharmacy, should, habits, emergency.",
+    "useful_expressions": [
+      "I have a headache.",
+      "You should rest.",
+      "Call an ambulance!"
+    ],
+    "checklist": [
+      "I can describe illness",
+      "I can give advice",
+      "I can ask for help"
+    ]
+  },
+  "homework": [
+    "Review all Unit 18 words.",
+    "Make a health poster.",
+    "Present it to a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

@@ -1,0 +1,763 @@
+{
+  "lesson_id": "C1_U14_L01",
+  "level": "C1",
+  "unit_id": "C1_U14",
+  "lesson_number": 1,
+  "title_en": "Opening a Presentation",
+  "title_uz": "Taqdimotni ochish",
+  "duration_minutes": 12,
+  "topic": "opening a presentation",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: opening a presentation",
+      "uz": "Grammatikani qo'llash: opening a presentation"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U13_L08"
+  ],
+  "communication_outcome": "You can talk and write about: opening a presentation.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U14_L01_V01",
+      "en": "hook",
+      "ipa": "/hʊk/",
+      "pronunciation_uz": "huk",
+      "uz": "e'tiborni tortuvchi",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "opening a presentation",
+      "example_en": "Use a strong hook.",
+      "example_uz": "Kuchli ilgak ishlating.",
+      "collocations": "attention-grabbing hook",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U14_L01_V02",
+      "en": "outline",
+      "ipa": "/ˈaʊtlaɪn/",
+      "pronunciation_uz": "autlayn",
+      "uz": "reja bermoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "opening a presentation",
+      "example_en": "Outline the talk.",
+      "example_uz": "Nutq rejasini bering.",
+      "collocations": "briefly outline",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U14_L01_V03",
+      "en": "agenda",
+      "ipa": "/əˈdʒendə/",
+      "pronunciation_uz": "ejende",
+      "uz": "kun tartibi",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "opening a presentation",
+      "example_en": "Present the agenda.",
+      "example_uz": "Kun tartibini taqdim eting.",
+      "collocations": "on the agenda",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U14_L01_V04",
+      "en": "rapport",
+      "ipa": "/ræˈpɔː/",
+      "pronunciation_uz": "rapoo",
+      "uz": "aloqa",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "opening a presentation",
+      "example_en": "Build rapport.",
+      "example_uz": "Aloqa o'rnating.",
+      "collocations": "establish rapport",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U14_L01_V05",
+      "en": "audience",
+      "ipa": "/ˈɔːdiəns/",
+      "pronunciation_uz": "oodiens",
+      "uz": "tomoshabin",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "opening a presentation",
+      "example_en": "Engage the audience.",
+      "example_uz": "Auditoriyani jalb qiling.",
+      "collocations": "address the audience",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U14_L01_V06",
+      "en": "gauge",
+      "ipa": "/ɡeɪdʒ/",
+      "pronunciation_uz": "geyj",
+      "uz": "baholamoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "opening a presentation",
+      "example_en": "Gauge interest.",
+      "example_uz": "Qiziqishni baholamoq.",
+      "collocations": "gauge reaction",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U14_L01_V07",
+      "en": "compelling",
+      "ipa": "/kəmˈpelɪŋ/",
+      "pronunciation_uz": "kempeling",
+      "uz": "ishontiruvchi",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "opening a presentation",
+      "example_en": "A compelling opening.",
+      "example_uz": "Ishontiruvchi ochilish.",
+      "collocations": "highly compelling",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U14_L01_V08",
+      "en": "overview",
+      "ipa": "/ˈəʊvəvjuː/",
+      "pronunciation_uz": "ouvevyuu",
+      "uz": "umumiy ko'rinish",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "opening a presentation",
+      "example_en": "Give an overview.",
+      "example_uz": "Umumiy ko'rinish bering.",
+      "collocations": "brief overview",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U14_L01_V09",
+      "en": "housekeeping",
+      "ipa": "/ˈhaʊskiːpɪŋ/",
+      "pronunciation_uz": "hauskiiping",
+      "uz": "tashkiliy masalalar",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "opening a presentation",
+      "example_en": "Some housekeeping first.",
+      "example_uz": "Avval tashkiliy masalalar.",
+      "collocations": "housekeeping points",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U14_L01_V10",
+      "en": "rhetorical",
+      "ipa": "/rɪˈtɒrɪkl/",
+      "pronunciation_uz": "ritorikl",
+      "uz": "ritorik",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "opening a presentation",
+      "example_en": "A rhetorical question.",
+      "example_uz": "Ritorik savol.",
+      "collocations": "rhetorical device",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U14_L01_V11",
+      "en": "anecdote",
+      "ipa": "/ˈænɪkdəʊt/",
+      "pronunciation_uz": "anikdout",
+      "uz": "hikoya",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "opening a presentation",
+      "example_en": "Open with an anecdote.",
+      "example_uz": "Hikoya bilan oching.",
+      "collocations": "personal anecdote",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U14_L01_V12",
+      "en": "establish",
+      "ipa": "/ɪˈstæblɪʃ/",
+      "pronunciation_uz": "istablish",
+      "uz": "o'rnatmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "opening a presentation",
+      "example_en": "Establish credibility.",
+      "example_uz": "Ishonchlilikni o'rnatmoq.",
+      "collocations": "establish a link",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A coach rehearses the opening of a talk with a presenter.",
+    "context_uz": "Murabbiy taqdimotchi bilan nutq ochilishini mashq qiladi.",
+    "speakers": [
+      {
+        "name": "Coach",
+        "role": "coach"
+      },
+      {
+        "name": "Lola",
+        "role": "presenter"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Lola",
+        "en": "Good morning. Today I'll be talking about project delays.",
+        "uz": "Xayrli tong. Bugun loyiha kechikishlari haqida gapiraman."
+      },
+      {
+        "line": 2,
+        "speaker": "Coach",
+        "en": "Start with a hook. Have you ever wondered why projects run late?",
+        "uz": "Ilgak bilan boshlang. Loyihalar nega kech qolishini o'ylab ko'rganmisiz?"
+      },
+      {
+        "line": 3,
+        "speaker": "Lola",
+        "en": "Then my aim today is to outline three causes.",
+        "uz": "Keyin bugungi maqsadim uchta sababni bayon qilish."
+      },
+      {
+        "line": 4,
+        "speaker": "Coach",
+        "en": "Good. Add a brief overview and some housekeeping.",
+        "uz": "Yaxshi. Qisqa umumiy ko'rinish va tashkiliy masalalarni qo'shing."
+      },
+      {
+        "line": 5,
+        "speaker": "Lola",
+        "en": "I'll take questions at the end, and it should take twenty minutes.",
+        "uz": "Savollarni oxirida olaman, taxminan yigirma daqiqa davom etadi."
+      },
+      {
+        "line": 6,
+        "speaker": "Coach",
+        "en": "Perfect. That builds rapport and sets expectations.",
+        "uz": "Mukammal. Bu aloqani o'rnatadi va kutishlarni belgilaydi."
+      }
+    ],
+    "key_expressions": [
+      "Good morning. Today I'll be talking about project delays.",
+      "Then my aim today is to outline three causes.",
+      "I'll take questions at the end, and it should take twenty minutes."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is the hook?",
+        "answer": "A question."
+      },
+      {
+        "q": "What is the aim?",
+        "answer": "Outline three causes."
+      },
+      {
+        "q": "When are questions?",
+        "answer": "At the end."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G649",
+      "pattern": "effective openings: greeting, purpose, hook (question, statistic, story), outline, timing, housekeeping; phrases such as I'd like to begin by, my aim today is to",
+      "explanation_uz": "Ochilish: salom, maqsad (My aim today is to...), ilgak (savol, statistika, hikoya), reja (I'll cover three points), vaqt va savol qoidalari. Rasmiy: I'd like to begin by..., Today I'll be talking about...",
+      "forms": {
+        "positive": "My aim today is to outline three key proposals.",
+        "negative": "I won't go into technical detail.",
+        "question": "Have you ever wondered why most projects run late?"
+      },
+      "examples": [
+        {
+          "en": "My aim today is to outline three proposals.",
+          "uz": "Bugungi maqsadim uchta taklifni bayon qilish."
+        },
+        {
+          "en": "I'd like to begin by asking a question.",
+          "uz": "Savol berishdan boshlamoqchiman."
+        },
+        {
+          "en": "Please save your questions until the end.",
+          "uz": "Savollaringizni oxirigacha saqlab turing."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "My aim today to outline.",
+          "correct": "My aim today is to outline.",
+          "note_uz": "is."
+        },
+        {
+          "incorrect": "I'd like begin by asking.",
+          "correct": "I'd like to begin by asking.",
+          "note_uz": "to."
+        },
+        {
+          "incorrect": "I won't going into detail.",
+          "correct": "I won't go into detail.",
+          "note_uz": "go."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "aim / my / is / today / to / outline / proposals",
+          "answer": "my aim today is to outline proposals"
+        },
+        {
+          "prompt": "begin / like / I'd / to / by / asking",
+          "answer": "i'd like to begin by asking"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Start with a hook. Have you ever wondered why projects run late? Good. Add a brief overview and some housekeeping. Perfect. That builds rapport and sets expectations.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p03_c.zip",
+      "file": "C1_U14_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Hook?",
+        "options": [
+          "Silence",
+          "A question",
+          "A song",
+          "A joke"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "question."
+      },
+      {
+        "q": "Aim?",
+        "options": [
+          "One",
+          "Ten",
+          "Three causes",
+          "None"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "three."
+      },
+      {
+        "q": "Questions?",
+        "options": [
+          "Now",
+          "Before",
+          "Never",
+          "At the end"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "end."
+      },
+      {
+        "q": "Result?",
+        "options": [
+          "Rapport",
+          "Delay",
+          "Fear",
+          "Noise"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "rapport."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "My aim today is to outline three proposals.",
+        "uz": "Bugungi maqsadim uchta taklifni bayon qilish."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Good morning. Today I'll be talking about project delays.",
+      "My aim today is to ...",
+      "I'd like to begin by ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What is the hook?",
+        "model_answer": "A question."
+      },
+      {
+        "q": "What is the aim?",
+        "model_answer": "Outline three causes."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: open a presentation"
+  },
+  "reading": {
+    "title": "Opening Strongly",
+    "text_en": "The first minute of a presentation decides whether the audience listens. A strong opening usually combines a short greeting, a hook such as a question, statistic or anecdote, a clear statement of purpose and a brief outline. Housekeeping details, such as timing and when questions will be taken, set expectations. Phrases like my aim today is to and I'd like to begin by sound confident and professional. Equally important is a confident delivery, which depends on steady eye contact, a measured pace and deliberate pauses that give the audience time to absorb each point. Rehearsing aloud beforehand, ideally in front of a trusted colleague, reveals awkward phrasing and helps the speaker stay within the allotted time.",
+    "text_uz": "Taqdimotning birinchi daqiqasi tinglovchilar tinglashini belgilaydi. Kuchli ochilish odatda qisqa salom, savol, statistika yoki hikoya kabi ilgak, aniq maqsad bayoni va qisqa rejani birlashtiradi. Vaqt va savollar qachon olinishi kabi tashkiliy tafsilotlar kutishlarni belgilaydi. My aim today is to va I'd like to begin by kabi iboralar ishonchli va professional eshitiladi. Bundan tashqari, ishonchli yetkazish ham muhim, u barqaror ko'z aloqasi, o'lchangan sur'at va auditoriyaga har bir fikrni qabul qilishga vaqt beradigan ataylab to'xtashlarga bog'liq. Oldindan, ideal holda ishongan hamkasb oldida ovoz chiqarib mashq qilish noqulay iboralarni ochib beradi va so'zlovchiga ajratilgan vaqtga sig'ishga yordam beradi.",
+    "key_vocabulary": [
+      "hook",
+      "purpose",
+      "expectations"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Opening strongly."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does the first minute decide?",
+        "answer": "Whether the audience listens."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What do housekeeping details set?",
+        "answer": "Expectations."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p08.zip",
+      "file": "C1_U14_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write a 5-sentence opening for a presentation.",
+    "model_answer": "Good morning, everyone. Have you ever wondered why projects run late? My aim today is to outline three causes. I'll begin with planning. Please save questions until the end.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "My aim today to outline.",
+      "I'd like begin by asking."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U14_L01_MC1",
+        "q": "My ___ today is to outline it.",
+        "options": [
+          "aiming",
+          "aim",
+          "aimed",
+          "aims to"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "aim."
+      },
+      {
+        "id": "C1_U14_L01_MC2",
+        "q": "I'd like ___ begin by asking.",
+        "options": [
+          "on",
+          "for",
+          "to",
+          "at"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "to begin."
+      },
+      {
+        "id": "C1_U14_L01_MC3",
+        "q": "Have you ever ___ why?",
+        "options": [
+          "wonder",
+          "wondering",
+          "wonders",
+          "wondered"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "wondered."
+      },
+      {
+        "id": "C1_U14_L01_MC4",
+        "q": "Please ___ questions until the end.",
+        "options": [
+          "save",
+          "keep up",
+          "hold on",
+          "stay"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "save."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U14_L01_FB1",
+        "sentence": "My ____ today is to outline. (aim)",
+        "answer": "aim",
+        "explanation_uz": "aim."
+      },
+      {
+        "id": "C1_U14_L01_FB2",
+        "sentence": "I'd like ____ begin by asking. (to)",
+        "answer": "to",
+        "explanation_uz": "to."
+      },
+      {
+        "id": "C1_U14_L01_FB3",
+        "sentence": "Please ____ questions until the end. (save)",
+        "answer": "save",
+        "explanation_uz": "save."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U14_L01_SB1",
+        "words": [
+          "My",
+          "aim",
+          "today",
+          "is",
+          "to",
+          "outline",
+          "three",
+          "causes",
+          "."
+        ],
+        "answer": "My aim today is to outline three causes.",
+        "explanation_uz": "purpose"
+      },
+      {
+        "id": "C1_U14_L01_SB2",
+        "words": [
+          "Have",
+          "you",
+          "ever",
+          "wondered",
+          "why",
+          "?"
+        ],
+        "answer": "Have you ever wondered why?",
+        "explanation_uz": "hook"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U14_L01_TR1",
+        "direction": "en-uz",
+        "source": "My aim today is to outline three proposals.",
+        "answer": "Bugungi maqsadim uchta taklifni bayon qilish."
+      },
+      {
+        "id": "C1_U14_L01_TR2",
+        "direction": "uz-en",
+        "source": "Savollaringizni oxirigacha saqlab turing.",
+        "answer": "Please save your questions until the end."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U14_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U14_L01_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U14_L01_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Good morning, everyone."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U14_L01_RP1",
+      "scenario": "Rehearsal",
+      "ai_role": "Coach",
+      "learner_role": "You",
+      "goal": "Coach an opening",
+      "useful_expressions": [
+        "a hook",
+        "my aim today",
+        "housekeeping"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "encouraging"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U14_L01_RP2",
+      "scenario": "Rehearsal",
+      "ai_role": "Presenter",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I will begin",
+        "an overview",
+        "questions at the end"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "prepared"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "hook",
+      "outline",
+      "agenda",
+      "rapport",
+      "audience",
+      "gauge",
+      "compelling",
+      "overview",
+      "housekeeping",
+      "rhetorical",
+      "anecdote",
+      "establish"
+    ],
+    "main_grammar": "presentation openings.",
+    "useful_expressions": [
+      "My aim today is to ...",
+      "I'd like to begin by ...",
+      "I'll take questions ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

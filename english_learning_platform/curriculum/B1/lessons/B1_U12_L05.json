@@ -1,0 +1,752 @@
+{
+  "lesson_id": "B1_U12_L05",
+  "level": "B1",
+  "unit_id": "B1_U12",
+  "lesson_number": 5,
+  "title_en": "She Told Me to Sit Down",
+  "title_uz": "U o'tirishimni aytdi",
+  "duration_minutes": 12,
+  "topic": "Reported commands and requests",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: reported commands and requests",
+      "uz": "Grammatikani qo'llash: reported commands and requests"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B1_U12_L04"
+  ],
+  "communication_outcome": "You can talk and write about: reported commands and requests.",
+  "vocabulary": [
+    {
+      "vocab_id": "B1_U12_L05_V01",
+      "en": "order",
+      "ipa": "/ˈɔːdə/",
+      "pronunciation_uz": "oode",
+      "uz": "buyruq bermoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Reported commands and requests",
+      "example_en": "He ordered us to leave.",
+      "example_uz": "U ketishimizni buyurdi.",
+      "collocations": "give an order",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L05_V02",
+      "en": "command",
+      "ipa": "/kəˈmɑːnd/",
+      "pronunciation_uz": "kemaand",
+      "uz": "buyruq",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Reported commands and requests",
+      "example_en": "Obey the command.",
+      "example_uz": "Buyruqqa itoat qiling.",
+      "collocations": "a clear command",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L05_V03",
+      "en": "request",
+      "ipa": "/rɪˈkwest/",
+      "pronunciation_uz": "rikwest",
+      "uz": "iltimos",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Reported commands and requests",
+      "example_en": "She made a request.",
+      "example_uz": "U iltimos qildi.",
+      "collocations": "at your request",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L05_V04",
+      "en": "warn",
+      "ipa": "/wɔːn/",
+      "pronunciation_uz": "woon",
+      "uz": "ogohlantirmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Reported commands and requests",
+      "example_en": "He warned me not to go.",
+      "example_uz": "U meni bormaslikka ogohlantirdi.",
+      "collocations": "warn about",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L05_V05",
+      "en": "remind",
+      "ipa": "/rɪˈmaɪnd/",
+      "pronunciation_uz": "rimaynd",
+      "uz": "eslatmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Reported commands and requests",
+      "example_en": "She reminded me to call.",
+      "example_uz": "U menga qo'ng'iroq qilishni eslatdi.",
+      "collocations": "remind to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L05_V06",
+      "en": "advise",
+      "ipa": "/ədˈvaɪz/",
+      "pronunciation_uz": "edvayz",
+      "uz": "maslahat bermoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Reported commands and requests",
+      "example_en": "He advised me to rest.",
+      "example_uz": "U menga dam olishni maslahat berdi.",
+      "collocations": "advise to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L05_V07",
+      "en": "invite",
+      "ipa": "/ɪnˈvaɪt/",
+      "pronunciation_uz": "invayt",
+      "uz": "taklif qilmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Reported commands and requests",
+      "example_en": "She invited me to come.",
+      "example_uz": "U meni kelishga taklif qildi.",
+      "collocations": "invite to dinner",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L05_V08",
+      "en": "encourage",
+      "ipa": "/ɪnˈkʌrɪdʒ/",
+      "pronunciation_uz": "inkaridj",
+      "uz": "rag'batlantirmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Reported commands and requests",
+      "example_en": "He encouraged me to try.",
+      "example_uz": "U meni urinishga undadi.",
+      "collocations": "encourage to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L05_V09",
+      "en": "allow",
+      "ipa": "/əˈlaʊ/",
+      "pronunciation_uz": "alau",
+      "uz": "ruxsat bermoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Reported commands and requests",
+      "example_en": "They allowed us to enter.",
+      "example_uz": "Ular kirishimizga ruxsat berdi.",
+      "collocations": "allow to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L05_V10",
+      "en": "forbid",
+      "ipa": "/fəˈbɪd/",
+      "pronunciation_uz": "febid",
+      "uz": "taqiqlamoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Reported commands and requests",
+      "example_en": "He forbade us to talk.",
+      "example_uz": "U gapirishimizni taqiqladi.",
+      "collocations": "forbid to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L05_V11",
+      "en": "switch off",
+      "ipa": "/swɪtʃ ɒf/",
+      "pronunciation_uz": "switch of",
+      "uz": "o'chirmoq",
+      "part_of_speech": "phrasal verb",
+      "level": "B1",
+      "topic": "Reported commands and requests",
+      "example_en": "She told me to switch off the light.",
+      "example_uz": "U chiroqni o'chirishimni aytdi.",
+      "collocations": "switch off a phone",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L05_V12",
+      "en": "polite",
+      "ipa": "/pəˈlaɪt/",
+      "pronunciation_uz": "pelayt",
+      "uz": "xushmuomala",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Reported commands and requests",
+      "example_en": "Please be polite.",
+      "example_uz": "Iltimos, xushmuomala bo'ling.",
+      "collocations": "very polite",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A student tells a friend what the exam supervisor said.",
+    "context_uz": "O'quvchi do'stiga imtihon nazoratchisi nima degani haqida aytib beradi.",
+    "speakers": [
+      {
+        "name": "Tina",
+        "role": "student"
+      },
+      {
+        "name": "Ravi",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Ravi",
+        "en": "How was the exam, Tina?",
+        "uz": "Imtihon qanday edi, Tina?"
+      },
+      {
+        "line": 2,
+        "speaker": "Tina",
+        "en": "Stressful. The supervisor told us to switch off our phones and put them in our bags.",
+        "uz": "Zo'riqish bo'ldi. Nazoratchi telefonlarni o'chirib, sumkalarga solishimizni aytdi."
+      },
+      {
+        "line": 3,
+        "speaker": "Ravi",
+        "en": "Did she say anything else?",
+        "uz": "U yana nimadir dedimi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Tina",
+        "en": "She asked us to write clearly and told us not to talk.",
+        "uz": "U ravshan yozishimizni so'radi va gapirmaslikni aytdi."
+      },
+      {
+        "line": 5,
+        "speaker": "Ravi",
+        "en": "Were you allowed to leave early?",
+        "uz": "Erta chiqishga ruxsat bormidi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Tina",
+        "en": "No, she told us to stay until the end and reminded us to check our answers.",
+        "uz": "Yo'q, u oxirigacha qolishimizni aytdi va javoblarni tekshirishni eslatdi."
+      }
+    ],
+    "key_expressions": [
+      "She told us to switch off our phones.",
+      "She told us not to talk.",
+      "She reminded us to check our answers."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Who gave orders?",
+        "answer": "The supervisor."
+      },
+      {
+        "q": "What must be switched off?",
+        "answer": "Phones."
+      },
+      {
+        "q": "Could they leave early?",
+        "answer": "No."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B1_G253",
+      "pattern": "told/asked + object + (not) to + infinitive",
+      "explanation_uz": "Buyruq va iltimos ko'chirma gapda: told/asked + kishi + to + V1. 'Sit down!' -> She told me to sit down. 'Please help me.' -> He asked me to help him. Inkor: not to + V1: 'Don't touch it!' -> She told me not to touch it. Zamon o'zgarmaydi.",
+      "forms": {
+        "positive": "She told me to sit down.",
+        "negative": "He told us not to touch it.",
+        "question": "What did she ask you to do?"
+      },
+      "examples": [
+        {
+          "en": "'Open the window.' -> She told me to open the window.",
+          "uz": "'Derazani och.' -> U menga derazani ochishimni aytdi."
+        },
+        {
+          "en": "'Please wait.' -> He asked us to wait.",
+          "uz": "'Iltimos, kuting.' -> U bizdan kutishimizni so'radi."
+        },
+        {
+          "en": "'Don't be late.' -> She told them not to be late.",
+          "uz": "'Kechikmang.' -> U ularga kechikmaslikni aytdi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "She told me sit down.",
+          "correct": "She told me to sit down.",
+          "note_uz": "to + V1."
+        },
+        {
+          "incorrect": "He asked me don't go.",
+          "correct": "He asked me not to go.",
+          "note_uz": "not to."
+        },
+        {
+          "incorrect": "She said me to wait.",
+          "correct": "She told me to wait.",
+          "note_uz": "told + kishi."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "told / to / she / sit / me / down",
+          "answer": "She told me to sit down."
+        },
+        {
+          "prompt": "not / us / to / he / touch / told / it",
+          "answer": "He told us not to touch it."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: My doctor told me to rest. B: Did she advise you to take pills? A: No, she told me not to work for a week and to drink a lot of water.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B1_audio_p03_b.zip",
+      "file": "B1_U12_L05_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Doctor said?",
+        "options": [
+          "Travel",
+          "Run",
+          "Rest",
+          "Work late"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "rest."
+      },
+      {
+        "q": "Pills?",
+        "options": [
+          "Four",
+          "Yes",
+          "Three",
+          "No"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "no."
+      },
+      {
+        "q": "Drink?",
+        "options": [
+          "Water",
+          "Tea",
+          "Juice",
+          "Coffee"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "water."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "'Open the window.' -> She told me to open the window.",
+        "uz": "'Derazani och.' -> U menga derazani ochishimni aytdi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "How was the exam, Tina?",
+      "She told me to sit down.",
+      "He told us not to touch it."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "Who gave orders?",
+        "model_answer": "The supervisor."
+      },
+      {
+        "q": "What must be switched off?",
+        "model_answer": "Phones."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: report commands and requests"
+  },
+  "reading": {
+    "title": "Giving Instructions",
+    "text_en": "When a teacher gives an instruction, students often repeat it to others. 'Open your books' becomes 'She told us to open our books.' 'Don't use dictionaries' becomes 'She told us not to use dictionaries.' Polite requests with 'please' are reported with asked: 'He asked me to close the door.' Learning these patterns helps you report messages correctly. When we report a question, the word order changes, so a direct question about the library becomes He asked where the library was. Verbs such as told, asked and warned are very common in this kind of reported speech, and they help us repeat what other people said without using their exact words.",
+    "text_uz": "O'qituvchi ko'rsatma berganda, o'quvchilar uni ko'pincha boshqalarga takrorlaydi. 'Kitoblaringizni oching' 'U kitoblarimizni ochishimizni aytdi' bo'ladi. 'Lug'atlardan foydalanmang' 'U lug'atlardan foydalanmaslikni aytdi' bo'ladi. 'Iltimos' bilan aytilgan iltimoslar asked bilan ko'chiriladi: 'U menga eshikni yopishni so'radi'. Bu qoliplarni o'rganish xabarlarni to'g'ri ko'chirishga yordam beradi. Savolni boshqa birovning gapi sifatida aytganda so'z tartibi o'zgaradi, shuning uchun kutubxona qayerda degan savol u kutubxona qayerda ekanini so'radi bo'lib qoladi. Told, asked va warned kabi fe'llar bunday ko'chirma gapda juda keng uchraydi va ular boshqalarning gapini aynan takrorlamay yetkazishga yordam beradi.",
+    "key_vocabulary": [
+      "instruction",
+      "repeat",
+      "dictionary"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Giving Instructions"
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Open books.",
+        "answer": "No dictionaries."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Asked.",
+        "answer": "Patterns."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B1_reading_v2_p07.zip",
+      "file": "B1_U12_L05_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Report 6 commands or requests you heard today using told and asked.",
+    "model_answer": "My mother told me to clean my room. My teacher asked us to be quiet. The doctor told me not to eat sweets. My friend asked me to lend her a pen. The guard told us not to park there. My boss asked me to send the report.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "She told me sit down.",
+      "He asked me don't go."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B1_U12_L05_MC1",
+        "q": "'Sit down!' She told me ___ down.",
+        "options": [
+          "sitting",
+          "sit",
+          "to sit",
+          "that sit"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "to sit."
+      },
+      {
+        "id": "B1_U12_L05_MC2",
+        "q": "'Don't touch it!' He told us ___ touch it.",
+        "options": [
+          "to not",
+          "don't",
+          "no to",
+          "not to"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "not to."
+      },
+      {
+        "id": "B1_U12_L05_MC3",
+        "q": "'Please wait.' She ___ us to wait.",
+        "options": [
+          "asked",
+          "told to",
+          "spoke",
+          "said"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "asked."
+      },
+      {
+        "id": "B1_U12_L05_MC4",
+        "q": "He told ___ to hurry.",
+        "options": [
+          "my",
+          "me",
+          "to me",
+          "I"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "me."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B1_U12_L05_FB1",
+        "sentence": "She told me ____ sit down.",
+        "answer": "to",
+        "explanation_uz": "to."
+      },
+      {
+        "id": "B1_U12_L05_FB2",
+        "sentence": "He told us ____ to touch it.",
+        "answer": "not",
+        "explanation_uz": "not."
+      },
+      {
+        "id": "B1_U12_L05_FB3",
+        "sentence": "She asked him ____ wait.",
+        "answer": "to",
+        "explanation_uz": "to."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B1_U12_L05_SB1",
+        "words": [
+          "She",
+          "told",
+          "me",
+          "to",
+          "sit",
+          "down",
+          "."
+        ],
+        "answer": "She told me to sit down.",
+        "explanation_uz": "told me to"
+      },
+      {
+        "id": "B1_U12_L05_SB2",
+        "words": [
+          "He",
+          "told",
+          "us",
+          "not",
+          "to",
+          "touch",
+          "it",
+          "."
+        ],
+        "answer": "He told us not to touch it.",
+        "explanation_uz": "not to"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B1_U12_L05_TR1",
+        "direction": "en-uz",
+        "source": "She reminded me to call.",
+        "answer": "U menga qo'ng'iroq qilishni eslatdi."
+      },
+      {
+        "id": "B1_U12_L05_TR2",
+        "direction": "uz-en",
+        "source": "U kutishimizni so'radi.",
+        "answer": "He asked us to wait."
+      }
+    ],
+    "listening_task": {
+      "id": "B1_U12_L05_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B1_U12_L05_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B1_U12_L05_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "My mother told me to clean my room."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B1_U12_L05_RP1",
+      "scenario": "School",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Report teacher instructions",
+      "useful_expressions": [
+        "She told us to ...",
+        "He asked us not to ...",
+        "They reminded me to ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 reported commands",
+        "to + V1"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B1_U12_L05_RP2",
+      "scenario": "Work",
+      "ai_role": "Colleague",
+      "learner_role": "You",
+      "goal": "Report a boss's requests",
+      "useful_expressions": [
+        "He asked me to ...",
+        "She told me not to ...",
+        "They advised me to ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 reported requests",
+        "details"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "order",
+      "command",
+      "request",
+      "warn",
+      "remind",
+      "advise",
+      "invite",
+      "encourage",
+      "allow",
+      "forbid",
+      "switch off",
+      "polite"
+    ],
+    "main_grammar": "told/asked + object + to + V1.",
+    "useful_expressions": [
+      "She told me to sit down.",
+      "He told us not to touch it.",
+      "She asked me to wait."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

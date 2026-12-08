@@ -1,0 +1,799 @@
+{
+  "lesson_id": "B2_U23_L07",
+  "level": "B2",
+  "unit_id": "B2_U23",
+  "lesson_number": 7,
+  "title_en": "Complex Sentences",
+  "title_uz": "Murakkab gaplar",
+  "duration_minutes": 12,
+  "topic": "complex sentences and subordination",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: complex sentences and subordination",
+      "uz": "Grammatikani qo'llash: complex sentences and subordination"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B2 skills",
+      "uz": "B2 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B2_U23_L06"
+  ],
+  "communication_outcome": "You can talk and write about: complex sentences and subordination.",
+  "vocabulary": [
+    {
+      "vocab_id": "B2_U23_L07_V01",
+      "en": "although",
+      "ipa": "/ɔːlˈðəʊ/",
+      "pronunciation_uz": "olzou",
+      "uz": "-sa-da",
+      "part_of_speech": "conjunction",
+      "level": "B2",
+      "topic": "complex sentences and subordination",
+      "example_en": "Although he tried, he failed.",
+      "example_uz": "Urinsa-da, u yutqazdi.",
+      "collocations": "although it is true",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L07_V02",
+      "en": "whereas",
+      "ipa": "/weərˈæz/",
+      "pronunciation_uz": "weerez",
+      "uz": "holbuki",
+      "part_of_speech": "conjunction",
+      "level": "B2",
+      "topic": "complex sentences and subordination",
+      "example_en": "He is shy whereas she is bold.",
+      "example_uz": "U uyatchan, u esa jasur.",
+      "collocations": "whereas others",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L07_V03",
+      "en": "provided that",
+      "ipa": "/prəˈvaɪdɪd ðæt/",
+      "pronunciation_uz": "provaydid det",
+      "uz": "agar shart bilan",
+      "part_of_speech": "conjunction",
+      "level": "B2",
+      "topic": "complex sentences and subordination",
+      "example_en": "Go provided that you finish.",
+      "example_uz": "Tugatsangiz boring.",
+      "collocations": "provided that you agree",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L07_V04",
+      "en": "so that",
+      "ipa": "/səʊ ðæt/",
+      "pronunciation_uz": "sou det",
+      "uz": "shuning uchun, ...ishi uchun",
+      "part_of_speech": "conjunction",
+      "level": "B2",
+      "topic": "complex sentences and subordination",
+      "example_en": "Speak so that all hear.",
+      "example_uz": "Hamma eshitishi uchun gapiring.",
+      "collocations": "so that everyone can",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L07_V05",
+      "en": "in case",
+      "ipa": "/ɪn keɪs/",
+      "pronunciation_uz": "in keys",
+      "uz": "ehtiyot uchun",
+      "part_of_speech": "conjunction",
+      "level": "B2",
+      "topic": "complex sentences and subordination",
+      "example_en": "Take a coat in case it rains.",
+      "example_uz": "Yomg'ir yog'sa deb palto oling.",
+      "collocations": "just in case",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L07_V06",
+      "en": "as long as",
+      "ipa": "/æz lɒŋ æz/",
+      "pronunciation_uz": "ez long ez",
+      "uz": "...ar ekan",
+      "part_of_speech": "conjunction",
+      "level": "B2",
+      "topic": "complex sentences and subordination",
+      "example_en": "Fine as long as you call.",
+      "example_uz": "Qo'ng'iroq qilsangiz yaxshi.",
+      "collocations": "as long as possible",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L07_V07",
+      "en": "unless",
+      "ipa": "/ənˈles/",
+      "pronunciation_uz": "enles",
+      "uz": "agar ...masa",
+      "part_of_speech": "conjunction",
+      "level": "B2",
+      "topic": "complex sentences and subordination",
+      "example_en": "Unless you hurry, you'll miss it.",
+      "example_uz": "Shoshilmasangiz, ulgurmaysiz.",
+      "collocations": "unless otherwise stated",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L07_V08",
+      "en": "despite",
+      "ipa": "/dɪˈspaɪt/",
+      "pronunciation_uz": "dispayt",
+      "uz": "...ga qaramay",
+      "part_of_speech": "preposition",
+      "level": "B2",
+      "topic": "complex sentences and subordination",
+      "example_en": "Despite the rain, we went.",
+      "example_uz": "Yomg'irga qaramay, bordik.",
+      "collocations": "despite the fact",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L07_V09",
+      "en": "consequently",
+      "ipa": "/ˈkɒnsɪkwəntli/",
+      "pronunciation_uz": "konsikventli",
+      "uz": "natijada",
+      "part_of_speech": "adverb",
+      "level": "B2",
+      "topic": "complex sentences and subordination",
+      "example_en": "Consequently, he left.",
+      "example_uz": "Natijada, u ketdi.",
+      "collocations": "and consequently",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L07_V10",
+      "en": "nevertheless",
+      "ipa": "/ˌnevəðəˈles/",
+      "pronunciation_uz": "nevedeles",
+      "uz": "shunga qaramay",
+      "part_of_speech": "adverb",
+      "level": "B2",
+      "topic": "complex sentences and subordination",
+      "example_en": "Nevertheless, we continued.",
+      "example_uz": "Shunga qaramay, davom etdik.",
+      "collocations": "but nevertheless",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L07_V11",
+      "en": "furthermore",
+      "ipa": "/ˌfɜːðəˈmɔː/",
+      "pronunciation_uz": "fedhemoo",
+      "uz": "bundan tashqari",
+      "part_of_speech": "adverb",
+      "level": "B2",
+      "topic": "complex sentences and subordination",
+      "example_en": "Furthermore, it is cheap.",
+      "example_uz": "Bundan tashqari, arzon.",
+      "collocations": "furthermore, it",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L07_V12",
+      "en": "clause",
+      "ipa": "/klɔːz/",
+      "pronunciation_uz": "klooz",
+      "uz": "ergash gap, band",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "complex sentences and subordination",
+      "example_en": "A subordinate clause.",
+      "example_uz": "Ergash gap.",
+      "collocations": "main clause",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L07_V13",
+      "en": "subordinate",
+      "ipa": "/səˈbɔːdɪnət/",
+      "pronunciation_uz": "sebodinet",
+      "uz": "tobe",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "complex sentences and subordination",
+      "example_en": "A subordinate clause.",
+      "example_uz": "Tobe gap.",
+      "collocations": "subordinate to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L07_V14",
+      "en": "complex",
+      "ipa": "/ˈkɒmpleks/",
+      "pronunciation_uz": "kompleks",
+      "uz": "murakkab",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "complex sentences and subordination",
+      "example_en": "A complex sentence.",
+      "example_uz": "Murakkab gap.",
+      "collocations": "highly complex",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A teacher explains complex sentences.",
+    "context_uz": "O'qituvchi murakkab gaplarni tushuntiradi.",
+    "speakers": [
+      {
+        "name": "Ms. Hall",
+        "role": "teacher"
+      },
+      {
+        "name": "Ali",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Ali",
+        "en": "How can I make my writing more sophisticated?",
+        "uz": "Yozuvimni qanday murakkabroq qilsam bo'ladi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Ms. Hall",
+        "en": "Use subordinate clauses. For example, although it was late, we kept working.",
+        "uz": "Ergash gaplardan foydalaning. Masalan, kech bo'lsa-da, ishlashda davom etdik."
+      },
+      {
+        "line": 3,
+        "speaker": "Ali",
+        "en": "And for conditions?",
+        "uz": "Shartlar uchun-chi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Ms. Hall",
+        "en": "Try provided that or as long as: you can borrow it provided that you return it.",
+        "uz": "Provided that yoki as long as ni sinang: qaytarsangiz, olishingiz mumkin."
+      },
+      {
+        "line": 5,
+        "speaker": "Ali",
+        "en": "What about purpose?",
+        "uz": "Maqsad haqida-chi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Ms. Hall",
+        "en": "Use so that: speak slowly so that everyone can understand.",
+        "uz": "So that dan foydalaning: hamma tushunishi uchun sekin gapiring."
+      }
+    ],
+    "key_expressions": [
+      "How can I make my writing more sophisticated?",
+      "And for conditions?",
+      "What about purpose?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What should Ali use?",
+        "answer": "Subordinate clauses."
+      },
+      {
+        "q": "What shows condition?",
+        "answer": "Provided that."
+      },
+      {
+        "q": "What shows purpose?",
+        "answer": "So that."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B2_G535",
+      "pattern": "complex sentences with subordinate clauses (although, whereas, provided that, so that, in case, as long as, even though)",
+      "explanation_uz": "Ergash gaplar: although/even though (qarama-qarshilik), whereas/while (taqqoslash), provided that/as long as (shart), so that (maqsad), in case (ehtiyot), as soon as (vaqt). Murakkab gap = bosh gap + ergash gap. Ergash gap boshda bo'lsa, vergul qo'yiladi.",
+      "forms": {
+        "positive": "Although it was raining, we went out.",
+        "negative": "We won't go unless the weather improves.",
+        "question": "Will you come provided that it is free?"
+      },
+      "examples": [
+        {
+          "en": "Although it was raining, we went out.",
+          "uz": "Yomg'ir yog'ayotgan bo'lsa-da, biz chiqdik."
+        },
+        {
+          "en": "I'll help as long as you ask.",
+          "uz": "Siz so'rasangiz, yordam beraman."
+        },
+        {
+          "en": "Take a map in case you get lost.",
+          "uz": "Adashib qolsangiz deb, xarita oling."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Although it rained but we went.",
+          "correct": "Although it rained, we went.",
+          "note_uz": "but kerak emas."
+        },
+        {
+          "incorrect": "I'll go unless it doesn't rain.",
+          "correct": "I'll go unless it rains.",
+          "note_uz": "unless."
+        },
+        {
+          "incorrect": "Bring it so that you will to see.",
+          "correct": "Bring it so that you can see.",
+          "note_uz": "can."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "although / tired / was / he / worked",
+          "answer": "although he was tired he worked"
+        },
+        {
+          "prompt": "long / you / as / ask / as",
+          "answer": "as long as you ask"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Use subordinate clauses. For example, although it was late, we kept working. Try provided that or as long as: you can borrow it provided that you return it. Use so that: speak slowly so that everyone can understand.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B2_audio_p06_c.zip",
+      "file": "B2_U23_L07_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Use?",
+        "options": [
+          "Silence",
+          "Subordinate clauses",
+          "Slang",
+          "Only short words"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "subordinate."
+      },
+      {
+        "q": "Condition?",
+        "options": [
+          "Despite",
+          "Although",
+          "Provided that",
+          "Whereas"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "provided."
+      },
+      {
+        "q": "Purpose?",
+        "options": [
+          "Even",
+          "Unless",
+          "Whereas",
+          "So that"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "so that."
+      },
+      {
+        "q": "Contrast?",
+        "options": [
+          "Although",
+          "Because",
+          "As",
+          "Since"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "although."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Although it was raining, we went out.",
+        "uz": "Yomg'ir yog'ayotgan bo'lsa-da, biz chiqdik."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "How can I make my writing more sophisticated?",
+      "Although ..., ...",
+      "..., provided that ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What should Ali use?",
+        "model_answer": "Subordinate clauses."
+      },
+      {
+        "q": "What shows condition?",
+        "model_answer": "Provided that."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: combine ideas with subordinate clauses"
+  },
+  "reading": {
+    "title": "Writing Complex Sentences",
+    "text_en": "Good writers combine ideas using subordination. Although short sentences are clear, too many of them sound choppy. Whereas simple sentences state one idea, complex sentences show relationships between ideas. For instance, you can express condition with provided that, purpose with so that, and contrast with although or whereas. Furthermore, linking adverbs such as consequently and nevertheless connect whole sentences. Nevertheless, avoid overly long sentences, which may confuse readers. Similarly, a conjunction such as because or while lets the writer show cause or contrast within a single sentence. The best texts mix long and short sentences, so that the rhythm stays interesting and the reader can follow the argument easily.",
+    "text_uz": "Yaxshi yozuvchilar g'oyalarni tobelik yordamida birlashtiradi. Qisqa gaplar aniq bo'lsa-da, ularning ko'pi uzuq-yuluq eshitiladi. Oddiy gaplar bitta g'oyani bildirsa, murakkab gaplar g'oyalar orasidagi munosabatni ko'rsatadi. Masalan, shartni provided that, maqsadni so that, qarama-qarshilikni although yoki whereas bilan ifodalash mumkin. Bundan tashqari, consequently va nevertheless kabi bog'lovchi ravishlar butun gaplarni bog'laydi. Shunday bo'lsa-da, o'quvchini chalg'itadigan haddan tashqari uzun gaplardan saqlaning. Xuddi shunday, because yoki while kabi bog'lovchi yozuvchiga bitta gap ichida sabab yoki qarama-qarshilikni ko'rsatish imkonini beradi. Eng yaxshi matnlar uzun va qisqa gaplarni aralashtiradi, shunda ritm qiziqarli qoladi va o'quvchi fikrni oson kuzata oladi.",
+    "key_vocabulary": [
+      "subordination",
+      "choppy",
+      "relationships"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Complex sentences."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What do good writers use?",
+        "answer": "Subordination."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What do complex sentences show?",
+        "answer": "Relationships between ideas."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B2_reading_v2_p11.zip",
+      "file": "B2_U23_L07_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 5 complex sentences using different conjunctions.",
+    "model_answer": "Although it was late, we worked. He is tall whereas she is short. Go provided that you finish. Take a coat in case it rains. Speak slowly so that all understand.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "Although it rained but we went.",
+      "I'll go unless it doesn't rain."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B2_U23_L07_MC1",
+        "q": "___ it was cold, we went out.",
+        "options": [
+          "Because",
+          "Although",
+          "So that",
+          "Unless"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "although."
+      },
+      {
+        "id": "B2_U23_L07_MC2",
+        "q": "Take a coat ___ it rains.",
+        "options": [
+          "unless",
+          "so that",
+          "in case",
+          "whereas"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "in case."
+      },
+      {
+        "id": "B2_U23_L07_MC3",
+        "q": "You can go ___ you finish.",
+        "options": [
+          "despite",
+          "whereas",
+          "although",
+          "provided that"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "provided."
+      },
+      {
+        "id": "B2_U23_L07_MC4",
+        "q": "___ the rain, we went.",
+        "options": [
+          "Despite",
+          "Unless",
+          "Although",
+          "Whereas"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "despite + noun."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B2_U23_L07_FB1",
+        "sentence": "____ he was tired, he worked. (although)",
+        "answer": "Although",
+        "explanation_uz": "Although."
+      },
+      {
+        "id": "B2_U23_L07_FB2",
+        "sentence": "Take a map ____ you get lost. (in case)",
+        "answer": "in case",
+        "explanation_uz": "in case."
+      },
+      {
+        "id": "B2_U23_L07_FB3",
+        "sentence": "Speak slowly ____ everyone understands. (so that)",
+        "answer": "so that",
+        "explanation_uz": "so that."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B2_U23_L07_SB1",
+        "words": [
+          "Although",
+          "it",
+          "was",
+          "late",
+          "we",
+          "kept",
+          "working",
+          "."
+        ],
+        "answer": "Although it was late, we kept working.",
+        "explanation_uz": "although"
+      },
+      {
+        "id": "B2_U23_L07_SB2",
+        "words": [
+          "Take",
+          "a",
+          "map",
+          "in",
+          "case",
+          "you",
+          "get",
+          "lost",
+          "."
+        ],
+        "answer": "Take a map in case you get lost.",
+        "explanation_uz": "in case"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B2_U23_L07_TR1",
+        "direction": "en-uz",
+        "source": "Although it rained, we went out.",
+        "answer": "Yomg'ir yog'sa-da, chiqdik."
+      },
+      {
+        "id": "B2_U23_L07_TR2",
+        "direction": "uz-en",
+        "source": "Hamma tushunishi uchun sekin gapiring.",
+        "answer": "Speak slowly so that everyone can understand."
+      }
+    ],
+    "listening_task": {
+      "id": "B2_U23_L07_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B2_U23_L07_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B2_U23_L07_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Although it was late, we worked."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B2_U23_L07_RP1",
+      "scenario": "Coaching",
+      "ai_role": "Teacher",
+      "learner_role": "You",
+      "goal": "Explain conjunctions",
+      "useful_expressions": [
+        "although",
+        "provided that",
+        "so that"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B2_U23_L07_RP2",
+      "scenario": "Writing",
+      "ai_role": "Writer",
+      "learner_role": "You",
+      "goal": "Combine ideas",
+      "useful_expressions": [
+        "whereas",
+        "in case",
+        "despite"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "correct"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "although",
+      "whereas",
+      "provided that",
+      "so that",
+      "in case",
+      "as long as",
+      "unless",
+      "despite",
+      "consequently",
+      "nevertheless",
+      "furthermore",
+      "clause",
+      "subordinate",
+      "complex"
+    ],
+    "main_grammar": "complex sentences and subordination.",
+    "useful_expressions": [
+      "Although ..., ...",
+      "..., provided that ...",
+      "..., so that ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

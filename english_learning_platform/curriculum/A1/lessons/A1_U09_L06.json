@@ -1,0 +1,732 @@
+{
+  "lesson_id": "A1_U09_L06",
+  "level": "A1",
+  "unit_id": "A1_U09",
+  "lesson_number": 6,
+  "title_en": "What Do You Wear in Winter?",
+  "title_uz": "Qishda nima kiyasiz?",
+  "duration_minutes": 12,
+  "topic": "Clothes and weather",
+  "learning_objectives": [
+    {
+      "en": "Talk about clothes for seasons",
+      "uz": "Fasllar uchun kiyim haqida gapirish"
+    },
+    {
+      "en": "Use wear",
+      "uz": "wear ishlatish"
+    },
+    {
+      "en": "Connect clothes and weather",
+      "uz": "Kiyim va ob-havoni bog'lash"
+    }
+  ],
+  "prerequisites": [
+    "A1_U09_L05"
+  ],
+  "communication_outcome": "You can say what people wear in different weather.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U09_L06_V01",
+      "en": "wear",
+      "ipa": "/weə/",
+      "pronunciation_uz": "veer",
+      "uz": "kiymoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Clothes and weather",
+      "example_en": "I wear a coat in winter.",
+      "example_uz": "Men qishda palto kiyaman.",
+      "collocations": "wear a hat",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U09_L06_V02",
+      "en": "winter",
+      "ipa": "/ˈwɪntə/",
+      "pronunciation_uz": "vinter",
+      "uz": "qish",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Clothes and weather",
+      "example_en": "It's cold in winter.",
+      "example_uz": "Qishda sovuq.",
+      "collocations": "in winter",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U09_L06_V03",
+      "en": "summer",
+      "ipa": "/ˈsʌmə/",
+      "pronunciation_uz": "samer",
+      "uz": "yoz",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Clothes and weather",
+      "example_en": "I wear shorts in summer.",
+      "example_uz": "Men yozda shorti kiyaman.",
+      "collocations": "in summer",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U09_L06_V04",
+      "en": "cold",
+      "ipa": "/kəʊld/",
+      "pronunciation_uz": "kould",
+      "uz": "sovuq",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Clothes and weather",
+      "example_en": "It's cold today.",
+      "example_uz": "Bugun sovuq.",
+      "collocations": "a cold day",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U09_L06_V05",
+      "en": "hot",
+      "ipa": "/hɒt/",
+      "pronunciation_uz": "xot",
+      "uz": "issiq",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Clothes and weather",
+      "example_en": "It's hot in July.",
+      "example_uz": "Iyulda issiq.",
+      "collocations": "a hot day",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U09_L06_V06",
+      "en": "warm",
+      "ipa": "/wɔːm/",
+      "pronunciation_uz": "woom",
+      "uz": "iliq",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Clothes and weather",
+      "example_en": "This sweater is warm.",
+      "example_uz": "Bu sviter iliq.",
+      "collocations": "warm clothes",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U09_L06_V07",
+      "en": "sweater",
+      "ipa": "/ˈswetə/",
+      "pronunciation_uz": "sveter",
+      "uz": "sviter",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Clothes and weather",
+      "example_en": "I wear a sweater in autumn.",
+      "example_uz": "Men kuzda sviter kiyaman.",
+      "collocations": "a woollen sweater",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U09_L06_V08",
+      "en": "shorts",
+      "ipa": "/ʃɔːts/",
+      "pronunciation_uz": "shoots",
+      "uz": "shorti",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Clothes and weather",
+      "example_en": "He wears shorts in summer.",
+      "example_uz": "U yozda shorti kiyadi.",
+      "collocations": "a pair of shorts",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U09_L06_V09",
+      "en": "boots",
+      "ipa": "/buːts/",
+      "pronunciation_uz": "buuts",
+      "uz": "etik",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Clothes and weather",
+      "example_en": "I wear boots in the snow.",
+      "example_uz": "Men qorda etik kiyaman.",
+      "collocations": "winter boots",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U09_L06_V10",
+      "en": "raincoat",
+      "ipa": "/ˈreɪnkəʊt/",
+      "pronunciation_uz": "reynkout",
+      "uz": "yomg'irlik",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Clothes and weather",
+      "example_en": "Take your raincoat.",
+      "example_uz": "Yomg'irligingni ol.",
+      "collocations": "a yellow raincoat",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A mother and son talk about clothes for the weather.",
+    "context_uz": "Ona va o'g'il ob-havoga mos kiyim haqida gaplashmoqda.",
+    "speakers": [
+      {
+        "name": "Mum",
+        "role": "mother"
+      },
+      {
+        "name": "Bobur",
+        "role": "son"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Mum",
+        "en": "Bobur, it's cold today. What do you wear?",
+        "uz": "Bobur, bugun sovuq. Nima kiyasan?"
+      },
+      {
+        "line": 2,
+        "speaker": "Bobur",
+        "en": "I wear my jacket and a hat.",
+        "uz": "Kurtkam va shapkamni kiyaman."
+      },
+      {
+        "line": 3,
+        "speaker": "Mum",
+        "en": "And boots. It's snowy.",
+        "uz": "Va etik ham. Qor yog'ayapti."
+      },
+      {
+        "line": 4,
+        "speaker": "Bobur",
+        "en": "OK. What do you wear in summer, Mum?",
+        "uz": "Xo'p. Oyi, yozda nima kiyasiz?"
+      },
+      {
+        "line": 5,
+        "speaker": "Mum",
+        "en": "I wear a light dress and sandals.",
+        "uz": "Yengil ko'ylak va shippak kiyaman."
+      },
+      {
+        "line": 6,
+        "speaker": "Bobur",
+        "en": "I wear shorts and a T-shirt in summer.",
+        "uz": "Men yozda shorti va futbolka kiyaman."
+      },
+      {
+        "line": 7,
+        "speaker": "Mum",
+        "en": "Good. Now put on your scarf.",
+        "uz": "Yaxshi. Endi sharfingni o'ra."
+      },
+      {
+        "line": 8,
+        "speaker": "Bobur",
+        "en": "I'm warm now. Thanks, Mum!",
+        "uz": "Endi issiq bo'ldi. Rahmat, oyi!"
+      }
+    ],
+    "key_expressions": [
+      "What do you wear?",
+      "I wear ... in winter.",
+      "Put on your scarf."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is the weather today?",
+        "answer": "Cold and snowy."
+      },
+      {
+        "q": "What does Bobur wear in summer?",
+        "answer": "Shorts and a T-shirt."
+      },
+      {
+        "q": "What does Mum wear in summer?",
+        "answer": "A light dress and sandals."
+      }
+    ],
+    "shadowing_task": "Say: I wear a coat in winter. I wear shorts in summer."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G070",
+      "pattern": "Present Simple with wear: I/You/We/They wear; He/She wears. In + season.",
+      "explanation_uz": "wear - kiymoq. I wear a coat. You wear boots. He wears a hat. She wears a scarf. (he/she/it bilan -s qo'shiladi.) Savol: What do you wear in winter? Fasl bilan: in winter, in summer, in spring, in autumn. Ob-havo: It's cold. It's hot. It's warm. It's rainy. Kiyim va ob-havo: When it's cold, I wear a coat.",
+      "forms": {
+        "positive": "I wear a coat. He wears boots.",
+        "negative": "I don't wear shorts in winter. She doesn't wear a hat.",
+        "question": "What do you wear in winter? Do you wear boots?"
+      },
+      "examples": [
+        {
+          "en": "I wear a hat in winter.",
+          "uz": "Men qishda shapka kiyaman."
+        },
+        {
+          "en": "She wears a raincoat.",
+          "uz": "U yomg'irlik kiyadi."
+        },
+        {
+          "en": "Do you wear shorts in summer?",
+          "uz": "Yozda shorti kiyasizmi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "He wear a coat.",
+          "correct": "He wears a coat.",
+          "note_uz": "he/she bilan -s."
+        },
+        {
+          "incorrect": "I wear in winter a coat.",
+          "correct": "I wear a coat in winter.",
+          "note_uz": "Tartib: kim + wear + nima + qachon."
+        },
+        {
+          "incorrect": "I am wear a hat.",
+          "correct": "I wear a hat.",
+          "note_uz": "am wear bo'lmaydi."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "winter (coat)",
+          "answer": "I wear a coat in winter."
+        },
+        {
+          "prompt": "summer (shorts)",
+          "answer": "I wear shorts in summer."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: What do you wear in winter? B: I wear a warm coat, a hat and boots. A: And in summer? B: I wear shorts and a T-shirt. It's hot. A: Do you wear a raincoat? B: Yes, in spring. It's rainy.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U09_L06_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What does B wear in winter?",
+        "options": [
+          "sandals",
+          "shorts",
+          "a T-shirt",
+          "a coat, a hat and boots"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Winter: coat, hat, boots."
+      },
+      {
+        "q": "What does B wear in summer?",
+        "options": [
+          "shorts and a T-shirt",
+          "a scarf",
+          "a coat",
+          "boots"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Summer: shorts."
+      },
+      {
+        "q": "When does B wear a raincoat?",
+        "options": [
+          "in winter",
+          "in spring",
+          "in autumn",
+          "in summer"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Spring - rainy."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "It's rainy",
+        "uz": "yomg'irli"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "I wear a coat in winter.",
+      "She wears a hat.",
+      "What do you wear?",
+      "It's hot today.",
+      "Put on your scarf."
+    ],
+    "pronunciation_focus": "'wear' - veer (w - lablar). 'shorts' - shoots. 'raincoat' - REYN-kout.",
+    "question_answer": [
+      {
+        "q": "What do you wear in winter?",
+        "model_answer": "I wear a coat and boots."
+      },
+      {
+        "q": "What does your friend wear in summer?",
+        "model_answer": "He wears shorts."
+      }
+    ],
+    "sentence_construction": [
+      "Say what you wear in 2 seasons.",
+      "Say what a friend wears in rain."
+    ],
+    "short_monologue": "Describe your clothes in winter and in summer (6 sentences).",
+    "ai_tutor_conversation": "The AI tutor asks about the weather. Tell it what you wear."
+  },
+  "reading": {
+    "title": "Clothes for the Seasons",
+    "text_en": "In winter it is very cold in Tashkent. People wear warm coats, hats, scarves and boots. In spring it is rainy, so many people wear raincoats. In summer it is hot. People wear shorts, T-shirts and light dresses. In autumn it is cool and they wear sweaters.",
+    "text_uz": "Toshkentda qishda juda sovuq. Odamlar issiq palto, shapka, sharf va etik kiyadi. Bahorda yomg'irli, shuning uchun ko'pchilik yomg'irlik kiyadi. Yozda issiq. Odamlar shorti, futbolka va yengil ko'ylak kiyadi. Kuzda salqin va ular sviter kiyadi.",
+    "key_vocabulary": [
+      "people",
+      "cool",
+      "spring"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Clothes for different seasons."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What do people wear in winter?",
+        "answer": "Coats, hats, scarves and boots."
+      },
+      {
+        "q": "What do they wear in autumn?",
+        "answer": "Sweaters."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Why do people wear raincoats in spring?",
+        "answer": "It is rainy."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U09_L06_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Har bir fasl uchun kiyim haqida 4 gap yozing.",
+    "model_answer": "In winter I wear a coat and boots. In spring I wear a raincoat. In summer I wear shorts. In autumn I wear a sweater.",
+    "assessment_criteria": [
+      "Uses wear correctly",
+      "Uses in + season"
+    ],
+    "common_mistakes": [
+      "He wear",
+      "I am wear"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U09_L06_MC1",
+        "q": "I ___ a coat in winter.",
+        "options": [
+          "wearing",
+          "wears",
+          "am wear",
+          "wear"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "I + wear."
+      },
+      {
+        "id": "A1_U09_L06_MC2",
+        "q": "She ___ a scarf.",
+        "options": [
+          "wears",
+          "wear",
+          "wearing",
+          "is wear"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "she + wears."
+      },
+      {
+        "id": "A1_U09_L06_MC3",
+        "q": "It's ___ in summer.",
+        "options": [
+          "windy",
+          "hot",
+          "cold",
+          "snowy"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Yoz issiq."
+      },
+      {
+        "id": "A1_U09_L06_MC4",
+        "q": "I wear shorts ___ summer.",
+        "options": [
+          "on",
+          "to",
+          "in",
+          "at"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "in + fasl."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U09_L06_FB1",
+        "sentence": "He ____ boots in winter.",
+        "answer": "wears",
+        "explanation_uz": "he + wears."
+      },
+      {
+        "id": "A1_U09_L06_FB2",
+        "sentence": "I wear a coat ____ winter.",
+        "answer": "in",
+        "explanation_uz": "in + fasl."
+      },
+      {
+        "id": "A1_U09_L06_FB3",
+        "sentence": "What do you ____?",
+        "answer": "wear",
+        "explanation_uz": "do + fe'l."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U09_L06_SB1",
+        "words": [
+          "wear",
+          "I",
+          "a",
+          "coat",
+          "."
+        ],
+        "answer": "I wear a coat.",
+        "explanation_uz": "Ega + fe'l + ot."
+      },
+      {
+        "id": "A1_U09_L06_SB2",
+        "words": [
+          "winter",
+          "in",
+          "I",
+          "boots",
+          "wear",
+          "."
+        ],
+        "answer": "I wear boots in winter.",
+        "explanation_uz": "Qachon oxirida."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U09_L06_TR1",
+        "direction": "en-uz",
+        "source": "I wear boots in winter.",
+        "answer": "Qishda etik kiyaman."
+      },
+      {
+        "id": "A1_U09_L06_TR2",
+        "direction": "uz-en",
+        "source": "U yozda shorti kiyadi.",
+        "answer": "He wears shorts in summer."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U09_L06_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va fasl bo'yicha kiyimni yozing."
+    },
+    "speaking_task": {
+      "id": "A1_U09_L06_ST1",
+      "instruction_uz": "Fasllar bo'yicha kiyimlaringiz haqida ayting."
+    },
+    "writing_task": {
+      "id": "A1_U09_L06_WT1",
+      "instruction_uz": "Fasllar haqida 4 gap yozing.",
+      "model_answer": "I wear a coat in winter. I wear shorts in summer. I wear a raincoat in spring. I wear a sweater in autumn."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U09_L06_RP1",
+      "scenario": "Weather chat",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Talk about clothes and weather",
+      "useful_expressions": [
+        "It's cold.",
+        "I wear ...",
+        "What do you wear?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 seasons",
+        "used wear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U09_L06_RP2",
+      "scenario": "Packing a bag",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Pack for a trip",
+      "useful_expressions": [
+        "I need ...",
+        "It's hot there",
+        "I wear ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 items",
+        "reasons"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "wear",
+      "winter",
+      "summer",
+      "cold",
+      "hot",
+      "warm",
+      "sweater",
+      "shorts",
+      "boots",
+      "raincoat"
+    ],
+    "main_grammar": "wear (he/she wears). in + season.",
+    "useful_expressions": [
+      "What do you wear?",
+      "I wear a coat in winter.",
+      "It's hot today."
+    ],
+    "checklist": [
+      "I can say what I wear",
+      "I can use he/she wears",
+      "I can name 4 seasons"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write 8 sentences about clothes in seasons.",
+    "Say what you wear today and why."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

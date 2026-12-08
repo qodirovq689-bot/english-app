@@ -1,0 +1,729 @@
+{
+  "lesson_id": "A1_U09_L01",
+  "level": "A1",
+  "unit_id": "A1_U09",
+  "lesson_number": 1,
+  "title_en": "What's This? What's That?",
+  "title_uz": "Bu nima? U nima?",
+  "duration_minutes": 12,
+  "topic": "Clothes and this/that",
+  "learning_objectives": [
+    {
+      "en": "Name common clothes",
+      "uz": "Oddiy kiyimlarni nomlash"
+    },
+    {
+      "en": "Use this and that",
+      "uz": "this va that ishlatish"
+    },
+    {
+      "en": "Ask what something is",
+      "uz": "Biror narsa nima ekanini so'rash"
+    }
+  ],
+  "prerequisites": [
+    "A1_U08_L08"
+  ],
+  "communication_outcome": "You can name clothes and point to things near and far.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U09_L01_V01",
+      "en": "shirt",
+      "ipa": "/ʃɜːt/",
+      "pronunciation_uz": "sheet",
+      "uz": "ko'ylak (erkaklar)",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Clothes and this/that",
+      "example_en": "This shirt is white.",
+      "example_uz": "Bu ko'ylak oq.",
+      "collocations": "a white shirt",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U09_L01_V02",
+      "en": "T-shirt",
+      "ipa": "/ˈtiː ʃɜːt/",
+      "pronunciation_uz": "tii-sheet",
+      "uz": "futbolka",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Clothes and this/that",
+      "example_en": "That T-shirt is cheap.",
+      "example_uz": "U futbolka arzon.",
+      "collocations": "a cotton T-shirt",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U09_L01_V03",
+      "en": "trousers",
+      "ipa": "/ˈtraʊzəz/",
+      "pronunciation_uz": "trauzez",
+      "uz": "shim",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Clothes and this/that",
+      "example_en": "These trousers are black.",
+      "example_uz": "Bu shim qora.",
+      "collocations": "a pair of trousers",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U09_L01_V04",
+      "en": "jacket",
+      "ipa": "/ˈdʒækɪt/",
+      "pronunciation_uz": "jakit",
+      "uz": "kurtka",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Clothes and this/that",
+      "example_en": "This jacket is warm.",
+      "example_uz": "Bu kurtka issiq.",
+      "collocations": "a warm jacket",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U09_L01_V05",
+      "en": "dress",
+      "ipa": "/dres/",
+      "pronunciation_uz": "dres",
+      "uz": "ko'ylak (ayollar)",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Clothes and this/that",
+      "example_en": "That dress is beautiful.",
+      "example_uz": "U ko'ylak chiroyli.",
+      "collocations": "a long dress",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U09_L01_V06",
+      "en": "shoes",
+      "ipa": "/ʃuːz/",
+      "pronunciation_uz": "shuuz",
+      "uz": "poyabzal",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Clothes and this/that",
+      "example_en": "These shoes are new.",
+      "example_uz": "Bu poyabzal yangi.",
+      "collocations": "a pair of shoes",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U09_L01_V07",
+      "en": "hat",
+      "ipa": "/hæt/",
+      "pronunciation_uz": "xet",
+      "uz": "shapka, qalpoq",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Clothes and this/that",
+      "example_en": "That hat is big.",
+      "example_uz": "U shapka katta.",
+      "collocations": "a red hat",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U09_L01_V08",
+      "en": "socks",
+      "ipa": "/sɒks/",
+      "pronunciation_uz": "soks",
+      "uz": "paypoq",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Clothes and this/that",
+      "example_en": "These socks are warm.",
+      "example_uz": "Bu paypoqlar issiq.",
+      "collocations": "a pair of socks",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U09_L01_V09",
+      "en": "this",
+      "ipa": "/ðɪs/",
+      "pronunciation_uz": "dis",
+      "uz": "bu (yaqin, birlik)",
+      "part_of_speech": "pronoun",
+      "level": "A1",
+      "topic": "Clothes and this/that",
+      "example_en": "This is my jacket.",
+      "example_uz": "Bu mening kurtkam.",
+      "collocations": "this one",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U09_L01_V10",
+      "en": "that",
+      "ipa": "/ðæt/",
+      "pronunciation_uz": "dat",
+      "uz": "u (uzoq, birlik)",
+      "part_of_speech": "pronoun",
+      "level": "A1",
+      "topic": "Clothes and this/that",
+      "example_en": "That is your bag.",
+      "example_uz": "U sening sumkang.",
+      "collocations": "that one",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two friends look at clothes in a shop window.",
+    "context_uz": "Ikki do'st do'kon vitrinasidagi kiyimlarga qarayapti.",
+    "speakers": [
+      {
+        "name": "Dilya",
+        "role": "friend"
+      },
+      {
+        "name": "Sam",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Dilya",
+        "en": "Look, Sam! What's this?",
+        "uz": "Qara, Sem! Bu nima?"
+      },
+      {
+        "line": 2,
+        "speaker": "Sam",
+        "en": "It's a jacket. It's very warm.",
+        "uz": "Bu kurtka. Juda issiq."
+      },
+      {
+        "line": 3,
+        "speaker": "Dilya",
+        "en": "And what's that on the shelf?",
+        "uz": "Javondagi u nima?"
+      },
+      {
+        "line": 4,
+        "speaker": "Sam",
+        "en": "That's a hat. It's red.",
+        "uz": "U shapka. U qizil."
+      },
+      {
+        "line": 5,
+        "speaker": "Dilya",
+        "en": "I like this jacket.",
+        "uz": "Menga bu kurtka yoqadi."
+      },
+      {
+        "line": 6,
+        "speaker": "Sam",
+        "en": "I like that dress.",
+        "uz": "Menga u ko'ylak yoqadi."
+      },
+      {
+        "line": 7,
+        "speaker": "Dilya",
+        "en": "It's beautiful. Let's go in.",
+        "uz": "U chiroyli. Kiraylik."
+      },
+      {
+        "line": 8,
+        "speaker": "Sam",
+        "en": "OK. Let's look at the shoes too.",
+        "uz": "Xo'p. Poyabzallarni ham ko'raylik."
+      }
+    ],
+    "key_expressions": [
+      "What's this?",
+      "What's that?",
+      "Let's go in."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is this?",
+        "answer": "A jacket."
+      },
+      {
+        "q": "What colour is the hat?",
+        "answer": "Red."
+      },
+      {
+        "q": "What do they do at the end?",
+        "answer": "They go in the shop."
+      }
+    ],
+    "shadowing_task": "Say: This is a jacket. That is a hat."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G065",
+      "pattern": "this + singular noun (near); that + singular noun (far). This is / That is + noun.",
+      "explanation_uz": "'this' - yaqindagi bitta narsa (bu), 'that' - uzoqdagi bitta narsa (u). Savol: What's this? What's that? Javob: It's a jacket. / This is a jacket. Ot bilan: this jacket, that hat. Qisqartma: that is = that's. 'this is' odatda qisqartirilmaydi. Narsaga qo'l uzatganda 'this', uzoqqa ishora qilganda 'that' ishlating.",
+      "forms": {
+        "positive": "This is a shirt. That is a hat.",
+        "negative": "This isn't a shirt. That isn't my hat.",
+        "question": "What's this? Is that your jacket?"
+      },
+      "examples": [
+        {
+          "en": "This shirt is white.",
+          "uz": "Bu ko'ylak oq."
+        },
+        {
+          "en": "That hat is red.",
+          "uz": "U shapka qizil."
+        },
+        {
+          "en": "Is that your jacket?",
+          "uz": "U sizning kurtkangizmi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "This are a hat.",
+          "correct": "This is a hat.",
+          "note_uz": "this + is, are emas."
+        },
+        {
+          "incorrect": "That jacket is near me.",
+          "correct": "This jacket is near me.",
+          "note_uz": "Yaqin narsa - this."
+        },
+        {
+          "incorrect": "What this is?",
+          "correct": "What's this?",
+          "note_uz": "Savolda tartib: What + is + this."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "near: shirt",
+          "answer": "This is a shirt."
+        },
+        {
+          "prompt": "far: hat",
+          "answer": "That is a hat."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: What's this? B: It's a shirt. A: And what's that? B: That's a jacket. It's black. A: I like this shirt. B: I like that jacket.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U09_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What is near?",
+        "options": [
+          "a shirt",
+          "a dress",
+          "a hat",
+          "a jacket"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Yaqindagi narsa - shirt."
+      },
+      {
+        "q": "What colour is the jacket?",
+        "options": [
+          "blue",
+          "black",
+          "white",
+          "red"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Jacket black."
+      },
+      {
+        "q": "Who likes the jacket?",
+        "options": [
+          "Nobody",
+          "Both",
+          "B",
+          "A"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "B kurtkani yoqtiradi."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "What's this?",
+        "uz": "bu nima?"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "This is a shirt.",
+      "That is a hat.",
+      "What's this?",
+      "What's that?",
+      "I like this jacket."
+    ],
+    "pronunciation_focus": "'this' - dis (th - tilni tishlar orasiga qo'ying). 'shirt' - sheet. 'shoes' - shuuz.",
+    "question_answer": [
+      {
+        "q": "What's this? (shirt)",
+        "model_answer": "It's a shirt."
+      },
+      {
+        "q": "Do you like that hat?",
+        "model_answer": "Yes, I do."
+      }
+    ],
+    "sentence_construction": [
+      "Point to a near thing and say what it is.",
+      "Point to a far thing and say what it is."
+    ],
+    "short_monologue": "Name 3 things you can see near you and 2 things far from you.",
+    "ai_tutor_conversation": "The AI tutor shows clothes. Ask: What's this? What's that?"
+  },
+  "reading": {
+    "title": "In the Shop Window",
+    "text_en": "Dilya and Sam are in front of a shop. In the window there is a black jacket and a red hat. Dilya likes this jacket. Sam likes the dress on the shelf. The dress is long and beautiful. They go into the shop and look at the shoes too.",
+    "text_uz": "Dilya va Sem do'kon oldida turibdi. Vitrinada qora kurtka va qizil shapka bor. Dilyaga bu kurtka yoqadi. Semga javondagi ko'ylak yoqadi. Ko'ylak uzun va chiroyli. Ular do'konga kiradi va poyabzallarga ham qaraydi.",
+    "key_vocabulary": [
+      "window",
+      "shelf",
+      "long"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Two friends at a shop window."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What colour is the jacket?",
+        "answer": "Black."
+      },
+      {
+        "q": "What does Sam like?",
+        "answer": "The dress."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Do they go into the shop?",
+        "answer": "Yes, they do."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U09_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Xonangizdagi 4 ta narsa haqida this/that bilan yozing.",
+    "model_answer": "This is my jacket. That is my bag. This shirt is white. That hat is red.",
+    "assessment_criteria": [
+      "Uses this and that correctly",
+      "Names clothes"
+    ],
+    "common_mistakes": [
+      "This are",
+      "What this is"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U09_L01_MC1",
+        "q": "___ is a shirt (near).",
+        "options": [
+          "This",
+          "Those",
+          "These",
+          "That"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Yaqin, birlik - this."
+      },
+      {
+        "id": "A1_U09_L01_MC2",
+        "q": "___ hat over there is red.",
+        "options": [
+          "This",
+          "That",
+          "Those",
+          "These"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Uzoq, birlik - that."
+      },
+      {
+        "id": "A1_U09_L01_MC3",
+        "q": "What's ___? (near)",
+        "options": [
+          "those",
+          "that",
+          "this",
+          "these"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Yaqin - this."
+      },
+      {
+        "id": "A1_U09_L01_MC4",
+        "q": "This ___ white.",
+        "options": [
+          "be",
+          "are",
+          "am",
+          "is"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "this + is."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U09_L01_FB1",
+        "sentence": "____ is my jacket. (near)",
+        "answer": "This",
+        "explanation_uz": "Yaqin - this."
+      },
+      {
+        "id": "A1_U09_L01_FB2",
+        "sentence": "____ hat is red. (far)",
+        "answer": "That",
+        "explanation_uz": "Uzoq - that."
+      },
+      {
+        "id": "A1_U09_L01_FB3",
+        "sentence": "This shirt ____ new.",
+        "answer": "is",
+        "explanation_uz": "this + is."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U09_L01_SB1",
+        "words": [
+          "is",
+          "This",
+          "a",
+          "shirt",
+          "."
+        ],
+        "answer": "This is a shirt.",
+        "explanation_uz": "this + is + ot."
+      },
+      {
+        "id": "A1_U09_L01_SB2",
+        "words": [
+          "that",
+          "What's",
+          "?"
+        ],
+        "answer": "What's that?",
+        "explanation_uz": "Savol tuzilishi."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U09_L01_TR1",
+        "direction": "en-uz",
+        "source": "I like this jacket.",
+        "answer": "Menga bu kurtka yoqadi."
+      },
+      {
+        "id": "A1_U09_L01_TR2",
+        "direction": "uz-en",
+        "source": "U shapka qizil.",
+        "answer": "That hat is red."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U09_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va kiyimlarning rangini yozing."
+    },
+    "speaking_task": {
+      "id": "A1_U09_L01_ST1",
+      "instruction_uz": "Xonangizdagi narsalar haqida this/that bilan gapiring."
+    },
+    "writing_task": {
+      "id": "A1_U09_L01_WT1",
+      "instruction_uz": "Kiyimlar haqida 4 ta gap yozing.",
+      "model_answer": "This is a shirt. That is a hat. This jacket is warm. That dress is beautiful."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U09_L01_RP1",
+      "scenario": "Shop window",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Ask about 3 clothes",
+      "useful_expressions": [
+        "What's this?",
+        "What's that?",
+        "I like ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 questions",
+        "used this/that"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U09_L01_RP2",
+      "scenario": "Wardrobe",
+      "ai_role": "Brother",
+      "learner_role": "You",
+      "goal": "Talk about your clothes",
+      "useful_expressions": [
+        "This is my ...",
+        "That is ...",
+        "It's ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "correct this/that"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "shirt",
+      "T-shirt",
+      "trousers",
+      "jacket",
+      "dress",
+      "shoes",
+      "hat",
+      "socks",
+      "this",
+      "that"
+    ],
+    "main_grammar": "this = near, that = far (singular).",
+    "useful_expressions": [
+      "What's this?",
+      "That's a hat.",
+      "I like this jacket."
+    ],
+    "checklist": [
+      "I can name clothes",
+      "I can use this/that",
+      "I can ask What's this?"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write 6 sentences with this and that.",
+    "Name 8 clothes in English."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

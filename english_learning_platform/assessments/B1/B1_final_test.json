@@ -1,0 +1,738 @@
+{
+  "assessment_id": "B1_FINAL",
+  "level": "B1",
+  "type": "level_final_test",
+  "duration_minutes": 60,
+  "pass_percent": 75,
+  "max_points": 68,
+  "items": [
+    {
+      "type": "fill_in_blank",
+      "lesson_id": "B1_U01_L01",
+      "id": "B1_U01_L01_FB3",
+      "q": "Have you ____ a lot?",
+      "answer": "travelled",
+      "points": 1
+    },
+    {
+      "type": "sentence_building",
+      "lesson_id": "B1_U01_L08",
+      "id": "B1_U01_L08_SB1",
+      "words": [
+        "I",
+        "was",
+        "born",
+        "in",
+        "a",
+        "small",
+        "town",
+        "."
+      ],
+      "answer": "I was born in a small town.",
+      "points": 2
+    },
+    {
+      "type": "multiple_choice",
+      "lesson_id": "B1_U01_L06",
+      "id": "B1_U01_L06_MC1",
+      "q": "She ___ in 1867.",
+      "options": [
+        "has been born",
+        "was born",
+        "is born",
+        "born"
+      ],
+      "correct_index": 1,
+      "points": 1
+    },
+    {
+      "type": "sentence_building",
+      "lesson_id": "B1_U02_L01",
+      "id": "B1_U02_L01_SB1",
+      "words": [
+        "Have",
+        "you",
+        "ever",
+        "tried",
+        "sushi",
+        "?"
+      ],
+      "answer": "Have you ever tried sushi?",
+      "points": 2
+    },
+    {
+      "type": "fill_in_blank",
+      "lesson_id": "B1_U02_L05",
+      "id": "B1_U02_L05_FB1",
+      "q": "I have ____ hurt my back.",
+      "answer": "just",
+      "points": 1
+    },
+    {
+      "type": "fill_in_blank",
+      "lesson_id": "B1_U02_L05",
+      "id": "B1_U02_L05_FB3",
+      "q": "She has ____ from the flu.",
+      "answer": "recovered",
+      "points": 1
+    },
+    {
+      "type": "fill_in_blank",
+      "lesson_id": "B1_U03_L04",
+      "id": "B1_U03_L04_FB2",
+      "q": "I have been ____ all week.",
+      "answer": "analysing",
+      "points": 1
+    },
+    {
+      "type": "sentence_building",
+      "lesson_id": "B1_U03_L07",
+      "id": "B1_U03_L07_SB2",
+      "words": [
+        "I",
+        "have",
+        "been",
+        "waiting",
+        "for",
+        "an",
+        "hour",
+        "."
+      ],
+      "answer": "I have been waiting for an hour.",
+      "points": 2
+    },
+    {
+      "type": "multiple_choice",
+      "lesson_id": "B1_U03_L01",
+      "id": "B1_U03_L01_MC4",
+      "q": "I ___ been sleeping well.",
+      "options": [
+        "hasn't",
+        "haven't",
+        "didn't",
+        "don't"
+      ],
+      "correct_index": 1,
+      "points": 1
+    },
+    {
+      "type": "multiple_choice",
+      "lesson_id": "B1_U04_L05",
+      "id": "B1_U04_L05_MC1",
+      "q": "___, the lights went out.",
+      "options": [
+        "Next",
+        "Meanwhile",
+        "Finally",
+        "Suddenly"
+      ],
+      "correct_index": 3,
+      "points": 1
+    },
+    {
+      "type": "multiple_choice",
+      "lesson_id": "B1_U04_L07",
+      "id": "B1_U04_L07_MC2",
+      "q": "I couldn't ___ my eyes.",
+      "options": [
+        "believe",
+        "see",
+        "know",
+        "think"
+      ],
+      "correct_index": 0,
+      "points": 1
+    },
+    {
+      "type": "multiple_choice",
+      "lesson_id": "B1_U04_L08",
+      "id": "B1_U04_L08_MC3",
+      "q": "It ___ raining all day.",
+      "options": [
+        "was",
+        "is",
+        "were",
+        "had"
+      ],
+      "correct_index": 0,
+      "points": 1
+    },
+    {
+      "type": "fill_in_blank",
+      "lesson_id": "B1_U05_L03",
+      "id": "B1_U05_L03_FB3",
+      "q": "Is another room ____?",
+      "answer": "available",
+      "points": 1
+    },
+    {
+      "type": "fill_in_blank",
+      "lesson_id": "B1_U05_L07",
+      "id": "B1_U05_L07_FB1",
+      "q": "Would you mind ____ it down?",
+      "answer": "turning",
+      "points": 1
+    },
+    {
+      "type": "multiple_choice",
+      "lesson_id": "B1_U05_L06",
+      "id": "B1_U05_L06_MC3",
+      "q": "We ___ send a replacement.",
+      "options": [
+        "did",
+        "are",
+        "have",
+        "will"
+      ],
+      "correct_index": 3,
+      "points": 1
+    },
+    {
+      "type": "fill_in_blank",
+      "lesson_id": "B1_U06_L06",
+      "id": "B1_U06_L06_FB1",
+      "q": "Let me ____ whether we have it.",
+      "answer": "check",
+      "points": 1
+    },
+    {
+      "type": "fill_in_blank",
+      "lesson_id": "B1_U06_L07",
+      "id": "B1_U06_L07_FB3",
+      "q": "They asked what I ____.",
+      "answer": "wanted",
+      "points": 1
+    },
+    {
+      "type": "fill_in_blank",
+      "lesson_id": "B1_U06_L01",
+      "id": "B1_U06_L01_FB3",
+      "q": "I don't know what time it ____.",
+      "answer": "opens",
+      "points": 1
+    },
+    {
+      "type": "fill_in_blank",
+      "lesson_id": "B1_U07_L01",
+      "id": "B1_U07_L01_FB2",
+      "q": "If you hurry, you ____ catch it.",
+      "answer": "will",
+      "points": 1
+    },
+    {
+      "type": "multiple_choice",
+      "lesson_id": "B1_U07_L08",
+      "id": "B1_U07_L08_MC1",
+      "q": "If I ___, I'll celebrate.",
+      "options": [
+        "winning",
+        "won",
+        "win",
+        "will win"
+      ],
+      "correct_index": 2,
+      "points": 1
+    },
+    {
+      "type": "multiple_choice",
+      "lesson_id": "B1_U07_L04",
+      "id": "B1_U07_L04_MC3",
+      "q": "Will you apply? Yes, I ___.",
+      "options": [
+        "am",
+        "do",
+        "apply",
+        "will"
+      ],
+      "correct_index": 3,
+      "points": 1
+    },
+    {
+      "type": "multiple_choice",
+      "lesson_id": "B1_U08_L02",
+      "id": "B1_U08_L02_MC1",
+      "q": "If I ___ you, I'd go.",
+      "options": [
+        "will be",
+        "were",
+        "am",
+        "was"
+      ],
+      "correct_index": 1,
+      "points": 1
+    },
+    {
+      "type": "fill_in_blank",
+      "lesson_id": "B1_U08_L08",
+      "id": "B1_U08_L08_FB3",
+      "q": "If I were you, I ____ call.",
+      "answer": "would",
+      "points": 1
+    },
+    {
+      "type": "multiple_choice",
+      "lesson_id": "B1_U08_L06",
+      "id": "B1_U08_L06_MC2",
+      "q": "I wish I ___ swim.",
+      "options": [
+        "would",
+        "could",
+        "will",
+        "can"
+      ],
+      "correct_index": 1,
+      "points": 1
+    },
+    {
+      "type": "multiple_choice",
+      "lesson_id": "B1_U09_L02",
+      "id": "B1_U09_L02_MC3",
+      "q": "She ___ have to go.",
+      "options": [
+        "don't",
+        "hasn't",
+        "isn't",
+        "doesn't"
+      ],
+      "correct_index": 3,
+      "points": 1
+    },
+    {
+      "type": "multiple_choice",
+      "lesson_id": "B1_U09_L03",
+      "id": "B1_U09_L03_MC1",
+      "q": "We ___ allowed to take photos.",
+      "options": [
+        "is",
+        "do",
+        "have",
+        "are"
+      ],
+      "correct_index": 3,
+      "points": 1
+    },
+    {
+      "type": "fill_in_blank",
+      "lesson_id": "B1_U09_L04",
+      "id": "B1_U09_L04_FB3",
+      "q": "You ____ to give way.",
+      "answer": "have",
+      "points": 1
+    },
+    {
+      "type": "sentence_building",
+      "lesson_id": "B1_U10_L02",
+      "id": "B1_U10_L02_SB2",
+      "words": [
+        "Where",
+        "could",
+        "he",
+        "be",
+        "?"
+      ],
+      "answer": "Where could he be?",
+      "points": 2
+    },
+    {
+      "type": "sentence_building",
+      "lesson_id": "B1_U10_L08",
+      "id": "B1_U10_L08_SB1",
+      "words": [
+        "He",
+        "must",
+        "have",
+        "left",
+        "early",
+        "."
+      ],
+      "answer": "He must have left early.",
+      "points": 2
+    },
+    {
+      "type": "fill_in_blank",
+      "lesson_id": "B1_U10_L06",
+      "id": "B1_U10_L06_FB2",
+      "q": "He ____ be sleeping.",
+      "answer": "can't",
+      "points": 1
+    },
+    {
+      "type": "sentence_building",
+      "lesson_id": "B1_U11_L03",
+      "id": "B1_U11_L03_SB1",
+      "words": [
+        "Who",
+        "was",
+        "it",
+        "written",
+        "by",
+        "?"
+      ],
+      "answer": "Who was it written by?",
+      "points": 2
+    },
+    {
+      "type": "multiple_choice",
+      "lesson_id": "B1_U11_L06",
+      "id": "B1_U11_L06_MC4",
+      "q": "How ___ cheese made?",
+      "options": [
+        "has",
+        "does",
+        "are",
+        "is"
+      ],
+      "correct_index": 3,
+      "points": 1
+    },
+    {
+      "type": "multiple_choice",
+      "lesson_id": "B1_U11_L03",
+      "id": "B1_U11_L03_MC3",
+      "q": "___ the room cleaned yesterday?",
+      "options": [
+        "Did",
+        "Was",
+        "Has",
+        "Is"
+      ],
+      "correct_index": 1,
+      "points": 1
+    },
+    {
+      "type": "multiple_choice",
+      "lesson_id": "B1_U12_L02",
+      "id": "B1_U12_L02_MC2",
+      "q": "'I saw it yesterday.' She said she had seen it ___.",
+      "options": [
+        "now",
+        "tomorrow",
+        "the day before",
+        "yesterday"
+      ],
+      "correct_index": 2,
+      "points": 1
+    },
+    {
+      "type": "multiple_choice",
+      "lesson_id": "B1_U12_L01",
+      "id": "B1_U12_L01_MC4",
+      "q": "'I can swim.' She said she ___ swim.",
+      "options": [
+        "may",
+        "can",
+        "could",
+        "does"
+      ],
+      "correct_index": 2,
+      "points": 1
+    },
+    {
+      "type": "multiple_choice",
+      "lesson_id": "B1_U12_L06",
+      "id": "B1_U12_L06_MC4",
+      "q": "He ___ to answer the question.",
+      "options": [
+        "admitted",
+        "denied",
+        "suggested",
+        "refused"
+      ],
+      "correct_index": 3,
+      "points": 1
+    },
+    {
+      "type": "multiple_choice",
+      "lesson_id": "B1_U13_L03",
+      "id": "B1_U13_L03_MC3",
+      "q": "She wishes she ___ in Paris.",
+      "options": [
+        "live",
+        "lived",
+        "would live to",
+        "lives"
+      ],
+      "correct_index": 1,
+      "points": 1
+    },
+    {
+      "type": "multiple_choice",
+      "lesson_id": "B1_U13_L05",
+      "id": "B1_U13_L05_MC2",
+      "q": "If it hadn't rained, we ___ have gone out.",
+      "options": [
+        "can",
+        "did",
+        "will",
+        "would"
+      ],
+      "correct_index": 3,
+      "points": 1
+    },
+    {
+      "type": "multiple_choice",
+      "lesson_id": "B1_U13_L02",
+      "id": "B1_U13_L02_MC1",
+      "q": "If I ___ you, I'd rest.",
+      "options": [
+        "would be",
+        "were",
+        "am",
+        "was be"
+      ],
+      "correct_index": 1,
+      "points": 1
+    },
+    {
+      "type": "sentence_building",
+      "lesson_id": "B1_U14_L03",
+      "id": "B1_U14_L03_SB1",
+      "words": [
+        "My",
+        "brother",
+        "who",
+        "lives",
+        "in",
+        "Rome",
+        "is",
+        "a",
+        "painter",
+        "."
+      ],
+      "answer": "My brother, who lives in Rome, is a painter.",
+      "points": 2
+    },
+    {
+      "type": "fill_in_blank",
+      "lesson_id": "B1_U14_L05",
+      "id": "B1_U14_L05_FB2",
+      "q": "She ____ like her mother.",
+      "answer": "looks",
+      "points": 1
+    },
+    {
+      "type": "sentence_building",
+      "lesson_id": "B1_U14_L08",
+      "id": "B1_U14_L08_SB1",
+      "words": [
+        "The",
+        "woman",
+        "who",
+        "called",
+        "is",
+        "my",
+        "aunt",
+        "."
+      ],
+      "answer": "The woman who called is my aunt.",
+      "points": 2
+    },
+    {
+      "type": "multiple_choice",
+      "lesson_id": "B1_U15_L03",
+      "id": "B1_U15_L03_MC4",
+      "q": "I ___ be shy. (state)",
+      "options": [
+        "would be",
+        "would to",
+        "used to",
+        "am used"
+      ],
+      "correct_index": 2,
+      "points": 1
+    },
+    {
+      "type": "multiple_choice",
+      "lesson_id": "B1_U15_L03",
+      "id": "B1_U15_L03_MC1",
+      "q": "Every summer we ___ go to the sea.",
+      "options": [
+        "are",
+        "used",
+        "did",
+        "would"
+      ],
+      "correct_index": 3,
+      "points": 1
+    },
+    {
+      "type": "multiple_choice",
+      "lesson_id": "B1_U15_L07",
+      "id": "B1_U15_L07_MC2",
+      "q": "We ___ have electricity.",
+      "options": [
+        "don't use to",
+        "weren't use to",
+        "didn't used to",
+        "didn't use to"
+      ],
+      "correct_index": 3,
+      "points": 1
+    },
+    {
+      "type": "multiple_choice",
+      "lesson_id": "B1_U16_L04",
+      "id": "B1_U16_L04_MC4",
+      "q": "He left without ___ goodbye.",
+      "options": [
+        "said",
+        "say",
+        "to say",
+        "saying"
+      ],
+      "correct_index": 3,
+      "points": 1
+    },
+    {
+      "type": "fill_in_blank",
+      "lesson_id": "B1_U16_L08",
+      "id": "B1_U16_L08_FB1",
+      "q": "I enjoy ____ .",
+      "answer": "swimming",
+      "points": 1
+    },
+    {
+      "type": "fill_in_blank",
+      "lesson_id": "B1_U16_L01",
+      "id": "B1_U16_L01_FB3",
+      "q": "He avoids ____ late.",
+      "answer": "eating",
+      "points": 1
+    },
+    {
+      "type": "multiple_choice",
+      "lesson_id": "B1_U17_L01",
+      "id": "B1_U17_L01_MC3",
+      "q": "It was cold. I went, ___ .",
+      "options": [
+        "although",
+        "though",
+        "because",
+        "so"
+      ],
+      "correct_index": 1,
+      "points": 1
+    },
+    {
+      "type": "multiple_choice",
+      "lesson_id": "B1_U17_L05",
+      "id": "B1_U17_L05_MC1",
+      "q": "It was ___ cold that we left.",
+      "options": [
+        "very",
+        "such",
+        "so",
+        "too"
+      ],
+      "correct_index": 2,
+      "points": 1
+    },
+    {
+      "type": "fill_in_blank",
+      "lesson_id": "B1_U17_L01",
+      "id": "B1_U17_L01_FB1",
+      "q": "____ it was raining, we went out.",
+      "answer": "Although",
+      "points": 1
+    },
+    {
+      "type": "fill_in_blank",
+      "lesson_id": "B1_U18_L01",
+      "id": "B1_U18_L01_FB2",
+      "q": "There aren't ____ people.",
+      "answer": "many",
+      "points": 1
+    },
+    {
+      "type": "fill_in_blank",
+      "lesson_id": "B1_U18_L04",
+      "id": "B1_U18_L04_FB1",
+      "q": "____ of us like it.",
+      "answer": "Both",
+      "points": 1
+    },
+    {
+      "type": "fill_in_blank",
+      "lesson_id": "B1_U18_L01",
+      "id": "B1_U18_L01_FB1",
+      "q": "How ____ time do we have?",
+      "answer": "much",
+      "points": 1
+    },
+    {
+      "type": "fill_in_blank",
+      "lesson_id": "B1_U19_L08",
+      "id": "B1_U19_L08_FB1",
+      "q": "I ____ help you. (offer)",
+      "answer": "'ll",
+      "points": 1
+    },
+    {
+      "type": "multiple_choice",
+      "lesson_id": "B1_U19_L08",
+      "id": "B1_U19_L08_MC1",
+      "q": "I ___ help you. (offer)",
+      "options": [
+        "'m going to",
+        "'ll have",
+        "'ll",
+        "'ll be"
+      ],
+      "correct_index": 2,
+      "points": 1
+    },
+    {
+      "type": "multiple_choice",
+      "lesson_id": "B1_U19_L06",
+      "id": "B1_U19_L06_MC4",
+      "q": "She ___ going to win.",
+      "options": [
+        "isn't",
+        "doesn't",
+        "won't to",
+        "not"
+      ],
+      "correct_index": 0,
+      "points": 1
+    },
+    {
+      "type": "fill_in_blank",
+      "lesson_id": "B1_U20_L02",
+      "id": "B1_U20_L02_FB3",
+      "q": "How long ____ you had it?",
+      "answer": "have",
+      "points": 1
+    },
+    {
+      "type": "multiple_choice",
+      "lesson_id": "B1_U20_L02",
+      "id": "B1_U20_L02_MC2",
+      "q": "I've had a headache ___ Monday.",
+      "options": [
+        "since",
+        "for",
+        "by",
+        "from"
+      ],
+      "correct_index": 0,
+      "points": 1
+    },
+    {
+      "type": "multiple_choice",
+      "lesson_id": "B1_U20_L04",
+      "id": "B1_U20_L04_MC3",
+      "q": "I drink too ___ coffee.",
+      "options": [
+        "much",
+        "a few",
+        "few",
+        "many"
+      ],
+      "correct_index": 0,
+      "points": 1
+    }
+  ],
+  "speaking_task": "Speak for 1 minute on a topic of this level with the AI tutor.",
+  "writing_task": "Write 80-150 words on a topic of this level.",
+  "generated_utc": "2026-12-06T19:40:55.693382Z"
+}

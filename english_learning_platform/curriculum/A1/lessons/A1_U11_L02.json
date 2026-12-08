@@ -1,0 +1,732 @@
+{
+  "lesson_id": "A1_U11_L02",
+  "level": "A1",
+  "unit_id": "A1_U11",
+  "lesson_number": 2,
+  "title_en": "Brown Hair, Blue Eyes",
+  "title_uz": "Jigarrang soch, ko'k ko'z",
+  "duration_minutes": 12,
+  "topic": "Hair and eyes",
+  "learning_objectives": [
+    {
+      "en": "Describe hair and eyes",
+      "uz": "Soch va ko'zni tasvirlash"
+    },
+    {
+      "en": "Use has/have",
+      "uz": "has/have ishlatish"
+    },
+    {
+      "en": "Name colours of hair and eyes",
+      "uz": "Soch va ko'z ranglarini aytish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U11_L01"
+  ],
+  "communication_outcome": "You can describe someone's hair and eyes.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U11_L02_V01",
+      "en": "hair",
+      "ipa": "/heə/",
+      "pronunciation_uz": "hee",
+      "uz": "soch",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Hair and eyes",
+      "example_en": "She has long hair.",
+      "example_uz": "Uning uzun sochi bor.",
+      "collocations": "long hair",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U11_L02_V02",
+      "en": "eyes",
+      "ipa": "/aɪz/",
+      "pronunciation_uz": "ayz",
+      "uz": "ko'zlar",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Hair and eyes",
+      "example_en": "He has brown eyes.",
+      "example_uz": "Uning jigarrang ko'zlari bor.",
+      "collocations": "blue eyes",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U11_L02_V03",
+      "en": "black",
+      "ipa": "/blæk/",
+      "pronunciation_uz": "blek",
+      "uz": "qora",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Hair and eyes",
+      "example_en": "I have black hair.",
+      "example_uz": "Mening sochim qora.",
+      "collocations": "black hair",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U11_L02_V04",
+      "en": "brown",
+      "ipa": "/braʊn/",
+      "pronunciation_uz": "braun",
+      "uz": "jigarrang",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Hair and eyes",
+      "example_en": "She has brown eyes.",
+      "example_uz": "Uning ko'zlari jigarrang.",
+      "collocations": "brown hair",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U11_L02_V05",
+      "en": "blond",
+      "ipa": "/blɒnd/",
+      "pronunciation_uz": "blond",
+      "uz": "sariq (soch)",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Hair and eyes",
+      "example_en": "The boy has blond hair.",
+      "example_uz": "O'g'il bolaning sochi sariq.",
+      "collocations": "blond hair",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U11_L02_V06",
+      "en": "long",
+      "ipa": "/lɒŋ/",
+      "pronunciation_uz": "long",
+      "uz": "uzun",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Hair and eyes",
+      "example_en": "She has long hair.",
+      "example_uz": "Uning sochi uzun.",
+      "collocations": "long hair",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U11_L02_V07",
+      "en": "curly",
+      "ipa": "/ˈkɜːli/",
+      "pronunciation_uz": "kerli",
+      "uz": "jingalak",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Hair and eyes",
+      "example_en": "He has curly hair.",
+      "example_uz": "Uning sochi jingalak.",
+      "collocations": "curly hair",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U11_L02_V08",
+      "en": "straight",
+      "ipa": "/streɪt/",
+      "pronunciation_uz": "streyt",
+      "uz": "tekis, silliq",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Hair and eyes",
+      "example_en": "I have straight hair.",
+      "example_uz": "Mening sochim tekis.",
+      "collocations": "straight hair",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U11_L02_V09",
+      "en": "beard",
+      "ipa": "/bɪəd/",
+      "pronunciation_uz": "bied",
+      "uz": "soqol",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Hair and eyes",
+      "example_en": "My uncle has a beard.",
+      "example_uz": "Amakimning soqoli bor.",
+      "collocations": "a long beard",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U11_L02_V10",
+      "en": "blue",
+      "ipa": "/bluː/",
+      "pronunciation_uz": "bluu",
+      "uz": "ko'k",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Hair and eyes",
+      "example_en": "The baby has blue eyes.",
+      "example_uz": "Chaqaloqning ko'zlari ko'k.",
+      "collocations": "blue eyes",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A girl describes her friend to a teacher.",
+    "context_uz": "Qiz o'qituvchiga do'stini tasvirlamoqda.",
+    "speakers": [
+      {
+        "name": "Teacher",
+        "role": "teacher"
+      },
+      {
+        "name": "Madina",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Teacher",
+        "en": "Madina, where is your new friend?",
+        "uz": "Madina, yangi do'stingiz qani?"
+      },
+      {
+        "line": 2,
+        "speaker": "Madina",
+        "en": "She is at the door. She has long black hair.",
+        "uz": "U eshik oldida. Uning uzun qora sochi bor."
+      },
+      {
+        "line": 3,
+        "speaker": "Teacher",
+        "en": "What colour are her eyes?",
+        "uz": "Uning ko'zlari qanday rangda?"
+      },
+      {
+        "line": 4,
+        "speaker": "Madina",
+        "en": "She has brown eyes. And she has a small bag.",
+        "uz": "Uning ko'zlari jigarrang. Va uning kichkina sumkasi bor."
+      },
+      {
+        "line": 5,
+        "speaker": "Teacher",
+        "en": "Do you have long hair too?",
+        "uz": "Sizning ham sochingiz uzunmi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Madina",
+        "en": "No, I have short curly hair.",
+        "uz": "Yo'q, mening sochim qisqa va jingalak."
+      },
+      {
+        "line": 7,
+        "speaker": "Teacher",
+        "en": "And your brother?",
+        "uz": "Akangiz-chi?"
+      },
+      {
+        "line": 8,
+        "speaker": "Madina",
+        "en": "He has blond hair and blue eyes.",
+        "uz": "Uning sochi sariq, ko'zlari ko'k."
+      }
+    ],
+    "key_expressions": [
+      "She has long black hair.",
+      "What colour are her eyes?",
+      "I have short curly hair."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What hair does the friend have?",
+        "answer": "Long black hair."
+      },
+      {
+        "q": "What colour are her eyes?",
+        "answer": "Brown."
+      },
+      {
+        "q": "What does Madina's brother look like?",
+        "answer": "Blond hair and blue eyes."
+      }
+    ],
+    "shadowing_task": "Say: She has long black hair and brown eyes."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G082",
+      "pattern": "have / has: I have, you have, we have, they have; he has, she has. He has brown eyes.",
+      "explanation_uz": "'have' - 'bor/ega bo'lmoq'. I/you/we/they + have: I have black hair. He/she/it + has: She has brown eyes. Rang nomi sifat sifatida otdan oldin keladi: long black hair (uzun qora soch). 'hair' - sanalmaydi (a hair emas): She has long hair. 'eyes' - ko'plik: two blue eyes. Savol: What colour is/are...? What colour are her eyes? Inkor: He doesn't have a beard (hozircha qolip sifatida o'rganing).",
+      "forms": {
+        "positive": "She has long hair. They have blue eyes.",
+        "negative": "He doesn't have a beard. I don't have curly hair.",
+        "question": "What colour are her eyes? Do you have long hair?"
+      },
+      "examples": [
+        {
+          "en": "He has black hair.",
+          "uz": "Uning sochi qora."
+        },
+        {
+          "en": "We have brown eyes.",
+          "uz": "Bizning ko'zlarimiz jigarrang."
+        },
+        {
+          "en": "She doesn't have a beard.",
+          "uz": "Uning soqoli yo'q (ayol)."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "She have long hair.",
+          "correct": "She has long hair.",
+          "note_uz": "she/he/it bilan 'has'."
+        },
+        {
+          "incorrect": "a long hairs",
+          "correct": "long hair",
+          "note_uz": "hair - sanalmaydi, -s yo'q."
+        },
+        {
+          "incorrect": "He has hair black.",
+          "correct": "He has black hair.",
+          "note_uz": "Rang oldin, ot keyin."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "I / blond hair",
+          "answer": "I have blond hair."
+        },
+        {
+          "prompt": "she / blue eyes",
+          "answer": "She has blue eyes."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Look at that man. He has a long beard and short grey hair. B: Is he old? A: Yes, he is. His wife has long white hair. B: Do they have children? A: Yes, they have a son. He has black hair and green eyes.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U11_L02_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What does the man have?",
+        "options": [
+          "Blond hair",
+          "A short beard",
+          "A long beard",
+          "Long black hair"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "long beard."
+      },
+      {
+        "q": "What hair does his wife have?",
+        "options": [
+          "Black hair",
+          "Short grey hair",
+          "Brown hair",
+          "Long white hair"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "long white hair."
+      },
+      {
+        "q": "What colour are the son's eyes?",
+        "options": [
+          "Green",
+          "Black",
+          "Brown",
+          "Blue"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "green."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "grey hair",
+        "uz": "oq-sariq (kulrang) soch"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "She has long hair.",
+      "He has brown eyes.",
+      "I have black hair.",
+      "They have blue eyes.",
+      "He has a beard."
+    ],
+    "pronunciation_focus": "'hair' - hee, 'h' bilan boshlanadi. 'curly' - KER-li. 'beard' - bied.",
+    "question_answer": [
+      {
+        "q": "What colour is your hair?",
+        "model_answer": "It's black."
+      },
+      {
+        "q": "What colour are your eyes?",
+        "model_answer": "They're brown."
+      }
+    ],
+    "sentence_construction": [
+      "Describe your own hair and eyes.",
+      "Describe a friend's hair and eyes."
+    ],
+    "short_monologue": "Describe the hair and eyes of 3 people (5 sentences).",
+    "ai_tutor_conversation": "The AI tutor describes a person. Guess who it is."
+  },
+  "reading": {
+    "title": "Two Brothers",
+    "text_en": "Alisher and Bobur are brothers, but they look different. Alisher has short black hair and brown eyes. Bobur has curly blond hair and blue eyes. Alisher has a small beard, but Bobur doesn't have a beard. Their mother has long brown hair, and their father has short grey hair.",
+    "text_uz": "Alisher va Bobur aka-uka, lekin ular har xil ko'rinadi. Alisherning sochi qisqa va qora, ko'zlari jigarrang. Boburning sochi jingalak sariq, ko'zlari ko'k. Alisherning kichik soqoli bor, lekin Boburning soqoli yo'q. Ularning onasining uzun jigarrang sochi, otasining esa qisqa kulrang sochi bor.",
+    "key_vocabulary": [
+      "brothers",
+      "different",
+      "grey"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "How two brothers look."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What colour are Alisher's eyes?",
+        "answer": "Brown."
+      },
+      {
+        "q": "Who has a beard?",
+        "answer": "Alisher."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Do the brothers look the same?",
+        "answer": "No, they look different."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U11_L02_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Sevimli odamingizning sochi va ko'zlari haqida 5 gap yozing.",
+    "model_answer": "My sister has long brown hair and green eyes. She has a small nose. My brother has short black hair and brown eyes. My mother has curly hair. My father doesn't have a beard.",
+    "assessment_criteria": [
+      "Uses has/have correctly",
+      "Colour before noun"
+    ],
+    "common_mistakes": [
+      "She have",
+      "hairs"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U11_L02_MC1",
+        "q": "She ___ long hair.",
+        "options": [
+          "does",
+          "is",
+          "has",
+          "have"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "she - has."
+      },
+      {
+        "id": "A1_U11_L02_MC2",
+        "q": "I ___ brown eyes.",
+        "options": [
+          "has",
+          "do",
+          "am",
+          "have"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "I - have."
+      },
+      {
+        "id": "A1_U11_L02_MC3",
+        "q": "He has ___ hair.",
+        "options": [
+          "short black",
+          "black short",
+          "shorts black",
+          "a short"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "short black hair."
+      },
+      {
+        "id": "A1_U11_L02_MC4",
+        "q": "They ___ blue eyes.",
+        "options": [
+          "are",
+          "have",
+          "has",
+          "do"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "they - have."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U11_L02_FB1",
+        "sentence": "My brother ____ a beard.",
+        "answer": "has",
+        "explanation_uz": "he - has."
+      },
+      {
+        "id": "A1_U11_L02_FB2",
+        "sentence": "We ____ brown eyes.",
+        "answer": "have",
+        "explanation_uz": "we - have."
+      },
+      {
+        "id": "A1_U11_L02_FB3",
+        "sentence": "She has long ____.",
+        "answer": "hair",
+        "explanation_uz": "hair - sanalmaydi."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U11_L02_SB1",
+        "words": [
+          "has",
+          "She",
+          "hair",
+          "long",
+          "."
+        ],
+        "answer": "She has long hair.",
+        "explanation_uz": "She has + sifat + ot."
+      },
+      {
+        "id": "A1_U11_L02_SB2",
+        "words": [
+          "have",
+          "They",
+          "eyes",
+          "blue",
+          "."
+        ],
+        "answer": "They have blue eyes.",
+        "explanation_uz": "They have + sifat + ot."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U11_L02_TR1",
+        "direction": "en-uz",
+        "source": "He has curly black hair.",
+        "answer": "Uning sochi jingalak va qora."
+      },
+      {
+        "id": "A1_U11_L02_TR2",
+        "direction": "uz-en",
+        "source": "Uning ko'zlari ko'k.",
+        "answer": "She has blue eyes."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U11_L02_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va rasmga mos odamni toping."
+    },
+    "speaking_task": {
+      "id": "A1_U11_L02_ST1",
+      "instruction_uz": "Do'stingizning sochi va ko'zlarini tasvirlang."
+    },
+    "writing_task": {
+      "id": "A1_U11_L02_WT1",
+      "instruction_uz": "O'zingizning sochingiz va ko'zingiz haqida yozing.",
+      "model_answer": "I have short black hair and brown eyes. My sister has long hair."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U11_L02_RP1",
+      "scenario": "Lost friend",
+      "ai_role": "Police officer",
+      "learner_role": "You",
+      "goal": "Describe a person who is lost",
+      "useful_expressions": [
+        "She has ...",
+        "He has ...",
+        "She is ... years old"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "hair",
+        "eyes",
+        "height"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U11_L02_RP2",
+      "scenario": "Photo",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Describe family photo people",
+      "useful_expressions": [
+        "Who is this?",
+        "He has ...",
+        "She has ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "described 3 people",
+        "used has/have"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "hair",
+      "eyes",
+      "black",
+      "brown",
+      "blond",
+      "long",
+      "curly",
+      "straight",
+      "beard",
+      "blue"
+    ],
+    "main_grammar": "have/has: I have; she has. long black hair; blue eyes.",
+    "useful_expressions": [
+      "She has long hair.",
+      "I have brown eyes.",
+      "He has a beard."
+    ],
+    "checklist": [
+      "I can name hair colours",
+      "I can use has/have",
+      "I can describe eyes"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write 6 sentences about family hair and eyes.",
+    "Say 8 sentences with has/have."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

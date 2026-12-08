@@ -1,0 +1,718 @@
+{
+  "lesson_id": "A1_U14_L07",
+  "level": "A1",
+  "unit_id": "A1_U14",
+  "lesson_number": 7,
+  "title_en": "What Does the Sign Say?",
+  "title_uz": "Belgi nima deydi?",
+  "duration_minutes": 12,
+  "topic": "Public places and signs",
+  "learning_objectives": [
+    {
+      "en": "Read common street signs",
+      "uz": "Ko'cha belgilarini o'qish"
+    },
+    {
+      "en": "Understand don't/must signs",
+      "uz": "Don't/must belgilarini tushunish"
+    },
+    {
+      "en": "Say what is allowed or not",
+      "uz": "Nima mumkin yoki mumkin emasligini aytish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U14_L06"
+  ],
+  "communication_outcome": "You can read and understand simple public signs.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U14_L07_V01",
+      "en": "sign",
+      "ipa": "/saɪn/",
+      "pronunciation_uz": "sayn",
+      "uz": "belgi",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Public places and signs",
+      "example_en": "Look at the sign.",
+      "example_uz": "Belgiga qarang.",
+      "collocations": "a road sign",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L07_V02",
+      "en": "exit",
+      "ipa": "/ˈeksɪt/",
+      "pronunciation_uz": "eksit",
+      "uz": "chiqish",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Public places and signs",
+      "example_en": "The exit is on the left.",
+      "example_uz": "Chiqish chap tomonda.",
+      "collocations": "an exit sign",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L07_V03",
+      "en": "entrance",
+      "ipa": "/ˈentrəns/",
+      "pronunciation_uz": "entrens",
+      "uz": "kirish",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Public places and signs",
+      "example_en": "The entrance is here.",
+      "example_uz": "Kirish shu yerda.",
+      "collocations": "the main entrance",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L07_V04",
+      "en": "open",
+      "ipa": "/ˈəʊpən/",
+      "pronunciation_uz": "oupen",
+      "uz": "ochiq",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Public places and signs",
+      "example_en": "The shop is open.",
+      "example_uz": "Do'kon ochiq.",
+      "collocations": "open until six",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L07_V05",
+      "en": "closed",
+      "ipa": "/kləʊzd/",
+      "pronunciation_uz": "klouzd",
+      "uz": "yopiq",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Public places and signs",
+      "example_en": "The bank is closed.",
+      "example_uz": "Bank yopiq.",
+      "collocations": "closed today",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L07_V06",
+      "en": "danger",
+      "ipa": "/ˈdeɪndʒə/",
+      "pronunciation_uz": "deynje",
+      "uz": "xavf",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Public places and signs",
+      "example_en": "Danger! Don't enter.",
+      "example_uz": "Xavf! Kirmang.",
+      "collocations": "in danger",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L07_V07",
+      "en": "no parking",
+      "ipa": "/nəʊ ˈpɑːkɪŋ/",
+      "pronunciation_uz": "nou paaking",
+      "uz": "to'xtash taqiqlanadi",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Public places and signs",
+      "example_en": "There is a no parking sign.",
+      "example_uz": "To'xtash taqiqlanadi belgisi bor.",
+      "collocations": "no parking here",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L07_V08",
+      "en": "no smoking",
+      "ipa": "/nəʊ ˈsməʊkɪŋ/",
+      "pronunciation_uz": "nou smouking",
+      "uz": "chekish taqiqlanadi",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Public places and signs",
+      "example_en": "No smoking here.",
+      "example_uz": "Bu yerda chekish mumkin emas.",
+      "collocations": "a no smoking sign",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L07_V09",
+      "en": "toilet",
+      "ipa": "/ˈtɔɪlət/",
+      "pronunciation_uz": "toylet",
+      "uz": "hojatxona",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Public places and signs",
+      "example_en": "Where is the toilet?",
+      "example_uz": "Hojatxona qayerda?",
+      "collocations": "public toilet",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L07_V10",
+      "en": "push",
+      "ipa": "/pʊʃ/",
+      "pronunciation_uz": "push",
+      "uz": "itarmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Public places and signs",
+      "example_en": "Push the door.",
+      "example_uz": "Eshikni itaring.",
+      "collocations": "push and pull",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A girl and her friend read signs in a mall.",
+    "context_uz": "Qiz va do'sti savdo markazida belgilarni o'qimoqda.",
+    "speakers": [
+      {
+        "name": "Shirin",
+        "role": "girl"
+      },
+      {
+        "name": "Friend",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Friend",
+        "en": "What does that sign say?",
+        "uz": "U belgi nima deydi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Shirin",
+        "en": "It says 'Exit'. It means you can go out here.",
+        "uz": "U 'Exit' deydi. Bu yerdan chiqish mumkin degani."
+      },
+      {
+        "line": 3,
+        "speaker": "Friend",
+        "en": "And this one?",
+        "uz": "Buni-chi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Shirin",
+        "en": "'No smoking'. Don't smoke here.",
+        "uz": "'Chekish taqiqlanadi'. Bu yerda chekmang."
+      },
+      {
+        "line": 5,
+        "speaker": "Friend",
+        "en": "The shop is closed. Look at the sign.",
+        "uz": "Do'kon yopiq. Belgiga qara."
+      },
+      {
+        "line": 6,
+        "speaker": "Shirin",
+        "en": "Yes. It opens at nine tomorrow.",
+        "uz": "Ha. U ertaga to'qqizda ochiladi."
+      }
+    ],
+    "key_expressions": [
+      "What does the sign say?",
+      "It means ...",
+      "Don't smoke here."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What does the first sign say?",
+        "answer": "Exit."
+      },
+      {
+        "q": "What does 'No smoking' mean?",
+        "answer": "Don't smoke here."
+      },
+      {
+        "q": "When does the shop open?",
+        "answer": "At nine tomorrow."
+      }
+    ],
+    "shadowing_task": "Say: The sign says 'Exit'."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G111",
+      "pattern": "The sign says ... It means ... Don't + verb. You can/can't + verb here.",
+      "explanation_uz": "Belgilarni tushuntirish: The sign says 'No parking' (Belgida 'No parking' yozilgan). It means you can't park here (Bu bu yerda to'xtab bo'lmasligini bildiradi). Taqiq: Don't + fe'l (Don't smoke). Ruxsat: You can + fe'l. No + ot: No parking, No smoking, No entry. Ochiq/yopiq: The shop is open / closed.",
+      "forms": {
+        "positive": "You can park here.",
+        "negative": "You can't park here. Don't smoke.",
+        "question": "What does the sign say? What does it mean?"
+      },
+      "examples": [
+        {
+          "en": "The sign says 'Closed'.",
+          "uz": "Belgida 'Yopiq' yozilgan."
+        },
+        {
+          "en": "It means don't enter.",
+          "uz": "Bu kirmang degani."
+        },
+        {
+          "en": "You can't park here.",
+          "uz": "Bu yerda to'xtab bo'lmaydi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "The sign say 'Exit'.",
+          "correct": "The sign says 'Exit'.",
+          "note_uz": "sign - says."
+        },
+        {
+          "incorrect": "Don't to smoke.",
+          "correct": "Don't smoke.",
+          "note_uz": "to yo'q."
+        },
+        {
+          "incorrect": "It mean no.",
+          "correct": "It means no.",
+          "note_uz": "it - means."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "sign / say / exit",
+          "answer": "The sign says 'Exit'."
+        },
+        {
+          "prompt": "don't / smoke / here",
+          "answer": "Don't smoke here."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: What does that sign mean? B: It means 'No parking'. A: Can I park here? B: No, you can't. Park there, opposite the bank. A: Thank you.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U14_L07_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What does the sign mean?",
+        "options": [
+          "Exit",
+          "No parking",
+          "Danger",
+          "Open"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "no parking."
+      },
+      {
+        "q": "Can A park here?",
+        "options": [
+          "Yes",
+          "At night",
+          "No",
+          "Maybe"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "No, you can't."
+      },
+      {
+        "q": "Where can A park?",
+        "options": [
+          "Here",
+          "Behind the shop",
+          "In the park",
+          "Opposite the bank"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "opposite the bank."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "park",
+        "uz": "mashinani qo'ymoq"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "The sign says 'Exit'.",
+      "No smoking.",
+      "The shop is closed.",
+      "Don't enter.",
+      "It means ..."
+    ],
+    "pronunciation_focus": "'exit' - EK-sit. 'danger' - DEYN-je. 'entrance' - EN-trens.",
+    "question_answer": [
+      {
+        "q": "What does the sign say?",
+        "model_answer": "It says 'Exit'."
+      },
+      {
+        "q": "Can I park here?",
+        "model_answer": "No, you can't."
+      }
+    ],
+    "sentence_construction": [
+      "Read 5 signs aloud.",
+      "Explain what each means."
+    ],
+    "short_monologue": "Explain 5 signs to a friend using It means ...",
+    "ai_tutor_conversation": "The AI tutor shows signs. Say what each says and means."
+  },
+  "reading": {
+    "title": "Signs Around Town",
+    "text_en": "There are many signs in town. The sign on the bank says 'Closed'. The sign at the park says 'No smoking'. In the street there is a 'No parking' sign. At the hospital there is an 'Entrance' sign and an 'Exit' sign. Signs help us.",
+    "text_uz": "Shaharda ko'p belgilar bor. Bankdagi belgida 'Yopiq' yozilgan. Bog'dagi belgida 'Chekish taqiqlanadi'. Ko'chada 'To'xtash taqiqlanadi' belgisi bor. Kasalxonada 'Kirish' va 'Chiqish' belgilari bor. Belgilar bizga yordam beradi.",
+    "key_vocabulary": [
+      "help",
+      "hospital",
+      "town"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Signs in town."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does the sign at the bank say?",
+        "answer": "Closed."
+      },
+      {
+        "q": "What does the sign at the park say?",
+        "answer": "No smoking."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Why are signs useful?",
+        "answer": "They help us."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U14_L07_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Shahardagi 5 ta belgi va ularning ma'nosini yozing.",
+    "model_answer": "The sign says 'Exit'. It means you can go out. The sign says 'No smoking'. It means don't smoke. The sign says 'Closed'. It means the shop is not open.",
+    "assessment_criteria": [
+      "Uses says/means",
+      "Correct meaning"
+    ],
+    "common_mistakes": [
+      "The sign say",
+      "Don't to smoke"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U14_L07_MC1",
+        "q": "The sign ___ 'Exit'.",
+        "options": [
+          "saying",
+          "says",
+          "said to",
+          "say"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "sign - says."
+      },
+      {
+        "id": "A1_U14_L07_MC2",
+        "q": "___ smoke here.",
+        "options": [
+          "No",
+          "Not",
+          "Don't",
+          "Doesn't"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Don't smoke."
+      },
+      {
+        "id": "A1_U14_L07_MC3",
+        "q": "It ___ you can't park.",
+        "options": [
+          "meaning",
+          "mean",
+          "mans",
+          "means"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "it means."
+      },
+      {
+        "id": "A1_U14_L07_MC4",
+        "q": "The shop is ___.",
+        "options": [
+          "closed",
+          "close",
+          "closing",
+          "closes"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "closed."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U14_L07_FB1",
+        "sentence": "The sign ____ 'Open'.",
+        "answer": "says",
+        "explanation_uz": "says."
+      },
+      {
+        "id": "A1_U14_L07_FB2",
+        "sentence": "____ park here.",
+        "answer": "Don't",
+        "explanation_uz": "Don't park."
+      },
+      {
+        "id": "A1_U14_L07_FB3",
+        "sentence": "The bank is ____. (yopiq)",
+        "answer": "closed",
+        "explanation_uz": "closed."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U14_L07_SB1",
+        "words": [
+          "The",
+          "sign",
+          "says",
+          "Exit",
+          "."
+        ],
+        "answer": "The sign says Exit.",
+        "explanation_uz": "The sign says ..."
+      },
+      {
+        "id": "A1_U14_L07_SB2",
+        "words": [
+          "Don't",
+          "smoke",
+          "here",
+          "."
+        ],
+        "answer": "Don't smoke here.",
+        "explanation_uz": "Don't + fe'l."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U14_L07_TR1",
+        "direction": "en-uz",
+        "source": "The shop is closed.",
+        "answer": "Do'kon yopiq."
+      },
+      {
+        "id": "A1_U14_L07_TR2",
+        "direction": "uz-en",
+        "source": "Bu yerda chekmang.",
+        "answer": "Don't smoke here."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U14_L07_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va belgilarni toping."
+    },
+    "speaking_task": {
+      "id": "A1_U14_L07_ST1",
+      "instruction_uz": "Belgilarni tushuntiring."
+    },
+    "writing_task": {
+      "id": "A1_U14_L07_WT1",
+      "instruction_uz": "3 ta belgini tushuntiring.",
+      "model_answer": "The sign says 'Exit'. It means you can go out."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U14_L07_RP1",
+      "scenario": "Mall",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Read signs",
+      "useful_expressions": [
+        "What does the sign say?",
+        "It means ...",
+        "You can/can't ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "read 3 signs",
+        "explained meaning"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U14_L07_RP2",
+      "scenario": "Street",
+      "ai_role": "Tourist",
+      "learner_role": "You",
+      "goal": "Explain signs to a tourist",
+      "useful_expressions": [
+        "Look at the sign.",
+        "It says ...",
+        "Don't ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "explained 2 signs",
+        "used don't"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "sign",
+      "exit",
+      "entrance",
+      "open",
+      "closed",
+      "danger",
+      "no parking",
+      "no smoking",
+      "toilet",
+      "push"
+    ],
+    "main_grammar": "The sign says ... It means ... Don't + verb. You can/can't ...",
+    "useful_expressions": [
+      "The sign says 'Exit'.",
+      "Don't smoke here.",
+      "The shop is closed."
+    ],
+    "checklist": [
+      "I can read 8 signs",
+      "I can explain meaning",
+      "I can use Don't"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Photograph 5 signs.",
+    "Explain them in English."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

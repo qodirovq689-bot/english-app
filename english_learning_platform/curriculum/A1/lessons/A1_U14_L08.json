@@ -1,0 +1,725 @@
+{
+  "lesson_id": "A1_U14_L08",
+  "level": "A1",
+  "unit_id": "A1_U14",
+  "lesson_number": 8,
+  "title_en": "Show Me the Way",
+  "title_uz": "Menga yo'lni ko'rsating",
+  "duration_minutes": 12,
+  "topic": "Unit review: directions project",
+  "learning_objectives": [
+    {
+      "en": "Review places, prepositions and imperatives",
+      "uz": "Joylar, predloglar va buyruq maylini takrorlash"
+    },
+    {
+      "en": "Give and follow full directions",
+      "uz": "To'liq yo'l ko'rsatmasini berish va unga amal qilish"
+    },
+    {
+      "en": "Present a map of your town",
+      "uz": "Shahar xaritangizni taqdim etish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U14_L07"
+  ],
+  "communication_outcome": "You can ask, give and follow directions in a town.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U14_L08_V01",
+      "en": "direction",
+      "ipa": "/dɪˈrekʃn/",
+      "pronunciation_uz": "direkshn",
+      "uz": "yo'nalish",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit review: directions project",
+      "example_en": "Which direction is the bank?",
+      "example_uz": "Bank qaysi yo'nalishda?",
+      "collocations": "ask for directions",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L08_V02",
+      "en": "route",
+      "ipa": "/ruːt/",
+      "pronunciation_uz": "ruut",
+      "uz": "marshrut",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit review: directions project",
+      "example_en": "This is the best route.",
+      "example_uz": "Bu eng yaxshi marshrut.",
+      "collocations": "the shortest route",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L08_V03",
+      "en": "centre",
+      "ipa": "/ˈsentə/",
+      "pronunciation_uz": "sente",
+      "uz": "markaz",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit review: directions project",
+      "example_en": "The market is in the centre.",
+      "example_uz": "Bozor markazda.",
+      "collocations": "the city centre",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L08_V04",
+      "en": "neighbourhood",
+      "ipa": "/ˈneɪbəhʊd/",
+      "pronunciation_uz": "neybehud",
+      "uz": "mahalla",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit review: directions project",
+      "example_en": "My neighbourhood is quiet.",
+      "example_uz": "Mening mahallam sokin.",
+      "collocations": "a nice neighbourhood",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L08_V05",
+      "en": "tourist",
+      "ipa": "/ˈtʊərɪst/",
+      "pronunciation_uz": "turist",
+      "uz": "sayyoh",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit review: directions project",
+      "example_en": "The tourist is lost.",
+      "example_uz": "Sayyoh adashgan.",
+      "collocations": "a tourist map",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L08_V06",
+      "en": "helpful",
+      "ipa": "/ˈhelpfl/",
+      "pronunciation_uz": "helpfl",
+      "uz": "yordam beradigan",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Unit review: directions project",
+      "example_en": "She is very helpful.",
+      "example_uz": "U juda yordam beradi.",
+      "collocations": "helpful people",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L08_V07",
+      "en": "describe",
+      "ipa": "/dɪˈskraɪb/",
+      "pronunciation_uz": "diskrayb",
+      "uz": "tasvirlamoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Unit review: directions project",
+      "example_en": "Describe your street.",
+      "example_uz": "Ko'changizni tasvirlang.",
+      "collocations": "describe a place",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L08_V08",
+      "en": "draw",
+      "ipa": "/drɔː/",
+      "pronunciation_uz": "droo",
+      "uz": "chizmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Unit review: directions project",
+      "example_en": "Draw a map.",
+      "example_uz": "Xarita chizing.",
+      "collocations": "draw a picture",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L08_V09",
+      "en": "easy to find",
+      "ipa": "/ˈiːzi tə faɪnd/",
+      "pronunciation_uz": "iizi te faynd",
+      "uz": "topish oson",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Unit review: directions project",
+      "example_en": "The park is easy to find.",
+      "example_uz": "Bog'ni topish oson.",
+      "collocations": "easy to find",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L08_V10",
+      "en": "finish",
+      "ipa": "/ˈfɪnɪʃ/",
+      "pronunciation_uz": "finish",
+      "uz": "tugatmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Unit review: directions project",
+      "example_en": "Finish the map.",
+      "example_uz": "Xaritani tugating.",
+      "collocations": "finish work",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A student presents a map of her neighbourhood.",
+    "context_uz": "O'quvchi mahallasining xaritasini taqdim etmoqda.",
+    "speakers": [
+      {
+        "name": "Teacher",
+        "role": "teacher"
+      },
+      {
+        "name": "Madina",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Teacher",
+        "en": "Madina, show us your map.",
+        "uz": "Madina, xaritangizni ko'rsat."
+      },
+      {
+        "line": 2,
+        "speaker": "Madina",
+        "en": "This is my neighbourhood. The bank is in the centre.",
+        "uz": "Bu mening mahallam. Bank markazda."
+      },
+      {
+        "line": 3,
+        "speaker": "Teacher",
+        "en": "How do I get to the park?",
+        "uz": "Bog'ga qanday boraman?"
+      },
+      {
+        "line": 4,
+        "speaker": "Madina",
+        "en": "First, go straight. Next, turn left at the bank. Finally, cross the road.",
+        "uz": "Avval to'g'ri boring. Keyin bankda chapga buriling. Oxirida yo'lni kesib o'ting."
+      },
+      {
+        "line": 5,
+        "speaker": "Teacher",
+        "en": "Where is the pharmacy?",
+        "uz": "Dorixona qayerda?"
+      },
+      {
+        "line": 6,
+        "speaker": "Madina",
+        "en": "It's opposite the park, next to the café.",
+        "uz": "U bog'ning qarshisida, kafe yonida."
+      }
+    ],
+    "key_expressions": [
+      "This is my neighbourhood.",
+      "How do I get to the park?",
+      "It's opposite the park."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Where is the bank?",
+        "answer": "In the centre."
+      },
+      {
+        "q": "What do you do after turning left?",
+        "answer": "Cross the road."
+      },
+      {
+        "q": "Where is the pharmacy?",
+        "answer": "Opposite the park."
+      }
+    ],
+    "shadowing_task": "Say: First, go straight. Next, turn left. Finally, cross the road."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G112",
+      "pattern": "Review: Where is...? Is there...? Imperatives; next to/opposite/between/behind; first/next/finally.",
+      "explanation_uz": "Birlik takrori: 1) Where is the bank? Is there a pharmacy near here? 2) Go straight. Turn left/right. Cross. Don't ... 3) next to, opposite, between ... and ..., behind, in front of. 4) How do I get to ...? Is it far? 5) First, next, finally. 6) The sign says ... Xatolar: Where the bank is, to left, in front the, You go straight.",
+      "forms": {
+        "positive": "Go straight, then turn left.",
+        "negative": "Don't turn right.",
+        "question": "Where is the bank? How do I get to the park?"
+      },
+      "examples": [
+        {
+          "en": "It's between the bank and the shop.",
+          "uz": "U bank va do'kon o'rtasida."
+        },
+        {
+          "en": "Don't cross here.",
+          "uz": "Bu yerda kesib o'tmang."
+        },
+        {
+          "en": "How do I get to the library?",
+          "uz": "Kutubxonaga qanday boraman?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Where the bank is?",
+          "correct": "Where is the bank?",
+          "note_uz": "so'roq tartibi."
+        },
+        {
+          "incorrect": "Turn to left.",
+          "correct": "Turn left.",
+          "note_uz": "to yo'q."
+        },
+        {
+          "incorrect": "In front the bank.",
+          "correct": "In front of the bank.",
+          "note_uz": "of kerak."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "how / do / I / get / park",
+          "answer": "How do I get to the park?"
+        },
+        {
+          "prompt": "it / be / opposite / bank",
+          "answer": "It's opposite the bank."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Where do you live? B: In the centre, near the post office. A: How can I get to your house? B: First, go straight. Next, turn left at the bank. Finally, you see a blue house. It's between the shop and the café.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U14_L08_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Where does B live?",
+        "options": [
+          "Near the post office",
+          "In the park",
+          "At the bank",
+          "Behind the school"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "near the post office."
+      },
+      {
+        "q": "What do you do at the bank?",
+        "options": [
+          "Cross the road",
+          "Turn left",
+          "Turn right",
+          "Go straight"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "turn left."
+      },
+      {
+        "q": "Where is the house?",
+        "options": [
+          "Opposite the park",
+          "Next to the school",
+          "Between the shop and the café",
+          "Behind the bank"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "between the shop and the café."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "blue house",
+        "uz": "ko'k uy"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Where is the bank?",
+      "Turn left.",
+      "Go straight.",
+      "It's opposite the park.",
+      "How do I get to ...?"
+    ],
+    "pronunciation_focus": "'direction' - di-REK-shn. 'neighbourhood' - NEY-be-hud. 'route' - ruut.",
+    "question_answer": [
+      {
+        "q": "Where is your school?",
+        "model_answer": "It's next to the park."
+      },
+      {
+        "q": "How do I get there?",
+        "model_answer": "First, go straight. Next, turn left."
+      }
+    ],
+    "sentence_construction": [
+      "Present your map (8 sentences).",
+      "Give directions to a classmate."
+    ],
+    "short_monologue": "Present a map of your neighbourhood and give 2 sets of directions.",
+    "ai_tutor_conversation": "The AI tutor is a tourist. Give it directions to 3 places on your map."
+  },
+  "reading": {
+    "title": "My Neighbourhood",
+    "text_en": "My neighbourhood is quiet and friendly. There is a bank in the centre. The pharmacy is opposite the park, next to the café. The school is behind the park. To get to the park from my house, go straight, turn left at the bank and cross the road. It's easy to find and people are very helpful.",
+    "text_uz": "Mening mahallam sokin va do'stona. Markazda bank bor. Dorixona bog'ning qarshisida, kafe yonida. Maktab bog' orqasida. Uyimdan bog'ga borish uchun to'g'ri boring, bankda chapga buriling va yo'lni kesib o'ting. Topish oson va odamlar juda yordam beradi.",
+    "key_vocabulary": [
+      "friendly",
+      "quiet",
+      "centre"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "The writer's neighbourhood."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Where is the pharmacy?",
+        "answer": "Opposite the park, next to the café."
+      },
+      {
+        "q": "What do you do at the bank?",
+        "answer": "Turn left."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Are the people helpful?",
+        "answer": "Yes, they are."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U14_L08_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Mahallangizni va uyingizdan maktabga yo'lni 8 gap bilan yozing.",
+    "model_answer": "My neighbourhood is small. There is a shop next to my house. The bank is opposite the shop. To go to school, go straight. Turn left at the bank. Cross the road. The school is behind the park. It takes ten minutes.",
+    "assessment_criteria": [
+      "8 sentences",
+      "Uses places, prepositions, imperatives"
+    ],
+    "common_mistakes": [
+      "Where the bank is",
+      "Turn to left"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U14_L08_MC1",
+        "q": "Where ___ the bank?",
+        "options": [
+          "is",
+          "do",
+          "are",
+          "does"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Where is."
+      },
+      {
+        "id": "A1_U14_L08_MC2",
+        "q": "Turn ___ at the bank.",
+        "options": [
+          "to left",
+          "left",
+          "at left",
+          "the left to"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Turn left."
+      },
+      {
+        "id": "A1_U14_L08_MC3",
+        "q": "The shop is ___ the bank and the café.",
+        "options": [
+          "at",
+          "behind",
+          "between",
+          "opposite"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "between ... and."
+      },
+      {
+        "id": "A1_U14_L08_MC4",
+        "q": "How ___ I get to the park?",
+        "options": [
+          "am",
+          "does",
+          "can to",
+          "do"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "How do I."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U14_L08_FB1",
+        "sentence": "____ is the pharmacy?",
+        "answer": "Where",
+        "explanation_uz": "Where is."
+      },
+      {
+        "id": "A1_U14_L08_FB2",
+        "sentence": "It's ____ the park. (qarshisida)",
+        "answer": "opposite",
+        "explanation_uz": "opposite."
+      },
+      {
+        "id": "A1_U14_L08_FB3",
+        "sentence": "____, go straight.",
+        "answer": "First",
+        "explanation_uz": "First."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U14_L08_SB1",
+        "words": [
+          "How",
+          "do",
+          "I",
+          "get",
+          "to",
+          "the",
+          "park",
+          "?"
+        ],
+        "answer": "How do I get to the park?",
+        "explanation_uz": "How do I get to ...?"
+      },
+      {
+        "id": "A1_U14_L08_SB2",
+        "words": [
+          "The",
+          "bank",
+          "is",
+          "next",
+          "to",
+          "the",
+          "shop",
+          "."
+        ],
+        "answer": "The bank is next to the shop.",
+        "explanation_uz": "next to."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U14_L08_TR1",
+        "direction": "en-uz",
+        "source": "Is there a bank near here?",
+        "answer": "Shu yerda bank bormi?"
+      },
+      {
+        "id": "A1_U14_L08_TR2",
+        "direction": "uz-en",
+        "source": "Bankda chapga buriling.",
+        "answer": "Turn left at the bank."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U14_L08_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va xaritada manzilni toping."
+    },
+    "speaking_task": {
+      "id": "A1_U14_L08_ST1",
+      "instruction_uz": "Xaritangizni taqdim eting."
+    },
+    "writing_task": {
+      "id": "A1_U14_L08_WT1",
+      "instruction_uz": "Mahallangiz haqida yozing.",
+      "model_answer": "My neighbourhood is quiet. The bank is next to the shop. Go straight to get to school."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U14_L08_RP1",
+      "scenario": "Tourist help",
+      "ai_role": "Tourist",
+      "learner_role": "You",
+      "goal": "Give directions to 3 places",
+      "useful_expressions": [
+        "Where is ...?",
+        "First, go ...",
+        "Next, turn ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "gave 3 directions",
+        "used linkers"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U14_L08_RP2",
+      "scenario": "Map talk",
+      "ai_role": "Classmate",
+      "learner_role": "You",
+      "goal": "Describe your map",
+      "useful_expressions": [
+        "There is ...",
+        "It's opposite ...",
+        "It's between ... and ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "described 4 places",
+        "used prepositions"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "direction",
+      "route",
+      "centre",
+      "neighbourhood",
+      "tourist",
+      "helpful",
+      "describe",
+      "draw",
+      "easy to find",
+      "finish"
+    ],
+    "main_grammar": "Review: places, prepositions, imperatives, linkers, signs.",
+    "useful_expressions": [
+      "Where is the bank?",
+      "Turn left at the bank.",
+      "It's opposite the park."
+    ],
+    "checklist": [
+      "I can ask the way",
+      "I can give directions",
+      "I can describe places"
+    ]
+  },
+  "homework": [
+    "Review all Unit 14 words.",
+    "Draw and present your map.",
+    "Give directions to a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

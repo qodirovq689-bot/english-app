@@ -1,0 +1,750 @@
+{
+  "lesson_id": "A2_U08_L01",
+  "level": "A2",
+  "unit_id": "A2_U08",
+  "lesson_number": 1,
+  "title_en": "What Are You Doing on Saturday?",
+  "title_uz": "Shanba kuni nima qilyapsiz?",
+  "duration_minutes": 12,
+  "topic": "Present Continuous for arrangements",
+  "learning_objectives": [
+    {
+      "en": "Review and use: present continuous for arrangements",
+      "uz": "Takrorlash va qo'llash: present continuous for arrangements"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your A1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "A2_U07_L08"
+  ],
+  "communication_outcome": "You can handle a real-life situation: present continuous for arrangements.",
+  "vocabulary": [
+    {
+      "vocab_id": "A2_U08_L01_V01",
+      "en": "arrangement",
+      "ipa": "/əˈreɪndʒmənt/",
+      "pronunciation_uz": "ereynjment",
+      "uz": "kelishuv",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Present Continuous for arrangements",
+      "example_en": "I made an arrangement.",
+      "example_uz": "Men kelishuv qildim.",
+      "collocations": "make arrangements",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L01_V02",
+      "en": "meet",
+      "ipa": "/miːt/",
+      "pronunciation_uz": "miit",
+      "uz": "uchrashmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Present Continuous for arrangements",
+      "example_en": "I'm meeting Sam.",
+      "example_uz": "Samga uchrashaman.",
+      "collocations": "meet a friend",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L01_V03",
+      "en": "fly",
+      "ipa": "/flaɪ/",
+      "pronunciation_uz": "flay",
+      "uz": "uchmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Present Continuous for arrangements",
+      "example_en": "We're flying to Dubai.",
+      "example_uz": "Dubayga uchamiz.",
+      "collocations": "fly abroad",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L01_V04",
+      "en": "diary",
+      "ipa": "/ˈdaɪəri/",
+      "pronunciation_uz": "dayeri",
+      "uz": "kundalik",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Present Continuous for arrangements",
+      "example_en": "It's in my diary.",
+      "example_uz": "Bu kundaligimda.",
+      "collocations": "a diary page",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L01_V05",
+      "en": "appointment",
+      "ipa": "/əˈpɔɪntmənt/",
+      "pronunciation_uz": "epoyntment",
+      "uz": "uchrashuv (vaqt belgilangan)",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Present Continuous for arrangements",
+      "example_en": "I have an appointment.",
+      "example_uz": "Mening uchrashuvim bor.",
+      "collocations": "make an appointment",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L01_V06",
+      "en": "busy",
+      "ipa": "/ˈbɪzi/",
+      "pronunciation_uz": "bizi",
+      "uz": "band",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Present Continuous for arrangements",
+      "example_en": "I'm busy on Monday.",
+      "example_uz": "Dushanba kuni bandman.",
+      "collocations": "a busy week",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L01_V07",
+      "en": "free",
+      "ipa": "/friː/",
+      "pronunciation_uz": "frii",
+      "uz": "bo'sh",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Present Continuous for arrangements",
+      "example_en": "Are you free tomorrow?",
+      "example_uz": "Ertaga bo'shmisiz?",
+      "collocations": "free time",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L01_V08",
+      "en": "tonight",
+      "ipa": "/təˈnaɪt/",
+      "pronunciation_uz": "tenayt",
+      "uz": "bugun kechqurun",
+      "part_of_speech": "adverb",
+      "level": "A2",
+      "topic": "Present Continuous for arrangements",
+      "example_en": "What are you doing tonight?",
+      "example_uz": "Bugun kechqurun nima qilyapsiz?",
+      "collocations": "tonight at eight",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L01_V09",
+      "en": "next week",
+      "ipa": "/nekst wiːk/",
+      "pronunciation_uz": "nekst wiik",
+      "uz": "kelasi hafta",
+      "part_of_speech": "phrase",
+      "level": "A2",
+      "topic": "Present Continuous for arrangements",
+      "example_en": "We're leaving next week.",
+      "example_uz": "Kelasi hafta ketamiz.",
+      "collocations": "next month",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L01_V10",
+      "en": "this weekend",
+      "ipa": "/ðɪs ˌwiːkˈend/",
+      "pronunciation_uz": "dhis wiikend",
+      "uz": "shu dam olish kunlari",
+      "part_of_speech": "phrase",
+      "level": "A2",
+      "topic": "Present Continuous for arrangements",
+      "example_en": "I'm resting this weekend.",
+      "example_uz": "Shu dam olish kunlari dam olaman.",
+      "collocations": "at the weekend",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L01_V11",
+      "en": "dentist",
+      "ipa": "/ˈdentɪst/",
+      "pronunciation_uz": "dentist",
+      "uz": "tish shifokori",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Present Continuous for arrangements",
+      "example_en": "I'm seeing the dentist.",
+      "example_uz": "Tish shifokoriga boraman.",
+      "collocations": "go to the dentist",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L01_V12",
+      "en": "cancel",
+      "ipa": "/ˈkænsl/",
+      "pronunciation_uz": "kensl",
+      "uz": "bekor qilmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Present Continuous for arrangements",
+      "example_en": "I'm cancelling the meeting.",
+      "example_uz": "Uchrashuvni bekor qilyapman.",
+      "collocations": "cancel a plan",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two colleagues check each other's weekly schedules.",
+    "context_uz": "Ikki hamkasb bir-birining haftalik jadvalini tekshiradi.",
+    "speakers": [
+      {
+        "name": "Rita",
+        "role": "colleague"
+      },
+      {
+        "name": "Jon",
+        "role": "colleague"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Rita",
+        "en": "Are you free on Friday, Jon?",
+        "uz": "Jon, juma kuni bo'shmisiz?"
+      },
+      {
+        "line": 2,
+        "speaker": "Jon",
+        "en": "No, I'm meeting a client at ten, and in the afternoon I'm seeing the dentist.",
+        "uz": "Yo'q, o'nda mijoz bilan uchrashaman, tushdan keyin esa tish shifokoriga boraman."
+      },
+      {
+        "line": 3,
+        "speaker": "Rita",
+        "en": "What about Saturday?",
+        "uz": "Shanba-chi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Jon",
+        "en": "I'm flying to Dubai on Saturday morning. We're staying there a week.",
+        "uz": "Shanba ertalab Dubayga uchaman. U yerda bir hafta turamiz."
+      },
+      {
+        "line": 5,
+        "speaker": "Rita",
+        "en": "Lucky you! I'm not doing anything special this weekend.",
+        "uz": "Omadingiz bor! Men shu dam olish kunlari alohida hech narsa qilmayman."
+      },
+      {
+        "line": 6,
+        "speaker": "Jon",
+        "en": "Then let's have lunch on Thursday. I'm not working in the evening.",
+        "uz": "Unda payshanba kuni tushlik qilaylik. Kechqurun ishlamayman."
+      }
+    ],
+    "key_expressions": [
+      "Are you free on Friday?",
+      "I'm flying to Dubai on Saturday.",
+      "I'm not working in the evening."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is Jon doing on Friday?",
+        "answer": "Meeting a client and seeing the dentist."
+      },
+      {
+        "q": "Where is he flying?",
+        "answer": "To Dubai."
+      },
+      {
+        "q": "When do they have lunch?",
+        "answer": "On Thursday."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A2_G057",
+      "pattern": "Present Continuous for fixed future arrangements: I'm meeting Sam on Friday. We're flying to Paris next week.",
+      "explanation_uz": "Present Continuous kelajakdagi kelishilgan rejalar uchun: I'm meeting my friend on Friday. We're flying to Dubai next week. Aniq vaqt/kun odatda aytiladi. Going to dan farqi: bu yerda tartib/kelishuv (bilet, uchrashuv) bor. Savol: What are you doing on Saturday? Inkor: I'm not working tomorrow.",
+      "forms": {
+        "positive": "I'm meeting Sam on Friday. We're flying next week.",
+        "negative": "I'm not working tomorrow.",
+        "question": "What are you doing on Saturday? Are you meeting anyone?"
+      },
+      "examples": [
+        {
+          "en": "I'm meeting my teacher on Monday.",
+          "uz": "Dushanba kuni o'qituvchim bilan uchrashaman."
+        },
+        {
+          "en": "We're flying to Dubai next week.",
+          "uz": "Kelasi hafta Dubayga uchamiz."
+        },
+        {
+          "en": "What are you doing this evening?",
+          "uz": "Bugun kechqurun nima qilyapsiz?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I meet Sam on Friday.",
+          "correct": "I'm meeting Sam on Friday.",
+          "note_uz": "Kelishilgan reja: Continuous."
+        },
+        {
+          "incorrect": "We flying to Dubai.",
+          "correct": "We're flying to Dubai.",
+          "note_uz": "are kerak."
+        },
+        {
+          "incorrect": "What you do on Saturday?",
+          "correct": "What are you doing on Saturday?",
+          "note_uz": "are + -ing."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "meeting / I'm / Friday / Sam / on",
+          "answer": "I'm meeting Sam on Friday."
+        },
+        {
+          "prompt": "doing / what / on / you / are / Saturday",
+          "answer": "What are you doing on Saturday?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: What are you doing tonight? B: I'm meeting my friends at eight. A: And tomorrow? B: I'm visiting my grandmother. A: What about Sunday? B: I'm not doing anything. Let's go out.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A2_audio_p02_b.zip",
+      "file": "A2_U08_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Tonight?",
+        "options": [
+          "Sleeping",
+          "Meeting friends",
+          "Working",
+          "Studying"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "friends."
+      },
+      {
+        "q": "Tomorrow?",
+        "options": [
+          "Working",
+          "Shopping",
+          "Visiting grandmother",
+          "Travelling"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "grandmother."
+      },
+      {
+        "q": "Sunday?",
+        "options": [
+          "Work",
+          "Trip",
+          "Exam",
+          "Nothing"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "nothing."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "I'm meeting my teacher on Monday.",
+        "uz": "Dushanba kuni o'qituvchim bilan uchrashaman."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Are you free on Friday, Jon?",
+      "What are you doing on Saturday?",
+      "I'm meeting Sam."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What is Jon doing on Friday?",
+        "model_answer": "Meeting a client and seeing the dentist."
+      },
+      {
+        "q": "Where is he flying?",
+        "model_answer": "To Dubai."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: talk about your arrangements for next week"
+  },
+  "reading": {
+    "title": "My Diary",
+    "text_en": "This week is busy. On Monday I'm meeting my teacher. On Tuesday I'm having dinner with my cousin. On Wednesday I'm seeing the dentist. On Friday we're flying to Istanbul for a short holiday. I'm not working at the weekend, so I'm resting. In Istanbul we are staying in a small hotel near the sea. My cousin is coming with us, and we are visiting the old market on Saturday. I am also taking my camera because I want to take many photos of the city.",
+    "text_uz": "Bu hafta band. Dushanba kuni o'qituvchim bilan uchrashaman. Seshanba kuni amakivachcham bilan kechki ovqat qilaman. Chorshanba kuni tish shifokoriga boraman. Juma kuni qisqa ta'til uchun Istanbulga uchamiz. Dam olish kunlari ishlamayman, dam olaman. Istanbulda dengiz yaqinidagi kichik mehmonxonada turamiz. Amakivachcham biz bilan birga keladi va shanba kuni eski bozorga boramiz. Shaharning ko'p suratini olmoqchi bo'lganim uchun kameramni ham olib ketaman.",
+    "key_vocabulary": [
+      "teacher",
+      "cousin",
+      "short holiday"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A busy week."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What is on Monday?",
+        "answer": "Meeting a teacher."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What is on Friday?",
+        "answer": "Flying to Istanbul."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A2_reading_v2_p03.zip",
+      "file": "A2_U08_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write your diary for next week (6 sentences, Present Continuous).",
+    "model_answer": "On Monday I'm meeting my friend. On Tuesday I'm studying English. On Wednesday I'm visiting my aunt. On Thursday I'm not doing anything. On Friday I'm going to the cinema. On Saturday I'm resting.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "I meet Sam on Friday.",
+      "We flying to Dubai."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A2_U08_L01_MC1",
+        "q": "I ___ meeting Sam on Friday.",
+        "options": [
+          "go",
+          "'m",
+          "will",
+          "do"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "I'm."
+      },
+      {
+        "id": "A2_U08_L01_MC2",
+        "q": "We ___ flying next week.",
+        "options": [
+          "did",
+          "have",
+          "are",
+          "do"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "are."
+      },
+      {
+        "id": "A2_U08_L01_MC3",
+        "q": "What ___ you doing tonight?",
+        "options": [
+          "did",
+          "will",
+          "do",
+          "are"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "are."
+      },
+      {
+        "id": "A2_U08_L01_MC4",
+        "q": "I'm ___ working tomorrow.",
+        "options": [
+          "not",
+          "no",
+          "don't",
+          "never"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "not."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A2_U08_L01_FB1",
+        "sentence": "I'm ____ Sam on Friday.",
+        "answer": "meeting",
+        "explanation_uz": "meeting."
+      },
+      {
+        "id": "A2_U08_L01_FB2",
+        "sentence": "We ____ flying next week.",
+        "answer": "are",
+        "explanation_uz": "are."
+      },
+      {
+        "id": "A2_U08_L01_FB3",
+        "sentence": "I'm ____ working tomorrow.",
+        "answer": "not",
+        "explanation_uz": "not."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A2_U08_L01_SB1",
+        "words": [
+          "I'm",
+          "meeting",
+          "Sam",
+          "on",
+          "Friday",
+          "."
+        ],
+        "answer": "I'm meeting Sam on Friday.",
+        "explanation_uz": "be + -ing + time"
+      },
+      {
+        "id": "A2_U08_L01_SB2",
+        "words": [
+          "What",
+          "are",
+          "you",
+          "doing",
+          "on",
+          "Saturday",
+          "?"
+        ],
+        "answer": "What are you doing on Saturday?",
+        "explanation_uz": "What are you doing?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A2_U08_L01_TR1",
+        "direction": "en-uz",
+        "source": "We're flying next week.",
+        "answer": "Kelasi hafta uchamiz."
+      },
+      {
+        "id": "A2_U08_L01_TR2",
+        "direction": "uz-en",
+        "source": "Shanba kuni nima qilyapsiz?",
+        "answer": "What are you doing on Saturday?"
+      }
+    ],
+    "listening_task": {
+      "id": "A2_U08_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "A2_U08_L01_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "A2_U08_L01_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "On Monday I'm meeting my friend."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A2_U08_L01_RP1",
+      "scenario": "Diary",
+      "ai_role": "Colleague",
+      "learner_role": "You",
+      "goal": "Compare schedules",
+      "useful_expressions": [
+        "Are you free on ...?",
+        "I'm meeting ...",
+        "I'm not working ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked a question",
+        "gave 2 plans"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A2_U08_L01_RP2",
+      "scenario": "Week",
+      "ai_role": "Colleague",
+      "learner_role": "You",
+      "goal": "Talk about your week",
+      "useful_expressions": [
+        "On Monday I'm ...",
+        "On Friday we're ...",
+        "This weekend I'm ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "used 3 days",
+        "used Present Continuous"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "arrangement",
+      "meet",
+      "fly",
+      "diary",
+      "appointment",
+      "busy",
+      "free",
+      "tonight",
+      "next week",
+      "this weekend",
+      "dentist",
+      "cancel"
+    ],
+    "main_grammar": "Present Continuous for fixed future arrangements.",
+    "useful_expressions": [
+      "What are you doing on Saturday?",
+      "I'm meeting Sam.",
+      "We're flying next week."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

@@ -1,0 +1,721 @@
+{
+  "lesson_id": "A1_U15_L05",
+  "level": "A1",
+  "unit_id": "A1_U15",
+  "lesson_number": 5,
+  "title_en": "Can You Take Me to the Station?",
+  "title_uz": "Meni vokzalga olib bora olasizmi?",
+  "duration_minutes": 12,
+  "topic": "Taking a taxi",
+  "learning_objectives": [
+    {
+      "en": "Ask a taxi driver to take you somewhere",
+      "uz": "Taksichidan sizni biror joyga olib borishni so'rash"
+    },
+    {
+      "en": "Ask about the price",
+      "uz": "Narxni so'rash"
+    },
+    {
+      "en": "Use Can you take me to ...?",
+      "uz": "Can you take me to ...? ishlatish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U15_L04"
+  ],
+  "communication_outcome": "You can take a taxi and say where you want to go.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U15_L05_V01",
+      "en": "taxi",
+      "ipa": "/ˈtæksi/",
+      "pronunciation_uz": "teksi",
+      "uz": "taksi",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Taking a taxi",
+      "example_en": "Let's take a taxi.",
+      "example_uz": "Taksi olaylik.",
+      "collocations": "call a taxi",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U15_L05_V02",
+      "en": "take",
+      "ipa": "/teɪk/",
+      "pronunciation_uz": "teyk",
+      "uz": "olib bormoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Taking a taxi",
+      "example_en": "Can you take me home?",
+      "example_uz": "Meni uyga olib bora olasizmi?",
+      "collocations": "take a taxi",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U15_L05_V03",
+      "en": "airport",
+      "ipa": "/ˈeəpɔːt/",
+      "pronunciation_uz": "eepoot",
+      "uz": "aeroport",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Taking a taxi",
+      "example_en": "Take me to the airport.",
+      "example_uz": "Meni aeroportga olib boring.",
+      "collocations": "at the airport",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U15_L05_V04",
+      "en": "price",
+      "ipa": "/praɪs/",
+      "pronunciation_uz": "prays",
+      "uz": "narx",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Taking a taxi",
+      "example_en": "What is the price?",
+      "example_uz": "Narxi qancha?",
+      "collocations": "a low price",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U15_L05_V05",
+      "en": "cost",
+      "ipa": "/kɒst/",
+      "pronunciation_uz": "kost",
+      "uz": "turmoq (narx)",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Taking a taxi",
+      "example_en": "How much does it cost?",
+      "example_uz": "Bu qancha turadi?",
+      "collocations": "cost a lot",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U15_L05_V06",
+      "en": "change",
+      "ipa": "/tʃeɪndʒ/",
+      "pronunciation_uz": "cheynj",
+      "uz": "qaytim, mayda pul",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Taking a taxi",
+      "example_en": "Keep the change.",
+      "example_uz": "Qaytimini olib qoling.",
+      "collocations": "small change",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U15_L05_V07",
+      "en": "stop here",
+      "ipa": "/stɒp hɪə/",
+      "pronunciation_uz": "stop hiye",
+      "uz": "shu yerda to'xtang",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Taking a taxi",
+      "example_en": "Stop here, please.",
+      "example_uz": "Shu yerda to'xtang, iltimos.",
+      "collocations": "stop here",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U15_L05_V08",
+      "en": "address",
+      "ipa": "/əˈdres/",
+      "pronunciation_uz": "edres",
+      "uz": "manzil",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Taking a taxi",
+      "example_en": "What's the address?",
+      "example_uz": "Manzil qanday?",
+      "collocations": "a home address",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U15_L05_V09",
+      "en": "luggage",
+      "ipa": "/ˈlʌɡɪdʒ/",
+      "pronunciation_uz": "lagij",
+      "uz": "yuk",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Taking a taxi",
+      "example_en": "I have two bags of luggage.",
+      "example_uz": "Menda ikki sumka yuk bor.",
+      "collocations": "heavy luggage",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U15_L05_V10",
+      "en": "quickly",
+      "ipa": "/ˈkwɪkli/",
+      "pronunciation_uz": "kvikli",
+      "uz": "tez",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Taking a taxi",
+      "example_en": "Please drive quickly.",
+      "example_uz": "Iltimos, tez haydang.",
+      "collocations": "very quickly",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A tourist takes a taxi to the airport.",
+    "context_uz": "Sayyoh taksida aeroportga bormoqda.",
+    "speakers": [
+      {
+        "name": "Tourist",
+        "role": "tourist"
+      },
+      {
+        "name": "Driver",
+        "role": "taxi driver"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Tourist",
+        "en": "Good morning. Can you take me to the airport, please?",
+        "uz": "Xayrli tong. Meni aeroportga olib bora olasizmi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Driver",
+        "en": "Of course. Put your luggage in the back.",
+        "uz": "Albatta. Yukingizni orqaga qo'ying."
+      },
+      {
+        "line": 3,
+        "speaker": "Tourist",
+        "en": "How long does it take?",
+        "uz": "Qancha vaqt oladi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Driver",
+        "en": "About twenty minutes.",
+        "uz": "Taxminan yigirma daqiqa."
+      },
+      {
+        "line": 5,
+        "speaker": "Tourist",
+        "en": "How much does it cost?",
+        "uz": "Qancha turadi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Driver",
+        "en": "Fifteen dollars. Here we are. Have a nice trip!",
+        "uz": "O'n besh dollar. Yetib keldik. Yo'lingiz bexatar bo'lsin!"
+      }
+    ],
+    "key_expressions": [
+      "Can you take me to ...?",
+      "How much does it cost?",
+      "Keep the change."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Where does the tourist go?",
+        "answer": "To the airport."
+      },
+      {
+        "q": "How long does it take?",
+        "answer": "About twenty minutes."
+      },
+      {
+        "q": "How much is it?",
+        "answer": "Fifteen dollars."
+      }
+    ],
+    "shadowing_task": "Say: Can you take me to the airport, please?"
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G117",
+      "pattern": "Can you take me to + place? How much does it cost? It costs + price.",
+      "explanation_uz": "Taksida: Can you take me to the station, please? - So'rov. How much does it cost? - Narxi qancha? It costs fifteen dollars. - O'n besh dollar turadi. 'cost' he/she/it bilan: It costs (S bor). 'take me to' = meni ... ga olib bor. Muloyim so'zlar: please, thank you, keep the change (qaytimini oling).",
+      "forms": {
+        "positive": "It costs ten dollars.",
+        "negative": "It doesn't cost much.",
+        "question": "Can you take me to the hotel? How much does it cost?"
+      },
+      "examples": [
+        {
+          "en": "Can you take me home?",
+          "uz": "Meni uyga olib bora olasizmi?"
+        },
+        {
+          "en": "It costs twenty dollars.",
+          "uz": "Bu yigirma dollar turadi."
+        },
+        {
+          "en": "Stop here, please.",
+          "uz": "Shu yerda to'xtang, iltimos."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Can you to take me?",
+          "correct": "Can you take me?",
+          "note_uz": "can + asosiy fe'l."
+        },
+        {
+          "incorrect": "It cost ten dollars.",
+          "correct": "It costs ten dollars.",
+          "note_uz": "it - costs."
+        },
+        {
+          "incorrect": "Take me at the airport.",
+          "correct": "Take me to the airport.",
+          "note_uz": "to + joy."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "can / you / take / me / airport",
+          "answer": "Can you take me to the airport?"
+        },
+        {
+          "prompt": "how much / does / it / cost",
+          "answer": "How much does it cost?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Good evening. Can you take me to the hotel? B: Sure. What's the name? A: The Grand Hotel on Main Street. B: OK. It takes ten minutes. It costs eight dollars. A: Great, thanks.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U15_L05_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Where does A want to go?",
+        "options": [
+          "Home",
+          "To the hotel",
+          "To the station",
+          "To the airport"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "the hotel."
+      },
+      {
+        "q": "How long does it take?",
+        "options": [
+          "Twenty minutes",
+          "Five minutes",
+          "Ten minutes",
+          "One hour"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "ten minutes."
+      },
+      {
+        "q": "How much does it cost?",
+        "options": [
+          "Ten dollars",
+          "Fifteen dollars",
+          "Five dollars",
+          "Eight dollars"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "eight dollars."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "hotel",
+        "uz": "mehmonxona"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Can you take me to the airport?",
+      "How much does it cost?",
+      "Stop here, please.",
+      "Keep the change.",
+      "It takes twenty minutes."
+    ],
+    "pronunciation_focus": "'airport' - EE-poot. 'luggage' - LA-gij. 'address' - e-DRES.",
+    "question_answer": [
+      {
+        "q": "Where do you want to go?",
+        "model_answer": "To the station, please."
+      },
+      {
+        "q": "How much does it cost?",
+        "model_answer": "Ten dollars."
+      }
+    ],
+    "sentence_construction": [
+      "Role-play a taxi ride.",
+      "Ask 3 taxi questions."
+    ],
+    "short_monologue": "Role-play: take a taxi to the airport (8 lines).",
+    "ai_tutor_conversation": "The AI tutor is a taxi driver. Tell it where to go and ask the price."
+  },
+  "reading": {
+    "title": "A Taxi Ride",
+    "text_en": "Lola has an early flight. She calls a taxi at six o'clock. The driver takes her bag and drives to the airport. The journey takes twenty minutes. It costs fifteen dollars. Lola says, 'Thank you. Keep the change!' She goes into the airport.",
+    "text_uz": "Lolaning erta reysi bor. U soat oltida taksi chaqiradi. Haydovchi sumkasini oladi va aeroportga haydaydi. Yo'l yigirma daqiqa oladi. O'n besh dollar turadi. Lola: 'Rahmat. Qaytimini oling!' deydi. U aeroportga kiradi.",
+    "key_vocabulary": [
+      "flight",
+      "early",
+      "bag"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Lola's taxi ride."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What time does she call the taxi?",
+        "answer": "At six."
+      },
+      {
+        "q": "How much does it cost?",
+        "answer": "Fifteen dollars."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Is Lola polite?",
+        "answer": "Yes, she says thank you."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U15_L05_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Taksida aeroportga yo'lni 8 qatorli dialog qilib yozing.",
+    "model_answer": "A: Can you take me to the airport, please? B: Sure. A: How long does it take? B: Twenty minutes. A: How much is it? B: Fifteen dollars.",
+    "assessment_criteria": [
+      "Uses Can you take me",
+      "Polite words"
+    ],
+    "common_mistakes": [
+      "Can you to take",
+      "It cost"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U15_L05_MC1",
+        "q": "Can you ___ me to the station?",
+        "options": [
+          "takes",
+          "take",
+          "to take",
+          "taking"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Can you take."
+      },
+      {
+        "id": "A1_U15_L05_MC2",
+        "q": "It ___ ten dollars.",
+        "options": [
+          "costing",
+          "cost",
+          "costs",
+          "is cost"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "it costs."
+      },
+      {
+        "id": "A1_U15_L05_MC3",
+        "q": "How ___ does it cost?",
+        "options": [
+          "far",
+          "many",
+          "long",
+          "much"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "How much."
+      },
+      {
+        "id": "A1_U15_L05_MC4",
+        "q": "Stop ___, please.",
+        "options": [
+          "here",
+          "to",
+          "in",
+          "there at"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Stop here."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U15_L05_FB1",
+        "sentence": "Can you ____ me home?",
+        "answer": "take",
+        "explanation_uz": "Can you take."
+      },
+      {
+        "id": "A1_U15_L05_FB2",
+        "sentence": "How much ____ it cost?",
+        "answer": "does",
+        "explanation_uz": "does."
+      },
+      {
+        "id": "A1_U15_L05_FB3",
+        "sentence": "It ____ ten dollars.",
+        "answer": "costs",
+        "explanation_uz": "it costs."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U15_L05_SB1",
+        "words": [
+          "Can",
+          "you",
+          "take",
+          "me",
+          "home",
+          "?"
+        ],
+        "answer": "Can you take me home?",
+        "explanation_uz": "Can you take me ...?"
+      },
+      {
+        "id": "A1_U15_L05_SB2",
+        "words": [
+          "How",
+          "much",
+          "does",
+          "it",
+          "cost",
+          "?"
+        ],
+        "answer": "How much does it cost?",
+        "explanation_uz": "How much does it cost?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U15_L05_TR1",
+        "direction": "en-uz",
+        "source": "Stop here, please.",
+        "answer": "Shu yerda to'xtang, iltimos."
+      },
+      {
+        "id": "A1_U15_L05_TR2",
+        "direction": "uz-en",
+        "source": "Bu qancha turadi?",
+        "answer": "How much does it cost?"
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U15_L05_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va manzil va narxni toping."
+    },
+    "speaking_task": {
+      "id": "A1_U15_L05_ST1",
+      "instruction_uz": "Taksida manzilni ayting."
+    },
+    "writing_task": {
+      "id": "A1_U15_L05_WT1",
+      "instruction_uz": "Taksi dialogi yozing.",
+      "model_answer": "A: Can you take me to the hotel? B: Sure. It costs ten dollars."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U15_L05_RP1",
+      "scenario": "Taxi",
+      "ai_role": "Driver",
+      "learner_role": "You",
+      "goal": "Ask for a ride",
+      "useful_expressions": [
+        "Can you take me to ...?",
+        "How much does it cost?",
+        "Stop here, please."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 2 questions",
+        "polite"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U15_L05_RP2",
+      "scenario": "Airport",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Plan a taxi to the airport",
+      "useful_expressions": [
+        "Let's take a taxi.",
+        "It costs ...",
+        "It takes ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "said price",
+        "said time"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "taxi",
+      "take",
+      "airport",
+      "price",
+      "cost",
+      "change",
+      "stop here",
+      "address",
+      "luggage",
+      "quickly"
+    ],
+    "main_grammar": "Can you take me to ...? How much does it cost? It costs ... It takes ...",
+    "useful_expressions": [
+      "Can you take me to the airport?",
+      "How much does it cost?",
+      "Stop here, please."
+    ],
+    "checklist": [
+      "I can ask a driver to take me",
+      "I can ask the price",
+      "I can say where to stop"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Role-play with a friend.",
+    "Write a taxi dialogue."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

@@ -1,0 +1,750 @@
+{
+  "lesson_id": "B1_U05_L03",
+  "level": "B1",
+  "unit_id": "B1_U05",
+  "lesson_number": 3,
+  "title_en": "There's a Problem with My Room",
+  "title_uz": "Xonamda muammo bor",
+  "duration_minutes": 12,
+  "topic": "Hotel problems",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: hotel problems",
+      "uz": "Grammatikani qo'llash: hotel problems"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B1_U05_L02"
+  ],
+  "communication_outcome": "You can talk and write about: hotel problems.",
+  "vocabulary": [
+    {
+      "vocab_id": "B1_U05_L03_V01",
+      "en": "reception",
+      "ipa": "/rɪˈsepʃn/",
+      "pronunciation_uz": "risepshn",
+      "uz": "qabulxona",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Hotel problems",
+      "example_en": "Please call reception.",
+      "example_uz": "Iltimos, qabulxonaga qo'ng'iroq qiling.",
+      "collocations": "at reception",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U05_L03_V02",
+      "en": "air conditioning",
+      "ipa": "/eə kənˈdɪʃnɪŋ/",
+      "pronunciation_uz": "ee kendishning",
+      "uz": "konditsioner",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Hotel problems",
+      "example_en": "The air conditioning is broken.",
+      "example_uz": "Konditsioner buzilgan.",
+      "collocations": "turn on the air conditioning",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U05_L03_V03",
+      "en": "towel",
+      "ipa": "/ˈtaʊəl/",
+      "pronunciation_uz": "tauel",
+      "uz": "sochiq",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Hotel problems",
+      "example_en": "We need clean towels.",
+      "example_uz": "Bizga toza sochiq kerak.",
+      "collocations": "a clean towel",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U05_L03_V04",
+      "en": "leak",
+      "ipa": "/liːk/",
+      "pronunciation_uz": "liik",
+      "uz": "oqmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Hotel problems",
+      "example_en": "The tap is leaking.",
+      "example_uz": "Jumrak oqyapti.",
+      "collocations": "a leaking pipe",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U05_L03_V05",
+      "en": "noisy",
+      "ipa": "/ˈnɔɪzi/",
+      "pronunciation_uz": "noyzi",
+      "uz": "shovqinli",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Hotel problems",
+      "example_en": "The room is very noisy.",
+      "example_uz": "Xona juda shovqinli.",
+      "collocations": "a noisy street",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U05_L03_V06",
+      "en": "view",
+      "ipa": "/vjuː/",
+      "pronunciation_uz": "vyuu",
+      "uz": "manzara",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Hotel problems",
+      "example_en": "I expected a sea view.",
+      "example_uz": "Men dengiz manzarasini kutgan edim.",
+      "collocations": "a sea view",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U05_L03_V07",
+      "en": "key card",
+      "ipa": "/kiː kɑːd/",
+      "pronunciation_uz": "kii kaad",
+      "uz": "kalit karta",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Hotel problems",
+      "example_en": "My key card doesn't work.",
+      "example_uz": "Kalit kartam ishlamayapti.",
+      "collocations": "a key card",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U05_L03_V08",
+      "en": "available",
+      "ipa": "/əˈveɪləbl/",
+      "pronunciation_uz": "aveylebl",
+      "uz": "mavjud",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Hotel problems",
+      "example_en": "Is another room available?",
+      "example_uz": "Boshqa xona bormi?",
+      "collocations": "be available",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U05_L03_V09",
+      "en": "book",
+      "ipa": "/bʊk/",
+      "pronunciation_uz": "buk",
+      "uz": "band qilmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Hotel problems",
+      "example_en": "I booked a double room.",
+      "example_uz": "Men ikki kishilik xona band qilganman.",
+      "collocations": "book a room",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U05_L03_V10",
+      "en": "upgrade",
+      "ipa": "/ˈʌpɡreɪd/",
+      "pronunciation_uz": "apgreyd",
+      "uz": "yaxshilash",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Hotel problems",
+      "example_en": "Could I have an upgrade?",
+      "example_uz": "Xonani yaxshisiga almashtira olamanmi?",
+      "collocations": "a free upgrade",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U05_L03_V11",
+      "en": "fix",
+      "ipa": "/fɪks/",
+      "pronunciation_uz": "fiks",
+      "uz": "tuzatmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Hotel problems",
+      "example_en": "Could someone fix it?",
+      "example_uz": "Kimdir tuzatib bera oladimi?",
+      "collocations": "fix a problem",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U05_L03_V12",
+      "en": "compensation",
+      "ipa": "/ˌkɒmpenˈseɪʃn/",
+      "pronunciation_uz": "kompenseyshn",
+      "uz": "tovon",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Hotel problems",
+      "example_en": "We expect compensation.",
+      "example_uz": "Biz tovon kutamiz.",
+      "collocations": "ask for compensation",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A guest phones reception to report several problems.",
+    "context_uz": "Mehmon qabulxonaga qo'ng'iroq qilib bir nechta muammoni aytadi.",
+    "speakers": [
+      {
+        "name": "Receptionist",
+        "role": "receptionist"
+      },
+      {
+        "name": "Guest",
+        "role": "guest"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Guest",
+        "en": "Hello, this is room 305. I'm afraid there's a problem with the air conditioning.",
+        "uz": "Salom, bu 305-xona. Afsuski, konditsionerda muammo bor."
+      },
+      {
+        "line": 2,
+        "speaker": "Receptionist",
+        "en": "I'm sorry to hear that. What exactly is wrong?",
+        "uz": "Eshitganimdan afsusdaman. Aynan nima noto'g'ri?"
+      },
+      {
+        "line": 3,
+        "speaker": "Guest",
+        "en": "It isn't working, and the room is very hot. Also, there are no clean towels.",
+        "uz": "U ishlamayapti va xona juda issiq. Toza sochiq ham yo'q."
+      },
+      {
+        "line": 4,
+        "speaker": "Receptionist",
+        "en": "I'll send someone right away. Would you like to move to another room?",
+        "uz": "Hozir birini yuboraman. Boshqa xonaga ko'chishni xohlaysizmi?"
+      },
+      {
+        "line": 5,
+        "speaker": "Guest",
+        "en": "Yes, please. Is there a quieter room available? This one faces the road.",
+        "uz": "Ha. Tinchroq xona bormi? Bu yo'lga qaraydi."
+      },
+      {
+        "line": 6,
+        "speaker": "Receptionist",
+        "en": "We have a room on the fifth floor with a lovely view. I'll bring the new key card.",
+        "uz": "Beshinchi qavatda chiroyli manzarali xona bor. Yangi kalit kartani olib kelaman."
+      }
+    ],
+    "key_expressions": [
+      "There's a problem with the air conditioning.",
+      "There are no clean towels.",
+      "Would you like to move?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Which room?",
+        "answer": "305."
+      },
+      {
+        "q": "What is not working?",
+        "answer": "The air conditioning."
+      },
+      {
+        "q": "Where is the new room?",
+        "answer": "Fifth floor."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B1_G195",
+      "pattern": "There is/are + problem; Could/Would you ...? for requests; present continuous for problems now",
+      "explanation_uz": "Mehmonxonada: There's a problem with the air conditioning. The shower isn't working. There are no towels. Request: Could you send someone to fix it? Would it be possible to change my room? Hozirgi muammo: The tap is leaking.",
+      "forms": {
+        "positive": "There's a problem with the shower.",
+        "negative": "The heating isn't working.",
+        "question": "Could you send someone to fix it?"
+      },
+      "examples": [
+        {
+          "en": "There's a problem with the air conditioning.",
+          "uz": "Konditsionerda muammo bor."
+        },
+        {
+          "en": "The shower isn't working.",
+          "uz": "Dush ishlamayapti."
+        },
+        {
+          "en": "Would it be possible to change my room?",
+          "uz": "Xonamni almashtirish mumkinmi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "The shower not working.",
+          "correct": "The shower isn't working.",
+          "note_uz": "isn't."
+        },
+        {
+          "incorrect": "There is no towels.",
+          "correct": "There are no towels.",
+          "note_uz": "are."
+        },
+        {
+          "incorrect": "Send someone now.",
+          "correct": "Could you send someone?",
+          "note_uz": "muloyim."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "shower / isn't / the / working",
+          "answer": "The shower isn't working."
+        },
+        {
+          "prompt": "send / could / someone / you",
+          "answer": "Could you send someone?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Reception, how can I help? B: The shower is leaking and the floor is wet. A: I'll send a technician in ten minutes. B: Thank you. Could you also bring more towels?",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B1_audio_p01_c.zip",
+      "file": "B1_U05_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Problem?",
+        "options": [
+          "Noise",
+          "No key",
+          "Leaking shower",
+          "No TV"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "leaking."
+      },
+      {
+        "q": "Technician in?",
+        "options": [
+          "Now",
+          "One hour",
+          "Tomorrow",
+          "Ten minutes"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "ten."
+      },
+      {
+        "q": "Also?",
+        "options": [
+          "More towels",
+          "Taxi",
+          "Key",
+          "Food"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "towels."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "There's a problem with the air conditioning.",
+        "uz": "Konditsionerda muammo bor."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Hello, this is room 305. I'm afraid there's a problem with the air conditioning.",
+      "There's a problem with the air conditioning.",
+      "The shower isn't working."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "Which room?",
+        "model_answer": "305."
+      },
+      {
+        "q": "What is not working?",
+        "model_answer": "The air conditioning."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: report hotel problems and request solutions"
+  },
+  "reading": {
+    "title": "A Hotel Review",
+    "text_en": "We stayed three nights in a hotel by the sea. The location was perfect, but the room wasn't as described. The air conditioning was noisy and the view was of a car park. We spoke to reception, and they moved us to a better room the next morning. The staff were friendly and apologised several times. I would stay there again, but I would book a sea-view room. Overall, I would recommend the hotel, but only if the management improves the first rooms it offers. The breakfast was excellent and the beach was only a short walk away, so we will probably consider returning.",
+    "text_uz": "Dengiz bo'yidagi mehmonxonada uch kecha qoldik. Joylashuvi mukammal edi, lekin xona tasvirdagidek emas edi. Konditsioner shovqinli va manzara avtoturargohga qaragan edi. Qabulxonaga aytdik va ular ertasi ertalab bizni yaxshiroq xonaga ko'chirishdi. Xodimlar do'stona edi va bir necha marta uzr so'rashdi. Yana qolardim, lekin dengiz manzarali xonani band qilardim. Umuman olganda, men bu mehmonxonani tavsiya qilardim, lekin faqat rahbariyat dastlab taklif qiladigan xonalarni yaxshilasa. Nonushta a'lo edi va plyaj yaqin joyda edi, shuning uchun qaytib kelishni o'ylab ko'rishimiz mumkin.",
+    "key_vocabulary": [
+      "location",
+      "staff",
+      "described"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A Hotel Review"
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Three.",
+        "answer": "Car park."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Moved.",
+        "answer": "Book a sea-view room."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B1_reading_v2_p03.zip",
+      "file": "B1_U05_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write a phone call (8 lines) between a guest and reception about two problems in a room.",
+    "model_answer": "Guest: Hello, this is room 210. The TV isn't working. Reception: I'm sorry. I'll send someone. Guest: Also, there's no hot water in the shower. Reception: We'll check it immediately. Guest: Could you give us extra pillows too? Reception: Of course. Guest: Thank you for your help. Reception: You're welcome.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "The shower not working.",
+      "There is no towels."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B1_U05_L03_MC1",
+        "q": "There ___ a problem with the shower.",
+        "options": [
+          "are",
+          "have",
+          "is",
+          "do"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "is."
+      },
+      {
+        "id": "B1_U05_L03_MC2",
+        "q": "There ___ no towels.",
+        "options": [
+          "do",
+          "is",
+          "was",
+          "are"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "are."
+      },
+      {
+        "id": "B1_U05_L03_MC3",
+        "q": "The tap ___ leaking.",
+        "options": [
+          "is",
+          "does",
+          "are",
+          "do"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "is."
+      },
+      {
+        "id": "B1_U05_L03_MC4",
+        "q": "___ you send someone?",
+        "options": [
+          "Are",
+          "Could",
+          "Have",
+          "Do"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Could."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B1_U05_L03_FB1",
+        "sentence": "The shower isn't ____.",
+        "answer": "working",
+        "explanation_uz": "working."
+      },
+      {
+        "id": "B1_U05_L03_FB2",
+        "sentence": "There are no ____.",
+        "answer": "towels",
+        "explanation_uz": "towels."
+      },
+      {
+        "id": "B1_U05_L03_FB3",
+        "sentence": "Is another room ____?",
+        "answer": "available",
+        "explanation_uz": "available."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B1_U05_L03_SB1",
+        "words": [
+          "There",
+          "is",
+          "a",
+          "problem",
+          "with",
+          "the",
+          "shower",
+          "."
+        ],
+        "answer": "There is a problem with the shower.",
+        "explanation_uz": "there is"
+      },
+      {
+        "id": "B1_U05_L03_SB2",
+        "words": [
+          "Could",
+          "you",
+          "send",
+          "someone",
+          "?"
+        ],
+        "answer": "Could you send someone?",
+        "explanation_uz": "request"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B1_U05_L03_TR1",
+        "direction": "en-uz",
+        "source": "The room is very noisy.",
+        "answer": "Xona juda shovqinli."
+      },
+      {
+        "id": "B1_U05_L03_TR2",
+        "direction": "uz-en",
+        "source": "Kalit kartam ishlamayapti.",
+        "answer": "My key card doesn't work."
+      }
+    ],
+    "listening_task": {
+      "id": "B1_U05_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B1_U05_L03_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B1_U05_L03_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Guest: Hello, this is room 210."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B1_U05_L03_RP1",
+      "scenario": "Phone",
+      "ai_role": "Receptionist",
+      "learner_role": "You",
+      "goal": "Report problems",
+      "useful_expressions": [
+        "There's a problem with ...",
+        "... isn't working",
+        "Could you ...?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "2 problems",
+        "polite requests"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B1_U05_L03_RP2",
+      "scenario": "Desk",
+      "ai_role": "Manager",
+      "learner_role": "You",
+      "goal": "Ask for compensation",
+      "useful_expressions": [
+        "I'd like to complain",
+        "It was ...",
+        "Would it be possible ...?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "clear reasons",
+        "calm tone"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "reception",
+      "air conditioning",
+      "towel",
+      "leak",
+      "noisy",
+      "view",
+      "key card",
+      "available",
+      "book",
+      "upgrade",
+      "fix",
+      "compensation"
+    ],
+    "main_grammar": "Polite complaints and requests in hotels.",
+    "useful_expressions": [
+      "There's a problem with the air conditioning.",
+      "The shower isn't working.",
+      "Could you send someone?"
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

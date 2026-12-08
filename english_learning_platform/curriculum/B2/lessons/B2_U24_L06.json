@@ -1,0 +1,795 @@
+{
+  "lesson_id": "B2_U24_L06",
+  "level": "B2",
+  "unit_id": "B2_U24",
+  "lesson_number": 6,
+  "title_en": "Task: Reading Documents",
+  "title_uz": "Vazifa: hujjatlarni o'qish",
+  "duration_minutes": 12,
+  "topic": "real-life task: reading a contract and instructions",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: real-life task: reading a contract and instructions",
+      "uz": "Grammatikani qo'llash: real-life task: reading a contract and instructions"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B2 skills",
+      "uz": "B2 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B2_U24_L05"
+  ],
+  "communication_outcome": "You can talk and write about: real-life task: reading a contract and instructions.",
+  "vocabulary": [
+    {
+      "vocab_id": "B2_U24_L06_V01",
+      "en": "agreement",
+      "ipa": "/əˈɡriːmənt/",
+      "pronunciation_uz": "egriment",
+      "uz": "shartnoma",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "real-life task: reading a contract and instructions",
+      "example_en": "Sign the agreement.",
+      "example_uz": "Shartnomani imzolang.",
+      "collocations": "legal agreement",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U24_L06_V02",
+      "en": "party",
+      "ipa": "/ˈpɑːti/",
+      "pronunciation_uz": "paati",
+      "uz": "tomon",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "real-life task: reading a contract and instructions",
+      "example_en": "The other party.",
+      "example_uz": "Boshqa tomon.",
+      "collocations": "contracting party",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U24_L06_V03",
+      "en": "tenant",
+      "ipa": "/ˈtenənt/",
+      "pronunciation_uz": "tenent",
+      "uz": "ijarachi",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "real-life task: reading a contract and instructions",
+      "example_en": "The tenant pays rent.",
+      "example_uz": "Ijarachi ijara haqini to'laydi.",
+      "collocations": "long-term tenant",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U24_L06_V04",
+      "en": "landlord",
+      "ipa": "/ˈlændlɔːd/",
+      "pronunciation_uz": "lendlood",
+      "uz": "uy egasi",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "real-life task: reading a contract and instructions",
+      "example_en": "Contact the landlord.",
+      "example_uz": "Uy egasiga murojaat qiling.",
+      "collocations": "private landlord",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U24_L06_V05",
+      "en": "deposit",
+      "ipa": "/dɪˈpɒzɪt/",
+      "pronunciation_uz": "dipozit",
+      "uz": "kafolat puli",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "real-life task: reading a contract and instructions",
+      "example_en": "Pay a deposit.",
+      "example_uz": "Kafolat puli to'lang.",
+      "collocations": "refundable deposit",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U24_L06_V06",
+      "en": "penalty",
+      "ipa": "/ˈpenəlti/",
+      "pronunciation_uz": "penelti",
+      "uz": "jarima",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "real-life task: reading a contract and instructions",
+      "example_en": "A late penalty.",
+      "example_uz": "Kechikish jarimasi.",
+      "collocations": "impose a penalty",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U24_L06_V07",
+      "en": "terminate",
+      "ipa": "/ˈtɜːmɪneɪt/",
+      "pronunciation_uz": "teemineyt",
+      "uz": "bekor qilmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "real-life task: reading a contract and instructions",
+      "example_en": "Terminate the contract.",
+      "example_uz": "Shartnomani bekor qiling.",
+      "collocations": "terminate immediately",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U24_L06_V08",
+      "en": "renew",
+      "ipa": "/rɪˈnjuː/",
+      "pronunciation_uz": "rinyuu",
+      "uz": "yangilamoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "real-life task: reading a contract and instructions",
+      "example_en": "Renew the lease.",
+      "example_uz": "Ijarani yangilang.",
+      "collocations": "renew annually",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U24_L06_V09",
+      "en": "comply",
+      "ipa": "/kəmˈplaɪ/",
+      "pronunciation_uz": "kemplay",
+      "uz": "rioya qilmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "real-life task: reading a contract and instructions",
+      "example_en": "Comply with rules.",
+      "example_uz": "Qoidalarga rioya qiling.",
+      "collocations": "comply with",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U24_L06_V10",
+      "en": "liable",
+      "ipa": "/ˈlaɪəbl/",
+      "pronunciation_uz": "layebl",
+      "uz": "javobgar",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "real-life task: reading a contract and instructions",
+      "example_en": "Liable for damage.",
+      "example_uz": "Zarar uchun javobgar.",
+      "collocations": "legally liable",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U24_L06_V11",
+      "en": "clause",
+      "ipa": "/klɔːz/",
+      "pronunciation_uz": "klooz",
+      "uz": "band",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "real-life task: reading a contract and instructions",
+      "example_en": "Read the clause.",
+      "example_uz": "Bandni o'qing.",
+      "collocations": "contract clause",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U24_L06_V12",
+      "en": "notice",
+      "ipa": "/ˈnəʊtɪs/",
+      "pronunciation_uz": "noutis",
+      "uz": "ogohlantirish",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "real-life task: reading a contract and instructions",
+      "example_en": "Give notice.",
+      "example_uz": "Ogohlantirish bering.",
+      "collocations": "written notice",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U24_L06_V13",
+      "en": "fee",
+      "ipa": "/fiː/",
+      "pronunciation_uz": "fii",
+      "uz": "to'lov",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "real-life task: reading a contract and instructions",
+      "example_en": "A monthly fee.",
+      "example_uz": "Oylik to'lov.",
+      "collocations": "pay a fee",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U24_L06_V14",
+      "en": "obligation",
+      "ipa": "/ˌɒblɪˈɡeɪʃn/",
+      "pronunciation_uz": "obligeyshn",
+      "uz": "majburiyat",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "real-life task: reading a contract and instructions",
+      "example_en": "Meet your obligations.",
+      "example_uz": "Majburiyatlaringizni bajaring.",
+      "collocations": "legal obligation",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A tenant asks about a rental agreement.",
+    "context_uz": "Ijarachi ijara shartnomasi haqida so'raydi.",
+    "speakers": [
+      {
+        "name": "Tenant",
+        "role": "tenant"
+      },
+      {
+        "name": "Agent",
+        "role": "letting agent"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Tenant",
+        "en": "Could you explain clause five of the agreement?",
+        "uz": "Shartnomaning beshinchi bandini tushuntira olasizmi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Agent",
+        "en": "It says the rent shall be paid on the first of each month.",
+        "uz": "Unda ijara haqi har oyning birinchi kuni to'lanishi shart deyilgan."
+      },
+      {
+        "line": 3,
+        "speaker": "Tenant",
+        "en": "What happens in the event of late payment?",
+        "uz": "To'lov kechiksa nima bo'ladi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Agent",
+        "en": "A penalty applies, and the landlord may terminate the agreement.",
+        "uz": "Jarima qo'llanadi va uy egasi shartnomani bekor qilishi mumkin."
+      },
+      {
+        "line": 5,
+        "speaker": "Tenant",
+        "en": "And the deposit?",
+        "uz": "Kafolat puli-chi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Agent",
+        "en": "It is refundable provided that the flat is left undamaged.",
+        "uz": "Xonadon shikastlanmagan holda topshirilsa, qaytariladi."
+      }
+    ],
+    "key_expressions": [
+      "Could you explain clause five of the agreement?",
+      "What happens in the event of late payment?",
+      "And the deposit?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is clause five about?",
+        "answer": "Rent payment."
+      },
+      {
+        "q": "What if payment is late?",
+        "answer": "A penalty applies."
+      },
+      {
+        "q": "When is the deposit refunded?",
+        "answer": "If no damage."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B2_G542",
+      "pattern": "understanding formal documents: legal and instruction language, passive and conditional structures",
+      "explanation_uz": "Rasmiy hujjat tili: shall/must (majburiyat), may (ruxsat), provided that, in the event of, failing which, hereby, party. Passiv ko'p ishlatiladi: The fee is payable within 30 days.",
+      "forms": {
+        "positive": "The fee shall be paid within thirty days.",
+        "negative": "The tenant may not sublet the flat.",
+        "question": "What happens in the event of late payment?"
+      },
+      "examples": [
+        {
+          "en": "The fee shall be paid within thirty days.",
+          "uz": "To'lov o'ttiz kun ichida to'lanishi shart."
+        },
+        {
+          "en": "In the event of late payment, a penalty applies.",
+          "uz": "To'lov kechiksa, jarima qo'llanadi."
+        },
+        {
+          "en": "Either party may terminate this agreement.",
+          "uz": "Har bir tomon bu shartnomani bekor qilishi mumkin."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "The fee shall pay within 30 days.",
+          "correct": "The fee shall be paid within 30 days.",
+          "note_uz": "passiv."
+        },
+        {
+          "incorrect": "In event of delay, a fine applies.",
+          "correct": "In the event of delay, a fine applies.",
+          "note_uz": "the."
+        },
+        {
+          "incorrect": "The tenant not may sublet.",
+          "correct": "The tenant may not sublet.",
+          "note_uz": "tartib."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "event / in / the / of / delay",
+          "answer": "in the event of delay"
+        },
+        {
+          "prompt": "be / shall / paid / the / fee",
+          "answer": "the fee shall be paid"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "It says the rent shall be paid on the first of each month. A penalty applies, and the landlord may terminate the agreement. It is refundable provided that the flat is left undamaged.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B2_audio_p06_c.zip",
+      "file": "B2_U24_L06_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Rent due?",
+        "options": [
+          "Last of year",
+          "Never",
+          "Daily",
+          "First of month"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "first."
+      },
+      {
+        "q": "Late payment?",
+        "options": [
+          "Penalty",
+          "Prize",
+          "Thanks",
+          "Nothing"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "penalty."
+      },
+      {
+        "q": "Deposit?",
+        "options": [
+          "Doubled",
+          "Refundable",
+          "Free",
+          "Lost"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "refundable."
+      },
+      {
+        "q": "Who may terminate?",
+        "options": [
+          "Postman",
+          "Neighbour",
+          "Landlord",
+          "Child"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "landlord."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "The fee shall be paid within thirty days.",
+        "uz": "To'lov o'ttiz kun ichida to'lanishi shart."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Could you explain clause five of the agreement?",
+      "The ... shall be ...",
+      "In the event of ..., ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What is clause five about?",
+        "model_answer": "Rent payment."
+      },
+      {
+        "q": "What if payment is late?",
+        "model_answer": "A penalty applies."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: understand a formal agreement"
+  },
+  "reading": {
+    "title": "Reading the Small Print",
+    "text_en": "Contracts are written in formal, precise language. Obligations are expressed with shall or must, while permission is expressed with may. Passive constructions are common, for instance, notice shall be given in writing. Phrases such as in the event of and provided that introduce conditions. Before signing any agreement, read every clause carefully, note any penalties or deadlines and ask about anything you do not understand. Failure to comply with the terms may make you legally liable. If a clause seems unclear, it is wise to ask a lawyer or an experienced adviser to explain it. Keep a signed copy of the agreement in a safe place and write down any later changes. Taking these precautions can prevent costly disputes in the future.",
+    "text_uz": "Shartnomalar rasmiy va aniq tilda yoziladi. Majburiyat shall yoki must bilan, ruxsat esa may bilan ifodalanadi. Passiv tuzilmalar ko'p uchraydi, masalan, notice shall be given in writing. In the event of va provided that kabi iboralar shartlarni kiritadi. Har qanday shartnomani imzolashdan oldin har bir bandni diqqat bilan o'qing, jarima yoki muddatlarni belgilang va tushunmaganingiz haqida so'rang. Shartlarga rioya qilmaslik sizni qonuniy javobgar qilishi mumkin. Agar biror band tushunarsiz bo'lsa, huquqshunos yoki tajribali maslahatchidan uni tushuntirib berishni so'rash oqilona. Kelishuvning imzolangan nusxasini xavfsiz joyda saqlang va keyingi o'zgarishlarni yozib qo'ying. Bu ehtiyot choralari kelajakda qimmatga tushadigan nizolarning oldini olishi mumkin.",
+    "key_vocabulary": [
+      "obligations",
+      "permission",
+      "liable"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Contracts."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "How is language written?",
+        "answer": "Formal and precise."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What expresses obligation?",
+        "answer": "Shall or must."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B2_reading_v2_p11.zip",
+      "file": "B2_U24_L06_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 5 sentences explaining terms of an agreement.",
+    "model_answer": "The rent shall be paid monthly. The tenant may not sublet. A penalty applies to late payment. Notice must be given in writing. The deposit is refundable provided that there is no damage.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "The fee shall pay within 30 days.",
+      "In event of delay, a fine applies."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B2_U24_L06_MC1",
+        "q": "The rent ___ be paid monthly.",
+        "options": [
+          "may",
+          "might",
+          "can",
+          "shall"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "obligation."
+      },
+      {
+        "id": "B2_U24_L06_MC2",
+        "q": "The tenant ___ not sublet.",
+        "options": [
+          "may",
+          "is",
+          "shall to",
+          "does"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "may not."
+      },
+      {
+        "id": "B2_U24_L06_MC3",
+        "q": "In the ___ of delay, a fine applies.",
+        "options": [
+          "case of",
+          "event",
+          "time",
+          "way"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "in the event of."
+      },
+      {
+        "id": "B2_U24_L06_MC4",
+        "q": "Notice ___ be given in writing.",
+        "options": [
+          "can",
+          "will to",
+          "must",
+          "might"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "must."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B2_U24_L06_FB1",
+        "sentence": "The rent ____ be paid monthly. (shall)",
+        "answer": "shall",
+        "explanation_uz": "shall."
+      },
+      {
+        "id": "B2_U24_L06_FB2",
+        "sentence": "In the ____ of delay, a fine applies. (event)",
+        "answer": "event",
+        "explanation_uz": "event."
+      },
+      {
+        "id": "B2_U24_L06_FB3",
+        "sentence": "The deposit is refundable ____ that no damage occurs. (provided)",
+        "answer": "provided",
+        "explanation_uz": "provided."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B2_U24_L06_SB1",
+        "words": [
+          "The",
+          "rent",
+          "shall",
+          "be",
+          "paid",
+          "monthly",
+          "."
+        ],
+        "answer": "The rent shall be paid monthly.",
+        "explanation_uz": "shall"
+      },
+      {
+        "id": "B2_U24_L06_SB2",
+        "words": [
+          "The",
+          "tenant",
+          "may",
+          "not",
+          "sublet",
+          "."
+        ],
+        "answer": "The tenant may not sublet.",
+        "explanation_uz": "may not"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B2_U24_L06_TR1",
+        "direction": "en-uz",
+        "source": "Notice shall be given in writing.",
+        "answer": "Ogohlantirish yozma ravishda berilishi shart."
+      },
+      {
+        "id": "B2_U24_L06_TR2",
+        "direction": "uz-en",
+        "source": "Kechiksa, jarima qo'llanadi.",
+        "answer": "In the event of delay, a penalty applies."
+      }
+    ],
+    "listening_task": {
+      "id": "B2_U24_L06_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B2_U24_L06_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B2_U24_L06_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "The rent shall be paid monthly."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B2_U24_L06_RP1",
+      "scenario": "Agency",
+      "ai_role": "Tenant",
+      "learner_role": "You",
+      "goal": "Ask about the contract",
+      "useful_expressions": [
+        "clause",
+        "in the event of",
+        "deposit"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "polite"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B2_U24_L06_RP2",
+      "scenario": "Agency",
+      "ai_role": "Agent",
+      "learner_role": "You",
+      "goal": "Explain terms",
+      "useful_expressions": [
+        "shall",
+        "may",
+        "provided that"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "agreement",
+      "party",
+      "tenant",
+      "landlord",
+      "deposit",
+      "penalty",
+      "terminate",
+      "renew",
+      "comply",
+      "liable",
+      "clause",
+      "notice",
+      "fee",
+      "obligation"
+    ],
+    "main_grammar": "reading contracts and formal instructions.",
+    "useful_expressions": [
+      "The ... shall be ...",
+      "In the event of ..., ...",
+      "... provided that ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

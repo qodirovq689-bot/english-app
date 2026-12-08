@@ -1,0 +1,748 @@
+{
+  "lesson_id": "A2_U20_L03",
+  "level": "A2",
+  "unit_id": "A2_U20",
+  "lesson_number": 3,
+  "title_en": "Can I Have the Menu, Please?",
+  "title_uz": "Menyuni ko'rsam bo'ladimi?",
+  "duration_minutes": 12,
+  "topic": "Real-life task: ordering food and shopping",
+  "learning_objectives": [
+    {
+      "en": "Review and use: real-life task: ordering food and shopping",
+      "uz": "Takrorlash va qo'llash: real-life task: ordering food and shopping"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your A1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "A2_U20_L02"
+  ],
+  "communication_outcome": "You can handle a real-life situation: real-life task: ordering food and shopping.",
+  "vocabulary": [
+    {
+      "vocab_id": "A2_U20_L03_V01",
+      "en": "menu",
+      "ipa": "/ˈmenjuː/",
+      "pronunciation_uz": "menyu",
+      "uz": "menyu",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Real-life task: ordering food and shopping",
+      "example_en": "Can I see the menu?",
+      "example_uz": "Menyuni ko'rsam bo'ladimi?",
+      "collocations": "a lunch menu",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U20_L03_V02",
+      "en": "starter",
+      "ipa": "/ˈstɑːtə/",
+      "pronunciation_uz": "staate",
+      "uz": "birinchi taom",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Real-life task: ordering food and shopping",
+      "example_en": "I'll have soup as a starter.",
+      "example_uz": "Birinchi taom sifatida sho'rva olaman.",
+      "collocations": "a light starter",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U20_L03_V03",
+      "en": "main course",
+      "ipa": "/meɪn kɔːs/",
+      "pronunciation_uz": "meyn koos",
+      "uz": "asosiy taom",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Real-life task: ordering food and shopping",
+      "example_en": "The main course is fish.",
+      "example_uz": "Asosiy taom baliq.",
+      "collocations": "a main course",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U20_L03_V04",
+      "en": "dessert",
+      "ipa": "/dɪˈzɜːt/",
+      "pronunciation_uz": "dizort",
+      "uz": "shirinlik",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Real-life task: ordering food and shopping",
+      "example_en": "Do you want dessert?",
+      "example_uz": "Shirinlik xohlaysizmi?",
+      "collocations": "a sweet dessert",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U20_L03_V05",
+      "en": "waiter",
+      "ipa": "/ˈweɪtə/",
+      "pronunciation_uz": "weyte",
+      "uz": "ofitsiant",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Real-life task: ordering food and shopping",
+      "example_en": "Call the waiter.",
+      "example_uz": "Ofitsiantni chaqiring.",
+      "collocations": "a waiter",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U20_L03_V06",
+      "en": "order",
+      "ipa": "/ˈɔːdə/",
+      "pronunciation_uz": "oode",
+      "uz": "buyurtma bermoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Real-life task: ordering food and shopping",
+      "example_en": "Are you ready to order?",
+      "example_uz": "Buyurtma berishga tayyormisiz?",
+      "collocations": "order food",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U20_L03_V07",
+      "en": "bill",
+      "ipa": "/bɪl/",
+      "pronunciation_uz": "bil",
+      "uz": "hisob",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Real-life task: ordering food and shopping",
+      "example_en": "Could I have the bill?",
+      "example_uz": "Hisobni olsam bo'ladimi?",
+      "collocations": "pay the bill",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U20_L03_V08",
+      "en": "tip",
+      "ipa": "/tɪp/",
+      "pronunciation_uz": "tip",
+      "uz": "choy puli",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Real-life task: ordering food and shopping",
+      "example_en": "Leave a tip.",
+      "example_uz": "Choy puli qoldiring.",
+      "collocations": "a generous tip",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U20_L03_V09",
+      "en": "vegetarian",
+      "ipa": "/ˌvedʒəˈteəriən/",
+      "pronunciation_uz": "vedjeteriyen",
+      "uz": "vegetarian",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Real-life task: ordering food and shopping",
+      "example_en": "I'm vegetarian.",
+      "example_uz": "Men vegetarianman.",
+      "collocations": "a vegetarian dish",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U20_L03_V10",
+      "en": "fresh",
+      "ipa": "/freʃ/",
+      "pronunciation_uz": "fresh",
+      "uz": "yangi",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Real-life task: ordering food and shopping",
+      "example_en": "The fish is fresh.",
+      "example_uz": "Baliq yangi.",
+      "collocations": "fresh bread",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U20_L03_V11",
+      "en": "receipt",
+      "ipa": "/rɪˈsiːt/",
+      "pronunciation_uz": "risiit",
+      "uz": "chek",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Real-life task: ordering food and shopping",
+      "example_en": "Could I have a receipt?",
+      "example_uz": "Chek olsam bo'ladimi?",
+      "collocations": "keep the receipt",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U20_L03_V12",
+      "en": "recommend",
+      "ipa": "/ˌrekəˈmend/",
+      "pronunciation_uz": "rekemend",
+      "uz": "tavsiya qilmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Real-life task: ordering food and shopping",
+      "example_en": "What do you recommend?",
+      "example_uz": "Nimani tavsiya qilasiz?",
+      "collocations": "highly recommend",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A couple orders a meal in a restaurant.",
+    "context_uz": "Er-xotin restoranda ovqat buyurtma qiladi.",
+    "speakers": [
+      {
+        "name": "Waiter",
+        "role": "waiter"
+      },
+      {
+        "name": "Ana",
+        "role": "customer"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Waiter",
+        "en": "Good evening. Are you ready to order?",
+        "uz": "Xayrli kech. Buyurtma berishga tayyormisiz?"
+      },
+      {
+        "line": 2,
+        "speaker": "Ana",
+        "en": "Yes. I'd like some soup as a starter, please. Is there any bread?",
+        "uz": "Ha. Birinchi taom sifatida sho'rva olmoqchiman. Non bormi?"
+      },
+      {
+        "line": 3,
+        "speaker": "Waiter",
+        "en": "Yes, we have fresh bread. And for the main course?",
+        "uz": "Ha, yangi non bor. Asosiy taom-chi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Ana",
+        "en": "What do you recommend? I'm vegetarian, so no meat.",
+        "uz": "Nimani tavsiya qilasiz? Men vegetarianman, shuning uchun go'shtsiz."
+      },
+      {
+        "line": 5,
+        "speaker": "Waiter",
+        "en": "The vegetable pasta is very good. It's bigger and cheaper than the fish.",
+        "uz": "Sabzavotli pasta juda yaxshi. U baliqdan kattaroq va arzonroq."
+      },
+      {
+        "line": 6,
+        "speaker": "Ana",
+        "en": "I'll have that. And could I have the bill later, please?",
+        "uz": "Shuni olaman. Hisobni keyinroq bersangiz bo'ladimi?"
+      }
+    ],
+    "key_expressions": [
+      "Are you ready to order?",
+      "I'd like some soup.",
+      "Could I have the bill?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What does Ana order first?",
+        "answer": "Soup."
+      },
+      {
+        "q": "Is she vegetarian?",
+        "answer": "Yes."
+      },
+      {
+        "q": "Which is cheaper?",
+        "answer": "The pasta."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A2_G155",
+      "pattern": "Review: countable/uncountable, much/many, some/any, polite requests, comparatives in shopping and restaurants.",
+      "explanation_uz": "Takrorlash: Can I have a table for two? I'd like some soup and a salad. How much is it? Is there any bread? How many people? Which is cheaper? The pizza is bigger than the burger. Could I have the bill, please?",
+      "forms": {
+        "positive": "I'd like some soup. The pizza is bigger.",
+        "negative": "We don't have any bread.",
+        "question": "How much is it? Is there any bread?"
+      },
+      "examples": [
+        {
+          "en": "I'd like some soup and a salad.",
+          "uz": "Sho'rva va salat olmoqchiman."
+        },
+        {
+          "en": "How much is the pizza?",
+          "uz": "Pitsa qancha?"
+        },
+        {
+          "en": "Which is cheaper, the soup or the salad?",
+          "uz": "Qaysi biri arzonroq, sho'rvami yoki salatmi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I'd like a soup.",
+          "correct": "I'd like some soup.",
+          "note_uz": "uncountable: some."
+        },
+        {
+          "incorrect": "How many is the pizza?",
+          "correct": "How much is the pizza?",
+          "note_uz": "how much - narx."
+        },
+        {
+          "incorrect": "The pizza is more big.",
+          "correct": "The pizza is bigger.",
+          "note_uz": "big - bigger."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "like / I'd / soup / some",
+          "answer": "I'd like some soup."
+        },
+        {
+          "prompt": "is / how / pizza / much / the",
+          "answer": "How much is the pizza?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: How much is this bag? B: It's forty dollars. A: That's too expensive. Do you have a cheaper one? B: Yes, this one is twenty-five. A: I'll take it.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A2_audio_p04_c.zip",
+      "file": "A2_U20_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "First price?",
+        "options": [
+          "$4",
+          "$14",
+          "$25",
+          "$40"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "forty."
+      },
+      {
+        "q": "Problem?",
+        "options": [
+          "Too dear",
+          "Too small",
+          "Too old",
+          "Too big"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "too expensive."
+      },
+      {
+        "q": "Choice?",
+        "options": [
+          "Bigger",
+          "Cheaper one",
+          "Same",
+          "None"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "cheaper."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "I'd like some soup and a salad.",
+        "uz": "Sho'rva va salat olmoqchiman."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Good evening. Are you ready to order?",
+      "I'd like some soup.",
+      "How much is it?"
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What does Ana order first?",
+        "model_answer": "Soup."
+      },
+      {
+        "q": "Is she vegetarian?",
+        "model_answer": "Yes."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: order food and shop politely"
+  },
+  "reading": {
+    "title": "At the Restaurant",
+    "text_en": "Last night we went to a new restaurant. The waiter brought the menu and recommended the fish, which was fresh and delicious. We ordered soup, a main course and dessert. There wasn't much bread, but the service was fast. The bill was cheaper than we expected, so we left a good tip. The restaurant was busy but the room was warm and nice. We will certainly go there again with our friends.",
+    "text_uz": "Kecha yangi restoranga bordik. Ofitsiant menyuni olib kelib, yangi va mazali baliqni tavsiya qildi. Sho'rva, asosiy taom va shirinlik buyurtma berdik. Non ko'p emasdi, lekin xizmat tez edi. Hisob o'ylaganimizdan arzon chiqdi, shuning uchun yaxshi choy puli qoldirdik. Restoran gavjum edi, lekin xona iliq va chiroyli edi. Biz do'stlarimiz bilan albatta yana u yerga boramiz.",
+    "key_vocabulary": [
+      "recommended",
+      "service",
+      "expected"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "At the restaurant."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What did the waiter recommend?",
+        "answer": "The fish."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Was the bill cheap?",
+        "answer": "Cheaper than expected."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A2_reading_v2_p09.zip",
+      "file": "A2_U20_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write a restaurant dialogue (8 lines).",
+    "model_answer": "Waiter: Are you ready to order? Customer: Yes. I'd like some soup. Waiter: And for the main course? Customer: What do you recommend? Waiter: The chicken is very good. Customer: OK. Is there any rice? Waiter: Yes. Customer: Could I have the bill, please?",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "I'd like a soup.",
+      "How many is the pizza?"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A2_U20_L03_MC1",
+        "q": "I'd like ___ soup.",
+        "options": [
+          "many",
+          "a",
+          "any",
+          "some"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "some."
+      },
+      {
+        "id": "A2_U20_L03_MC2",
+        "q": "How ___ is the pizza?",
+        "options": [
+          "much",
+          "far",
+          "long",
+          "many"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "much."
+      },
+      {
+        "id": "A2_U20_L03_MC3",
+        "q": "The pasta is ___ than the fish.",
+        "options": [
+          "cheapest",
+          "cheaper",
+          "more cheap",
+          "cheap"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "cheaper."
+      },
+      {
+        "id": "A2_U20_L03_MC4",
+        "q": "___ I have the bill, please?",
+        "options": [
+          "Do",
+          "Did",
+          "Could",
+          "Are"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Could."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A2_U20_L03_FB1",
+        "sentence": "I'd like ____ soup.",
+        "answer": "some",
+        "explanation_uz": "some."
+      },
+      {
+        "id": "A2_U20_L03_FB2",
+        "sentence": "How ____ is it?",
+        "answer": "much",
+        "explanation_uz": "much."
+      },
+      {
+        "id": "A2_U20_L03_FB3",
+        "sentence": "It's ____ than the fish.",
+        "answer": "cheaper",
+        "explanation_uz": "cheaper."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A2_U20_L03_SB1",
+        "words": [
+          "I'd",
+          "like",
+          "some",
+          "soup",
+          "."
+        ],
+        "answer": "I'd like some soup.",
+        "explanation_uz": "some + uncountable"
+      },
+      {
+        "id": "A2_U20_L03_SB2",
+        "words": [
+          "How",
+          "much",
+          "is",
+          "the",
+          "pizza",
+          "?"
+        ],
+        "answer": "How much is the pizza?",
+        "explanation_uz": "How much + is"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A2_U20_L03_TR1",
+        "direction": "en-uz",
+        "source": "What do you recommend?",
+        "answer": "Nimani tavsiya qilasiz?"
+      },
+      {
+        "id": "A2_U20_L03_TR2",
+        "direction": "uz-en",
+        "source": "Hisobni olsam bo'ladimi?",
+        "answer": "Could I have the bill?"
+      }
+    ],
+    "listening_task": {
+      "id": "A2_U20_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "A2_U20_L03_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "A2_U20_L03_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Waiter: Are you ready to order? Customer: Yes."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A2_U20_L03_RP1",
+      "scenario": "Restaurant",
+      "ai_role": "Customer",
+      "learner_role": "You",
+      "goal": "Order a meal",
+      "useful_expressions": [
+        "I'd like some ...",
+        "Is there any ...?",
+        "Could I have the bill?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "ordered 3 items",
+        "asked a question"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A2_U20_L03_RP2",
+      "scenario": "Shop",
+      "ai_role": "Customer",
+      "learner_role": "You",
+      "goal": "Compare prices",
+      "useful_expressions": [
+        "How much is ...?",
+        "It's too ...",
+        "Do you have a cheaper ...?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked price",
+        "compared items"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "menu",
+      "starter",
+      "main course",
+      "dessert",
+      "waiter",
+      "order",
+      "bill",
+      "tip",
+      "vegetarian",
+      "fresh",
+      "receipt",
+      "recommend"
+    ],
+    "main_grammar": "ordering food and shopping with countable/uncountable and comparatives.",
+    "useful_expressions": [
+      "I'd like some soup.",
+      "How much is it?",
+      "Could I have the bill?"
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

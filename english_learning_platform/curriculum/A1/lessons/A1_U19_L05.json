@@ -1,0 +1,724 @@
+{
+  "lesson_id": "A1_U19_L05",
+  "level": "A1",
+  "unit_id": "A1_U19",
+  "lesson_number": 5,
+  "title_en": "Let's Go to the Park",
+  "title_uz": "Bog'ga boraylik",
+  "duration_minutes": 12,
+  "topic": "Making suggestions",
+  "learning_objectives": [
+    {
+      "en": "Make suggestions with Let's / How about / Shall we",
+      "uz": "Let's / How about / Shall we bilan taklif berish"
+    },
+    {
+      "en": "Agree and disagree politely",
+      "uz": "Muloyim rozi bo'lish va rad etish"
+    },
+    {
+      "en": "Choose an activity together",
+      "uz": "Birgalikda mashg'ulot tanlash"
+    }
+  ],
+  "prerequisites": [
+    "A1_U19_L04"
+  ],
+  "communication_outcome": "You can suggest activities and decide together.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U19_L05_V01",
+      "en": "let's",
+      "ipa": "/lets/",
+      "pronunciation_uz": "lets",
+      "uz": "...ylik",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Making suggestions",
+      "example_en": "Let's go to the park.",
+      "example_uz": "Bog'ga boraylik.",
+      "collocations": "let's go",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U19_L05_V02",
+      "en": "how about",
+      "ipa": "/haʊ əˈbaʊt/",
+      "pronunciation_uz": "xau ebaut",
+      "uz": "...-chi? (taklif)",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Making suggestions",
+      "example_en": "How about a picnic?",
+      "example_uz": "Piknik-chi?",
+      "collocations": "how about you",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U19_L05_V03",
+      "en": "shall we",
+      "ipa": "/ʃæl wiː/",
+      "pronunciation_uz": "shel wii",
+      "uz": "...maymizmi?",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Making suggestions",
+      "example_en": "Shall we go swimming?",
+      "example_uz": "Suzgani bormaymizmi?",
+      "collocations": "shall we go",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U19_L05_V04",
+      "en": "good idea",
+      "ipa": "/ɡʊd aɪˈdɪə/",
+      "pronunciation_uz": "gud aydiye",
+      "uz": "yaxshi fikr",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Making suggestions",
+      "example_en": "That's a good idea.",
+      "example_uz": "Bu yaxshi fikr.",
+      "collocations": "a good idea",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U19_L05_V05",
+      "en": "boring",
+      "ipa": "/ˈbɔːrɪŋ/",
+      "pronunciation_uz": "booring",
+      "uz": "zerikarli",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Making suggestions",
+      "example_en": "That's boring.",
+      "example_uz": "Bu zerikarli.",
+      "collocations": "a boring film",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U19_L05_V06",
+      "en": "fun",
+      "ipa": "/fʌn/",
+      "pronunciation_uz": "fan",
+      "uz": "qiziqarli, maza",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Making suggestions",
+      "example_en": "It's fun!",
+      "example_uz": "Qiziq!",
+      "collocations": "have fun",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U19_L05_V07",
+      "en": "picnic",
+      "ipa": "/ˈpɪknɪk/",
+      "pronunciation_uz": "piknik",
+      "uz": "piknik",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Making suggestions",
+      "example_en": "We have a picnic.",
+      "example_uz": "Biz piknik qilamiz.",
+      "collocations": "go on a picnic",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U19_L05_V08",
+      "en": "museum",
+      "ipa": "/mjuˈziːəm/",
+      "pronunciation_uz": "myuziiem",
+      "uz": "muzey",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Making suggestions",
+      "example_en": "Let's visit the museum.",
+      "example_uz": "Muzeyga boraylik.",
+      "collocations": "a history museum",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U19_L05_V09",
+      "en": "bowling",
+      "ipa": "/ˈbəʊlɪŋ/",
+      "pronunciation_uz": "bouling",
+      "uz": "boulling",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Making suggestions",
+      "example_en": "Let's go bowling.",
+      "example_uz": "Boulling o'ynaylik.",
+      "collocations": "go bowling",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U19_L05_V10",
+      "en": "instead",
+      "ipa": "/ɪnˈsted/",
+      "pronunciation_uz": "insted",
+      "uz": "o'rniga",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Making suggestions",
+      "example_en": "Let's go to the park instead.",
+      "example_uz": "Uning o'rniga bog'ga boraylik.",
+      "collocations": "instead of",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Three friends choose an activity for Saturday.",
+    "context_uz": "Uch do'st shanba kuni uchun mashg'ulot tanlamoqda.",
+    "speakers": [
+      {
+        "name": "Ali",
+        "role": "friend"
+      },
+      {
+        "name": "Madina",
+        "role": "friend"
+      },
+      {
+        "name": "Bobur",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Ali",
+        "en": "What shall we do on Saturday?",
+        "uz": "Shanba kuni nima qilamiz?"
+      },
+      {
+        "line": 2,
+        "speaker": "Madina",
+        "en": "Let's go to the park and have a picnic.",
+        "uz": "Bog'ga borib piknik qilaylik."
+      },
+      {
+        "line": 3,
+        "speaker": "Bobur",
+        "en": "I don't like picnics. How about going bowling?",
+        "uz": "Men piknikni yoqtirmayman. Boulling o'ynasak-chi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Ali",
+        "en": "That's a good idea, but it's expensive.",
+        "uz": "Bu yaxshi fikr, lekin qimmat."
+      },
+      {
+        "line": 5,
+        "speaker": "Madina",
+        "en": "Shall we visit the museum instead?",
+        "uz": "Uning o'rniga muzeyga bormaymizmi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Bobur",
+        "en": "OK, that sounds fun. Let's go there.",
+        "uz": "Mayli, qiziq eshitiladi. Boraylik."
+      }
+    ],
+    "key_expressions": [
+      "Let's go to the park.",
+      "How about going bowling?",
+      "Shall we visit the museum?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What does Madina suggest first?",
+        "answer": "A picnic in the park."
+      },
+      {
+        "q": "Why not bowling?",
+        "answer": "It's expensive."
+      },
+      {
+        "q": "What do they choose?",
+        "answer": "The museum."
+      }
+    ],
+    "shadowing_task": "Say: Let's go to the museum. How about going on Saturday?"
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G149",
+      "pattern": "Let's + verb. How about + verb-ing/noun? Shall we + verb?",
+      "explanation_uz": "Taklif: Let's go (boraylik). How about going to the park? (bog'ga bormaymizmi?). Shall we go? (boramizmi?). Rozi bo'lish: Good idea! / OK. / Sounds great. Rad etish: I don't like ... / Sorry, I can't. / How about ... instead? How about dan keyin fe'l-ing yoki ot: How about swimming? How about a picnic? Let's dan keyin asosiy fe'l.",
+      "forms": {
+        "positive": "Let's go to the park. How about a picnic?",
+        "negative": "Let's not go by bus.",
+        "question": "Shall we go to the museum? How about swimming?"
+      },
+      "examples": [
+        {
+          "en": "Let's play football.",
+          "uz": "Futbol o'ynaylik."
+        },
+        {
+          "en": "How about going to the cinema?",
+          "uz": "Kinoga bormaymizmi?"
+        },
+        {
+          "en": "Shall we have lunch?",
+          "uz": "Tushlik qilamizmi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Let's to go.",
+          "correct": "Let's go.",
+          "note_uz": "Let's + asosiy fe'l."
+        },
+        {
+          "incorrect": "How about go?",
+          "correct": "How about going?",
+          "note_uz": "How about + -ing."
+        },
+        {
+          "incorrect": "Shall we to eat?",
+          "correct": "Shall we eat?",
+          "note_uz": "shall + asosiy fe'l."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "let's / go / park",
+          "answer": "Let's go to the park."
+        },
+        {
+          "prompt": "how / about / swim",
+          "answer": "How about swimming?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: What shall we do this evening? B: How about watching a film? A: I watched a film yesterday. B: Let's go for a walk then. A: Good idea! It's a nice evening.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U19_L05_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What does B suggest first?",
+        "options": [
+          "Watching a film",
+          "A walk",
+          "Bowling",
+          "A picnic"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "watching a film."
+      },
+      {
+        "q": "Why does A say no?",
+        "options": [
+          "It's expensive",
+          "He watched a film yesterday",
+          "He's tired",
+          "It's raining"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "watched yesterday."
+      },
+      {
+        "q": "What do they decide?",
+        "options": [
+          "Go bowling",
+          "Stay home",
+          "Go for a walk",
+          "Watch a film"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "go for a walk."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "then",
+        "uz": "unda"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Let's go.",
+      "How about going to the park?",
+      "Shall we visit the museum?",
+      "Good idea!",
+      "That sounds fun."
+    ],
+    "pronunciation_focus": "'shall' - shel. 'museum' - myu-ZII-em. 'bowling' - BOU-ling.",
+    "question_answer": [
+      {
+        "q": "What shall we do?",
+        "model_answer": "Let's go to the park."
+      },
+      {
+        "q": "How about a picnic?",
+        "model_answer": "Good idea!"
+      }
+    ],
+    "sentence_construction": [
+      "Make 5 suggestions.",
+      "Agree and disagree."
+    ],
+    "short_monologue": "Role-play: three friends choose an activity (10 lines).",
+    "ai_tutor_conversation": "The AI tutor is a friend. Suggest activities and decide together."
+  },
+  "reading": {
+    "title": "What Shall We Do?",
+    "text_en": "The friends cannot decide what to do on Saturday. Madina wants to have a picnic, but Bobur doesn't like picnics. Ali says bowling is a good idea but it's expensive. Finally they choose to visit the museum. They are all happy with the plan.",
+    "text_uz": "Do'stlar shanba kuni nima qilishni hal qila olishmaydi. Madina piknik qilmoqchi, lekin Bobur piknikni yoqtirmaydi. Ali boulling yaxshi fikr, lekin qimmat deydi. Oxirida ular muzeyga borishni tanlashadi. Hamma reja bilan xursand.",
+    "key_vocabulary": [
+      "decide",
+      "finally",
+      "expensive"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Friends choosing an activity."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does Bobur not like?",
+        "answer": "Picnics."
+      },
+      {
+        "q": "What do they choose?",
+        "answer": "The museum."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Are they happy?",
+        "answer": "Yes, they are."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U19_L05_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Do'stingizga 6 ta taklif yozing (Let's, How about, Shall we).",
+    "model_answer": "Let's go to the park. How about going to the cinema? Shall we have lunch together? Let's play football. How about a picnic? Shall we visit the museum?",
+    "assessment_criteria": [
+      "Uses 3 structures",
+      "6 suggestions"
+    ],
+    "common_mistakes": [
+      "Let's to go",
+      "How about go"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U19_L05_MC1",
+        "q": "Let's ___ to the park.",
+        "options": [
+          "go",
+          "going",
+          "to go",
+          "goes"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Let's go."
+      },
+      {
+        "id": "A1_U19_L05_MC2",
+        "q": "How about ___?",
+        "options": [
+          "swims",
+          "swimming",
+          "to swim",
+          "swim"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "How about swimming."
+      },
+      {
+        "id": "A1_U19_L05_MC3",
+        "q": "___ we visit the museum?",
+        "options": [
+          "Will to",
+          "Are",
+          "Shall",
+          "Do"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Shall we."
+      },
+      {
+        "id": "A1_U19_L05_MC4",
+        "q": "That's a ___ idea.",
+        "options": [
+          "best",
+          "goodly",
+          "well",
+          "good"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "good idea."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U19_L05_FB1",
+        "sentence": "____ go to the park.",
+        "answer": "Let's",
+        "explanation_uz": "Let's."
+      },
+      {
+        "id": "A1_U19_L05_FB2",
+        "sentence": "How ____ a picnic?",
+        "answer": "about",
+        "explanation_uz": "How about."
+      },
+      {
+        "id": "A1_U19_L05_FB3",
+        "sentence": "____ we eat?",
+        "answer": "Shall",
+        "explanation_uz": "Shall we."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U19_L05_SB1",
+        "words": [
+          "Let's",
+          "go",
+          "to",
+          "the",
+          "park",
+          "."
+        ],
+        "answer": "Let's go to the park.",
+        "explanation_uz": "Let's + fe'l."
+      },
+      {
+        "id": "A1_U19_L05_SB2",
+        "words": [
+          "How",
+          "about",
+          "going",
+          "bowling",
+          "?"
+        ],
+        "answer": "How about going bowling?",
+        "explanation_uz": "How about -ing?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U19_L05_TR1",
+        "direction": "en-uz",
+        "source": "Let's go to the museum.",
+        "answer": "Muzeyga boraylik."
+      },
+      {
+        "id": "A1_U19_L05_TR2",
+        "direction": "uz-en",
+        "source": "Piknik qilsak-chi?",
+        "answer": "How about a picnic?"
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U19_L05_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va nima tanlanganini toping."
+    },
+    "speaking_task": {
+      "id": "A1_U19_L05_ST1",
+      "instruction_uz": "Mashg'ulot taklif qiling."
+    },
+    "writing_task": {
+      "id": "A1_U19_L05_WT1",
+      "instruction_uz": "Taklif yozing.",
+      "model_answer": "Let's go to the park. How about a picnic?"
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U19_L05_RP1",
+      "scenario": "Friends",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Choose an activity",
+      "useful_expressions": [
+        "Let's ...",
+        "How about ...?",
+        "Good idea!"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "made 2 suggestions",
+        "agreed"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U19_L05_RP2",
+      "scenario": "Weekend",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Disagree and suggest",
+      "useful_expressions": [
+        "I don't like ...",
+        "How about ... instead?",
+        "OK!"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "disagreed politely",
+        "offered alternative"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "let's",
+      "how about",
+      "shall we",
+      "good idea",
+      "boring",
+      "fun",
+      "picnic",
+      "museum",
+      "bowling",
+      "instead"
+    ],
+    "main_grammar": "Let's + verb. How about + -ing? Shall we + verb?",
+    "useful_expressions": [
+      "Let's go to the park.",
+      "How about going bowling?",
+      "Shall we visit the museum?"
+    ],
+    "checklist": [
+      "I can make suggestions",
+      "I can agree and disagree",
+      "I use Let's/How about/Shall we"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Make 5 suggestions.",
+    "Plan an activity with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

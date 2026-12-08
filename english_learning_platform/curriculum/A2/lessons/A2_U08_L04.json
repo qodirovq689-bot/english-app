@@ -1,0 +1,749 @@
+{
+  "lesson_id": "A2_U08_L04",
+  "level": "A2",
+  "unit_id": "A2_U08",
+  "lesson_number": 4,
+  "title_en": "On Monday at Five",
+  "title_uz": "Dushanba kuni beshda",
+  "duration_minutes": 12,
+  "topic": "Days, dates and times",
+  "learning_objectives": [
+    {
+      "en": "Review and use: days, dates and times",
+      "uz": "Takrorlash va qo'llash: days, dates and times"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your A1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "A2_U08_L03"
+  ],
+  "communication_outcome": "You can handle a real-life situation: days, dates and times.",
+  "vocabulary": [
+    {
+      "vocab_id": "A2_U08_L04_V01",
+      "en": "date",
+      "ipa": "/deɪt/",
+      "pronunciation_uz": "deyt",
+      "uz": "sana",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Days, dates and times",
+      "example_en": "What's the date today?",
+      "example_uz": "Bugun sana nechanchi?",
+      "collocations": "a date in May",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L04_V02",
+      "en": "calendar",
+      "ipa": "/ˈkælɪndə/",
+      "pronunciation_uz": "kelinde",
+      "uz": "taqvim",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Days, dates and times",
+      "example_en": "It's on the calendar.",
+      "example_uz": "U taqvimda.",
+      "collocations": "a wall calendar",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L04_V03",
+      "en": "o'clock",
+      "ipa": "/əˈklɒk/",
+      "pronunciation_uz": "eklok",
+      "uz": "soat (aniq)",
+      "part_of_speech": "adverb",
+      "level": "A2",
+      "topic": "Days, dates and times",
+      "example_en": "It's five o'clock.",
+      "example_uz": "Soat besh.",
+      "collocations": "at six o'clock",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L04_V04",
+      "en": "quarter",
+      "ipa": "/ˈkwɔːtə/",
+      "pronunciation_uz": "kwoote",
+      "uz": "chorak",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Days, dates and times",
+      "example_en": "It's a quarter past two.",
+      "example_uz": "Soat ikki o'tib chorak.",
+      "collocations": "quarter to five",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L04_V05",
+      "en": "half past",
+      "ipa": "/hɑːf pɑːst/",
+      "pronunciation_uz": "haaf paast",
+      "uz": "yarim (o'tgan)",
+      "part_of_speech": "phrase",
+      "level": "A2",
+      "topic": "Days, dates and times",
+      "example_en": "Half past three.",
+      "example_uz": "Uch yarim.",
+      "collocations": "half past nine",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L04_V06",
+      "en": "noon",
+      "ipa": "/nuːn/",
+      "pronunciation_uz": "nuun",
+      "uz": "tush",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Days, dates and times",
+      "example_en": "Lunch is at noon.",
+      "example_uz": "Tushlik tushda.",
+      "collocations": "at noon",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L04_V07",
+      "en": "midnight",
+      "ipa": "/ˈmɪdnaɪt/",
+      "pronunciation_uz": "midnayt",
+      "uz": "yarim tun",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Days, dates and times",
+      "example_en": "We left at midnight.",
+      "example_uz": "Yarim tunda ketdik.",
+      "collocations": "at midnight",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L04_V08",
+      "en": "Monday",
+      "ipa": "/ˈmʌndeɪ/",
+      "pronunciation_uz": "mandey",
+      "uz": "dushanba",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Days, dates and times",
+      "example_en": "See you on Monday.",
+      "example_uz": "Dushanba kuni ko'rishamiz.",
+      "collocations": "on Monday",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L04_V09",
+      "en": "month",
+      "ipa": "/mʌnθ/",
+      "pronunciation_uz": "manth",
+      "uz": "oy",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Days, dates and times",
+      "example_en": "It's next month.",
+      "example_uz": "Bu kelasi oy.",
+      "collocations": "this month",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L04_V10",
+      "en": "year",
+      "ipa": "/jɪə/",
+      "pronunciation_uz": "yie",
+      "uz": "yil",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Days, dates and times",
+      "example_en": "It's in 2027.",
+      "example_uz": "Bu 2027-yilda.",
+      "collocations": "next year",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L04_V11",
+      "en": "deadline",
+      "ipa": "/ˈdedlaɪn/",
+      "pronunciation_uz": "dedlayn",
+      "uz": "oxirgi muddat",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Days, dates and times",
+      "example_en": "The deadline is Friday.",
+      "example_uz": "Oxirgi muddat juma.",
+      "collocations": "meet the deadline",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U08_L04_V12",
+      "en": "schedule",
+      "ipa": "/ˈʃedjuːl/",
+      "pronunciation_uz": "shedyul",
+      "uz": "jadval",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Days, dates and times",
+      "example_en": "My schedule is full.",
+      "example_uz": "Jadvalim to'la.",
+      "collocations": "a busy schedule",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A manager and an assistant agree on dates for a conference.",
+    "context_uz": "Menejer va yordamchi konferentsiya sanalarini kelishadi.",
+    "speakers": [
+      {
+        "name": "Manager",
+        "role": "manager"
+      },
+      {
+        "name": "Assistant",
+        "role": "assistant"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Manager",
+        "en": "What's the date of the conference?",
+        "uz": "Konferensiya qaysi sanada?"
+      },
+      {
+        "line": 2,
+        "speaker": "Assistant",
+        "en": "It's on the twelfth of May, at half past nine.",
+        "uz": "O'n ikkinchi may kuni, to'qqiz yarimda."
+      },
+      {
+        "line": 3,
+        "speaker": "Manager",
+        "en": "And the deadline for registration?",
+        "uz": "Ro'yxatdan o'tish uchun oxirgi muddat-chi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Assistant",
+        "en": "The deadline is the thirtieth of April, at noon.",
+        "uz": "Oxirgi muddat o'ttizinchi aprel, tushda."
+      },
+      {
+        "line": 5,
+        "speaker": "Manager",
+        "en": "Great. Please put it on my calendar. And book the room for Monday at quarter to ten.",
+        "uz": "Ajoyib. Iltimos taqvimimga qo'ying. Dushanba kuni o'nga chorak qolganda xonani band qiling."
+      },
+      {
+        "line": 6,
+        "speaker": "Assistant",
+        "en": "Done. The room is booked for Monday, the fifteenth, at quarter to ten.",
+        "uz": "Tayyor. Xona dushanba, o'n beshinchi kuni o'nga chorak qolganda band qilindi."
+      }
+    ],
+    "key_expressions": [
+      "What's the date?",
+      "It's on the twelfth of May.",
+      "The deadline is at noon."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "When is the conference?",
+        "answer": "12th May, half past nine."
+      },
+      {
+        "q": "What is the deadline?",
+        "answer": "30th April at noon."
+      },
+      {
+        "q": "When is the room booked?",
+        "answer": "Monday 15th, quarter to ten."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A2_G060",
+      "pattern": "on + day / date; at + time; in + month/year; ordinal dates: the first of May / May 1st",
+      "explanation_uz": "Vaqt predloglari: on Monday, on 5th May, at five o'clock, at noon, in May, in 2027, in the morning. Sanalar: 1st - first, 2nd - second, 3rd - third, 4th - fourth ... 12th - twelfth, 21st - twenty-first. Aytish: the fifth of May / May the fifth. Soat: half past three, quarter to five.",
+      "forms": {
+        "positive": "We're meeting on Monday at five.",
+        "negative": "I'm not free on 5th May.",
+        "question": "What day is the meeting? What's the date today?"
+      },
+      "examples": [
+        {
+          "en": "The meeting is on Monday at five.",
+          "uz": "Uchrashuv dushanba kuni beshda."
+        },
+        {
+          "en": "My birthday is on the fifth of May.",
+          "uz": "Tug'ilgan kunim beshinchi may kuni."
+        },
+        {
+          "en": "The train leaves at quarter to six.",
+          "uz": "Poyezd oltiga chorak qolganda jo'naydi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "on May.",
+          "correct": "in May",
+          "note_uz": "Oy: in."
+        },
+        {
+          "incorrect": "at Monday",
+          "correct": "on Monday",
+          "note_uz": "Kun: on."
+        },
+        {
+          "incorrect": "the five of May",
+          "correct": "the fifth of May",
+          "note_uz": "Tartib son: fifth."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "meeting / the / Monday / is / on",
+          "answer": "The meeting is on Monday."
+        },
+        {
+          "prompt": "birthday / my / fifth / is / May / of / the",
+          "answer": "My birthday is on the fifth of May."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: When is your birthday? B: It's on the third of March. A: And your sister's? B: She was born in July, on the twenty-first. A: When are we meeting? B: On Friday at half past six.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A2_audio_p02_b.zip",
+      "file": "A2_U08_L04_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "B's birthday?",
+        "options": [
+          "30 March",
+          "13 March",
+          "3 March",
+          "3 May"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "third of March."
+      },
+      {
+        "q": "Sister's month?",
+        "options": [
+          "March",
+          "May",
+          "June",
+          "July"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "July."
+      },
+      {
+        "q": "Meeting?",
+        "options": [
+          "Friday 6:30",
+          "Sunday 9",
+          "Monday 6",
+          "Friday 7"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Friday half past six."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "The meeting is on Monday at five.",
+        "uz": "Uchrashuv dushanba kuni beshda."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "What's the date of the conference?",
+      "What's the date?",
+      "On Monday at five."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "When is the conference?",
+        "model_answer": "12th May, half past nine."
+      },
+      {
+        "q": "What is the deadline?",
+        "model_answer": "30th April at noon."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: agree on dates and times"
+  },
+  "reading": {
+    "title": "My Calendar",
+    "text_en": "My calendar is full this month. On the third of June I have an exam at nine o'clock. On the tenth we're having a family party at noon. My sister's wedding is on the twenty-first, and the deadline for my project is the thirtieth. In July I hope to have a holiday. I am a little worried because I have so many things to do. I am going to write a list and plan every day carefully. My mother says she will help me with the party. I think the month will be busy but good.",
+    "text_uz": "Bu oy taqvimim to'la. Uchinchi iyun kuni soat to'qqizda imtihonim bor. O'ninchi kuni tushda oilaviy ziyofat qilamiz. Opamning to'yi yigirma birinchi kuni, loyihamning oxirgi muddati esa o'ttizinchi. Iyulda ta'til qilishga umid qilaman. Men biroz xavotirdaman, chunki qiladigan ishlarim juda ko'p. Men ro'yxat yozaman va har kunni ehtiyotkorlik bilan rejalashtiraman. Onam to'yda menga yordam berishini aytdi. Menimcha, bu oy band, lekin yaxshi o'tadi.",
+    "key_vocabulary": [
+      "project",
+      "exam",
+      "holiday"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A full calendar."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "When is the exam?",
+        "answer": "On 3 June at nine."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "When is the wedding?",
+        "answer": "On the 21st."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A2_reading_v2_p04.zip",
+      "file": "A2_U08_L04_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 6 sentences about important dates in your year (on/at/in).",
+    "model_answer": "My birthday is on the tenth of May. In June I have exams. School starts in September. I get up at half past six. The party is on Friday at seven. The holiday is in July.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "on May.",
+      "at Monday"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A2_U08_L04_MC1",
+        "q": "The meeting is ___ Monday.",
+        "options": [
+          "at",
+          "by",
+          "on",
+          "in"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "on."
+      },
+      {
+        "id": "A2_U08_L04_MC2",
+        "q": "It starts ___ five o'clock.",
+        "options": [
+          "in",
+          "on",
+          "to",
+          "at"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "at."
+      },
+      {
+        "id": "A2_U08_L04_MC3",
+        "q": "My birthday is ___ May.",
+        "options": [
+          "in",
+          "on",
+          "at",
+          "for"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "in May."
+      },
+      {
+        "id": "A2_U08_L04_MC4",
+        "q": "The ___ of May.",
+        "options": [
+          "five",
+          "fifth",
+          "fiveth",
+          "fifteen"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "fifth."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A2_U08_L04_FB1",
+        "sentence": "The meeting is ____ Monday.",
+        "answer": "on",
+        "explanation_uz": "on."
+      },
+      {
+        "id": "A2_U08_L04_FB2",
+        "sentence": "It starts ____ five.",
+        "answer": "at",
+        "explanation_uz": "at."
+      },
+      {
+        "id": "A2_U08_L04_FB3",
+        "sentence": "My birthday is ____ May.",
+        "answer": "in",
+        "explanation_uz": "in."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A2_U08_L04_SB1",
+        "words": [
+          "The",
+          "meeting",
+          "is",
+          "on",
+          "Monday",
+          "."
+        ],
+        "answer": "The meeting is on Monday.",
+        "explanation_uz": "on + day"
+      },
+      {
+        "id": "A2_U08_L04_SB2",
+        "words": [
+          "It",
+          "starts",
+          "at",
+          "five",
+          "o'clock",
+          "."
+        ],
+        "answer": "It starts at five o'clock.",
+        "explanation_uz": "at + time"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A2_U08_L04_TR1",
+        "direction": "en-uz",
+        "source": "The deadline is on Friday.",
+        "answer": "Oxirgi muddat juma kuni."
+      },
+      {
+        "id": "A2_U08_L04_TR2",
+        "direction": "uz-en",
+        "source": "Tug'ilgan kunim mayda.",
+        "answer": "My birthday is in May."
+      }
+    ],
+    "listening_task": {
+      "id": "A2_U08_L04_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "A2_U08_L04_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "A2_U08_L04_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "My birthday is on the tenth of May."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A2_U08_L04_RP1",
+      "scenario": "Dates",
+      "ai_role": "Assistant",
+      "learner_role": "You",
+      "goal": "Agree on dates",
+      "useful_expressions": [
+        "What's the date?",
+        "It's on the ... of ...",
+        "At half past ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "gave 2 dates",
+        "gave a time"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A2_U08_L04_RP2",
+      "scenario": "Schedule",
+      "ai_role": "Assistant",
+      "learner_role": "You",
+      "goal": "Book a room",
+      "useful_expressions": [
+        "on Monday at ...",
+        "in May",
+        "The deadline is ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "used on/at/in",
+        "gave deadline"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "date",
+      "calendar",
+      "o'clock",
+      "quarter",
+      "half past",
+      "noon",
+      "midnight",
+      "Monday",
+      "month",
+      "year",
+      "deadline",
+      "schedule"
+    ],
+    "main_grammar": "on + day/date; at + time; in + month/year; ordinal numbers.",
+    "useful_expressions": [
+      "What's the date?",
+      "On Monday at five.",
+      "It's on the fifth of May."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

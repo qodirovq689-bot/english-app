@@ -1,0 +1,734 @@
+{
+  "lesson_id": "A1_U01_L03",
+  "level": "A1",
+  "unit_id": "A1_U01",
+  "lesson_number": 3,
+  "title_en": "Where Are You From?",
+  "title_uz": "Siz qayerdansiz?",
+  "duration_minutes": 12,
+  "topic": "Countries and Nationalities",
+  "learning_objectives": [
+    {
+      "en": "Ask and answer 'Where are you from?'",
+      "uz": "'Where are you from?' deb so'rash va javob berish"
+    },
+    {
+      "en": "Name 8 countries and nationalities",
+      "uz": "8 ta davlat va millatni aytish"
+    },
+    {
+      "en": "Use he/she/it is",
+      "uz": "he/she/it is ishlatish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U01_L02"
+  ],
+  "communication_outcome": "You can say where you and other people are from.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U01_L03_V01",
+      "en": "where",
+      "ipa": "/weə/",
+      "pronunciation_uz": "ver",
+      "uz": "qayerda, qayerga",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Countries and Nationalities",
+      "example_en": "Where is the bank?",
+      "example_uz": "Bank qayerda?",
+      "collocations": "where is, where are",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L03_V02",
+      "en": "from",
+      "ipa": "/frɒm/",
+      "pronunciation_uz": "from",
+      "uz": "...dan",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Countries and Nationalities",
+      "example_en": "I'm from Uzbekistan.",
+      "example_uz": "Men O'zbekistondanman.",
+      "collocations": "from + country",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L03_V03",
+      "en": "Uzbekistan",
+      "ipa": "/ˌʊzbekɪˈstɑːn/",
+      "pronunciation_uz": "uzbekistaan",
+      "uz": "O'zbekiston",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Countries and Nationalities",
+      "example_en": "Uzbekistan is in Central Asia.",
+      "example_uz": "O'zbekiston Markaziy Osiyoda joylashgan.",
+      "collocations": "from Uzbekistan",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L03_V04",
+      "en": "Uzbek",
+      "ipa": "/ˈʊzbek/",
+      "pronunciation_uz": "uzbek",
+      "uz": "o'zbek; o'zbekcha",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Countries and Nationalities",
+      "example_en": "She is Uzbek.",
+      "example_uz": "U o'zbek.",
+      "collocations": "Uzbek food",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L03_V05",
+      "en": "country",
+      "ipa": "/ˈkʌntri/",
+      "pronunciation_uz": "kantri",
+      "uz": "mamlakat",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Countries and Nationalities",
+      "example_en": "Which country are you from?",
+      "example_uz": "Siz qaysi mamlakatdansiz?",
+      "collocations": "my country",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L03_V06",
+      "en": "city",
+      "ipa": "/ˈsɪti/",
+      "pronunciation_uz": "siti",
+      "uz": "shahar",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Countries and Nationalities",
+      "example_en": "Samarkand is an old city.",
+      "example_uz": "Samarqand qadimiy shahar.",
+      "collocations": "big city",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L03_V07",
+      "en": "he",
+      "ipa": "/hiː/",
+      "pronunciation_uz": "hi",
+      "uz": "u (erkak)",
+      "part_of_speech": "pronoun",
+      "level": "A1",
+      "topic": "Countries and Nationalities",
+      "example_en": "He is my teacher.",
+      "example_uz": "U mening o'qituvchim.",
+      "collocations": "he is",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L03_V08",
+      "en": "she",
+      "ipa": "/ʃiː/",
+      "pronunciation_uz": "shi",
+      "uz": "u (ayol)",
+      "part_of_speech": "pronoun",
+      "level": "A1",
+      "topic": "Countries and Nationalities",
+      "example_en": "She is from Turkey.",
+      "example_uz": "U Turkiyadan.",
+      "collocations": "she is",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L03_V09",
+      "en": "Turkey",
+      "ipa": "/ˈtɜːki/",
+      "pronunciation_uz": "törki",
+      "uz": "Turkiya",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Countries and Nationalities",
+      "example_en": "He is from Turkey.",
+      "example_uz": "U Turkiyadan.",
+      "collocations": "from Turkey",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L03_V10",
+      "en": "England",
+      "ipa": "/ˈɪŋɡlənd/",
+      "pronunciation_uz": "ingland",
+      "uz": "Angliya",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Countries and Nationalities",
+      "example_en": "My teacher is from England.",
+      "example_uz": "O'qituvchim Angliyadan.",
+      "collocations": "from England",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L03_V11",
+      "en": "American",
+      "ipa": "/əˈmerɪkən/",
+      "pronunciation_uz": "emerikn",
+      "uz": "amerikalik",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Countries and Nationalities",
+      "example_en": "He is American.",
+      "example_uz": "U amerikalik.",
+      "collocations": "American English",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "At a language café, Dilshod meets Emma from Canada.",
+    "context_uz": "Til kafesida Dilshod kanadalik Emma bilan tanishadi.",
+    "speakers": [
+      {
+        "name": "Dilshod",
+        "role": "student"
+      },
+      {
+        "name": "Emma",
+        "role": "visitor"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Dilshod",
+        "en": "Hi, I'm Dilshod. Where are you from?",
+        "uz": "Salom, men Dilshodman. Siz qayerdansiz?"
+      },
+      {
+        "line": 2,
+        "speaker": "Emma",
+        "en": "I'm Emma. I'm from Canada. And you?",
+        "uz": "Men Emma. Men Kanadadanman. O'zingiz-chi?"
+      },
+      {
+        "line": 3,
+        "speaker": "Dilshod",
+        "en": "I'm from Uzbekistan. I'm from Samarkand.",
+        "uz": "Men O'zbekistondanman. Samarqanddanman."
+      },
+      {
+        "line": 4,
+        "speaker": "Emma",
+        "en": "Oh, Samarkand is a beautiful city!",
+        "uz": "Voy, Samarqand go'zal shahar!"
+      },
+      {
+        "line": 5,
+        "speaker": "Dilshod",
+        "en": "Thank you! Is your friend from Canada too?",
+        "uz": "Rahmat! Do'stingiz ham Kanadadanmi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Emma",
+        "en": "No, he isn't. He's from England.",
+        "uz": "Yo'q. U Angliyadan."
+      }
+    ],
+    "key_expressions": [
+      "Where are you from?",
+      "I'm from ...",
+      "He's from ...",
+      "Is he from ...?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Where is Emma from?",
+        "answer": "Canada."
+      },
+      {
+        "q": "Where is Dilshod from?",
+        "answer": "Samarkand, Uzbekistan."
+      },
+      {
+        "q": "Is Emma's friend from Canada?",
+        "answer": "No, he is from England."
+      }
+    ],
+    "shadowing_task": "Practise with a partner or the AI tutor. Change the countries and cities, keep the sentence patterns."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G003",
+      "pattern": "He / She / It + is + from + place",
+      "explanation_uz": "'He' - u (erkak), 'she' - u (ayol), 'it' - narsa/hayvon. Ular bilan 'is' ishlatiladi: He is from Turkey. Qisqa: He's, She's. Inkor: He isn't from Turkey. Savol: Is he from Turkey? - Yes, he is. / No, he isn't. Hozircha 'am/is/are' bilan to'g'ri ishlating.",
+      "forms": {
+        "positive": "She is from England.",
+        "negative": "She isn't from England.",
+        "question": "Is she from England? - Yes, she is. / No, she isn't."
+      },
+      "examples": [
+        {
+          "en": "He is from Turkey.",
+          "uz": "U Turkiyadan."
+        },
+        {
+          "en": "She isn't American.",
+          "uz": "U amerikalik emas."
+        },
+        {
+          "en": "Is he from England?",
+          "uz": "U Angliyadanmi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "He are from Turkey.",
+          "correct": "He is from Turkey.",
+          "note_uz": "'He/she/it' bilan faqat 'is'."
+        },
+        {
+          "incorrect": "I from Uzbekistan.",
+          "correct": "I'm from Uzbekistan.",
+          "note_uz": "'am' tushib qolmasin."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Complete: She ___ from Turkey.",
+          "answer": "is"
+        },
+        {
+          "prompt": "Make a question: he / from England",
+          "answer": "Is he from England?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Host",
+        "accent": "British"
+      },
+      {
+        "name": "Guest",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Host: Welcome! Where are you from? Guest: I'm from Turkey. I'm from Istanbul. Host: Istanbul is a big city! Is your wife from Istanbul too? Guest: No, she isn't. She's from Ankara.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U01_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Where is the guest from?",
+        "options": [
+          "Canada",
+          "Turkey",
+          "England",
+          "Uzbekistan"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "'I'm from Turkey'."
+      },
+      {
+        "q": "Which city is he from?",
+        "options": [
+          "Ankara",
+          "London",
+          "Istanbul",
+          "Izmir"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "'I'm from Istanbul'."
+      },
+      {
+        "q": "Where is his wife from?",
+        "options": [
+          "Istanbul",
+          "London",
+          "Samarkand",
+          "Ankara"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "'She's from Ankara'."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Welcome!",
+        "uz": "Xush kelibsiz!"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Where are you from?",
+      "I'm from Uzbekistan.",
+      "She's from England.",
+      "He isn't American.",
+      "Is he from Turkey?"
+    ],
+    "pronunciation_focus": "'from' /frɒm/ - short 'o'. 'where' /weə/ - not 'ver' with a rolled r; the 'r' is silent in British English.",
+    "question_answer": [
+      {
+        "q": "Where are you from?",
+        "model_answer": "I'm from ..."
+      },
+      {
+        "q": "Is your teacher from England?",
+        "model_answer": "Yes, he is. / No, she isn't."
+      }
+    ],
+    "sentence_construction": [
+      "Say where you are from.",
+      "Say where a friend is from."
+    ],
+    "short_monologue": "Say 3 sentences: your name, your country, your city.",
+    "ai_tutor_conversation": "The AI tutor pretends to be a tourist. Ask where it is from and answer the same question."
+  },
+  "reading": {
+    "title": "Four Friends",
+    "text_en": "Anna is from England. She is a teacher. Marco is from Italy. He is a cook. Aisha and Omar are from Egypt. They are students. They are all friends in Tashkent. They like Tashkent very much. Anna is a happy teacher and Marco is a good cook. They are at a small cafe today.",
+    "text_uz": "Anna Angliyadan. U o'qituvchi. Marko Italiyadan. U oshpaz. Oisha va Umar Misrdan. Ular talabalar. Ularning hammasi Toshkentdagi do'stlar. Ularga Toshkent juda yoqadi. Anna xursand o'qituvchi, Marko esa yaxshi oshpaz. Bugun ular kichik kafeda.",
+    "key_vocabulary": [
+      "teacher",
+      "cook",
+      "student",
+      "friends"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "Where are the friends now?",
+        "answer": "In Tashkent."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Where is Marco from?",
+        "answer": "Italy."
+      },
+      {
+        "q": "What is Anna?",
+        "answer": "A teacher."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Is Marco a student?",
+        "answer": "No, he is a cook."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_reading_v2_p01.zip",
+      "file": "A1_U01_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Do'stingiz haqida 3 jumla yozing: u qayerdan, qaysi shahardan.",
+    "model_answer": "This is Lola. She is from Uzbekistan. She is from Bukhara.",
+    "assessment_criteria": [
+      "Uses he/she + is correctly",
+      "Capital letters for countries",
+      "3 sentences"
+    ],
+    "common_mistakes": [
+      "Using 'are' with he/she",
+      "Writing countries with small letters"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U01_L03_MC1",
+        "q": "She ___ from Turkey.",
+        "options": [
+          "be",
+          "is",
+          "am",
+          "are"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "She + is."
+      },
+      {
+        "id": "A1_U01_L03_MC2",
+        "q": "___ you from England?",
+        "options": [
+          "Be",
+          "Is",
+          "Are",
+          "Am"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "You + are; savolda boshiga chiqadi."
+      },
+      {
+        "id": "A1_U01_L03_MC3",
+        "q": "'Qayerdansiz?' in English:",
+        "options": [
+          "How are you?",
+          "Who are you?",
+          "What are you?",
+          "Where are you from?"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Where are you from?"
+      },
+      {
+        "id": "A1_U01_L03_MC4",
+        "q": "He ___ American. (negative)",
+        "options": [
+          "isn't",
+          "aren't",
+          "amn't",
+          "not"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "He isn't American."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U01_L03_FB1",
+        "sentence": "I ____ from Uzbekistan.",
+        "answer": "am",
+        "explanation_uz": "I + am."
+      },
+      {
+        "id": "A1_U01_L03_FB2",
+        "sentence": "____ is she from? - She's from Italy.",
+        "answer": "Where",
+        "explanation_uz": "Joy so'ralmoqda: Where."
+      },
+      {
+        "id": "A1_U01_L03_FB3",
+        "sentence": "Is he from Turkey? - No, he ____.",
+        "answer": "isn't",
+        "explanation_uz": "Qisqa inkor javob: No, he isn't."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U01_L03_SB1",
+        "words": [
+          "from",
+          "Where",
+          "you",
+          "are",
+          "?"
+        ],
+        "answer": "Where are you from?",
+        "explanation_uz": "Savol so'zi + are + you + from."
+      },
+      {
+        "id": "A1_U01_L03_SB2",
+        "words": [
+          "is",
+          "She",
+          "England",
+          "from"
+        ],
+        "answer": "She is from England",
+        "explanation_uz": "Podlejashee + is + from + joy."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U01_L03_TR1",
+        "direction": "en-uz",
+        "source": "She is from Turkey.",
+        "answer": "U Turkiyadan."
+      },
+      {
+        "id": "A1_U01_L03_TR2",
+        "direction": "uz-en",
+        "source": "Men O'zbekistondanman.",
+        "answer": "I am from Uzbekistan."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U01_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va mehmonning xotini qayerdan ekanini toping."
+    },
+    "speaking_task": {
+      "id": "A1_U01_L03_ST1",
+      "instruction_uz": "Do'stingiz qayerdan ekanini 2 jumlada ayting."
+    },
+    "writing_task": {
+      "id": "A1_U01_L03_WT1",
+      "instruction_uz": "Bir mashhur kishi haqida 2 jumla yozing: he/she is from ...",
+      "model_answer": "He is from Argentina."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U01_L03_RP1",
+      "scenario": "Meeting a tourist in your city",
+      "ai_role": "Tourist",
+      "learner_role": "Local",
+      "goal": "Ask where the tourist is from and tell where you are from",
+      "useful_expressions": [
+        "Where are you from?",
+        "I'm from ...",
+        "Welcome to ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Asks origin",
+        "Answers about own origin",
+        "Uses 'from' correctly"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U01_L03_RP2",
+      "scenario": "Talking about a friend at a party",
+      "ai_role": "New acquaintance",
+      "learner_role": "Guest",
+      "goal": "Say where your friend is from",
+      "useful_expressions": [
+        "He's from ...",
+        "She's from ...",
+        "Is he from ...?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Uses he/she is",
+        "Answers a yes/no question"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "where",
+      "from",
+      "Uzbekistan",
+      "Uzbek",
+      "country",
+      "city",
+      "he",
+      "she",
+      "Turkey",
+      "England",
+      "American"
+    ],
+    "main_grammar": "He/She/It is from ...; Is he from ...?",
+    "useful_expressions": [
+      "Where are you from?",
+      "I'm from ...",
+      "He's from ...",
+      "She isn't ..."
+    ],
+    "checklist": [
+      "I can ask where someone is from",
+      "I can say where I am from",
+      "I use he/she is correctly"
+    ]
+  },
+  "homework": [
+    "Say where 5 famous people are from.",
+    "Write 4 sentences with he/she is from ..."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

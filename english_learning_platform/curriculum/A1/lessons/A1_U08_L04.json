@@ -1,0 +1,730 @@
+{
+  "lesson_id": "A1_U08_L04",
+  "level": "A1",
+  "unit_id": "A1_U08",
+  "lesson_number": 4,
+  "title_en": "Whose Is This?",
+  "title_uz": "Bu kimniki?",
+  "duration_minutes": 12,
+  "topic": "Possessions: whose is it?",
+  "learning_objectives": [
+    {
+      "en": "Use possessive 's",
+      "uz": "Egalik 's qo'shimchasini ishlatish"
+    },
+    {
+      "en": "Ask Whose is this?",
+      "uz": "Whose is this? deb so'rash"
+    },
+    {
+      "en": "Use mine, yours, his, hers",
+      "uz": "mine, yours, his, hers ishlatish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U08_L03"
+  ],
+  "communication_outcome": "You can say who things belong to.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U08_L04_V01",
+      "en": "key",
+      "ipa": "/kiː/",
+      "pronunciation_uz": "kii",
+      "uz": "kalit",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Possessions: whose is it?",
+      "example_en": "Whose key is this?",
+      "example_uz": "Bu kimning kaliti?",
+      "collocations": "a house key",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L04_V02",
+      "en": "bag",
+      "ipa": "/bæɡ/",
+      "pronunciation_uz": "beg",
+      "uz": "sumka",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Possessions: whose is it?",
+      "example_en": "The black bag is mine.",
+      "example_uz": "Qora sumka meniki.",
+      "collocations": "a school bag",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L04_V03",
+      "en": "phone",
+      "ipa": "/fəʊn/",
+      "pronunciation_uz": "foun",
+      "uz": "telefon",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Possessions: whose is it?",
+      "example_en": "This is Anna's phone.",
+      "example_uz": "Bu Annaning telefoni.",
+      "collocations": "a mobile phone",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L04_V04",
+      "en": "book",
+      "ipa": "/bʊk/",
+      "pronunciation_uz": "buk",
+      "uz": "kitob",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Possessions: whose is it?",
+      "example_en": "The book is Tom's.",
+      "example_uz": "Kitob Tomniki.",
+      "collocations": "an English book",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L04_V05",
+      "en": "laptop",
+      "ipa": "/ˈlæptɒp/",
+      "pronunciation_uz": "leptop",
+      "uz": "noutbuk",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Possessions: whose is it?",
+      "example_en": "Is this your laptop?",
+      "example_uz": "Bu sening noutbukingmi?",
+      "collocations": "a new laptop",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L04_V06",
+      "en": "charger",
+      "ipa": "/ˈtʃɑːdʒə/",
+      "pronunciation_uz": "chaadje",
+      "uz": "zaryadka",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Possessions: whose is it?",
+      "example_en": "Where is my charger?",
+      "example_uz": "Zaryadkam qayerda?",
+      "collocations": "a phone charger",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L04_V07",
+      "en": "umbrella",
+      "ipa": "/ʌmˈbrelə/",
+      "pronunciation_uz": "ambrele",
+      "uz": "soyabon",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Possessions: whose is it?",
+      "example_en": "The umbrella is hers.",
+      "example_uz": "Soyabon uniki (qiz).",
+      "collocations": "a red umbrella",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L04_V08",
+      "en": "wallet",
+      "ipa": "/ˈwɒlɪt/",
+      "pronunciation_uz": "volit",
+      "uz": "hamyon",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Possessions: whose is it?",
+      "example_en": "That wallet is his.",
+      "example_uz": "U hamyon uniki (yigit).",
+      "collocations": "a leather wallet",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L04_V09",
+      "en": "whose",
+      "ipa": "/huːz/",
+      "pronunciation_uz": "huuz",
+      "uz": "kimning",
+      "part_of_speech": "question word",
+      "level": "A1",
+      "topic": "Possessions: whose is it?",
+      "example_en": "Whose bag is this?",
+      "example_uz": "Bu kimning sumkasi?",
+      "collocations": "whose book",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L04_V10",
+      "en": "belong",
+      "ipa": "/bɪˈlɒŋ/",
+      "pronunciation_uz": "bilong",
+      "uz": "tegishli bo'lmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Possessions: whose is it?",
+      "example_en": "This pen belongs to me.",
+      "example_uz": "Bu ruchka menga tegishli.",
+      "collocations": "belong to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Friends find things after a party.",
+    "context_uz": "Do'stlar ziyofatdan keyin narsalarni topishmoqda.",
+    "speakers": [
+      {
+        "name": "Lena",
+        "role": "host"
+      },
+      {
+        "name": "Omar",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Lena",
+        "en": "Whose phone is this on the sofa?",
+        "uz": "Divandagi bu telefon kimniki?"
+      },
+      {
+        "line": 2,
+        "speaker": "Omar",
+        "en": "It's Anna's. She is in the kitchen.",
+        "uz": "Annaniki. U oshxonada."
+      },
+      {
+        "line": 3,
+        "speaker": "Lena",
+        "en": "And whose bag is that, the black one?",
+        "uz": "Anavi qora sumka kimniki?"
+      },
+      {
+        "line": 4,
+        "speaker": "Omar",
+        "en": "That's mine. Thank you.",
+        "uz": "U meniki. Rahmat."
+      },
+      {
+        "line": 5,
+        "speaker": "Lena",
+        "en": "Whose umbrella is this?",
+        "uz": "Bu soyabon kimniki?"
+      },
+      {
+        "line": 6,
+        "speaker": "Omar",
+        "en": "It's hers, I think. It's Anna's.",
+        "uz": "Uniki (qizniki), menimcha. Annaniki."
+      },
+      {
+        "line": 7,
+        "speaker": "Lena",
+        "en": "Is this wallet yours?",
+        "uz": "Bu hamyon seniki-mi?"
+      },
+      {
+        "line": 8,
+        "speaker": "Omar",
+        "en": "No, it's not mine. It's Tom's.",
+        "uz": "Yo'q, meniki emas. Tomniki."
+      }
+    ],
+    "key_expressions": [
+      "Whose phone is this?",
+      "It's Anna's.",
+      "It's mine."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Whose phone is on the sofa?",
+        "answer": "Anna's."
+      },
+      {
+        "q": "Whose bag is the black bag?",
+        "answer": "Omar's. It's his."
+      },
+      {
+        "q": "Whose is the wallet?",
+        "answer": "Tom's."
+      }
+    ],
+    "shadowing_task": "Say: It's Anna's. It's mine."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G060",
+      "pattern": "Whose + noun + is this? Possessive 's: Anna's phone. Mine / yours / his / hers.",
+      "explanation_uz": "Egalik: ot + 's = Anna's phone (Annaning telefoni). Savol: Whose phone is this? Javob: It's Anna's. Mine, yours, his, hers - ot kerak emas: The bag is mine. (Bu sumka meniki.) 'my + ot' (my bag), lekin 'mine' o'zi alohida (It's mine). Ko'plik otlarda: the boys' room. 'Whose' va 'Who's' (Who is) ni adashtirmang.",
+      "forms": {
+        "positive": "It's Anna's. The bag is mine.",
+        "negative": "It isn't mine. It's not his.",
+        "question": "Whose bag is this? Is it yours?"
+      },
+      "examples": [
+        {
+          "en": "Whose key is this?",
+          "uz": "Bu kimning kaliti?"
+        },
+        {
+          "en": "It's Tom's wallet.",
+          "uz": "Bu Tomning hamyoni."
+        },
+        {
+          "en": "The umbrella is hers.",
+          "uz": "Soyabon uniki (qiz)."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Who's bag is this?",
+          "correct": "Whose bag is this?",
+          "note_uz": "Egalikni so'rash - whose."
+        },
+        {
+          "incorrect": "It's mine bag.",
+          "correct": "It's my bag. / It's mine.",
+          "note_uz": "my + ot yoki mine (ot yo'q)."
+        },
+        {
+          "incorrect": "It's Annas.",
+          "correct": "It's Anna's.",
+          "note_uz": "Apostrof kerak."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Anna / phone",
+          "answer": "Anna's phone"
+        },
+        {
+          "prompt": "This is my bag. = It is ...",
+          "answer": "It's mine."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Lena: Look, a phone, an umbrella and a wallet. Omar: The phone is Anna's. The umbrella is hers, too. The black bag is mine. The wallet is Tom's, it is his. Lena: Great, we know everything now.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U08_L04_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Whose phone is it?",
+        "options": [
+          "Tom's",
+          "Lena's",
+          "Omar's",
+          "Anna's"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Telefon Annaniki."
+      },
+      {
+        "q": "Whose is the black bag?",
+        "options": [
+          "Omar's",
+          "Tom's",
+          "Lena's",
+          "Anna's"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Qora sumka Omarniki."
+      },
+      {
+        "q": "Whose is the wallet?",
+        "options": [
+          "Lena's",
+          "Tom's",
+          "Omar's",
+          "Anna's"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Hamyon Tomniki."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "everything",
+        "uz": "hamma narsa"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Whose is this?",
+      "It's mine.",
+      "It's Tom's.",
+      "Is it yours?",
+      "It's hers."
+    ],
+    "pronunciation_focus": "'whose' - huuz. 'who's' ham huuz o'qiladi, lekin yozuvda farq qiladi.",
+    "question_answer": [
+      {
+        "q": "Whose bag is this?",
+        "model_answer": "It's mine."
+      },
+      {
+        "q": "Whose keys are these?",
+        "model_answer": "They're Tom's."
+      }
+    ],
+    "sentence_construction": [
+      "Say whose three things are.",
+      "Use mine, yours, his, hers."
+    ],
+    "short_monologue": "Tell your partner whose things are on the table.",
+    "ai_tutor_conversation": "The AI tutor finds things after a party. Say whose they are."
+  },
+  "reading": {
+    "title": "After the Party",
+    "text_en": "After the party Lena looks around the room. There is a phone on the sofa. It is Anna's. There is a black bag by the door and it is Omar's. A red umbrella is next to the wardrobe. It is Anna's too. In the kitchen there is a wallet. It is Tom's. Lena says, Now everyone has their things.",
+    "text_uz": "Ziyofatdan keyin Lena xonaga qaraydi. Divanda telefon bor. U Annaniki. Eshik yonida qora sumka bor va u Omarniki. Shkaf yonida qizil soyabon bor. U ham Annaniki. Oshxonada hamyon bor. U Tomniki. Lena: 'Endi hamma o'z narsalariga ega', deydi.",
+    "key_vocabulary": [
+      "party",
+      "everyone",
+      "around"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Things left after a party."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Whose is the phone?",
+        "answer": "Anna's."
+      },
+      {
+        "q": "Where is the umbrella?",
+        "answer": "Next to the wardrobe."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Who is the wallet's owner?",
+        "answer": "Tom."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U08_L04_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Do'stlaringizning 5 ta narsasi haqida yozing.",
+    "model_answer": "This is Anna's phone. That is Tom's wallet. The black bag is mine. The red umbrella is hers. These are Omar's keys.",
+    "assessment_criteria": [
+      "Uses possessive 's",
+      "Uses mine/yours/his/hers"
+    ],
+    "common_mistakes": [
+      "Who's bag",
+      "Annas"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U08_L04_MC1",
+        "q": "___ bag is this?",
+        "options": [
+          "Who",
+          "Whom",
+          "Who's",
+          "Whose"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Kimning - Whose."
+      },
+      {
+        "id": "A1_U08_L04_MC2",
+        "q": "It's Tom___ wallet.",
+        "options": [
+          "'s",
+          "is",
+          "s",
+          "'"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Tom's."
+      },
+      {
+        "id": "A1_U08_L04_MC3",
+        "q": "This bag is ___.",
+        "options": [
+          "I",
+          "mine",
+          "my",
+          "me"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Ot yo'q - mine."
+      },
+      {
+        "id": "A1_U08_L04_MC4",
+        "q": "The umbrella is ___. (qiz)",
+        "options": [
+          "her",
+          "his",
+          "hers",
+          "she"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "hers."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U08_L04_FB1",
+        "sentence": "This is ____ phone. (Anna)",
+        "answer": "Anna's",
+        "explanation_uz": "Anna's phone."
+      },
+      {
+        "id": "A1_U08_L04_FB2",
+        "sentence": "The bag is ____. (menga tegishli)",
+        "answer": "mine",
+        "explanation_uz": "mine."
+      },
+      {
+        "id": "A1_U08_L04_FB3",
+        "sentence": "____ keys are these?",
+        "answer": "Whose",
+        "explanation_uz": "Whose."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U08_L04_SB1",
+        "words": [
+          "is",
+          "Whose",
+          "this",
+          "bag",
+          "?"
+        ],
+        "answer": "Whose bag is this?",
+        "explanation_uz": "Whose + ot + is this."
+      },
+      {
+        "id": "A1_U08_L04_SB2",
+        "words": [
+          "Tom's",
+          "wallet",
+          "It's",
+          "."
+        ],
+        "answer": "It's Tom's wallet.",
+        "explanation_uz": "It's + ega's + ot."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U08_L04_TR1",
+        "direction": "en-uz",
+        "source": "Whose key is this?",
+        "answer": "Bu kimning kaliti?"
+      },
+      {
+        "id": "A1_U08_L04_TR2",
+        "direction": "uz-en",
+        "source": "Bu telefon meniki.",
+        "answer": "This phone is mine."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U08_L04_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va kimning narsasi ekanini yozing."
+    },
+    "speaking_task": {
+      "id": "A1_U08_L04_ST1",
+      "instruction_uz": "5 ta narsaning egasini ayting."
+    },
+    "writing_task": {
+      "id": "A1_U08_L04_WT1",
+      "instruction_uz": "Egalarni yozing.",
+      "model_answer": "The phone is Anna's. The bag is mine. The wallet is Tom's."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U08_L04_RP1",
+      "scenario": "Lost things",
+      "ai_role": "Lost property officer",
+      "learner_role": "You",
+      "goal": "Say whose things are",
+      "useful_expressions": [
+        "Whose ... is this?",
+        "It's mine.",
+        "It's hers."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 owners",
+        "correct 's"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U08_L04_RP2",
+      "scenario": "After the party",
+      "ai_role": "Host",
+      "learner_role": "You",
+      "goal": "Return the things",
+      "useful_expressions": [
+        "Is this yours?",
+        "No, it isn't mine.",
+        "It's ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 things",
+        "mine/yours"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "key",
+      "bag",
+      "phone",
+      "book",
+      "laptop",
+      "charger",
+      "umbrella",
+      "wallet",
+      "whose",
+      "belong"
+    ],
+    "main_grammar": "Whose + ot + is this? Anna's. Mine / yours / his / hers.",
+    "useful_expressions": [
+      "Whose is this?",
+      "It's mine.",
+      "It's Anna's."
+    ],
+    "checklist": [
+      "I can use 's",
+      "I can ask Whose...?",
+      "I can use mine, yours, his, hers"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write 8 sentences about things in your bag with whose/'s/mine.",
+    "Ask three friends Whose is this?"
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

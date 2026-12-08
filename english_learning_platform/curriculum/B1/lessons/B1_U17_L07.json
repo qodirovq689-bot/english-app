@@ -1,0 +1,749 @@
+{
+  "lesson_id": "B1_U17_L07",
+  "level": "B1",
+  "unit_id": "B1_U17",
+  "lesson_number": 7,
+  "title_en": "Writing a Good Essay",
+  "title_uz": "Yaxshi insho yozish",
+  "duration_minutes": 12,
+  "topic": "Reading: How to write an essay",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: reading: how to write an essay",
+      "uz": "Grammatikani qo'llash: reading: how to write an essay"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B1_U17_L06"
+  ],
+  "communication_outcome": "You can talk and write about: reading: how to write an essay.",
+  "vocabulary": [
+    {
+      "vocab_id": "B1_U17_L07_V01",
+      "en": "essay",
+      "ipa": "/ˈeseɪ/",
+      "pronunciation_uz": "esey",
+      "uz": "insho",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Reading: How to write an essay",
+      "example_en": "I wrote an essay.",
+      "example_uz": "Men insho yozdim.",
+      "collocations": "an opinion essay",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U17_L07_V02",
+      "en": "introduction",
+      "ipa": "/ˌɪntrəˈdʌkʃn/",
+      "pronunciation_uz": "intredakshn",
+      "uz": "kirish",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Reading: How to write an essay",
+      "example_en": "Write an introduction.",
+      "example_uz": "Kirish yozing.",
+      "collocations": "a short introduction",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U17_L07_V03",
+      "en": "paragraph",
+      "ipa": "/ˈpærəɡrɑːf/",
+      "pronunciation_uz": "paregraaf",
+      "uz": "xatboshi",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Reading: How to write an essay",
+      "example_en": "Each paragraph has one idea.",
+      "example_uz": "Har xatboshida bitta g'oya bor.",
+      "collocations": "a new paragraph",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U17_L07_V04",
+      "en": "topic sentence",
+      "ipa": "/ˈtɒpɪk ˈsentəns/",
+      "pronunciation_uz": "topik sentens",
+      "uz": "mavzu gap",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Reading: How to write an essay",
+      "example_en": "Start with a topic sentence.",
+      "example_uz": "Mavzu gapdan boshlang.",
+      "collocations": "a clear topic sentence",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U17_L07_V05",
+      "en": "argument",
+      "ipa": "/ˈɑːɡjumənt/",
+      "pronunciation_uz": "aagyument",
+      "uz": "dalil",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Reading: How to write an essay",
+      "example_en": "It is a strong argument.",
+      "example_uz": "Bu kuchli dalil.",
+      "collocations": "a good argument",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U17_L07_V06",
+      "en": "opinion",
+      "ipa": "/əˈpɪnjən/",
+      "pronunciation_uz": "apinyen",
+      "uz": "fikr",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Reading: How to write an essay",
+      "example_en": "In my opinion, ...",
+      "example_uz": "Mening fikrimcha, ...",
+      "collocations": "give an opinion",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U17_L07_V07",
+      "en": "evidence",
+      "ipa": "/ˈevɪdəns/",
+      "pronunciation_uz": "evidens",
+      "uz": "dalil",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Reading: How to write an essay",
+      "example_en": "Give evidence.",
+      "example_uz": "Dalil keltiring.",
+      "collocations": "clear evidence",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U17_L07_V08",
+      "en": "firstly",
+      "ipa": "/ˈfɜːstli/",
+      "pronunciation_uz": "festli",
+      "uz": "birinchidan",
+      "part_of_speech": "adverb",
+      "level": "B1",
+      "topic": "Reading: How to write an essay",
+      "example_en": "Firstly, it's cheap.",
+      "example_uz": "Birinchidan, u arzon.",
+      "collocations": "firstly, secondly",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U17_L07_V09",
+      "en": "moreover",
+      "ipa": "/mɔːrˈəʊvə/",
+      "pronunciation_uz": "moroouve",
+      "uz": "bundan tashqari",
+      "part_of_speech": "adverb",
+      "level": "B1",
+      "topic": "Reading: How to write an essay",
+      "example_en": "Moreover, it is fast.",
+      "example_uz": "Bundan tashqari, u tez.",
+      "collocations": "moreover,",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U17_L07_V10",
+      "en": "to sum up",
+      "ipa": "/tuː sʌm ʌp/",
+      "pronunciation_uz": "tuu sam ap",
+      "uz": "xulosa qilganda",
+      "part_of_speech": "phrase",
+      "level": "B1",
+      "topic": "Reading: How to write an essay",
+      "example_en": "To sum up, I agree.",
+      "example_uz": "Xulosa qilsam, roziman.",
+      "collocations": "to sum up",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U17_L07_V11",
+      "en": "convince",
+      "ipa": "/kənˈvɪns/",
+      "pronunciation_uz": "kenvins",
+      "uz": "ishontirmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Reading: How to write an essay",
+      "example_en": "I want to convince you.",
+      "example_uz": "Sizni ishontirmoqchiman.",
+      "collocations": "convince someone",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U17_L07_V12",
+      "en": "support",
+      "ipa": "/səˈpɔːt/",
+      "pronunciation_uz": "sepoot",
+      "uz": "qo'llab-quvvatlamoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Reading: How to write an essay",
+      "example_en": "Support your idea.",
+      "example_uz": "G'oyangizni asoslang.",
+      "collocations": "support an idea",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A teacher gives advice about writing an essay.",
+    "context_uz": "O'qituvchi insho yozish bo'yicha maslahat beradi.",
+    "speakers": [
+      {
+        "name": "Teacher",
+        "role": "teacher"
+      },
+      {
+        "name": "Student",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Student",
+        "en": "How do I start my essay?",
+        "uz": "Inshoni qanday boshlayman?"
+      },
+      {
+        "line": 2,
+        "speaker": "Teacher",
+        "en": "Begin with an introduction. State your opinion clearly.",
+        "uz": "Kirishdan boshlang. Fikringizni aniq ayting."
+      },
+      {
+        "line": 3,
+        "speaker": "Student",
+        "en": "And the main part?",
+        "uz": "Asosiy qism-chi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Teacher",
+        "en": "Write two or three paragraphs. Firstly, give an argument. In addition, give evidence. However, mention the other side too.",
+        "uz": "Ikki-uch xatboshi yozing. Birinchidan, dalil keltiring. Bundan tashqari, isbot bering. Biroq, boshqa tomonni ham eslang."
+      },
+      {
+        "line": 5,
+        "speaker": "Student",
+        "en": "How do I finish?",
+        "uz": "Qanday tugatish kerak?"
+      },
+      {
+        "line": 6,
+        "speaker": "Teacher",
+        "en": "In conclusion, repeat your opinion in new words. Don't add new ideas.",
+        "uz": "Xulosa qilib, fikringizni yangi so'zlar bilan takrorlang. Yangi g'oya qo'shmang."
+      }
+    ],
+    "key_expressions": [
+      "Begin with an introduction.",
+      "Firstly, give an argument.",
+      "In conclusion, repeat your opinion."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "How should the essay start?",
+        "answer": "With an introduction."
+      },
+      {
+        "q": "How many paragraphs?",
+        "answer": "Two or three."
+      },
+      {
+        "q": "Add new ideas in the conclusion?",
+        "answer": "No."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B1_G295",
+      "pattern": "Linking words in an essay: first, in addition, however, therefore, in conclusion",
+      "explanation_uz": "Insho bog'lovchilari: boshlash: Firstly, To begin with; qo'shish: In addition, Moreover, Also; qarama-qarshilik: However, On the other hand; sabab/natija: Therefore, As a result; xulosa: In conclusion, To sum up. Tuzilish: kirish, asosiy qism (2-3 xatboshi), xulosa.",
+      "forms": {
+        "positive": "Firstly, it saves money.",
+        "negative": "However, it isn't always safe.",
+        "question": "What is your opinion?"
+      },
+      "examples": [
+        {
+          "en": "Firstly, cycling saves money.",
+          "uz": "Birinchidan, velosiped haydash pulni tejaydi."
+        },
+        {
+          "en": "In addition, it is good for health.",
+          "uz": "Bundan tashqari, bu sog'liq uchun foydali."
+        },
+        {
+          "en": "In conclusion, I think cycling is the best option.",
+          "uz": "Xulosa qilib, velosiped eng yaxshi variant deb o'ylayman."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "First cycling saves money.",
+          "correct": "Firstly, cycling saves money.",
+          "note_uz": "vergul."
+        },
+        {
+          "incorrect": "In addition it good for health.",
+          "correct": "In addition, it is good for health.",
+          "note_uz": "fe'l kerak."
+        },
+        {
+          "incorrect": "At the end, I think...",
+          "correct": "In conclusion, I think ...",
+          "note_uz": "xulosa iborasi."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "saves / firstly / cycling / money",
+          "answer": "Firstly, cycling saves money."
+        },
+        {
+          "prompt": "conclusion / I think / in / it's best",
+          "answer": "In conclusion, I think it's best."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Which linking word shows contrast? B: However. A: And for adding ideas? B: In addition, moreover, also. A: And to finish? B: In conclusion, to sum up.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B1_audio_p04_b.zip",
+      "file": "B1_U17_L07_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Contrast?",
+        "options": [
+          "Therefore",
+          "Moreover",
+          "However",
+          "Firstly"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "however."
+      },
+      {
+        "q": "Adding?",
+        "options": [
+          "Despite",
+          "Although",
+          "But",
+          "In addition"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "in addition."
+      },
+      {
+        "q": "Finish?",
+        "options": [
+          "In conclusion",
+          "However",
+          "Firstly",
+          "So"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "conclusion."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Firstly, cycling saves money.",
+        "uz": "Birinchidan, velosiped haydash pulni tejaydi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "How do I start my essay?",
+      "Firstly, it saves money.",
+      "In addition, it is healthy."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "How should the essay start?",
+        "model_answer": "With an introduction."
+      },
+      {
+        "q": "How many paragraphs?",
+        "model_answer": "Two or three."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: organise ideas in an essay"
+  },
+  "reading": {
+    "title": "A Model Essay",
+    "text_en": "Is it better to live in a city or in the countryside? Firstly, cities offer more jobs and entertainment. Moreover, public transport is usually better. However, cities are noisy and expensive. On the other hand, the countryside is peaceful, although it can be lonely. To sum up, I believe that a city is better for young people, whereas the countryside suits families. Of course, personal taste matters too, and some people feel happy in a small town all their lives. In the future, remote work may allow more people to enjoy the quiet of the countryside while keeping a good job. In my view, the best choice depends on your age, your family and your dreams.",
+    "text_uz": "Shaharda yashagan yaxshimi yoki qishloqdami? Birinchidan, shaharlar ko'proq ish va ko'ngilochar joylar taklif qiladi. Bundan tashqari, jamoat transporti odatda yaxshiroq. Biroq shaharlar shovqinli va qimmat. Boshqa tomondan, qishloq tinch, garchi yolg'iz bo'lishi mumkin. Xulosa qilsam, yoshlar uchun shahar yaxshiroq, qishloq esa oilalarga mos deb o'ylayman. Albatta, shaxsiy didning ham ahamiyati bor va ba'zi odamlar butun umri davomida kichik shaharchada xursand yashaydi. Kelajakda masofaviy ish ko'proq odamga yaxshi ishni saqlab, qishloqning sokinligidan bahramand bo'lish imkonini berishi mumkin. Menimcha, eng yaxshi tanlov yoshingiz, oilangiz va orzularingizga bog'liq.",
+    "key_vocabulary": [
+      "entertainment",
+      "lonely",
+      "suits"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A Model Essay"
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "City or countryside?",
+        "answer": "Jobs."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Noisy.",
+        "answer": "Families."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B1_reading_v2_p10.zip",
+      "file": "B1_U17_L07_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write a short opinion essay (8 sentences) with linking words.",
+    "model_answer": "Is homework useful? Firstly, it helps students practise. In addition, it teaches responsibility. However, too much homework causes stress. On the other hand, a little homework is healthy. Moreover, parents can see what children learn. Therefore, teachers should give a balanced amount. In conclusion, homework is useful if it is not excessive.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "First cycling saves money.",
+      "In addition it good for health."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B1_U17_L07_MC1",
+        "q": "___, cycling saves money.",
+        "options": [
+          "Because",
+          "Unless",
+          "Firstly",
+          "Although"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Firstly."
+      },
+      {
+        "id": "B1_U17_L07_MC2",
+        "q": "___, it is good for health.",
+        "options": [
+          "But",
+          "Although",
+          "So",
+          "In addition"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "In addition."
+      },
+      {
+        "id": "B1_U17_L07_MC3",
+        "q": "___, I think it's best.",
+        "options": [
+          "In conclusion",
+          "However",
+          "Despite",
+          "Firstly"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "In conclusion."
+      },
+      {
+        "id": "B1_U17_L07_MC4",
+        "q": "It is cheap. ___ , it is slow.",
+        "options": [
+          "Moreover",
+          "However",
+          "Firstly",
+          "As a result"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "However."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B1_U17_L07_FB1",
+        "sentence": "____ , cycling saves money.",
+        "answer": "Firstly",
+        "explanation_uz": "Firstly."
+      },
+      {
+        "id": "B1_U17_L07_FB2",
+        "sentence": "____ , it is good for health.",
+        "answer": "Moreover",
+        "explanation_uz": "Moreover."
+      },
+      {
+        "id": "B1_U17_L07_FB3",
+        "sentence": "In ____ , I think it's best.",
+        "answer": "conclusion",
+        "explanation_uz": "conclusion."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B1_U17_L07_SB1",
+        "words": [
+          "Firstly",
+          "cycling",
+          "saves",
+          "money",
+          "."
+        ],
+        "answer": "Firstly, cycling saves money.",
+        "explanation_uz": "Firstly"
+      },
+      {
+        "id": "B1_U17_L07_SB2",
+        "words": [
+          "In",
+          "conclusion",
+          "I",
+          "think",
+          "it's",
+          "best",
+          "."
+        ],
+        "answer": "In conclusion, I think it's best.",
+        "explanation_uz": "In conclusion"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B1_U17_L07_TR1",
+        "direction": "en-uz",
+        "source": "In my opinion, it's good.",
+        "answer": "Mening fikrimcha, bu yaxshi."
+      },
+      {
+        "id": "B1_U17_L07_TR2",
+        "direction": "uz-en",
+        "source": "Xulosa qilsam, roziman.",
+        "answer": "To sum up, I agree."
+      }
+    ],
+    "listening_task": {
+      "id": "B1_U17_L07_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B1_U17_L07_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B1_U17_L07_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Is homework useful? Firstly, it helps students practise."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B1_U17_L07_RP1",
+      "scenario": "School",
+      "ai_role": "Teacher",
+      "learner_role": "You",
+      "goal": "Plan an essay",
+      "useful_expressions": [
+        "Firstly, ...",
+        "In addition, ...",
+        "In conclusion, ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "linking words"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B1_U17_L07_RP2",
+      "scenario": "Class",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Give your opinion",
+      "useful_expressions": [
+        "In my opinion, ...",
+        "However, ...",
+        "To sum up, ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "opinion"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "essay",
+      "introduction",
+      "paragraph",
+      "topic sentence",
+      "argument",
+      "opinion",
+      "evidence",
+      "firstly",
+      "moreover",
+      "to sum up",
+      "convince",
+      "support"
+    ],
+    "main_grammar": "Linking words in an essay.",
+    "useful_expressions": [
+      "Firstly, it saves money.",
+      "In addition, it is healthy.",
+      "In conclusion, it is best."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

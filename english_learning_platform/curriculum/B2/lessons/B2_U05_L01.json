@@ -1,0 +1,786 @@
+{
+  "lesson_id": "B2_U05_L01",
+  "level": "B2",
+  "unit_id": "B2_U05",
+  "lesson_number": 1,
+  "title_en": "I Wish I Could, I Hope I Can",
+  "title_uz": "Qaniydi qila olsam, umid qilamanki qila olaman",
+  "duration_minutes": 12,
+  "topic": "wish vs hope: present and future",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: wish vs hope: present and future",
+      "uz": "Grammatikani qo'llash: wish vs hope: present and future"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B2 skills",
+      "uz": "B2 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B2_U04_L08"
+  ],
+  "communication_outcome": "You can talk and write about: wish vs hope: present and future.",
+  "vocabulary": [
+    {
+      "vocab_id": "B2_U05_L01_V01",
+      "en": "wish",
+      "ipa": "/wɪʃ/",
+      "pronunciation_uz": "vish",
+      "uz": "istamoq / orzu qilmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "wish vs hope: present and future",
+      "example_en": "I wish you luck.",
+      "example_uz": "Omad tilayman.",
+      "collocations": "I wish I were",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U05_L01_V02",
+      "en": "hope",
+      "ipa": "/həʊp/",
+      "pronunciation_uz": "houp",
+      "uz": "umid qilmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "wish vs hope: present and future",
+      "example_en": "I hope it works.",
+      "example_uz": "Ishlaydi deb umid qilaman.",
+      "collocations": "hope for the best",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U05_L01_V03",
+      "en": "dream",
+      "ipa": "/driːm/",
+      "pronunciation_uz": "driim",
+      "uz": "orzu",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "wish vs hope: present and future",
+      "example_en": "A childhood dream.",
+      "example_uz": "Bolalik orzusi.",
+      "collocations": "a dream job",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U05_L01_V04",
+      "en": "ambition",
+      "ipa": "/æmˈbɪʃn/",
+      "pronunciation_uz": "ambishn",
+      "uz": "intilish",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "wish vs hope: present and future",
+      "example_en": "A strong ambition.",
+      "example_uz": "Kuchli intilish.",
+      "collocations": "achieve an ambition",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U05_L01_V05",
+      "en": "aspire",
+      "ipa": "/əˈspaɪə/",
+      "pronunciation_uz": "espaye",
+      "uz": "intilmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "wish vs hope: present and future",
+      "example_en": "Aspire to greatness.",
+      "example_uz": "Ulug'likka intiling.",
+      "collocations": "aspire to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U05_L01_V06",
+      "en": "fantasy",
+      "ipa": "/ˈfæntəsi/",
+      "pronunciation_uz": "fantesi",
+      "uz": "xayol",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "wish vs hope: present and future",
+      "example_en": "It's just a fantasy.",
+      "example_uz": "Bu shunchaki xayol.",
+      "collocations": "a pure fantasy",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U05_L01_V07",
+      "en": "realistic",
+      "ipa": "/ˌriːəˈlɪstɪk/",
+      "pronunciation_uz": "riielistik",
+      "uz": "real",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "wish vs hope: present and future",
+      "example_en": "A realistic goal.",
+      "example_uz": "Real maqsad.",
+      "collocations": "realistic expectations",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U05_L01_V08",
+      "en": "unrealistic",
+      "ipa": "/ˌʌnriːəˈlɪstɪk/",
+      "pronunciation_uz": "anriielistik",
+      "uz": "noreal",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "wish vs hope: present and future",
+      "example_en": "An unrealistic plan.",
+      "example_uz": "Noreal reja.",
+      "collocations": "unrealistic hopes",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U05_L01_V09",
+      "en": "disappointment",
+      "ipa": "/ˌdɪsəˈpɔɪntmənt/",
+      "pronunciation_uz": "disepointment",
+      "uz": "hafsala pir bo'lish",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "wish vs hope: present and future",
+      "example_en": "A great disappointment.",
+      "example_uz": "Katta hafsala pir bo'lish.",
+      "collocations": "feel disappointment",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U05_L01_V10",
+      "en": "optimistic",
+      "ipa": "/ˌɒptɪˈmɪstɪk/",
+      "pronunciation_uz": "optimistik",
+      "uz": "optimistik",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "wish vs hope: present and future",
+      "example_en": "I'm optimistic.",
+      "example_uz": "Men optimistman.",
+      "collocations": "cautiously optimistic",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U05_L01_V11",
+      "en": "fingers crossed",
+      "ipa": "/ˈfɪŋɡəz krɒst/",
+      "pronunciation_uz": "fingez krost",
+      "uz": "omad tilab",
+      "part_of_speech": "phrase",
+      "level": "B2",
+      "topic": "wish vs hope: present and future",
+      "example_en": "Fingers crossed!",
+      "example_uz": "Omad!",
+      "collocations": "keep fingers crossed",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U05_L01_V12",
+      "en": "longing",
+      "ipa": "/ˈlɒŋɪŋ/",
+      "pronunciation_uz": "longing",
+      "uz": "intilish",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "wish vs hope: present and future",
+      "example_en": "A longing for home.",
+      "example_uz": "Uyga intilish.",
+      "collocations": "a deep longing",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U05_L01_V13",
+      "en": "envy",
+      "ipa": "/ˈenvi/",
+      "pronunciation_uz": "envi",
+      "uz": "hasad qilmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "wish vs hope: present and future",
+      "example_en": "I envy your talent.",
+      "example_uz": "Iste'dodingizga hasad qilaman.",
+      "collocations": "envy someone",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U05_L01_V14",
+      "en": "settle",
+      "ipa": "/ˈsetl/",
+      "pronunciation_uz": "setl",
+      "uz": "qanoatlanmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "wish vs hope: present and future",
+      "example_en": "Don't settle for less.",
+      "example_uz": "Kamiga qanoatlanmang.",
+      "collocations": "settle for",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Friends talk about wishes and hopes.",
+    "context_uz": "Do'stlar orzu va umidlar haqida gaplashadi.",
+    "speakers": [
+      {
+        "name": "Nia",
+        "role": "friend"
+      },
+      {
+        "name": "Joe",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Nia",
+        "en": "I wish I lived by the sea, but I hope to visit Cornwall this summer.",
+        "uz": "Qaniydi dengiz bo'yida yashasam, lekin bu yozda Kornuollga borishga umid qilaman."
+      },
+      {
+        "line": 2,
+        "speaker": "Joe",
+        "en": "I wish I could join you. I hope I get a few days off.",
+        "uz": "Qaniydi sizga qo'shila olsam. Bir necha kun dam olishga umid qilaman."
+      },
+      {
+        "line": 3,
+        "speaker": "Nia",
+        "en": "If only the weather were warmer! I hope it doesn't rain all week.",
+        "uz": "Qaniydi ob-havo iliqroq bo'lsa! Umid qilamanki, hafta bo'yi yomg'ir yog'maydi."
+      },
+      {
+        "line": 4,
+        "speaker": "Joe",
+        "en": "I wish I had your optimism. I'm more of a realist.",
+        "uz": "Qaniydi sizdagi optimizm menda bo'lsa. Men ko'proq realistman."
+      },
+      {
+        "line": 5,
+        "speaker": "Nia",
+        "en": "Fingers crossed, then. I hope we both get what we want.",
+        "uz": "Unda omad. Ikkalamiz ham xohlaganimizni olishimizga umid qilaman."
+      },
+      {
+        "line": 6,
+        "speaker": "Joe",
+        "en": "I wish you a wonderful trip!",
+        "uz": "Ajoyib safar tilayman!"
+      }
+    ],
+    "key_expressions": [
+      "I wish I lived by the sea.",
+      "I hope to visit Cornwall this summer.",
+      "I hope it doesn't rain all week."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Where does Nia hope to go?",
+        "answer": "Cornwall."
+      },
+      {
+        "q": "What does Joe hope for?",
+        "answer": "A few days off."
+      },
+      {
+        "q": "What does Nia hope won't happen?",
+        "answer": "Rain all week."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B2_G385",
+      "pattern": "wish + past (unreal present) vs hope + present/will (possible future)",
+      "explanation_uz": "wish - hozirgi haqiqatga qarshi istak: I wish I had more time. I wish I were taller. I wish I could swim. hope - mumkin bo'lgan narsa: I hope you have a good trip. I hope it won't rain. I hope to see you soon. Farq: hope - bo'lishi mumkin; wish - hozir haqiqat emas. Rasmiy: I wish to apply (xohlayman) - boshqa ma'no. If only = kuchli wish.",
+      "forms": {
+        "positive": "I wish I had more time.",
+        "negative": "I hope it won't rain.",
+        "question": "Do you wish you lived abroad?"
+      },
+      "examples": [
+        {
+          "en": "I wish I had a bigger flat.",
+          "uz": "Qaniydi kattaroq kvartiram bo'lsa."
+        },
+        {
+          "en": "I hope you have a safe journey.",
+          "uz": "Xavfsiz safar tilayman."
+        },
+        {
+          "en": "If only I could speak French!",
+          "uz": "Qaniydi fransuzcha gapira olsam!"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I hope I had more time.",
+          "correct": "I wish I had more time.",
+          "note_uz": "wish + past."
+        },
+        {
+          "incorrect": "I wish you have a good trip.",
+          "correct": "I hope you have a good trip.",
+          "note_uz": "hope + present."
+        },
+        {
+          "incorrect": "I wish it won't rain.",
+          "correct": "I hope it won't rain.",
+          "note_uz": "hope + will."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "had / wish / I / time / more / I",
+          "answer": "I wish I had more time"
+        },
+        {
+          "prompt": "hope / safe / have / you / a / journey / I",
+          "answer": "I hope you have a safe journey"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: I wish I could play the piano. B: I hope to take lessons next year. A: I wish I had started as a child. B: It's never too late; I hope you try.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B2_audio_p02_a.zip",
+      "file": "B2_U05_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "A wishes?",
+        "options": [
+          "Sing",
+          "Run",
+          "Paint",
+          "Play piano"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "piano."
+      },
+      {
+        "q": "B hopes?",
+        "options": [
+          "Take lessons",
+          "Leave",
+          "Quit",
+          "Sell"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "lessons."
+      },
+      {
+        "q": "B says?",
+        "options": [
+          "Stop",
+          "Never too late",
+          "Too late",
+          "No"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "late."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "I wish I had a bigger flat.",
+        "uz": "Qaniydi kattaroq kvartiram bo'lsa."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "I wish I lived by the sea, but I hope to visit Cornwall this summer.",
+      "I wish I had ...",
+      "I hope you have ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "Where does Nia hope to go?",
+        "model_answer": "Cornwall."
+      },
+      {
+        "q": "What does Joe hope for?",
+        "model_answer": "A few days off."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: distinguish wishes from hopes"
+  },
+  "reading": {
+    "title": "Wishes and Hopes",
+    "text_en": "The difference between 'wish' and 'hope' is subtle but important. We use hope for things that are possible: 'I hope the train is on time.' We use wish for unreal or unlikely situations: 'I wish I had a car.' Notice the grammar: after wish we use a past form (even for the present), whereas after hope we use the present or will. Some experts suggest that people who hope are more optimistic than those who only wish, because hope looks forward to action. Learners often confuse the two forms, which is understandable because both express a desire. A useful test is to ask whether the speaker believes the situation can still change. If the answer is yes, hope is usually the natural choice.",
+    "text_uz": "'Wish' va 'hope' o'rtasidagi farq nozik, lekin muhim. Hope ni mumkin bo'lgan narsalar uchun ishlatamiz: 'Poyezd vaqtida kelishiga umid qilaman.' Wish ni haqiqiy bo'lmagan yoki ehtimoli kam holatlar uchun ishlatamiz: 'Qaniydi mashinam bo'lsa.' Grammatikaga e'tibor bering: wish dan keyin o'tgan zamon shakli (hozir uchun ham), hope dan keyin esa hozirgi zamon yoki will ishlatiladi. Ba'zi mutaxassislarning fikricha, umid qiluvchilar shunchaki istovchilardan ko'ra optimistroq, chunki umid harakatga qaraydi. O'rganuvchilar ko'pincha ikkala shaklni adashtiradi, bu tushunarli, chunki ikkalasi ham istakni bildiradi. Foydali sinov shundan iboratki, gapiruvchi vaziyat hali o'zgarishi mumkin deb hisoblaydimi yoki yo'qligini so'rash kerak. Javob ha bo'lsa, odatda hope tabiiy tanlovdir.",
+    "key_vocabulary": [
+      "subtle",
+      "unlikely",
+      "forward"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Wish and hope."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "When do we use hope?",
+        "answer": "For possible things."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What follows wish?",
+        "answer": "A past form."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B2_reading_v2_p03.zip",
+      "file": "B2_U05_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 6 sentences: three with wish and three with hope.",
+    "model_answer": "I wish I had more free time. I wish I could travel more. I wish I lived closer to work. I hope I pass the exam. I hope it doesn't rain tomorrow. I hope to see you soon.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "I hope I had more time.",
+      "I wish you have a good trip."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B2_U05_L01_MC1",
+        "q": "I ___ I had more time.",
+        "options": [
+          "hope",
+          "want to",
+          "expect",
+          "wish"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "wish + past."
+      },
+      {
+        "id": "B2_U05_L01_MC2",
+        "q": "I ___ you have a good trip.",
+        "options": [
+          "hope",
+          "wish had",
+          "would",
+          "wish to"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "hope + present."
+      },
+      {
+        "id": "B2_U05_L01_MC3",
+        "q": "I wish I ___ swim.",
+        "options": [
+          "will",
+          "could",
+          "can",
+          "would be"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "could."
+      },
+      {
+        "id": "B2_U05_L01_MC4",
+        "q": "I hope it ___ rain.",
+        "options": [
+          "wouldn't have",
+          "didn't",
+          "doesn't",
+          "hadn't"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "present."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B2_U05_L01_FB1",
+        "sentence": "I ____ I had a car.",
+        "answer": "wish",
+        "explanation_uz": "wish."
+      },
+      {
+        "id": "B2_U05_L01_FB2",
+        "sentence": "I ____ you have a good trip.",
+        "answer": "hope",
+        "explanation_uz": "hope."
+      },
+      {
+        "id": "B2_U05_L01_FB3",
+        "sentence": "If ____ I could speak French!",
+        "answer": "only",
+        "explanation_uz": "only."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B2_U05_L01_SB1",
+        "words": [
+          "I",
+          "wish",
+          "I",
+          "had",
+          "more",
+          "time",
+          "."
+        ],
+        "answer": "I wish I had more time.",
+        "explanation_uz": "wish"
+      },
+      {
+        "id": "B2_U05_L01_SB2",
+        "words": [
+          "I",
+          "hope",
+          "you",
+          "have",
+          "a",
+          "safe",
+          "journey",
+          "."
+        ],
+        "answer": "I hope you have a safe journey.",
+        "explanation_uz": "hope"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B2_U05_L01_TR1",
+        "direction": "en-uz",
+        "source": "I hope to visit Cornwall.",
+        "answer": "Kornuollga borishga umid qilaman."
+      },
+      {
+        "id": "B2_U05_L01_TR2",
+        "direction": "uz-en",
+        "source": "Qaniydi kattaroq kvartiram bo'lsa.",
+        "answer": "I wish I had a bigger flat."
+      }
+    ],
+    "listening_task": {
+      "id": "B2_U05_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B2_U05_L01_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B2_U05_L01_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "I wish I had more free time."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B2_U05_L01_RP1",
+      "scenario": "Cafe",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Talk about wishes and hopes",
+      "useful_expressions": [
+        "I wish I ...",
+        "I hope ...",
+        "If only ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "wish hope"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B2_U05_L01_RP2",
+      "scenario": "Class",
+      "ai_role": "Teacher",
+      "learner_role": "You",
+      "goal": "Contrast wish and hope",
+      "useful_expressions": [
+        "I wish ... (unreal)",
+        "I hope ... (possible)",
+        "Fingers crossed"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "contrast"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "wish",
+      "hope",
+      "dream",
+      "ambition",
+      "aspire",
+      "fantasy",
+      "realistic",
+      "unrealistic",
+      "disappointment",
+      "optimistic",
+      "fingers crossed",
+      "longing",
+      "envy",
+      "settle"
+    ],
+    "main_grammar": "wish vs hope.",
+    "useful_expressions": [
+      "I wish I had ...",
+      "I hope you have ...",
+      "If only I could ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

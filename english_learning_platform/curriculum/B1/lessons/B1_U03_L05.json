@@ -1,0 +1,752 @@
+{
+  "lesson_id": "B1_U03_L05",
+  "level": "B1",
+  "unit_id": "B1_U03",
+  "lesson_number": 5,
+  "title_en": "Getting Fit",
+  "title_uz": "Sog'lom bo'lish",
+  "duration_minutes": 12,
+  "topic": "Health and fitness routines",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: health and fitness routines",
+      "uz": "Grammatikani qo'llash: health and fitness routines"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B1_U03_L04"
+  ],
+  "communication_outcome": "You can talk and write about: health and fitness routines.",
+  "vocabulary": [
+    {
+      "vocab_id": "B1_U03_L05_V01",
+      "en": "gym",
+      "ipa": "/dʒɪm/",
+      "pronunciation_uz": "djim",
+      "uz": "sport zali",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Health and fitness routines",
+      "example_en": "I go to the gym.",
+      "example_uz": "Men sport zaliga boraman.",
+      "collocations": "join a gym",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L05_V02",
+      "en": "diet",
+      "ipa": "/ˈdaɪət/",
+      "pronunciation_uz": "dayet",
+      "uz": "parhez",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Health and fitness routines",
+      "example_en": "I have been on a diet.",
+      "example_uz": "Men parhezda bo'lganman.",
+      "collocations": "a healthy diet",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L05_V03",
+      "en": "weight",
+      "ipa": "/weɪt/",
+      "pronunciation_uz": "veyt",
+      "uz": "vazn",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Health and fitness routines",
+      "example_en": "I have lost some weight.",
+      "example_uz": "Men biroz vazn yo'qotdim.",
+      "collocations": "lose weight",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L05_V04",
+      "en": "jog",
+      "ipa": "/dʒɒɡ/",
+      "pronunciation_uz": "djog",
+      "uz": "yengil yugurmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Health and fitness routines",
+      "example_en": "I have been jogging daily.",
+      "example_uz": "Men har kuni yengil yuguryapman.",
+      "collocations": "go jogging",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L05_V05",
+      "en": "stretch",
+      "ipa": "/stretʃ/",
+      "pronunciation_uz": "stretch",
+      "uz": "cho'zilmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Health and fitness routines",
+      "example_en": "I stretch every morning.",
+      "example_uz": "Men har ertalab cho'zilaman.",
+      "collocations": "stretch your legs",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L05_V06",
+      "en": "muscle",
+      "ipa": "/ˈmʌsl/",
+      "pronunciation_uz": "masl",
+      "uz": "mushak",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Health and fitness routines",
+      "example_en": "My muscles hurt.",
+      "example_uz": "Mushaklarim og'riyapti.",
+      "collocations": "build muscle",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L05_V07",
+      "en": "energy",
+      "ipa": "/ˈenədʒi/",
+      "pronunciation_uz": "enedji",
+      "uz": "quvvat",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Health and fitness routines",
+      "example_en": "I have more energy.",
+      "example_uz": "Menda quvvat ko'proq.",
+      "collocations": "full of energy",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L05_V08",
+      "en": "sugar",
+      "ipa": "/ˈʃʊɡə/",
+      "pronunciation_uz": "shuge",
+      "uz": "shakar",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Health and fitness routines",
+      "example_en": "I have been eating less sugar.",
+      "example_uz": "Men kamroq shakar yeyapman.",
+      "collocations": "cut down on sugar",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L05_V09",
+      "en": "habit",
+      "ipa": "/ˈhæbɪt/",
+      "pronunciation_uz": "hebit",
+      "uz": "odat",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Health and fitness routines",
+      "example_en": "It's a good habit.",
+      "example_uz": "Bu yaxshi odat.",
+      "collocations": "a bad habit",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L05_V10",
+      "en": "trainer",
+      "ipa": "/ˈtreɪnə/",
+      "pronunciation_uz": "treyne",
+      "uz": "murabbiy",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Health and fitness routines",
+      "example_en": "My trainer has been helping.",
+      "example_uz": "Murabbiyim yordam berib kelyapti.",
+      "collocations": "a personal trainer",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L05_V11",
+      "en": "gain",
+      "ipa": "/ɡeɪn/",
+      "pronunciation_uz": "geyn",
+      "uz": "orttirmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Health and fitness routines",
+      "example_en": "I have gained strength.",
+      "example_uz": "Men kuch orttirdim.",
+      "collocations": "gain weight",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L05_V12",
+      "en": "sore",
+      "ipa": "/sɔː/",
+      "pronunciation_uz": "soo",
+      "uz": "og'riyotgan",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Health and fitness routines",
+      "example_en": "My legs are sore.",
+      "example_uz": "Oyoqlarim og'riyapti.",
+      "collocations": "a sore throat",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A woman talks to a trainer after a month in the gym.",
+    "context_uz": "Ayol sport zalida bir oydan keyin murabbiy bilan gaplashadi.",
+    "speakers": [
+      {
+        "name": "Trainer",
+        "role": "trainer"
+      },
+      {
+        "name": "Dilya",
+        "role": "member"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Trainer",
+        "en": "Dilya, you have been coming regularly. How do you feel?",
+        "uz": "Dilya, siz muntazam kelyapsiz. O'zingizni qanday his qilyapsiz?"
+      },
+      {
+        "line": 2,
+        "speaker": "Dilya",
+        "en": "Great, but my legs are sore. I have been running every morning too.",
+        "uz": "Zo'r, lekin oyoqlarim og'riyapti. Har ertalab ham yuguryapman."
+      },
+      {
+        "line": 3,
+        "speaker": "Trainer",
+        "en": "That's a lot. Have you been stretching afterwards?",
+        "uz": "Bu ko'p. Keyin cho'zilyapsizmi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Dilya",
+        "en": "Not really. I haven't been doing it properly.",
+        "uz": "Unchalik emas. To'g'ri qilmayapman."
+      },
+      {
+        "line": 5,
+        "speaker": "Trainer",
+        "en": "Please do. And have you been eating well?",
+        "uz": "Iltimos, qiling. Yaxshi ovqatlanyapsizmi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Dilya",
+        "en": "Yes, I have been eating less sugar and more vegetables, and I have lost three kilos.",
+        "uz": "Ha, kamroq shakar va ko'proq sabzavot yeyapman va uch kilo yo'qotdim."
+      }
+    ],
+    "key_expressions": [
+      "How do you feel?",
+      "I have been running every morning.",
+      "I have lost three kilos."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What hurts?",
+        "answer": "Her legs."
+      },
+      {
+        "q": "What has she been eating less of?",
+        "answer": "Sugar."
+      },
+      {
+        "q": "How much weight has she lost?",
+        "answer": "Three kilos."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B1_G181",
+      "pattern": "PPC with recent habits and changes",
+      "explanation_uz": "Yangi odatlar va o'zgarishlar: I have been going to the gym three times a week. She has been eating better. Savol: Have you been exercising? Inkor: I haven't been sleeping enough. Lately, recently, these days - hozirgi odat.",
+      "forms": {
+        "positive": "I have been going to the gym.",
+        "negative": "I haven't been sleeping enough.",
+        "question": "Have you been exercising lately?"
+      },
+      "examples": [
+        {
+          "en": "I have been going to the gym three times a week.",
+          "uz": "Men haftada uch marta zalga boryapman."
+        },
+        {
+          "en": "She has been eating more vegetables.",
+          "uz": "U ko'proq sabzavot yeyapti."
+        },
+        {
+          "en": "Have you been exercising lately?",
+          "uz": "Oxirgi paytlarda mashq qilyapsizmi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I have been go to the gym.",
+          "correct": "I have been going to the gym.",
+          "note_uz": "-ing."
+        },
+        {
+          "incorrect": "I haven't been sleep.",
+          "correct": "I haven't been sleeping.",
+          "note_uz": "been + -ing."
+        },
+        {
+          "incorrect": "Have you exercise lately?",
+          "correct": "Have you been exercising lately?",
+          "note_uz": "PPC."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "going / been / I / gym / have / the / to",
+          "answer": "I have been going to the gym."
+        },
+        {
+          "prompt": "sleeping / enough / been / haven't / I",
+          "answer": "I haven't been sleeping enough."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Have you been going to the gym lately? B: Yes, three times a week. A: Do you feel different? B: I have more energy and I have been sleeping better.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B1_audio_p01_b.zip",
+      "file": "B1_U03_L05_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Gym?",
+        "options": [
+          "Once a month",
+          "Never",
+          "Daily",
+          "Three times a week"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "three times."
+      },
+      {
+        "q": "Feel?",
+        "options": [
+          "More energy",
+          "Tired",
+          "Sick",
+          "Same"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "more energy."
+      },
+      {
+        "q": "Sleep?",
+        "options": [
+          "Worse",
+          "Better",
+          "Same",
+          "Not at all"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "better."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "I have been going to the gym three times a week.",
+        "uz": "Men haftada uch marta zalga boryapman."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Dilya, you have been coming regularly. How do you feel?",
+      "I have been going to the gym.",
+      "She has been eating better."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What hurts?",
+        "model_answer": "Her legs."
+      },
+      {
+        "q": "What has she been eating less of?",
+        "model_answer": "Sugar."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: talk about healthy habits"
+  },
+  "reading": {
+    "title": "Small Steps",
+    "text_en": "Last January I decided to get fit, but I didn't want a dramatic change. I have been walking to work, I have been drinking more water and I have been going to bed earlier. After three months I have lost a few kilos and I haven't been feeling tired in the afternoons. Small steps have been working better than a strict diet. My colleagues have started to join my walks during the lunch break, which has made them even more enjoyable. I have learned that patience matters more than speed, and I intend to keep going for the rest of the year.",
+    "text_uz": "O'tgan yanvarda sog'lom bo'lishga qaror qildim, lekin keskin o'zgarishni xohlamadim. Ishga piyoda boryapman, ko'proq suv ichyapman va erta yotyapman. Uch oydan keyin bir necha kilo yo'qotdim va tushdan keyin charchamayapman. Kichik qadamlar qattiq parhezdan yaxshiroq ishlayapti. Hamkasblarim tushlik tanaffusida yurishlarimga qo'shila boshlashdi va bu ularni yanada yoqimli qildi. Men sabr tezlikdan muhimroq ekanini angladim va yil oxirigacha davom ettirmoqchiman.",
+    "key_vocabulary": [
+      "dramatic",
+      "afternoon",
+      "strict"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Small Steps"
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Get fit.",
+        "answer": "Walking, water, sleep."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Three months.",
+        "answer": "Small steps."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B1_reading_v2_p02.zip",
+      "file": "B1_U03_L05_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write about your healthy habits and recent changes (8 sentences).",
+    "model_answer": "I have been walking every day. I have been drinking less coffee. I have been going to bed at ten. I haven't been eating fast food. My friend has been jogging with me. We have been using a fitness app. I have been feeling more energetic. I hope to keep these habits.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "I have been go to the gym.",
+      "I haven't been sleep."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B1_U03_L05_MC1",
+        "q": "I have been ___ to the gym.",
+        "options": [
+          "went",
+          "gone",
+          "go",
+          "going"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "going."
+      },
+      {
+        "id": "B1_U03_L05_MC2",
+        "q": "She ___ been eating better.",
+        "options": [
+          "has",
+          "have",
+          "is",
+          "did"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "has."
+      },
+      {
+        "id": "B1_U03_L05_MC3",
+        "q": "I haven't been ___ enough.",
+        "options": [
+          "sleeps",
+          "sleeping",
+          "slept",
+          "sleep"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "sleeping."
+      },
+      {
+        "id": "B1_U03_L05_MC4",
+        "q": "Have you been ___ lately?",
+        "options": [
+          "exercised",
+          "exercise",
+          "exercising",
+          "exercises"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "exercising."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B1_U03_L05_FB1",
+        "sentence": "I have been ____ more water.",
+        "answer": "drinking",
+        "explanation_uz": "drinking."
+      },
+      {
+        "id": "B1_U03_L05_FB2",
+        "sentence": "She hasn't been ____ well.",
+        "answer": "sleeping",
+        "explanation_uz": "sleeping."
+      },
+      {
+        "id": "B1_U03_L05_FB3",
+        "sentence": "Have you been ____?",
+        "answer": "stretching",
+        "explanation_uz": "stretching."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B1_U03_L05_SB1",
+        "words": [
+          "I",
+          "have",
+          "been",
+          "going",
+          "to",
+          "the",
+          "gym",
+          "."
+        ],
+        "answer": "I have been going to the gym.",
+        "explanation_uz": "PPC"
+      },
+      {
+        "id": "B1_U03_L05_SB2",
+        "words": [
+          "She",
+          "has",
+          "been",
+          "eating",
+          "less",
+          "sugar",
+          "."
+        ],
+        "answer": "She has been eating less sugar.",
+        "explanation_uz": "PPC"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B1_U03_L05_TR1",
+        "direction": "en-uz",
+        "source": "My muscles are sore.",
+        "answer": "Mushaklarim og'riyapti."
+      },
+      {
+        "id": "B1_U03_L05_TR2",
+        "direction": "uz-en",
+        "source": "Men har kuni yuguryapman.",
+        "answer": "I have been running every day."
+      }
+    ],
+    "listening_task": {
+      "id": "B1_U03_L05_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B1_U03_L05_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B1_U03_L05_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "I have been walking every day."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B1_U03_L05_RP1",
+      "scenario": "Gym",
+      "ai_role": "Trainer",
+      "learner_role": "You",
+      "goal": "Report your routine",
+      "useful_expressions": [
+        "I have been -ing ...",
+        "I haven't been ...",
+        "I have lost ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 habits",
+        "used PPC"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B1_U03_L05_RP2",
+      "scenario": "Friends",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Share healthy tips",
+      "useful_expressions": [
+        "Have you been -ing?",
+        "I have been trying ...",
+        "It helps me ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 2 questions",
+        "gave advice"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "gym",
+      "diet",
+      "weight",
+      "jog",
+      "stretch",
+      "muscle",
+      "energy",
+      "sugar",
+      "habit",
+      "trainer",
+      "gain",
+      "sore"
+    ],
+    "main_grammar": "PPC for recent habits and changes.",
+    "useful_expressions": [
+      "I have been going to the gym.",
+      "She has been eating better.",
+      "Have you been exercising lately?"
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

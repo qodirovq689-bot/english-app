@@ -1,0 +1,731 @@
+{
+  "lesson_id": "A1_U07_L01",
+  "level": "A1",
+  "unit_id": "A1_U07",
+  "lesson_number": 1,
+  "title_en": "Rooms in My House",
+  "title_uz": "Mening uyimdagi xonalar",
+  "duration_minutes": 12,
+  "topic": "Rooms in a house",
+  "learning_objectives": [
+    {
+      "en": "Name the rooms in a house",
+      "uz": "Uydagi xonalarni nomlash"
+    },
+    {
+      "en": "Say where a room is",
+      "uz": "Xona qayerdaligini aytish"
+    },
+    {
+      "en": "Describe my home in simple sentences",
+      "uz": "Uyimni oddiy gaplar bilan tasvirlash"
+    }
+  ],
+  "prerequisites": [
+    "A1_U06_L08"
+  ],
+  "communication_outcome": "You can name the rooms of a home and say what you have.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U07_L01_V01",
+      "en": "house",
+      "ipa": "/haʊs/",
+      "pronunciation_uz": "haus",
+      "uz": "uy",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Rooms in a house",
+      "example_en": "I live in a small house.",
+      "example_uz": "Men kichik uyda yashayman.",
+      "collocations": "a big house",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L01_V02",
+      "en": "room",
+      "ipa": "/ruːm/",
+      "pronunciation_uz": "ruum",
+      "uz": "xona",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Rooms in a house",
+      "example_en": "My room is small.",
+      "example_uz": "Mening xonam kichik.",
+      "collocations": "a bedroom",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L01_V03",
+      "en": "kitchen",
+      "ipa": "/ˈkɪtʃɪn/",
+      "pronunciation_uz": "kichin",
+      "uz": "oshxona",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Rooms in a house",
+      "example_en": "The kitchen is clean.",
+      "example_uz": "Oshxona toza.",
+      "collocations": "a small kitchen",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L01_V04",
+      "en": "bedroom",
+      "ipa": "/ˈbedruːm/",
+      "pronunciation_uz": "bedruum",
+      "uz": "yotoqxona",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Rooms in a house",
+      "example_en": "I sleep in the bedroom.",
+      "example_uz": "Men yotoqxonada uxlayman.",
+      "collocations": "my bedroom",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L01_V05",
+      "en": "bathroom",
+      "ipa": "/ˈbɑːθruːm/",
+      "pronunciation_uz": "baathruum",
+      "uz": "hammom",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Rooms in a house",
+      "example_en": "The bathroom is next to the kitchen.",
+      "example_uz": "Hammom oshxona yonida.",
+      "collocations": "a bathroom",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L01_V06",
+      "en": "living room",
+      "ipa": "/ˈlɪvɪŋ ruːm/",
+      "pronunciation_uz": "livin ruum",
+      "uz": "mehmonxona",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Rooms in a house",
+      "example_en": "We watch TV in the living room.",
+      "example_uz": "Biz mehmonxonada televizor ko'ramiz.",
+      "collocations": "a living room",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L01_V07",
+      "en": "garden",
+      "ipa": "/ˈɡɑːdn/",
+      "pronunciation_uz": "gaadn",
+      "uz": "bog'",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Rooms in a house",
+      "example_en": "There is a garden behind the house.",
+      "example_uz": "Uyning orqasida bog' bor.",
+      "collocations": "a garden",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L01_V08",
+      "en": "door",
+      "ipa": "/dɔː/",
+      "pronunciation_uz": "doo",
+      "uz": "eshik",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Rooms in a house",
+      "example_en": "Open the door, please.",
+      "example_uz": "Eshikni oching, iltimos.",
+      "collocations": "the front door",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L01_V09",
+      "en": "window",
+      "ipa": "/ˈwɪndəʊ/",
+      "pronunciation_uz": "windou",
+      "uz": "deraza",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Rooms in a house",
+      "example_en": "The window is open.",
+      "example_uz": "Deraza ochiq.",
+      "collocations": "a big window",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L01_V10",
+      "en": "flat",
+      "ipa": "/flæt/",
+      "pronunciation_uz": "flet",
+      "uz": "kvartira",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Rooms in a house",
+      "example_en": "My flat has three rooms.",
+      "example_uz": "Mening kvartiramda uchta xona bor.",
+      "collocations": "a flat",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Mia shows her home to a friend.",
+    "context_uz": "Mia do'stiga uyini ko'rsatmoqda.",
+    "speakers": [
+      {
+        "name": "Mia",
+        "role": "host"
+      },
+      {
+        "name": "Jack",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Jack",
+        "en": "Is this your house, Mia?",
+        "uz": "Bu sening uying, Miya?"
+      },
+      {
+        "line": 2,
+        "speaker": "Mia",
+        "en": "No, it's my flat. It has four rooms.",
+        "uz": "Yo'q, bu mening kvartiram. To'rtta xonasi bor."
+      },
+      {
+        "line": 3,
+        "speaker": "Jack",
+        "en": "What are the rooms?",
+        "uz": "Qanday xonalar?"
+      },
+      {
+        "line": 4,
+        "speaker": "Mia",
+        "en": "There is a kitchen, a bathroom and a bedroom.",
+        "uz": "Oshxona, hammom va yotoqxona bor."
+      },
+      {
+        "line": 5,
+        "speaker": "Jack",
+        "en": "And the fourth room?",
+        "uz": "To'rtinchi xona-chi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Mia",
+        "en": "That is the living room. It is big.",
+        "uz": "U mehmonxona. U katta."
+      },
+      {
+        "line": 7,
+        "speaker": "Jack",
+        "en": "Is there a garden?",
+        "uz": "Bog' bormi?"
+      },
+      {
+        "line": 8,
+        "speaker": "Mia",
+        "en": "No, there isn't. But there is a balcony.",
+        "uz": "Yo'q, yo'q. Lekin balkon bor."
+      }
+    ],
+    "key_expressions": [
+      "It has four rooms.",
+      "There is a ...",
+      "Is there a ...?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "How many rooms does the flat have?",
+        "answer": "Four."
+      },
+      {
+        "q": "Which room is big?",
+        "answer": "The living room."
+      },
+      {
+        "q": "Is there a garden?",
+        "answer": "No, there isn't."
+      }
+    ],
+    "shadowing_task": "Say: There is a kitchen. There is a bedroom."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G049",
+      "pattern": "There is + a/an + singular noun. There isn't + a/an + noun. Is there + a/an + noun?",
+      "explanation_uz": "Birlikdagi narsa borligini aytish: There is a kitchen. (There is = There's). Inkor: There isn't a garden. Savol: Is there a garden? - Yes, there is. / No, there isn't. 'There is' faqat birlik yoki sanalmaydigan otlar bilan ishlatiladi. Uzbekchada 'bor' so'ziga mos keladi.",
+      "forms": {
+        "positive": "There is a kitchen.",
+        "negative": "There isn't a garden.",
+        "question": "Is there a garden?"
+      },
+      "examples": [
+        {
+          "en": "There is a kitchen.",
+          "uz": "Oshxona bor."
+        },
+        {
+          "en": "There isn't a garden.",
+          "uz": "Bog' yo'q."
+        },
+        {
+          "en": "Is there a bathroom?",
+          "uz": "Hammom bormi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "It has a kitchen. (There is ma'nosida)",
+          "correct": "There is a kitchen.",
+          "note_uz": "Joylashuvni bildirish uchun there is."
+        },
+        {
+          "incorrect": "There have a door.",
+          "correct": "There is a door.",
+          "note_uz": "There have - xato."
+        },
+        {
+          "incorrect": "Is there garden?",
+          "correct": "Is there a garden?",
+          "note_uz": "Artikl a kerak."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Say there is a window.",
+          "answer": "There is a window."
+        },
+        {
+          "prompt": "Ask about a garden.",
+          "answer": "Is there a garden?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Anna: My flat is small. There is a kitchen and a bedroom. There isn't a garden. Ben: Is there a bathroom? Anna: Yes, there is. It is next to the bedroom. Ben: Is there a balcony? Anna: Yes, there is a small balcony.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U07_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "How many rooms does Anna name?",
+        "options": [
+          "two",
+          "three",
+          "four",
+          "five"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Oshxona, yotoqxona, hammom - uchta."
+      },
+      {
+        "q": "Is there a garden?",
+        "options": [
+          "A big one",
+          "Yes",
+          "No",
+          "A small one"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Bog' yo'q."
+      },
+      {
+        "q": "What is small?",
+        "options": [
+          "the door",
+          "the kitchen",
+          "the bathroom",
+          "the balcony"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Balkon kichik."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "balcony",
+        "uz": "balkon"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "There is a kitchen.",
+      "There isn't a garden.",
+      "Is there a bathroom?",
+      "It has four rooms.",
+      "The living room is big."
+    ],
+    "pronunciation_focus": "'bedroom' - BED-ruum. 'garden' - GAA-dn, 'r' o'qilmaydi. 'There's' - 'dhez'.",
+    "question_answer": [
+      {
+        "q": "Is there a kitchen?",
+        "model_answer": "Yes, there is."
+      },
+      {
+        "q": "Is there a garden?",
+        "model_answer": "No, there isn't."
+      }
+    ],
+    "sentence_construction": [
+      "Name 5 rooms in your home.",
+      "Say what there is and isn't."
+    ],
+    "short_monologue": "Describe your home with 6 sentences using There is / There isn't.",
+    "ai_tutor_conversation": "The AI tutor is a visitor. Tell it about your home."
+  },
+  "reading": {
+    "title": "My Flat",
+    "text_en": "My name is Mia. I live in a flat. There are four rooms: a kitchen, a bathroom, a bedroom and a living room. The living room is big and has a large window. There isn't a garden, but there is a small balcony. I love my flat.",
+    "text_uz": "Mening ismim Miya. Men kvartirada yashayman. To'rtta xona bor: oshxona, hammom, yotoqxona va mehmonxona. Mehmonxona katta va katta derazasi bor. Bog' yo'q, lekin kichik balkon bor. Men kvartiramni yaxshi ko'raman.",
+    "key_vocabulary": [
+      "flat",
+      "large",
+      "balcony"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Mia's flat."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "How many rooms are there?",
+        "answer": "Four."
+      },
+      {
+        "q": "Is there a garden?",
+        "answer": "No, there isn't."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Does Mia like her flat?",
+        "answer": "Yes, she does."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U07_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Uyingiz haqida 5 ta gap yozing (There is / isn't).",
+    "model_answer": "I live in a flat. There is a kitchen. There is a bedroom. There isn't a garden. There is a small balcony.",
+    "assessment_criteria": [
+      "Uses There is",
+      "Uses isn't"
+    ],
+    "common_mistakes": [
+      "There have",
+      "Is there garden"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U07_L01_MC1",
+        "q": "There ___ a kitchen.",
+        "options": [
+          "am",
+          "is",
+          "be",
+          "are"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "birlik - there is."
+      },
+      {
+        "id": "A1_U07_L01_MC2",
+        "q": "___ there a garden?",
+        "options": [
+          "Does",
+          "Do",
+          "Is",
+          "Are"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Is there a ...?"
+      },
+      {
+        "id": "A1_U07_L01_MC3",
+        "q": "There ___ a garden.",
+        "options": [
+          "don't",
+          "doesn't",
+          "aren't",
+          "isn't"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "There isn't."
+      },
+      {
+        "id": "A1_U07_L01_MC4",
+        "q": "Is there ___ bathroom?",
+        "options": [
+          "a",
+          "two",
+          "an",
+          "some"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "a bathroom."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U07_L01_FB1",
+        "sentence": "There ____ a door.",
+        "answer": "is",
+        "explanation_uz": "There is."
+      },
+      {
+        "id": "A1_U07_L01_FB2",
+        "sentence": "____ there a garden?",
+        "answer": "Is",
+        "explanation_uz": "Is there?"
+      },
+      {
+        "id": "A1_U07_L01_FB3",
+        "sentence": "There ____ a balcony.",
+        "answer": "isn't",
+        "explanation_uz": "There isn't."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U07_L01_SB1",
+        "words": [
+          "is",
+          "There",
+          "a",
+          "kitchen",
+          "."
+        ],
+        "answer": "There is a kitchen.",
+        "explanation_uz": "There is + a + ot."
+      },
+      {
+        "id": "A1_U07_L01_SB2",
+        "words": [
+          "a",
+          "Is",
+          "there",
+          "garden",
+          "?"
+        ],
+        "answer": "Is there a garden?",
+        "explanation_uz": "Is there + a + ot?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U07_L01_TR1",
+        "direction": "en-uz",
+        "source": "There is a small kitchen.",
+        "answer": "Kichik oshxona bor."
+      },
+      {
+        "id": "A1_U07_L01_TR2",
+        "direction": "uz-en",
+        "source": "Hammom bormi?",
+        "answer": "Is there a bathroom?"
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U07_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va xonalarni yozing."
+    },
+    "speaking_task": {
+      "id": "A1_U07_L01_ST1",
+      "instruction_uz": "Uyingizdagi 4 ta xonani ayting."
+    },
+    "writing_task": {
+      "id": "A1_U07_L01_WT1",
+      "instruction_uz": "Uy haqida yozing.",
+      "model_answer": "There is a kitchen. There is a bedroom. There is a bathroom. There isn't a garden."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U07_L01_RP1",
+      "scenario": "Describe your home",
+      "ai_role": "Visitor",
+      "learner_role": "You",
+      "goal": "Name 4 rooms",
+      "useful_expressions": [
+        "There is a ...",
+        "There isn't a ...",
+        "Is there a ...?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Names 4 rooms",
+        "Uses there is"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U07_L01_RP2",
+      "scenario": "Home questions",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Ask and answer about 3 rooms",
+      "useful_expressions": [
+        "Is there a ...?",
+        "Yes, there is.",
+        "No, there isn't."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 questions",
+        "Short answers"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "house",
+      "room",
+      "kitchen",
+      "bedroom",
+      "bathroom",
+      "living room",
+      "garden",
+      "door",
+      "window",
+      "flat"
+    ],
+    "main_grammar": "There is / isn't + a + ot. Is there + a + ot?",
+    "useful_expressions": [
+      "There is a ...",
+      "There isn't a ...",
+      "Is there a ...?"
+    ],
+    "checklist": [
+      "I can name rooms",
+      "I can say there is",
+      "I can ask Is there?"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write 6 sentences about your home.",
+    "Name rooms in your home in English."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-05"
+  },
+  "content_version": "0.1.0"
+}

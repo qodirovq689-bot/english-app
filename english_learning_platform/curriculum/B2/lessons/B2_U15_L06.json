@@ -1,0 +1,784 @@
+{
+  "lesson_id": "B2_U15_L06",
+  "level": "B2",
+  "unit_id": "B2_U15",
+  "lesson_number": 6,
+  "title_en": "Reading: What Makes a Good Leader?",
+  "title_uz": "O'qish: yaxshi rahbar nima bilan ajralib turadi?",
+  "duration_minutes": 12,
+  "topic": "reading: a text about leadership styles",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: reading: a text about leadership styles",
+      "uz": "Grammatikani qo'llash: reading: a text about leadership styles"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B2 skills",
+      "uz": "B2 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B2_U15_L05"
+  ],
+  "communication_outcome": "You can talk and write about: reading: a text about leadership styles.",
+  "vocabulary": [
+    {
+      "vocab_id": "B2_U15_L06_V01",
+      "en": "leadership",
+      "ipa": "/ˈliːdəʃɪp/",
+      "pronunciation_uz": "liideship",
+      "uz": "rahbarlik",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: a text about leadership styles",
+      "example_en": "Show leadership.",
+      "example_uz": "Rahbarlik ko'rsating.",
+      "collocations": "strong leadership",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U15_L06_V02",
+      "en": "integrity",
+      "ipa": "/ɪnˈtegrəti/",
+      "pronunciation_uz": "integriti",
+      "uz": "halollik",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: a text about leadership styles",
+      "example_en": "Act with integrity.",
+      "example_uz": "Halollik bilan harakat qiling.",
+      "collocations": "personal integrity",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U15_L06_V03",
+      "en": "vision",
+      "ipa": "/ˈvɪʒn/",
+      "pronunciation_uz": "vizhn",
+      "uz": "tasavvur",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: a text about leadership styles",
+      "example_en": "A clear vision.",
+      "example_uz": "Aniq tasavvur.",
+      "collocations": "share a vision",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U15_L06_V04",
+      "en": "motivate",
+      "ipa": "/ˈməʊtɪveɪt/",
+      "pronunciation_uz": "moutiveyt",
+      "uz": "rag'batlantirmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "reading: a text about leadership styles",
+      "example_en": "Motivate staff.",
+      "example_uz": "Xodimlarni rag'batlantiring.",
+      "collocations": "highly motivated",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U15_L06_V05",
+      "en": "inspire",
+      "ipa": "/ɪnˈspaɪə/",
+      "pronunciation_uz": "inspaye",
+      "uz": "ilhomlantirmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "reading: a text about leadership styles",
+      "example_en": "Inspire others.",
+      "example_uz": "Boshqalarni ilhomlantiring.",
+      "collocations": "inspire confidence",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U15_L06_V06",
+      "en": "empathy",
+      "ipa": "/ˈempəθi/",
+      "pronunciation_uz": "empethi",
+      "uz": "hamdardlik",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: a text about leadership styles",
+      "example_en": "Show empathy.",
+      "example_uz": "Hamdardlik ko'rsating.",
+      "collocations": "genuine empathy",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U15_L06_V07",
+      "en": "delegate",
+      "ipa": "/ˈdelɪgeɪt/",
+      "pronunciation_uz": "deligeyt",
+      "uz": "topshirmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "reading: a text about leadership styles",
+      "example_en": "Delegate tasks.",
+      "example_uz": "Vazifalarni topshiring.",
+      "collocations": "delegate effectively",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U15_L06_V08",
+      "en": "accountable",
+      "ipa": "/əˈkaʊntəbl/",
+      "pronunciation_uz": "ekauntebl",
+      "uz": "javobgar",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "reading: a text about leadership styles",
+      "example_en": "Be accountable.",
+      "example_uz": "Javobgar bo'ling.",
+      "collocations": "hold accountable",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U15_L06_V09",
+      "en": "decisive",
+      "ipa": "/dɪˈsaɪsɪv/",
+      "pronunciation_uz": "disaysiv",
+      "uz": "qat'iyatli",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "reading: a text about leadership styles",
+      "example_en": "A decisive leader.",
+      "example_uz": "Qat'iyatli rahbar.",
+      "collocations": "decisive action",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U15_L06_V10",
+      "en": "authority",
+      "ipa": "/ɔːˈθɒrəti/",
+      "pronunciation_uz": "oothoriti",
+      "uz": "vakolat",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: a text about leadership styles",
+      "example_en": "Have authority.",
+      "example_uz": "Vakolatga ega bo'ling.",
+      "collocations": "exercise authority",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U15_L06_V11",
+      "en": "collaborate",
+      "ipa": "/kəˈlæbəreɪt/",
+      "pronunciation_uz": "kelabereyt",
+      "uz": "hamkorlik qilmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "reading: a text about leadership styles",
+      "example_en": "Collaborate closely.",
+      "example_uz": "Yaqin hamkorlik qiling.",
+      "collocations": "collaborate with",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U15_L06_V12",
+      "en": "approachable",
+      "ipa": "/əˈprəʊtʃəbl/",
+      "pronunciation_uz": "eprouchebl",
+      "uz": "muloqotga ochiq",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "reading: a text about leadership styles",
+      "example_en": "An approachable boss.",
+      "example_uz": "Muloqotga ochiq boshliq.",
+      "collocations": "friendly and approachable",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U15_L06_V13",
+      "en": "resilience",
+      "ipa": "/rɪˈzɪliəns/",
+      "pronunciation_uz": "riziliens",
+      "uz": "chidamlilik",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: a text about leadership styles",
+      "example_en": "Show resilience.",
+      "example_uz": "Chidamlilik ko'rsating.",
+      "collocations": "build resilience",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U15_L06_V14",
+      "en": "trust",
+      "ipa": "/trʌst/",
+      "pronunciation_uz": "trast",
+      "uz": "ishonch",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: a text about leadership styles",
+      "example_en": "Build trust.",
+      "example_uz": "Ishonch hosil qiling.",
+      "collocations": "earn trust",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two friends discuss their boss.",
+    "context_uz": "Ikki do'st boshlig'i haqida gaplashadi.",
+    "speakers": [
+      {
+        "name": "Gus",
+        "role": "friend"
+      },
+      {
+        "name": "Ines",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Gus",
+        "en": "Our new director is regarded as an excellent leader.",
+        "uz": "Yangi direktorimiz a'lo rahbar hisoblanadi."
+      },
+      {
+        "line": 2,
+        "speaker": "Ines",
+        "en": "True. She communicates a clear vision.",
+        "uz": "To'g'ri. U aniq tasavvurni yetkazadi."
+      },
+      {
+        "line": 3,
+        "speaker": "Gus",
+        "en": "And she tends to listen before making decisions.",
+        "uz": "Va qaror qabul qilishdan oldin tinglashga moyil."
+      },
+      {
+        "line": 4,
+        "speaker": "Ines",
+        "en": "Integrity is what impresses me most.",
+        "uz": "Meni eng ko'p halollik hayratga soladi."
+      },
+      {
+        "line": 5,
+        "speaker": "Gus",
+        "en": "She delegates well and holds people accountable.",
+        "uz": "U yaxshi topshiradi va odamlarni javobgar qiladi."
+      },
+      {
+        "line": 6,
+        "speaker": "Ines",
+        "en": "That is how trust is built in a team.",
+        "uz": "Jamoada ishonch shunday quriladi."
+      }
+    ],
+    "key_expressions": [
+      "Our new director is regarded as an excellent leader.",
+      "And she tends to listen before making decisions.",
+      "She delegates well and holds people accountable."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "How is she regarded?",
+        "answer": "As an excellent leader."
+      },
+      {
+        "q": "What does she do before deciding?",
+        "answer": "Listens."
+      },
+      {
+        "q": "What is built?",
+        "answer": "Trust."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B2_G470",
+      "pattern": "reading skills: formal register, abstract nouns and passive constructions in a leadership text",
+      "explanation_uz": "Ushbu matnda rasmiy uslubni toping: abstract nouns (communication, integrity), passive (is regarded as), nominalisation. Skimming: asosiy g'oya; scanning: aniq so'z. Kontekstdan noma'lum so'zni taxmin qiling. Hedging: tends to, is often considered.",
+      "forms": {
+        "positive": "Leadership is regarded as a skill.",
+        "negative": "It is not simply a title.",
+        "question": "What qualities does a leader need?"
+      },
+      "examples": [
+        {
+          "en": "Leadership is regarded as a skill.",
+          "uz": "Rahbarlik ko'nikma deb hisoblanadi."
+        },
+        {
+          "en": "Integrity is often considered essential.",
+          "uz": "Halollik ko'pincha muhim deb hisoblanadi."
+        },
+        {
+          "en": "Good leaders tend to listen.",
+          "uz": "Yaxshi rahbarlar tinglashga moyil."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Leadership regarded as skill.",
+          "correct": "Leadership is regarded as a skill.",
+          "note_uz": "is regarded."
+        },
+        {
+          "incorrect": "Leaders tend listen.",
+          "correct": "Leaders tend to listen.",
+          "note_uz": "to."
+        },
+        {
+          "incorrect": "An informations about it.",
+          "correct": "Information about it.",
+          "note_uz": "uncountable."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "regarded / leadership / is / a / as / skill",
+          "answer": "leadership is regarded as a skill"
+        },
+        {
+          "prompt": "to / tend / leaders / listen / good",
+          "answer": "good leaders tend to listen"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "True. She communicates a clear vision. Integrity is what impresses me most. That is how trust is built in a team.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B2_audio_p04_c.zip",
+      "file": "B2_U15_L06_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Director regarded as?",
+        "options": [
+          "Poor boss",
+          "Excellent leader",
+          "Driver",
+          "New guest"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "leader."
+      },
+      {
+        "q": "Before deciding she?",
+        "options": [
+          "Leaves",
+          "Shouts",
+          "Listens",
+          "Sleeps"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "listens."
+      },
+      {
+        "q": "What is built?",
+        "options": [
+          "Walls",
+          "Cars",
+          "Roads",
+          "Trust"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "trust."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Leadership is regarded as a skill.",
+        "uz": "Rahbarlik ko'nikma deb hisoblanadi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Our new director is regarded as an excellent leader.",
+      "Leadership is regarded as ...",
+      "Leaders tend to ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "How is she regarded?",
+        "model_answer": "As an excellent leader."
+      },
+      {
+        "q": "What does she do before deciding?",
+        "model_answer": "Listens."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: read and discuss a text about leadership"
+  },
+  "reading": {
+    "title": "What Makes a Good Leader?",
+    "text_en": "Leadership is widely regarded as one of the most important factors in organisational success, yet there is little agreement about what it involves. Some argue that vision and decisiveness are essential. Others stress empathy and the ability to collaborate. Research suggests that effective leaders tend to combine these qualities: they communicate a clear purpose, delegate responsibility and hold themselves accountable. Above all, integrity is considered the foundation of trust, and without trust no amount of authority can motivate a team for long. In other words, leadership seems less a fixed personality type than a set of skills that can be developed through experience and reflection.",
+    "text_uz": "Rahbarlik tashkilot muvaffaqiyatidagi eng muhim omillardan biri deb keng hisoblanadi, biroq u nimani o'z ichiga olishi haqida kelishuv kam. Ba'zilar tasavvur va qat'iyat zarur deydi. Boshqalar hamdardlik va hamkorlik qobiliyatini ta'kidlaydi. Tadqiqotlar samarali rahbarlar bu fazilatlarni uyg'unlashtirishga moyilligini ko'rsatadi: ular aniq maqsadni yetkazadi, mas'uliyatni topshiradi va o'zlarini javobgar tutadi. Eng muhimi, halollik ishonch poydevori hisoblanadi, ishonchsiz esa hech qanday vakolat jamoani uzoq rag'batlantira olmaydi. Boshqacha aytganda, yetakchilik qat'iy shaxs turidan ko'ra tajriba va mulohaza orqali rivojlantirish mumkin bo'lgan ko'nikmalar to'plamiga o'xshaydi.",
+    "key_vocabulary": [
+      "leadership",
+      "integrity",
+      "foundation"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "What makes a leader."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What is considered the foundation of trust?",
+        "answer": "Integrity."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What do effective leaders combine?",
+        "answer": "Several qualities."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B2_reading_v2_p06.zip",
+      "file": "B2_U15_L06_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write a short paragraph on the qualities of a good leader using formal register.",
+    "model_answer": "A good leader communicates a clear vision. Integrity is considered essential. Leaders tend to delegate. Trust is built over time.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "Leadership regarded as skill.",
+      "Leaders tend listen."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B2_U15_L06_MC1",
+        "q": "Leadership is ___ as a skill.",
+        "options": [
+          "regarding",
+          "regarded",
+          "regard",
+          "regards"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "passive."
+      },
+      {
+        "id": "B2_U15_L06_MC2",
+        "q": "Leaders ___ to listen.",
+        "options": [
+          "tended",
+          "tends",
+          "tend",
+          "tending"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "tend to."
+      },
+      {
+        "id": "B2_U15_L06_MC3",
+        "q": "___ is the foundation of trust.",
+        "options": [
+          "Integral",
+          "Integrally",
+          "Integrate",
+          "Integrity"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "noun."
+      },
+      {
+        "id": "B2_U15_L06_MC4",
+        "q": "They hold people ___.",
+        "options": [
+          "accountable",
+          "account",
+          "accounting",
+          "accounts"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "adj."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B2_U15_L06_FB1",
+        "sentence": "Leaders ____ to listen.",
+        "answer": "tend",
+        "explanation_uz": "tend."
+      },
+      {
+        "id": "B2_U15_L06_FB2",
+        "sentence": "It is ____ as essential. (regard)",
+        "answer": "regarded",
+        "explanation_uz": "regarded."
+      },
+      {
+        "id": "B2_U15_L06_FB3",
+        "sentence": "Trust is built on ____.",
+        "answer": "integrity",
+        "explanation_uz": "integrity."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B2_U15_L06_SB1",
+        "words": [
+          "Leadership",
+          "is",
+          "regarded",
+          "as",
+          "a",
+          "skill",
+          "."
+        ],
+        "answer": "Leadership is regarded as a skill.",
+        "explanation_uz": "is regarded as"
+      },
+      {
+        "id": "B2_U15_L06_SB2",
+        "words": [
+          "Good",
+          "leaders",
+          "tend",
+          "to",
+          "listen",
+          "."
+        ],
+        "answer": "Good leaders tend to listen.",
+        "explanation_uz": "tend to"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B2_U15_L06_TR1",
+        "direction": "en-uz",
+        "source": "Leadership is regarded as a skill.",
+        "answer": "Rahbarlik ko'nikma deb hisoblanadi."
+      },
+      {
+        "id": "B2_U15_L06_TR2",
+        "direction": "uz-en",
+        "source": "Halollik ishonch poydevori.",
+        "answer": "Integrity is the foundation of trust."
+      }
+    ],
+    "listening_task": {
+      "id": "B2_U15_L06_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B2_U15_L06_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B2_U15_L06_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "A good leader communicates a clear vision."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B2_U15_L06_RP1",
+      "scenario": "Cafe",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Discuss a boss",
+      "useful_expressions": [
+        "is regarded as",
+        "tends to",
+        "integrity"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B2_U15_L06_RP2",
+      "scenario": "Seminar",
+      "ai_role": "Speaker",
+      "learner_role": "You",
+      "goal": "Describe leadership",
+      "useful_expressions": [
+        "vision",
+        "accountable",
+        "trust"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "structured"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "leadership",
+      "integrity",
+      "vision",
+      "motivate",
+      "inspire",
+      "empathy",
+      "delegate",
+      "accountable",
+      "decisive",
+      "authority",
+      "collaborate",
+      "approachable",
+      "resilience",
+      "trust"
+    ],
+    "main_grammar": "reading about leadership.",
+    "useful_expressions": [
+      "Leadership is regarded as ...",
+      "Leaders tend to ...",
+      "Integrity is considered ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

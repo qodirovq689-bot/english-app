@@ -1,0 +1,730 @@
+{
+  "lesson_id": "A1_U12_L01",
+  "level": "A1",
+  "unit_id": "A1_U12",
+  "lesson_number": 1,
+  "title_en": "What Do You Like Doing?",
+  "title_uz": "Siz nima qilishni yoqtirasiz?",
+  "duration_minutes": 12,
+  "topic": "Free-time activities",
+  "learning_objectives": [
+    {
+      "en": "Name free-time activities",
+      "uz": "Bo'sh vaqt mashg'ulotlarini nomlash"
+    },
+    {
+      "en": "Say what people like doing",
+      "uz": "Odamlar nimani yoqtirishini aytish"
+    },
+    {
+      "en": "Ask about hobbies",
+      "uz": "Hobbi haqida so'rash"
+    }
+  ],
+  "prerequisites": [
+    "A1_U11_L08"
+  ],
+  "communication_outcome": "You can talk about your hobbies in simple sentences.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U12_L01_V01",
+      "en": "hobby",
+      "ipa": "/ˈhɒbi/",
+      "pronunciation_uz": "hobi",
+      "uz": "hobbi",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Free-time activities",
+      "example_en": "My hobby is photography.",
+      "example_uz": "Mening hobbim - suratga olish.",
+      "collocations": "a new hobby",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L01_V02",
+      "en": "free time",
+      "ipa": "/friː taɪm/",
+      "pronunciation_uz": "frii taym",
+      "uz": "bo'sh vaqt",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Free-time activities",
+      "example_en": "I read in my free time.",
+      "example_uz": "Men bo'sh vaqtimda kitob o'qiyman.",
+      "collocations": "in your free time",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L01_V03",
+      "en": "read",
+      "ipa": "/riːd/",
+      "pronunciation_uz": "riid",
+      "uz": "o'qimoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Free-time activities",
+      "example_en": "I read books every night.",
+      "example_uz": "Men har kecha kitob o'qiyman.",
+      "collocations": "read a book",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L01_V04",
+      "en": "play",
+      "ipa": "/pleɪ/",
+      "pronunciation_uz": "pley",
+      "uz": "o'ynamoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Free-time activities",
+      "example_en": "They play football on Sunday.",
+      "example_uz": "Ular yakshanba kuni futbol o'ynaydi.",
+      "collocations": "play football",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L01_V05",
+      "en": "swim",
+      "ipa": "/swɪm/",
+      "pronunciation_uz": "svim",
+      "uz": "suzmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Free-time activities",
+      "example_en": "I swim in the summer.",
+      "example_uz": "Men yozda suzaman.",
+      "collocations": "swim in the river",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L01_V06",
+      "en": "cook",
+      "ipa": "/kʊk/",
+      "pronunciation_uz": "kuk",
+      "uz": "ovqat pishirmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Free-time activities",
+      "example_en": "My mother likes to cook.",
+      "example_uz": "Onam ovqat pishirishni yoqtiradi.",
+      "collocations": "cook dinner",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L01_V07",
+      "en": "draw",
+      "ipa": "/drɔː/",
+      "pronunciation_uz": "dro",
+      "uz": "rasm chizmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Free-time activities",
+      "example_en": "She draws animals.",
+      "example_uz": "U hayvonlar rasmini chizadi.",
+      "collocations": "draw a picture",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L01_V08",
+      "en": "listen to music",
+      "ipa": "/ˈlɪsn tə ˈmjuːzɪk/",
+      "pronunciation_uz": "lisn te myuzik",
+      "uz": "musiqa tinglamoq",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Free-time activities",
+      "example_en": "I listen to music on the bus.",
+      "example_uz": "Men avtobusda musiqa tinglayman.",
+      "collocations": "listen to music",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L01_V09",
+      "en": "watch TV",
+      "ipa": "/wɒtʃ ˌtiː ˈviː/",
+      "pronunciation_uz": "voch ti vi",
+      "uz": "televizor ko'rmoq",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Free-time activities",
+      "example_en": "We watch TV in the evening.",
+      "example_uz": "Biz kechqurun televizor ko'ramiz.",
+      "collocations": "watch TV",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L01_V10",
+      "en": "like",
+      "ipa": "/laɪk/",
+      "pronunciation_uz": "layk",
+      "uz": "yoqtirmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Free-time activities",
+      "example_en": "I like tennis.",
+      "example_uz": "Menga tennis yoqadi.",
+      "collocations": "like music",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two classmates talk about their free time.",
+    "context_uz": "Ikki sinfdosh bo'sh vaqti haqida gaplashmoqda.",
+    "speakers": [
+      {
+        "name": "Aziza",
+        "role": "classmate"
+      },
+      {
+        "name": "Jasur",
+        "role": "classmate"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Aziza",
+        "en": "What is your hobby, Jasur?",
+        "uz": "Hobbing nima, Jasur?"
+      },
+      {
+        "line": 2,
+        "speaker": "Jasur",
+        "en": "I like playing football. What about you?",
+        "uz": "Men futbol o'ynashni yoqtiraman. Sen-chi?"
+      },
+      {
+        "line": 3,
+        "speaker": "Aziza",
+        "en": "I like reading and drawing.",
+        "uz": "Men kitob o'qish va rasm chizishni yoqtiraman."
+      },
+      {
+        "line": 4,
+        "speaker": "Jasur",
+        "en": "What do you read?",
+        "uz": "Nimalarni o'qiysan?"
+      },
+      {
+        "line": 5,
+        "speaker": "Aziza",
+        "en": "I read stories about animals.",
+        "uz": "Men hayvonlar haqidagi hikoyalarni o'qiyman."
+      },
+      {
+        "line": 6,
+        "speaker": "Jasur",
+        "en": "Do you like cooking?",
+        "uz": "Ovqat pishirishni yoqtirasanmi?"
+      },
+      {
+        "line": 7,
+        "speaker": "Aziza",
+        "en": "No, I don't. But I like eating!",
+        "uz": "Yo'q. Lekin yeyishni yoqtiraman!"
+      },
+      {
+        "line": 8,
+        "speaker": "Jasur",
+        "en": "Ha ha! Me too.",
+        "uz": "Ha-ha! Men ham."
+      }
+    ],
+    "key_expressions": [
+      "What is your hobby?",
+      "I like reading.",
+      "Do you like cooking?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What does Jasur like?",
+        "answer": "He likes playing football."
+      },
+      {
+        "q": "What does Aziza like?",
+        "answer": "She likes reading and drawing."
+      },
+      {
+        "q": "Does Aziza like cooking?",
+        "answer": "No, she doesn't."
+      }
+    ],
+    "shadowing_task": "Say: I like reading and drawing."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G089",
+      "pattern": "I like + verb-ing. Do you like + verb-ing? What is your hobby?",
+      "explanation_uz": "Yoqtirgan mashg'ulotni aytish uchun: I like + fe'l-ing (I like swimming). Savol: Do you like swimming? Javob: Yes, I do. / No, I don't. 'Hobbing nima?' - What is your hobby? 'play' bilan o'yinlar (play football), 'listen to' bilan musiqa, 'watch' bilan TV ishlatiladi. O'zbek tilida 'o'ynamoq' ko'p narsa uchun ishlatiladi, inglizchada esa har bir mashg'ulotga o'z fe'li kerak.",
+      "forms": {
+        "positive": "I like swimming.",
+        "negative": "I don't like cooking.",
+        "question": "Do you like reading? What is your hobby?"
+      },
+      "examples": [
+        {
+          "en": "I like playing football.",
+          "uz": "Men futbol o'ynashni yoqtiraman."
+        },
+        {
+          "en": "She likes drawing.",
+          "uz": "U rasm chizishni yoqtiradi."
+        },
+        {
+          "en": "Do you like watching TV?",
+          "uz": "Televizor ko'rishni yoqtirasizmi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I like swim.",
+          "correct": "I like swimming.",
+          "note_uz": "like dan keyin fe'l-ing."
+        },
+        {
+          "incorrect": "I play music.",
+          "correct": "I listen to music.",
+          "note_uz": "Musiqa bilan listen to."
+        },
+        {
+          "incorrect": "I look TV.",
+          "correct": "I watch TV.",
+          "note_uz": "TV bilan watch."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "I / like / read",
+          "answer": "I like reading."
+        },
+        {
+          "prompt": "you / like / cook",
+          "answer": "Do you like cooking?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: What do you do in your free time? B: I read books and listen to music. A: Do you play sports? B: Yes, I play tennis on Saturday. A: Great! I like tennis too.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U12_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What does B read?",
+        "options": [
+          "Books",
+          "Maps",
+          "Magazines",
+          "Letters"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "B reads books."
+      },
+      {
+        "q": "When does B play tennis?",
+        "options": [
+          "On Monday",
+          "On Saturday",
+          "On Sunday",
+          "Every day"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "on Saturday."
+      },
+      {
+        "q": "What does A like?",
+        "options": [
+          "Drawing",
+          "Swimming",
+          "Tennis",
+          "Football"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "A likes tennis too."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "free time",
+        "uz": "bo'sh vaqt"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "What is your hobby?",
+      "I like reading.",
+      "I listen to music.",
+      "I play tennis.",
+      "Do you like cooking?"
+    ],
+    "pronunciation_focus": "'hobby' - HO-bi, urg'u birinchi bo'g'inda. 'like' - layk. 'swim' - svim, 'w' lab-lab tovushi.",
+    "question_answer": [
+      {
+        "q": "What is your hobby?",
+        "model_answer": "My hobby is drawing."
+      },
+      {
+        "q": "Do you like swimming?",
+        "model_answer": "Yes, I do."
+      }
+    ],
+    "sentence_construction": [
+      "Say 3 things you like doing.",
+      "Ask a friend about his hobby."
+    ],
+    "short_monologue": "Talk about your hobbies for 30 seconds.",
+    "ai_tutor_conversation": "The AI tutor asks about your free time. Tell it your hobbies."
+  },
+  "reading": {
+    "title": "My Free Time",
+    "text_en": "I have a lot of free time on the weekend. In the morning I read a book. In the afternoon I play football with my friends. In the evening I listen to music and watch TV. I don't like cooking, but I like eating! My hobby is football.",
+    "text_uz": "Dam olish kunlari bo'sh vaqtim ko'p. Ertalab kitob o'qiyman. Tushdan keyin do'stlarim bilan futbol o'ynayman. Kechqurun musiqa tinglayman va televizor ko'raman. Ovqat pishirishni yoqtirmayman, lekin yeyishni yoqtiraman! Mening hobbim - futbol.",
+    "key_vocabulary": [
+      "weekend",
+      "afternoon",
+      "evening"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "The writer's free time."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does he do in the morning?",
+        "answer": "He reads a book."
+      },
+      {
+        "q": "Who does he play football with?",
+        "answer": "With his friends."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Does he like cooking?",
+        "answer": "No, he doesn't."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U12_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Bo'sh vaqtingiz haqida 5 gap yozing.",
+    "model_answer": "I like reading and swimming. I read books in the evening. I swim on Saturday. I don't like cooking. My hobby is reading.",
+    "assessment_criteria": [
+      "Uses I like + -ing",
+      "Has 5 sentences"
+    ],
+    "common_mistakes": [
+      "I like swim",
+      "I look TV"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U12_L01_MC1",
+        "q": "I like ___ football.",
+        "options": [
+          "playing",
+          "play",
+          "to playing",
+          "plays"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "like + -ing."
+      },
+      {
+        "id": "A1_U12_L01_MC2",
+        "q": "I ___ music every day.",
+        "options": [
+          "hear to",
+          "listen to",
+          "look at",
+          "listen"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "listen to music."
+      },
+      {
+        "id": "A1_U12_L01_MC3",
+        "q": "What is your ___?",
+        "options": [
+          "hob",
+          "hobbys",
+          "hobby",
+          "hobbies"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "hobby."
+      },
+      {
+        "id": "A1_U12_L01_MC4",
+        "q": "___ you like cooking?",
+        "options": [
+          "Is",
+          "Are",
+          "Does",
+          "Do"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "you - Do."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U12_L01_FB1",
+        "sentence": "I like ____ books.",
+        "answer": "reading",
+        "explanation_uz": "like + -ing."
+      },
+      {
+        "id": "A1_U12_L01_FB2",
+        "sentence": "I ____ TV in the evening.",
+        "answer": "watch",
+        "explanation_uz": "watch TV."
+      },
+      {
+        "id": "A1_U12_L01_FB3",
+        "sentence": "____ you like swimming?",
+        "answer": "Do",
+        "explanation_uz": "you - Do."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U12_L01_SB1",
+        "words": [
+          "I",
+          "like",
+          "drawing",
+          "."
+        ],
+        "answer": "I like drawing.",
+        "explanation_uz": "I like + -ing."
+      },
+      {
+        "id": "A1_U12_L01_SB2",
+        "words": [
+          "Do",
+          "you",
+          "like",
+          "tennis",
+          "?"
+        ],
+        "answer": "Do you like tennis?",
+        "explanation_uz": "Do you like ...?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U12_L01_TR1",
+        "direction": "en-uz",
+        "source": "I like reading.",
+        "answer": "Men kitob o'qishni yoqtiraman."
+      },
+      {
+        "id": "A1_U12_L01_TR2",
+        "direction": "uz-en",
+        "source": "Mening hobbim - rasm chizish.",
+        "answer": "My hobby is drawing."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U12_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va hobbilarni toping."
+    },
+    "speaking_task": {
+      "id": "A1_U12_L01_ST1",
+      "instruction_uz": "O'z hobbingiz haqida ayting."
+    },
+    "writing_task": {
+      "id": "A1_U12_L01_WT1",
+      "instruction_uz": "Hobbingiz haqida yozing.",
+      "model_answer": "My hobby is football. I play with my friends on Saturday. I like it very much."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U12_L01_RP1",
+      "scenario": "Hobby chat",
+      "ai_role": "Classmate",
+      "learner_role": "You",
+      "goal": "Find a common hobby",
+      "useful_expressions": [
+        "What is your hobby?",
+        "I like ...",
+        "Me too!"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked about hobby",
+        "answered with like + -ing"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U12_L01_RP2",
+      "scenario": "Club",
+      "ai_role": "Club teacher",
+      "learner_role": "You",
+      "goal": "Join a hobby club",
+      "useful_expressions": [
+        "I like ...",
+        "Do you like ...?",
+        "Yes, I do."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "said 2 hobbies",
+        "answered a question"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "hobby",
+      "free time",
+      "read",
+      "play",
+      "swim",
+      "cook",
+      "draw",
+      "listen to music",
+      "watch TV",
+      "like"
+    ],
+    "main_grammar": "I like + -ing. Do you like ...? Yes, I do. / No, I don't.",
+    "useful_expressions": [
+      "I like reading.",
+      "What is your hobby?",
+      "I don't like cooking."
+    ],
+    "checklist": [
+      "I can name 8 hobbies",
+      "I can say I like + -ing",
+      "I can ask Do you like ...?"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write 5 sentences with I like + -ing.",
+    "Ask 2 people about their hobbies."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

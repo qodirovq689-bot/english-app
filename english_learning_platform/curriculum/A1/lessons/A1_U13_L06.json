@@ -1,0 +1,732 @@
+{
+  "lesson_id": "A1_U13_L06",
+  "level": "A1",
+  "unit_id": "A1_U13",
+  "lesson_number": 6,
+  "title_en": "I Want to Learn",
+  "title_uz": "Men o'rganmoqchiman",
+  "duration_minutes": 12,
+  "topic": "Learning to do things",
+  "learning_objectives": [
+    {
+      "en": "Use want to + verb",
+      "uz": "want to + fe'l ishlatish"
+    },
+    {
+      "en": "Talk about things you want to learn",
+      "uz": "O'rganmoqchi bo'lgan narsalar haqida gapirish"
+    },
+    {
+      "en": "Ask Can you teach me?",
+      "uz": "Can you teach me? deb so'rash"
+    }
+  ],
+  "prerequisites": [
+    "A1_U13_L05"
+  ],
+  "communication_outcome": "You can say what you want to learn and ask for help.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U13_L06_V01",
+      "en": "want",
+      "ipa": "/wɒnt/",
+      "pronunciation_uz": "vont",
+      "uz": "xohlamoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Learning to do things",
+      "example_en": "I want to learn English.",
+      "example_uz": "Men ingliz tilini o'rganmoqchiman.",
+      "collocations": "want to go",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L06_V02",
+      "en": "learn",
+      "ipa": "/lɜːn/",
+      "pronunciation_uz": "leen",
+      "uz": "o'rganmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Learning to do things",
+      "example_en": "She wants to learn the piano.",
+      "example_uz": "U pianino o'rganmoqchi.",
+      "collocations": "learn to swim",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L06_V03",
+      "en": "teach",
+      "ipa": "/tiːtʃ/",
+      "pronunciation_uz": "tiich",
+      "uz": "o'rgatmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Learning to do things",
+      "example_en": "Can you teach me?",
+      "example_uz": "Menga o'rgata olasizmi?",
+      "collocations": "teach English",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L06_V04",
+      "en": "teacher",
+      "ipa": "/ˈtiːtʃə/",
+      "pronunciation_uz": "tiiche",
+      "uz": "o'qituvchi",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Learning to do things",
+      "example_en": "My teacher is kind.",
+      "example_uz": "O'qituvchim mehribon.",
+      "collocations": "a good teacher",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L06_V05",
+      "en": "lesson",
+      "ipa": "/ˈlesn/",
+      "pronunciation_uz": "lesn",
+      "uz": "dars",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Learning to do things",
+      "example_en": "I have a lesson at five.",
+      "example_uz": "Soat beshda darsim bor.",
+      "collocations": "a piano lesson",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L06_V06",
+      "en": "practise",
+      "ipa": "/ˈpræktɪs/",
+      "pronunciation_uz": "praktis",
+      "uz": "mashq qilmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Learning to do things",
+      "example_en": "I practise every day.",
+      "example_uz": "Men har kuni mashq qilaman.",
+      "collocations": "practise English",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L06_V07",
+      "en": "easy",
+      "ipa": "/ˈiːzi/",
+      "pronunciation_uz": "iizi",
+      "uz": "oson",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Learning to do things",
+      "example_en": "Swimming is easy.",
+      "example_uz": "Suzish oson.",
+      "collocations": "an easy lesson",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L06_V08",
+      "en": "difficult",
+      "ipa": "/ˈdɪfɪkəlt/",
+      "pronunciation_uz": "difikelt",
+      "uz": "qiyin",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Learning to do things",
+      "example_en": "Chess is difficult.",
+      "example_uz": "Shaxmat qiyin.",
+      "collocations": "a difficult word",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L06_V09",
+      "en": "start",
+      "ipa": "/stɑːt/",
+      "pronunciation_uz": "staat",
+      "uz": "boshlamoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Learning to do things",
+      "example_en": "I want to start today.",
+      "example_uz": "Men bugun boshlamoqchiman.",
+      "collocations": "start a lesson",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L06_V10",
+      "en": "soon",
+      "ipa": "/suːn/",
+      "pronunciation_uz": "suun",
+      "uz": "tez orada",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Learning to do things",
+      "example_en": "I can swim soon.",
+      "example_uz": "Men tez orada suza olaman.",
+      "collocations": "very soon",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A boy asks his uncle to teach him chess.",
+    "context_uz": "Bola amakisidan shaxmat o'rgatishni so'ramoqda.",
+    "speakers": [
+      {
+        "name": "Jahongir",
+        "role": "boy"
+      },
+      {
+        "name": "Uncle",
+        "role": "uncle"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Jahongir",
+        "en": "Uncle, can you play chess?",
+        "uz": "Amaki, shaxmat o'ynay olasizmi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Uncle",
+        "en": "Yes, I can. I play very well.",
+        "uz": "Ha. Men juda yaxshi o'ynayman."
+      },
+      {
+        "line": 3,
+        "speaker": "Jahongir",
+        "en": "I want to learn chess. Can you teach me?",
+        "uz": "Men shaxmat o'rganmoqchiman. Menga o'rgata olasizmi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Uncle",
+        "en": "Of course. Do you want to start now?",
+        "uz": "Albatta. Hozir boshlamoqchimisan?"
+      },
+      {
+        "line": 5,
+        "speaker": "Jahongir",
+        "en": "Yes, please. Is it difficult?",
+        "uz": "Ha, iltimos. Qiyinmi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Uncle",
+        "en": "It's not easy, but you can learn it.",
+        "uz": "Oson emas, lekin o'rgana olasan."
+      },
+      {
+        "line": 7,
+        "speaker": "Jahongir",
+        "en": "How often can we practise?",
+        "uz": "Qanchalik tez-tez mashq qila olamiz?"
+      },
+      {
+        "line": 8,
+        "speaker": "Uncle",
+        "en": "Every Saturday. You can play well soon!",
+        "uz": "Har shanba. Tez orada yaxshi o'ynay olasan!"
+      }
+    ],
+    "key_expressions": [
+      "I want to learn chess.",
+      "Can you teach me?",
+      "You can play well soon."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What does Jahongir want to learn?",
+        "answer": "Chess."
+      },
+      {
+        "q": "Is chess easy?",
+        "answer": "No, it's not easy."
+      },
+      {
+        "q": "When can they practise?",
+        "answer": "Every Saturday."
+      }
+    ],
+    "shadowing_task": "Say: I want to learn chess. Can you teach me?"
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G102",
+      "pattern": "want to + verb. I want to learn. He wants to learn. Do you want to ...?",
+      "explanation_uz": "'want to' - xohlamoq: I want to learn English. I, you, we, they bilan want, he/she bilan wants: She wants to swim. Inkor: I don't want to go. He doesn't want to learn. Savol: Do you want to start? Does he want to learn? 'to' dan keyin asosiy fe'l keladi. O'qituvchi so'rash: Can you teach me? 'teach' - o'rgatmoq, 'learn' - o'rganmoq.",
+      "forms": {
+        "positive": "I want to learn English. She wants to swim.",
+        "negative": "He doesn't want to start.",
+        "question": "Do you want to learn? Does she want to swim?"
+      },
+      "examples": [
+        {
+          "en": "I want to learn chess.",
+          "uz": "Men shaxmat o'rganmoqchiman."
+        },
+        {
+          "en": "She wants to swim.",
+          "uz": "U suzmoqchi."
+        },
+        {
+          "en": "Can you teach me?",
+          "uz": "Menga o'rgata olasizmi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "She want to learn.",
+          "correct": "She wants to learn.",
+          "note_uz": "she - wants."
+        },
+        {
+          "incorrect": "I want learn.",
+          "correct": "I want to learn.",
+          "note_uz": "want to."
+        },
+        {
+          "incorrect": "He doesn't wants to go.",
+          "correct": "He doesn't want to go.",
+          "note_uz": "doesn't + want."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "I / want / learn / English",
+          "answer": "I want to learn English."
+        },
+        {
+          "prompt": "she / want / swim",
+          "answer": "She wants to swim."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: What do you want to learn this year? B: I want to learn the guitar. A: Can your brother teach you? B: Yes, he can. He plays very well. A: How often do you practise? B: Three times a week.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U13_L06_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What does B want to learn?",
+        "options": [
+          "Chess",
+          "English",
+          "Swimming",
+          "The guitar"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "the guitar."
+      },
+      {
+        "q": "Who can teach B?",
+        "options": [
+          "His brother",
+          "His teacher",
+          "His friend",
+          "His father"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "his brother."
+      },
+      {
+        "q": "How often does B practise?",
+        "options": [
+          "Never",
+          "Three times a week",
+          "Once a week",
+          "Every day"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "three times a week."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "this year",
+        "uz": "shu yil"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "I want to learn.",
+      "She wants to swim.",
+      "Can you teach me?",
+      "It's not easy.",
+      "You can learn it."
+    ],
+    "pronunciation_focus": "'want' - vont. 'teach' - tiich. 'difficult' - DI-fi-kelt.",
+    "question_answer": [
+      {
+        "q": "What do you want to learn?",
+        "model_answer": "I want to learn English."
+      },
+      {
+        "q": "Can you teach me?",
+        "model_answer": "Sure, I can."
+      }
+    ],
+    "sentence_construction": [
+      "Say what 3 people want to learn.",
+      "Ask someone to teach you."
+    ],
+    "short_monologue": "Say what you want to learn this year and why (5 sentences).",
+    "ai_tutor_conversation": "The AI tutor asks what you want to learn. Answer and ask it to teach you."
+  },
+  "reading": {
+    "title": "New Hobbies",
+    "text_en": "Many people want to learn new things. My sister wants to learn the piano. She has a lesson every Tuesday. My brother wants to learn chess, but he thinks it is difficult. I want to learn to swim. My father can swim very well and he can teach me.",
+    "text_uz": "Ko'p odamlar yangi narsalarni o'rganmoqchi. Singlim pianino o'rganmoqchi. U har seshanba dars oladi. Akam shaxmat o'rganmoqchi, lekin u qiyin deb o'ylaydi. Men suzishni o'rganmoqchiman. Dadam juda yaxshi suza oladi va menga o'rgata oladi.",
+    "key_vocabulary": [
+      "new",
+      "thinks",
+      "every Tuesday"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "People who want to learn new things."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does the sister want to learn?",
+        "answer": "The piano."
+      },
+      {
+        "q": "Who can teach the writer?",
+        "answer": "His father."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Why is the brother afraid?",
+        "answer": "He thinks chess is difficult."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U13_L06_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Shu yil nimani o'rganmoqchi ekaningiz haqida 5 gap yozing.",
+    "model_answer": "I want to learn the guitar. My brother can teach me. I want to practise three times a week. I don't want to stop. I can play well soon.",
+    "assessment_criteria": [
+      "Uses want to",
+      "5 sentences"
+    ],
+    "common_mistakes": [
+      "She want",
+      "I want learn"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U13_L06_MC1",
+        "q": "I ___ to learn English.",
+        "options": [
+          "wanting",
+          "wants",
+          "am want",
+          "want"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "I want to."
+      },
+      {
+        "id": "A1_U13_L06_MC2",
+        "q": "She ___ to swim.",
+        "options": [
+          "wants",
+          "wanting",
+          "want",
+          "is want"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "she - wants."
+      },
+      {
+        "id": "A1_U13_L06_MC3",
+        "q": "He doesn't ___ to go.",
+        "options": [
+          "wanting",
+          "want",
+          "wanted",
+          "wants"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "doesn't + want."
+      },
+      {
+        "id": "A1_U13_L06_MC4",
+        "q": "Can you ___ me?",
+        "options": [
+          "learn",
+          "know",
+          "teach",
+          "study"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "teach me."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U13_L06_FB1",
+        "sentence": "I ____ to learn chess.",
+        "answer": "want",
+        "explanation_uz": "I want to."
+      },
+      {
+        "id": "A1_U13_L06_FB2",
+        "sentence": "She ____ to learn English.",
+        "answer": "wants",
+        "explanation_uz": "she - wants."
+      },
+      {
+        "id": "A1_U13_L06_FB3",
+        "sentence": "Can you ____ me?",
+        "answer": "teach",
+        "explanation_uz": "teach me."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U13_L06_SB1",
+        "words": [
+          "I",
+          "want",
+          "to",
+          "learn",
+          "English",
+          "."
+        ],
+        "answer": "I want to learn English.",
+        "explanation_uz": "want to + fe'l."
+      },
+      {
+        "id": "A1_U13_L06_SB2",
+        "words": [
+          "Can",
+          "you",
+          "teach",
+          "me",
+          "?"
+        ],
+        "answer": "Can you teach me?",
+        "explanation_uz": "Can you teach me?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U13_L06_TR1",
+        "direction": "en-uz",
+        "source": "I want to learn chess.",
+        "answer": "Men shaxmat o'rganmoqchiman."
+      },
+      {
+        "id": "A1_U13_L06_TR2",
+        "direction": "uz-en",
+        "source": "U suzishni o'rganmoqchi.",
+        "answer": "She wants to learn to swim."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U13_L06_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va kim nimani o'rganmoqchi ekanini toping."
+    },
+    "speaking_task": {
+      "id": "A1_U13_L06_ST1",
+      "instruction_uz": "Nimani o'rganmoqchi ekaningizni ayting."
+    },
+    "writing_task": {
+      "id": "A1_U13_L06_WT1",
+      "instruction_uz": "O'rganmoqchi bo'lgan narsangizni yozing.",
+      "model_answer": "I want to learn the guitar. My brother can teach me."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U13_L06_RP1",
+      "scenario": "Class",
+      "ai_role": "Teacher",
+      "learner_role": "You",
+      "goal": "Say what you want to learn",
+      "useful_expressions": [
+        "I want to learn ...",
+        "Can you teach me?",
+        "How often can we practise?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "said want to",
+        "asked for a teacher"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U13_L06_RP2",
+      "scenario": "Family",
+      "ai_role": "Brother",
+      "learner_role": "You",
+      "goal": "Ask for lessons",
+      "useful_expressions": [
+        "I want to ...",
+        "Can you teach me?",
+        "Is it difficult?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 3 questions",
+        "used want to correctly"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "want",
+      "learn",
+      "teach",
+      "teacher",
+      "lesson",
+      "practise",
+      "easy",
+      "difficult",
+      "start",
+      "soon"
+    ],
+    "main_grammar": "want to + verb. She wants to ... Can you teach me?",
+    "useful_expressions": [
+      "I want to learn.",
+      "She wants to swim.",
+      "Can you teach me?"
+    ],
+    "checklist": [
+      "I can use want to",
+      "I can ask Can you teach me?",
+      "I can say what I want to learn"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write 5 things you want to learn.",
+    "Ask someone to teach you."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

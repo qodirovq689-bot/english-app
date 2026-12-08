@@ -1,0 +1,739 @@
+{
+  "lesson_id": "A1_U04_L08",
+  "level": "A1",
+  "unit_id": "A1_U04",
+  "lesson_number": 8,
+  "title_en": "Unit 4 Checkpoint: Real-Life Time Tasks",
+  "title_uz": "4-bo'lim nazorati: vaqt bo'yicha hayotiy topshiriqlar",
+  "duration_minutes": 15,
+  "topic": "Unit checkpoint: time and days",
+  "learning_objectives": [
+    {
+      "en": "Show you can talk about time, days and dates",
+      "uz": "Vaqt, kun va sanalar haqida gapira olishni ko'rsatish"
+    },
+    {
+      "en": "Complete real-life tasks",
+      "uz": "Hayotiy topshiriqlarni bajarish"
+    },
+    {
+      "en": "Check your own progress",
+      "uz": "O'z yutuqlaringizni tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U04_L07"
+  ],
+  "communication_outcome": "You can understand and give simple information about times, days and dates in real situations.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U04_L08_V01",
+      "en": "timetable",
+      "ipa": "/ˈtaɪmteɪbl/",
+      "pronunciation_uz": "taymteybl",
+      "uz": "jadval",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit checkpoint: time and days",
+      "example_en": "Check the bus timetable.",
+      "example_uz": "Avtobus jadvalini ko'ring.",
+      "collocations": "a school timetable",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L08_V02",
+      "en": "depart",
+      "ipa": "/dɪˈpɑːt/",
+      "pronunciation_uz": "dipaat",
+      "uz": "jo'namoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Unit checkpoint: time and days",
+      "example_en": "The train departs at nine.",
+      "example_uz": "Poyezd to'qqizda jo'naydi.",
+      "collocations": "depart at six",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L08_V03",
+      "en": "arrive",
+      "ipa": "/əˈraɪv/",
+      "pronunciation_uz": "arayv",
+      "uz": "yetib kelmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Unit checkpoint: time and days",
+      "example_en": "We arrive at noon.",
+      "example_uz": "Biz tushda yetib kelamiz.",
+      "collocations": "arrive on time",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L08_V04",
+      "en": "delay",
+      "ipa": "/dɪˈleɪ/",
+      "pronunciation_uz": "dileyy",
+      "uz": "kechikish",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit checkpoint: time and days",
+      "example_en": "There is a delay of ten minutes.",
+      "example_uz": "O'n daqiqa kechikish bor.",
+      "collocations": "a short delay",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L08_V05",
+      "en": "reservation",
+      "ipa": "/ˌrezəˈveɪʃn/",
+      "pronunciation_uz": "rezeveyshn",
+      "uz": "bron",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit checkpoint: time and days",
+      "example_en": "I have a reservation for Friday.",
+      "example_uz": "Menda juma kuniga bron bor.",
+      "collocations": "make a reservation",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L08_V06",
+      "en": "ticket",
+      "ipa": "/ˈtɪkɪt/",
+      "pronunciation_uz": "tikit",
+      "uz": "chipta",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit checkpoint: time and days",
+      "example_en": "One ticket for Monday, please.",
+      "example_uz": "Dushanbaga bitta chipta, iltimos.",
+      "collocations": "buy a ticket",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L08_V07",
+      "en": "opening hours",
+      "ipa": "/ˈəʊpnɪŋ ˈaʊəz/",
+      "pronunciation_uz": "oupning auez",
+      "uz": "ish vaqti",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit checkpoint: time and days",
+      "example_en": "What are the opening hours?",
+      "example_uz": "Ish vaqti qanday?",
+      "collocations": "shop opening hours",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L08_V08",
+      "en": "weekday",
+      "ipa": "/ˈwiːkdeɪ/",
+      "pronunciation_uz": "viikdey",
+      "uz": "ish kuni",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit checkpoint: time and days",
+      "example_en": "The bank is open on weekdays.",
+      "example_uz": "Bank ish kunlari ochiq.",
+      "collocations": "on weekdays",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L08_V09",
+      "en": "every week",
+      "ipa": "/ˈevri wiːk/",
+      "pronunciation_uz": "evri viik",
+      "uz": "har hafta",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Unit checkpoint: time and days",
+      "example_en": "I swim every week.",
+      "example_uz": "Men har hafta suzaman.",
+      "collocations": "every week",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L08_V10",
+      "en": "tonight",
+      "ipa": "/təˈnaɪt/",
+      "pronunciation_uz": "tunayt",
+      "uz": "bugun kechqurun",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Unit checkpoint: time and days",
+      "example_en": "I'm free tonight.",
+      "example_uz": "Bugun kechqurun bo'shman.",
+      "collocations": "tonight at eight",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A traveller books a ticket at a station.",
+    "context_uz": "Yo'lovchi vokzalda chipta bron qilmoqda.",
+    "speakers": [
+      {
+        "name": "Traveller",
+        "role": "customer"
+      },
+      {
+        "name": "Clerk",
+        "role": "ticket office"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Traveller",
+        "en": "Hello. I'd like a ticket to Bukhara for Friday.",
+        "uz": "Salom. Juma kuniga Buxoroga chipta olmoqchiman."
+      },
+      {
+        "line": 2,
+        "speaker": "Clerk",
+        "en": "What date is that? The ninth of May?",
+        "uz": "Qaysi sana? To'qqizinchi mayimi?"
+      },
+      {
+        "line": 3,
+        "speaker": "Traveller",
+        "en": "Yes, the ninth. What time does the train depart?",
+        "uz": "Ha, to'qqizinchi. Poyezd soat nechada jo'naydi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Clerk",
+        "en": "There's one at quarter to eight in the morning and one at ten past two.",
+        "uz": "Ertalab 7:45 da va 2:10 da bor."
+      },
+      {
+        "line": 5,
+        "speaker": "Traveller",
+        "en": "What time does the first train arrive?",
+        "uz": "Birinchi poyezd soat nechada yetib boradi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Clerk",
+        "en": "It arrives at half past eleven.",
+        "uz": "11:30 da yetib boradi."
+      },
+      {
+        "line": 7,
+        "speaker": "Traveller",
+        "en": "Perfect. One ticket for the morning train, please.",
+        "uz": "Ajoyib. Ertalabki poyezdga bitta chipta, iltimos."
+      },
+      {
+        "line": 8,
+        "speaker": "Clerk",
+        "en": "Here you are. Please be on time. It departs at quarter to eight.",
+        "uz": "Marhamat. O'z vaqtida keling. 7:45 da jo'naydi."
+      }
+    ],
+    "key_expressions": [
+      "What time does the train depart?",
+      "What time does it arrive?",
+      "Please be on time."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Where does the traveller want to go?",
+        "answer": "To Bukhara."
+      },
+      {
+        "q": "What date is the trip?",
+        "answer": "The ninth of May."
+      },
+      {
+        "q": "When does the morning train arrive?",
+        "answer": "At half past eleven."
+      }
+    ],
+    "shadowing_task": "Say the whole ticket conversation with a partner."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G032",
+      "pattern": "Review: time, days, dates, at/on/in, What time do/does...?",
+      "explanation_uz": "Takrorlash: 1) What time is it? It's ... o'clock / half past / quarter past/to. 2) on + kun/sana, at + soat, in + oy/fasl/kun qismi. 3) What time do/does ... + fe'l? 4) the + tartib son + of + oy. 5) Are you free on ...? I'm busy on ... Xatolarni tekshirish ro'yxati: bosh harf (Monday), 'does' dan keyin fe'l o'zgarmaydi, he/she/it + -s, 'in the morning' lekin 'at night'.",
+      "forms": {
+        "positive": "The train departs at 7:45.",
+        "negative": "The shop doesn't open on Sunday.",
+        "question": "What time does the train arrive?"
+      },
+      "examples": [
+        {
+          "en": "What time does the bank open on Saturday?",
+          "uz": "Bank shanba kuni soat nechada ochiladi?"
+        },
+        {
+          "en": "It opens at nine on weekdays.",
+          "uz": "U ish kunlari to'qqizda ochiladi."
+        },
+        {
+          "en": "My train is on the ninth of May.",
+          "uz": "Mening poyezdim to'qqizinchi mayda."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "The train depart at nine.",
+          "correct": "The train departs at nine.",
+          "note_uz": "it + -s: departs."
+        },
+        {
+          "incorrect": "What time the train arrives?",
+          "correct": "What time does the train arrive?",
+          "note_uz": "Savolda does + fe'l o'zgarmaydi."
+        },
+        {
+          "incorrect": "I travel at Friday.",
+          "correct": "I travel on Friday.",
+          "note_uz": "Kun bilan 'on'."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Say 7:45 in two ways.",
+          "answer": "quarter to eight / seven forty-five"
+        },
+        {
+          "prompt": "Complete: The shop opens ___ Monday ___ nine.",
+          "answer": "on / at"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Guide",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Welcome to the city museum. We are open on weekdays from nine to five and at the weekend from ten to four. We are closed on the first of January and the twenty-fifth of December. The guided tour starts at eleven o'clock every day and at half past two on Saturday. Tickets are on sale at the desk.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U04_L08_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "When is the museum open on weekdays?",
+        "options": [
+          "10-4",
+          "9-5",
+          "9-4",
+          "10-5"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "From nine to five."
+      },
+      {
+        "q": "When does the daily tour start?",
+        "options": [
+          "9:00",
+          "10:00",
+          "11:00",
+          "2:30"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "At eleven o'clock every day."
+      },
+      {
+        "q": "When is the museum closed?",
+        "options": [
+          "every Monday",
+          "Saturday",
+          "Sunday",
+          "1 January and 25 December"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "On the first of January and the twenty-fifth of December."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "guided tour",
+        "uz": "gid bilan ekskursiya"
+      },
+      {
+        "en": "on sale",
+        "uz": "sotuvda"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "The train departs at quarter to eight.",
+      "What time does it arrive?",
+      "The shop opens at nine on weekdays.",
+      "I'm free on Saturday.",
+      "My birthday is on the ninth of May."
+    ],
+    "pronunciation_focus": "'departs' - 'di-PAATS', 'arrives' - 'e-RAYVZ'. 'weekdays' - 'VIIK-deyz'.",
+    "question_answer": [
+      {
+        "q": "What time do you get up?",
+        "model_answer": "I get up at ..."
+      },
+      {
+        "q": "When is your birthday?",
+        "model_answer": "My birthday is on ..."
+      }
+    ],
+    "sentence_construction": [
+      "Ask about a train time.",
+      "Tell your timetable for Monday."
+    ],
+    "short_monologue": "Tell about your week: days, times and one date (8 sentences).",
+    "ai_tutor_conversation": "The AI tutor plays a ticket seller. Buy a ticket and ask times."
+  },
+  "reading": {
+    "title": "City Library Notice",
+    "text_en": "City Library opening hours: Monday to Friday, 8 a.m. to 6 p.m. On Saturday, the library opens at ten and closes at two. It is closed on Sunday. Story time for children is on Wednesday at half past four. A computer class for adults starts on the third of June and finishes on the twenty-eighth of June. Please return books on time.",
+    "text_uz": "Shahar kutubxonasi ish vaqti: dushanbadan jumagacha 8:00 dan 18:00 gacha. Shanba kuni kutubxona 10:00 da ochilib, 14:00 da yopiladi. Yakshanba kuni yopiq. Bolalar uchun ertak vaqti chorshanba kuni 4:30 da. Kattalar uchun kompyuter kursi uchinchi iyunda boshlanib, yigirma sakkizinchi iyunda tugaydi. Iltimos, kitoblarni o'z vaqtida qaytaring.",
+    "key_vocabulary": [
+      "opening hours",
+      "story time",
+      "return",
+      "class"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Library opening hours and events."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "When does the library close on Saturday?",
+        "answer": "At two."
+      },
+      {
+        "q": "When is the computer class?",
+        "answer": "From the third to the twenty-eighth of June."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Can you visit the library on Sunday?",
+        "answer": "No, it is closed on Sunday."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U04_L08_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "O'z shahringizdagi bir joyning ish vaqti haqida e'lon yozing (6 jumla).",
+    "model_answer": "City Café opening hours: Monday to Friday, 8 a.m. to 8 p.m. On Saturday we open at nine and close at ten. We are closed on Sunday. Live music is on Friday at seven. Welcome!",
+    "assessment_criteria": [
+      "Uses at/on/in",
+      "Gives times and days",
+      "6 sentences"
+    ],
+    "common_mistakes": [
+      "open in Monday"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U04_L08_MC1",
+        "q": "What time ___ the shop open?",
+        "options": [
+          "are",
+          "does",
+          "do",
+          "is"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "the shop = it -> does."
+      },
+      {
+        "id": "A1_U04_L08_MC2",
+        "q": "The museum is closed ___ Sunday.",
+        "options": [
+          "to",
+          "at",
+          "on",
+          "in"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "on + kun."
+      },
+      {
+        "id": "A1_U04_L08_MC3",
+        "q": "My birthday is ___ the ninth of May.",
+        "options": [
+          "at",
+          "to",
+          "in",
+          "on"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "aniq sana: on."
+      },
+      {
+        "id": "A1_U04_L08_MC4",
+        "q": "The train departs ___ quarter to eight.",
+        "options": [
+          "at",
+          "in",
+          "on",
+          "to"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "at + soat."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U04_L08_FB1",
+        "sentence": "What time ____ the train arrive?",
+        "answer": "does",
+        "explanation_uz": "the train = it -> does."
+      },
+      {
+        "id": "A1_U04_L08_FB2",
+        "sentence": "The bank is open ____ weekdays.",
+        "answer": "on",
+        "explanation_uz": "on weekdays."
+      },
+      {
+        "id": "A1_U04_L08_FB3",
+        "sentence": "School finishes ____ June.",
+        "answer": "in",
+        "explanation_uz": "in + oy."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U04_L08_SB1",
+        "words": [
+          "does",
+          "What",
+          "train",
+          "the",
+          "time",
+          "depart",
+          "?"
+        ],
+        "answer": "What time does the train depart?",
+        "explanation_uz": "What time does + ega + fe'l?"
+      },
+      {
+        "id": "A1_U04_L08_SB2",
+        "words": [
+          "on",
+          "opens",
+          "Monday",
+          "shop",
+          "The",
+          "at",
+          "nine",
+          "."
+        ],
+        "answer": "The shop opens on Monday at nine.",
+        "explanation_uz": "on + kun, at + soat."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U04_L08_TR1",
+        "direction": "en-uz",
+        "source": "The library is open on weekdays from eight to six.",
+        "answer": "Kutubxona ish kunlari 8 dan 6 gacha ochiq."
+      },
+      {
+        "id": "A1_U04_L08_TR2",
+        "direction": "uz-en",
+        "source": "Poyezd shanba kuni soat oltida jo'naydi.",
+        "answer": "The train departs on Saturday at six."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U04_L08_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va muzey ish vaqtini yozing."
+    },
+    "speaking_task": {
+      "id": "A1_U04_L08_ST1",
+      "instruction_uz": "Poyezd chiptasi sotib olish dialogini ayting."
+    },
+    "writing_task": {
+      "id": "A1_U04_L08_WT1",
+      "instruction_uz": "Do'kon ish vaqti haqida 5 jumla yozing.",
+      "model_answer": "The shop opens at nine. It closes at six. On Saturday it closes at two. It is closed on Sunday. It opens again on Monday."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U04_L08_RP1",
+      "scenario": "Buying a train ticket",
+      "ai_role": "Ticket seller",
+      "learner_role": "You",
+      "goal": "Buy a ticket with date and time",
+      "useful_expressions": [
+        "I'd like a ticket to ...",
+        "What time does it depart?",
+        "What time does it arrive?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Says date",
+        "Asks 2 times",
+        "Buys ticket"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U04_L08_RP2",
+      "scenario": "Phoning a clinic",
+      "ai_role": "Receptionist",
+      "learner_role": "You",
+      "goal": "Ask opening hours and make an appointment",
+      "useful_expressions": [
+        "What are the opening hours?",
+        "Are you open on Saturday?",
+        "I'd like an appointment on ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Asks hours",
+        "Makes appointment"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "timetable",
+      "depart",
+      "arrive",
+      "delay",
+      "reservation",
+      "ticket",
+      "opening hours",
+      "weekday",
+      "every week",
+      "tonight"
+    ],
+    "main_grammar": "Unit 4 review: time, days, dates, at/on/in, What time do/does ...?",
+    "useful_expressions": [
+      "What time is it?",
+      "on Monday at nine",
+      "the ninth of May"
+    ],
+    "checklist": [
+      "I can tell the time",
+      "I can say days and dates",
+      "I can use at/on/in",
+      "I can ask about schedules"
+    ]
+  },
+  "homework": [
+    "Review all 8 lessons' words with the schedule.",
+    "Write your timetable for next week.",
+    "Do the Unit 4 self-check list aloud."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-05"
+  },
+  "content_version": "0.1.0"
+}

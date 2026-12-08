@@ -1,0 +1,730 @@
+{
+  "lesson_id": "A1_U08_L05",
+  "level": "A1",
+  "unit_id": "A1_U08",
+  "lesson_number": 5,
+  "title_en": "Tidy Up, Please!",
+  "title_uz": "Iltimos, tartibga keltiring!",
+  "duration_minutes": 12,
+  "topic": "Household tasks and imperatives",
+  "learning_objectives": [
+    {
+      "en": "Name household tasks",
+      "uz": "Uy ishlarini nomlash"
+    },
+    {
+      "en": "Use positive and negative imperatives",
+      "uz": "Buyruq shaklini (bor va yo'q) ishlatish"
+    },
+    {
+      "en": "Give simple instructions politely",
+      "uz": "Oddiy ko'rsatmalarni xushmuomalalik bilan berish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U08_L04"
+  ],
+  "communication_outcome": "You can give and follow simple instructions at home.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U08_L05_V01",
+      "en": "tidy",
+      "ipa": "/ˈtaɪdi/",
+      "pronunciation_uz": "taydi",
+      "uz": "tartibga keltirmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Household tasks and imperatives",
+      "example_en": "Please tidy your room.",
+      "example_uz": "Iltimos, xonangni tartibga keltir.",
+      "collocations": "tidy up",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L05_V02",
+      "en": "clean",
+      "ipa": "/kliːn/",
+      "pronunciation_uz": "kliin",
+      "uz": "tozalamoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Household tasks and imperatives",
+      "example_en": "Clean the table, please.",
+      "example_uz": "Iltimos, stolni tozala.",
+      "collocations": "clean the floor",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L05_V03",
+      "en": "wash",
+      "ipa": "/wɒʃ/",
+      "pronunciation_uz": "vosh",
+      "uz": "yuvmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Household tasks and imperatives",
+      "example_en": "Wash the plates.",
+      "example_uz": "Likopchalarni yuv.",
+      "collocations": "wash the dishes",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L05_V04",
+      "en": "sweep",
+      "ipa": "/swiːp/",
+      "pronunciation_uz": "swiip",
+      "uz": "supurmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Household tasks and imperatives",
+      "example_en": "Sweep the floor.",
+      "example_uz": "Polni supur.",
+      "collocations": "sweep the kitchen",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L05_V05",
+      "en": "open",
+      "ipa": "/ˈəʊpən/",
+      "pronunciation_uz": "oupen",
+      "uz": "ochmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Household tasks and imperatives",
+      "example_en": "Open the window.",
+      "example_uz": "Derazani och.",
+      "collocations": "open the door",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L05_V06",
+      "en": "close",
+      "ipa": "/kləʊz/",
+      "pronunciation_uz": "klouz",
+      "uz": "yopmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Household tasks and imperatives",
+      "example_en": "Close the door, please.",
+      "example_uz": "Iltimos, eshikni yop.",
+      "collocations": "close the window",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L05_V07",
+      "en": "put",
+      "ipa": "/pʊt/",
+      "pronunciation_uz": "put",
+      "uz": "qo'ymoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Household tasks and imperatives",
+      "example_en": "Put the books on the shelf.",
+      "example_uz": "Kitoblarni javonga qo'y.",
+      "collocations": "put away",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L05_V08",
+      "en": "turn on",
+      "ipa": "/tɜːn ɒn/",
+      "pronunciation_uz": "teen on",
+      "uz": "yoqmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Household tasks and imperatives",
+      "example_en": "Turn on the lamp.",
+      "example_uz": "Chiroqni yoq.",
+      "collocations": "turn on the light",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L05_V09",
+      "en": "turn off",
+      "ipa": "/tɜːn ɒf/",
+      "pronunciation_uz": "teen of",
+      "uz": "o'chirmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Household tasks and imperatives",
+      "example_en": "Turn off the TV.",
+      "example_uz": "Televizorni o'chir.",
+      "collocations": "turn off the light",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L05_V10",
+      "en": "rubbish",
+      "ipa": "/ˈrʌbɪʃ/",
+      "pronunciation_uz": "rabish",
+      "uz": "axlat",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Household tasks and imperatives",
+      "example_en": "Put the rubbish in the bin.",
+      "example_uz": "Axlatni chelakka sol.",
+      "collocations": "the rubbish bin",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A mother asks her children to help at home.",
+    "context_uz": "Ona bolalaridan uyda yordam so'ramoqda.",
+    "speakers": [
+      {
+        "name": "Mum",
+        "role": "asks"
+      },
+      {
+        "name": "Ali",
+        "role": "son"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Mum",
+        "en": "Ali, please tidy your room.",
+        "uz": "Ali, iltimos, xonangni tartibga keltir."
+      },
+      {
+        "line": 2,
+        "speaker": "Ali",
+        "en": "OK, Mum. What do I do first?",
+        "uz": "Xo'p, oyi. Birinchi nima qilay?"
+      },
+      {
+        "line": 3,
+        "speaker": "Mum",
+        "en": "Put your books on the shelf.",
+        "uz": "Kitoblaringni javonga qo'y."
+      },
+      {
+        "line": 4,
+        "speaker": "Ali",
+        "en": "And the clothes?",
+        "uz": "Kiyimlar-chi?"
+      },
+      {
+        "line": 5,
+        "speaker": "Mum",
+        "en": "Put them in the wardrobe. Don't put them on the floor.",
+        "uz": "Ularni shkafga qo'y. Polga qo'yma."
+      },
+      {
+        "line": 6,
+        "speaker": "Ali",
+        "en": "Can I turn off the TV?",
+        "uz": "Televizorni o'chirsam bo'ladimi?"
+      },
+      {
+        "line": 7,
+        "speaker": "Mum",
+        "en": "Yes, turn it off and open the window.",
+        "uz": "Ha, o'chir va derazani och."
+      },
+      {
+        "line": 8,
+        "speaker": "Ali",
+        "en": "Done! Don't worry, Mum.",
+        "uz": "Tayyor! Xavotir olmang, oyi."
+      }
+    ],
+    "key_expressions": [
+      "Please tidy your room.",
+      "Put your books on the shelf.",
+      "Don't put them on the floor."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What does Mum ask Ali to do?",
+        "answer": "Tidy his room."
+      },
+      {
+        "q": "Where do the books go?",
+        "answer": "On the shelf."
+      },
+      {
+        "q": "What does Ali turn off?",
+        "answer": "The TV."
+      }
+    ],
+    "shadowing_task": "Say: Open the window, please. Don't close the door."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G061",
+      "pattern": "Imperative: verb (Open the window.) Negative: Don't + verb (Don't close the door). Add please.",
+      "explanation_uz": "Buyruq (imperative) oddiy fe'l bilan boshlanadi: Open the window. Close the door. Inkor: Don't + fe'l: Don't touch the lamp. Xushmuomalalik uchun 'please' qo'shing: Please sit down. / Sit down, please. Buyruqda ega (you) aytilmaydi. Ketma-ketlik uchun: First ..., then ..., finally ...",
+      "forms": {
+        "positive": "Open the window. Put your books away.",
+        "negative": "Don't open the door. Don't put it on the floor.",
+        "question": "Can I turn off the TV?"
+      },
+      "examples": [
+        {
+          "en": "Close the door, please.",
+          "uz": "Iltimos, eshikni yop."
+        },
+        {
+          "en": "Don't touch the lamp.",
+          "uz": "Chiroqqa tegma."
+        },
+        {
+          "en": "First tidy your desk, then clean the floor.",
+          "uz": "Avval stolingni tartibga keltir, keyin polni tozala."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "You open the window.",
+          "correct": "Open the window.",
+          "note_uz": "Buyruqda 'you' aytilmaydi."
+        },
+        {
+          "incorrect": "Not open the door.",
+          "correct": "Don't open the door.",
+          "note_uz": "Inkor - Don't + fe'l."
+        },
+        {
+          "incorrect": "Closes the door.",
+          "correct": "Close the door.",
+          "note_uz": "Buyruqda -s qo'shilmaydi."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "window (open)",
+          "answer": "Open the window."
+        },
+        {
+          "prompt": "floor (not wash)",
+          "answer": "Don't wash the floor."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Mum: Ali, tidy your room. First put the books on the shelf. Then put your clothes in the wardrobe. Don't put them on the floor. Please turn off the TV and open the window. Thank you!",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U08_L05_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What goes on the shelf?",
+        "options": [
+          "shoes",
+          "books",
+          "plates",
+          "clothes"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Kitoblar javonga."
+      },
+      {
+        "q": "Where do the clothes go?",
+        "options": [
+          "on the floor",
+          "under the bed",
+          "in the wardrobe",
+          "on the desk"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Kiyim shkafga."
+      },
+      {
+        "q": "What does Ali open?",
+        "options": [
+          "the wardrobe",
+          "the door",
+          "the bag",
+          "the window"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Derazani ochadi."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "first",
+        "uz": "avval"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Open the window.",
+      "Don't open the door.",
+      "Put it on the shelf.",
+      "Please sit down.",
+      "Turn off the lamp."
+    ],
+    "pronunciation_focus": "'wash' - vosh (qisqa o). 'sweep' - swiip. 'rubbish' - RAB-ish.",
+    "question_answer": [
+      {
+        "q": "What do you do first in the morning?",
+        "model_answer": "I open the window."
+      },
+      {
+        "q": "What can you tidy?",
+        "model_answer": "My room."
+      }
+    ],
+    "sentence_construction": [
+      "Give 3 instructions to a friend.",
+      "Give 2 'Don't' instructions."
+    ],
+    "short_monologue": "Tell your partner how to tidy a room in 4 steps.",
+    "ai_tutor_conversation": "The AI tutor is a guest. Give it simple instructions in your home."
+  },
+  "reading": {
+    "title": "Saturday Cleaning",
+    "text_en": "On Saturday the family cleans the house. First Dad opens the windows. Mum sweeps the floor and Ali tidies his room. Ali puts his books on the shelf and his clothes in the wardrobe. Mum says, Don't put anything on the floor. After one hour the house is clean and everyone is happy.",
+    "text_uz": "Shanba kuni oila uyni tozalaydi. Avval dada derazalarni ochadi. Oyi polni supuradi, Ali xonasini tartibga keltiradi. Ali kitoblarini javonga, kiyimlarini shkafga qo'yadi. Oyi: 'Hech narsani polga qo'ymang', deydi. Bir soatdan keyin uy toza va hamma xursand.",
+    "key_vocabulary": [
+      "family",
+      "hour",
+      "happy"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A family cleaning the house."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Who opens the windows?",
+        "answer": "Dad."
+      },
+      {
+        "q": "What does Mum say?",
+        "answer": "Don't put anything on the floor."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Is the house clean at the end?",
+        "answer": "Yes, it is."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U08_L05_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Xonangizni tozalash uchun 6 ta ko'rsatma yozing.",
+    "model_answer": "First open the window. Put your books on the shelf. Put your clothes in the wardrobe. Don't put anything on the floor. Sweep the floor. Turn off the lamp.",
+    "assessment_criteria": [
+      "Uses imperatives",
+      "Uses Don't + verb"
+    ],
+    "common_mistakes": [
+      "You open the window",
+      "Not put"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U08_L05_MC1",
+        "q": "___ the window, please.",
+        "options": [
+          "Opens",
+          "Open",
+          "Opening",
+          "To open"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Buyruq - oddiy fe'l."
+      },
+      {
+        "id": "A1_U08_L05_MC2",
+        "q": "___ put it on the floor.",
+        "options": [
+          "Not",
+          "Doesn't",
+          "Don't",
+          "No"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Don't + fe'l."
+      },
+      {
+        "id": "A1_U08_L05_MC3",
+        "q": "Please ___ off the TV.",
+        "options": [
+          "turns",
+          "turning",
+          "to turn",
+          "turn"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "turn."
+      },
+      {
+        "id": "A1_U08_L05_MC4",
+        "q": "___ your room, please.",
+        "options": [
+          "Tidy",
+          "Tidying",
+          "You tidy",
+          "Tidies"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Tidy."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U08_L05_FB1",
+        "sentence": "____ the door, please. (yop)",
+        "answer": "Close",
+        "explanation_uz": "Close the door."
+      },
+      {
+        "id": "A1_U08_L05_FB2",
+        "sentence": "____ touch the lamp. (inkor)",
+        "answer": "Don't",
+        "explanation_uz": "Don't + fe'l."
+      },
+      {
+        "id": "A1_U08_L05_FB3",
+        "sentence": "Put the books ____ the shelf.",
+        "answer": "on",
+        "explanation_uz": "on the shelf."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U08_L05_SB1",
+        "words": [
+          "the",
+          "Open",
+          "window",
+          "."
+        ],
+        "answer": "Open the window.",
+        "explanation_uz": "Fe'l + ot."
+      },
+      {
+        "id": "A1_U08_L05_SB2",
+        "words": [
+          "put",
+          "Don't",
+          "it",
+          "there",
+          "."
+        ],
+        "answer": "Don't put it there.",
+        "explanation_uz": "Don't + fe'l + ot + joy."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U08_L05_TR1",
+        "direction": "en-uz",
+        "source": "Turn off the TV, please.",
+        "answer": "Iltimos, televizorni o'chir."
+      },
+      {
+        "id": "A1_U08_L05_TR2",
+        "direction": "uz-en",
+        "source": "Eshikni ochma.",
+        "answer": "Don't open the door."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U08_L05_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va ko'rsatmalarni bajaring."
+    },
+    "speaking_task": {
+      "id": "A1_U08_L05_ST1",
+      "instruction_uz": "Do'stingizga 5 ta ko'rsatma bering."
+    },
+    "writing_task": {
+      "id": "A1_U08_L05_WT1",
+      "instruction_uz": "Ko'rsatmalarni yozing.",
+      "model_answer": "Open the window. Put your books on the shelf. Don't put anything on the floor."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U08_L05_RP1",
+      "scenario": "House rules",
+      "ai_role": "Parent",
+      "learner_role": "You",
+      "goal": "Give 5 instructions",
+      "useful_expressions": [
+        "Open ...",
+        "Don't ...",
+        "Please ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 instructions",
+        "used please"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U08_L05_RP2",
+      "scenario": "Guest at home",
+      "ai_role": "Guest",
+      "learner_role": "You",
+      "goal": "Show the guest around",
+      "useful_expressions": [
+        "Put your bag ...",
+        "Turn on ...",
+        "Don't ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 instructions",
+        "polite"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "tidy",
+      "clean",
+      "wash",
+      "sweep",
+      "open",
+      "close",
+      "put",
+      "turn on",
+      "turn off",
+      "rubbish"
+    ],
+    "main_grammar": "Imperative: verb. Negative: Don't + verb. Add please.",
+    "useful_expressions": [
+      "Open the window.",
+      "Don't touch it.",
+      "Please sit down."
+    ],
+    "checklist": [
+      "I can use imperatives",
+      "I can use Don't",
+      "I can give polite instructions"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write 8 instructions for tidying your room.",
+    "Give 5 instructions to a friend in English."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

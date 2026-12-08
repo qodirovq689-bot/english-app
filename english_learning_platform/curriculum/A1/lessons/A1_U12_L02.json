@@ -1,0 +1,731 @@
+{
+  "lesson_id": "A1_U12_L02",
+  "level": "A1",
+  "unit_id": "A1_U12",
+  "lesson_number": 2,
+  "title_en": "He Plays, She Reads",
+  "title_uz": "U o'ynaydi, u o'qiydi",
+  "duration_minutes": 12,
+  "topic": "Third person -s",
+  "learning_objectives": [
+    {
+      "en": "Use -s with he/she/it",
+      "uz": "he/she/it bilan -s ishlatish"
+    },
+    {
+      "en": "Talk about other people's hobbies",
+      "uz": "Boshqalarning hobbisi haqida gapirish"
+    },
+    {
+      "en": "Spell verbs with -s correctly",
+      "uz": "Fe'llarni -s bilan to'g'ri yozish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U12_L01"
+  ],
+  "communication_outcome": "You can say what other people do in their free time.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U12_L02_V01",
+      "en": "plays",
+      "ipa": "/pleɪz/",
+      "pronunciation_uz": "pleyz",
+      "uz": "o'ynaydi",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Third person -s",
+      "example_en": "He plays chess.",
+      "example_uz": "U shaxmat o'ynaydi.",
+      "collocations": "plays chess",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L02_V02",
+      "en": "reads",
+      "ipa": "/riːdz/",
+      "pronunciation_uz": "riidz",
+      "uz": "o'qiydi",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Third person -s",
+      "example_en": "She reads every day.",
+      "example_uz": "U har kuni o'qiydi.",
+      "collocations": "reads a book",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L02_V03",
+      "en": "watches",
+      "ipa": "/ˈwɒtʃɪz/",
+      "pronunciation_uz": "vochiz",
+      "uz": "ko'radi",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Third person -s",
+      "example_en": "He watches TV at night.",
+      "example_uz": "U kechasi televizor ko'radi.",
+      "collocations": "watches a film",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L02_V04",
+      "en": "goes",
+      "ipa": "/ɡəʊz/",
+      "pronunciation_uz": "gouz",
+      "uz": "boradi",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Third person -s",
+      "example_en": "She goes to the gym.",
+      "example_uz": "U sport zaliga boradi.",
+      "collocations": "goes shopping",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L02_V05",
+      "en": "brother",
+      "ipa": "/ˈbrʌðə/",
+      "pronunciation_uz": "brade",
+      "uz": "aka yoki uka",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Third person -s",
+      "example_en": "My brother plays the guitar.",
+      "example_uz": "Akam gitara chaladi.",
+      "collocations": "my brother",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L02_V06",
+      "en": "sister",
+      "ipa": "/ˈsɪstə/",
+      "pronunciation_uz": "siste",
+      "uz": "opa yoki singil",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Third person -s",
+      "example_en": "My sister draws well.",
+      "example_uz": "Singlim yaxshi rasm chizadi.",
+      "collocations": "my sister",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L02_V07",
+      "en": "guitar",
+      "ipa": "/ɡɪˈtɑː/",
+      "pronunciation_uz": "gitaa",
+      "uz": "gitara",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Third person -s",
+      "example_en": "He plays the guitar.",
+      "example_uz": "U gitara chaladi.",
+      "collocations": "play the guitar",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L02_V08",
+      "en": "chess",
+      "ipa": "/tʃes/",
+      "pronunciation_uz": "ches",
+      "uz": "shaxmat",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Third person -s",
+      "example_en": "My grandfather plays chess.",
+      "example_uz": "Bobom shaxmat o'ynaydi.",
+      "collocations": "play chess",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L02_V09",
+      "en": "every day",
+      "ipa": "/ˈevri deɪ/",
+      "pronunciation_uz": "evri dey",
+      "uz": "har kuni",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Third person -s",
+      "example_en": "She swims every day.",
+      "example_uz": "U har kuni suzadi.",
+      "collocations": "every day",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L02_V10",
+      "en": "weekend",
+      "ipa": "/ˌwiːkˈend/",
+      "pronunciation_uz": "viikend",
+      "uz": "dam olish kunlari",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Third person -s",
+      "example_en": "He rests at the weekend.",
+      "example_uz": "U dam olish kunlari dam oladi.",
+      "collocations": "at the weekend",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A girl talks about her brother and sister.",
+    "context_uz": "Qiz akasi va singlisi haqida gapirmoqda.",
+    "speakers": [
+      {
+        "name": "Malika",
+        "role": "student"
+      },
+      {
+        "name": "Teacher",
+        "role": "teacher"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Teacher",
+        "en": "Malika, tell me about your family.",
+        "uz": "Malika, oilang haqida ayt."
+      },
+      {
+        "line": 2,
+        "speaker": "Malika",
+        "en": "My brother plays the guitar every day.",
+        "uz": "Akam har kuni gitara chaladi."
+      },
+      {
+        "line": 3,
+        "speaker": "Teacher",
+        "en": "Does he play at school?",
+        "uz": "U maktabda chaladimi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Malika",
+        "en": "No, he doesn't. He plays at home.",
+        "uz": "Yo'q. U uyda chaladi."
+      },
+      {
+        "line": 5,
+        "speaker": "Teacher",
+        "en": "And your sister?",
+        "uz": "Singling-chi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Malika",
+        "en": "She reads books and watches films.",
+        "uz": "U kitob o'qiydi va film ko'radi."
+      },
+      {
+        "line": 7,
+        "speaker": "Teacher",
+        "en": "What does she like?",
+        "uz": "U nimani yoqtiradi?"
+      },
+      {
+        "line": 8,
+        "speaker": "Malika",
+        "en": "She likes stories about travel.",
+        "uz": "U sayohat haqidagi hikoyalarni yoqtiradi."
+      }
+    ],
+    "key_expressions": [
+      "He plays the guitar.",
+      "She reads books.",
+      "He doesn't play at school."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What does Malika's brother play?",
+        "answer": "The guitar."
+      },
+      {
+        "q": "Where does he play?",
+        "answer": "At home."
+      },
+      {
+        "q": "What does her sister do?",
+        "answer": "She reads books and watches films."
+      }
+    ],
+    "shadowing_task": "Say: My brother plays the guitar every day."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G090",
+      "pattern": "he/she/it + verb + s. He plays. She watches. He goes.",
+      "explanation_uz": "I, you, we, they bilan fe'l o'zgarmaydi: I play. He/she/it bilan fe'lga -s qo'shiladi: He plays. -s, -sh, -ch, -x, -o bilan tugasa -es: watch - watches, go - goes, wash - washes. Undosh + y bo'lsa y - ies: study - studies. 'have' - 'has' bo'ladi. O'zbek tilida fe'l shaxs bilan o'zgaradi (o'ynayman, o'ynaydi), inglizchada faqat he/she/it da -s paydo bo'ladi.",
+      "forms": {
+        "positive": "He plays chess. She watches TV.",
+        "negative": "(keyingi darsda: He doesn't play.)",
+        "question": "(keyingi darsda: Does he play?)"
+      },
+      "examples": [
+        {
+          "en": "My brother plays chess.",
+          "uz": "Akam shaxmat o'ynaydi."
+        },
+        {
+          "en": "She watches TV every evening.",
+          "uz": "U har kech televizor ko'radi."
+        },
+        {
+          "en": "He goes to the park on Sunday.",
+          "uz": "U yakshanba kuni bog'ga boradi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "He play football.",
+          "correct": "He plays football.",
+          "note_uz": "he + fe'l + s."
+        },
+        {
+          "incorrect": "She watchs TV.",
+          "correct": "She watches TV.",
+          "note_uz": "-ch bilan tugasa -es."
+        },
+        {
+          "incorrect": "He have a guitar.",
+          "correct": "He has a guitar.",
+          "note_uz": "have - has."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "she / read / books",
+          "answer": "She reads books."
+        },
+        {
+          "prompt": "he / go / school",
+          "answer": "He goes to school."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Tell me about your friend Bobur. B: Bobur plays chess every day. He watches chess videos too. A: Does he go to a club? B: Yes, he goes to a chess club on Saturday.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U12_L02_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What does Bobur play?",
+        "options": [
+          "Football",
+          "Tennis",
+          "Chess",
+          "Guitar"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Bobur plays chess."
+      },
+      {
+        "q": "What does he watch?",
+        "options": [
+          "The news",
+          "Films",
+          "Football",
+          "Chess videos"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "chess videos."
+      },
+      {
+        "q": "When does he go to the club?",
+        "options": [
+          "On Saturday",
+          "On Sunday",
+          "Every day",
+          "On Friday"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "on Saturday."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "a chess club",
+        "uz": "shaxmat klubi"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "He plays chess.",
+      "She watches TV.",
+      "He goes to the club.",
+      "She reads books.",
+      "He has a guitar."
+    ],
+    "pronunciation_focus": "'plays' - pleyz, oxirida z. 'watches' - vochiz, ikki bo'g'in. 'goes' - gouz.",
+    "question_answer": [
+      {
+        "q": "What does your brother do?",
+        "model_answer": "He plays football."
+      },
+      {
+        "q": "What does your sister do?",
+        "model_answer": "She reads books."
+      }
+    ],
+    "sentence_construction": [
+      "Say 4 sentences about people in your family.",
+      "Change I play to he plays."
+    ],
+    "short_monologue": "Talk about one friend's hobby (5 sentences).",
+    "ai_tutor_conversation": "The AI tutor asks about your friend. Say what he or she does."
+  },
+  "reading": {
+    "title": "A Busy Family",
+    "text_en": "In my family everybody has a hobby. My father reads the news and plays chess. My mother cooks and listens to music. My brother plays the guitar every day. My sister draws and watches films. At the weekend we all go to the park.",
+    "text_uz": "Oilamizda hammaning hobbisi bor. Dadam yangiliklarni o'qiydi va shaxmat o'ynaydi. Onam ovqat pishiradi va musiqa tinglaydi. Akam har kuni gitara chaladi. Singlim rasm chizadi va film ko'radi. Dam olish kunlari hammamiz bog'ga boramiz.",
+    "key_vocabulary": [
+      "everybody",
+      "news",
+      "park"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A family's hobbies."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does the father play?",
+        "answer": "Chess."
+      },
+      {
+        "q": "What does the sister draw?",
+        "answer": "She draws (pictures)."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Do they all go to the park at the weekend?",
+        "answer": "Yes, they do."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U12_L02_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Oila a'zolaringiz hobbisi haqida 5 gap yozing.",
+    "model_answer": "My father reads books. My mother cooks. My brother plays football. My sister draws pictures. We go to the park at the weekend.",
+    "assessment_criteria": [
+      "Uses he/she + -s",
+      "Has 5 sentences"
+    ],
+    "common_mistakes": [
+      "He play",
+      "She watchs"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U12_L02_MC1",
+        "q": "He ___ chess.",
+        "options": [
+          "playing",
+          "is play",
+          "plays",
+          "play"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "he - plays."
+      },
+      {
+        "id": "A1_U12_L02_MC2",
+        "q": "She ___ TV every day.",
+        "options": [
+          "watchs",
+          "watchies",
+          "watch",
+          "watches"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "-ch - -es."
+      },
+      {
+        "id": "A1_U12_L02_MC3",
+        "q": "My brother ___ to school.",
+        "options": [
+          "goes",
+          "going",
+          "gos",
+          "go"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "go - goes."
+      },
+      {
+        "id": "A1_U12_L02_MC4",
+        "q": "She ___ a guitar.",
+        "options": [
+          "haves",
+          "has",
+          "is have",
+          "have"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "she - has."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U12_L02_FB1",
+        "sentence": "He ____ football on Sunday.",
+        "answer": "plays",
+        "explanation_uz": "he + plays."
+      },
+      {
+        "id": "A1_U12_L02_FB2",
+        "sentence": "She ____ books every night.",
+        "answer": "reads",
+        "explanation_uz": "she + reads."
+      },
+      {
+        "id": "A1_U12_L02_FB3",
+        "sentence": "My mother ____ to work by bus.",
+        "answer": "goes",
+        "explanation_uz": "go - goes."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U12_L02_SB1",
+        "words": [
+          "She",
+          "reads",
+          "books",
+          "."
+        ],
+        "answer": "She reads books.",
+        "explanation_uz": "She + reads."
+      },
+      {
+        "id": "A1_U12_L02_SB2",
+        "words": [
+          "He",
+          "goes",
+          "to",
+          "the",
+          "park",
+          "."
+        ],
+        "answer": "He goes to the park.",
+        "explanation_uz": "He + goes."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U12_L02_TR1",
+        "direction": "en-uz",
+        "source": "He plays the guitar.",
+        "answer": "U gitara chaladi."
+      },
+      {
+        "id": "A1_U12_L02_TR2",
+        "direction": "uz-en",
+        "source": "U kitob o'qiydi.",
+        "answer": "She reads books."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U12_L02_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va kim nima qilishini toping."
+    },
+    "speaking_task": {
+      "id": "A1_U12_L02_ST1",
+      "instruction_uz": "Oila a'zolaringiz haqida ayting."
+    },
+    "writing_task": {
+      "id": "A1_U12_L02_WT1",
+      "instruction_uz": "Do'stingiz hobbisi haqida yozing.",
+      "model_answer": "My friend Ali plays chess. He goes to a club on Saturday. He likes it very much."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U12_L02_RP1",
+      "scenario": "Family talk",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Talk about family hobbies",
+      "useful_expressions": [
+        "My brother plays ...",
+        "My sister ...",
+        "What about your family?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "said 2 sentences with -s",
+        "asked a question"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U12_L02_RP2",
+      "scenario": "Photo",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Describe a family photo",
+      "useful_expressions": [
+        "This is my ...",
+        "He plays ...",
+        "She reads ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "described 2 people",
+        "used -s correctly"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "plays",
+      "reads",
+      "watches",
+      "goes",
+      "brother",
+      "sister",
+      "guitar",
+      "chess",
+      "every day",
+      "weekend"
+    ],
+    "main_grammar": "He/she/it + verb + s. watch - watches. go - goes. have - has.",
+    "useful_expressions": [
+      "He plays chess.",
+      "She watches TV.",
+      "He has a guitar."
+    ],
+    "checklist": [
+      "I can add -s correctly",
+      "I can say 5 sentences with he/she",
+      "I can use has"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write 6 sentences about family hobbies.",
+    "Check -s in every sentence."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

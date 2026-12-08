@@ -1,0 +1,784 @@
+{
+  "lesson_id": "B2_U14_L06",
+  "level": "B2",
+  "unit_id": "B2_U14",
+  "lesson_number": 6,
+  "title_en": "Reading: AI and Society",
+  "title_uz": "O'qish: sun'iy intellekt va jamiyat",
+  "duration_minutes": 12,
+  "topic": "reading: a text about artificial intelligence and society",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: reading: a text about artificial intelligence and society",
+      "uz": "Grammatikani qo'llash: reading: a text about artificial intelligence and society"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B2 skills",
+      "uz": "B2 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B2_U14_L05"
+  ],
+  "communication_outcome": "You can talk and write about: reading: a text about artificial intelligence and society.",
+  "vocabulary": [
+    {
+      "vocab_id": "B2_U14_L06_V01",
+      "en": "artificial intelligence",
+      "ipa": "/ˌɑːtɪˈfɪʃl ɪnˈtelɪdʒəns/",
+      "pronunciation_uz": "aatifishl intelidjens",
+      "uz": "sun'iy intellekt",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: a text about artificial intelligence and society",
+      "example_en": "Artificial intelligence is growing.",
+      "example_uz": "Sun'iy intellekt o'smoqda.",
+      "collocations": "advanced artificial intelligence",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U14_L06_V02",
+      "en": "automation",
+      "ipa": "/ˌɔːtəˈmeɪʃn/",
+      "pronunciation_uz": "ootemeyshn",
+      "uz": "avtomatlashtirish",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: a text about artificial intelligence and society",
+      "example_en": "Factory automation.",
+      "example_uz": "Zavod avtomatlashtirilishi.",
+      "collocations": "rapid automation",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U14_L06_V03",
+      "en": "workforce",
+      "ipa": "/ˈwɜːkfɔːs/",
+      "pronunciation_uz": "werkfoos",
+      "uz": "ishchi kuchi",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: a text about artificial intelligence and society",
+      "example_en": "A skilled workforce.",
+      "example_uz": "Malakali ishchi kuchi.",
+      "collocations": "global workforce",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U14_L06_V04",
+      "en": "unemployment",
+      "ipa": "/ˌʌnɪmˈplɔɪmənt/",
+      "pronunciation_uz": "animploymant",
+      "uz": "ishsizlik",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: a text about artificial intelligence and society",
+      "example_en": "High unemployment.",
+      "example_uz": "Yuqori ishsizlik.",
+      "collocations": "rising unemployment",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U14_L06_V05",
+      "en": "retrain",
+      "ipa": "/ˌriːˈtreɪn/",
+      "pronunciation_uz": "riitreyn",
+      "uz": "qayta o'qitmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "reading: a text about artificial intelligence and society",
+      "example_en": "Retrain workers.",
+      "example_uz": "Ishchilarni qayta o'qiting.",
+      "collocations": "retrain for",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U14_L06_V06",
+      "en": "ethical",
+      "ipa": "/ˈeθɪkl/",
+      "pronunciation_uz": "ethikl",
+      "uz": "axloqiy",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "reading: a text about artificial intelligence and society",
+      "example_en": "Ethical questions.",
+      "example_uz": "Axloqiy savollar.",
+      "collocations": "ethical concerns",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U14_L06_V07",
+      "en": "bias",
+      "ipa": "/ˈbaɪəs/",
+      "pronunciation_uz": "bayəs",
+      "uz": "tarafkashlik",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: a text about artificial intelligence and society",
+      "example_en": "Algorithmic bias.",
+      "example_uz": "Algoritmik tarafkashlik.",
+      "collocations": "reduce bias",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U14_L06_V08",
+      "en": "accountability",
+      "ipa": "/əˌkaʊntəˈbɪləti/",
+      "pronunciation_uz": "ekauntebiliti",
+      "uz": "javobgarlik",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: a text about artificial intelligence and society",
+      "example_en": "Demand accountability.",
+      "example_uz": "Javobgarlikni talab qiling.",
+      "collocations": "lack of accountability",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U14_L06_V09",
+      "en": "transparency",
+      "ipa": "/trænsˈpærənsi/",
+      "pronunciation_uz": "transpearensi",
+      "uz": "shaffoflik",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: a text about artificial intelligence and society",
+      "example_en": "Ensure transparency.",
+      "example_uz": "Shaffoflikni ta'minlang.",
+      "collocations": "greater transparency",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U14_L06_V10",
+      "en": "empower",
+      "ipa": "/ɪmˈpaʊə/",
+      "pronunciation_uz": "impaue",
+      "uz": "imkon bermoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "reading: a text about artificial intelligence and society",
+      "example_en": "Empower people.",
+      "example_uz": "Odamlarga imkon bering.",
+      "collocations": "empower users",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U14_L06_V11",
+      "en": "breakthrough",
+      "ipa": "/ˈbreɪkθruː/",
+      "pronunciation_uz": "breykthruu",
+      "uz": "yutuq",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: a text about artificial intelligence and society",
+      "example_en": "A major breakthrough.",
+      "example_uz": "Katta yutuq.",
+      "collocations": "medical breakthrough",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U14_L06_V12",
+      "en": "inequality",
+      "ipa": "/ˌɪnɪˈkwɒləti/",
+      "pronunciation_uz": "inikvoliti",
+      "uz": "tengsizlik",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: a text about artificial intelligence and society",
+      "example_en": "Reduce inequality.",
+      "example_uz": "Tengsizlikni kamaytiring.",
+      "collocations": "growing inequality",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U14_L06_V13",
+      "en": "regulation",
+      "ipa": "/ˌregjuˈleɪʃn/",
+      "pronunciation_uz": "regyuleyshn",
+      "uz": "tartibga solish",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: a text about artificial intelligence and society",
+      "example_en": "Strict regulation.",
+      "example_uz": "Qattiq tartibga solish.",
+      "collocations": "government regulation",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U14_L06_V14",
+      "en": "outcome",
+      "ipa": "/ˈaʊtkʌm/",
+      "pronunciation_uz": "autkam",
+      "uz": "natija",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: a text about artificial intelligence and society",
+      "example_en": "A positive outcome.",
+      "example_uz": "Ijobiy natija.",
+      "collocations": "likely outcome",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two students discuss an article about AI.",
+    "context_uz": "Ikki talaba sun'iy intellekt haqidagi maqolani muhokama qiladi.",
+    "speakers": [
+      {
+        "name": "Rob",
+        "role": "student"
+      },
+      {
+        "name": "Zoe",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Rob",
+        "en": "The article says the development of AI is extremely rapid.",
+        "uz": "Maqolada sun'iy intellektning rivojlanishi juda tez deyilgan."
+      },
+      {
+        "line": 2,
+        "speaker": "Zoe",
+        "en": "It also warns about a rise in unemployment.",
+        "uz": "Unda ishsizlik o'sishi haqida ogohlantirish ham bor."
+      },
+      {
+        "line": 3,
+        "speaker": "Rob",
+        "en": "But it mentions the need for retraining.",
+        "uz": "Lekin qayta o'qitish zarurati tilga olingan."
+      },
+      {
+        "line": 4,
+        "speaker": "Zoe",
+        "en": "I liked the point about transparency and accountability.",
+        "uz": "Menga shaffoflik va javobgarlik haqidagi fikr yoqdi."
+      },
+      {
+        "line": 5,
+        "speaker": "Rob",
+        "en": "Me too. Bias in algorithms is a real concern.",
+        "uz": "Menga ham. Algoritmlardagi tarafkashlik haqiqiy xavotir."
+      },
+      {
+        "line": 6,
+        "speaker": "Zoe",
+        "en": "So regulation seems to be the answer.",
+        "uz": "Demak, tartibga solish yechimga o'xshaydi."
+      }
+    ],
+    "key_expressions": [
+      "The article says the development of AI is extremely rapid.",
+      "But it mentions the need for retraining.",
+      "Me too. Bias in algorithms is a real concern."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is rapid?",
+        "answer": "AI development."
+      },
+      {
+        "q": "What is needed?",
+        "answer": "Retraining."
+      },
+      {
+        "q": "What is a concern?",
+        "answer": "Bias."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B2_G462",
+      "pattern": "reading skills: main idea, abstract nouns and noun phrases in a long text",
+      "explanation_uz": "O'qish ko'nikmasi: Matnda mavhum otlar va noun phrase'larni toping: the development of, the impact on, a rise in. Asosiy g'oyani birinchi va oxirgi gapdan oling. Har abzatsda mavzu gapi bor. Fe'l+ot birikmalariga e'tibor bering: raise concerns, pose a threat.",
+      "forms": {
+        "positive": "The development of AI is rapid.",
+        "negative": "There is no easy solution.",
+        "question": "What is the impact of AI on jobs?"
+      },
+      "examples": [
+        {
+          "en": "The development of AI is rapid.",
+          "uz": "Sun'iy intellektning rivojlanishi tez."
+        },
+        {
+          "en": "It raises concerns about privacy.",
+          "uz": "U maxfiylik haqida xavotir uyg'otadi."
+        },
+        {
+          "en": "There is no easy solution.",
+          "uz": "Oson yechim yo'q."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "The impact of AI in jobs.",
+          "correct": "The impact of AI on jobs.",
+          "note_uz": "on."
+        },
+        {
+          "incorrect": "The informations are new.",
+          "correct": "The information is new.",
+          "note_uz": "uncountable."
+        },
+        {
+          "incorrect": "A rise of unemployment.",
+          "correct": "A rise in unemployment.",
+          "note_uz": "in."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "of / the / development / AI / rapid / is",
+          "answer": "the development of AI is rapid"
+        },
+        {
+          "prompt": "on / impact / the / jobs / is / big",
+          "answer": "the impact on jobs is big"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "It also warns about a rise in unemployment. I liked the point about transparency and accountability. So regulation seems to be the answer.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B2_audio_p04_b.zip",
+      "file": "B2_U14_L06_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What is extremely rapid?",
+        "options": [
+          "Prices",
+          "AI development",
+          "Rain",
+          "Trains"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "AI."
+      },
+      {
+        "q": "What do they need?",
+        "options": [
+          "Toys",
+          "Holidays",
+          "Retraining",
+          "Food"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "retraining."
+      },
+      {
+        "q": "The answer seems to be?",
+        "options": [
+          "Silence",
+          "Travel",
+          "Music",
+          "Regulation"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "regulation."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "The development of AI is rapid.",
+        "uz": "Sun'iy intellektning rivojlanishi tez."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "The article says the development of AI is extremely rapid.",
+      "The article says ...",
+      "It raises concerns about ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What is rapid?",
+        "model_answer": "AI development."
+      },
+      {
+        "q": "What is needed?",
+        "model_answer": "Retraining."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: read and discuss a text about AI"
+  },
+  "reading": {
+    "title": "AI and Society",
+    "text_en": "Artificial intelligence is transforming modern life at remarkable speed. The development of automation has already changed the workforce, and many experts predict a rise in unemployment in some sectors. However, new technology also creates opportunities, provided that workers are retrained for new roles. Ethical concerns are equally serious: bias in algorithms can deepen inequality, and a lack of transparency makes accountability difficult. Many therefore argue that clear regulation is essential. The outcome will depend not on the technology itself but on the choices societies make about it. Overall, the central question is not whether the technology will spread, but how societies choose to guide it.",
+    "text_uz": "Sun'iy intellekt zamonaviy hayotni hayratlanarli tezlikda o'zgartirmoqda. Avtomatlashtirishning rivoji ishchi kuchini allaqachon o'zgartirdi va ko'p mutaxassislar ayrim sohalarda ishsizlik o'sishini bashorat qiladi. Biroq yangi texnologiya imkoniyatlar ham yaratadi, agar ishchilar yangi rollarga qayta o'qitilsa. Axloqiy xavotirlar ham xuddi shunday jiddiy: algoritmlardagi tarafkashlik tengsizlikni chuqurlashtirishi mumkin, shaffoflik yetishmasligi esa javobgarlikni qiyinlashtiradi. Shuning uchun ko'pchilik aniq tartibga solish zarur deb hisoblaydi. Natija texnologiyaning o'ziga emas, jamiyatlar tanlagan yo'llarga bog'liq bo'ladi. Umuman olganda, asosiy savol texnologiya tarqaladimi yoki yo'qligi emas, balki jamiyatlar uni qanday yo'naltirishni tanlashidir.",
+    "key_vocabulary": [
+      "automation",
+      "bias",
+      "outcome"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "The impact of AI."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What has automation changed?",
+        "answer": "The workforce."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What does the outcome depend on?",
+        "answer": "The choices societies make."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B2_reading_v2_p05.zip",
+      "file": "B2_U14_L06_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write a short paragraph about AI using at least 4 abstract nouns.",
+    "model_answer": "The development of AI raises concerns. Automation may increase unemployment. Transparency is essential. Regulation can reduce inequality.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "The impact of AI in jobs.",
+      "The informations are new."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B2_U14_L06_MC1",
+        "q": "The ___ of AI is rapid.",
+        "options": [
+          "develop",
+          "development",
+          "developing",
+          "developed"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "noun."
+      },
+      {
+        "id": "B2_U14_L06_MC2",
+        "q": "There may be a rise in ___.",
+        "options": [
+          "employer",
+          "employ",
+          "unemployment",
+          "unemployed"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "noun."
+      },
+      {
+        "id": "B2_U14_L06_MC3",
+        "q": "Bias can deepen ___.",
+        "options": [
+          "equally",
+          "equal",
+          "unequal",
+          "inequality"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "noun."
+      },
+      {
+        "id": "B2_U14_L06_MC4",
+        "q": "We need clear ___.",
+        "options": [
+          "regulation",
+          "regulated",
+          "regulate",
+          "regular"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "noun."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B2_U14_L06_FB1",
+        "sentence": "The ____ of AI is fast. (develop)",
+        "answer": "development",
+        "explanation_uz": "development."
+      },
+      {
+        "id": "B2_U14_L06_FB2",
+        "sentence": "There is a lack of ____. (transparent)",
+        "answer": "transparency",
+        "explanation_uz": "transparency."
+      },
+      {
+        "id": "B2_U14_L06_FB3",
+        "sentence": "We demand ____. (accountable)",
+        "answer": "accountability",
+        "explanation_uz": "accountability."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B2_U14_L06_SB1",
+        "words": [
+          "Automation",
+          "has",
+          "changed",
+          "the",
+          "workforce",
+          "."
+        ],
+        "answer": "Automation has changed the workforce.",
+        "explanation_uz": "has changed"
+      },
+      {
+        "id": "B2_U14_L06_SB2",
+        "words": [
+          "Regulation",
+          "seems",
+          "to",
+          "be",
+          "the",
+          "answer",
+          "."
+        ],
+        "answer": "Regulation seems to be the answer.",
+        "explanation_uz": "seems to be"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B2_U14_L06_TR1",
+        "direction": "en-uz",
+        "source": "The development of AI is rapid.",
+        "answer": "Sun'iy intellektning rivojlanishi tez."
+      },
+      {
+        "id": "B2_U14_L06_TR2",
+        "direction": "uz-en",
+        "source": "Algoritmlardagi tarafkashlik haqiqiy xavotir.",
+        "answer": "Bias in algorithms is a real concern."
+      }
+    ],
+    "listening_task": {
+      "id": "B2_U14_L06_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B2_U14_L06_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B2_U14_L06_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "The development of AI raises concerns."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B2_U14_L06_RP1",
+      "scenario": "Campus",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Discuss an article",
+      "useful_expressions": [
+        "the development of",
+        "a rise in",
+        "bias"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "abstract nouns"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B2_U14_L06_RP2",
+      "scenario": "Debate",
+      "ai_role": "Speaker",
+      "learner_role": "You",
+      "goal": "Argue for regulation",
+      "useful_expressions": [
+        "transparency",
+        "accountability",
+        "outcome"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "logical"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "artificial intelligence",
+      "automation",
+      "workforce",
+      "unemployment",
+      "retrain",
+      "ethical",
+      "bias",
+      "accountability",
+      "transparency",
+      "empower",
+      "breakthrough",
+      "inequality",
+      "regulation",
+      "outcome"
+    ],
+    "main_grammar": "reading about AI and society.",
+    "useful_expressions": [
+      "The article says ...",
+      "It raises concerns about ...",
+      "The outcome depends on ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

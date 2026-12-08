@@ -1,0 +1,763 @@
+{
+  "lesson_id": "C1_U20_L05",
+  "level": "C1",
+  "unit_id": "C1_U20",
+  "lesson_number": 5,
+  "title_en": "Reading: A Long-Form Article",
+  "title_uz": "O'qish: uzun maqola",
+  "duration_minutes": 12,
+  "topic": "reading: a long-form article",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: reading: a long-form article",
+      "uz": "Grammatikani qo'llash: reading: a long-form article"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U20_L04"
+  ],
+  "communication_outcome": "You can talk and write about: reading: a long-form article.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U20_L05_V01",
+      "en": "thesis",
+      "ipa": "/ˈθiːsɪs/",
+      "pronunciation_uz": "thiisis",
+      "uz": "tezis",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reading: a long-form article",
+      "example_en": "The central thesis.",
+      "example_uz": "Markaziy tezis.",
+      "collocations": "main thesis",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U20_L05_V02",
+      "en": "contend",
+      "ipa": "/kənˈtend/",
+      "pronunciation_uz": "kentend",
+      "uz": "ta'kidlamoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "reading: a long-form article",
+      "example_en": "The author contends that.",
+      "example_uz": "Muallif shuni ta'kidlaydi.",
+      "collocations": "contend that",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U20_L05_V03",
+      "en": "admittedly",
+      "ipa": "/ədˈmɪtɪdli/",
+      "pronunciation_uz": "edmitidli",
+      "uz": "tan olish kerakki",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "reading: a long-form article",
+      "example_en": "Admittedly, it is hard.",
+      "example_uz": "Tan olish kerakki, bu qiyin.",
+      "collocations": "admittedly, however",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U20_L05_V04",
+      "en": "upshot",
+      "ipa": "/ˈʌpʃɒt/",
+      "pronunciation_uz": "apshot",
+      "uz": "yakuniy natija",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reading: a long-form article",
+      "example_en": "The upshot is clear.",
+      "example_uz": "Yakuniy natija aniq.",
+      "collocations": "the upshot of",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U20_L05_V05",
+      "en": "attitude",
+      "ipa": "/ˈætɪtjuːd/",
+      "pronunciation_uz": "etityuud",
+      "uz": "munosabat",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reading: a long-form article",
+      "example_en": "The writer's attitude.",
+      "example_uz": "Yozuvchi munosabati.",
+      "collocations": "critical attitude",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U20_L05_V06",
+      "en": "infer",
+      "ipa": "/ɪnˈfɜː/",
+      "pronunciation_uz": "infyor",
+      "uz": "xulosa qilmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "reading: a long-form article",
+      "example_en": "Infer the attitude.",
+      "example_uz": "Munosabatni xulosa qilmoq.",
+      "collocations": "infer from",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U20_L05_V07",
+      "en": "skim",
+      "ipa": "/skɪm/",
+      "pronunciation_uz": "skim",
+      "uz": "ko'z yugurtirmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "reading: a long-form article",
+      "example_en": "Skim the text.",
+      "example_uz": "Matnga ko'z yugurtirmoq.",
+      "collocations": "skim and scan",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U20_L05_V08",
+      "en": "scan",
+      "ipa": "/skæn/",
+      "pronunciation_uz": "sken",
+      "uz": "kerakli joyni qidirmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "reading: a long-form article",
+      "example_en": "Scan for dates.",
+      "example_uz": "Sanalarni qidirmoq.",
+      "collocations": "scan for details",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U20_L05_V09",
+      "en": "counterargument",
+      "ipa": "/ˈkaʊntərɑːɡjʊmənt/",
+      "pronunciation_uz": "kaunteraagyument",
+      "uz": "qarshi dalil",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reading: a long-form article",
+      "example_en": "Address a counterargument.",
+      "example_uz": "Qarshi dalilga javob bermoq.",
+      "collocations": "raise a counterargument",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U20_L05_V10",
+      "en": "implication",
+      "ipa": "/ˌɪmplɪˈkeɪʃn/",
+      "pronunciation_uz": "implikeyshn",
+      "uz": "oqibat",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reading: a long-form article",
+      "example_en": "A serious implication.",
+      "example_uz": "Jiddiy oqibat.",
+      "collocations": "far-reaching implication",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U20_L05_V11",
+      "en": "sceptical",
+      "ipa": "/ˈskeptɪkl/",
+      "pronunciation_uz": "skeptikl",
+      "uz": "shubhali",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "reading: a long-form article",
+      "example_en": "A sceptical tone.",
+      "example_uz": "Shubhali ohang.",
+      "collocations": "remain sceptical",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U20_L05_V12",
+      "en": "conclusive",
+      "ipa": "/kənˈkluːsɪv/",
+      "pronunciation_uz": "kenkluusiv",
+      "uz": "uzil-kesil",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "reading: a long-form article",
+      "example_en": "Conclusive proof.",
+      "example_uz": "Uzil-kesil isbot.",
+      "collocations": "not conclusive",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two students discuss an article about urban heat.",
+    "context_uz": "Ikki talaba shahar issiqligi haqidagi maqolani muhokama qiladi.",
+    "speakers": [
+      {
+        "name": "Lia",
+        "role": "student"
+      },
+      {
+        "name": "Tarek",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Lia",
+        "en": "What is the author's thesis in the heat article?",
+        "uz": "Issiqlik haqidagi maqolada muallif tezisi nima?"
+      },
+      {
+        "line": 2,
+        "speaker": "Tarek",
+        "en": "The author contends that cities must plant more trees.",
+        "uz": "Muallif shaharlar ko'proq daraxt ekishi kerakligini ta'kidlaydi."
+      },
+      {
+        "line": 3,
+        "speaker": "Lia",
+        "en": "Admittedly, the evidence is not entirely conclusive.",
+        "uz": "Tan olish kerakki, dalillar to'liq uzil-kesil emas."
+      },
+      {
+        "line": 4,
+        "speaker": "Tarek",
+        "en": "It is worth noting that she addresses the counterargument on cost.",
+        "uz": "Shuni qayd etish kerakki, u xarajat bo'yicha qarshi dalilga javob beradi."
+      },
+      {
+        "line": 5,
+        "speaker": "Lia",
+        "en": "By contrast, I find the tone sceptical about policy.",
+        "uz": "Aksincha, men ohangni siyosatga shubhali deb topdim."
+      },
+      {
+        "line": 6,
+        "speaker": "Tarek",
+        "en": "The upshot is a call for action.",
+        "uz": "Yakuniy natija harakatga chaqiriq."
+      }
+    ],
+    "key_expressions": [
+      "What is the author's thesis in the heat article?",
+      "Admittedly, the evidence is not entirely conclusive.",
+      "By contrast, I find the tone sceptical about policy."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is the thesis?",
+        "answer": "Cities must plant more trees."
+      },
+      {
+        "q": "Is the evidence conclusive?",
+        "answer": "Not entirely."
+      },
+      {
+        "q": "What is the upshot?",
+        "answer": "A call for action."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G701",
+      "pattern": "reading long texts: identifying thesis, tracking arguments, inferring the writer's attitude; phrases such as the author contends, it is worth noting, by contrast",
+      "explanation_uz": "Uzun matn: tezisni toping (The author contends...), dalillarni kuzating, muallif munosabatini xulosa qiling. Foydali: it is worth noting, by contrast, admittedly, the upshot is.",
+      "forms": {
+        "positive": "The author contends that cities must adapt.",
+        "negative": "The evidence is not conclusive.",
+        "question": "What is the writer's attitude?"
+      },
+      "examples": [
+        {
+          "en": "The author contends that cities must adapt.",
+          "uz": "Muallif shaharlar moslashishi kerakligini ta'kidlaydi."
+        },
+        {
+          "en": "It is worth noting the cost.",
+          "uz": "Xarajatni qayd etish kerak."
+        },
+        {
+          "en": "By contrast, rural areas coped.",
+          "uz": "Aksincha, qishloq hududlari uddaladi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "The author contend that it is true.",
+          "correct": "The author contends that it is true.",
+          "note_uz": "contends."
+        },
+        {
+          "incorrect": "It is worth to note the cost.",
+          "correct": "It is worth noting the cost.",
+          "note_uz": "noting."
+        },
+        {
+          "incorrect": "By contrast of this, it grew.",
+          "correct": "By contrast, it grew.",
+          "note_uz": "of yo'q."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "contends / author / the / that",
+          "answer": "the author contends that"
+        },
+        {
+          "prompt": "noting / worth / it / is",
+          "answer": "it is worth noting"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "The author contends that cities must plant more trees. It is worth noting that she addresses the counterargument on cost. The upshot is a call for action.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p05_c.zip",
+      "file": "C1_U20_L05_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Thesis?",
+        "options": [
+          "Ban cars",
+          "Build roads",
+          "Plant trees",
+          "Close parks"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "trees."
+      },
+      {
+        "q": "Evidence?",
+        "options": [
+          "Perfect",
+          "Secret",
+          "Missing",
+          "Not conclusive"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "not conclusive."
+      },
+      {
+        "q": "Tone?",
+        "options": [
+          "Sceptical",
+          "Calm",
+          "Joyful",
+          "Silly"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "sceptical."
+      },
+      {
+        "q": "Upshot?",
+        "options": [
+          "Silence",
+          "Call for action",
+          "Joke",
+          "Delay"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "action."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "The author contends that cities must adapt.",
+        "uz": "Muallif shaharlar moslashishi kerakligini ta'kidlaydi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "What is the author's thesis in the heat article?",
+      "The author contends...",
+      "It is worth noting..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What is the thesis?",
+        "model_answer": "Cities must plant more trees."
+      },
+      {
+        "q": "Is the evidence conclusive?",
+        "model_answer": "Not entirely."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: read long articles"
+  },
+  "reading": {
+    "title": "Cooling the City",
+    "text_en": "Cities are warming faster than the countryside, and the author contends that planting trees is the most practical response. Admittedly, the evidence on long-term benefits is not conclusive, yet shade measurably lowers street temperatures. It is worth noting that costs are modest compared with air conditioning. The upshot is a clear call for councils to act before the next heatwave. Streets lined with trees also encourage walking and cycling, which in turn reduces traffic and improves the quality of the air that residents breathe. Even so, the author concedes that planning, maintenance and the choice of suitable species require sustained commitment from local authorities if the benefits are to last.",
+    "text_uz": "Shaharlar qishloqdan tezroq isimoqda va muallif daraxt ekishni eng amaliy javob deb ta'kidlaydi. Tan olish kerakki, uzoq muddatli foydalar bo'yicha dalillar uzil-kesil emas, biroq soya ko'cha haroratini sezilarli pasaytiradi. Shuni qayd etish kerakki, xarajatlar konditsionerga nisbatan kam. Yakuniy natija kengashlarni keyingi issiqlik to'lqinidan oldin harakat qilishga aniq chaqiriqdir. Daraxtlar qatorlashgan ko'chalar piyoda yurish va velosiped haydashni ham rag'batlantiradi, bu esa o'z navbatida tirbandlikni kamaytiradi va aholi nafas oladigan havo sifatini yaxshilaydi. Shunday bo'lsa ham, muallif foyda uzoq saqlanishi uchun rejalashtirish, parvarish va mos turlarni tanlash mahalliy hokimiyatdan doimiy majburiyat talab qilishini tan oladi.",
+    "key_vocabulary": [
+      "contends",
+      "admittedly",
+      "upshot"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "The author's thesis is that trees are the best response."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What lowers street temperature?",
+        "answer": "Shade."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What is the upshot?",
+        "answer": "A call for councils to act."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p12.zip",
+      "file": "C1_U20_L05_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write a 5-sentence summary of the article.",
+    "model_answer": "The article is about urban heat. The author contends that trees help. The evidence is not conclusive. Costs are modest. The upshot is a call for action.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "The author contend that it is true.",
+      "It is worth to note the cost."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U20_L05_MC1",
+        "q": "The author ___ that cities must act.",
+        "options": [
+          "contended to",
+          "contend",
+          "contends",
+          "contending"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "contends."
+      },
+      {
+        "id": "C1_U20_L05_MC2",
+        "q": "It is worth ___ the cost.",
+        "options": [
+          "note",
+          "noted",
+          "to noting",
+          "noting"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "noting."
+      },
+      {
+        "id": "C1_U20_L05_MC3",
+        "q": "___, the evidence is weak.",
+        "options": [
+          "Admittedly",
+          "Admitted of",
+          "Admit",
+          "Admitting of"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "admittedly."
+      },
+      {
+        "id": "C1_U20_L05_MC4",
+        "q": "The ___ is a call to act.",
+        "options": [
+          "upshift",
+          "upshot",
+          "upstate",
+          "upset"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "upshot."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U20_L05_FB1",
+        "sentence": "The author ____ that it works. (contends)",
+        "answer": "contends",
+        "explanation_uz": "contends."
+      },
+      {
+        "id": "C1_U20_L05_FB2",
+        "sentence": "It is worth ____. (noting)",
+        "answer": "noting",
+        "explanation_uz": "noting."
+      },
+      {
+        "id": "C1_U20_L05_FB3",
+        "sentence": "The ____ is action. (upshot)",
+        "answer": "upshot",
+        "explanation_uz": "upshot."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U20_L05_SB1",
+        "words": [
+          "The",
+          "author",
+          "contends",
+          "that",
+          "cities",
+          "must",
+          "adapt",
+          "."
+        ],
+        "answer": "The author contends that cities must adapt.",
+        "explanation_uz": "thesis"
+      },
+      {
+        "id": "C1_U20_L05_SB2",
+        "words": [
+          "It",
+          "is",
+          "worth",
+          "noting",
+          "the",
+          "cost",
+          "."
+        ],
+        "answer": "It is worth noting the cost.",
+        "explanation_uz": "comment"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U20_L05_TR1",
+        "direction": "en-uz",
+        "source": "The upshot is a clear call for action.",
+        "answer": "Yakuniy natija harakatga aniq chaqiriq."
+      },
+      {
+        "id": "C1_U20_L05_TR2",
+        "direction": "uz-en",
+        "source": "Muallif daraxt ekishni ta'kidlaydi.",
+        "answer": "The author contends that planting trees helps."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U20_L05_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U20_L05_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U20_L05_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "The article is about urban heat."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U20_L05_RP1",
+      "scenario": "Study group",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Summarise the article",
+      "useful_expressions": [
+        "thesis",
+        "contends",
+        "upshot"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U20_L05_RP2",
+      "scenario": "Study group",
+      "ai_role": "Critic",
+      "learner_role": "You",
+      "goal": "Evaluate it",
+      "useful_expressions": [
+        "admittedly",
+        "conclusive",
+        "counterargument"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "balanced"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "thesis",
+      "contend",
+      "admittedly",
+      "upshot",
+      "attitude",
+      "infer",
+      "skim",
+      "scan",
+      "counterargument",
+      "implication",
+      "sceptical",
+      "conclusive"
+    ],
+    "main_grammar": "reading long-form texts.",
+    "useful_expressions": [
+      "The author contends...",
+      "It is worth noting...",
+      "The upshot is..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

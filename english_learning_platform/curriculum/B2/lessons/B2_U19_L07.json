@@ -1,0 +1,783 @@
+{
+  "lesson_id": "B2_U19_L07",
+  "level": "B2",
+  "unit_id": "B2_U19",
+  "lesson_number": 7,
+  "title_en": "Is This Study Reliable?",
+  "title_uz": "Bu tadqiqot ishonchlimi?",
+  "duration_minutes": 12,
+  "topic": "evaluating research: reliable, valid, biased, sample size, limitations",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: evaluating research: reliable, valid, biased, sample size, limitations",
+      "uz": "Grammatikani qo'llash: evaluating research: reliable, valid, biased, sample size, limitations"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B2 skills",
+      "uz": "B2 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B2_U19_L06"
+  ],
+  "communication_outcome": "You can talk and write about: evaluating research: reliable, valid, biased, sample size, limitations.",
+  "vocabulary": [
+    {
+      "vocab_id": "B2_U19_L07_V01",
+      "en": "reliable",
+      "ipa": "/rɪˈlaɪəbl/",
+      "pronunciation_uz": "rilayebl",
+      "uz": "ishonchli",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "evaluating research: reliable, valid, biased, sample size, limitations",
+      "example_en": "A reliable study.",
+      "example_uz": "Ishonchli tadqiqot.",
+      "collocations": "highly reliable",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U19_L07_V02",
+      "en": "valid",
+      "ipa": "/ˈvælɪd/",
+      "pronunciation_uz": "velid",
+      "uz": "asosli",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "evaluating research: reliable, valid, biased, sample size, limitations",
+      "example_en": "A valid method.",
+      "example_uz": "Asosli usul.",
+      "collocations": "scientifically valid",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U19_L07_V03",
+      "en": "biased",
+      "ipa": "/ˈbaɪəst/",
+      "pronunciation_uz": "bayest",
+      "uz": "tarafkash",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "evaluating research: reliable, valid, biased, sample size, limitations",
+      "example_en": "A biased sample.",
+      "example_uz": "Tarafkash tanlama.",
+      "collocations": "clearly biased",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U19_L07_V04",
+      "en": "sample size",
+      "ipa": "/ˈsɑːmpl saɪz/",
+      "pronunciation_uz": "saampl sayz",
+      "uz": "tanlama hajmi",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "evaluating research: reliable, valid, biased, sample size, limitations",
+      "example_en": "A large sample size.",
+      "example_uz": "Katta tanlama hajmi.",
+      "collocations": "small sample size",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U19_L07_V05",
+      "en": "generalise",
+      "ipa": "/ˈdʒenrəlaɪz/",
+      "pronunciation_uz": "djenrelayz",
+      "uz": "umumlashtirmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "evaluating research: reliable, valid, biased, sample size, limitations",
+      "example_en": "Generalise the results.",
+      "example_uz": "Natijalarni umumlashtiring.",
+      "collocations": "generalise from",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U19_L07_V06",
+      "en": "limitation",
+      "ipa": "/ˌlɪmɪˈteɪʃn/",
+      "pronunciation_uz": "limiteyshn",
+      "uz": "cheklov",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "evaluating research: reliable, valid, biased, sample size, limitations",
+      "example_en": "Study limitations.",
+      "example_uz": "Tadqiqot cheklovlari.",
+      "collocations": "key limitation",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U19_L07_V07",
+      "en": "funded",
+      "ipa": "/ˈfʌndɪd/",
+      "pronunciation_uz": "fandid",
+      "uz": "moliyalashtirilgan",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "evaluating research: reliable, valid, biased, sample size, limitations",
+      "example_en": "A funded study.",
+      "example_uz": "Moliyalashtirilgan tadqiqot.",
+      "collocations": "publicly funded",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U19_L07_V08",
+      "en": "peer-reviewed",
+      "ipa": "/ˌpɪə rɪˈvjuːd/",
+      "pronunciation_uz": "pie rivyuud",
+      "uz": "ekspertlar ko'rigidan o'tgan",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "evaluating research: reliable, valid, biased, sample size, limitations",
+      "example_en": "A peer-reviewed paper.",
+      "example_uz": "Ekspertlar ko'rigidan o'tgan maqola.",
+      "collocations": "peer-reviewed journal",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U19_L07_V09",
+      "en": "misleading",
+      "ipa": "/ˌmɪsˈliːdɪŋ/",
+      "pronunciation_uz": "misliiding",
+      "uz": "chalg'ituvchi",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "evaluating research: reliable, valid, biased, sample size, limitations",
+      "example_en": "A misleading claim.",
+      "example_uz": "Chalg'ituvchi da'vo.",
+      "collocations": "highly misleading",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U19_L07_V10",
+      "en": "anecdotal",
+      "ipa": "/ˌænɪkˈdəʊtl/",
+      "pronunciation_uz": "enikdoutl",
+      "uz": "hikoyaviy",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "evaluating research: reliable, valid, biased, sample size, limitations",
+      "example_en": "Anecdotal evidence.",
+      "example_uz": "Hikoyaviy dalil.",
+      "collocations": "purely anecdotal",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U19_L07_V11",
+      "en": "robust",
+      "ipa": "/rəʊˈbʌst/",
+      "pronunciation_uz": "roubast",
+      "uz": "mustahkam",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "evaluating research: reliable, valid, biased, sample size, limitations",
+      "example_en": "Robust evidence.",
+      "example_uz": "Mustahkam dalil.",
+      "collocations": "robust findings",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U19_L07_V12",
+      "en": "conflict of interest",
+      "ipa": "/ˈkɒnflɪkt əv ˈɪntrəst/",
+      "pronunciation_uz": "konflikt ov intrest",
+      "uz": "manfaatlar to'qnashuvi",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "evaluating research: reliable, valid, biased, sample size, limitations",
+      "example_en": "A conflict of interest.",
+      "example_uz": "Manfaatlar to'qnashuvi.",
+      "collocations": "declare a conflict",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U19_L07_V13",
+      "en": "remain",
+      "ipa": "/rɪˈmeɪn/",
+      "pronunciation_uz": "rimeyn",
+      "uz": "qolmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "evaluating research: reliable, valid, biased, sample size, limitations",
+      "example_en": "It remains unclear.",
+      "example_uz": "Noaniq bo'lib qolmoqda.",
+      "collocations": "remain uncertain",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U19_L07_V14",
+      "en": "scrutiny",
+      "ipa": "/ˈskruːtəni/",
+      "pronunciation_uz": "skruutini",
+      "uz": "sinchiklab tekshirish",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "evaluating research: reliable, valid, biased, sample size, limitations",
+      "example_en": "Under scrutiny.",
+      "example_uz": "Sinchiklab tekshiruv ostida.",
+      "collocations": "stand up to scrutiny",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two researchers critique a published study.",
+    "context_uz": "Ikki tadqiqotchi e'lon qilingan tadqiqotni tanqid qiladi.",
+    "speakers": [
+      {
+        "name": "Jo",
+        "role": "researcher"
+      },
+      {
+        "name": "Mel",
+        "role": "researcher"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Jo",
+        "en": "This study claims coffee improves memory.",
+        "uz": "Bu tadqiqot qahva xotirani yaxshilaydi deydi."
+      },
+      {
+        "line": 2,
+        "speaker": "Mel",
+        "en": "How large was the sample?",
+        "uz": "Tanlama qanchalik katta edi?"
+      },
+      {
+        "line": 3,
+        "speaker": "Jo",
+        "en": "Only thirty people, so the findings cannot be generalised.",
+        "uz": "Faqat o'ttiz kishi, shuning uchun topilmalarni umumlashtirib bo'lmaydi."
+      },
+      {
+        "line": 4,
+        "speaker": "Mel",
+        "en": "And who funded it?",
+        "uz": "Va kim moliyalashtirgan?"
+      },
+      {
+        "line": 5,
+        "speaker": "Jo",
+        "en": "A coffee company, which may mean the study is biased.",
+        "uz": "Qahva kompaniyasi, bu tadqiqot tarafkash bo'lishi mumkinligini bildiradi."
+      },
+      {
+        "line": 6,
+        "speaker": "Mel",
+        "en": "It remains unclear whether the effect is real. We need replication.",
+        "uz": "Ta'sir haqiqiyligi noaniq bo'lib qolmoqda. Takrorlash kerak."
+      }
+    ],
+    "key_expressions": [
+      "This study claims coffee improves memory.",
+      "Only thirty people, so the findings cannot be generalised.",
+      "A coffee company, which may mean the study is biased."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What does the study claim?",
+        "answer": "Coffee improves memory."
+      },
+      {
+        "q": "How many people?",
+        "answer": "Thirty."
+      },
+      {
+        "q": "Who funded it?",
+        "answer": "A coffee company."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B2_G503",
+      "pattern": "critical evaluation: The sample was too small to...; The study is limited by...; This may be biased; The findings cannot be generalised; It remains unclear whether...",
+      "explanation_uz": "Tadqiqotni baholash: Namuna: The sample was too small to generalise. Yo'nalish: The study may be biased/funded by...; Izchillik: replicable, reliable (qayta natija), valid (haqiqatan nimani o'lchaydi). Cheklov: A key limitation is...; The findings cannot be generalised to...; It remains unclear whether... Yumshoq da'vo: suggests, appears to, may indicate. Savol: Who funded it? How large was the sample? Was there a control group?",
+      "forms": {
+        "positive": "The sample was too small to generalise.",
+        "negative": "The findings cannot be generalised.",
+        "question": "Who funded the study?"
+      },
+      "examples": [
+        {
+          "en": "The sample was too small to generalise.",
+          "uz": "Tanlama umumlashtirish uchun juda kichik edi."
+        },
+        {
+          "en": "The study may be biased.",
+          "uz": "Tadqiqot tarafkash bo'lishi mumkin."
+        },
+        {
+          "en": "It remains unclear whether it works.",
+          "uz": "Uning ishlashi noaniq bo'lib qolmoqda."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Too small sample.",
+          "correct": "The sample was too small.",
+          "note_uz": "gap."
+        },
+        {
+          "incorrect": "It is unclear that it works.",
+          "correct": "It is unclear whether it works.",
+          "note_uz": "whether."
+        },
+        {
+          "incorrect": "The results are generalise.",
+          "correct": "The results can be generalised.",
+          "note_uz": "passiv."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "too / small / sample / was / the",
+          "answer": "the sample was too small"
+        },
+        {
+          "prompt": "generalised / cannot / findings / be / the",
+          "answer": "the findings cannot be generalised"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "How large was the sample? And who funded it? It remains unclear whether the effect is real. We need replication.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B2_audio_p05_c.zip",
+      "file": "B2_U19_L07_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Claim?",
+        "options": [
+          "Tea is cold",
+          "Sleep is short",
+          "Coffee helps memory",
+          "Water is wet"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "memory."
+      },
+      {
+        "q": "Sample?",
+        "options": [
+          "Three",
+          "Three million",
+          "Three thousand",
+          "Thirty"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "thirty."
+      },
+      {
+        "q": "Funder?",
+        "options": [
+          "Coffee company",
+          "University",
+          "Government",
+          "Charity"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "coffee."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "The sample was too small to generalise.",
+        "uz": "Tanlama umumlashtirish uchun juda kichik edi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "This study claims coffee improves memory.",
+      "The sample was too small to ...",
+      "The study may be biased because ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What does the study claim?",
+        "model_answer": "Coffee improves memory."
+      },
+      {
+        "q": "How many people?",
+        "model_answer": "Thirty."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: evaluate research critically"
+  },
+  "reading": {
+    "title": "Reading Research Critically",
+    "text_en": "Not all studies deserve equal trust. Critical readers ask how large the sample was, whether there was a control group, and who paid for the research. A small sample means the findings cannot be generalised, and funding from an interested company may produce biased results. Peer-reviewed work has been checked by experts and is usually more reliable. Anecdotal evidence, in contrast, is weak. Even good studies have limitations, and it often remains unclear whether the effect would be replicated elsewhere. For this reason, a careful reader should compare several sources before accepting any single conclusion.",
+    "text_uz": "Barcha tadqiqotlar bir xil ishonchga loyiq emas. Tanqidiy o'quvchilar tanlama qanchalik katta bo'lgani, nazorat guruhi bor-yo'qligi va tadqiqotni kim to'lagani haqida so'raydi. Kichik tanlama topilmalarni umumlashtirib bo'lmasligini bildiradi, manfaatdor kompaniyaning moliyalashtirishi esa tarafkash natijalar berishi mumkin. Ekspertlar tekshirgan ish odatda ishonchliroq. Hikoyaviy dalil esa, aksincha, zaif. Yaxshi tadqiqotlarning ham cheklovlari bor va ta'sir boshqa joyda takrorlanishi noaniq bo'lib qolaveradi. Shu sababli, diqqatli o'quvchi birorta xulosani qabul qilishdan oldin bir nechta manbani solishtirishi kerak.",
+    "key_vocabulary": [
+      "critical",
+      "funding",
+      "replicated"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Evaluating research."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What do critical readers ask?",
+        "answer": "Sample size, control group, funding."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Is anecdotal evidence strong?",
+        "answer": "No, it is weak."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B2_reading_v2_p08.zip",
+      "file": "B2_U19_L07_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 5 sentences critically evaluating a study.",
+    "model_answer": "The sample was too small. The findings cannot be generalised. The study may be biased. It remains unclear whether it works. Further research is needed.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "Too small sample.",
+      "It is unclear that it works."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B2_U19_L07_MC1",
+        "q": "The sample was ___ small.",
+        "options": [
+          "enough",
+          "very of",
+          "too",
+          "so of"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "too small."
+      },
+      {
+        "id": "B2_U19_L07_MC2",
+        "q": "The findings cannot be ___.",
+        "options": [
+          "generalise",
+          "general",
+          "generalising",
+          "generalised"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "passive."
+      },
+      {
+        "id": "B2_U19_L07_MC3",
+        "q": "It remains unclear ___ it works.",
+        "options": [
+          "whether",
+          "what of",
+          "which",
+          "that"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "whether."
+      },
+      {
+        "id": "B2_U19_L07_MC4",
+        "q": "Peer-reviewed work is more ___.",
+        "options": [
+          "reliably",
+          "reliable",
+          "rely",
+          "reliance"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "adj."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B2_U19_L07_FB1",
+        "sentence": "The sample was ____ small to generalise.",
+        "answer": "too",
+        "explanation_uz": "too."
+      },
+      {
+        "id": "B2_U19_L07_FB2",
+        "sentence": "The study may be ____. (bias)",
+        "answer": "biased",
+        "explanation_uz": "biased."
+      },
+      {
+        "id": "B2_U19_L07_FB3",
+        "sentence": "It remains unclear ____ it works.",
+        "answer": "whether",
+        "explanation_uz": "whether."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B2_U19_L07_SB1",
+        "words": [
+          "The",
+          "sample",
+          "was",
+          "too",
+          "small",
+          "."
+        ],
+        "answer": "The sample was too small.",
+        "explanation_uz": "too small"
+      },
+      {
+        "id": "B2_U19_L07_SB2",
+        "words": [
+          "The",
+          "findings",
+          "cannot",
+          "be",
+          "generalised",
+          "."
+        ],
+        "answer": "The findings cannot be generalised.",
+        "explanation_uz": "cannot be generalised"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B2_U19_L07_TR1",
+        "direction": "en-uz",
+        "source": "The study may be biased.",
+        "answer": "Tadqiqot tarafkash bo'lishi mumkin."
+      },
+      {
+        "id": "B2_U19_L07_TR2",
+        "direction": "uz-en",
+        "source": "Tanlama juda kichik edi.",
+        "answer": "The sample was too small."
+      }
+    ],
+    "listening_task": {
+      "id": "B2_U19_L07_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B2_U19_L07_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B2_U19_L07_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "The sample was too small."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B2_U19_L07_RP1",
+      "scenario": "Journal club",
+      "ai_role": "Researcher",
+      "learner_role": "You",
+      "goal": "Critique a study",
+      "useful_expressions": [
+        "the sample was too small",
+        "may be biased",
+        "who funded it"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "critical"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B2_U19_L07_RP2",
+      "scenario": "Seminar",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Judge reliability",
+      "useful_expressions": [
+        "peer-reviewed",
+        "anecdotal",
+        "replicate"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "evaluative"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "reliable",
+      "valid",
+      "biased",
+      "sample size",
+      "generalise",
+      "limitation",
+      "funded",
+      "peer-reviewed",
+      "misleading",
+      "anecdotal",
+      "robust",
+      "conflict of interest",
+      "remain",
+      "scrutiny"
+    ],
+    "main_grammar": "evaluating the reliability of research.",
+    "useful_expressions": [
+      "The sample was too small to ...",
+      "The study may be biased because ...",
+      "It remains unclear whether ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

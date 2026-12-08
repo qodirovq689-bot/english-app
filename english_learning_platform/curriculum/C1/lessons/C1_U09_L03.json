@@ -1,0 +1,762 @@
+{
+  "lesson_id": "C1_U09_L03",
+  "level": "C1",
+  "unit_id": "C1_U09",
+  "lesson_number": 3,
+  "title_en": "Distancing Structures",
+  "title_uz": "Masofa tuzilmalari",
+  "duration_minutes": 12,
+  "topic": "impersonal and distancing structures",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: impersonal and distancing structures",
+      "uz": "Grammatikani qo'llash: impersonal and distancing structures"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U09_L02"
+  ],
+  "communication_outcome": "You can talk and write about: impersonal and distancing structures.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U09_L03_V01",
+      "en": "it would seem",
+      "ipa": "/ɪt wʊd siːm/",
+      "pronunciation_uz": "it vud siim",
+      "uz": "shunday ko'rinadi",
+      "part_of_speech": "phrase",
+      "level": "C1",
+      "topic": "impersonal and distancing structures",
+      "example_en": "It would seem so.",
+      "example_uz": "Shunday ko'rinadi.",
+      "collocations": "it would seem that",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U09_L03_V02",
+      "en": "arguable",
+      "ipa": "/ˈɑːɡjuːəbl/",
+      "pronunciation_uz": "aagyuebl",
+      "uz": "bahsli",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "impersonal and distancing structures",
+      "example_en": "An arguable point.",
+      "example_uz": "Bahsli fikr.",
+      "collocations": "highly arguable",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U09_L03_V03",
+      "en": "conventional",
+      "ipa": "/kənˈvenʃənl/",
+      "pronunciation_uz": "kenvenshenl",
+      "uz": "an'anaviy",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "impersonal and distancing structures",
+      "example_en": "Conventional wisdom.",
+      "example_uz": "An'anaviy donolik.",
+      "collocations": "conventional view",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U09_L03_V04",
+      "en": "consensus",
+      "ipa": "/kənˈsensəs/",
+      "pronunciation_uz": "kensenses",
+      "uz": "kelishuv",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "impersonal and distancing structures",
+      "example_en": "A broad consensus.",
+      "example_uz": "Keng kelishuv.",
+      "collocations": "reach a consensus",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U09_L03_V05",
+      "en": "widely held",
+      "ipa": "/ˈwaɪdli held/",
+      "pronunciation_uz": "vaydli held",
+      "uz": "keng tarqalgan",
+      "part_of_speech": "phrase",
+      "level": "C1",
+      "topic": "impersonal and distancing structures",
+      "example_en": "A widely held view.",
+      "example_uz": "Keng tarqalgan qarash.",
+      "collocations": "widely held belief",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U09_L03_V06",
+      "en": "viewpoint",
+      "ipa": "/ˈvjuːpɔɪnt/",
+      "pronunciation_uz": "vyuu-point",
+      "uz": "nuqtai nazar",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "impersonal and distancing structures",
+      "example_en": "A different viewpoint.",
+      "example_uz": "Boshqa nuqtai nazar.",
+      "collocations": "from this viewpoint",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U09_L03_V07",
+      "en": "objective",
+      "ipa": "/əbˈdʒektɪv/",
+      "pronunciation_uz": "ebjektiv",
+      "uz": "xolis",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "impersonal and distancing structures",
+      "example_en": "An objective tone.",
+      "example_uz": "Xolis ohang.",
+      "collocations": "remain objective",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U09_L03_V08",
+      "en": "impersonal",
+      "ipa": "/ɪmˈpɜːsənl/",
+      "pronunciation_uz": "impeesenl",
+      "uz": "shaxssiz",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "impersonal and distancing structures",
+      "example_en": "Impersonal style.",
+      "example_uz": "Shaxssiz uslub.",
+      "collocations": "impersonal tone",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U09_L03_V09",
+      "en": "detached",
+      "ipa": "/dɪˈtætʃt/",
+      "pronunciation_uz": "ditecht",
+      "uz": "xolis, uzoq",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "impersonal and distancing structures",
+      "example_en": "A detached view.",
+      "example_uz": "Xolis qarash.",
+      "collocations": "remain detached",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U09_L03_V10",
+      "en": "assumption",
+      "ipa": "/əˈsʌmpʃn/",
+      "pronunciation_uz": "esampshn",
+      "uz": "faraz",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "impersonal and distancing structures",
+      "example_en": "A false assumption.",
+      "example_uz": "Noto'g'ri faraz.",
+      "collocations": "challenge an assumption",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U09_L03_V11",
+      "en": "contend",
+      "ipa": "/kənˈtend/",
+      "pronunciation_uz": "kentend",
+      "uz": "da'vo qilmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "impersonal and distancing structures",
+      "example_en": "Contend that it fails.",
+      "example_uz": "Muvaffaqiyatsiz deb da'vo qilmoq.",
+      "collocations": "contend with",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U09_L03_V12",
+      "en": "merit",
+      "ipa": "/ˈmerɪt/",
+      "pronunciation_uz": "merit",
+      "uz": "afzallik",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "impersonal and distancing structures",
+      "example_en": "Of some merit.",
+      "example_uz": "Ma'lum afzallikka ega.",
+      "collocations": "have merit",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A writing coach reviews a student's essay opening.",
+    "context_uz": "Yozish murabbiyi talabaning esse boshlanishini ko'rib chiqadi.",
+    "speakers": [
+      {
+        "name": "Coach",
+        "role": "coach"
+      },
+      {
+        "name": "Tariq",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Coach",
+        "en": "You wrote I think the policy failed. Can we sound less personal?",
+        "uz": "Siz siyosat muvaffaqiyatsiz bo'ldi deb o'ylayman deb yozgansiz. Shaxsiyroq bo'lmay desak bo'ladimi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Tariq",
+        "en": "It could be argued that the policy failed?",
+        "uz": "Siyosat muvaffaqiyatsiz bo'lgan deb bahslashish mumkinmi?"
+      },
+      {
+        "line": 3,
+        "speaker": "Coach",
+        "en": "Good. Or: it would seem that the policy had limited success.",
+        "uz": "Yaxshi. Yoki: siyosat cheklangan muvaffaqiyatga ega bo'lganga o'xshaydi."
+      },
+      {
+        "line": 4,
+        "speaker": "Tariq",
+        "en": "What about the widely held view that it worked?",
+        "uz": "Uning ishlagani haqidagi keng tarqalgan qarash-chi?"
+      },
+      {
+        "line": 5,
+        "speaker": "Coach",
+        "en": "Mention it, then say there appears to be little evidence.",
+        "uz": "Eslatib o'ting, so'ng dalil kam ko'rinadi deng."
+      },
+      {
+        "line": 6,
+        "speaker": "Tariq",
+        "en": "That sounds far more objective.",
+        "uz": "Bu ancha xolisroq eshitiladi."
+      }
+    ],
+    "key_expressions": [
+      "You wrote I think the policy failed. Can we sound less personal?",
+      "Good. Or: it would seem that the policy had limited success.",
+      "Mention it, then say there appears to be little evidence."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What did Tariq write?",
+        "answer": "I think the policy failed."
+      },
+      {
+        "q": "Which view is widely held?",
+        "answer": "That it worked."
+      },
+      {
+        "q": "How does it sound now?",
+        "answer": "More objective."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G611",
+      "pattern": "impersonal structures to distance the writer: it would seem that, it could be argued that, it is generally accepted that, there appears to be",
+      "explanation_uz": "It would seem that, it could be argued that, there appears to be — yozuvchi o'z fikrini shaxsiy emas, balki ehtiyotkor qiladi. I think o'rniga ishlatiladi. Would — masofa va xushmuomalalik beradi.",
+      "forms": {
+        "positive": "It would seem that demand is falling.",
+        "negative": "It cannot be argued that the plan failed.",
+        "question": "Could it be argued that costs are rising?"
+      },
+      "examples": [
+        {
+          "en": "It would seem that demand is falling.",
+          "uz": "Talab pasayayotganga o'xshaydi."
+        },
+        {
+          "en": "It could be argued that the plan was flawed.",
+          "uz": "Reja nuqsonli bo'lgan deb bahslashish mumkin."
+        },
+        {
+          "en": "There appears to be a gap in the data.",
+          "uz": "Ma'lumotlarda bo'shliq bor ko'rinadi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "It would seems that it fell.",
+          "correct": "It would seem that it fell.",
+          "note_uz": "seem."
+        },
+        {
+          "incorrect": "It could argued that it works.",
+          "correct": "It could be argued that it works.",
+          "note_uz": "be argued."
+        },
+        {
+          "incorrect": "There appear to be a gap.",
+          "correct": "There appears to be a gap.",
+          "note_uz": "appears."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "would / seem / it / that / fell / sales",
+          "answer": "it would seem that sales fell"
+        },
+        {
+          "prompt": "could / argued / be / it / that / it fails",
+          "answer": "it could be argued that it fails"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "It could be argued that the policy failed? What about the widely held view that it worked? That sounds far more objective.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p02_c.zip",
+      "file": "C1_U09_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Problem?",
+        "options": [
+          "Too long",
+          "Too personal",
+          "Too old",
+          "Too short"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "personal."
+      },
+      {
+        "q": "Alternative?",
+        "options": [
+          "I swear",
+          "I feel",
+          "It could be argued",
+          "I know"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "could be argued."
+      },
+      {
+        "q": "Evidence?",
+        "options": [
+          "Perfect",
+          "None needed",
+          "Plenty",
+          "Little"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "little."
+      },
+      {
+        "q": "Result?",
+        "options": [
+          "More objective",
+          "Rude",
+          "Shorter",
+          "Weaker"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "objective."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "It would seem that demand is falling.",
+        "uz": "Talab pasayayotganga o'xshaydi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "You wrote I think the policy failed. Can we sound less personal?",
+      "It would seem that ...",
+      "It could be argued ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What did Tariq write?",
+        "model_answer": "I think the policy failed."
+      },
+      {
+        "q": "Which view is widely held?",
+        "model_answer": "That it worked."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: write impersonal hedges"
+  },
+  "reading": {
+    "title": "Sounding Detached",
+    "text_en": "Academic writers often avoid I think and choose impersonal structures instead. It would seem that and it could be argued that present an idea as a reasoned possibility, not a private feeling. There appears to be and it is generally accepted that report the state of knowledge. The modal would adds distance and politeness, and the overall effect is a more objective tone. Passive constructions and abstract subjects contribute to the same effect, so that findings appear to speak for themselves rather than through the author. It should be noted, however, that excessive detachment can make a text seem evasive. The most persuasive academic prose therefore balances caution with a clear sense of direction.",
+    "text_uz": "Akademik yozuvchilar ko'pincha I think dan qochib, shaxssiz tuzilmalarni tanlaydi. It would seem that va it could be argued that g'oyani shaxsiy his emas, asoslangan imkoniyat sifatida beradi. There appears to be va it is generally accepted that bilimning holatini bildiradi. Would modali masofa va xushmuomalik qo'shadi, natijada ohang xolisroq bo'ladi. Passiv tuzilmalar va mavhum egalar ham xuddi shu ta'sirga hissa qo'shadi, shunda topilmalar muallif orqali emas, o'zi gapirayotgandek ko'rinadi. Shunga qaramay, haddan tashqari betaraflik matnni qochirimli ko'rsatishi mumkinligini ta'kidlash kerak. Shu bois eng ishontiruvchi akademik nasr ehtiyotkorlikni aniq yo'nalish hissi bilan muvozanatlaydi.",
+    "key_vocabulary": [
+      "impersonal",
+      "reasoned",
+      "objective"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Sounding detached."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What do academics avoid?",
+        "answer": "I think."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What does would add?",
+        "answer": "Distance."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p06.zip",
+      "file": "C1_U09_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Rewrite 5 personal opinions with impersonal structures.",
+    "model_answer": "It would seem that demand is falling. It could be argued that the plan was flawed. There appears to be a gap. It is generally accepted that costs rise. It may be that the data are incomplete.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "It would seems that it fell.",
+      "It could argued that it works."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U09_L03_MC1",
+        "q": "It ___ seem that sales fell.",
+        "options": [
+          "is",
+          "would",
+          "does",
+          "will to"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "would seem."
+      },
+      {
+        "id": "C1_U09_L03_MC2",
+        "q": "It could be ___ that it works.",
+        "options": [
+          "argue",
+          "arguing",
+          "argued",
+          "argument"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "argued."
+      },
+      {
+        "id": "C1_U09_L03_MC3",
+        "q": "There ___ to be a gap.",
+        "options": [
+          "appear",
+          "appearing",
+          "appeared to",
+          "appears"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "appears."
+      },
+      {
+        "id": "C1_U09_L03_MC4",
+        "q": "It is generally ___ that it works.",
+        "options": [
+          "accepted",
+          "accept",
+          "accepting",
+          "acceptable"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "accepted."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U09_L03_FB1",
+        "sentence": "It would ____ that it fell. (seem)",
+        "answer": "seem",
+        "explanation_uz": "seem."
+      },
+      {
+        "id": "C1_U09_L03_FB2",
+        "sentence": "It could be ____ that it works. (argued)",
+        "answer": "argued",
+        "explanation_uz": "argued."
+      },
+      {
+        "id": "C1_U09_L03_FB3",
+        "sentence": "There ____ to be a gap. (appears)",
+        "answer": "appears",
+        "explanation_uz": "appears."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U09_L03_SB1",
+        "words": [
+          "It",
+          "would",
+          "seem",
+          "that",
+          "sales",
+          "fell",
+          "."
+        ],
+        "answer": "It would seem that sales fell.",
+        "explanation_uz": "would seem"
+      },
+      {
+        "id": "C1_U09_L03_SB2",
+        "words": [
+          "There",
+          "appears",
+          "to",
+          "be",
+          "a",
+          "gap",
+          "."
+        ],
+        "answer": "There appears to be a gap.",
+        "explanation_uz": "appears to be"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U09_L03_TR1",
+        "direction": "en-uz",
+        "source": "It could be argued that the plan was flawed.",
+        "answer": "Reja nuqsonli bo'lgan deb bahslashish mumkin."
+      },
+      {
+        "id": "C1_U09_L03_TR2",
+        "direction": "uz-en",
+        "source": "Talab pasayayotganga o'xshaydi.",
+        "answer": "It would seem that demand is falling."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U09_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U09_L03_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U09_L03_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "It would seem that demand is falling."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U09_L03_RP1",
+      "scenario": "Essay",
+      "ai_role": "Coach",
+      "learner_role": "You",
+      "goal": "Revise an opening",
+      "useful_expressions": [
+        "it could be argued",
+        "it would seem",
+        "there appears to be"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "objective"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U09_L03_RP2",
+      "scenario": "Essay",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I see",
+        "that sounds better",
+        "let me rewrite"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "eager"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "it would seem",
+      "arguable",
+      "conventional",
+      "consensus",
+      "widely held",
+      "viewpoint",
+      "objective",
+      "impersonal",
+      "detached",
+      "assumption",
+      "contend",
+      "merit"
+    ],
+    "main_grammar": "impersonal hedging structures.",
+    "useful_expressions": [
+      "It would seem that ...",
+      "It could be argued ...",
+      "There appears to be ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

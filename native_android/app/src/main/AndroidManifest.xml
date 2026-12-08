@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Ixtiyoriy onlayn AI Tutor uchun; ilovaning barcha asosiy funksiyalari internetsiz ishlaydi -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Ixtiyoriy Speech-to-Text talaffuz tekshiruvi uchun -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Ingliz Tili A1–C1"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.EnglishLearningApp">
+
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".ui.UnitsActivity" android:exported="false" />
+        <activity android:name=".ui.LessonActivity" android:exported="false" />
+        <activity android:name=".ui.SrsActivity" android:exported="false" />
+        <activity android:name=".ui.GrammarActivity" android:exported="false" />
+        <activity android:name=".ui.QuizActivity" android:exported="false" />
+        <activity android:name=".ui.AiTutorActivity" android:exported="false" />
+        <activity android:name=".ui.ProfileActivity" android:exported="false" />
+    </application>
+</manifest>

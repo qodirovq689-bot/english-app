@@ -1,0 +1,732 @@
+{
+  "lesson_id": "A1_U05_L02",
+  "level": "A1",
+  "unit_id": "A1_U05",
+  "lesson_number": 2,
+  "title_en": "Drinks and 'some'",
+  "title_uz": "Ichimliklar va 'some'",
+  "duration_minutes": 12,
+  "topic": "Drinks and some",
+  "learning_objectives": [
+    {
+      "en": "Name common drinks",
+      "uz": "Oddiy ichimliklar nomini aytish"
+    },
+    {
+      "en": "Use some with uncountable nouns",
+      "uz": "Sanalmaydigan otlar bilan some ishlatish"
+    },
+    {
+      "en": "Say I'd like some ...",
+      "uz": "I'd like some ... deyish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U05_L01"
+  ],
+  "communication_outcome": "You can name drinks and foods and use some correctly.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U05_L02_V01",
+      "en": "water",
+      "ipa": "/ˈwɔːtə/",
+      "pronunciation_uz": "vooter",
+      "uz": "suv",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Drinks and some",
+      "example_en": "I drink some water.",
+      "example_uz": "Men suv ichaman.",
+      "collocations": "a glass of water",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U05_L02_V02",
+      "en": "tea",
+      "ipa": "/tiː/",
+      "pronunciation_uz": "tii",
+      "uz": "choy",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Drinks and some",
+      "example_en": "Do you want some tea?",
+      "example_uz": "Choy xohlaysizmi?",
+      "collocations": "green tea",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U05_L02_V03",
+      "en": "coffee",
+      "ipa": "/ˈkɒfi/",
+      "pronunciation_uz": "kofi",
+      "uz": "qahva",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Drinks and some",
+      "example_en": "He likes coffee.",
+      "example_uz": "Unga qahva yoqadi.",
+      "collocations": "black coffee",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U05_L02_V04",
+      "en": "milk",
+      "ipa": "/mɪlk/",
+      "pronunciation_uz": "milk",
+      "uz": "sut",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Drinks and some",
+      "example_en": "We need some milk.",
+      "example_uz": "Bizga sut kerak.",
+      "collocations": "cold milk",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U05_L02_V05",
+      "en": "juice",
+      "ipa": "/dʒuːs/",
+      "pronunciation_uz": "djuus",
+      "uz": "sharbat",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Drinks and some",
+      "example_en": "She drinks orange juice.",
+      "example_uz": "U apelsin sharbati ichadi.",
+      "collocations": "fruit juice",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U05_L02_V06",
+      "en": "bread",
+      "ipa": "/bred/",
+      "pronunciation_uz": "bred",
+      "uz": "non",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Drinks and some",
+      "example_en": "I buy some bread.",
+      "example_uz": "Men non sotib olaman.",
+      "collocations": "fresh bread",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U05_L02_V07",
+      "en": "rice",
+      "ipa": "/raɪs/",
+      "pronunciation_uz": "rays",
+      "uz": "guruch, palov guruchi",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Drinks and some",
+      "example_en": "We eat rice for lunch.",
+      "example_uz": "Biz tushlikda guruch yeymiz.",
+      "collocations": "white rice",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U05_L02_V08",
+      "en": "cheese",
+      "ipa": "/tʃiːz/",
+      "pronunciation_uz": "chiiz",
+      "uz": "pishloq",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Drinks and some",
+      "example_en": "I like cheese.",
+      "example_uz": "Menga pishloq yoqadi.",
+      "collocations": "some cheese",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U05_L02_V09",
+      "en": "sugar",
+      "ipa": "/ˈʃʊɡə/",
+      "pronunciation_uz": "shuge",
+      "uz": "shakar",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Drinks and some",
+      "example_en": "Do you want sugar in your tea?",
+      "example_uz": "Choyingizga shakar solaymi?",
+      "collocations": "a little sugar",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U05_L02_V10",
+      "en": "soup",
+      "ipa": "/suːp/",
+      "pronunciation_uz": "suup",
+      "uz": "sho'rva",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Drinks and some",
+      "example_en": "The soup is hot.",
+      "example_uz": "Sho'rva issiq.",
+      "collocations": "hot soup",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A waiter offers drinks and food to a guest.",
+    "context_uz": "Ofitsiant mehmonga ichimlik va ovqat taklif qilmoqda.",
+    "speakers": [
+      {
+        "name": "Waiter",
+        "role": "waiter"
+      },
+      {
+        "name": "Guest",
+        "role": "guest"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Waiter",
+        "en": "Good evening. Would you like some water?",
+        "uz": "Xayrli kech. Suv xohlaysizmi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Guest",
+        "en": "Yes, please. And some tea.",
+        "uz": "Ha, iltimos. Va choy ham."
+      },
+      {
+        "line": 3,
+        "speaker": "Waiter",
+        "en": "Do you want some sugar in your tea?",
+        "uz": "Choyga shakar solaymi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Guest",
+        "en": "No, thank you. I don't like sugar.",
+        "uz": "Yo'q, rahmat. Menga shakar yoqmaydi."
+      },
+      {
+        "line": 5,
+        "speaker": "Waiter",
+        "en": "Would you like some soup?",
+        "uz": "Sho'rva xohlaysizmi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Guest",
+        "en": "Yes, and some bread, please.",
+        "uz": "Ha, va non ham, iltimos."
+      },
+      {
+        "line": 7,
+        "speaker": "Waiter",
+        "en": "Of course. Some cheese too?",
+        "uz": "Albatta. Pishloq ham bo'ladimi?"
+      },
+      {
+        "line": 8,
+        "speaker": "Guest",
+        "en": "Yes, please. Thank you.",
+        "uz": "Ha, iltimos. Rahmat."
+      }
+    ],
+    "key_expressions": [
+      "Would you like some ...?",
+      "Yes, please.",
+      "No, thank you."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What drink does the guest ask for?",
+        "answer": "Water and tea."
+      },
+      {
+        "q": "Does the guest want sugar?",
+        "answer": "No, he doesn't."
+      },
+      {
+        "q": "What food does the guest ask for with the soup?",
+        "answer": "Bread and cheese."
+      }
+    ],
+    "shadowing_task": "Say: Would you like some ...? Yes, please."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G034",
+      "pattern": "some + uncountable noun (some water); a/an + singular countable noun.",
+      "explanation_uz": "Sanalmaydigan otlar (water, tea, milk, bread, rice, cheese) oldiga a/an qo'yilmaydi va ko'plik -s olmaydi. Ularning oldidan 'some' (bir oz) ishlatiladi: some water, some rice. Taklif qilganda ham some: Would you like some tea? Eslatma: 'a bread', 'a water', 'two rices' - xato. Dona bilan sanaladigan narsalar uchun a/an: an apple, a sandwich.",
+      "forms": {
+        "positive": "I'd like some tea.",
+        "negative": "I don't want any tea.",
+        "question": "Would you like some milk?"
+      },
+      "examples": [
+        {
+          "en": "I'd like some water.",
+          "uz": "Menga suv bo'lsa."
+        },
+        {
+          "en": "We need some bread.",
+          "uz": "Bizga non kerak."
+        },
+        {
+          "en": "Would you like some soup?",
+          "uz": "Sho'rva xohlaysizmi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I want a water.",
+          "correct": "I want some water.",
+          "note_uz": "water sanalmaydi."
+        },
+        {
+          "incorrect": "She eats a rice.",
+          "correct": "She eats some rice.",
+          "note_uz": "rice sanalmaydi, a ishlatilmaydi."
+        },
+        {
+          "incorrect": "I like cheeses.",
+          "correct": "I like cheese.",
+          "note_uz": "umuman 'cheese' birlikda ishlatiladi."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Complete: I'd like ___ tea.",
+          "answer": "some"
+        },
+        {
+          "prompt": "Complete: Would you like ___ milk?",
+          "answer": "some"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Waiter: Good morning. Would you like some coffee? Guest: Yes, please. Waiter: Some milk? Guest: Yes, a little milk, please. Waiter: Would you like some bread? Guest: Yes, and some cheese. Waiter: Anything to drink? Guest: Some water, please.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U05_L02_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What does the guest drink first?",
+        "options": [
+          "juice",
+          "milk",
+          "tea",
+          "coffee"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Birinchi qahva."
+      },
+      {
+        "q": "Does the guest want milk?",
+        "options": [
+          "Yes, a little",
+          "No",
+          "Only water",
+          "Only sugar"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Ha, ozgina sut."
+      },
+      {
+        "q": "What does the guest want with the bread?",
+        "options": [
+          "egg",
+          "cheese",
+          "soup",
+          "rice"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Pishloq."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "a little",
+        "uz": "ozgina"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Would you like some tea?",
+      "I'd like some water.",
+      "Some bread, please.",
+      "Yes, please.",
+      "No, thank you."
+    ],
+    "pronunciation_focus": "'some' - /sʌm/, gapda ko'pincha zaif /səm/. 'cheese' oxirida 'z' tovushi: 'chiiz'.",
+    "question_answer": [
+      {
+        "q": "Would you like some tea?",
+        "model_answer": "Yes, please. / No, thank you."
+      },
+      {
+        "q": "What would you like to drink?",
+        "model_answer": "I'd like some water."
+      }
+    ],
+    "sentence_construction": [
+      "Offer a friend 4 foods and drinks with some.",
+      "Answer: Yes, please. / No, thank you."
+    ],
+    "short_monologue": "Say what drinks and foods you want today (5 sentences with some).",
+    "ai_tutor_conversation": "The AI tutor is a waiter and offers you food and drinks."
+  },
+  "reading": {
+    "title": "Breakfast at Home",
+    "text_en": "Every morning Dilya has breakfast with her family. She drinks some tea and eats some bread and cheese. Her brother drinks some milk. Her father likes coffee. On Sunday they also have an egg and a tomato. Everybody likes breakfast.",
+    "text_uz": "Dilya har ertalab oilasi bilan nonushta qiladi. U choy ichadi, non va pishloq yeydi. Ukasi sut ichadi. Otasiga qahva yoqadi. Yakshanba kuni ular yana tuxum va pomidor yeyishadi. Hamma nonushtani yaxshi ko'radi.",
+    "key_vocabulary": [
+      "breakfast",
+      "family",
+      "everybody"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Dilya's family breakfast."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does Dilya drink?",
+        "answer": "Some tea."
+      },
+      {
+        "q": "What does her father like?",
+        "answer": "Coffee."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Do they eat eggs every day?",
+        "answer": "No, only on Sunday."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U05_L02_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Nonushtangiz haqida some bilan 5 jumla yozing.",
+    "model_answer": "I drink some tea. I eat some bread. I eat some cheese. I have an egg. I like breakfast.",
+    "assessment_criteria": [
+      "Uses some with uncountable nouns",
+      "Uses an for egg"
+    ],
+    "common_mistakes": [
+      "I eat a bread",
+      "I drink a tea"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U05_L02_MC1",
+        "q": "I'd like ___ water.",
+        "options": [
+          "a",
+          "two",
+          "an",
+          "some"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "water - sanalmaydi."
+      },
+      {
+        "id": "A1_U05_L02_MC2",
+        "q": "She eats ___ rice.",
+        "options": [
+          "some",
+          "three",
+          "an",
+          "a"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "rice - sanalmaydi."
+      },
+      {
+        "id": "A1_U05_L02_MC3",
+        "q": "Would you like ___ tea?",
+        "options": [
+          "are",
+          "some",
+          "an",
+          "a"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "taklifda some."
+      },
+      {
+        "id": "A1_U05_L02_MC4",
+        "q": "He has ___ egg.",
+        "options": [
+          "some",
+          "a",
+          "an",
+          "two"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "egg - sanaladi, unli tovush."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U05_L02_FB1",
+        "sentence": "We need ____ milk.",
+        "answer": "some",
+        "explanation_uz": "milk sanalmaydi."
+      },
+      {
+        "id": "A1_U05_L02_FB2",
+        "sentence": "I'd like ____ soup.",
+        "answer": "some",
+        "explanation_uz": "soup sanalmaydi."
+      },
+      {
+        "id": "A1_U05_L02_FB3",
+        "sentence": "Would you like ____ sugar?",
+        "answer": "some",
+        "explanation_uz": "taklifda some."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U05_L02_SB1",
+        "words": [
+          "like",
+          "I'd",
+          "water",
+          "some",
+          "."
+        ],
+        "answer": "I'd like some water.",
+        "explanation_uz": "I'd like some + ot."
+      },
+      {
+        "id": "A1_U05_L02_SB2",
+        "words": [
+          "Would",
+          "tea",
+          "you",
+          "like",
+          "some",
+          "?"
+        ],
+        "answer": "Would you like some tea?",
+        "explanation_uz": "Would you like some + ot?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U05_L02_TR1",
+        "direction": "en-uz",
+        "source": "Would you like some tea?",
+        "answer": "Choy xohlaysizmi?"
+      },
+      {
+        "id": "A1_U05_L02_TR2",
+        "direction": "uz-en",
+        "source": "Menga biroz non kerak.",
+        "answer": "I need some bread."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U05_L02_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va ofitsiant taklif qilgan narsalarni yozing."
+    },
+    "speaking_task": {
+      "id": "A1_U05_L02_ST1",
+      "instruction_uz": "Do'stingizga ovqat va ichimlik taklif qiling."
+    },
+    "writing_task": {
+      "id": "A1_U05_L02_WT1",
+      "instruction_uz": "5 ta ichimlik va ovqatni some bilan yozing.",
+      "model_answer": "I'd like some water. I'd like some tea. I'd like some bread. I'd like some cheese. I'd like some soup."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U05_L02_RP1",
+      "scenario": "In a café",
+      "ai_role": "Waiter",
+      "learner_role": "You",
+      "goal": "Order two drinks and one food",
+      "useful_expressions": [
+        "I'd like some ...",
+        "Some ..., please.",
+        "Thank you."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Uses some",
+        "Polite words"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U05_L02_RP2",
+      "scenario": "Guest at home",
+      "ai_role": "Host",
+      "learner_role": "You",
+      "goal": "Accept or refuse politely",
+      "useful_expressions": [
+        "Yes, please.",
+        "No, thank you.",
+        "Would you like some ...?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Accepts once",
+        "Refuses once"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "water",
+      "tea",
+      "coffee",
+      "milk",
+      "juice",
+      "bread",
+      "rice",
+      "cheese",
+      "sugar",
+      "soup"
+    ],
+    "main_grammar": "some + sanalmaydigan ot; taklif: Would you like some ...?",
+    "useful_expressions": [
+      "Would you like some ...?",
+      "I'd like some ...",
+      "Yes, please. / No, thank you."
+    ],
+    "checklist": [
+      "I can name 10 foods and drinks",
+      "I can use some",
+      "I can accept and refuse politely"
+    ]
+  },
+  "homework": [
+    "Review 10 drink and food words.",
+    "Write 8 sentences with some.",
+    "Offer food and drink to a family member in English."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-05"
+  },
+  "content_version": "0.1.0"
+}

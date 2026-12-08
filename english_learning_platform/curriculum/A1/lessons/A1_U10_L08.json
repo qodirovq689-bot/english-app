@@ -1,0 +1,735 @@
+{
+  "lesson_id": "A1_U10_L08",
+  "level": "A1",
+  "unit_id": "A1_U10",
+  "lesson_number": 8,
+  "title_en": "My Shopping Budget",
+  "title_uz": "Mening xarid byudjetim",
+  "duration_minutes": 12,
+  "topic": "Unit review: my budget",
+  "learning_objectives": [
+    {
+      "en": "Review prices and money",
+      "uz": "Narxlar va pulni takrorlash"
+    },
+    {
+      "en": "Plan a small budget",
+      "uz": "Kichik byudjet rejalash"
+    },
+    {
+      "en": "Use need/want and have left",
+      "uz": "need/want va have left ishlatish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U10_L07"
+  ],
+  "communication_outcome": "You can plan what to buy with a small amount of money.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U10_L08_V01",
+      "en": "budget",
+      "ipa": "/ˈbʌdʒɪt/",
+      "pronunciation_uz": "badjit",
+      "uz": "byudjet",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit review: my budget",
+      "example_en": "My budget is fifty dollars.",
+      "example_uz": "Mening byudjetim ellik dollar.",
+      "collocations": "a small budget",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L08_V02",
+      "en": "spend",
+      "ipa": "/spend/",
+      "pronunciation_uz": "spend",
+      "uz": "sarflamoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Unit review: my budget",
+      "example_en": "I spend twenty dollars a week.",
+      "example_uz": "Men haftasiga yigirma dollar sarflayman.",
+      "collocations": "spend money",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L08_V03",
+      "en": "left",
+      "ipa": "/left/",
+      "pronunciation_uz": "left",
+      "uz": "qolgan",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Unit review: my budget",
+      "example_en": "I have ten dollars left.",
+      "example_uz": "Menda o'n dollar qoldi.",
+      "collocations": "money left",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L08_V04",
+      "en": "need",
+      "ipa": "/niːd/",
+      "pronunciation_uz": "niid",
+      "uz": "kerak bo'lmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Unit review: my budget",
+      "example_en": "I need a new bag.",
+      "example_uz": "Menga yangi sumka kerak.",
+      "collocations": "need help",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L08_V05",
+      "en": "want",
+      "ipa": "/wɒnt/",
+      "pronunciation_uz": "vont",
+      "uz": "xohlamoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Unit review: my budget",
+      "example_en": "I want a new phone.",
+      "example_uz": "Men yangi telefon xohlayman.",
+      "collocations": "want to buy",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L08_V06",
+      "en": "shopping list",
+      "ipa": "/ˈʃɒpɪŋ lɪst/",
+      "pronunciation_uz": "shoping list",
+      "uz": "xarid ro'yxati",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit review: my budget",
+      "example_en": "I write a shopping list.",
+      "example_uz": "Men xarid ro'yxatini yozaman.",
+      "collocations": "make a list",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L08_V07",
+      "en": "plan",
+      "ipa": "/plæn/",
+      "pronunciation_uz": "plen",
+      "uz": "reja, rejalashtirmoq",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit review: my budget",
+      "example_en": "I have a plan.",
+      "example_uz": "Menda reja bor.",
+      "collocations": "make a plan",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L08_V08",
+      "en": "week",
+      "ipa": "/wiːk/",
+      "pronunciation_uz": "wiik",
+      "uz": "hafta",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit review: my budget",
+      "example_en": "I shop once a week.",
+      "example_uz": "Men haftasiga bir marta xarid qilaman.",
+      "collocations": "every week",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L08_V09",
+      "en": "most",
+      "ipa": "/məʊst/",
+      "pronunciation_uz": "moust",
+      "uz": "eng ko'p",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Unit review: my budget",
+      "example_en": "I spend most on food.",
+      "example_uz": "Men eng ko'p ovqatga sarflayman.",
+      "collocations": "the most",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L08_V10",
+      "en": "important",
+      "ipa": "/ɪmˈpɔːtnt/",
+      "pronunciation_uz": "impootnt",
+      "uz": "muhim",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Unit review: my budget",
+      "example_en": "Food is important.",
+      "example_uz": "Ovqat muhim.",
+      "collocations": "very important",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A student plans a small shopping budget with a friend.",
+    "context_uz": "Talaba do'sti bilan kichik xarid byudjetini rejalamoqda.",
+    "speakers": [
+      {
+        "name": "Sherzod",
+        "role": "student"
+      },
+      {
+        "name": "Friend",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Friend",
+        "en": "How much money do you have this week?",
+        "uz": "Bu hafta qancha pulingiz bor?"
+      },
+      {
+        "line": 2,
+        "speaker": "Sherzod",
+        "en": "My budget is fifty dollars.",
+        "uz": "Mening byudjetim ellik dollar."
+      },
+      {
+        "line": 3,
+        "speaker": "Friend",
+        "en": "What do you need to buy?",
+        "uz": "Nima sotib olishingiz kerak?"
+      },
+      {
+        "line": 4,
+        "speaker": "Sherzod",
+        "en": "I need bread, milk and rice. That's ten dollars.",
+        "uz": "Menga non, sut va guruch kerak. Bu o'n dollar."
+      },
+      {
+        "line": 5,
+        "speaker": "Friend",
+        "en": "And what do you want to buy?",
+        "uz": "Nima sotib olishni xohlaysiz?"
+      },
+      {
+        "line": 6,
+        "speaker": "Sherzod",
+        "en": "I want a new shirt. It costs thirty dollars.",
+        "uz": "Men yangi ko'ylak xohlayman. U o'ttiz dollar."
+      },
+      {
+        "line": 7,
+        "speaker": "Friend",
+        "en": "So you spend forty dollars. You have ten dollars left.",
+        "uz": "Demak, qirq dollar sarflaysiz. O'n dollar qoladi."
+      },
+      {
+        "line": 8,
+        "speaker": "Sherzod",
+        "en": "Yes. That's my plan for the week.",
+        "uz": "Ha. Bu mening haftalik rejam."
+      }
+    ],
+    "key_expressions": [
+      "My budget is ...",
+      "I need ... and I want ...",
+      "I have ... left."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is Sherzod's budget?",
+        "answer": "Fifty dollars."
+      },
+      {
+        "q": "What does he need to buy?",
+        "answer": "Bread, milk and rice."
+      },
+      {
+        "q": "How much does he have left?",
+        "answer": "Ten dollars."
+      }
+    ],
+    "shadowing_task": "Say: My budget is fifty dollars. I have ten dollars left."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G080",
+      "pattern": "need / want + noun or to + verb: I need a bag. I want to buy a shirt. I have ... left.",
+      "explanation_uz": "'need' - zarur narsa (kerak), 'want' - xohish. Ot bilan: I need bread. Fe'l bilan: I want to buy a shirt (to + fe'l). 'I have ten dollars left' - o'n dollarim qoldi. 'spend' + pul + on + narsa: I spend ten dollars on food. Ushbu birlikni takrorlash: How much is/are...? It costs... Can I pay by card? It's too expensive. It's half price.",
+      "forms": {
+        "positive": "I need bread. I want to buy a shirt.",
+        "negative": "I don't need a phone. I don't want to spend much.",
+        "question": "What do you need? How much money do you have left?"
+      },
+      "examples": [
+        {
+          "en": "I need a new bag.",
+          "uz": "Menga yangi sumka kerak."
+        },
+        {
+          "en": "I want to buy a book.",
+          "uz": "Men kitob sotib olmoqchiman."
+        },
+        {
+          "en": "I have five dollars left.",
+          "uz": "Menda besh dollar qoldi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I want buy a shirt.",
+          "correct": "I want to buy a shirt.",
+          "note_uz": "want dan keyin 'to' kerak."
+        },
+        {
+          "incorrect": "I need to a bag.",
+          "correct": "I need a bag.",
+          "note_uz": "Ot oldidan 'to' kerak emas."
+        },
+        {
+          "incorrect": "I have left ten dollars.",
+          "correct": "I have ten dollars left.",
+          "note_uz": "'left' oxirida."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "50 - 40",
+          "answer": "I have ten dollars left."
+        },
+        {
+          "prompt": "bread, milk",
+          "answer": "I need bread and milk."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: My budget is sixty dollars. B: What do you need? A: I need food. It costs twenty dollars. And I want a new book for fifteen dollars. B: So you spend thirty-five dollars. A: Yes, and I have twenty-five dollars left.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U10_L08_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What is A's budget?",
+        "options": [
+          "60 dollars",
+          "25 dollars",
+          "35 dollars",
+          "15 dollars"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "60."
+      },
+      {
+        "q": "How much does A spend?",
+        "options": [
+          "25 dollars",
+          "35 dollars",
+          "60 dollars",
+          "20 dollars"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "20 + 15 = 35."
+      },
+      {
+        "q": "How much is left?",
+        "options": [
+          "35 dollars",
+          "20 dollars",
+          "25 dollars",
+          "15 dollars"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "60 - 35 = 25."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "I have ... left",
+        "uz": "Menda ... qoldi"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "My budget is fifty dollars.",
+      "I need bread and milk.",
+      "I want to buy a shirt.",
+      "I spend forty dollars.",
+      "I have ten dollars left."
+    ],
+    "pronunciation_focus": "'budget' - BA-djit. 'important' - im-POO-tnt. 'spend' - spend, 'p' va 'n' aniq.",
+    "question_answer": [
+      {
+        "q": "What do you need?",
+        "model_answer": "I need food and a bag."
+      },
+      {
+        "q": "How much do you spend a week?",
+        "model_answer": "About thirty dollars."
+      }
+    ],
+    "sentence_construction": [
+      "Make a short budget with 3 items.",
+      "Say what you need and what you want."
+    ],
+    "short_monologue": "Describe your weekly budget (6 sentences).",
+    "ai_tutor_conversation": "The AI tutor is a friend. Plan a budget and say how much is left."
+  },
+  "reading": {
+    "title": "My Week",
+    "text_en": "Sherzod is a student. He has fifty dollars for the week. First he writes a shopping list. He needs bread, milk and rice, and they cost ten dollars. He also wants a new shirt for thirty dollars. A shirt is not very important, but it is on sale. He spends forty dollars. He has ten dollars left for the bus.",
+    "text_uz": "Sherzod talaba. Haftasiga uning ellik dollari bor. Avval u xarid ro'yxatini yozadi. Unga non, sut va guruch kerak, ular o'n dollar turadi. U yana o'ttiz dollarlik yangi ko'ylak xohlaydi. Ko'ylak unchalik muhim emas, lekin u chegirmada. U qirq dollar sarflaydi. Avtobus uchun uning o'n dollari qoladi.",
+    "key_vocabulary": [
+      "list",
+      "student",
+      "bus"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Sherzod's weekly budget."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "How much does he have?",
+        "answer": "Fifty dollars."
+      },
+      {
+        "q": "What does he want to buy?",
+        "answer": "A shirt."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What is the ten dollars for?",
+        "answer": "For the bus."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U10_L08_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Haftalik byudjetingiz haqida 6 gap yozing.",
+    "model_answer": "I have forty dollars for this week. I need food. It costs fifteen dollars. I want a book. It costs ten dollars. I spend twenty-five dollars. I have fifteen dollars left.",
+    "assessment_criteria": [
+      "Uses need/want correctly",
+      "Numbers and money correct"
+    ],
+    "common_mistakes": [
+      "I want buy",
+      "I have left ten"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U10_L08_MC1",
+        "q": "I ___ bread and milk.",
+        "options": [
+          "need",
+          "needing",
+          "needs to",
+          "am need"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "I need."
+      },
+      {
+        "id": "A1_U10_L08_MC2",
+        "q": "I want ___ a book.",
+        "options": [
+          "buying",
+          "to buy",
+          "buy",
+          "bought"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "want to + fe'l."
+      },
+      {
+        "id": "A1_U10_L08_MC3",
+        "q": "50 - 40 = I have ten dollars ___.",
+        "options": [
+          "lefts",
+          "remain",
+          "left",
+          "leave"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "have ... left."
+      },
+      {
+        "id": "A1_U10_L08_MC4",
+        "q": "How much ___ the rice?",
+        "options": [
+          "are",
+          "does",
+          "do",
+          "is"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "rice - is."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U10_L08_FB1",
+        "sentence": "I ____ a new bag. My bag is old.",
+        "answer": "need",
+        "explanation_uz": "need + ot."
+      },
+      {
+        "id": "A1_U10_L08_FB2",
+        "sentence": "I want ____ buy a shirt.",
+        "answer": "to",
+        "explanation_uz": "want to + fe'l."
+      },
+      {
+        "id": "A1_U10_L08_FB3",
+        "sentence": "I have five dollars ____.",
+        "answer": "left",
+        "explanation_uz": "oxirida."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U10_L08_SB1",
+        "words": [
+          "buy",
+          "I",
+          "to",
+          "want",
+          "a",
+          "shirt",
+          "."
+        ],
+        "answer": "I want to buy a shirt.",
+        "explanation_uz": "I want to + fe'l."
+      },
+      {
+        "id": "A1_U10_L08_SB2",
+        "words": [
+          "have",
+          "I",
+          "left",
+          "dollars",
+          "ten",
+          "."
+        ],
+        "answer": "I have ten dollars left.",
+        "explanation_uz": "I have + pul + left."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U10_L08_TR1",
+        "direction": "en-uz",
+        "source": "My budget is fifty dollars.",
+        "answer": "Mening byudjetim ellik dollar."
+      },
+      {
+        "id": "A1_U10_L08_TR2",
+        "direction": "uz-en",
+        "source": "Menga non va sut kerak.",
+        "answer": "I need bread and milk."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U10_L08_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va byudjetni toping."
+    },
+    "speaking_task": {
+      "id": "A1_U10_L08_ST1",
+      "instruction_uz": "Haftalik byudjet haqida gapiring."
+    },
+    "writing_task": {
+      "id": "A1_U10_L08_WT1",
+      "instruction_uz": "Haftalik xarid rejangizni yozing.",
+      "model_answer": "My budget is forty dollars. I need food. I want a book. I have five dollars left."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U10_L08_RP1",
+      "scenario": "Budget planning",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Plan a weekly budget",
+      "useful_expressions": [
+        "My budget is ...",
+        "I need ...",
+        "I have ... left"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "said budget",
+        "listed needs",
+        "said left"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U10_L08_RP2",
+      "scenario": "Shop and compare",
+      "ai_role": "Seller",
+      "learner_role": "You",
+      "goal": "Compare prices and decide",
+      "useful_expressions": [
+        "How much is ...?",
+        "It's too expensive.",
+        "I'll take it"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked price",
+        "made decision"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "budget",
+      "spend",
+      "left",
+      "need",
+      "want",
+      "shopping list",
+      "plan",
+      "week",
+      "most",
+      "important"
+    ],
+    "main_grammar": "Unit review: how much, cost, Can I pay?, too/very, need/want, left.",
+    "useful_expressions": [
+      "My budget is ...",
+      "I need ...",
+      "I have ... left."
+    ],
+    "checklist": [
+      "I can say numbers to 1000",
+      "I can ask and pay",
+      "I can plan a budget"
+    ]
+  },
+  "homework": [
+    "Review all Unit 10 words.",
+    "Write your weekly budget and shopping list.",
+    "Say 10 prices and 5 sentences about money out loud."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

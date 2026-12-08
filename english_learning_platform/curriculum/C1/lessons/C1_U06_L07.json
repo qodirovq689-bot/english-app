@@ -1,0 +1,798 @@
+{
+  "lesson_id": "C1_U06_L07",
+  "level": "C1",
+  "unit_id": "C1_U06",
+  "lesson_number": 7,
+  "title_en": "Sentence Combining",
+  "title_uz": "Gaplarni birlashtirish",
+  "duration_minutes": 12,
+  "topic": "writing: combining sentences for flow and sophistication",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: writing: combining sentences for flow and sophistication",
+      "uz": "Grammatikani qo'llash: writing: combining sentences for flow and sophistication"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U06_L06"
+  ],
+  "communication_outcome": "You can talk and write about: writing: combining sentences for flow and sophistication.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U06_L07_V01",
+      "en": "flow",
+      "ipa": "/fləʊ/",
+      "pronunciation_uz": "flou",
+      "uz": "oqim, ravonlik",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "writing: combining sentences for flow and sophistication",
+      "example_en": "Improve the flow.",
+      "example_uz": "Ravonlikni yaxshilang.",
+      "collocations": "natural flow",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L07_V02",
+      "en": "combine",
+      "ipa": "/kəmˈbaɪn/",
+      "pronunciation_uz": "kembayn",
+      "uz": "birlashtirmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "writing: combining sentences for flow and sophistication",
+      "example_en": "Combine sentences.",
+      "example_uz": "Gaplarni birlashtiring.",
+      "collocations": "combine ideas",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L07_V03",
+      "en": "vary",
+      "ipa": "/ˈveəri/",
+      "pronunciation_uz": "veeri",
+      "uz": "o'zgartirmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "writing: combining sentences for flow and sophistication",
+      "example_en": "Vary sentence length.",
+      "example_uz": "Gap uzunligini o'zgartiring.",
+      "collocations": "vary widely",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L07_V04",
+      "en": "choppy",
+      "ipa": "/ˈtʃɒpi/",
+      "pronunciation_uz": "chopi",
+      "uz": "uzuq-yuluq",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "writing: combining sentences for flow and sophistication",
+      "example_en": "Choppy prose.",
+      "example_uz": "Uzuq-yuluq nasr.",
+      "collocations": "choppy style",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L07_V05",
+      "en": "monotonous",
+      "ipa": "/məˈnɒtənəs/",
+      "pronunciation_uz": "menotənəs",
+      "uz": "bir xil",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "writing: combining sentences for flow and sophistication",
+      "example_en": "A monotonous rhythm.",
+      "example_uz": "Bir xil ritm.",
+      "collocations": "monotonous tone",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L07_V06",
+      "en": "coordinate",
+      "ipa": "/kəʊˈɔːdɪneɪt/",
+      "pronunciation_uz": "kouoodineyt",
+      "uz": "teng bog'lamoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "writing: combining sentences for flow and sophistication",
+      "example_en": "Coordinate clauses.",
+      "example_uz": "Bandlarni teng bog'lang.",
+      "collocations": "coordinate ideas",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L07_V07",
+      "en": "subordinate",
+      "ipa": "/səˈbɔːdɪneɪt/",
+      "pronunciation_uz": "sebooridineyt",
+      "uz": "tobe qilmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "writing: combining sentences for flow and sophistication",
+      "example_en": "Subordinate details.",
+      "example_uz": "Tafsilotni tobe qiling.",
+      "collocations": "subordinate to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L07_V08",
+      "en": "emphasis",
+      "ipa": "/ˈemfəsɪs/",
+      "pronunciation_uz": "emfəsis",
+      "uz": "ta'kid",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "writing: combining sentences for flow and sophistication",
+      "example_en": "Add emphasis.",
+      "example_uz": "Ta'kid qo'shing.",
+      "collocations": "stress emphasis",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L07_V09",
+      "en": "clarity",
+      "ipa": "/ˈklærəti/",
+      "pronunciation_uz": "klereti",
+      "uz": "aniqlik",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "writing: combining sentences for flow and sophistication",
+      "example_en": "Ensure clarity.",
+      "example_uz": "Aniqlikni ta'minlang.",
+      "collocations": "crystal clarity",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L07_V10",
+      "en": "concise",
+      "ipa": "/kənˈsaɪs/",
+      "pronunciation_uz": "kensays",
+      "uz": "lo'nda",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "writing: combining sentences for flow and sophistication",
+      "example_en": "Concise writing.",
+      "example_uz": "Lo'nda yozuv.",
+      "collocations": "remarkably concise",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L07_V11",
+      "en": "revise",
+      "ipa": "/rɪˈvaɪz/",
+      "pronunciation_uz": "rivayz",
+      "uz": "qayta ko'rmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "writing: combining sentences for flow and sophistication",
+      "example_en": "Revise the draft.",
+      "example_uz": "Qoralamani qayta ko'ring.",
+      "collocations": "revise thoroughly",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L07_V12",
+      "en": "cohesive",
+      "ipa": "/kəʊˈhiːsɪv/",
+      "pronunciation_uz": "kouhiisiv",
+      "uz": "uyg'un",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "writing: combining sentences for flow and sophistication",
+      "example_en": "A cohesive text.",
+      "example_uz": "Uyg'un matn.",
+      "collocations": "highly cohesive",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L07_V13",
+      "en": "sophisticated",
+      "ipa": "/səˈfɪstɪkeɪtɪd/",
+      "pronunciation_uz": "sefistikeytid",
+      "uz": "murakkab",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "writing: combining sentences for flow and sophistication",
+      "example_en": "Sophisticated style.",
+      "example_uz": "Murakkab uslub.",
+      "collocations": "highly sophisticated",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L07_V14",
+      "en": "rhythm",
+      "ipa": "/ˈrɪðəm/",
+      "pronunciation_uz": "ridhem",
+      "uz": "ritm",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "writing: combining sentences for flow and sophistication",
+      "example_en": "Vary the rhythm.",
+      "example_uz": "Ritmni o'zgartiring.",
+      "collocations": "natural rhythm",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A writing tutor improves a student's draft.",
+    "context_uz": "Yozuv repetitori talaba qoralamasini yaxshilaydi.",
+    "speakers": [
+      {
+        "name": "Tutor",
+        "role": "tutor"
+      },
+      {
+        "name": "Hana",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Tutor",
+        "en": "Your draft is clear but choppy: the sentences are all short.",
+        "uz": "Qoralamangiz aniq, lekin uzuq-yuluq: gaplar hammasi qisqa."
+      },
+      {
+        "line": 2,
+        "speaker": "Hana",
+        "en": "How can I combine them?",
+        "uz": "Ularni qanday birlashtiraman?"
+      },
+      {
+        "line": 3,
+        "speaker": "Tutor",
+        "en": "Instead of the study was small and it was well designed, try small though it was, the study was well designed.",
+        "uz": "The study was small and it was well designed o'rniga small though it was, the study was well designed ni sinang."
+      },
+      {
+        "line": 4,
+        "speaker": "Hana",
+        "en": "And for background information?",
+        "uz": "Fon ma'lumoti uchun-chi?"
+      },
+      {
+        "line": 5,
+        "speaker": "Tutor",
+        "en": "Use a relative clause: the firm, which was founded in 1990, employs five hundred.",
+        "uz": "Nisbiy gap ishlating: the firm, which was founded in 1990, employs five hundred."
+      },
+      {
+        "line": 6,
+        "speaker": "Hana",
+        "en": "Then I'll vary long and short sentences for rhythm.",
+        "uz": "Keyin ritm uchun uzun va qisqa gaplarni almashtiraman."
+      }
+    ],
+    "key_expressions": [
+      "Your draft is clear but choppy: the sentences are all short.",
+      "Instead of the study was small and it was well designed, try small though it was, the study was well designed.",
+      "Use a relative clause: the firm, which was founded in 1990, employs five hundred."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is wrong with the draft?",
+        "answer": "It is choppy."
+      },
+      {
+        "q": "What replaces two short sentences?",
+        "answer": "A concessive clause."
+      },
+      {
+        "q": "What adds rhythm?",
+        "answer": "Varying length."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G591",
+      "pattern": "combining short sentences with relative, participle, absolute and concessive clauses; varying sentence length",
+      "explanation_uz": "Bir nechta qisqa gapni birlashtirish: 1) bosh g'oya, 2) tobe gap bilan qo'shimcha, 3) uzunlikni almashtirish (qisqa+uzun). Misol: The study was small. It was well designed. -> Small though it was, the study was well designed.",
+      "forms": {
+        "positive": "Small though it was, the study was well designed.",
+        "negative": "The sentence is not too long.",
+        "question": "How can I combine these sentences?"
+      },
+      "examples": [
+        {
+          "en": "Small though it was, the study was well designed.",
+          "uz": "Kichik bo'lsa-da, tadqiqot yaxshi tuzilgan edi."
+        },
+        {
+          "en": "The firm, which was founded in 1990, employs five hundred.",
+          "uz": "1990-yilda tashkil topgan firma besh yuz kishini ish bilan ta'minlaydi."
+        },
+        {
+          "en": "Having analysed the data, the team published its findings.",
+          "uz": "Ma'lumotni tahlil qilib, jamoa topilmalarini e'lon qildi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "The study was small it was good.",
+          "correct": "Small though it was, the study was good.",
+          "note_uz": "birlashtirish."
+        },
+        {
+          "incorrect": "Firm founded 1990 employ",
+          "correct": "The firm, founded in 1990, employs",
+          "note_uz": "vergul."
+        },
+        {
+          "incorrect": "Analysed data, team published",
+          "correct": "Having analysed the data, the team published",
+          "note_uz": "having."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "though / small / was / it / study / good",
+          "answer": "small though it was the study good"
+        },
+        {
+          "prompt": "analysed / having / data / the / team / published",
+          "answer": "having analysed the data the team published"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "How can I combine them? And for background information? Then I'll vary long and short sentences for rhythm.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p02_a.zip",
+      "file": "C1_U06_L07_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Draft?",
+        "options": [
+          "Rich",
+          "Choppy",
+          "Silent",
+          "Long"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "choppy."
+      },
+      {
+        "q": "Combine with?",
+        "options": [
+          "Nothing",
+          "Comma only",
+          "Though clause",
+          "Emoji"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "though."
+      },
+      {
+        "q": "Background?",
+        "options": [
+          "Footnote only",
+          "Image",
+          "Title",
+          "Relative clause"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "relative."
+      },
+      {
+        "q": "Rhythm?",
+        "options": [
+          "Vary length",
+          "Same length",
+          "Capitalise",
+          "Delete"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "vary."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Small though it was, the study was well designed.",
+        "uz": "Kichik bo'lsa-da, tadqiqot yaxshi tuzilgan edi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Your draft is clear but choppy: the sentences are all short.",
+      "Small though it was, ...",
+      "..., which ..., ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What is wrong with the draft?",
+        "model_answer": "It is choppy."
+      },
+      {
+        "q": "What replaces two short sentences?",
+        "model_answer": "A concessive clause."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: write with flow and variety"
+  },
+  "reading": {
+    "title": "Writing with Flow",
+    "text_en": "Sophisticated writing is characterised by variety. A string of short, simple sentences sounds choppy, whereas a series of equally long sentences becomes monotonous and difficult to follow. Writers should combine related ideas using relative clauses, participle phrases and concessive structures, reserving short sentences for emphasis. Reading drafts aloud reveals problems of rhythm, and revision for cohesion often means merging, splitting and reordering. Transitions such as nevertheless or in contrast also guide the reader through the reasoning without drawing attention to themselves. When rhythm and logic work together, the prose feels effortless, even though it is usually the result of patient and deliberate revision.",
+    "text_uz": "Murakkab yozuv xilma-xillik bilan ajralib turadi. Qisqa, sodda gaplar qatori uzuq-yuluq eshitiladi, teng uzun gaplar qatori esa bir xil va kuzatish qiyin bo'ladi. Yozuvchilar bog'liq g'oyalarni nisbiy gaplar, sifatdosh iboralar va qarshilik tuzilmalari yordamida birlashtirishi, qisqa gaplarni ta'kid uchun saqlashi kerak. Qoralamani ovoz chiqarib o'qish ritm muammolarini ochadi, uyg'unlik uchun qayta ko'rish esa ko'pincha birlashtirish, bo'lish va qayta tartiblashni anglatadi. Nevertheless yoki in contrast kabi o'tish iboralari ham o'quvchini o'zlariga e'tibor qaratmasdan mulohaza bo'ylab yetaklaydi. Ritm va mantiq birgalikda ishlaganda, nasr yengil tuyuladi, garchi u odatda sabrli va ataylab qayta ko'rib chiqishning natijasi bo'lsa ham.",
+    "key_vocabulary": [
+      "characterised by",
+      "choppy",
+      "cohesion"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Writing with flow."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What sounds choppy?",
+        "answer": "A string of short sentences."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What reveals rhythm problems?",
+        "answer": "Reading aloud."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p04.zip",
+      "file": "C1_U06_L07_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Combine these short ideas into 5 sophisticated sentences.",
+    "model_answer": "Small though it was, the study was sound. The firm, founded in 1990, employs many. Having analysed the data, we published. The work done, we left. Much as I admire it, I disagree.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "The study was small it was good.",
+      "Firm founded 1990 employ"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U06_L07_MC1",
+        "q": "___ though it was, the study was good.",
+        "options": [
+          "Smally",
+          "Small",
+          "Smaller",
+          "Size"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "adjective first."
+      },
+      {
+        "id": "C1_U06_L07_MC2",
+        "q": "The firm, ___ founded in 1990, grew.",
+        "options": [
+          "where",
+          "what was",
+          "which was",
+          "who is"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "which was."
+      },
+      {
+        "id": "C1_U06_L07_MC3",
+        "q": "___ analysed it, we published.",
+        "options": [
+          "Had to",
+          "To have",
+          "Being",
+          "Having"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "having."
+      },
+      {
+        "id": "C1_U06_L07_MC4",
+        "q": "A string of short sentences is ___.",
+        "options": [
+          "choppy",
+          "varied",
+          "fluent",
+          "concise"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "choppy."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U06_L07_FB1",
+        "sentence": "____ though it was, the study was good. (small)",
+        "answer": "Small",
+        "explanation_uz": "Small."
+      },
+      {
+        "id": "C1_U06_L07_FB2",
+        "sentence": "The firm, ____ was founded in 1990, grew. (which)",
+        "answer": "which",
+        "explanation_uz": "which."
+      },
+      {
+        "id": "C1_U06_L07_FB3",
+        "sentence": "____ analysed the data, we published. (having)",
+        "answer": "Having",
+        "explanation_uz": "Having."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U06_L07_SB1",
+        "words": [
+          "Small",
+          "though",
+          "it",
+          "was",
+          "the",
+          "study",
+          "was",
+          "good",
+          "."
+        ],
+        "answer": "Small though it was, the study was good.",
+        "explanation_uz": "concessive"
+      },
+      {
+        "id": "C1_U06_L07_SB2",
+        "words": [
+          "Having",
+          "analysed",
+          "the",
+          "data",
+          "we",
+          "published",
+          "."
+        ],
+        "answer": "Having analysed the data, we published.",
+        "explanation_uz": "participle"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U06_L07_TR1",
+        "direction": "en-uz",
+        "source": "Small though it was, the study was well designed.",
+        "answer": "Kichik bo'lsa-da, tadqiqot yaxshi tuzilgan edi."
+      },
+      {
+        "id": "C1_U06_L07_TR2",
+        "direction": "uz-en",
+        "source": "Ma'lumotni tahlil qilib, jamoa topilmalarini e'lon qildi.",
+        "answer": "Having analysed the data, the team published its findings."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U06_L07_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U06_L07_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U06_L07_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Small though it was, the study was sound."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U06_L07_RP1",
+      "scenario": "Tutorial",
+      "ai_role": "Tutor",
+      "learner_role": "You",
+      "goal": "Advise on flow",
+      "useful_expressions": [
+        "choppy",
+        "combine",
+        "vary"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "helpful"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U06_L07_RP2",
+      "scenario": "Tutorial",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Revise",
+      "useful_expressions": [
+        "though",
+        "which",
+        "having"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "fluent"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "flow",
+      "combine",
+      "vary",
+      "choppy",
+      "monotonous",
+      "coordinate",
+      "subordinate",
+      "emphasis",
+      "clarity",
+      "concise",
+      "revise",
+      "cohesive",
+      "sophisticated",
+      "rhythm"
+    ],
+    "main_grammar": "combining sentences for flow.",
+    "useful_expressions": [
+      "Small though it was, ...",
+      "..., which ..., ...",
+      "Having ..., ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

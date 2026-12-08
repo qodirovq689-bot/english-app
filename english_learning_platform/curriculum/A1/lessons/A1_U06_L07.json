@@ -1,0 +1,731 @@
+{
+  "lesson_id": "A1_U06_L07",
+  "level": "A1",
+  "unit_id": "A1_U06",
+  "lesson_number": 7,
+  "title_en": "We'd Like a Table for Four",
+  "title_uz": "Biz to'rt kishilik stol xohlaymiz",
+  "duration_minutes": 12,
+  "topic": "Ordering for a group",
+  "learning_objectives": [
+    {
+      "en": "Ask for a table for a group",
+      "uz": "Guruh uchun stol so'rash"
+    },
+    {
+      "en": "Order for several people with we and they",
+      "uz": "We va they bilan bir necha kishi uchun buyurtma berish"
+    },
+    {
+      "en": "Use and / or when ordering",
+      "uz": "Buyurtmada and / or ishlatish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U06_L06"
+  ],
+  "communication_outcome": "You can book a table and order for a group.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U06_L07_V01",
+      "en": "table",
+      "ipa": "/ˈteɪbl/",
+      "pronunciation_uz": "teybl",
+      "uz": "stol",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Ordering for a group",
+      "example_en": "We'd like a table for four.",
+      "example_uz": "Biz to'rt kishilik stol xohlaymiz.",
+      "collocations": "a table for two",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L07_V02",
+      "en": "book",
+      "ipa": "/bʊk/",
+      "pronunciation_uz": "buk",
+      "uz": "band qilmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Ordering for a group",
+      "example_en": "I'd like to book a table.",
+      "example_uz": "Men stol band qilmoqchiman.",
+      "collocations": "book a table",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L07_V03",
+      "en": "reservation",
+      "ipa": "/ˌrezəˈveɪʃn/",
+      "pronunciation_uz": "rezeveyshn",
+      "uz": "bron",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Ordering for a group",
+      "example_en": "I have a reservation.",
+      "example_uz": "Menda bron bor.",
+      "collocations": "make a reservation",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L07_V04",
+      "en": "group",
+      "ipa": "/ɡruːp/",
+      "pronunciation_uz": "gruup",
+      "uz": "guruh",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Ordering for a group",
+      "example_en": "We are a group of five.",
+      "example_uz": "Biz besh kishilik guruhmiz.",
+      "collocations": "a group of friends",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L07_V05",
+      "en": "both",
+      "ipa": "/bəʊθ/",
+      "pronunciation_uz": "bouth",
+      "uz": "ikkalasi",
+      "part_of_speech": "pronoun",
+      "level": "A1",
+      "topic": "Ordering for a group",
+      "example_en": "We both like pizza.",
+      "example_uz": "Ikkimiz ham pitsani yaxshi ko'ramiz.",
+      "collocations": "both of us",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L07_V06",
+      "en": "share",
+      "ipa": "/ʃeə/",
+      "pronunciation_uz": "shee",
+      "uz": "bo'lishmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Ordering for a group",
+      "example_en": "Let's share a pizza.",
+      "example_uz": "Pitsani bo'lishaylik.",
+      "collocations": "share a dish",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L07_V07",
+      "en": "starter",
+      "ipa": "/ˈstɑːtə/",
+      "pronunciation_uz": "staate",
+      "uz": "kichik taom (birinchi)",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Ordering for a group",
+      "example_en": "I'd like a salad as a starter.",
+      "example_uz": "Men birinchi taom sifatida salat xohlayman.",
+      "collocations": "a starter",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L07_V08",
+      "en": "main course",
+      "ipa": "/meɪn kɔːs/",
+      "pronunciation_uz": "meyn koos",
+      "uz": "asosiy taom",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Ordering for a group",
+      "example_en": "My main course is fish.",
+      "example_uz": "Mening asosiy taomim - baliq.",
+      "collocations": "the main course",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L07_V09",
+      "en": "dessert",
+      "ipa": "/dɪˈzɜːt/",
+      "pronunciation_uz": "dizert",
+      "uz": "shirinlik",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Ordering for a group",
+      "example_en": "We'd like one dessert.",
+      "example_uz": "Biz bitta shirinlik xohlaymiz.",
+      "collocations": "a sweet dessert",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L07_V10",
+      "en": "everyone",
+      "ipa": "/ˈevriwʌn/",
+      "pronunciation_uz": "evriwan",
+      "uz": "hamma",
+      "part_of_speech": "pronoun",
+      "level": "A1",
+      "topic": "Ordering for a group",
+      "example_en": "Everyone likes ice cream.",
+      "example_uz": "Hamma muzqaymoqni yaxshi ko'radi.",
+      "collocations": "everyone here",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Four friends arrive at a restaurant.",
+    "context_uz": "To'rt do'st restoranga keldi.",
+    "speakers": [
+      {
+        "name": "Host",
+        "role": "host"
+      },
+      {
+        "name": "Ben",
+        "role": "customer"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Host",
+        "en": "Good evening. Do you have a reservation?",
+        "uz": "Xayrli kech. Broningiz bormi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Ben",
+        "en": "Yes. We have a table for four at seven.",
+        "uz": "Ha. Soat yettiga to'rt kishilik stolimiz bor."
+      },
+      {
+        "line": 3,
+        "speaker": "Host",
+        "en": "Perfect. This way, please.",
+        "uz": "Zo'r. Mana bu tomonga, iltimos."
+      },
+      {
+        "line": 4,
+        "speaker": "Ben",
+        "en": "Thank you. We'd like to order now.",
+        "uz": "Rahmat. Biz hozir buyurtma bermoqchimiz."
+      },
+      {
+        "line": 5,
+        "speaker": "Host",
+        "en": "Of course. What would you like?",
+        "uz": "Albatta. Nima xohlaysiz?"
+      },
+      {
+        "line": 6,
+        "speaker": "Ben",
+        "en": "We'd like two soups and two salads.",
+        "uz": "Biz ikkita sho'rva va ikkita salat xohlaymiz."
+      },
+      {
+        "line": 7,
+        "speaker": "Host",
+        "en": "And for the main course?",
+        "uz": "Asosiy taomga-chi?"
+      },
+      {
+        "line": 8,
+        "speaker": "Ben",
+        "en": "We'd like fish and rice. And we'd like water, please.",
+        "uz": "Baliq va guruch. Suv ham, iltimos."
+      }
+    ],
+    "key_expressions": [
+      "We'd like ...",
+      "a table for four",
+      "two soups and two salads"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "How many people are in the group?",
+        "answer": "Four."
+      },
+      {
+        "q": "What time is the table?",
+        "answer": "Seven o'clock."
+      },
+      {
+        "q": "What do they order for the main course?",
+        "answer": "Fish and rice."
+      }
+    ],
+    "shadowing_task": "Say: We'd like a table for four, please."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G047",
+      "pattern": "We'd like + noun. They'd like + noun. And / or in lists.",
+      "explanation_uz": "Bir necha kishi uchun: We'd like ... (we would like). 'We'd' = 'we would'. Ro'yxatda 'and' qo'shadi: soup and salad. 'or' tanlov beradi: tea or coffee? Kishilar soni: a table for + son (for four). Sanaladigan ko'plik: two soups, two salads (-s). Ofitsiant: What would you like? (siz ko'plik yoki birlik bo'lishi mumkin).",
+      "forms": {
+        "positive": "We'd like a table for four.",
+        "negative": "We wouldn't like fish.",
+        "question": "What would you like?"
+      },
+      "examples": [
+        {
+          "en": "We'd like a table for four.",
+          "uz": "Biz to'rt kishilik stol xohlaymiz."
+        },
+        {
+          "en": "Tea or coffee?",
+          "uz": "Choy yoki qahva?"
+        },
+        {
+          "en": "We'd like two salads.",
+          "uz": "Biz ikkita salat xohlaymiz."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "We like a table for four.",
+          "correct": "We'd like a table for four.",
+          "note_uz": "Muloyim: we'd like."
+        },
+        {
+          "incorrect": "We'd like two soup.",
+          "correct": "We'd like two soups.",
+          "note_uz": "2 dan ko'p - ko'plik."
+        },
+        {
+          "incorrect": "A table to four.",
+          "correct": "A table for four.",
+          "note_uz": "for + son."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Order two teas.",
+          "answer": "We'd like two teas, please."
+        },
+        {
+          "prompt": "Ask a table for 3.",
+          "answer": "We'd like a table for three, please."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Host: Good evening. A table for how many? Guest: We'd like a table for five, please. Host: This way. Would you like water? Guest: Yes, please. Two waters and three juices. Host: Thank you. Are you ready to order? Guest: Yes. We'd like five soups.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U06_L07_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "How many people?",
+        "options": [
+          "five",
+          "six",
+          "three",
+          "four"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Besh kishi."
+      },
+      {
+        "q": "What do they want to drink?",
+        "options": [
+          "tea",
+          "water and juice",
+          "milk",
+          "coffee"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Suv va sharbat."
+      },
+      {
+        "q": "What do they order?",
+        "options": [
+          "five cakes",
+          "five salads",
+          "five soups",
+          "five fish"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Besh sho'rva."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "ready",
+        "uz": "tayyor"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "A table for four, please.",
+      "We'd like to order.",
+      "We'd like two soups.",
+      "Tea or coffee?",
+      "Everyone likes it."
+    ],
+    "pronunciation_focus": "'reservation' - re-ze-VEY-shn. 'dessert' - di-ZERT (urg'u 2-bo'g'inda).",
+    "question_answer": [
+      {
+        "q": "A table for how many?",
+        "model_answer": "A table for four."
+      },
+      {
+        "q": "What would you like?",
+        "model_answer": "We'd like two soups."
+      }
+    ],
+    "sentence_construction": [
+      "Book a table for 3 different numbers.",
+      "Order for two people."
+    ],
+    "short_monologue": "Order a meal for yourself and a friend (6 sentences).",
+    "ai_tutor_conversation": "The AI tutor is a host. Ask for a table and order."
+  },
+  "reading": {
+    "title": "Friday Dinner",
+    "text_en": "On Friday, Ben and his three friends go to a restaurant. They have a reservation for seven o'clock. The host takes them to a table for four. They order two soups and two salads as a starter. For the main course, they order fish and rice. Everyone shares one big dessert. They love the evening.",
+    "text_uz": "Juma kuni Ben va uning uch do'sti restoranga boradi. Ularning soat yettiga broni bor. Mezbon ularni to'rt kishilik stolga olib boradi. Ular birinchi taom sifatida ikkita sho'rva va ikkita salat buyurtma qiladi. Asosiy taomga baliq va guruch buyurtma qiladi. Hamma bitta katta shirinlikni bo'lishadi. Ularga oqshom juda yoqadi.",
+    "key_vocabulary": [
+      "reservation",
+      "starter",
+      "share"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Four friends have dinner in a restaurant."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What time is the reservation?",
+        "answer": "Seven o'clock."
+      },
+      {
+        "q": "What do they share?",
+        "answer": "One big dessert."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Do they enjoy the evening?",
+        "answer": "Yes, they do."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U06_L07_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Do'stlar bilan restoran haqida 5 ta gap yozing (We'd like ...).",
+    "model_answer": "We'd like a table for four. We'd like two soups. We'd like fish and rice. We'd like water or juice. We'd like one dessert.",
+    "assessment_criteria": [
+      "Uses We'd like",
+      "Uses and / or"
+    ],
+    "common_mistakes": [
+      "two soup",
+      "table to four"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U06_L07_MC1",
+        "q": "We'd ___ a table for four.",
+        "options": [
+          "like",
+          "to like",
+          "likes",
+          "liking"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "We'd like."
+      },
+      {
+        "id": "A1_U06_L07_MC2",
+        "q": "A table ___ four, please.",
+        "options": [
+          "to",
+          "for",
+          "of",
+          "at"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "for + son."
+      },
+      {
+        "id": "A1_U06_L07_MC3",
+        "q": "We'd like two ___.",
+        "options": [
+          "soup's",
+          "soup",
+          "soups",
+          "a soup"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "2 - ko'plik."
+      },
+      {
+        "id": "A1_U06_L07_MC4",
+        "q": "Tea ___ coffee?",
+        "options": [
+          "and",
+          "so",
+          "but",
+          "or"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "tanlov - or."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U06_L07_FB1",
+        "sentence": "We'd ____ two teas.",
+        "answer": "like",
+        "explanation_uz": "We'd like."
+      },
+      {
+        "id": "A1_U06_L07_FB2",
+        "sentence": "A table ____ three.",
+        "answer": "for",
+        "explanation_uz": "for three."
+      },
+      {
+        "id": "A1_U06_L07_FB3",
+        "sentence": "Soup ____ salad?",
+        "answer": "or",
+        "explanation_uz": "tanlov - or."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U06_L07_SB1",
+        "words": [
+          "like",
+          "We'd",
+          "a",
+          "table",
+          "."
+        ],
+        "answer": "We'd like a table.",
+        "explanation_uz": "We'd like + a + ot."
+      },
+      {
+        "id": "A1_U06_L07_SB2",
+        "words": [
+          "four",
+          "for",
+          "table",
+          "A",
+          "."
+        ],
+        "answer": "A table for four.",
+        "explanation_uz": "A table for + son."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U06_L07_TR1",
+        "direction": "en-uz",
+        "source": "We'd like a table for four.",
+        "answer": "Biz to'rt kishilik stol xohlaymiz."
+      },
+      {
+        "id": "A1_U06_L07_TR2",
+        "direction": "uz-en",
+        "source": "Choy yoki qahva?",
+        "answer": "Tea or coffee?"
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U06_L07_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va nechta kishi ekanini yozing."
+    },
+    "speaking_task": {
+      "id": "A1_U06_L07_ST1",
+      "instruction_uz": "Stol band qiling va buyurtma bering."
+    },
+    "writing_task": {
+      "id": "A1_U06_L07_WT1",
+      "instruction_uz": "Restoran buyurtmasi yozing.",
+      "model_answer": "We'd like a table for four, please. We'd like two soups and two salads. We'd like fish and rice, and water, please."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U06_L07_RP1",
+      "scenario": "Booking a table",
+      "ai_role": "Host",
+      "learner_role": "You",
+      "goal": "Book a table for four",
+      "useful_expressions": [
+        "We'd like a table for ...",
+        "At seven.",
+        "Thank you."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Says the number",
+        "Says the time"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U06_L07_RP2",
+      "scenario": "Group order",
+      "ai_role": "Waiter",
+      "learner_role": "You",
+      "goal": "Order for four people",
+      "useful_expressions": [
+        "We'd like ...",
+        "Two ... and two ...",
+        "Tea or coffee?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Orders 3 items",
+        "Uses we'd like"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "table",
+      "book",
+      "reservation",
+      "group",
+      "both",
+      "share",
+      "starter",
+      "main course",
+      "dessert",
+      "everyone"
+    ],
+    "main_grammar": "We'd like + ot. A table for + son. and / or.",
+    "useful_expressions": [
+      "We'd like a table for ...",
+      "We'd like ...",
+      "Tea or coffee?"
+    ],
+    "checklist": [
+      "I can book a table",
+      "I can order for a group",
+      "I can use and / or"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write a group order.",
+    "Role-play booking a table with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-05"
+  },
+  "content_version": "0.1.0"
+}

@@ -1,0 +1,763 @@
+{
+  "lesson_id": "C1_U11_L01",
+  "level": "C1",
+  "unit_id": "C1_U11",
+  "lesson_number": 1,
+  "title_en": "Ellipsis Basics",
+  "title_uz": "Ellipsis asoslari",
+  "duration_minutes": 12,
+  "topic": "ellipsis in coordination and after auxiliaries",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: ellipsis in coordination and after auxiliaries",
+      "uz": "Grammatikani qo'llash: ellipsis in coordination and after auxiliaries"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U10_L08"
+  ],
+  "communication_outcome": "You can talk and write about: ellipsis in coordination and after auxiliaries.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U11_L01_V01",
+      "en": "ellipsis",
+      "ipa": "/ɪˈlɪpsɪs/",
+      "pronunciation_uz": "ilipsis",
+      "uz": "tushirib qoldirish",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "ellipsis in coordination and after auxiliaries",
+      "example_en": "Use ellipsis.",
+      "example_uz": "Ellipsisdan foydalaning.",
+      "collocations": "grammatical ellipsis",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L01_V02",
+      "en": "omit",
+      "ipa": "/əˈmɪt/",
+      "pronunciation_uz": "emit",
+      "uz": "tushirib qoldirmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "ellipsis in coordination and after auxiliaries",
+      "example_en": "Omit the subject.",
+      "example_uz": "Egani tushirmoq.",
+      "collocations": "omit words",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L01_V03",
+      "en": "repetition",
+      "ipa": "/ˌrepɪˈtɪʃn/",
+      "pronunciation_uz": "repitishn",
+      "uz": "takror",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "ellipsis in coordination and after auxiliaries",
+      "example_en": "Avoid repetition.",
+      "example_uz": "Takrordan qoching.",
+      "collocations": "needless repetition",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L01_V04",
+      "en": "redundant",
+      "ipa": "/rɪˈdʌndənt/",
+      "pronunciation_uz": "ridandent",
+      "uz": "ortiqcha",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "ellipsis in coordination and after auxiliaries",
+      "example_en": "A redundant word.",
+      "example_uz": "Ortiqcha so'z.",
+      "collocations": "entirely redundant",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L01_V05",
+      "en": "coordinate",
+      "ipa": "/kəʊˈɔːdɪneɪt/",
+      "pronunciation_uz": "koo-oodineyt",
+      "uz": "bog'lamoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "ellipsis in coordination and after auxiliaries",
+      "example_en": "Coordinate clauses.",
+      "example_uz": "Gaplarni bog'lamoq.",
+      "collocations": "coordinate with",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L01_V06",
+      "en": "auxiliary",
+      "ipa": "/ɔːɡˈzɪliəri/",
+      "pronunciation_uz": "oogzilieri",
+      "uz": "yordamchi",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "ellipsis in coordination and after auxiliaries",
+      "example_en": "An auxiliary verb.",
+      "example_uz": "Yordamchi fe'l.",
+      "collocations": "auxiliary verb",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L01_V07",
+      "en": "clause",
+      "ipa": "/klɔːz/",
+      "pronunciation_uz": "klooz",
+      "uz": "sodda gap",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "ellipsis in coordination and after auxiliaries",
+      "example_en": "A main clause.",
+      "example_uz": "Bosh gap.",
+      "collocations": "subordinate clause",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L01_V08",
+      "en": "concise",
+      "ipa": "/kənˈsaɪs/",
+      "pronunciation_uz": "kensays",
+      "uz": "ixcham",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "ellipsis in coordination and after auxiliaries",
+      "example_en": "A concise style.",
+      "example_uz": "Ixcham uslub.",
+      "collocations": "clear and concise",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L01_V09",
+      "en": "recoverable",
+      "ipa": "/rɪˈkʌvərəbl/",
+      "pronunciation_uz": "rikaverebl",
+      "uz": "tiklash mumkin",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "ellipsis in coordination and after auxiliaries",
+      "example_en": "Recoverable meaning.",
+      "example_uz": "Tiklash mumkin ma'no.",
+      "collocations": "easily recoverable",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L01_V10",
+      "en": "ambiguity",
+      "ipa": "/ˌæmbɪˈɡjuːəti/",
+      "pronunciation_uz": "ambigyuuiti",
+      "uz": "ikki ma'nolilik",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "ellipsis in coordination and after auxiliaries",
+      "example_en": "Cause ambiguity.",
+      "example_uz": "Noaniqlik tug'dirmoq.",
+      "collocations": "avoid ambiguity",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L01_V11",
+      "en": "stilted",
+      "ipa": "/ˈstɪltɪd/",
+      "pronunciation_uz": "stiltid",
+      "uz": "sun'iy",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "ellipsis in coordination and after auxiliaries",
+      "example_en": "A stilted sentence.",
+      "example_uz": "Sun'iy gap.",
+      "collocations": "sound stilted",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L01_V12",
+      "en": "streamline",
+      "ipa": "/ˈstriːmlaɪn/",
+      "pronunciation_uz": "striimlayn",
+      "uz": "soddalashtirmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "ellipsis in coordination and after auxiliaries",
+      "example_en": "Streamline the text.",
+      "example_uz": "Matnni soddalashtirmoq.",
+      "collocations": "streamline a process",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A writing tutor shows how to trim repetition.",
+    "context_uz": "Yozish repetitori takrorni qirqishni ko'rsatadi.",
+    "speakers": [
+      {
+        "name": "Tutor",
+        "role": "tutor"
+      },
+      {
+        "name": "Rana",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Tutor",
+        "en": "You wrote: She opened the door and she walked in.",
+        "uz": "Siz yozibsiz: She opened the door and she walked in."
+      },
+      {
+        "line": 2,
+        "speaker": "Rana",
+        "en": "Is it wrong?",
+        "uz": "Bu xatomi?"
+      },
+      {
+        "line": 3,
+        "speaker": "Tutor",
+        "en": "Not wrong, but stilted. Omit the second she.",
+        "uz": "Xato emas, lekin sun'iy. Ikkinchi she ni tushiring."
+      },
+      {
+        "line": 4,
+        "speaker": "Rana",
+        "en": "And I haven't finished, but she has finished?",
+        "uz": "Va I haven't finished, but she has finished-chi?"
+      },
+      {
+        "line": 5,
+        "speaker": "Tutor",
+        "en": "Drop the last word. Has stands for has finished.",
+        "uz": "Oxirgi so'zni tushiring. Has has finished o'rnini bosadi."
+      },
+      {
+        "line": 6,
+        "speaker": "Rana",
+        "en": "So ellipsis keeps the style concise.",
+        "uz": "Demak, ellipsis uslubni ixcham saqlaydi."
+      }
+    ],
+    "key_expressions": [
+      "You wrote: She opened the door and she walked in.",
+      "Not wrong, but stilted. Omit the second she.",
+      "Drop the last word. Has stands for has finished."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is omitted?",
+        "answer": "The second she."
+      },
+      {
+        "q": "What stands for has finished?",
+        "answer": "Has."
+      },
+      {
+        "q": "What does ellipsis keep concise?",
+        "answer": "The style."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G625",
+      "pattern": "ellipsis: omitting repeated words in coordinated clauses (She opened the door and [she] walked in) and after auxiliaries (I haven't finished, but she has [finished])",
+      "explanation_uz": "Ellipsis — takrorlanadigan so'zlarni tushirish. Bir xil ega: She opened the door and walked in. Yordamchi fe'ldan keyin: I can swim and she can too. Ma'no aniq bo'lsa tushiriladi.",
+      "forms": {
+        "positive": "She opened the door and walked in.",
+        "negative": "I haven't finished, but she has.",
+        "question": "Can you swim? I can."
+      },
+      "examples": [
+        {
+          "en": "She opened the door and walked in.",
+          "uz": "U eshikni ochdi va kirib ketdi."
+        },
+        {
+          "en": "I haven't finished, but she has.",
+          "uz": "Men tugatmadim, lekin u tugatdi."
+        },
+        {
+          "en": "He can drive and so can she.",
+          "uz": "U mashina haydaydi, u ham."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "She opened the door and she walked in.",
+          "correct": "She opened the door and walked in.",
+          "note_uz": "ega takrori."
+        },
+        {
+          "incorrect": "I haven't finished, but she has finished.",
+          "correct": "I haven't finished, but she has.",
+          "note_uz": "tushirish."
+        },
+        {
+          "incorrect": "He can drive and so can she drive.",
+          "correct": "He can drive and so can she.",
+          "note_uz": "tushirish."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "door / opened / she / the / and / walked / in",
+          "answer": "she opened the door and walked in"
+        },
+        {
+          "prompt": "finished / haven't / I / but / has / she",
+          "answer": "i haven't finished but she has"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Is it wrong? And I haven't finished, but she has finished? So ellipsis keeps the style concise.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p03_a.zip",
+      "file": "C1_U11_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Omit?",
+        "options": [
+          "Walked",
+          "Second she",
+          "Door",
+          "In"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "second she."
+      },
+      {
+        "q": "Has means?",
+        "options": [
+          "Has slept",
+          "Has run",
+          "Has finished",
+          "Has left"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "has finished."
+      },
+      {
+        "q": "Result?",
+        "options": [
+          "Rude",
+          "Longer",
+          "Wrong",
+          "Concise"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "concise."
+      },
+      {
+        "q": "Old style?",
+        "options": [
+          "Stilted",
+          "Short",
+          "Natural",
+          "Poetic"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "stilted."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "She opened the door and walked in.",
+        "uz": "U eshikni ochdi va kirib ketdi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "You wrote: She opened the door and she walked in.",
+      "She opened ... and walked ...",
+      "I haven't, but she has."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What is omitted?",
+        "model_answer": "The second she."
+      },
+      {
+        "q": "What stands for has finished?",
+        "model_answer": "Has."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: trim repetition with ellipsis"
+  },
+  "reading": {
+    "title": "Leaving Words Out",
+    "text_en": "Ellipsis allows English to omit words that the listener can recover from context. In coordinated clauses with the same subject, the second subject is usually dropped, as in she opened the door and walked in. After an auxiliary, the main verb phrase can disappear: I haven't finished, but she has. The key rule is recoverability, because if the omitted words are unclear the result is ambiguous. Ellipsis is also typical of spoken replies, where speakers say simply because I wanted to rather than repeating the whole clause. In formal writing it promotes economy and rhythm, yet it should never be pushed so far that the reader is forced to guess what has been left out.",
+    "text_uz": "Ellipsis ingliz tiliga kontekstdan tiklash mumkin bo'lgan so'zlarni tushirib qoldirishga imkon beradi. Bir xil ega bilan bog'langan gaplarda ikkinchi ega odatda tushiriladi, masalan, she opened the door and walked in. Yordamchi fe'ldan keyin asosiy fe'l iborasi yo'qolishi mumkin: I haven't finished, but she has. Asosiy qoida tiklanuvchanlik, chunki tushirilgan so'zlar noaniq bo'lsa, natija ikki ma'noli bo'ladi. Ellipsis og'zaki javoblarga ham xos, unda so'zlovchilar butun gapni takrorlash o'rniga oddiygina because I wanted to deyishadi. Rasmiy yozuvda u tejamkorlik va ritmni ta'minlaydi, lekin uni o'quvchi nima tushirib qoldirilganini taxmin qilishga majbur bo'ladigan darajaga olib bormaslik kerak.",
+    "key_vocabulary": [
+      "recover",
+      "drop",
+      "ambiguous"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Leaving words out."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What can the listener do with omitted words?",
+        "answer": "Recover them."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What is the key rule?",
+        "answer": "Recoverability."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p07.zip",
+      "file": "C1_U11_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Shorten 5 sentences using ellipsis.",
+    "model_answer": "She opened the door and walked in. I haven't finished, but she has. He can drive and so can she. They arrived late and left early. I'd like to help, and I will.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "She opened the door and she walked in.",
+      "I haven't finished, but she has finished."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U11_L01_MC1",
+        "q": "She opened the door and ___ in.",
+        "options": [
+          "she walked",
+          "walked",
+          "she did walk",
+          "did"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "omit subject."
+      },
+      {
+        "id": "C1_U11_L01_MC2",
+        "q": "I haven't, but she ___.",
+        "options": [
+          "did",
+          "has finished it",
+          "has",
+          "does"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "has."
+      },
+      {
+        "id": "C1_U11_L01_MC3",
+        "q": "He can swim and so ___ she.",
+        "options": [
+          "is",
+          "does",
+          "has",
+          "can"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "can."
+      },
+      {
+        "id": "C1_U11_L01_MC4",
+        "q": "They arrived late and ___ early.",
+        "options": [
+          "left",
+          "did left",
+          "they left",
+          "leaving to"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "omit subject."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U11_L01_FB1",
+        "sentence": "She opened the door and ____ in. (walked)",
+        "answer": "walked",
+        "explanation_uz": "walked."
+      },
+      {
+        "id": "C1_U11_L01_FB2",
+        "sentence": "I haven't, but she ____. (has)",
+        "answer": "has",
+        "explanation_uz": "has."
+      },
+      {
+        "id": "C1_U11_L01_FB3",
+        "sentence": "He can and so ____ she. (can)",
+        "answer": "can",
+        "explanation_uz": "can."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U11_L01_SB1",
+        "words": [
+          "She",
+          "opened",
+          "the",
+          "door",
+          "and",
+          "walked",
+          "in",
+          "."
+        ],
+        "answer": "She opened the door and walked in.",
+        "explanation_uz": "ellipsis"
+      },
+      {
+        "id": "C1_U11_L01_SB2",
+        "words": [
+          "I",
+          "haven't",
+          "finished",
+          "but",
+          "she",
+          "has",
+          "."
+        ],
+        "answer": "I haven't finished but she has.",
+        "explanation_uz": "auxiliary"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U11_L01_TR1",
+        "direction": "en-uz",
+        "source": "I haven't finished, but she has.",
+        "answer": "Men tugatmadim, lekin u tugatdi."
+      },
+      {
+        "id": "C1_U11_L01_TR2",
+        "direction": "uz-en",
+        "source": "U eshikni ochdi va kirib ketdi.",
+        "answer": "She opened the door and walked in."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U11_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U11_L01_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U11_L01_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "She opened the door and walked in."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U11_L01_RP1",
+      "scenario": "Tutorial",
+      "ai_role": "Tutor",
+      "learner_role": "You",
+      "goal": "Trim repetition",
+      "useful_expressions": [
+        "omit the subject",
+        "has stands for",
+        "recoverable"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U11_L01_RP2",
+      "scenario": "Tutorial",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I see",
+        "that is shorter",
+        "let me try"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "keen"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "ellipsis",
+      "omit",
+      "repetition",
+      "redundant",
+      "coordinate",
+      "auxiliary",
+      "clause",
+      "concise",
+      "recoverable",
+      "ambiguity",
+      "stilted",
+      "streamline"
+    ],
+    "main_grammar": "ellipsis in coordination and after auxiliaries.",
+    "useful_expressions": [
+      "She opened ... and walked ...",
+      "I haven't, but she has.",
+      "He can and so can she."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

@@ -1,0 +1,763 @@
+{
+  "lesson_id": "C1_U19_L05",
+  "level": "C1",
+  "unit_id": "C1_U19",
+  "lesson_number": 5,
+  "title_en": "Register Shifts",
+  "title_uz": "Uslub almashinuvi",
+  "duration_minutes": 12,
+  "topic": "register shifts",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: register shifts",
+      "uz": "Grammatikani qo'llash: register shifts"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U19_L04"
+  ],
+  "communication_outcome": "You can talk and write about: register shifts.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U19_L05_V01",
+      "en": "register",
+      "ipa": "/ˈredʒɪstə/",
+      "pronunciation_uz": "rejista",
+      "uz": "til uslubi",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "register shifts",
+      "example_en": "Formal register.",
+      "example_uz": "Rasmiy uslub.",
+      "collocations": "shift register",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U19_L05_V02",
+      "en": "formal",
+      "ipa": "/ˈfɔːml/",
+      "pronunciation_uz": "formal",
+      "uz": "rasmiy",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "register shifts",
+      "example_en": "Formal language.",
+      "example_uz": "Rasmiy til.",
+      "collocations": "formal tone",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U19_L05_V03",
+      "en": "informal",
+      "ipa": "/ɪnˈfɔːml/",
+      "pronunciation_uz": "informal",
+      "uz": "norasmiy",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "register shifts",
+      "example_en": "Informal chat.",
+      "example_uz": "Norasmiy suhbat.",
+      "collocations": "informal style",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U19_L05_V04",
+      "en": "enquire",
+      "ipa": "/ɪnˈkwaɪə/",
+      "pronunciation_uz": "inkvayer",
+      "uz": "so'ramoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "register shifts",
+      "example_en": "Enquire about prices.",
+      "example_uz": "Narxlar haqida so'ramoq.",
+      "collocations": "enquire about",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U19_L05_V05",
+      "en": "ascertain",
+      "ipa": "/ˌæsəˈteɪn/",
+      "pronunciation_uz": "esetteyn",
+      "uz": "aniqlamoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "register shifts",
+      "example_en": "Ascertain the facts.",
+      "example_uz": "Faktlarni aniqlamoq.",
+      "collocations": "ascertain the cause",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U19_L05_V06",
+      "en": "postpone",
+      "ipa": "/pəˈspəʊn/",
+      "pronunciation_uz": "pespoun",
+      "uz": "qoldirmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "register shifts",
+      "example_en": "Postpone the meeting.",
+      "example_uz": "Uchrashuvni qoldirmoq.",
+      "collocations": "postpone indefinitely",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U19_L05_V07",
+      "en": "contraction",
+      "ipa": "/kənˈtrækʃn/",
+      "pronunciation_uz": "kentrekshn",
+      "uz": "qisqartma",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "register shifts",
+      "example_en": "Use a contraction.",
+      "example_uz": "Qisqartmadan foydalanmoq.",
+      "collocations": "avoid contractions",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U19_L05_V08",
+      "en": "phrasal verb",
+      "ipa": "/ˈfreɪzl vɜːb/",
+      "pronunciation_uz": "freyzl verb",
+      "uz": "frazali fe'l",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "register shifts",
+      "example_en": "A phrasal verb.",
+      "example_uz": "Frazali fe'l.",
+      "collocations": "common phrasal verb",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U19_L05_V09",
+      "en": "courteous",
+      "ipa": "/ˈkɜːtiəs/",
+      "pronunciation_uz": "kyortiies",
+      "uz": "xushmuomala",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "register shifts",
+      "example_en": "A courteous reply.",
+      "example_uz": "Xushmuomala javob.",
+      "collocations": "courteous tone",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U19_L05_V10",
+      "en": "casual",
+      "ipa": "/ˈkæʒuəl/",
+      "pronunciation_uz": "kejuel",
+      "uz": "beparvo",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "register shifts",
+      "example_en": "Casual language.",
+      "example_uz": "Beparvo til.",
+      "collocations": "casual conversation",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U19_L05_V11",
+      "en": "adapt",
+      "ipa": "/əˈdæpt/",
+      "pronunciation_uz": "edept",
+      "uz": "moslashmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "register shifts",
+      "example_en": "Adapt your style.",
+      "example_uz": "Uslubingizni moslang.",
+      "collocations": "adapt to the audience",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U19_L05_V12",
+      "en": "audience",
+      "ipa": "/ˈɔːdiəns/",
+      "pronunciation_uz": "odiens",
+      "uz": "auditoriya",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "register shifts",
+      "example_en": "Know your audience.",
+      "example_uz": "Auditoriyangizni biling.",
+      "collocations": "target audience",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A student rewrites a casual message into a formal one.",
+    "context_uz": "Talaba norasmiy xabarni rasmiyga o'zgartiradi.",
+    "speakers": [
+      {
+        "name": "Mira",
+        "role": "student"
+      },
+      {
+        "name": "Prof. Hall",
+        "role": "tutor"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Mira",
+        "en": "I wrote: Can you tell me when the exam is? Is that too casual?",
+        "uz": "Yozdim: Imtihon qachonligini ayta olasizmi? Bu juda beparvomi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Prof. Hall",
+        "en": "For a tutor, I would like to enquire about the exam date is better.",
+        "uz": "Ustoz uchun imtihon sanasi haqida so'ramoqchiman yaxshiroq."
+      },
+      {
+        "line": 3,
+        "speaker": "Mira",
+        "en": "So I replace put off with postpone and drop the contractions.",
+        "uz": "Demak, put off ni postpone bilan almashtiraman va qisqartmalarni tashlayman."
+      },
+      {
+        "line": 4,
+        "speaker": "Prof. Hall",
+        "en": "Exactly. Adapt your style to the audience.",
+        "uz": "Aynan. Uslubingizni auditoriyaga moslang."
+      },
+      {
+        "line": 5,
+        "speaker": "Mira",
+        "en": "With friends I can stay casual and just check the plan.",
+        "uz": "Do'stlar bilan beparvo qolib, rejani shunchaki tekshirishim mumkin."
+      },
+      {
+        "line": 6,
+        "speaker": "Prof. Hall",
+        "en": "Yes. Being courteous works in both registers.",
+        "uz": "Ha. Xushmuomalalik ikkala uslubda ham ishlaydi."
+      }
+    ],
+    "key_expressions": [
+      "I wrote: Can you tell me when the exam is? Is that too casual?",
+      "So I replace put off with postpone and drop the contractions.",
+      "With friends I can stay casual and just check the plan."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What does Mira rewrite?",
+        "answer": "A casual message."
+      },
+      {
+        "q": "What replaces put off?",
+        "answer": "Postpone."
+      },
+      {
+        "q": "What works in both?",
+        "answer": "Courtesy."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G693",
+      "pattern": "shifting between formal and informal register: replacing phrasal verbs with formal verbs, contractions, tone for audience; phrases such as I would like to enquire, just checking, could you possibly",
+      "explanation_uz": "Register - til darajasi. Norasmiy: find out, put off, get back to. Rasmiy: ascertain, postpone, respond. Auditoriyaga moslang. Ikki uslubni bilish sizni moslashuvchan qiladi.",
+      "forms": {
+        "positive": "I would like to enquire about the schedule.",
+        "negative": "I do not wish to cause inconvenience.",
+        "question": "Could you possibly confirm the date?"
+      },
+      "examples": [
+        {
+          "en": "I would like to enquire about the schedule.",
+          "uz": "Jadval haqida so'ramoqchiman."
+        },
+        {
+          "en": "Could you possibly confirm the date?",
+          "uz": "Sanani tasdiqlay olasizmi?"
+        },
+        {
+          "en": "Just checking, is Friday still on?",
+          "uz": "Shunchaki tekshiryapman, juma kuni o'z kuchidami?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I would like enquire about it.",
+          "correct": "I would like to enquire about it.",
+          "note_uz": "to."
+        },
+        {
+          "incorrect": "Could you possibly to confirm?",
+          "correct": "Could you possibly confirm?",
+          "note_uz": "to yo'q."
+        },
+        {
+          "incorrect": "We will put off it.",
+          "correct": "We will put it off.",
+          "note_uz": "put it off."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "would / enquire / like / to / I",
+          "answer": "I would like to enquire"
+        },
+        {
+          "prompt": "possibly / you / could / confirm",
+          "answer": "could you possibly confirm"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "For a tutor, I would like to enquire about the exam date is better. Exactly. Adapt your style to the audience. Yes. Being courteous works in both registers.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p05_a.zip",
+      "file": "C1_U19_L05_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Who is the audience?",
+        "options": [
+          "A friend",
+          "A tutor",
+          "A pet",
+          "A child"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "tutor."
+      },
+      {
+        "q": "Replace put off with?",
+        "options": [
+          "Skip",
+          "Run",
+          "Postpone",
+          "Eat"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "postpone."
+      },
+      {
+        "q": "Drop?",
+        "options": [
+          "Dates",
+          "Verbs",
+          "Names",
+          "Contractions"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "contractions."
+      },
+      {
+        "q": "Both registers need?",
+        "options": [
+          "Courtesy",
+          "Length",
+          "Slang",
+          "Speed"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "courtesy."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "I would like to enquire about the schedule.",
+        "uz": "Jadval haqida so'ramoqchiman."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "I wrote: Can you tell me when the exam is? Is that too casual?",
+      "I would like to enquire.",
+      "Could you possibly confirm?"
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What does Mira rewrite?",
+        "model_answer": "A casual message."
+      },
+      {
+        "q": "What replaces put off?",
+        "model_answer": "Postpone."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: choose the right register"
+  },
+  "reading": {
+    "title": "Choosing the Right Register",
+    "text_en": "Register is the level of formality a speaker chooses for a particular audience. Formal English prefers single verbs such as postpone and ascertain to phrasal verbs like put off and find out, and avoids contractions. Informal English is relaxed and direct. Effective communicators adapt their style quickly, remaining courteous whether they write to a professor or text a friend. A job application, for instance, calls for a polished and restrained tone, whereas a message to a close friend allows humour and shortcuts. The ability to shift between these styles smoothly, without sounding either stiff or careless, is a mark of real linguistic maturity and social awareness.",
+    "text_uz": "Register - so'zlovchi ma'lum auditoriya uchun tanlagan rasmiylik darajasi. Rasmiy ingliz tili put off va find out kabi frazali fe'llar o'rniga postpone va ascertain kabi yagona fe'llarni afzal ko'radi va qisqartmalardan qochadi. Norasmiy ingliz tili erkin va to'g'ridan-to'g'ri. Samarali muloqotchilar uslubini tez moslashtiradi, professorga yozsa ham, do'stga xabar yuborsa ham xushmuomala qoladi. Masalan, ishga ariza sayqallangan va vazmin ohangni talab qiladi, yaqin do'stga xabar esa hazil va qisqartmalarga yo'l qo'yadi. Bu uslublar orasida qotib qolmasdan ham, beparvo bo'lmasdan ham silliq o'ta olish chinakam til yetukligi va ijtimoiy ongning belgisidir.",
+    "key_vocabulary": [
+      "formality",
+      "single verbs",
+      "courteous"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Register."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What is register?",
+        "answer": "The level of formality."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What does formal English avoid?",
+        "answer": "Contractions."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p12.zip",
+      "file": "C1_U19_L05_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 5 sentences about formal and informal style.",
+    "model_answer": "I would like to enquire about the date. Please postpone the meeting. Informal English is relaxed. Adapt your style to the audience. Always be courteous.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "I would like enquire about it.",
+      "Could you possibly to confirm?"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U19_L05_MC1",
+        "q": "I would like to ___ about it.",
+        "options": [
+          "enquired to",
+          "enquire",
+          "enquiring",
+          "enquiry"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "enquire."
+      },
+      {
+        "id": "C1_U19_L05_MC2",
+        "q": "Please ___ the meeting.",
+        "options": [
+          "put off it",
+          "to postpone",
+          "postpone",
+          "postponing"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "postpone."
+      },
+      {
+        "id": "C1_U19_L05_MC3",
+        "q": "Know your ___.",
+        "options": [
+          "audio",
+          "auditor",
+          "attend",
+          "audience"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "audience."
+      },
+      {
+        "id": "C1_U19_L05_MC4",
+        "q": "Formal style avoids ___.",
+        "options": [
+          "contractions",
+          "verbs",
+          "dates",
+          "nouns"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "contractions."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U19_L05_FB1",
+        "sentence": "I would like to ____. (enquire)",
+        "answer": "enquire",
+        "explanation_uz": "enquire."
+      },
+      {
+        "id": "C1_U19_L05_FB2",
+        "sentence": "Please ____ the event. (postpone)",
+        "answer": "postpone",
+        "explanation_uz": "postpone."
+      },
+      {
+        "id": "C1_U19_L05_FB3",
+        "sentence": "Know your ____. (audience)",
+        "answer": "audience",
+        "explanation_uz": "audience."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U19_L05_SB1",
+        "words": [
+          "I",
+          "would",
+          "like",
+          "to",
+          "enquire",
+          "about",
+          "it",
+          "."
+        ],
+        "answer": "I would like to enquire about it.",
+        "explanation_uz": "formal"
+      },
+      {
+        "id": "C1_U19_L05_SB2",
+        "words": [
+          "Could",
+          "you",
+          "possibly",
+          "confirm",
+          "the",
+          "date",
+          "?"
+        ],
+        "answer": "Could you possibly confirm the date?",
+        "explanation_uz": "polite"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U19_L05_TR1",
+        "direction": "en-uz",
+        "source": "Please adapt your style to the audience.",
+        "answer": "Iltimos, uslubingizni auditoriyaga moslang."
+      },
+      {
+        "id": "C1_U19_L05_TR2",
+        "direction": "uz-en",
+        "source": "Uchrashuvni qoldirmoqchiman.",
+        "answer": "I would like to postpone the meeting."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U19_L05_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U19_L05_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U19_L05_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "I would like to enquire about the date."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U19_L05_RP1",
+      "scenario": "University",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Write formally",
+      "useful_expressions": [
+        "I would like to enquire",
+        "postpone",
+        "could you possibly"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U19_L05_RP2",
+      "scenario": "University",
+      "ai_role": "Tutor",
+      "learner_role": "You",
+      "goal": "Advise on register",
+      "useful_expressions": [
+        "audience",
+        "courteous",
+        "contractions"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "helpful"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "register",
+      "formal",
+      "informal",
+      "enquire",
+      "ascertain",
+      "postpone",
+      "contraction",
+      "phrasal verb",
+      "courteous",
+      "casual",
+      "adapt",
+      "audience"
+    ],
+    "main_grammar": "shifting register.",
+    "useful_expressions": [
+      "I would like to enquire.",
+      "Could you possibly confirm?",
+      "Adapt to the audience."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

@@ -1,0 +1,730 @@
+{
+  "lesson_id": "A1_U10_L01",
+  "level": "A1",
+  "unit_id": "A1_U10",
+  "lesson_number": 1,
+  "title_en": "Twenty, Thirty, Forty...",
+  "title_uz": "Yigirma, o'ttiz, qirq...",
+  "duration_minutes": 12,
+  "topic": "Numbers 20 to 100",
+  "learning_objectives": [
+    {
+      "en": "Say numbers 20-100",
+      "uz": "20 dan 100 gacha sonlarni aytish"
+    },
+    {
+      "en": "Tell 13 from 30",
+      "uz": "13 va 30 ni farqlash"
+    },
+    {
+      "en": "Say prices with numbers",
+      "uz": "Narxlarni sonlar bilan aytish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U09_L08"
+  ],
+  "communication_outcome": "You can say and understand numbers from 20 to 100.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U10_L01_V01",
+      "en": "twenty",
+      "ipa": "/ˈtwenti/",
+      "pronunciation_uz": "tventi",
+      "uz": "yigirma",
+      "part_of_speech": "number",
+      "level": "A1",
+      "topic": "Numbers 20 to 100",
+      "example_en": "It costs twenty dollars.",
+      "example_uz": "U yigirma dollar turadi.",
+      "collocations": "twenty-one",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L01_V02",
+      "en": "thirty",
+      "ipa": "/ˈθɜːti/",
+      "pronunciation_uz": "seeti",
+      "uz": "o'ttiz",
+      "part_of_speech": "number",
+      "level": "A1",
+      "topic": "Numbers 20 to 100",
+      "example_en": "I'm thirty years old.",
+      "example_uz": "Men o'ttiz yoshdaman.",
+      "collocations": "thirty minutes",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L01_V03",
+      "en": "forty",
+      "ipa": "/ˈfɔːti/",
+      "pronunciation_uz": "footi",
+      "uz": "qirq",
+      "part_of_speech": "number",
+      "level": "A1",
+      "topic": "Numbers 20 to 100",
+      "example_en": "The bag is forty dollars.",
+      "example_uz": "Sumka qirq dollar.",
+      "collocations": "forty people",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L01_V04",
+      "en": "fifty",
+      "ipa": "/ˈfɪfti/",
+      "pronunciation_uz": "fifti",
+      "uz": "ellik",
+      "part_of_speech": "number",
+      "level": "A1",
+      "topic": "Numbers 20 to 100",
+      "example_en": "Fifty students are here.",
+      "example_uz": "Bu yerda ellikta talaba bor.",
+      "collocations": "fifty cents",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L01_V05",
+      "en": "sixty",
+      "ipa": "/ˈsɪksti/",
+      "pronunciation_uz": "siksti",
+      "uz": "oltmish",
+      "part_of_speech": "number",
+      "level": "A1",
+      "topic": "Numbers 20 to 100",
+      "example_en": "Sixty minutes is one hour.",
+      "example_uz": "Oltmish daqiqa bir soat.",
+      "collocations": "sixty dollars",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L01_V06",
+      "en": "seventy",
+      "ipa": "/ˈsevnti/",
+      "pronunciation_uz": "sevnti",
+      "uz": "yetmish",
+      "part_of_speech": "number",
+      "level": "A1",
+      "topic": "Numbers 20 to 100",
+      "example_en": "The coat is seventy dollars.",
+      "example_uz": "Palto yetmish dollar.",
+      "collocations": "seventy-five",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L01_V07",
+      "en": "eighty",
+      "ipa": "/ˈeɪti/",
+      "pronunciation_uz": "eyti",
+      "uz": "sakson",
+      "part_of_speech": "number",
+      "level": "A1",
+      "topic": "Numbers 20 to 100",
+      "example_en": "He is eighty years old.",
+      "example_uz": "U sakson yoshda.",
+      "collocations": "eighty percent",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L01_V08",
+      "en": "ninety",
+      "ipa": "/ˈnaɪnti/",
+      "pronunciation_uz": "nayinti",
+      "uz": "to'qson",
+      "part_of_speech": "number",
+      "level": "A1",
+      "topic": "Numbers 20 to 100",
+      "example_en": "Ninety people came.",
+      "example_uz": "To'qson kishi keldi.",
+      "collocations": "ninety-nine",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L01_V09",
+      "en": "hundred",
+      "ipa": "/ˈhʌndrəd/",
+      "pronunciation_uz": "handred",
+      "uz": "yuz",
+      "part_of_speech": "number",
+      "level": "A1",
+      "topic": "Numbers 20 to 100",
+      "example_en": "One hundred dollars.",
+      "example_uz": "Yuz dollar.",
+      "collocations": "a hundred",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L01_V10",
+      "en": "number",
+      "ipa": "/ˈnʌmbə/",
+      "pronunciation_uz": "namber",
+      "uz": "son, raqam",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Numbers 20 to 100",
+      "example_en": "What's your phone number?",
+      "example_uz": "Telefon raqamingiz nima?",
+      "collocations": "a big number",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A student asks a teacher about numbers.",
+    "context_uz": "Talaba o'qituvchidan sonlar haqida so'ramoqda.",
+    "speakers": [
+      {
+        "name": "Teacher",
+        "role": "teacher"
+      },
+      {
+        "name": "Jasur",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Teacher",
+        "en": "Jasur, count from twenty to sixty, please.",
+        "uz": "Jasur, iltimos, yigirmadan oltmishgacha sana."
+      },
+      {
+        "line": 2,
+        "speaker": "Jasur",
+        "en": "Twenty, thirty, forty, fifty, sixty.",
+        "uz": "Yigirma, o'ttiz, qirq, ellik, oltmish."
+      },
+      {
+        "line": 3,
+        "speaker": "Teacher",
+        "en": "Good. Is this thirteen or thirty?",
+        "uz": "Yaxshi. Bu o'n uchmi yoki o'ttizmi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Jasur",
+        "en": "It's thirty. The stress is on the first part.",
+        "uz": "O'ttiz. Urg'u birinchi qismda."
+      },
+      {
+        "line": 5,
+        "speaker": "Teacher",
+        "en": "Right. How much is this book?",
+        "uz": "To'g'ri. Bu kitob qancha?"
+      },
+      {
+        "line": 6,
+        "speaker": "Jasur",
+        "en": "It's forty-five dollars.",
+        "uz": "U qirq besh dollar."
+      },
+      {
+        "line": 7,
+        "speaker": "Teacher",
+        "en": "And that pen?",
+        "uz": "U ruchka-chi?"
+      },
+      {
+        "line": 8,
+        "speaker": "Jasur",
+        "en": "It's twenty-two dollars.",
+        "uz": "U yigirma ikki dollar."
+      }
+    ],
+    "key_expressions": [
+      "Count from twenty to sixty.",
+      "Thirteen or thirty?",
+      "How much is this?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What numbers does Jasur count?",
+        "answer": "Twenty to sixty."
+      },
+      {
+        "q": "How much is the book?",
+        "answer": "Forty-five dollars."
+      },
+      {
+        "q": "How much is the pen?",
+        "answer": "Twenty-two dollars."
+      }
+    ],
+    "shadowing_task": "Say: twenty, thirty, forty, fifty, sixty."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G073",
+      "pattern": "Tens: twenty, thirty... ninety. Compound: twenty-one, thirty-five (hyphen).",
+      "explanation_uz": "Onlik sonlar: 20 twenty, 30 thirty, 40 forty (u yo'q!), 50 fifty, 60 sixty, 70 seventy, 80 eighty, 90 ninety, 100 a hundred. Qo'shma: twenty-one, thirty-five (defis bilan). 13-19 va 30-90 ni farqlang: thirTEEN (urg'u oxirida) va THIRty (urg'u boshida). 'forty' - u harfisiz (four emas).",
+      "forms": {
+        "positive": "It's twenty-five dollars.",
+        "negative": "It isn't forty dollars.",
+        "question": "How much is it? What's the number?"
+      },
+      "examples": [
+        {
+          "en": "It's thirty dollars.",
+          "uz": "U o'ttiz dollar."
+        },
+        {
+          "en": "I have fifty dollars.",
+          "uz": "Menda ellik dollar bor."
+        },
+        {
+          "en": "It's sixty-four dollars.",
+          "uz": "U oltmish to'rt dollar."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "fourty",
+          "correct": "forty",
+          "note_uz": "'forty' - u harfisiz."
+        },
+        {
+          "incorrect": "twenty one",
+          "correct": "twenty-one",
+          "note_uz": "Defis kerak."
+        },
+        {
+          "incorrect": "thirteen = thirty",
+          "correct": "thirteen (13) / thirty (30)",
+          "note_uz": "Urg'u farqlanadi."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "20+5",
+          "answer": "twenty-five"
+        },
+        {
+          "prompt": "40+7",
+          "answer": "forty-seven"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "The shop has many prices. The shirt is twenty-five dollars. The shoes are fifty-five dollars. The jacket is seventy-eight dollars. The bag is ninety-nine dollars.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U10_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "How much is the shirt?",
+        "options": [
+          "twenty-five",
+          "ninety-nine",
+          "fifty-five",
+          "seventy-eight"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Shirt 25."
+      },
+      {
+        "q": "How much are the shoes?",
+        "options": [
+          "twenty-five",
+          "fifty-five",
+          "ninety-nine",
+          "seventy-eight"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Shoes 55."
+      },
+      {
+        "q": "What is ninety-nine dollars?",
+        "options": [
+          "the shoes",
+          "the jacket",
+          "the bag",
+          "the shirt"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Bag 99."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "ninety-nine",
+        "uz": "to'qson to'qqiz"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Twenty-five dollars.",
+      "Forty-seven.",
+      "Fifty-five.",
+      "Seventy-eight.",
+      "Ninety-nine."
+    ],
+    "pronunciation_focus": "'thirty' va 'thirteen': THIR-ty (boshda), thir-TEEN (oxirida). 'forty' - FOO-ti.",
+    "question_answer": [
+      {
+        "q": "How much is it? ($45)",
+        "model_answer": "It's forty-five dollars."
+      },
+      {
+        "q": "What's 60 + 20?",
+        "model_answer": "Eighty."
+      }
+    ],
+    "sentence_construction": [
+      "Count by tens.",
+      "Say 5 prices."
+    ],
+    "short_monologue": "Say your age, phone number digits and 3 prices.",
+    "ai_tutor_conversation": "The AI tutor says numbers. Repeat them."
+  },
+  "reading": {
+    "title": "Prices Today",
+    "text_en": "In a small shop there are many prices. The shirt is twenty-five dollars. The shoes are fifty-five dollars. The jacket is seventy-eight dollars. The most expensive thing is the bag. It is ninety-nine dollars. Sara has one hundred dollars and buys the shirt and the shoes.",
+    "text_uz": "Kichik do'konda narxlar ko'p. Ko'ylak yigirma besh dollar. Poyabzal ellik besh dollar. Kurtka yetmish sakkiz dollar. Eng qimmat narsa - sumka. U to'qson to'qqiz dollar. Saraning yuz dollari bor va u ko'ylak hamda poyabzal sotib oladi.",
+    "key_vocabulary": [
+      "expensive",
+      "many",
+      "small"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Prices in a shop."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "How much is the jacket?",
+        "answer": "Seventy-eight dollars."
+      },
+      {
+        "q": "What does Sara buy?",
+        "answer": "The shirt and the shoes."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Why can Sara buy them?",
+        "answer": "She has a hundred dollars."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U10_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "5 ta narxni so'z bilan yozing.",
+    "model_answer": "The shirt is twenty dollars. The shoes are forty-five dollars. The bag is sixty dollars. The hat is thirty dollars. The jacket is ninety dollars.",
+    "assessment_criteria": [
+      "Numbers spelled correctly",
+      "Uses hyphens"
+    ],
+    "common_mistakes": [
+      "fourty",
+      "twenty one"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U10_L01_MC1",
+        "q": "30 is ___.",
+        "options": [
+          "thirty",
+          "three",
+          "thirteen",
+          "thirdy"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "30 - thirty."
+      },
+      {
+        "id": "A1_U10_L01_MC2",
+        "q": "40 is ___.",
+        "options": [
+          "for ty",
+          "forty",
+          "fourty",
+          "fortie"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "forty."
+      },
+      {
+        "id": "A1_U10_L01_MC3",
+        "q": "45 is ___.",
+        "options": [
+          "four-five",
+          "fourty-five",
+          "forty-five",
+          "forty five"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "forty-five."
+      },
+      {
+        "id": "A1_U10_L01_MC4",
+        "q": "90 is ___.",
+        "options": [
+          "nineteen",
+          "nine",
+          "ninty",
+          "ninety"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "ninety."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U10_L01_FB1",
+        "sentence": "20 + 30 = ____",
+        "answer": "fifty",
+        "explanation_uz": "50."
+      },
+      {
+        "id": "A1_U10_L01_FB2",
+        "sentence": "6 x 10 = ____",
+        "answer": "sixty",
+        "explanation_uz": "60."
+      },
+      {
+        "id": "A1_U10_L01_FB3",
+        "sentence": "100 - 10 = ____",
+        "answer": "ninety",
+        "explanation_uz": "90."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U10_L01_SB1",
+        "words": [
+          "is",
+          "It",
+          "sixty",
+          "dollars",
+          "."
+        ],
+        "answer": "It is sixty dollars.",
+        "explanation_uz": "It + is + narx."
+      },
+      {
+        "id": "A1_U10_L01_SB2",
+        "words": [
+          "costs",
+          "It",
+          "fifty",
+          "."
+        ],
+        "answer": "It costs fifty.",
+        "explanation_uz": "cost = turmoq."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U10_L01_TR1",
+        "direction": "en-uz",
+        "source": "It's seventy dollars.",
+        "answer": "U yetmish dollar."
+      },
+      {
+        "id": "A1_U10_L01_TR2",
+        "direction": "uz-en",
+        "source": "Menda qirq dollar bor.",
+        "answer": "I have forty dollars."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U10_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va sonlarni yozing."
+    },
+    "speaking_task": {
+      "id": "A1_U10_L01_ST1",
+      "instruction_uz": "Sonlarni 20 dan 100 gacha sanang."
+    },
+    "writing_task": {
+      "id": "A1_U10_L01_WT1",
+      "instruction_uz": "Narxlarni so'z bilan yozing.",
+      "model_answer": "The shirt is twenty dollars. The bag is fifty dollars."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U10_L01_RP1",
+      "scenario": "Price game",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Say 5 prices",
+      "useful_expressions": [
+        "It's ...",
+        "How much ...?",
+        "dollars"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 prices",
+        "clear numbers"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U10_L01_RP2",
+      "scenario": "Phone numbers",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Exchange numbers",
+      "useful_expressions": [
+        "My number is ...",
+        "What's yours?",
+        "Repeat, please"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "said digits",
+        "asked 1 question"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "twenty",
+      "thirty",
+      "forty",
+      "fifty",
+      "sixty",
+      "seventy",
+      "eighty",
+      "ninety",
+      "hundred",
+      "number"
+    ],
+    "main_grammar": "20-100: twenty...ninety, hundred. thirteen vs thirty.",
+    "useful_expressions": [
+      "Twenty-five dollars.",
+      "Fifty-five.",
+      "Ninety-nine."
+    ],
+    "checklist": [
+      "I can say 20-100",
+      "I can tell 13 and 30",
+      "I can say a price"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write numbers 20-100 in words.",
+    "Say 10 prices out loud."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

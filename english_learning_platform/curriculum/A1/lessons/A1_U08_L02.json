@@ -1,0 +1,731 @@
+{
+  "lesson_id": "A1_U08_L02",
+  "level": "A1",
+  "unit_id": "A1_U08",
+  "lesson_number": 2,
+  "title_en": "What Colour Is It?",
+  "title_uz": "U qanday rangda?",
+  "duration_minutes": 12,
+  "topic": "Colours and describing objects",
+  "learning_objectives": [
+    {
+      "en": "Name common colours",
+      "uz": "Asosiy ranglarni nomlash"
+    },
+    {
+      "en": "Ask What colour is it?",
+      "uz": "What colour is it? deb so'rash"
+    },
+    {
+      "en": "Describe objects with colour + size",
+      "uz": "Narsalarni rang va o'lcham bilan tasvirlash"
+    }
+  ],
+  "prerequisites": [
+    "A1_U08_L01"
+  ],
+  "communication_outcome": "You can describe furniture by colour and size.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U08_L02_V01",
+      "en": "red",
+      "ipa": "/red/",
+      "pronunciation_uz": "red",
+      "uz": "qizil",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Colours and describing objects",
+      "example_en": "The sofa is red.",
+      "example_uz": "Divan qizil.",
+      "collocations": "a red carpet",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L02_V02",
+      "en": "blue",
+      "ipa": "/bluː/",
+      "pronunciation_uz": "bluu",
+      "uz": "ko'k",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Colours and describing objects",
+      "example_en": "My curtains are blue.",
+      "example_uz": "Mening pardalarim ko'k.",
+      "collocations": "a blue lamp",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L02_V03",
+      "en": "green",
+      "ipa": "/ɡriːn/",
+      "pronunciation_uz": "griin",
+      "uz": "yashil",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Colours and describing objects",
+      "example_en": "The chair is green.",
+      "example_uz": "Stul yashil.",
+      "collocations": "a green chair",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L02_V04",
+      "en": "yellow",
+      "ipa": "/ˈjeləʊ/",
+      "pronunciation_uz": "yelou",
+      "uz": "sariq",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Colours and describing objects",
+      "example_en": "I like the yellow pillow.",
+      "example_uz": "Men sariq yostiqni yaxshi ko'raman.",
+      "collocations": "a yellow wall",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L02_V05",
+      "en": "white",
+      "ipa": "/waɪt/",
+      "pronunciation_uz": "vayt",
+      "uz": "oq",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Colours and describing objects",
+      "example_en": "The wardrobe is white.",
+      "example_uz": "Kiyim shkafi oq.",
+      "collocations": "a white desk",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L02_V06",
+      "en": "black",
+      "ipa": "/blæk/",
+      "pronunciation_uz": "blek",
+      "uz": "qora",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Colours and describing objects",
+      "example_en": "He has a black chair.",
+      "example_uz": "Uning qora stuli bor.",
+      "collocations": "a black table",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L02_V07",
+      "en": "brown",
+      "ipa": "/braʊn/",
+      "pronunciation_uz": "braun",
+      "uz": "jigarrang",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Colours and describing objects",
+      "example_en": "The desk is brown.",
+      "example_uz": "Ish stoli jigarrang.",
+      "collocations": "a brown shelf",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L02_V08",
+      "en": "grey",
+      "ipa": "/ɡreɪ/",
+      "pronunciation_uz": "grey",
+      "uz": "kulrang",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Colours and describing objects",
+      "example_en": "The sofa is grey.",
+      "example_uz": "Divan kulrang.",
+      "collocations": "a grey carpet",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L02_V09",
+      "en": "pink",
+      "ipa": "/pɪŋk/",
+      "pronunciation_uz": "pink",
+      "uz": "pushti",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Colours and describing objects",
+      "example_en": "Her room is pink.",
+      "example_uz": "Uning xonasi pushti.",
+      "collocations": "a pink pillow",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L02_V10",
+      "en": "orange",
+      "ipa": "/ˈɒrɪndʒ/",
+      "pronunciation_uz": "orindj",
+      "uz": "to'q sariq",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Colours and describing objects",
+      "example_en": "I have an orange lamp.",
+      "example_uz": "Mening to'q sariq chiroqim bor.",
+      "collocations": "an orange chair",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two friends talk about new furniture.",
+    "context_uz": "Ikki do'st yangi jihozlar haqida gaplashmoqda.",
+    "speakers": [
+      {
+        "name": "Anna",
+        "role": "has a new room"
+      },
+      {
+        "name": "Tom",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Tom",
+        "en": "What colour is your new sofa, Anna?",
+        "uz": "Yangi divaning qanday rangda, Anna?"
+      },
+      {
+        "line": 2,
+        "speaker": "Anna",
+        "en": "It's grey. And the carpet is blue.",
+        "uz": "U kulrang. Gilam esa ko'k."
+      },
+      {
+        "line": 3,
+        "speaker": "Tom",
+        "en": "What colour are the curtains?",
+        "uz": "Pardalar qanday rangda?"
+      },
+      {
+        "line": 4,
+        "speaker": "Anna",
+        "en": "They're white. I like white curtains.",
+        "uz": "Ular oq. Menga oq pardalar yoqadi."
+      },
+      {
+        "line": 5,
+        "speaker": "Tom",
+        "en": "Is the desk big or small?",
+        "uz": "Ish stoli katta yoki kichikmi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Anna",
+        "en": "It's small and brown.",
+        "uz": "U kichkina va jigarrang."
+      },
+      {
+        "line": 7,
+        "speaker": "Tom",
+        "en": "What colour is your lamp?",
+        "uz": "Chiroqing qanday rangda?"
+      },
+      {
+        "line": 8,
+        "speaker": "Anna",
+        "en": "It's yellow. It's my favourite.",
+        "uz": "U sariq. Bu mening sevimlim."
+      }
+    ],
+    "key_expressions": [
+      "What colour is it?",
+      "They're white.",
+      "It's small and brown."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What colour is the sofa?",
+        "answer": "Grey."
+      },
+      {
+        "q": "What colour are the curtains?",
+        "answer": "White."
+      },
+      {
+        "q": "What colour is the lamp?",
+        "answer": "Yellow."
+      }
+    ],
+    "shadowing_task": "Say: It's a small brown desk."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G058",
+      "pattern": "What colour is/are ...? It is / They are + colour. Order: size + colour + noun.",
+      "explanation_uz": "Rangni so'rash: What colour is the sofa? (birlik) / What colour are the curtains? (ko'plik). Javob: It's grey. / They're white. Rang sifat bo'lgani uchun ot oldidan keladi: a red chair. Tartib: o'lcham + rang + ot: a small brown desk. Ingliz tilida sifat ko'plikda o'zgarmaydi: red chairs (reds chairs emas).",
+      "forms": {
+        "positive": "The sofa is grey. A small brown desk.",
+        "negative": "The wall isn't green.",
+        "question": "What colour is it? What colour are they?"
+      },
+      "examples": [
+        {
+          "en": "It's a big red carpet.",
+          "uz": "Bu katta qizil gilam."
+        },
+        {
+          "en": "What colour are your curtains?",
+          "uz": "Pardalaring qanday rangda?"
+        },
+        {
+          "en": "They're white.",
+          "uz": "Ular oq."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "a chair red",
+          "correct": "a red chair",
+          "note_uz": "Sifat otdan oldin keladi."
+        },
+        {
+          "incorrect": "reds chairs",
+          "correct": "red chairs",
+          "note_uz": "Sifat ko'plikda o'zgarmaydi."
+        },
+        {
+          "incorrect": "What colour is the curtains?",
+          "correct": "What colour are the curtains?",
+          "note_uz": "Ko'plik - are."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "a desk / small / brown",
+          "answer": "a small brown desk"
+        },
+        {
+          "prompt": "two chairs / green",
+          "answer": "two green chairs"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Anna: I have a new room. The sofa is grey and the carpet is blue. The curtains are white. The desk is small and brown. The lamp is yellow and it is my favourite.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U08_L02_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What colour is the sofa?",
+        "options": [
+          "blue",
+          "white",
+          "grey",
+          "yellow"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Divan kulrang."
+      },
+      {
+        "q": "What colour is the carpet?",
+        "options": [
+          "brown",
+          "grey",
+          "red",
+          "blue"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Gilam ko'k."
+      },
+      {
+        "q": "What colour is the lamp?",
+        "options": [
+          "yellow",
+          "green",
+          "white",
+          "pink"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Chiroq sariq."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "favourite",
+        "uz": "sevimli"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "It's red.",
+      "They're blue.",
+      "What colour is it?",
+      "A small brown desk.",
+      "I like green."
+    ],
+    "pronunciation_focus": "'orange' - ORR-indj. 'yellow' - YEL-lou. 'grey' - grey.",
+    "question_answer": [
+      {
+        "q": "What colour is your bag?",
+        "model_answer": "It's black."
+      },
+      {
+        "q": "What colour are your shoes?",
+        "model_answer": "They're brown."
+      }
+    ],
+    "sentence_construction": [
+      "Describe your desk with size and colour.",
+      "Describe your curtains."
+    ],
+    "short_monologue": "Describe the colours in your room.",
+    "ai_tutor_conversation": "The AI tutor wants to buy furniture. Tell it the colours you like."
+  },
+  "reading": {
+    "title": "The Colourful Room",
+    "text_en": "Anna has a colourful room. The sofa is grey and the carpet is blue. The curtains are white and the walls are yellow. Her desk is small and brown, and her chair is green. The lamp is orange and it is her favourite thing. Anna says, I love my room!",
+    "text_uz": "Annaning rang-barang xonasi bor. Divan kulrang, gilam ko'k. Pardalar oq, devorlar sariq. Ish stoli kichkina va jigarrang, stul esa yashil. Chiroq to'q sariq va u uning sevimli narsasi. Anna: 'Men xonamni juda yaxshi ko'raman!' deydi.",
+    "key_vocabulary": [
+      "colourful",
+      "wall",
+      "love"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Anna's colourful room."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What colour are the walls?",
+        "answer": "Yellow."
+      },
+      {
+        "q": "What colour is the chair?",
+        "answer": "Green."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Does Anna like her room?",
+        "answer": "Yes, she does."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U08_L02_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Xonangizdagi 6 ta narsani rangi bilan yozing.",
+    "model_answer": "My bed is white. My desk is small and brown. My chair is black. My curtains are green. My carpet is grey. My lamp is yellow.",
+    "assessment_criteria": [
+      "Uses colours",
+      "Uses size + colour + noun"
+    ],
+    "common_mistakes": [
+      "a chair red",
+      "reds chairs"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U08_L02_MC1",
+        "q": "What colour ___ the curtains?",
+        "options": [
+          "be",
+          "am",
+          "are",
+          "is"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "ko'plik - are."
+      },
+      {
+        "id": "A1_U08_L02_MC2",
+        "q": "a ___ chair",
+        "options": [
+          "greened",
+          "greenly",
+          "greens",
+          "green"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "sifat o'zgarmaydi."
+      },
+      {
+        "id": "A1_U08_L02_MC3",
+        "q": "It's a small ___ desk.",
+        "options": [
+          "brown",
+          "brownly",
+          "browns",
+          "a brown"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "o'lcham + rang + ot."
+      },
+      {
+        "id": "A1_U08_L02_MC4",
+        "q": "___ colour is it?",
+        "options": [
+          "Who",
+          "What",
+          "Where",
+          "How"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "What colour."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U08_L02_FB1",
+        "sentence": "What ____ is it?",
+        "answer": "colour",
+        "explanation_uz": "What colour."
+      },
+      {
+        "id": "A1_U08_L02_FB2",
+        "sentence": "The sofa ____ grey.",
+        "answer": "is",
+        "explanation_uz": "birlik - is."
+      },
+      {
+        "id": "A1_U08_L02_FB3",
+        "sentence": "The curtains ____ white.",
+        "answer": "are",
+        "explanation_uz": "ko'plik - are."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U08_L02_SB1",
+        "words": [
+          "a",
+          "desk",
+          "small",
+          "brown",
+          "."
+        ],
+        "answer": "a small brown desk.",
+        "explanation_uz": "o'lcham + rang + ot."
+      },
+      {
+        "id": "A1_U08_L02_SB2",
+        "words": [
+          "colour",
+          "What",
+          "is",
+          "it",
+          "?"
+        ],
+        "answer": "What colour is it?",
+        "explanation_uz": "What colour + is + it."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U08_L02_TR1",
+        "direction": "en-uz",
+        "source": "The walls are yellow.",
+        "answer": "Devorlar sariq."
+      },
+      {
+        "id": "A1_U08_L02_TR2",
+        "direction": "uz-en",
+        "source": "Mening stulim qora.",
+        "answer": "My chair is black."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U08_L02_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va ranglarni yozing."
+    },
+    "speaking_task": {
+      "id": "A1_U08_L02_ST1",
+      "instruction_uz": "Xonangizdagi 5 ta narsaning rangini ayting."
+    },
+    "writing_task": {
+      "id": "A1_U08_L02_WT1",
+      "instruction_uz": "Ranglarni yozing.",
+      "model_answer": "The sofa is grey. The carpet is blue. The lamp is yellow."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U08_L02_RP1",
+      "scenario": "Room colours",
+      "ai_role": "Designer",
+      "learner_role": "You",
+      "goal": "Choose colours",
+      "useful_expressions": [
+        "What colour is it?",
+        "It's ...",
+        "I like ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 colours",
+        "correct is/are"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U08_L02_RP2",
+      "scenario": "Shopping for furniture",
+      "ai_role": "Seller",
+      "learner_role": "You",
+      "goal": "Say size and colour",
+      "useful_expressions": [
+        "I'd like a small brown desk.",
+        "What colour?",
+        "Do you have a ...?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "size + colour",
+        "polite"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "red",
+      "blue",
+      "green",
+      "yellow",
+      "white",
+      "black",
+      "brown",
+      "grey",
+      "pink",
+      "orange"
+    ],
+    "main_grammar": "What colour is/are ...? Size + colour + noun.",
+    "useful_expressions": [
+      "What colour is it?",
+      "It's grey.",
+      "They're white."
+    ],
+    "checklist": [
+      "I can name colours",
+      "I can ask What colour?",
+      "I can describe with size + colour"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Describe 8 things at home by colour and size.",
+    "Write what colour your favourite room is."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

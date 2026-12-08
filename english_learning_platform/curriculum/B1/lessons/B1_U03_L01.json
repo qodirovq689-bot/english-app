@@ -1,0 +1,752 @@
+{
+  "lesson_id": "B1_U03_L01",
+  "level": "B1",
+  "unit_id": "B1_U03",
+  "lesson_number": 1,
+  "title_en": "I Have Been Studying",
+  "title_uz": "Men o'qib kelyapman",
+  "duration_minutes": 12,
+  "topic": "Ongoing activities: Present Perfect Continuous",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: ongoing activities: present perfect continuous",
+      "uz": "Grammatikani qo'llash: ongoing activities: present perfect continuous"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B1_U02_L08"
+  ],
+  "communication_outcome": "You can talk and write about: ongoing activities: present perfect continuous.",
+  "vocabulary": [
+    {
+      "vocab_id": "B1_U03_L01_V01",
+      "en": "lately",
+      "ipa": "/ˈleɪtli/",
+      "pronunciation_uz": "leytli",
+      "uz": "oxirgi paytlarda",
+      "part_of_speech": "adverb",
+      "level": "B1",
+      "topic": "Ongoing activities: Present Perfect Continuous",
+      "example_en": "I have been busy lately.",
+      "example_uz": "Oxirgi paytlarda bandman.",
+      "collocations": "not lately",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L01_V02",
+      "en": "all day",
+      "ipa": "/ɔːl deɪ/",
+      "pronunciation_uz": "ool dey",
+      "uz": "kun bo'yi",
+      "part_of_speech": "adverb",
+      "level": "B1",
+      "topic": "Ongoing activities: Present Perfect Continuous",
+      "example_en": "I have been working all day.",
+      "example_uz": "Men kun bo'yi ishlayapman.",
+      "collocations": "all day long",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L01_V03",
+      "en": "wait",
+      "ipa": "/weɪt/",
+      "pronunciation_uz": "veyt",
+      "uz": "kutmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Ongoing activities: Present Perfect Continuous",
+      "example_en": "I have been waiting an hour.",
+      "example_uz": "Men bir soatdan beri kutyapman.",
+      "collocations": "wait for",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L01_V04",
+      "en": "practise",
+      "ipa": "/ˈpræktɪs/",
+      "pronunciation_uz": "praktis",
+      "uz": "mashq qilmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Ongoing activities: Present Perfect Continuous",
+      "example_en": "I have been practising English.",
+      "example_uz": "Men ingliz tilini mashq qilyapman.",
+      "collocations": "practise daily",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L01_V05",
+      "en": "rehearse",
+      "ipa": "/rɪˈhɜːs/",
+      "pronunciation_uz": "rihoos",
+      "uz": "mashq qilmoq (sahna)",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Ongoing activities: Present Perfect Continuous",
+      "example_en": "They have been rehearsing.",
+      "example_uz": "Ular mashq qilishyapti.",
+      "collocations": "rehearse a play",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L01_V06",
+      "en": "tired",
+      "ipa": "/ˈtaɪəd/",
+      "pronunciation_uz": "tayed",
+      "uz": "charchagan",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Ongoing activities: Present Perfect Continuous",
+      "example_en": "I have been working, so I'm tired.",
+      "example_uz": "Ishlaganim uchun charchadim.",
+      "collocations": "feel tired",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L01_V07",
+      "en": "project",
+      "ipa": "/ˈprɒdʒekt/",
+      "pronunciation_uz": "prodjekt",
+      "uz": "loyiha",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Ongoing activities: Present Perfect Continuous",
+      "example_en": "I have been working on a project.",
+      "example_uz": "Men loyiha ustida ishlayapman.",
+      "collocations": "a big project",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L01_V08",
+      "en": "deadline",
+      "ipa": "/ˈdedlaɪn/",
+      "pronunciation_uz": "dedlayn",
+      "uz": "muddat",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Ongoing activities: Present Perfect Continuous",
+      "example_en": "The deadline is Friday.",
+      "example_uz": "Muddat juma kuni.",
+      "collocations": "meet a deadline",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L01_V09",
+      "en": "exhausted",
+      "ipa": "/ɪɡˈzɔːstɪd/",
+      "pronunciation_uz": "igzoostid",
+      "uz": "juda charchagan",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Ongoing activities: Present Perfect Continuous",
+      "example_en": "I'm exhausted.",
+      "example_uz": "Men juda charchadim.",
+      "collocations": "feel exhausted",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L01_V10",
+      "en": "recently",
+      "ipa": "/ˈriːsntli/",
+      "pronunciation_uz": "riisntli",
+      "uz": "yaqinda",
+      "part_of_speech": "adverb",
+      "level": "B1",
+      "topic": "Ongoing activities: Present Perfect Continuous",
+      "example_en": "I have been feeling better recently.",
+      "example_uz": "Yaqinda o'zimni yaxshiroq his qilyapman.",
+      "collocations": "until recently",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L01_V11",
+      "en": "improve",
+      "ipa": "/ɪmˈpruːv/",
+      "pronunciation_uz": "impruuv",
+      "uz": "yaxshilanmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Ongoing activities: Present Perfect Continuous",
+      "example_en": "My English has been improving.",
+      "example_uz": "Mening inglizcham yaxshilanib kelmoqda.",
+      "collocations": "improve quickly",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L01_V12",
+      "en": "regularly",
+      "ipa": "/ˈreɡjələli/",
+      "pronunciation_uz": "regyuleli",
+      "uz": "muntazam",
+      "part_of_speech": "adverb",
+      "level": "B1",
+      "topic": "Ongoing activities: Present Perfect Continuous",
+      "example_en": "I have been exercising regularly.",
+      "example_uz": "Men muntazam mashq qilyapman.",
+      "collocations": "meet regularly",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A manager meets a tired colleague before a deadline.",
+    "context_uz": "Menejer muddat oldidan charchagan hamkasbini uchratadi.",
+    "speakers": [
+      {
+        "name": "Manager",
+        "role": "manager"
+      },
+      {
+        "name": "Otabek",
+        "role": "colleague"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Manager",
+        "en": "Otabek, you look exhausted. What have you been doing?",
+        "uz": "Otabek, juda charchagan ko'rinasan. Nima bilan band edingiz?"
+      },
+      {
+        "line": 2,
+        "speaker": "Otabek",
+        "en": "I have been working on the project since six this morning.",
+        "uz": "Ertalab oltidan beri loyiha ustida ishlayapman."
+      },
+      {
+        "line": 3,
+        "speaker": "Manager",
+        "en": "Have you been taking breaks?",
+        "uz": "Tanaffus qilib turdingizmi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Otabek",
+        "en": "Not really. I haven't been eating properly either.",
+        "uz": "Unchalik emas. To'g'ri ovqatlanmaganman ham."
+      },
+      {
+        "line": 5,
+        "speaker": "Manager",
+        "en": "That isn't healthy. How long have you been feeling like this?",
+        "uz": "Bu sog'lom emas. Qancha vaqtdan beri shunday his qilyapsiz?"
+      },
+      {
+        "line": 6,
+        "speaker": "Otabek",
+        "en": "About two weeks, since the deadline was moved forward.",
+        "uz": "Taxminan ikki haftadan beri, muddat oldinga surilgandan beri."
+      }
+    ],
+    "key_expressions": [
+      "What have you been doing?",
+      "I have been working since six.",
+      "I haven't been eating properly."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Since when has Otabek been working?",
+        "answer": "Since six this morning."
+      },
+      {
+        "q": "Is he eating properly?",
+        "answer": "No."
+      },
+      {
+        "q": "Why is he stressed?",
+        "answer": "The deadline moved forward."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B1_G177",
+      "pattern": "have/has been + verb-ing (Present Perfect Continuous)",
+      "explanation_uz": "Present Perfect Continuous - o'tmishda boshlanib hozirgacha davom etayotgan yoki hozirgina tugagan harakat: I have been studying for two hours. She has been working here since May. Shakli: have/has + been + V-ing. Savol: How long have you been waiting?",
+      "forms": {
+        "positive": "I have been studying for two hours.",
+        "negative": "She hasn't been sleeping well.",
+        "question": "How long have you been waiting?"
+      },
+      "examples": [
+        {
+          "en": "I have been studying for two hours.",
+          "uz": "Men ikki soatdan beri o'qiyapman."
+        },
+        {
+          "en": "She has been working here since May.",
+          "uz": "U may oyidan beri shu yerda ishlayapti."
+        },
+        {
+          "en": "How long have you been waiting?",
+          "uz": "Qancha vaqtdan beri kutyapsiz?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I have been study.",
+          "correct": "I have been studying.",
+          "note_uz": "been + V-ing."
+        },
+        {
+          "incorrect": "She has been work since May.",
+          "correct": "She has been working since May.",
+          "note_uz": "-ing kerak."
+        },
+        {
+          "incorrect": "I am studying for two hours.",
+          "correct": "I have been studying for two hours.",
+          "note_uz": "davomiylik: PPC."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "been / studying / I / have / hours / two / for",
+          "answer": "I have been studying for two hours."
+        },
+        {
+          "prompt": "waiting / you / long / how / been / have",
+          "answer": "How long have you been waiting?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Why are your hands dirty? B: I have been working in the garden. A: How long have you been out there? B: Since morning. I have been planting tomatoes.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B1_audio_p01_b.zip",
+      "file": "B1_U03_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Why dirty?",
+        "options": [
+          "Fixing a car",
+          "Cooking",
+          "Gardening",
+          "Painting"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "garden."
+      },
+      {
+        "q": "How long?",
+        "options": [
+          "Since night",
+          "Two days",
+          "Ten minutes",
+          "Since morning"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "since morning."
+      },
+      {
+        "q": "Planting?",
+        "options": [
+          "Tomatoes",
+          "Trees",
+          "Rice",
+          "Flowers"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "tomatoes."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "I have been studying for two hours.",
+        "uz": "Men ikki soatdan beri o'qiyapman."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Otabek, you look exhausted. What have you been doing?",
+      "I have been studying for two hours.",
+      "She has been working since May."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "Since when has Otabek been working?",
+        "model_answer": "Since six this morning."
+      },
+      {
+        "q": "Is he eating properly?",
+        "model_answer": "No."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: say what you have been doing"
+  },
+  "reading": {
+    "title": "A Busy Month",
+    "text_en": "For the last month I have been preparing for an important exam. I have been getting up at five and I have been studying for six hours every day. My friends have been calling me, but I haven't been answering. I have been feeling stressed, but my English has been improving quickly. The exam is on Friday, and then I will finally rest. My mother has been cooking my favourite meals to keep me strong, and my little sister has been trying to stay quiet at home. I have not been going out at all, but I believe that all this effort will be worth it. After the exam I am going to sleep for a whole day and then call all my friends.",
+    "text_uz": "So'nggi bir oydan beri muhim imtihonga tayyorlanyapman. Soat beshda turib, har kuni olti soat o'qiyapman. Do'stlarim qo'ng'iroq qilishyapti, lekin men javob bermayapman. Stress his qilyapman, lekin ingliz tilim tez yaxshilanyapti. Imtihon juma kuni, keyin nihoyat dam olaman. Onam meni kuchli saqlash uchun sevimli taomlarimni pishirib kelyapti, singlim esa uyda tinch turishga harakat qilyapti. Umuman tashqariga chiqmayapman, lekin bu mehnatlarning hammasi arziydi, deb ishonaman. Imtihondan keyin bir kun uxlayman va keyin barcha do'stlarimga qo'ng'iroq qilaman.",
+    "key_vocabulary": [
+      "prepare",
+      "exam",
+      "finally"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A Busy Month"
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "One month.",
+        "answer": "Five."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Six hours.",
+        "answer": "Friday."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B1_reading_v2_p02.zip",
+      "file": "B1_U03_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 8 sentences about what you have been doing lately.",
+    "model_answer": "I have been learning English for two years. I have been reading a lot lately. I have been practising every evening. My brother has been helping me. We haven't been watching much TV. I have been feeling more confident. My teacher has been giving me extra homework. I have been enjoying it.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "I have been study.",
+      "She has been work since May."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B1_U03_L01_MC1",
+        "q": "I have been ___ for two hours.",
+        "options": [
+          "studied",
+          "study",
+          "studying",
+          "studies"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "studying."
+      },
+      {
+        "id": "B1_U03_L01_MC2",
+        "q": "She ___ been working since May.",
+        "options": [
+          "did",
+          "is",
+          "have",
+          "has"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "has."
+      },
+      {
+        "id": "B1_U03_L01_MC3",
+        "q": "How long have you been ___?",
+        "options": [
+          "waiting",
+          "wait",
+          "waited",
+          "waits"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "waiting."
+      },
+      {
+        "id": "B1_U03_L01_MC4",
+        "q": "I ___ been sleeping well.",
+        "options": [
+          "hasn't",
+          "haven't",
+          "didn't",
+          "don't"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "haven't."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B1_U03_L01_FB1",
+        "sentence": "I have been ____ English.",
+        "answer": "studying",
+        "explanation_uz": "studying."
+      },
+      {
+        "id": "B1_U03_L01_FB2",
+        "sentence": "She has been ____ all day.",
+        "answer": "working",
+        "explanation_uz": "working."
+      },
+      {
+        "id": "B1_U03_L01_FB3",
+        "sentence": "How long have you been ____?",
+        "answer": "waiting",
+        "explanation_uz": "waiting."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B1_U03_L01_SB1",
+        "words": [
+          "I",
+          "have",
+          "been",
+          "studying",
+          "for",
+          "two",
+          "hours",
+          "."
+        ],
+        "answer": "I have been studying for two hours.",
+        "explanation_uz": "PPC"
+      },
+      {
+        "id": "B1_U03_L01_SB2",
+        "words": [
+          "How",
+          "long",
+          "have",
+          "you",
+          "been",
+          "waiting",
+          "?"
+        ],
+        "answer": "How long have you been waiting?",
+        "explanation_uz": "question"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B1_U03_L01_TR1",
+        "direction": "en-uz",
+        "source": "I have been working all day.",
+        "answer": "Men kun bo'yi ishlayapman."
+      },
+      {
+        "id": "B1_U03_L01_TR2",
+        "direction": "uz-en",
+        "source": "U ikki soatdan beri kutyapti.",
+        "answer": "She has been waiting for two hours."
+      }
+    ],
+    "listening_task": {
+      "id": "B1_U03_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B1_U03_L01_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B1_U03_L01_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "I have been learning English for two years."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B1_U03_L01_RP1",
+      "scenario": "Office",
+      "ai_role": "Manager",
+      "learner_role": "You",
+      "goal": "Explain what you have been doing",
+      "useful_expressions": [
+        "I have been -ing ...",
+        "I haven't been ...",
+        "for / since ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "used PPC 3 times",
+        "gave durations"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B1_U03_L01_RP2",
+      "scenario": "Friends",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Ask about lately",
+      "useful_expressions": [
+        "What have you been doing?",
+        "How long have you been ...?",
+        "I have been ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 2 questions",
+        "answered"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "lately",
+      "all day",
+      "wait",
+      "practise",
+      "rehearse",
+      "tired",
+      "project",
+      "deadline",
+      "exhausted",
+      "recently",
+      "improve",
+      "regularly"
+    ],
+    "main_grammar": "have/has been + V-ing for ongoing actions.",
+    "useful_expressions": [
+      "I have been studying for two hours.",
+      "She has been working since May.",
+      "How long have you been waiting?"
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

@@ -1,0 +1,733 @@
+{
+  "lesson_id": "A1_U08_L03",
+  "level": "A1",
+  "unit_id": "A1_U08",
+  "lesson_number": 3,
+  "title_en": "Where Is It?",
+  "title_uz": "U qayerda?",
+  "duration_minutes": 12,
+  "topic": "Position: in front of, behind, between",
+  "learning_objectives": [
+    {
+      "en": "Use in front of, behind, between",
+      "uz": "in front of, behind, between ishlatish"
+    },
+    {
+      "en": "Describe where furniture is",
+      "uz": "Jihozlar qayerdaligini tasvirlash"
+    },
+    {
+      "en": "Ask and answer Where is...?",
+      "uz": "Where is...? savoliga savol va javob"
+    }
+  ],
+  "prerequisites": [
+    "A1_U08_L02"
+  ],
+  "communication_outcome": "You can say exactly where furniture is in a room.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U08_L03_V01",
+      "en": "in front of",
+      "ipa": "/ɪn frʌnt əv/",
+      "pronunciation_uz": "in front ov",
+      "uz": "oldida",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Position: in front of, behind, between",
+      "example_en": "The chair is in front of the desk.",
+      "example_uz": "Stul ish stoli oldida.",
+      "collocations": "in front of the door",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L03_V02",
+      "en": "behind",
+      "ipa": "/bɪˈhaɪnd/",
+      "pronunciation_uz": "bihaynd",
+      "uz": "orqasida",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Position: in front of, behind, between",
+      "example_en": "The lamp is behind the sofa.",
+      "example_uz": "Chiroq divan orqasida.",
+      "collocations": "behind the curtain",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L03_V03",
+      "en": "between",
+      "ipa": "/bɪˈtwiːn/",
+      "pronunciation_uz": "bitwiin",
+      "uz": "o'rtasida",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Position: in front of, behind, between",
+      "example_en": "The shelf is between the window and the door.",
+      "example_uz": "Javon deraza va eshik o'rtasida.",
+      "collocations": "between two chairs",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L03_V04",
+      "en": "above",
+      "ipa": "/əˈbʌv/",
+      "pronunciation_uz": "ebav",
+      "uz": "tepasida",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Position: in front of, behind, between",
+      "example_en": "The picture is above the bed.",
+      "example_uz": "Rasm krovat tepasida.",
+      "collocations": "above the sofa",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L03_V05",
+      "en": "opposite",
+      "ipa": "/ˈɒpəzɪt/",
+      "pronunciation_uz": "opezit",
+      "uz": "qarshisida",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Position: in front of, behind, between",
+      "example_en": "The desk is opposite the bed.",
+      "example_uz": "Ish stoli krovatga qarama-qarshi.",
+      "collocations": "opposite the door",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L03_V06",
+      "en": "near",
+      "ipa": "/nɪə/",
+      "pronunciation_uz": "nie",
+      "uz": "yaqinida",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Position: in front of, behind, between",
+      "example_en": "The lamp is near the bed.",
+      "example_uz": "Chiroq krovat yaqinida.",
+      "collocations": "near the window",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L03_V07",
+      "en": "corner",
+      "ipa": "/ˈkɔːnə/",
+      "pronunciation_uz": "koone",
+      "uz": "burchak",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Position: in front of, behind, between",
+      "example_en": "The chair is in the corner.",
+      "example_uz": "Stul burchakda.",
+      "collocations": "in the corner",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L03_V08",
+      "en": "wall",
+      "ipa": "/wɔːl/",
+      "pronunciation_uz": "vool",
+      "uz": "devor",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Position: in front of, behind, between",
+      "example_en": "There is a picture on the wall.",
+      "example_uz": "Devorda rasm bor.",
+      "collocations": "on the wall",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L03_V09",
+      "en": "floor",
+      "ipa": "/flɔː/",
+      "pronunciation_uz": "floo",
+      "uz": "pol",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Position: in front of, behind, between",
+      "example_en": "The carpet is on the floor.",
+      "example_uz": "Gilam polda.",
+      "collocations": "on the floor",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L03_V10",
+      "en": "window",
+      "ipa": "/ˈwɪndəʊ/",
+      "pronunciation_uz": "vindou",
+      "uz": "deraza",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Position: in front of, behind, between",
+      "example_en": "The desk is under the window.",
+      "example_uz": "Ish stoli deraza tagida.",
+      "collocations": "next to the window",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A mother asks her son about his room.",
+    "context_uz": "Ona o'g'lidan xonasi haqida so'ramoqda.",
+    "speakers": [
+      {
+        "name": "Mum",
+        "role": "asks"
+      },
+      {
+        "name": "Sam",
+        "role": "son"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Mum",
+        "en": "Sam, where is your school bag?",
+        "uz": "Sem, maktab sumkang qayerda?"
+      },
+      {
+        "line": 2,
+        "speaker": "Sam",
+        "en": "It's behind the door, Mum.",
+        "uz": "U eshik orqasida, oyi."
+      },
+      {
+        "line": 3,
+        "speaker": "Mum",
+        "en": "And where are your shoes?",
+        "uz": "Poyabzallaring-chi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Sam",
+        "en": "They're between the bed and the wardrobe.",
+        "uz": "Ular krovat va shkaf o'rtasida."
+      },
+      {
+        "line": 5,
+        "speaker": "Mum",
+        "en": "Is your desk near the window?",
+        "uz": "Ish stoling deraza yaqinidami?"
+      },
+      {
+        "line": 6,
+        "speaker": "Sam",
+        "en": "Yes, it is. The chair is in front of the desk.",
+        "uz": "Ha. Stul ish stoli oldida."
+      },
+      {
+        "line": 7,
+        "speaker": "Mum",
+        "en": "What is above your bed?",
+        "uz": "Krovating tepasida nima bor?"
+      },
+      {
+        "line": 8,
+        "speaker": "Sam",
+        "en": "A big picture. It's on the wall.",
+        "uz": "Katta rasm. U devorda."
+      }
+    ],
+    "key_expressions": [
+      "Where is your bag?",
+      "It's behind the door.",
+      "They're between the bed and the wardrobe."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Where is the bag?",
+        "answer": "Behind the door."
+      },
+      {
+        "q": "Where are the shoes?",
+        "answer": "Between the bed and the wardrobe."
+      },
+      {
+        "q": "What is above the bed?",
+        "answer": "A big picture."
+      }
+    ],
+    "shadowing_task": "Say: The chair is in front of the desk."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G059",
+      "pattern": "Where is/are ...? It is / They are + preposition + noun (in front of, behind, between, above, opposite, near).",
+      "explanation_uz": "Joylashuvni so'rash: Where is the lamp? / Where are the shoes? Javob: It's behind the sofa. / They're between the bed and the wardrobe. 'in front of' - oldida, 'behind' - orqasida, 'between A and B' - ikkisining o'rtasida, 'above' - tepasida (tegmagan holda), 'opposite' - qarshisida. 'between' dan keyin doim ikkita narsa keladi.",
+      "forms": {
+        "positive": "The lamp is behind the sofa.",
+        "negative": "The chair isn't in front of the desk.",
+        "question": "Where is the lamp? Where are the shoes?"
+      },
+      "examples": [
+        {
+          "en": "The desk is opposite the bed.",
+          "uz": "Ish stoli krovatga qarshi."
+        },
+        {
+          "en": "The shoes are between the bed and the wardrobe.",
+          "uz": "Poyabzal krovat va shkaf o'rtasida."
+        },
+        {
+          "en": "Where is the lamp?",
+          "uz": "Chiroq qayerda?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "The chair is front of the desk.",
+          "correct": "The chair is in front of the desk.",
+          "note_uz": "'in front of' to'liq ibora."
+        },
+        {
+          "incorrect": "The bag is between the door.",
+          "correct": "The bag is between the door and the bed.",
+          "note_uz": "between - ikki narsa kerak."
+        },
+        {
+          "incorrect": "Where is the shoes?",
+          "correct": "Where are the shoes?",
+          "note_uz": "Ko'plik - are."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "lamp / behind / sofa",
+          "answer": "The lamp is behind the sofa."
+        },
+        {
+          "prompt": "shoes / between / bed and wardrobe",
+          "answer": "The shoes are between the bed and the wardrobe."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Sam: My room is small. The bed is in the corner. The desk is under the window and the chair is in front of the desk. The shelf is above the desk. The wardrobe is opposite the bed. My bag is behind the door.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U08_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Where is the bed?",
+        "options": [
+          "in the corner",
+          "above the desk",
+          "behind the door",
+          "under the window"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Krovat burchakda."
+      },
+      {
+        "q": "Where is the shelf?",
+        "options": [
+          "in the corner",
+          "above the desk",
+          "near the bed",
+          "behind the door"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Javon ish stoli tepasida."
+      },
+      {
+        "q": "Where is the bag?",
+        "options": [
+          "on the shelf",
+          "between the chairs",
+          "behind the door",
+          "under the bed"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Sumka eshik orqasida."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "corner",
+        "uz": "burchak"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "It's in front of the desk.",
+      "They're behind the door.",
+      "Between the bed and the wardrobe.",
+      "Above the desk.",
+      "Opposite the bed."
+    ],
+    "pronunciation_focus": "'between' - bi-TWIIN (urg'u ikkinchi bo'g'inda). 'behind' - bi-HAYND.",
+    "question_answer": [
+      {
+        "q": "Where is your desk?",
+        "model_answer": "It's under the window."
+      },
+      {
+        "q": "Where are your books?",
+        "model_answer": "They're on the shelf."
+      }
+    ],
+    "sentence_construction": [
+      "Say where your bed is.",
+      "Say where your bag is."
+    ],
+    "short_monologue": "Describe where three things are in your room.",
+    "ai_tutor_conversation": "The AI tutor cannot find its keys. Tell it where things are in the room."
+  },
+  "reading": {
+    "title": "Sam's Small Room",
+    "text_en": "Sam has a small room. The bed is in the corner and the desk is under the window. The chair is in front of the desk and there is a shelf above it. The wardrobe is opposite the bed. Sam's shoes are between the bed and the wardrobe, and his bag is behind the door. Everything has a place.",
+    "text_uz": "Semning xonasi kichkina. Krovat burchakda, ish stoli deraza tagida. Stul ish stoli oldida va uning tepasida javon bor. Shkaf krovatga qarshi. Semning poyabzali krovat va shkaf o'rtasida, sumkasi esa eshik orqasida. Hamma narsaning o'z joyi bor.",
+    "key_vocabulary": [
+      "place",
+      "everything",
+      "small"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Sam's room and where things are."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Where is the shelf?",
+        "answer": "Above the desk."
+      },
+      {
+        "q": "Where are Sam's shoes?",
+        "answer": "Between the bed and the wardrobe."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Is Sam's room tidy?",
+        "answer": "Yes, everything has a place."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U08_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Xonangizdagi 5 ta narsaning joyini yozing.",
+    "model_answer": "My bed is in the corner. My desk is under the window. My chair is in front of the desk. My bag is behind the door. My shoes are between the bed and the wardrobe.",
+    "assessment_criteria": [
+      "Uses prepositions of place",
+      "Uses Where is/are"
+    ],
+    "common_mistakes": [
+      "front of the desk",
+      "Where is the shoes?"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U08_L03_MC1",
+        "q": "The chair is ___ the desk.",
+        "options": [
+          "in front of",
+          "in front",
+          "front",
+          "between"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "in front of."
+      },
+      {
+        "id": "A1_U08_L03_MC2",
+        "q": "The picture is ___ the bed.",
+        "options": [
+          "between",
+          "above",
+          "opposite",
+          "behind"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "tepasida - above."
+      },
+      {
+        "id": "A1_U08_L03_MC3",
+        "q": "The shoes are ___ the bed and the wardrobe.",
+        "options": [
+          "behind",
+          "in",
+          "between",
+          "above"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "ikkisining o'rtasida."
+      },
+      {
+        "id": "A1_U08_L03_MC4",
+        "q": "Where ___ my shoes?",
+        "options": [
+          "am",
+          "is",
+          "be",
+          "are"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "ko'plik - are."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U08_L03_FB1",
+        "sentence": "The lamp is ____ the sofa. (orqasida)",
+        "answer": "behind",
+        "explanation_uz": "orqasida - behind."
+      },
+      {
+        "id": "A1_U08_L03_FB2",
+        "sentence": "The shelf is ____ the desk. (tepasida)",
+        "answer": "above",
+        "explanation_uz": "tepasida - above."
+      },
+      {
+        "id": "A1_U08_L03_FB3",
+        "sentence": "The desk is ____ the bed. (qarshisida)",
+        "answer": "opposite",
+        "explanation_uz": "qarshisida - opposite."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U08_L03_SB1",
+        "words": [
+          "is",
+          "Where",
+          "the",
+          "lamp",
+          "?"
+        ],
+        "answer": "Where is the lamp?",
+        "explanation_uz": "Where + is + ot."
+      },
+      {
+        "id": "A1_U08_L03_SB2",
+        "words": [
+          "behind",
+          "is",
+          "the",
+          "The",
+          "door",
+          "bag",
+          "."
+        ],
+        "answer": "The bag is behind the door.",
+        "explanation_uz": "Ega + is + joy + ot."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U08_L03_TR1",
+        "direction": "en-uz",
+        "source": "The desk is under the window.",
+        "answer": "Ish stoli deraza tagida."
+      },
+      {
+        "id": "A1_U08_L03_TR2",
+        "direction": "uz-en",
+        "source": "Stul stol oldida.",
+        "answer": "The chair is in front of the desk."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U08_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va narsalar joyini toping."
+    },
+    "speaking_task": {
+      "id": "A1_U08_L03_ST1",
+      "instruction_uz": "Xonangizdagi 4 ta narsaning joyini ayting."
+    },
+    "writing_task": {
+      "id": "A1_U08_L03_WT1",
+      "instruction_uz": "Joylarni yozing.",
+      "model_answer": "The bed is in the corner. The desk is under the window. The bag is behind the door."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U08_L03_RP1",
+      "scenario": "Where is my bag?",
+      "ai_role": "Parent",
+      "learner_role": "You",
+      "goal": "Say where things are",
+      "useful_expressions": [
+        "It's behind ...",
+        "They're between ...",
+        "Where is ...?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 places",
+        "correct preposition"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U08_L03_RP2",
+      "scenario": "Moving furniture",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Give positions",
+      "useful_expressions": [
+        "Put the sofa opposite ...",
+        "The lamp is near ...",
+        "Where is ...?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 positions",
+        "correct is/are"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "in front of",
+      "behind",
+      "between",
+      "above",
+      "opposite",
+      "near",
+      "corner",
+      "wall",
+      "floor",
+      "window"
+    ],
+    "main_grammar": "Where is/are ...? in front of, behind, between, above, opposite, near.",
+    "useful_expressions": [
+      "Where is it?",
+      "It's behind ...",
+      "They're between ... and ..."
+    ],
+    "checklist": [
+      "I can use in front of / behind",
+      "I can use between",
+      "I can ask Where is it?"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Draw your room and write 8 sentences about where things are.",
+    "Ask a friend Where is...? 5 times."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

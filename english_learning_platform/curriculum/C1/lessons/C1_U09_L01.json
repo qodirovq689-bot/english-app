@@ -1,0 +1,759 @@
+{
+  "lesson_id": "C1_U09_L01",
+  "level": "C1",
+  "unit_id": "C1_U09",
+  "lesson_number": 1,
+  "title_en": "Hedging Verbs",
+  "title_uz": "Ehtiyotkor fe'llar",
+  "duration_minutes": 12,
+  "topic": "hedging verbs and adverbs",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: hedging verbs and adverbs",
+      "uz": "Grammatikani qo'llash: hedging verbs and adverbs"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U08_L08"
+  ],
+  "communication_outcome": "You can talk and write about: hedging verbs and adverbs.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U09_L01_V01",
+      "en": "appear",
+      "ipa": "/əˈpɪə/",
+      "pronunciation_uz": "epiye",
+      "uz": "ko'rinmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "hedging verbs and adverbs",
+      "example_en": "Appear to work.",
+      "example_uz": "Ishlayotganga o'xshaydi.",
+      "collocations": "appear to be",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U09_L01_V02",
+      "en": "tend",
+      "ipa": "/tend/",
+      "pronunciation_uz": "tend",
+      "uz": "moyil bo'lmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "hedging verbs and adverbs",
+      "example_en": "Tend to forget.",
+      "example_uz": "Unutishga moyil.",
+      "collocations": "tend to be",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U09_L01_V03",
+      "en": "suggest",
+      "ipa": "/səˈdʒest/",
+      "pronunciation_uz": "sejest",
+      "uz": "ko'rsatmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "hedging verbs and adverbs",
+      "example_en": "Data suggest a link.",
+      "example_uz": "Ma'lumotlar bog'liqlikni ko'rsatadi.",
+      "collocations": "strongly suggest",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U09_L01_V04",
+      "en": "indicate",
+      "ipa": "/ˈɪndɪkeɪt/",
+      "pronunciation_uz": "indikeyt",
+      "uz": "bildirmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "hedging verbs and adverbs",
+      "example_en": "Results indicate a rise.",
+      "example_uz": "Natijalar oshishni bildiradi.",
+      "collocations": "clearly indicate",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U09_L01_V05",
+      "en": "arguably",
+      "ipa": "/ˈɑːɡjuːəbli/",
+      "pronunciation_uz": "aagyuebli",
+      "uz": "ehtimol, bahsli tarzda",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "hedging verbs and adverbs",
+      "example_en": "Arguably the best.",
+      "example_uz": "Ehtimol, eng yaxshisi.",
+      "collocations": "arguably the most",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U09_L01_V06",
+      "en": "apparently",
+      "ipa": "/əˈpærəntli/",
+      "pronunciation_uz": "eperentli",
+      "uz": "ko'rinishidan",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "hedging verbs and adverbs",
+      "example_en": "Apparently, he left.",
+      "example_uz": "Ko'rinishidan, u ketgan.",
+      "collocations": "apparently so",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U09_L01_V07",
+      "en": "largely",
+      "ipa": "/ˈlɑːdʒli/",
+      "pronunciation_uz": "laajli",
+      "uz": "asosan",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "hedging verbs and adverbs",
+      "example_en": "Largely true.",
+      "example_uz": "Asosan to'g'ri.",
+      "collocations": "largely due to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U09_L01_V08",
+      "en": "generally",
+      "ipa": "/ˈdʒenrəli/",
+      "pronunciation_uz": "jenreli",
+      "uz": "odatda",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "hedging verbs and adverbs",
+      "example_en": "Generally accepted.",
+      "example_uz": "Odatda qabul qilingan.",
+      "collocations": "generally speaking",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U09_L01_V09",
+      "en": "potentially",
+      "ipa": "/pəˈtenʃəli/",
+      "pronunciation_uz": "petenshli",
+      "uz": "ehtimol",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "hedging verbs and adverbs",
+      "example_en": "Potentially harmful.",
+      "example_uz": "Ehtimol zararli.",
+      "collocations": "potentially serious",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U09_L01_V10",
+      "en": "marginally",
+      "ipa": "/ˈmɑːdʒɪnəli/",
+      "pronunciation_uz": "maajineli",
+      "uz": "ozgina",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "hedging verbs and adverbs",
+      "example_en": "Marginally better.",
+      "example_uz": "Ozgina yaxshiroq.",
+      "collocations": "marginally higher",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U09_L01_V11",
+      "en": "assert",
+      "ipa": "/əˈsɜːt/",
+      "pronunciation_uz": "eseet",
+      "uz": "qat'iy aytmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "hedging verbs and adverbs",
+      "example_en": "Assert a claim.",
+      "example_uz": "Da'vo qilmoq.",
+      "collocations": "firmly assert",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U09_L01_V12",
+      "en": "soften",
+      "ipa": "/ˈsɒfn/",
+      "pronunciation_uz": "sofn",
+      "uz": "yumshatmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "hedging verbs and adverbs",
+      "example_en": "Soften the tone.",
+      "example_uz": "Ohangni yumshatmoq.",
+      "collocations": "soften a claim",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A researcher and a supervisor discuss a draft summary.",
+    "context_uz": "Tadqiqotchi va rahbar qoralama xulosani muhokama qiladi.",
+    "speakers": [
+      {
+        "name": "Nadia",
+        "role": "researcher"
+      },
+      {
+        "name": "Prof. Hart",
+        "role": "supervisor"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Prof. Hart",
+        "en": "You write that the drug works. That's too strong.",
+        "uz": "Siz dori ishlaydi deb yozibsiz. Bu juda qat'iy."
+      },
+      {
+        "line": 2,
+        "speaker": "Nadia",
+        "en": "The results appear to support it, though.",
+        "uz": "Natijalar uni qo'llab-quvvatlayotganga o'xshaydi-ku."
+      },
+      {
+        "line": 3,
+        "speaker": "Prof. Hart",
+        "en": "Then say so. The data suggest a benefit.",
+        "uz": "Unda shunday deng. Ma'lumotlar foydani ko'rsatadi."
+      },
+      {
+        "line": 4,
+        "speaker": "Nadia",
+        "en": "Should I add arguably before the conclusion?",
+        "uz": "Xulosadan oldin arguably qo'shaymi?"
+      },
+      {
+        "line": 5,
+        "speaker": "Prof. Hart",
+        "en": "Sparingly. Patients tend to respond differently.",
+        "uz": "Kam. Bemorlar turlicha javob berishga moyil."
+      },
+      {
+        "line": 6,
+        "speaker": "Nadia",
+        "en": "I'll revise it so that it is largely cautious.",
+        "uz": "Men uni asosan ehtiyotkor qilib qayta yozaman."
+      }
+    ],
+    "key_expressions": [
+      "You write that the drug works. That's too strong.",
+      "Then say so. The data suggest a benefit.",
+      "Sparingly. Patients tend to respond differently."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is too strong?",
+        "answer": "Saying the drug works."
+      },
+      {
+        "q": "What do the data suggest?",
+        "answer": "A benefit."
+      },
+      {
+        "q": "How do patients respond?",
+        "answer": "Differently."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G609",
+      "pattern": "hedging verbs (appear, seem, tend, suggest, indicate) and adverbs (arguably, apparently, largely, possibly) to soften claims",
+      "explanation_uz": "Appear to, seem to, tend to — da'voni yumshatadi. The results suggest/indicate that... — natija 'isbotlaydi' emas, 'ko'rsatadi'. Arguably, apparently, largely — gapni ehtiyotkor qiladi.",
+      "forms": {
+        "positive": "The results appear to support the theory.",
+        "negative": "The data do not seem to confirm the claim.",
+        "question": "Does the trend tend to continue?"
+      },
+      "examples": [
+        {
+          "en": "The results appear to support the theory.",
+          "uz": "Natijalar nazariyani qo'llab-quvvatlayotganga o'xshaydi."
+        },
+        {
+          "en": "Prices tend to rise in summer.",
+          "uz": "Narxlar yozda oshishga moyil."
+        },
+        {
+          "en": "This is arguably the best option.",
+          "uz": "Bu, ehtimol, eng yaxshi variant."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "The results prove that it works.",
+          "correct": "The results suggest that it works.",
+          "note_uz": "prove juda qat'iy."
+        },
+        {
+          "incorrect": "Prices tend rise.",
+          "correct": "Prices tend to rise.",
+          "note_uz": "to."
+        },
+        {
+          "incorrect": "It is arguably is best.",
+          "correct": "It is arguably the best.",
+          "note_uz": "is ortiqcha."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "appear / to / results / the / help",
+          "answer": "the results appear to help"
+        },
+        {
+          "prompt": "tend / to / prices / rise",
+          "answer": "prices tend to rise"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "The results appear to support it, though. Should I add arguably before the conclusion? I'll revise it so that it is largely cautious.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p02_c.zip",
+      "file": "C1_U09_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Too strong?",
+        "options": [
+          "The graph",
+          "The drug works",
+          "The title",
+          "The date"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "works."
+      },
+      {
+        "q": "Safer verb?",
+        "options": [
+          "know",
+          "guarantee",
+          "suggest",
+          "prove"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "suggest."
+      },
+      {
+        "q": "Patients?",
+        "options": [
+          "Never respond",
+          "Leave",
+          "All recover",
+          "Respond differently"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "differently."
+      },
+      {
+        "q": "Nadia will?",
+        "options": [
+          "Revise",
+          "Publish",
+          "Delete",
+          "Quit"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "revise."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "The results appear to support the theory.",
+        "uz": "Natijalar nazariyani qo'llab-quvvatlayotganga o'xshaydi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "You write that the drug works. That's too strong.",
+      "The data suggest ...",
+      "It appears to ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What is too strong?",
+        "model_answer": "Saying the drug works."
+      },
+      {
+        "q": "What do the data suggest?",
+        "model_answer": "A benefit."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: soften claims with hedging"
+  },
+  "reading": {
+    "title": "Softening Claims",
+    "text_en": "Hedging verbs let writers match the strength of a claim to the strength of the evidence. Appear to and seem to describe an impression, tend to describes a general pattern, and suggest or indicate present data as pointing towards a conclusion rather than proving it. Adverbs such as arguably, apparently and largely add further caution, but too many hedges in one sentence can make writing vague. Careful scholars also vary the form of their hedges, because repeating the same cautious verb throughout a paragraph can weaken the argument and irritate the reader. The overall goal is calibrated confidence, which means that the writer neither overstates a tentative finding nor hides behind unnecessary qualifications.",
+    "text_uz": "Ehtiyotkor fe'llar yozuvchiga da'voning kuchini dalil kuchiga moslashtirishga imkon beradi. Appear to va seem to taassurotni, tend to umumiy qonuniyatni tasvirlaydi, suggest yoki indicate esa ma'lumotlarni isbotlash o'rniga xulosa tomon ishora qiluvchi sifatida beradi. Arguably, apparently va largely kabi ravishlar ehtiyotkorlikni oshiradi, lekin bir gapda juda ko'p hedge yozuvni noaniq qiladi. Ehtiyotkor olimlar ehtiyotkorlik shakllarini ham xilma-xil qiladi, chunki abzats davomida bir xil ehtiyotkor fe'lni takrorlash dalilni zaiflashtirib, o'quvchini bezovta qilishi mumkin. Umumiy maqsad o'lchangan ishonch bo'lib, bunda yozuvchi na ehtimoliy topilmani oshirib yuboradi, na keraksiz izohlar ortiga yashirinadi.",
+    "key_vocabulary": [
+      "evidence",
+      "impression",
+      "vague"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Softening claims."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does tend to describe?",
+        "answer": "A general pattern."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What can too many hedges cause?",
+        "answer": "Vagueness."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p05.zip",
+      "file": "C1_U09_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 5 hedged claims about a study or a market trend.",
+    "model_answer": "The results appear to support the theory. Prices tend to rise in summer. This is arguably the best option. The data suggest a benefit. Demand is largely stable.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "The results prove that it works.",
+      "Prices tend rise."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U09_L01_MC1",
+        "q": "The data ___ a link.",
+        "options": [
+          "prove",
+          "suggest",
+          "swear",
+          "declare"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "suggest."
+      },
+      {
+        "id": "C1_U09_L01_MC2",
+        "q": "Prices ___ to rise.",
+        "options": [
+          "tends to",
+          "tent",
+          "tend",
+          "tending"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "tend to."
+      },
+      {
+        "id": "C1_U09_L01_MC3",
+        "q": "It is ___ the best.",
+        "options": [
+          "arguing",
+          "argued",
+          "argument",
+          "arguably"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "arguably."
+      },
+      {
+        "id": "C1_U09_L01_MC4",
+        "q": "He ___ to be ill.",
+        "options": [
+          "appears",
+          "appear",
+          "appearing",
+          "apparent"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "appears to."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U09_L01_FB1",
+        "sentence": "The results ____ to help. (appear)",
+        "answer": "appear",
+        "explanation_uz": "appear."
+      },
+      {
+        "id": "C1_U09_L01_FB2",
+        "sentence": "Prices ____ to rise. (tend)",
+        "answer": "tend",
+        "explanation_uz": "tend."
+      },
+      {
+        "id": "C1_U09_L01_FB3",
+        "sentence": "It is ____ the best. (arguably)",
+        "answer": "arguably",
+        "explanation_uz": "arguably."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U09_L01_SB1",
+        "words": [
+          "The",
+          "results",
+          "appear",
+          "to",
+          "help",
+          "."
+        ],
+        "answer": "The results appear to help.",
+        "explanation_uz": "appear to"
+      },
+      {
+        "id": "C1_U09_L01_SB2",
+        "words": [
+          "Prices",
+          "tend",
+          "to",
+          "rise",
+          "."
+        ],
+        "answer": "Prices tend to rise.",
+        "explanation_uz": "tend to"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U09_L01_TR1",
+        "direction": "en-uz",
+        "source": "The data suggest a benefit.",
+        "answer": "Ma'lumotlar foydani ko'rsatadi."
+      },
+      {
+        "id": "C1_U09_L01_TR2",
+        "direction": "uz-en",
+        "source": "Narxlar yozda oshishga moyil.",
+        "answer": "Prices tend to rise in summer."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U09_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U09_L01_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U09_L01_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "The results appear to support the theory."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U09_L01_RP1",
+      "scenario": "Draft",
+      "ai_role": "Researcher",
+      "learner_role": "You",
+      "goal": "Defend a draft",
+      "useful_expressions": [
+        "appear to",
+        "the data suggest",
+        "largely"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "cautious"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U09_L01_RP2",
+      "scenario": "Draft",
+      "ai_role": "Supervisor",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "that is better",
+        "avoid prove",
+        "arguably"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "guiding"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "appear",
+      "tend",
+      "suggest",
+      "indicate",
+      "arguably",
+      "apparently",
+      "largely",
+      "generally",
+      "potentially",
+      "marginally",
+      "assert",
+      "soften"
+    ],
+    "main_grammar": "hedging verbs and adverbs.",
+    "useful_expressions": [
+      "The data suggest ...",
+      "It appears to ...",
+      "This is arguably ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

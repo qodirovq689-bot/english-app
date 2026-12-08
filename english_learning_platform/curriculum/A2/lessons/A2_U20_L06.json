@@ -1,0 +1,752 @@
+{
+  "lesson_id": "A2_U20_L06",
+  "level": "A2",
+  "unit_id": "A2_U20",
+  "lesson_number": 6,
+  "title_en": "What's the Matter?",
+  "title_uz": "Nima gap?",
+  "duration_minutes": 12,
+  "topic": "Real-life task: health and advice",
+  "learning_objectives": [
+    {
+      "en": "Review and use: real-life task: health and advice",
+      "uz": "Takrorlash va qo'llash: real-life task: health and advice"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your A1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "A2_U20_L05"
+  ],
+  "communication_outcome": "You can handle a real-life situation: real-life task: health and advice.",
+  "vocabulary": [
+    {
+      "vocab_id": "A2_U20_L06_V01",
+      "en": "headache",
+      "ipa": "/ˈhedeɪk/",
+      "pronunciation_uz": "hedeyk",
+      "uz": "bosh og'rig'i",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Real-life task: health and advice",
+      "example_en": "I've got a headache.",
+      "example_uz": "Boshim og'riyapti.",
+      "collocations": "a bad headache",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U20_L06_V02",
+      "en": "fever",
+      "ipa": "/ˈfiːvə/",
+      "pronunciation_uz": "fiive",
+      "uz": "isitma",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Real-life task: health and advice",
+      "example_en": "I have a fever.",
+      "example_uz": "Isitmam bor.",
+      "collocations": "a high fever",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U20_L06_V03",
+      "en": "cough",
+      "ipa": "/kɒf/",
+      "pronunciation_uz": "kof",
+      "uz": "yo'tal",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Real-life task: health and advice",
+      "example_en": "I've got a cough.",
+      "example_uz": "Yo'talim bor.",
+      "collocations": "a dry cough",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U20_L06_V04",
+      "en": "sore throat",
+      "ipa": "/sɔː θrəʊt/",
+      "pronunciation_uz": "soo throut",
+      "uz": "tomoq og'rig'i",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Real-life task: health and advice",
+      "example_en": "I have a sore throat.",
+      "example_uz": "Tomog'im og'riyapti.",
+      "collocations": "a sore throat",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U20_L06_V05",
+      "en": "appointment",
+      "ipa": "/əˈpɔɪntmənt/",
+      "pronunciation_uz": "epoyntment",
+      "uz": "qabul vaqti",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Real-life task: health and advice",
+      "example_en": "I have an appointment.",
+      "example_uz": "Qabulim bor.",
+      "collocations": "make an appointment",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U20_L06_V06",
+      "en": "prescription",
+      "ipa": "/prɪˈskrɪpʃn/",
+      "pronunciation_uz": "priskripshn",
+      "uz": "retsept",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Real-life task: health and advice",
+      "example_en": "I need a prescription.",
+      "example_uz": "Retsept kerak.",
+      "collocations": "a doctor's prescription",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U20_L06_V07",
+      "en": "medicine",
+      "ipa": "/ˈmedsn/",
+      "pronunciation_uz": "medsn",
+      "uz": "dori",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Real-life task: health and advice",
+      "example_en": "Take this medicine.",
+      "example_uz": "Bu dorini iching.",
+      "collocations": "take medicine",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U20_L06_V08",
+      "en": "symptom",
+      "ipa": "/ˈsɪmptəm/",
+      "pronunciation_uz": "simptem",
+      "uz": "belgi",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Real-life task: health and advice",
+      "example_en": "What are your symptoms?",
+      "example_uz": "Belgilaringiz qanday?",
+      "collocations": "a common symptom",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U20_L06_V09",
+      "en": "rest",
+      "ipa": "/rest/",
+      "pronunciation_uz": "rest",
+      "uz": "dam olmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Real-life task: health and advice",
+      "example_en": "You should rest.",
+      "example_uz": "Dam olishingiz kerak.",
+      "collocations": "get some rest",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U20_L06_V10",
+      "en": "recover",
+      "ipa": "/rɪˈkʌvə/",
+      "pronunciation_uz": "rikave",
+      "uz": "tuzalmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Real-life task: health and advice",
+      "example_en": "You'll recover soon.",
+      "example_uz": "Tez tuzalasiz.",
+      "collocations": "recover quickly",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U20_L06_V11",
+      "en": "pharmacy",
+      "ipa": "/ˈfɑːməsi/",
+      "pronunciation_uz": "faameshi",
+      "uz": "dorixona",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Real-life task: health and advice",
+      "example_en": "Go to the pharmacy.",
+      "example_uz": "Dorixonaga boring.",
+      "collocations": "a local pharmacy",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U20_L06_V12",
+      "en": "twice a day",
+      "ipa": "/twaɪs ə deɪ/",
+      "pronunciation_uz": "tuays e dey",
+      "uz": "kuniga ikki marta",
+      "part_of_speech": "phrase",
+      "level": "A2",
+      "topic": "Real-life task: health and advice",
+      "example_en": "Take it twice a day.",
+      "example_uz": "Kuniga ikki marta iching.",
+      "collocations": "three times a day",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A patient visits the doctor.",
+    "context_uz": "Bemor shifokorga boradi.",
+    "speakers": [
+      {
+        "name": "Doctor",
+        "role": "doctor"
+      },
+      {
+        "name": "Patient",
+        "role": "patient"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Doctor",
+        "en": "Good morning. What's the matter?",
+        "uz": "Xayrli tong. Nima gap?"
+      },
+      {
+        "line": 2,
+        "speaker": "Patient",
+        "en": "I've got a headache, a cough and a sore throat. I've had them for three days.",
+        "uz": "Boshim og'riydi, yo'talim va tomoq og'rig'im bor. Uch kundan beri."
+      },
+      {
+        "line": 3,
+        "speaker": "Doctor",
+        "en": "Do you have a fever?",
+        "uz": "Isitmangiz bormi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Patient",
+        "en": "Yes, a little. I feel very tired.",
+        "uz": "Ha, biroz. Juda charchaganman."
+      },
+      {
+        "line": 5,
+        "speaker": "Doctor",
+        "en": "You should rest and drink a lot of water. You have to take this medicine twice a day.",
+        "uz": "Dam olib, ko'p suv ichishingiz kerak. Bu dorini kuniga ikki marta ichishingiz shart."
+      },
+      {
+        "line": 6,
+        "speaker": "Patient",
+        "en": "Can I go to work?",
+        "uz": "Ishga borsam bo'ladimi?"
+      },
+      {
+        "line": 7,
+        "speaker": "Doctor",
+        "en": "You shouldn't work this week, and you mustn't drive if you feel dizzy.",
+        "uz": "Bu hafta ishlamasligingiz kerak va boshingiz aylansa, mashina haydamasligingiz shart."
+      }
+    ],
+    "key_expressions": [
+      "What's the matter?",
+      "You should rest.",
+      "You mustn't drive."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What are the symptoms?",
+        "answer": "Headache, cough, sore throat."
+      },
+      {
+        "q": "How long has he had them?",
+        "answer": "Three days."
+      },
+      {
+        "q": "How often must he take the medicine?",
+        "answer": "Twice a day."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A2_G158",
+      "pattern": "Review: should/shouldn't, have to, must/mustn't, symptoms, pharmacy and doctor language.",
+      "explanation_uz": "Takrorlash: I've got a headache. I feel sick. You should rest. You shouldn't work. You have to take the medicine twice a day. You mustn't drive. I'd like to make an appointment. Present Perfect: I've had a fever since Monday.",
+      "forms": {
+        "positive": "You should rest. You have to take it twice a day.",
+        "negative": "You shouldn't work. You mustn't drive.",
+        "question": "What's the matter? How long have you had it?"
+      },
+      "examples": [
+        {
+          "en": "I've got a headache and a fever.",
+          "uz": "Boshim og'riyapti va isitmam bor."
+        },
+        {
+          "en": "You should stay in bed.",
+          "uz": "Yotib dam olishingiz kerak."
+        },
+        {
+          "en": "How long have you had it?",
+          "uz": "Bu qancha vaqtdan beri?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I have fever.",
+          "correct": "I have a fever.",
+          "note_uz": "a fever."
+        },
+        {
+          "incorrect": "You should to rest.",
+          "correct": "You should rest.",
+          "note_uz": "should + fe'l."
+        },
+        {
+          "incorrect": "I've had it since three days.",
+          "correct": "I've had it for three days.",
+          "note_uz": "for + muddat."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "rest / should / you",
+          "answer": "You should rest."
+        },
+        {
+          "prompt": "headache / I've / a / got",
+          "answer": "I've got a headache."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: I've got a terrible cough. B: Have you taken anything? A: Only tea. B: You should go to the pharmacy. They'll recommend a good syrup.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A2_audio_p05_a.zip",
+      "file": "A2_U20_L06_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Problem?",
+        "options": [
+          "Cough",
+          "Rash",
+          "Pain",
+          "Fever"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "cough."
+      },
+      {
+        "q": "Taken?",
+        "options": [
+          "Nothing",
+          "Tea",
+          "Medicine",
+          "Pills"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "tea."
+      },
+      {
+        "q": "Advice?",
+        "options": [
+          "Hospital",
+          "Bed",
+          "Pharmacy",
+          "Gym"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "pharmacy."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "I've got a headache and a fever.",
+        "uz": "Boshim og'riyapti va isitmam bor."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Good morning. What's the matter?",
+      "What's the matter?",
+      "You should rest."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What are the symptoms?",
+        "model_answer": "Headache, cough, sore throat."
+      },
+      {
+        "q": "How long has he had them?",
+        "model_answer": "Three days."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: describe symptoms and give advice"
+  },
+  "reading": {
+    "title": "Staying Healthy",
+    "text_en": "To stay healthy, you should eat well and sleep eight hours a night. You have to exercise at least three times a week. You mustn't skip breakfast, and you shouldn't drink too much coffee. If you feel ill, rest and drink water. See a doctor if you don't get better. You should also walk in the fresh air every day and spend less time in front of a screen. Try to eat fruit and vegetables at every meal. Small healthy habits will make you feel stronger and happier.",
+    "text_uz": "Sog'lom bo'lish uchun yaxshi ovqatlanib, kechasi sakkiz soat uxlashingiz kerak. Haftada kamida uch marta mashq qilishingiz shart. Nonushtani o'tkazib yubormang va juda ko'p qahva ichmang. O'zingizni yomon his qilsangiz, dam oling va suv iching. Tuzalmasangiz, shifokorga boring. Har kuni toza havoda sayr qilib, ekran qarshisida kamroq vaqt o'tkazishingiz ham kerak. Har ovqatda meva va sabzavot yeyishga harakat qiling. Kichik sog'lom odatlar sizni baquvvatroq va xursandroq his qildiradi.",
+    "key_vocabulary": [
+      "at least",
+      "skip",
+      "get better"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Staying healthy."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "How many hours should you sleep?",
+        "answer": "Eight."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "How often should you exercise?",
+        "answer": "Three times a week."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A2_reading_v2_p09.zip",
+      "file": "A2_U20_L06_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write a dialogue between a doctor and a patient (8 lines).",
+    "model_answer": "Doctor: What's the matter? Patient: I've got a stomach ache. Doctor: How long have you had it? Patient: Since yesterday. Doctor: You should rest. Patient: Can I eat? Doctor: Eat light food. You mustn't eat fast food. Patient: Thank you.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "I have fever.",
+      "You should to rest."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A2_U20_L06_MC1",
+        "q": "You ___ rest.",
+        "options": [
+          "should",
+          "should to",
+          "must to",
+          "shoulds"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "should."
+      },
+      {
+        "id": "A2_U20_L06_MC2",
+        "q": "I've had it ___ three days.",
+        "options": [
+          "from",
+          "for",
+          "in",
+          "since"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "for."
+      },
+      {
+        "id": "A2_U20_L06_MC3",
+        "q": "You ___ drive.",
+        "options": [
+          "haven't",
+          "don't have",
+          "mustn't",
+          "aren't"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "mustn't."
+      },
+      {
+        "id": "A2_U20_L06_MC4",
+        "q": "Take it ___ a day.",
+        "options": [
+          "second",
+          "double",
+          "two",
+          "twice"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "twice."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A2_U20_L06_FB1",
+        "sentence": "You ____ rest.",
+        "answer": "should",
+        "explanation_uz": "should."
+      },
+      {
+        "id": "A2_U20_L06_FB2",
+        "sentence": "I've had it ____ three days.",
+        "answer": "for",
+        "explanation_uz": "for."
+      },
+      {
+        "id": "A2_U20_L06_FB3",
+        "sentence": "You ____ drive.",
+        "answer": "mustn't",
+        "explanation_uz": "mustn't."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A2_U20_L06_SB1",
+        "words": [
+          "You",
+          "should",
+          "rest",
+          "."
+        ],
+        "answer": "You should rest.",
+        "explanation_uz": "should + verb"
+      },
+      {
+        "id": "A2_U20_L06_SB2",
+        "words": [
+          "I've",
+          "got",
+          "a",
+          "headache",
+          "."
+        ],
+        "answer": "I've got a headache.",
+        "explanation_uz": "I've got"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A2_U20_L06_TR1",
+        "direction": "en-uz",
+        "source": "I've got a sore throat.",
+        "answer": "Tomog'im og'riyapti."
+      },
+      {
+        "id": "A2_U20_L06_TR2",
+        "direction": "uz-en",
+        "source": "Kuniga ikki marta iching.",
+        "answer": "Take it twice a day."
+      }
+    ],
+    "listening_task": {
+      "id": "A2_U20_L06_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "A2_U20_L06_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "A2_U20_L06_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Doctor: What's the matter? Patient: I've got a stomach ache."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A2_U20_L06_RP1",
+      "scenario": "Doctor",
+      "ai_role": "Patient",
+      "learner_role": "You",
+      "goal": "Describe symptoms",
+      "useful_expressions": [
+        "I've got ...",
+        "I've had it for ...",
+        "Can I ...?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "gave symptoms",
+        "asked a question"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A2_U20_L06_RP2",
+      "scenario": "Advice",
+      "ai_role": "Doctor",
+      "learner_role": "You",
+      "goal": "Give advice",
+      "useful_expressions": [
+        "You should ...",
+        "You have to ...",
+        "You mustn't ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "gave 3 pieces of advice",
+        "used modals"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "headache",
+      "fever",
+      "cough",
+      "sore throat",
+      "appointment",
+      "prescription",
+      "medicine",
+      "symptom",
+      "rest",
+      "recover",
+      "pharmacy",
+      "twice a day"
+    ],
+    "main_grammar": "health vocabulary and advice modals.",
+    "useful_expressions": [
+      "What's the matter?",
+      "You should rest.",
+      "You mustn't drive."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

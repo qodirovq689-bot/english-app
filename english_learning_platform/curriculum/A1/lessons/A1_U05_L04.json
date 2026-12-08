@@ -1,0 +1,734 @@
+{
+  "lesson_id": "A1_U05_L04",
+  "level": "A1",
+  "unit_id": "A1_U05",
+  "lesson_number": 4,
+  "title_en": "Breakfast, Lunch and Dinner",
+  "title_uz": "Nonushta, tushlik va kechki ovqat",
+  "duration_minutes": 12,
+  "topic": "Meals of the day",
+  "learning_objectives": [
+    {
+      "en": "Name the three main meals",
+      "uz": "Uchta asosiy ovqatlanish nomini aytish"
+    },
+    {
+      "en": "Say what you eat at each meal",
+      "uz": "Har bir ovqatda nima yeyishni aytish"
+    },
+    {
+      "en": "Ask What do you have for ...?",
+      "uz": "What do you have for ...? deb so'rash"
+    }
+  ],
+  "prerequisites": [
+    "A1_U05_L03"
+  ],
+  "communication_outcome": "You can talk about what you eat and drink at every meal.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U05_L04_V01",
+      "en": "breakfast",
+      "ipa": "/ˈbrekfəst/",
+      "pronunciation_uz": "brekfest",
+      "uz": "nonushta",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Meals of the day",
+      "example_en": "I have breakfast at seven.",
+      "example_uz": "Men yettida nonushta qilaman.",
+      "collocations": "for breakfast",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U05_L04_V02",
+      "en": "lunch",
+      "ipa": "/lʌntʃ/",
+      "pronunciation_uz": "lanch",
+      "uz": "tushlik",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Meals of the day",
+      "example_en": "We have lunch at one.",
+      "example_uz": "Biz birda tushlik qilamiz.",
+      "collocations": "for lunch",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U05_L04_V03",
+      "en": "dinner",
+      "ipa": "/ˈdɪnə/",
+      "pronunciation_uz": "dine",
+      "uz": "kechki ovqat",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Meals of the day",
+      "example_en": "Dinner is at seven.",
+      "example_uz": "Kechki ovqat yettida.",
+      "collocations": "for dinner",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U05_L04_V04",
+      "en": "snack",
+      "ipa": "/snæk/",
+      "pronunciation_uz": "snek",
+      "uz": "yengil tamaddi",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Meals of the day",
+      "example_en": "I eat a snack at four.",
+      "example_uz": "Men to'rtda yengil tamaddi qilaman.",
+      "collocations": "a healthy snack",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U05_L04_V05",
+      "en": "have",
+      "ipa": "/hæv/",
+      "pronunciation_uz": "hev",
+      "uz": "yemoq, ichmoq (ovqat bilan)",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Meals of the day",
+      "example_en": "I have tea for breakfast.",
+      "example_uz": "Men nonushtada choy ichaman.",
+      "collocations": "have lunch",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U05_L04_V06",
+      "en": "eat",
+      "ipa": "/iːt/",
+      "pronunciation_uz": "iit",
+      "uz": "yemoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Meals of the day",
+      "example_en": "We eat rice for dinner.",
+      "example_uz": "Biz kechki ovqatga guruch yeymiz.",
+      "collocations": "eat fruit",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U05_L04_V07",
+      "en": "drink",
+      "ipa": "/drɪŋk/",
+      "pronunciation_uz": "drink",
+      "uz": "ichmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Meals of the day",
+      "example_en": "I drink water every day.",
+      "example_uz": "Men har kuni suv ichaman.",
+      "collocations": "drink tea",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U05_L04_V08",
+      "en": "hungry",
+      "ipa": "/ˈhʌŋɡri/",
+      "pronunciation_uz": "hangri",
+      "uz": "och",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Meals of the day",
+      "example_en": "I'm hungry!",
+      "example_uz": "Men ochman!",
+      "collocations": "very hungry",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U05_L04_V09",
+      "en": "thirsty",
+      "ipa": "/ˈθɜːsti/",
+      "pronunciation_uz": "thersti",
+      "uz": "chanqagan",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Meals of the day",
+      "example_en": "He's thirsty.",
+      "example_uz": "U chanqagan.",
+      "collocations": "feel thirsty",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U05_L04_V10",
+      "en": "healthy",
+      "ipa": "/ˈhelθi/",
+      "pronunciation_uz": "helthi",
+      "uz": "sog'lom, foydali",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Meals of the day",
+      "example_en": "Fruit is healthy.",
+      "example_uz": "Meva foydali.",
+      "collocations": "healthy food",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A student asks a classmate about her meals.",
+    "context_uz": "Talaba sinfdoshidan ovqatlanishi haqida so'ramoqda.",
+    "speakers": [
+      {
+        "name": "Rustam",
+        "role": "student"
+      },
+      {
+        "name": "Emma",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Rustam",
+        "en": "What do you have for breakfast, Emma?",
+        "uz": "Emma, nonushtaga nima yeysiz?"
+      },
+      {
+        "line": 2,
+        "speaker": "Emma",
+        "en": "I have an egg and some bread. I drink tea.",
+        "uz": "Men tuxum va non yeyman. Choy ichaman."
+      },
+      {
+        "line": 3,
+        "speaker": "Rustam",
+        "en": "And what do you have for lunch?",
+        "uz": "Tushlikka-chi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Emma",
+        "en": "I have soup and a sandwich.",
+        "uz": "Sho'rva va sendvich yeyman."
+      },
+      {
+        "line": 5,
+        "speaker": "Rustam",
+        "en": "Do you have a snack?",
+        "uz": "Yengil tamaddi qilasizmi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Emma",
+        "en": "Yes, I eat an apple at four o'clock.",
+        "uz": "Ha, soat to'rtda olma yeyman."
+      },
+      {
+        "line": 7,
+        "speaker": "Rustam",
+        "en": "What do you have for dinner?",
+        "uz": "Kechki ovqatga nima yeysiz?"
+      },
+      {
+        "line": 8,
+        "speaker": "Emma",
+        "en": "Rice and vegetables. I like healthy food.",
+        "uz": "Guruch va sabzavot. Menga sog'lom ovqat yoqadi."
+      }
+    ],
+    "key_expressions": [
+      "What do you have for ...?",
+      "I have ... for breakfast.",
+      "I like healthy food."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What does Emma drink at breakfast?",
+        "answer": "Tea."
+      },
+      {
+        "q": "What does she have for lunch?",
+        "answer": "Soup and a sandwich."
+      },
+      {
+        "q": "When does she eat an apple?",
+        "answer": "At four o'clock."
+      }
+    ],
+    "shadowing_task": "Say: I have ... for breakfast / lunch / dinner."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G036",
+      "pattern": "What do you have for + meal? — I have + food + for + meal.",
+      "explanation_uz": "Ovqatlanish haqida so'rash: What do you have for breakfast? Javob: I have an egg for breakfast. Ovqat nomlaridan oldin a/an yoki the ishlatilmaydi: for breakfast, for lunch, for dinner ('for the breakfast' emas). Inglizchada 'have' ovqat bilan ham ishlatiladi: have breakfast, have lunch, have dinner (yemoq/qilmoq). Ichimlik uchun drink, ovqat uchun eat ham mumkin.",
+      "forms": {
+        "positive": "I have rice for dinner.",
+        "negative": "I don't have breakfast.",
+        "question": "What do you have for lunch?"
+      },
+      "examples": [
+        {
+          "en": "I have tea for breakfast.",
+          "uz": "Men nonushtaga choy ichaman."
+        },
+        {
+          "en": "We have soup for lunch.",
+          "uz": "Biz tushlikka sho'rva yeymiz."
+        },
+        {
+          "en": "What do you have for dinner?",
+          "uz": "Kechki ovqatga nima yeysiz?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I have the breakfast at seven.",
+          "correct": "I have breakfast at seven.",
+          "note_uz": "Ovqat nomlaridan oldin the yo'q."
+        },
+        {
+          "incorrect": "What you have for lunch?",
+          "correct": "What do you have for lunch?",
+          "note_uz": "Savolda do kerak."
+        },
+        {
+          "incorrect": "I eat a tea.",
+          "correct": "I drink tea.",
+          "note_uz": "choy ichiladi, yeyilmaydi; a ishlatilmaydi."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Complete: What do you ___ for dinner?",
+          "answer": "have"
+        },
+        {
+          "prompt": "Complete: I have tea ___ breakfast.",
+          "answer": "for"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Rustam: I'm hungry. I have a big breakfast at seven. I have an egg, bread and cheese, and I drink tea. At twelve I have lunch. I have soup and rice. I have a snack at four, usually fruit. Dinner is at seven. I have fish and vegetables.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U05_L04_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What does Rustam drink at breakfast?",
+        "options": [
+          "milk",
+          "juice",
+          "tea",
+          "coffee"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Choy."
+      },
+      {
+        "q": "When is lunch?",
+        "options": [
+          "1:00",
+          "2:00",
+          "11:00",
+          "12:00"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Soat o'n ikkida."
+      },
+      {
+        "q": "What is his snack?",
+        "options": [
+          "fruit",
+          "cheese",
+          "bread",
+          "cake"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Odatda meva."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "usually",
+        "uz": "odatda"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "What do you have for breakfast?",
+      "I have rice for lunch.",
+      "We have dinner at seven.",
+      "I'm hungry.",
+      "I like healthy food."
+    ],
+    "pronunciation_focus": "'breakfast' - 'brek-fest', 'k' aniq aytiladi. 'lunch' - 'lanch'. 'dinner' - 'dine' (oxirida r aytilmaydi).",
+    "question_answer": [
+      {
+        "q": "What do you have for breakfast?",
+        "model_answer": "I have ... for breakfast."
+      },
+      {
+        "q": "What do you have for dinner?",
+        "model_answer": "I have ... for dinner."
+      }
+    ],
+    "sentence_construction": [
+      "Ask a friend 3 questions about meals.",
+      "Tell your meals for a day."
+    ],
+    "short_monologue": "Describe your three meals and one snack (6 sentences).",
+    "ai_tutor_conversation": "The AI tutor asks What do you have for ...? for each meal."
+  },
+  "reading": {
+    "title": "A Healthy Day",
+    "text_en": "Karim wants a healthy day. For breakfast he has an egg, some bread and tea. For lunch he has soup and vegetables. At four o'clock he eats an apple. For dinner he has fish and rice. He drinks a lot of water. He doesn't eat chocolate or cake.",
+    "text_uz": "Karim sog'lom kun o'tkazmoqchi. Nonushtaga tuxum, non va choy iste'mol qiladi. Tushlikka sho'rva va sabzavot yeydi. Soat to'rtda olma yeydi. Kechki ovqatga baliq va guruch yeydi. U ko'p suv ichadi. U shokolad yoki tort yemaydi.",
+    "key_vocabulary": [
+      "healthy",
+      "a lot of",
+      "wants"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Karim's healthy day."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does Karim have for dinner?",
+        "answer": "Fish and rice."
+      },
+      {
+        "q": "What does he eat at four o'clock?",
+        "answer": "An apple."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Does Karim eat cake?",
+        "answer": "No, he doesn't."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U05_L04_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Bir kunlik ovqatlanishingiz haqida 6 jumla yozing (breakfast, lunch, dinner).",
+    "model_answer": "I have tea and bread for breakfast. I have soup for lunch. I eat an apple at four. I have rice and vegetables for dinner. I drink water. I like healthy food.",
+    "assessment_criteria": [
+      "Uses have for + meal",
+      "No the before meal names"
+    ],
+    "common_mistakes": [
+      "I have the dinner",
+      "What you have"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U05_L04_MC1",
+        "q": "What do you ___ for lunch?",
+        "options": [
+          "has",
+          "is",
+          "have",
+          "are"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "you + have."
+      },
+      {
+        "id": "A1_U05_L04_MC2",
+        "q": "I have rice ___ dinner.",
+        "options": [
+          "at",
+          "on",
+          "to",
+          "for"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "have ... for + meal."
+      },
+      {
+        "id": "A1_U05_L04_MC3",
+        "q": "I drink ___ every day.",
+        "options": [
+          "water",
+          "an water",
+          "waters",
+          "a water"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "water sanalmaydi."
+      },
+      {
+        "id": "A1_U05_L04_MC4",
+        "q": "I'm ___. I want some food.",
+        "options": [
+          "healthy",
+          "hungry",
+          "hungry is",
+          "thirsty"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Ovqat xohlayapti - hungry."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U05_L04_FB1",
+        "sentence": "What do you ____ for breakfast?",
+        "answer": "have",
+        "explanation_uz": "you + have."
+      },
+      {
+        "id": "A1_U05_L04_FB2",
+        "sentence": "I have soup ____ lunch.",
+        "answer": "for",
+        "explanation_uz": "for + meal."
+      },
+      {
+        "id": "A1_U05_L04_FB3",
+        "sentence": "I'm ____. I want some water.",
+        "answer": "thirsty",
+        "explanation_uz": "Suv xohlayapti - thirsty."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U05_L04_SB1",
+        "words": [
+          "do",
+          "What",
+          "have",
+          "you",
+          "for",
+          "lunch",
+          "?"
+        ],
+        "answer": "What do you have for lunch?",
+        "explanation_uz": "What do you have for + meal?"
+      },
+      {
+        "id": "A1_U05_L04_SB2",
+        "words": [
+          "I",
+          "tea",
+          "have",
+          "breakfast",
+          "for",
+          "."
+        ],
+        "answer": "I have tea for breakfast.",
+        "explanation_uz": "I have + food + for + meal."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U05_L04_TR1",
+        "direction": "en-uz",
+        "source": "What do you have for dinner?",
+        "answer": "Kechki ovqatga nima yeysiz?"
+      },
+      {
+        "id": "A1_U05_L04_TR2",
+        "direction": "uz-en",
+        "source": "Men nonushtaga non yeyman.",
+        "answer": "I have bread for breakfast."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U05_L04_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va Rustam nima yeyishini yozing."
+    },
+    "speaking_task": {
+      "id": "A1_U05_L04_ST1",
+      "instruction_uz": "Do'stingizdan uch ovqatni so'rang."
+    },
+    "writing_task": {
+      "id": "A1_U05_L04_WT1",
+      "instruction_uz": "Bir kunlik ovqatlaringiz haqida yozing.",
+      "model_answer": "I have bread and tea for breakfast. I have soup for lunch. I have rice for dinner. I eat an apple at four."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U05_L04_RP1",
+      "scenario": "Daily meals",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Describe all your meals",
+      "useful_expressions": [
+        "I have ... for breakfast.",
+        "I eat ... at four.",
+        "I like ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 meals described",
+        "Correct for + meal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U05_L04_RP2",
+      "scenario": "Food diary",
+      "ai_role": "Doctor",
+      "learner_role": "You",
+      "goal": "Answer about a normal day",
+      "useful_expressions": [
+        "What do you have for ...?",
+        "I drink ...",
+        "I don't eat ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Answers 3 questions",
+        "Uses have/eat/drink"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "breakfast",
+      "lunch",
+      "dinner",
+      "snack",
+      "have",
+      "eat",
+      "drink",
+      "hungry",
+      "thirsty",
+      "healthy"
+    ],
+    "main_grammar": "What do you have for + meal? I have + food + for + meal; meal nomlaridan oldin the yo'q.",
+    "useful_expressions": [
+      "What do you have for ...?",
+      "I have ... for ...",
+      "I'm hungry."
+    ],
+    "checklist": [
+      "I can name meals",
+      "I can say what I have for each meal",
+      "I can ask about meals"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write your meals for one day.",
+    "Ask a friend about their breakfast."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-05"
+  },
+  "content_version": "0.1.0"
+}

@@ -1,0 +1,727 @@
+{
+  "lesson_id": "A1_U02_L06",
+  "level": "A1",
+  "unit_id": "A1_U02",
+  "lesson_number": 6,
+  "title_en": "Age and Appearance: tall, young, kind",
+  "title_uz": "Yosh va tashqi ko'rinish: baland bo'yli, yosh, mehribon",
+  "duration_minutes": 12,
+  "topic": "Describing people",
+  "learning_objectives": [
+    {
+      "en": "Describe people with simple adjectives",
+      "uz": "Odamlarni oddiy sifatlar bilan tasvirlash"
+    },
+    {
+      "en": "Say how old someone is",
+      "uz": "Kimningdir necha yoshda ekanini aytish"
+    },
+    {
+      "en": "Use adjectives with am/is/are",
+      "uz": "Sifatlarni am/is/are bilan ishlatish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U02_L05"
+  ],
+  "communication_outcome": "You can say how old a person is and describe them with simple adjectives.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U02_L06_V01",
+      "en": "tall",
+      "ipa": "/tɔːl/",
+      "pronunciation_uz": "tol",
+      "uz": "baland bo'yli",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Describing people",
+      "example_en": "My brother is tall.",
+      "example_uz": "Akam baland bo'yli.",
+      "collocations": "tall and thin",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U02_L06_V02",
+      "en": "short",
+      "ipa": "/ʃɔːt/",
+      "pronunciation_uz": "shot",
+      "uz": "past bo'yli",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Describing people",
+      "example_en": "My sister is short.",
+      "example_uz": "Opam past bo'yli.",
+      "collocations": "a short man",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U02_L06_V03",
+      "en": "young",
+      "ipa": "/jʌŋ/",
+      "pronunciation_uz": "yang",
+      "uz": "yosh",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Describing people",
+      "example_en": "She is young.",
+      "example_uz": "U yosh.",
+      "collocations": "a young girl",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U02_L06_V04",
+      "en": "old",
+      "ipa": "/əʊld/",
+      "pronunciation_uz": "ould",
+      "uz": "keksa, eski",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Describing people",
+      "example_en": "My grandfather is old.",
+      "example_uz": "Bobom keksa.",
+      "collocations": "an old man",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U02_L06_V05",
+      "en": "kind",
+      "ipa": "/kaɪnd/",
+      "pronunciation_uz": "kaynd",
+      "uz": "mehribon",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Describing people",
+      "example_en": "My mother is kind.",
+      "example_uz": "Onam mehribon.",
+      "collocations": "kind and nice",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U02_L06_V06",
+      "en": "funny",
+      "ipa": "/ˈfʌni/",
+      "pronunciation_uz": "fani",
+      "uz": "kulgili, quvnoq",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Describing people",
+      "example_en": "He is a funny boy.",
+      "example_uz": "U quvnoq bola.",
+      "collocations": "a funny story",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U02_L06_V07",
+      "en": "friendly",
+      "ipa": "/ˈfrendli/",
+      "pronunciation_uz": "frendli",
+      "uz": "xushmuomala",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Describing people",
+      "example_en": "Our neighbour is friendly.",
+      "example_uz": "Qo'shnimiz xushmuomala.",
+      "collocations": "friendly people",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U02_L06_V08",
+      "en": "beautiful",
+      "ipa": "/ˈbjuːtɪfl/",
+      "pronunciation_uz": "byutifl",
+      "uz": "chiroyli",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Describing people",
+      "example_en": "Her sister is beautiful.",
+      "example_uz": "Uning opasi chiroyli.",
+      "collocations": "a beautiful woman",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U02_L06_V09",
+      "en": "handsome",
+      "ipa": "/ˈhænsəm/",
+      "pronunciation_uz": "hensam",
+      "uz": "kelishgan",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Describing people",
+      "example_en": "His brother is handsome.",
+      "example_uz": "Uning akasi kelishgan.",
+      "collocations": "a handsome man",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U02_L06_V10",
+      "en": "years old",
+      "ipa": "/jɪəz əʊld/",
+      "pronunciation_uz": "yiaz ould",
+      "uz": "yoshda",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Describing people",
+      "example_en": "He is ten years old.",
+      "example_uz": "U o'n yoshda.",
+      "collocations": "how old",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two friends talk about a classmate.",
+    "context_uz": "Ikki do'st sinfdoshi haqida gaplashmoqda.",
+    "speakers": [
+      {
+        "name": "Nargiza",
+        "role": "friend"
+      },
+      {
+        "name": "Tom",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Tom",
+        "en": "Who is that girl?",
+        "uz": "Anavi qiz kim?"
+      },
+      {
+        "line": 2,
+        "speaker": "Nargiza",
+        "en": "She is my classmate. Her name is Lola.",
+        "uz": "U mening sinfdoshim. Uning ismi Lola."
+      },
+      {
+        "line": 3,
+        "speaker": "Tom",
+        "en": "How old is she?",
+        "uz": "U necha yoshda?"
+      },
+      {
+        "line": 4,
+        "speaker": "Nargiza",
+        "en": "She is twenty years old.",
+        "uz": "U yigirma yoshda."
+      },
+      {
+        "line": 5,
+        "speaker": "Tom",
+        "en": "Is she tall?",
+        "uz": "U baland bo'ylimi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Nargiza",
+        "en": "No, she isn't. She is short, but she is very kind.",
+        "uz": "Yo'q. U past bo'yli, lekin juda mehribon."
+      },
+      {
+        "line": 7,
+        "speaker": "Tom",
+        "en": "She is friendly too!",
+        "uz": "U xushmuomala ham!"
+      }
+    ],
+    "key_expressions": [
+      "How old is she/he?",
+      "He/She is ... years old.",
+      "Is he/she tall?",
+      "kind and friendly"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "How old is Lola?",
+        "answer": "She is twenty years old."
+      },
+      {
+        "q": "Is Lola tall?",
+        "answer": "No, she isn't."
+      },
+      {
+        "q": "Is Lola kind?",
+        "answer": "Yes, she is."
+      }
+    ],
+    "shadowing_task": "Describe a friend: age, height and one more adjective."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G014",
+      "pattern": "be + adjective; How old is ...? He/She is ... years old.",
+      "explanation_uz": "Sifat 'to be' dan keyin keladi va a/an ishlatilmaydi: She is tall. He is kind. Yoshni so'rash: How old is she? Javob: She is twenty (years old). Inglizchada yosh 'to be' bilan aytiladi (I am twenty), 'I have twenty years' deyilmaydi. Sifat otdan oldin ham keladi: a tall man, a kind woman.",
+      "forms": {
+        "positive": "He is tall. She is twenty years old.",
+        "negative": "She isn't tall. He isn't old.",
+        "question": "How old is he? Is she kind?"
+      },
+      "examples": [
+        {
+          "en": "My brother is tall.",
+          "uz": "Akam baland bo'yli."
+        },
+        {
+          "en": "How old is your sister?",
+          "uz": "Opangiz necha yoshda?"
+        },
+        {
+          "en": "She is a kind woman.",
+          "uz": "U mehribon ayol."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "She has twenty years.",
+          "correct": "She is twenty years old.",
+          "note_uz": "Yosh haqida have emas, to be ishlatiladi."
+        },
+        {
+          "incorrect": "He is a tall.",
+          "correct": "He is tall.",
+          "note_uz": "Sifatdan oldin a kerak emas."
+        },
+        {
+          "incorrect": "She is kinds.",
+          "correct": "She is kind.",
+          "note_uz": "Ingliz tilida sifatga -s qo'shilmaydi."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Complete: How ___ is he?",
+          "answer": "old"
+        },
+        {
+          "prompt": "Complete: She ___ tall. (negative)",
+          "answer": "isn't"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Ella",
+        "accent": "British"
+      },
+      {
+        "name": "Chris",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Chris: Is this your brother, Ella? Ella: Yes, he is. His name is Jake. Chris: How old is he? Ella: He is fifteen. Chris: Is he tall? Ella: Yes, he is. He is tall and funny.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U02_L06_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "How old is Jake?",
+        "options": [
+          "Fourteen",
+          "Fifty",
+          "Fifteen",
+          "Thirteen"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "He is fifteen."
+      },
+      {
+        "q": "Is Jake tall?",
+        "options": [
+          "Yes, she is.",
+          "No, he isn't.",
+          "No, she isn't.",
+          "Yes, he is."
+        ],
+        "correct_index": 3,
+        "explanation_uz": "He is tall and funny."
+      },
+      {
+        "q": "Who is Jake?",
+        "options": [
+          "Ella's brother",
+          "Ella's father",
+          "Chris's brother",
+          "Ella's son"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Is this your brother? Yes."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "fifteen / fifty",
+        "uz": "15 va 50 ni farqlang."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "She is tall.",
+      "He is very kind.",
+      "How old are you?",
+      "My sister is twenty years old.",
+      "Our neighbour is friendly."
+    ],
+    "pronunciation_focus": "Urg'u: fifteen /fɪfˈtiːn/ (oxirida) va fifty /ˈfɪfti/ (boshida).",
+    "question_answer": [
+      {
+        "q": "How old is your mother?",
+        "model_answer": "She is ... years old."
+      },
+      {
+        "q": "Is your brother tall?",
+        "model_answer": "Yes, he is. / No, he isn't."
+      }
+    ],
+    "sentence_construction": [
+      "Make a sentence about a friend with 'kind'.",
+      "Ask about someone's age."
+    ],
+    "short_monologue": "Describe one person in your family: age and two adjectives.",
+    "ai_tutor_conversation": "The AI tutor asks you to describe two people in your family. Use age and adjectives."
+  },
+  "reading": {
+    "title": "My Cousin Jasur",
+    "text_en": "My cousin Jasur is twenty-two years old. He is tall and handsome. He is very funny and kind. He is a student at university. His sister Malika is sixteen. She is short, but she is beautiful. We are a happy family.",
+    "text_uz": "Amakivachcham Jasur yigirma ikki yoshda. U baland bo'yli va kelishgan. U juda quvnoq va mehribon. U universitet talabasi. Uning singlisi Malika o'n olti yoshda. U past bo'yli, lekin chiroyli. Biz baxtli oilamiz.",
+    "key_vocabulary": [
+      "tall",
+      "handsome",
+      "funny",
+      "beautiful"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "The writer's cousin Jasur and his sister."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "How old is Jasur?",
+        "answer": "He is twenty-two."
+      },
+      {
+        "q": "Is Malika tall?",
+        "answer": "No, she is short."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Is Jasur a school student?",
+        "answer": "No, he is a university student."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U02_L06_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Oila a'zosi haqida yozing: yoshi va 3 ta sifat.",
+    "model_answer": "My sister Dilya is eighteen years old. She is tall. She is kind and friendly.",
+    "assessment_criteria": [
+      "Uses be + adjective",
+      "Age with be",
+      "Capital letters"
+    ],
+    "common_mistakes": [
+      "She has eighteen years",
+      "She is a tall"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U02_L06_MC1",
+        "q": "She ___ twenty years old.",
+        "options": [
+          "are",
+          "have",
+          "is",
+          "has"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Yosh - to be."
+      },
+      {
+        "id": "A1_U02_L06_MC2",
+        "q": "How ___ is your brother?",
+        "options": [
+          "tall",
+          "many",
+          "age",
+          "old"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "How old - necha yoshda."
+      },
+      {
+        "id": "A1_U02_L06_MC3",
+        "q": "Which is correct?",
+        "options": [
+          "He is tall.",
+          "He is a tall.",
+          "He tall.",
+          "He are tall."
+        ],
+        "correct_index": 0,
+        "explanation_uz": "He is tall."
+      },
+      {
+        "id": "A1_U02_L06_MC4",
+        "q": "'U mehribon' (ayol):",
+        "options": [
+          "She have kind.",
+          "She is kind.",
+          "She kind.",
+          "He is kind."
+        ],
+        "correct_index": 1,
+        "explanation_uz": "She is kind."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U02_L06_FB1",
+        "sentence": "My father ____ tall.",
+        "answer": "is",
+        "explanation_uz": "He - is."
+      },
+      {
+        "id": "A1_U02_L06_FB2",
+        "sentence": "How ____ is she?",
+        "answer": "old",
+        "explanation_uz": "How old...?"
+      },
+      {
+        "id": "A1_U02_L06_FB3",
+        "sentence": "She ____ short. (negative)",
+        "answer": "isn't",
+        "explanation_uz": "Inkor: isn't."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U02_L06_SB1",
+        "words": [
+          "is",
+          "old",
+          "How",
+          "he",
+          "?"
+        ],
+        "answer": "How old is he?",
+        "explanation_uz": "Savol: How old is + ..."
+      },
+      {
+        "id": "A1_U02_L06_SB2",
+        "words": [
+          "is",
+          "kind",
+          "very",
+          "She"
+        ],
+        "answer": "She is very kind",
+        "explanation_uz": "Tartib: She is very + sifat."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U02_L06_TR1",
+        "direction": "en-uz",
+        "source": "My brother is tall.",
+        "answer": "Akam baland bo'yli."
+      },
+      {
+        "id": "A1_U02_L06_TR2",
+        "direction": "uz-en",
+        "source": "U o'n besh yoshda.",
+        "answer": "He/She is fifteen years old."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U02_L06_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va yoshni hamda sifatlarni yozing."
+    },
+    "speaking_task": {
+      "id": "A1_U02_L06_ST1",
+      "instruction_uz": "Bir kishini tasvirlang: yoshi va ikkita sifat."
+    },
+    "writing_task": {
+      "id": "A1_U02_L06_WT1",
+      "instruction_uz": "Oila a'zosini 4 jumlada tasvirlang.",
+      "model_answer": "My brother is twenty. He is tall. He is kind. He is funny."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U02_L06_RP1",
+      "scenario": "Describing a lost child",
+      "ai_role": "Police officer",
+      "learner_role": "Parent",
+      "goal": "Give age and appearance",
+      "useful_expressions": [
+        "He/She is ... years old.",
+        "He/She is tall/short.",
+        "He/She is ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Gives age",
+        "Gives 2 adjectives"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U02_L06_RP2",
+      "scenario": "Talking about a new classmate",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Describe the classmate",
+      "useful_expressions": [
+        "How old is he/she?",
+        "Is he/she tall?",
+        "He/She is ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Asks 2 questions",
+        "Describes with 2 adjectives"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "tall",
+      "short",
+      "young",
+      "old",
+      "kind",
+      "funny",
+      "friendly",
+      "beautiful",
+      "handsome",
+      "years old"
+    ],
+    "main_grammar": "be + adjective; How old ...?",
+    "useful_expressions": [
+      "How old is ...?",
+      "He/She is ... years old.",
+      "He/She is tall/kind."
+    ],
+    "checklist": [
+      "I can say age with be",
+      "I can use 8 adjectives",
+      "I can describe a person"
+    ]
+  },
+  "homework": [
+    "Review 10 words with the schedule.",
+    "Describe two family members in 4 sentences.",
+    "Say the age of 5 people you know in English."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-05"
+  },
+  "content_version": "0.1.0"
+}

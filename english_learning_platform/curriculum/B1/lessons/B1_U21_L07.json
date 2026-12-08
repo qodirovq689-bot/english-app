@@ -1,0 +1,748 @@
+{
+  "lesson_id": "B1_U21_L07",
+  "level": "B1",
+  "unit_id": "B1_U21",
+  "lesson_number": 7,
+  "title_en": "Can Machines Think?",
+  "title_uz": "Mashinalar o'ylay oladimi?",
+  "duration_minutes": 12,
+  "topic": "Reading: AI helpers",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: reading: ai helpers",
+      "uz": "Grammatikani qo'llash: reading: ai helpers"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B1_U21_L06"
+  ],
+  "communication_outcome": "You can talk and write about: reading: ai helpers.",
+  "vocabulary": [
+    {
+      "vocab_id": "B1_U21_L07_V01",
+      "en": "artificial intelligence",
+      "ipa": "/ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns/",
+      "pronunciation_uz": "aatifishl intelidjens",
+      "uz": "sun'iy intellekt",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Reading: AI helpers",
+      "example_en": "AI is popular.",
+      "example_uz": "Sun'iy intellekt mashhur.",
+      "collocations": "use AI",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U21_L07_V02",
+      "en": "assistant",
+      "ipa": "/əˈsɪstənt/",
+      "pronunciation_uz": "esistent",
+      "uz": "yordamchi",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Reading: AI helpers",
+      "example_en": "A voice assistant.",
+      "example_uz": "Ovozli yordamchi.",
+      "collocations": "a digital assistant",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U21_L07_V03",
+      "en": "robot",
+      "ipa": "/ˈrəʊbɒt/",
+      "pronunciation_uz": "roubot",
+      "uz": "robot",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Reading: AI helpers",
+      "example_en": "A robot cleans the floor.",
+      "example_uz": "Robot polni tozalaydi.",
+      "collocations": "a robot vacuum",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U21_L07_V04",
+      "en": "task",
+      "ipa": "/tɑːsk/",
+      "pronunciation_uz": "taask",
+      "uz": "vazifa",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Reading: AI helpers",
+      "example_en": "AI does simple tasks.",
+      "example_uz": "Sun'iy intellekt oddiy vazifalarni bajaradi.",
+      "collocations": "a difficult task",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U21_L07_V05",
+      "en": "replace",
+      "ipa": "/rɪˈpleɪs/",
+      "pronunciation_uz": "ripleys",
+      "uz": "o'rnini bosmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Reading: AI helpers",
+      "example_en": "Robots can replace workers.",
+      "example_uz": "Robotlar ishchilarning o'rnini bosishi mumkin.",
+      "collocations": "replace people",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U21_L07_V06",
+      "en": "translate",
+      "ipa": "/trænzˈleɪt/",
+      "pronunciation_uz": "tranzleyt",
+      "uz": "tarjima qilmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Reading: AI helpers",
+      "example_en": "AI can translate texts.",
+      "example_uz": "Sun'iy intellekt matnlarni tarjima qila oladi.",
+      "collocations": "translate into",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U21_L07_V07",
+      "en": "accurate",
+      "ipa": "/ˈækjərət/",
+      "pronunciation_uz": "akyuret",
+      "uz": "aniq",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Reading: AI helpers",
+      "example_en": "The answer is accurate.",
+      "example_uz": "Javob aniq.",
+      "collocations": "accurate information",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U21_L07_V08",
+      "en": "mistake",
+      "ipa": "/mɪˈsteɪk/",
+      "pronunciation_uz": "misteyk",
+      "uz": "xato",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Reading: AI helpers",
+      "example_en": "AI makes mistakes.",
+      "example_uz": "Sun'iy intellekt xato qiladi.",
+      "collocations": "make a mistake",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U21_L07_V09",
+      "en": "rely on",
+      "ipa": "/rɪˈlaɪ ɒn/",
+      "pronunciation_uz": "rilay on",
+      "uz": "tayanmoq",
+      "part_of_speech": "phrasal verb",
+      "level": "B1",
+      "topic": "Reading: AI helpers",
+      "example_en": "Don't rely on it too much.",
+      "example_uz": "Unga haddan ortiq tayanmang.",
+      "collocations": "rely on technology",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U21_L07_V10",
+      "en": "improve",
+      "ipa": "/ɪmˈpruːv/",
+      "pronunciation_uz": "impruuv",
+      "uz": "yaxshilanmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Reading: AI helpers",
+      "example_en": "Machines improve quickly.",
+      "example_uz": "Mashinalar tez yaxshilanadi.",
+      "collocations": "improve skills",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U21_L07_V11",
+      "en": "creative",
+      "ipa": "/kriˈeɪtɪv/",
+      "pronunciation_uz": "krieytiv",
+      "uz": "ijodiy",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Reading: AI helpers",
+      "example_en": "Humans are creative.",
+      "example_uz": "Odamlar ijodkor.",
+      "collocations": "creative thinking",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U21_L07_V12",
+      "en": "future",
+      "ipa": "/ˈfjuːtʃə/",
+      "pronunciation_uz": "fyuche",
+      "uz": "kelajak",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Reading: AI helpers",
+      "example_en": "In the future, we'll use AI.",
+      "example_uz": "Kelajakda sun'iy intellektdan foydalanamiz.",
+      "collocations": "in the near future",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two coworkers talk about AI tools.",
+    "context_uz": "Ikki hamkasb sun'iy intellekt vositalari haqida gaplashadi.",
+    "speakers": [
+      {
+        "name": "Rita",
+        "role": "colleague"
+      },
+      {
+        "name": "Alex",
+        "role": "colleague"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Rita",
+        "en": "Have you tried an AI assistant? I've used one since January.",
+        "uz": "Sun'iy intellekt yordamchisini sinab ko'rdingizmi? Men yanvardan beri ishlataman."
+      },
+      {
+        "line": 2,
+        "speaker": "Alex",
+        "en": "Yes. It translates texts and answers questions very quickly.",
+        "uz": "Ha. U matnlarni tarjima qiladi va savollarga juda tez javob beradi."
+      },
+      {
+        "line": 3,
+        "speaker": "Rita",
+        "en": "But it makes mistakes sometimes. We shouldn't rely on it too much.",
+        "uz": "Lekin ba'zan xato qiladi. Unga haddan ortiq tayanmasligimiz kerak."
+      },
+      {
+        "line": 4,
+        "speaker": "Alex",
+        "en": "I agree. People are more creative than machines.",
+        "uz": "Roziman. Odamlar mashinalardan ko'ra ijodkorroq."
+      },
+      {
+        "line": 5,
+        "speaker": "Rita",
+        "en": "Do you think robots will replace workers?",
+        "uz": "Sizningcha, robotlar ishchilarning o'rnini bosadimi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Alex",
+        "en": "Some jobs will change, but AI will help us with difficult tasks.",
+        "uz": "Ba'zi kasblar o'zgaradi, lekin sun'iy intellekt qiyin vazifalarda yordam beradi."
+      }
+    ],
+    "key_expressions": [
+      "I've used one since January.",
+      "We shouldn't rely on it too much.",
+      "AI will help us with difficult tasks."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Since when has Rita used AI?",
+        "answer": "Since January."
+      },
+      {
+        "q": "What does AI sometimes make?",
+        "answer": "Mistakes."
+      },
+      {
+        "q": "Who is more creative?",
+        "answer": "People."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B1_G327",
+      "pattern": "reading: technology vocabulary with present perfect and future forms",
+      "explanation_uz": "Takrorlash: present perfect (Technology has changed our lives), will/going to (AI will help us), comparative (smarter than), must/should. Matn: sun'iy intellekt yordamchilari haqida.",
+      "forms": {
+        "positive": "AI has changed our lives.",
+        "negative": "Machines haven't replaced people.",
+        "question": "Will AI help us?"
+      },
+      "examples": [
+        {
+          "en": "Technology has changed our lives.",
+          "uz": "Texnologiya hayotimizni o'zgartirdi."
+        },
+        {
+          "en": "AI will help us in the future.",
+          "uz": "Sun'iy intellekt kelajakda bizga yordam beradi."
+        },
+        {
+          "en": "Computers are faster than people.",
+          "uz": "Kompyuterlar odamlardan tezroq."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "AI change our lives since 2020.",
+          "correct": "AI has changed our lives since 2020.",
+          "note_uz": "present perfect."
+        },
+        {
+          "incorrect": "AI will to help us.",
+          "correct": "AI will help us.",
+          "note_uz": "will + V1."
+        },
+        {
+          "incorrect": "Machines are more fast.",
+          "correct": "Machines are faster.",
+          "note_uz": "fast - faster."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "lives / has / technology / changed / our",
+          "answer": "Technology has changed our lives."
+        },
+        {
+          "prompt": "will / AI / us / help",
+          "answer": "AI will help us."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Can AI translate this text? B: Yes, but check it. A: It's usually accurate. B: Sometimes it makes mistakes.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B1_audio_p05_b.zip",
+      "file": "B1_U21_L07_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "A asks?",
+        "options": [
+          "Translate?",
+          "Drive?",
+          "Cook?",
+          "Sing?"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "translate."
+      },
+      {
+        "q": "B says?",
+        "options": [
+          "Ignore it",
+          "Check it",
+          "Delete it",
+          "Buy it"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "check."
+      },
+      {
+        "q": "AI?",
+        "options": [
+          "Is human",
+          "Is sad",
+          "Makes mistakes",
+          "Never errs"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "mistakes."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Technology has changed our lives.",
+        "uz": "Texnologiya hayotimizni o'zgartirdi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Have you tried an AI assistant? I've used one since January.",
+      "AI has developed fast.",
+      "AI will help us."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "Since when has Rita used AI?",
+        "model_answer": "Since January."
+      },
+      {
+        "q": "What does AI sometimes make?",
+        "model_answer": "Mistakes."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: read and talk about AI"
+  },
+  "reading": {
+    "title": "Can Machines Think?",
+    "text_en": "Artificial intelligence has developed very fast in recent years. Today AI assistants translate texts, answer questions and even help doctors. Many people rely on them every day. However, AI is not perfect: it sometimes gives wrong information, so we must check important answers. Experts say that AI will not replace humans completely, because people are more creative and understand feelings better. In the future, humans and machines will probably work together. Schools are also beginning to teach students how to use AI wisely and safely.",
+    "text_uz": "Sun'iy intellekt so'nggi yillarda juda tez rivojlandi. Bugun sun'iy intellekt yordamchilari matnlarni tarjima qiladi, savollarga javob beradi va hatto shifokorlarga yordam beradi. Ko'p odamlar ularga har kuni tayanadi. Biroq sun'iy intellekt mukammal emas: ba'zan noto'g'ri ma'lumot beradi, shuning uchun muhim javoblarni tekshirishimiz shart. Mutaxassislar aytishicha, sun'iy intellekt odamlarni to'liq almashtirmaydi, chunki odamlar ijodkorroq va his-tuyg'ularni yaxshiroq tushunadi. Kelajakda odamlar va mashinalar ehtimol birga ishlaydi. Maktablar o'quvchilarga sun'iy intellektdan oqilona va xavfsiz foydalanishni o'rgatishni ham boshlamoqda.",
+    "key_vocabulary": [
+      "developed",
+      "experts",
+      "feelings"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "AI and humans."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What do AI assistants do today?",
+        "answer": "They translate and answer questions."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Why won't AI replace humans completely?",
+        "answer": "People are more creative."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B1_reading_v2_p12.zip",
+      "file": "B1_U21_L07_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 6 sentences about AI using present perfect, will and comparatives.",
+    "model_answer": "AI has developed fast. AI will help us in the future. Machines are faster than people. People are more creative than machines. We must check important answers. I haven't used AI much yet.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "AI change our lives since 2020.",
+      "AI will to help us."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B1_U21_L07_MC1",
+        "q": "AI ___ very fast recently.",
+        "options": [
+          "has developed",
+          "developed to",
+          "develop",
+          "developing"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "present perfect."
+      },
+      {
+        "id": "B1_U21_L07_MC2",
+        "q": "In the future, AI ___ help us.",
+        "options": [
+          "is",
+          "will",
+          "did",
+          "has"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "will."
+      },
+      {
+        "id": "B1_U21_L07_MC3",
+        "q": "People are ___ creative than machines.",
+        "options": [
+          "much",
+          "many",
+          "more",
+          "most"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "more creative."
+      },
+      {
+        "id": "B1_U21_L07_MC4",
+        "q": "We ___ check important answers.",
+        "options": [
+          "must to",
+          "are must",
+          "musts",
+          "must"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "must."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B1_U21_L07_FB1",
+        "sentence": "AI ____ helped doctors.",
+        "answer": "has",
+        "explanation_uz": "has."
+      },
+      {
+        "id": "B1_U21_L07_FB2",
+        "sentence": "Machines are ____ than people.",
+        "answer": "faster",
+        "explanation_uz": "faster."
+      },
+      {
+        "id": "B1_U21_L07_FB3",
+        "sentence": "AI ____ replace us completely.",
+        "answer": "won't",
+        "explanation_uz": "won't."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B1_U21_L07_SB1",
+        "words": [
+          "AI",
+          "will",
+          "help",
+          "us",
+          "."
+        ],
+        "answer": "AI will help us.",
+        "explanation_uz": "will"
+      },
+      {
+        "id": "B1_U21_L07_SB2",
+        "words": [
+          "Technology",
+          "has",
+          "changed",
+          "our",
+          "lives",
+          "."
+        ],
+        "answer": "Technology has changed our lives.",
+        "explanation_uz": "present perfect"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B1_U21_L07_TR1",
+        "direction": "en-uz",
+        "source": "AI makes mistakes sometimes.",
+        "answer": "Sun'iy intellekt ba'zan xato qiladi."
+      },
+      {
+        "id": "B1_U21_L07_TR2",
+        "direction": "uz-en",
+        "source": "Odamlar mashinalardan ijodkorroq.",
+        "answer": "People are more creative than machines."
+      }
+    ],
+    "listening_task": {
+      "id": "B1_U21_L07_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B1_U21_L07_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B1_U21_L07_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "AI has developed fast."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B1_U21_L07_RP1",
+      "scenario": "Office",
+      "ai_role": "Colleague",
+      "learner_role": "You",
+      "goal": "Talk about AI",
+      "useful_expressions": [
+        "Have you used ...?",
+        "AI will ...",
+        "We shouldn't rely on ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "AI"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B1_U21_L07_RP2",
+      "scenario": "Class",
+      "ai_role": "Teacher",
+      "learner_role": "You",
+      "goal": "Discuss technology",
+      "useful_expressions": [
+        "Technology has ...",
+        "In the future ...",
+        "People are more ... than ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 sentences",
+        "future"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "artificial intelligence",
+      "assistant",
+      "robot",
+      "task",
+      "replace",
+      "translate",
+      "accurate",
+      "mistake",
+      "rely on",
+      "improve",
+      "creative",
+      "future"
+    ],
+    "main_grammar": "Reading about AI helpers.",
+    "useful_expressions": [
+      "AI has developed fast.",
+      "AI will help us.",
+      "We shouldn't rely on it too much."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

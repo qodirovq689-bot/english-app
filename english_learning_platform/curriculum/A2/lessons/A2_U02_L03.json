@@ -1,0 +1,747 @@
+{
+  "lesson_id": "A2_U02_L03",
+  "level": "A2",
+  "unit_id": "A2_U02",
+  "lesson_number": 3,
+  "title_en": "I Didn't Go Out",
+  "title_uz": "Men tashqariga chiqmadim",
+  "duration_minutes": 12,
+  "topic": "Past Simple negative",
+  "learning_objectives": [
+    {
+      "en": "Review and use: past simple negative",
+      "uz": "Takrorlash va qo'llash: past simple negative"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your A1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "A2_U02_L02"
+  ],
+  "communication_outcome": "You can handle a real-life situation: past simple negative.",
+  "vocabulary": [
+    {
+      "vocab_id": "A2_U02_L03_V01",
+      "en": "stay in",
+      "ipa": "/steɪ ɪn/",
+      "pronunciation_uz": "stey in",
+      "uz": "uyda qolmoq",
+      "part_of_speech": "phrasal verb",
+      "level": "A2",
+      "topic": "Past Simple negative",
+      "example_en": "I stayed in on Sunday.",
+      "example_uz": "Yakshanba kuni uyda qoldim.",
+      "collocations": "stay in bed",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U02_L03_V02",
+      "en": "go out",
+      "ipa": "/ɡəʊ aʊt/",
+      "pronunciation_uz": "gou aut",
+      "uz": "tashqariga chiqmoq",
+      "part_of_speech": "phrasal verb",
+      "level": "A2",
+      "topic": "Past Simple negative",
+      "example_en": "We didn't go out.",
+      "example_uz": "Biz tashqariga chiqmadik.",
+      "collocations": "go out with friends",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U02_L03_V03",
+      "en": "tired",
+      "ipa": "/ˈtaɪəd/",
+      "pronunciation_uz": "tayed",
+      "uz": "charchagan",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Past Simple negative",
+      "example_en": "I was tired.",
+      "example_uz": "Men charchagan edim.",
+      "collocations": "feel tired",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U02_L03_V04",
+      "en": "rain",
+      "ipa": "/reɪn/",
+      "pronunciation_uz": "reyn",
+      "uz": "yomg'ir",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Past Simple negative",
+      "example_en": "There was heavy rain.",
+      "example_uz": "Kuchli yomg'ir bo'ldi.",
+      "collocations": "heavy rain",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U02_L03_V05",
+      "en": "because",
+      "ipa": "/bɪˈkɒz/",
+      "pronunciation_uz": "bikoz",
+      "uz": "chunki",
+      "part_of_speech": "conjunction",
+      "level": "A2",
+      "topic": "Past Simple negative",
+      "example_en": "I stayed in because I was ill.",
+      "example_uz": "Kasal bo'lganim uchun uyda qoldim.",
+      "collocations": "because of",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U02_L03_V06",
+      "en": "call",
+      "ipa": "/kɔːl/",
+      "pronunciation_uz": "kool",
+      "uz": "qo'ng'iroq qilmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Past Simple negative",
+      "example_en": "He didn't call me.",
+      "example_uz": "U menga qo'ng'iroq qilmadi.",
+      "collocations": "call back",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U02_L03_V07",
+      "en": "miss",
+      "ipa": "/mɪs/",
+      "pronunciation_uz": "mis",
+      "uz": "o'tkazib yubormoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Past Simple negative",
+      "example_en": "I missed the bus.",
+      "example_uz": "Avtobusdan qoldim.",
+      "collocations": "miss a class",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U02_L03_V08",
+      "en": "invite",
+      "ipa": "/ɪnˈvaɪt/",
+      "pronunciation_uz": "invayt",
+      "uz": "taklif qilmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Past Simple negative",
+      "example_en": "They invited me.",
+      "example_uz": "Ular meni taklif qilishdi.",
+      "collocations": "invite friends",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U02_L03_V09",
+      "en": "homework",
+      "ipa": "/ˈhəʊmwɜːk/",
+      "pronunciation_uz": "houmweek",
+      "uz": "uy vazifasi",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Past Simple negative",
+      "example_en": "I did my homework.",
+      "example_uz": "Uy vazifamni qildim.",
+      "collocations": "do homework",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U02_L03_V10",
+      "en": "headache",
+      "ipa": "/ˈhedeɪk/",
+      "pronunciation_uz": "hedeyk",
+      "uz": "bosh og'rig'i",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Past Simple negative",
+      "example_en": "I had a headache.",
+      "example_uz": "Boshim og'ridi.",
+      "collocations": "have a headache",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U02_L03_V11",
+      "en": "tidy",
+      "ipa": "/ˈtaɪdi/",
+      "pronunciation_uz": "taydi",
+      "uz": "tartibga keltirmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Past Simple negative",
+      "example_en": "I tidied my room.",
+      "example_uz": "Xonamni tartibga keltirdim.",
+      "collocations": "tidy up",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U02_L03_V12",
+      "en": "anything",
+      "ipa": "/ˈeniθɪŋ/",
+      "pronunciation_uz": "enithing",
+      "uz": "hech narsa (inkorda)",
+      "part_of_speech": "pronoun",
+      "level": "A2",
+      "topic": "Past Simple negative",
+      "example_en": "I didn't do anything.",
+      "example_uz": "Hech narsa qilmadim.",
+      "collocations": "not anything",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A friend asks why you didn't come to the party.",
+    "context_uz": "Do'st nega ziyofatga kelmaganingizni so'raydi.",
+    "speakers": [
+      {
+        "name": "Lena",
+        "role": "friend"
+      },
+      {
+        "name": "Omar",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Lena",
+        "en": "Omar, why didn't you come to the party on Saturday?",
+        "uz": "Omar, nega shanba kuni ziyofatga kelmadingiz?"
+      },
+      {
+        "line": 2,
+        "speaker": "Omar",
+        "en": "Sorry, I didn't feel well. I had a headache.",
+        "uz": "Kechirasiz, o'zimni yomon his qildim. Boshim og'ridi."
+      },
+      {
+        "line": 3,
+        "speaker": "Lena",
+        "en": "Oh no. Did you go to the doctor?",
+        "uz": "Voy. Shifokorga bordingizmi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Omar",
+        "en": "No, I didn't. I stayed in bed and slept all day.",
+        "uz": "Yo'q. Yotib, kun bo'yi uxladim."
+      },
+      {
+        "line": 5,
+        "speaker": "Lena",
+        "en": "Did you do anything on Sunday?",
+        "uz": "Yakshanba kuni biror narsa qildingizmi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Omar",
+        "en": "Not much. I didn't go out, but I tidied my room and called my mother.",
+        "uz": "Unchalik emas. Tashqariga chiqmadim, lekin xonamni yig'ishtirib, onamga qo'ng'iroq qildim."
+      }
+    ],
+    "key_expressions": [
+      "I didn't feel well.",
+      "I didn't go out.",
+      "I stayed in bed."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Why didn't Omar come?",
+        "answer": "He had a headache."
+      },
+      {
+        "q": "Did he see a doctor?",
+        "answer": "No."
+      },
+      {
+        "q": "What did he do on Sunday?",
+        "answer": "Tidied his room and called his mother."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A2_G011",
+      "pattern": "Subject + didn't + base verb; but; because",
+      "explanation_uz": "Past Simple inkor: didn't (did not) + asosiy fe'l. Fe'lga -ed qo'shilmaydi: I didn't watch TV (watched emas). Hamma shaxslarda bir xil: I didn't, she didn't, they didn't. Sabab: because; qarama-qarshilik: but.",
+      "forms": {
+        "positive": "I stayed at home.",
+        "negative": "I didn't go out. She didn't call me.",
+        "question": "Did you go out? Why didn't you call?"
+      },
+      "examples": [
+        {
+          "en": "I didn't go out on Saturday.",
+          "uz": "Shanba kuni tashqariga chiqmadim."
+        },
+        {
+          "en": "She didn't call me yesterday.",
+          "uz": "U kecha menga qo'ng'iroq qilmadi."
+        },
+        {
+          "en": "We didn't watch the match.",
+          "uz": "Biz o'yinni ko'rmadik."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I didn't visited her.",
+          "correct": "I didn't visit her.",
+          "note_uz": "didn't dan keyin asosiy fe'l."
+        },
+        {
+          "incorrect": "She not called me.",
+          "correct": "She didn't call me.",
+          "note_uz": "Inkor: didn't."
+        },
+        {
+          "incorrect": "We didn't to go.",
+          "correct": "We didn't go.",
+          "note_uz": "didn't + fe'l (to yo'q)."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "didn't / I / out / go",
+          "answer": "I didn't go out."
+        },
+        {
+          "prompt": "call / she / didn't / me",
+          "answer": "She didn't call me."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Did you go out last night? B: No, I didn't. It rained and I was tired. A: Did you do your homework? B: No, I didn't. I watched TV and slept early.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A2_audio_p01.zip",
+      "file": "A2_U02_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Why didn't B go out?",
+        "options": [
+          "It rained and he was tired",
+          "He was ill",
+          "He was busy",
+          "He worked"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "rained and tired."
+      },
+      {
+        "q": "Did B do homework?",
+        "options": [
+          "Yes",
+          "No",
+          "A little",
+          "Later"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "didn't."
+      },
+      {
+        "q": "What did B do?",
+        "options": [
+          "Played",
+          "Cooked",
+          "Watched TV and slept early",
+          "Read"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "watched TV."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "I didn't go out on Saturday.",
+        "uz": "Shanba kuni tashqariga chiqmadim."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Omar, why didn't you come to the party on Saturday?",
+      "I didn't go out.",
+      "I didn't feel well."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "Why didn't Omar come?",
+        "model_answer": "He had a headache."
+      },
+      {
+        "q": "Did he see a doctor?",
+        "model_answer": "No."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: explain what you didn't do and why"
+  },
+  "reading": {
+    "title": "A Quiet Saturday",
+    "text_en": "Last Saturday I didn't go out because it rained all day. I didn't watch TV, but I read a book and tidied my room. My friends invited me to a cafe, but I didn't go. I was tired. In the evening I didn't cook. I just ate a sandwich. The next morning the sun came out, and I felt much better. I called my friends and said sorry, and we planned to meet at the cafe on Sunday.",
+    "text_uz": "O'tgan shanba kuni kun bo'yi yomg'ir yog'gani uchun tashqariga chiqmadim. Televizor ko'rmadim, lekin kitob o'qib, xonamni yig'ishtirdim. Do'stlarim meni kafega taklif qilishdi, lekin bormadim. Charchagan edim. Kechqurun ovqat pishirmadim. Shunchaki sendvich yedim. Ertasi kuni quyosh chiqdi va men o'zimni ancha yaxshi his qildim. Do'stlarimga qo'ng'iroq qilib uzr so'radim va yakshanba kuni kafeda uchrashishga kelishdik.",
+    "key_vocabulary": [
+      "sandwich",
+      "all day",
+      "invite"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A quiet Saturday."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Why didn't he go out?",
+        "answer": "It rained all day."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What did he eat in the evening?",
+        "answer": "A sandwich."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A2_reading_v2_p01.zip",
+      "file": "A2_U02_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write what you didn't do last weekend and why (6 sentences).",
+    "model_answer": "I didn't go out because I was tired. I didn't call my friends. I didn't watch TV. I didn't cook. I stayed in bed. I slept a lot.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "I didn't visited her.",
+      "She not called me."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A2_U02_L03_MC1",
+        "q": "I ___ go out.",
+        "options": [
+          "didn't",
+          "not",
+          "wasn't",
+          "don't"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "didn't."
+      },
+      {
+        "id": "A2_U02_L03_MC2",
+        "q": "She didn't ___ me.",
+        "options": [
+          "calling",
+          "call",
+          "calls",
+          "called"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "didn't call."
+      },
+      {
+        "id": "A2_U02_L03_MC3",
+        "q": "We ___ watch the match.",
+        "options": [
+          "didn't to",
+          "not",
+          "didn't",
+          "no"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "didn't."
+      },
+      {
+        "id": "A2_U02_L03_MC4",
+        "q": "I stayed in ___ I was tired.",
+        "options": [
+          "so that",
+          "and then",
+          "but",
+          "because"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "because."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A2_U02_L03_FB1",
+        "sentence": "I ____ go out.",
+        "answer": "didn't",
+        "explanation_uz": "didn't."
+      },
+      {
+        "id": "A2_U02_L03_FB2",
+        "sentence": "She didn't ____ me.",
+        "answer": "call",
+        "explanation_uz": "call."
+      },
+      {
+        "id": "A2_U02_L03_FB3",
+        "sentence": "I stayed in ____ I was tired.",
+        "answer": "because",
+        "explanation_uz": "because."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A2_U02_L03_SB1",
+        "words": [
+          "I",
+          "didn't",
+          "go",
+          "out",
+          "."
+        ],
+        "answer": "I didn't go out.",
+        "explanation_uz": "didn't + base verb"
+      },
+      {
+        "id": "A2_U02_L03_SB2",
+        "words": [
+          "She",
+          "didn't",
+          "call",
+          "me",
+          "."
+        ],
+        "answer": "She didn't call me.",
+        "explanation_uz": "didn't + call"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A2_U02_L03_TR1",
+        "direction": "en-uz",
+        "source": "I didn't feel well.",
+        "answer": "Men o'zimni yomon his qildim."
+      },
+      {
+        "id": "A2_U02_L03_TR2",
+        "direction": "uz-en",
+        "source": "U menga qo'ng'iroq qilmadi.",
+        "answer": "He didn't call me."
+      }
+    ],
+    "listening_task": {
+      "id": "A2_U02_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "A2_U02_L03_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "A2_U02_L03_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "I didn't go out because I was tired."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A2_U02_L03_RP1",
+      "scenario": "Excuse",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Explain why you didn't come",
+      "useful_expressions": [
+        "I didn't ...",
+        "because ...",
+        "Sorry ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "used didn't",
+        "gave a reason"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A2_U02_L03_RP2",
+      "scenario": "Weekend",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Say what you didn't do",
+      "useful_expressions": [
+        "I didn't go out.",
+        "I didn't ...",
+        "But I ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "used 3 negatives",
+        "used but"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "stay in",
+      "go out",
+      "tired",
+      "rain",
+      "because",
+      "call",
+      "miss",
+      "invite",
+      "homework",
+      "headache",
+      "tidy",
+      "anything"
+    ],
+    "main_grammar": "Past Simple negative: didn't + base verb.",
+    "useful_expressions": [
+      "I didn't go out.",
+      "I didn't feel well.",
+      "She didn't call me."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

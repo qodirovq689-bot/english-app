@@ -1,0 +1,719 @@
+{
+  "lesson_id": "A1_U18_L01",
+  "level": "A1",
+  "unit_id": "A1_U18",
+  "lesson_number": 1,
+  "title_en": "Head, Shoulders, Knees",
+  "title_uz": "Bosh, yelka, tizza",
+  "duration_minutes": 12,
+  "topic": "Parts of the body",
+  "learning_objectives": [
+    {
+      "en": "Name parts of the body",
+      "uz": "Tana a'zolarini nomlash"
+    },
+    {
+      "en": "Use my/your/his/her with body parts",
+      "uz": "Tana a'zolari bilan my/your/his/her ishlatish"
+    },
+    {
+      "en": "Use plural body parts",
+      "uz": "Ko'plikdagi tana a'zolarini ishlatish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U17_L08"
+  ],
+  "communication_outcome": "You can name parts of the body.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U18_L01_V01",
+      "en": "head",
+      "ipa": "/hed/",
+      "pronunciation_uz": "hed",
+      "uz": "bosh",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Parts of the body",
+      "example_en": "My head is big.",
+      "example_uz": "Mening boshim katta.",
+      "collocations": "a big head",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L01_V02",
+      "en": "eye",
+      "ipa": "/aɪ/",
+      "pronunciation_uz": "ay",
+      "uz": "ko'z",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Parts of the body",
+      "example_en": "She has blue eyes.",
+      "example_uz": "Uning ko'k ko'zlari bor.",
+      "collocations": "close your eyes",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L01_V03",
+      "en": "ear",
+      "ipa": "/ɪə/",
+      "pronunciation_uz": "iye",
+      "uz": "quloq",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Parts of the body",
+      "example_en": "He has small ears.",
+      "example_uz": "Uning kichik quloqlari bor.",
+      "collocations": "big ears",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L01_V04",
+      "en": "nose",
+      "ipa": "/nəʊz/",
+      "pronunciation_uz": "nouz",
+      "uz": "burun",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Parts of the body",
+      "example_en": "My nose is cold.",
+      "example_uz": "Burnim sovuq.",
+      "collocations": "a small nose",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L01_V05",
+      "en": "mouth",
+      "ipa": "/maʊθ/",
+      "pronunciation_uz": "mauth",
+      "uz": "og'iz",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Parts of the body",
+      "example_en": "Open your mouth.",
+      "example_uz": "Og'zingizni oching.",
+      "collocations": "a big mouth",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L01_V06",
+      "en": "hand",
+      "ipa": "/hænd/",
+      "pronunciation_uz": "hend",
+      "uz": "qo'l (kaft)",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Parts of the body",
+      "example_en": "Wash your hands.",
+      "example_uz": "Qo'llaringizni yuving.",
+      "collocations": "hold hands",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L01_V07",
+      "en": "arm",
+      "ipa": "/ɑːm/",
+      "pronunciation_uz": "aam",
+      "uz": "qo'l (yelkadan)",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Parts of the body",
+      "example_en": "My arm is long.",
+      "example_uz": "Qo'lim uzun.",
+      "collocations": "a strong arm",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L01_V08",
+      "en": "leg",
+      "ipa": "/leɡ/",
+      "pronunciation_uz": "leg",
+      "uz": "oyoq",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Parts of the body",
+      "example_en": "His legs are long.",
+      "example_uz": "Uning oyoqlari uzun.",
+      "collocations": "a broken leg",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L01_V09",
+      "en": "foot",
+      "ipa": "/fʊt/",
+      "pronunciation_uz": "fut",
+      "uz": "oyoq kafti",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Parts of the body",
+      "example_en": "My foot is small.",
+      "example_uz": "Oyog'im kichik.",
+      "collocations": "on foot",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L01_V10",
+      "en": "back",
+      "ipa": "/bæk/",
+      "pronunciation_uz": "bek",
+      "uz": "orqa, bel",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Parts of the body",
+      "example_en": "My back hurts.",
+      "example_uz": "Belim og'riyapti.",
+      "collocations": "a sore back",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A teacher plays a body parts game with children.",
+    "context_uz": "O'qituvchi bolalar bilan tana a'zolari o'yinini o'ynamoqda.",
+    "speakers": [
+      {
+        "name": "Teacher",
+        "role": "teacher"
+      },
+      {
+        "name": "Children",
+        "role": "children"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Teacher",
+        "en": "Touch your head.",
+        "uz": "Boshingizga tegining."
+      },
+      {
+        "line": 2,
+        "speaker": "Children",
+        "en": "This is my head.",
+        "uz": "Bu mening boshim."
+      },
+      {
+        "line": 3,
+        "speaker": "Teacher",
+        "en": "Touch your nose and your ears.",
+        "uz": "Burningiz va quloqlaringizga tegining."
+      },
+      {
+        "line": 4,
+        "speaker": "Children",
+        "en": "These are my ears.",
+        "uz": "Bular mening quloqlarim."
+      },
+      {
+        "line": 5,
+        "speaker": "Teacher",
+        "en": "Now show me your hands and your feet.",
+        "uz": "Endi qo'llaringiz va oyoqlaringizni ko'rsating."
+      },
+      {
+        "line": 6,
+        "speaker": "Children",
+        "en": "Here are my hands and my feet!",
+        "uz": "Mana qo'llarim va oyoqlarim!"
+      }
+    ],
+    "key_expressions": [
+      "Touch your head.",
+      "This is my head.",
+      "These are my ears."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What do the children touch first?",
+        "answer": "Their heads."
+      },
+      {
+        "q": "What do they show last?",
+        "answer": "Their hands and feet."
+      },
+      {
+        "q": "Whose ears are they?",
+        "answer": "Their own."
+      }
+    ],
+    "shadowing_task": "Say: This is my head. These are my ears."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G137",
+      "pattern": "my/your/his/her + body part. This is ... / These are ... Irregular plurals: foot - feet.",
+      "explanation_uz": "Tana a'zolari: head, eye, ear, nose, mouth, hand, arm, leg, foot, back. Egalik: my head, your hand, his arm, her leg. Birlik: This is my nose. Ko'plik: These are my ears. Qoidasiz ko'plik: foot - feet (oyoqlar), tooth - teeth. Juft a'zolar odatda ko'plikda: eyes, ears, hands, legs. 'Touch your ...' - ... ga tegining.",
+      "forms": {
+        "positive": "This is my head. These are my feet.",
+        "negative": "This isn't my hand.",
+        "question": "Is this your nose? Are these your ears?"
+      },
+      "examples": [
+        {
+          "en": "Touch your nose.",
+          "uz": "Burningizga tegining."
+        },
+        {
+          "en": "She has long legs.",
+          "uz": "Uning uzun oyoqlari bor."
+        },
+        {
+          "en": "Wash your hands.",
+          "uz": "Qo'llaringizni yuving."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "two foots",
+          "correct": "two feet",
+          "note_uz": "foot - feet."
+        },
+        {
+          "incorrect": "This are my ears.",
+          "correct": "These are my ears.",
+          "note_uz": "ko'plik - these."
+        },
+        {
+          "incorrect": "I have a eye.",
+          "correct": "I have an eye.",
+          "note_uz": "eye unli bilan."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "this / be / my / head",
+          "answer": "This is my head."
+        },
+        {
+          "prompt": "these / be / my / feet",
+          "answer": "These are my feet."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Look at the robot. B: It has a big head and small ears. A: It has long arms and big feet. B: Does it have a nose? A: No, it doesn't. It has a mouth.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U18_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What does the robot have on its head?",
+        "options": [
+          "Long arms",
+          "Small ears",
+          "A nose",
+          "Big feet"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "small ears."
+      },
+      {
+        "q": "What are the robot's arms like?",
+        "options": [
+          "Short",
+          "Small",
+          "Long",
+          "Thin"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "long."
+      },
+      {
+        "q": "Does it have a nose?",
+        "options": [
+          "Big",
+          "Yes",
+          "Small",
+          "No"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "No, it doesn't."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "robot",
+        "uz": "robot"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "This is my head.",
+      "These are my ears.",
+      "two feet",
+      "Wash your hands.",
+      "My back hurts."
+    ],
+    "pronunciation_focus": "'foot - feet' - fut - fiit. 'mouth' - mauth. 'ear' - iye.",
+    "question_answer": [
+      {
+        "q": "What is this?",
+        "model_answer": "This is my nose."
+      },
+      {
+        "q": "What are these?",
+        "model_answer": "These are my ears."
+      }
+    ],
+    "sentence_construction": [
+      "Name 10 body parts.",
+      "Touch and say: This is my ..."
+    ],
+    "short_monologue": "Play a body parts game and describe a person (6 sentences).",
+    "ai_tutor_conversation": "The AI tutor says body parts. Touch and say: This is my ..."
+  },
+  "reading": {
+    "title": "The Robot",
+    "text_en": "Our school robot has a big head and small ears. It has two long arms and two big feet. It doesn't have a nose, but it has a small mouth. It has one eye on its head. The children love the robot and wave their hands to it.",
+    "text_uz": "Maktabimizdagi robotning katta boshi va kichik quloqlari bor. Uning ikkita uzun qo'li va ikkita katta oyog'i bor. Burni yo'q, lekin kichik og'zi bor. Boshida bitta ko'z bor. Bolalar robotni yaxshi ko'rishadi va unga qo'l silkitishadi.",
+    "key_vocabulary": [
+      "wave",
+      "robot",
+      "love"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A school robot."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What are the robot's arms like?",
+        "answer": "Long."
+      },
+      {
+        "q": "How many eyes does it have?",
+        "answer": "One."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Does the robot have a nose?",
+        "answer": "No."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U18_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Tanangiz a'zolari haqida 6 gap yozing.",
+    "model_answer": "I have two eyes and two ears. I have one nose and one mouth. I have two hands and two feet. My legs are long. My back is strong. This is my head.",
+    "assessment_criteria": [
+      "Uses body parts",
+      "6 sentences"
+    ],
+    "common_mistakes": [
+      "two foots",
+      "This are"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U18_L01_MC1",
+        "q": "Two ___",
+        "options": [
+          "foots",
+          "feet",
+          "foot",
+          "feets"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "feet."
+      },
+      {
+        "id": "A1_U18_L01_MC2",
+        "q": "___ are my ears.",
+        "options": [
+          "It",
+          "That is",
+          "These",
+          "This"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "These are."
+      },
+      {
+        "id": "A1_U18_L01_MC3",
+        "q": "___ is my nose.",
+        "options": [
+          "Those are",
+          "These",
+          "They",
+          "This"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "This is."
+      },
+      {
+        "id": "A1_U18_L01_MC4",
+        "q": "I have ___ eye.",
+        "options": [
+          "an",
+          "the",
+          "a",
+          "some"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "an eye."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U18_L01_FB1",
+        "sentence": "This ____ my head.",
+        "answer": "is",
+        "explanation_uz": "This is."
+      },
+      {
+        "id": "A1_U18_L01_FB2",
+        "sentence": "These ____ my feet.",
+        "answer": "are",
+        "explanation_uz": "These are."
+      },
+      {
+        "id": "A1_U18_L01_FB3",
+        "sentence": "Touch your ____. (burun)",
+        "answer": "nose",
+        "explanation_uz": "nose."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U18_L01_SB1",
+        "words": [
+          "This",
+          "is",
+          "my",
+          "head",
+          "."
+        ],
+        "answer": "This is my head.",
+        "explanation_uz": "This is my ..."
+      },
+      {
+        "id": "A1_U18_L01_SB2",
+        "words": [
+          "These",
+          "are",
+          "my",
+          "ears",
+          "."
+        ],
+        "answer": "These are my ears.",
+        "explanation_uz": "These are ..."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U18_L01_TR1",
+        "direction": "en-uz",
+        "source": "Wash your hands.",
+        "answer": "Qo'llaringizni yuving."
+      },
+      {
+        "id": "A1_U18_L01_TR2",
+        "direction": "uz-en",
+        "source": "Bu mening burnim.",
+        "answer": "This is my nose."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U18_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va tana a'zolarini toping."
+    },
+    "speaking_task": {
+      "id": "A1_U18_L01_ST1",
+      "instruction_uz": "Tana a'zolarini ayting."
+    },
+    "writing_task": {
+      "id": "A1_U18_L01_WT1",
+      "instruction_uz": "Tana a'zolaringiz haqida yozing.",
+      "model_answer": "I have two eyes. I have two hands. These are my feet."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U18_L01_RP1",
+      "scenario": "Game",
+      "ai_role": "Teacher",
+      "learner_role": "You",
+      "goal": "Touch and name",
+      "useful_expressions": [
+        "Touch your ...",
+        "This is my ...",
+        "These are my ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "named 5 parts",
+        "used this/these"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U18_L01_RP2",
+      "scenario": "Robot",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Describe a robot",
+      "useful_expressions": [
+        "It has a ...",
+        "It has two ...",
+        "It doesn't have ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "used have"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "head",
+      "eye",
+      "ear",
+      "nose",
+      "mouth",
+      "hand",
+      "arm",
+      "leg",
+      "foot",
+      "back"
+    ],
+    "main_grammar": "This is my ... These are my ... foot - feet.",
+    "useful_expressions": [
+      "This is my head.",
+      "These are my ears.",
+      "Wash your hands."
+    ],
+    "checklist": [
+      "I know 10 body parts",
+      "I use this/these",
+      "I know foot - feet"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Label a drawing of a body.",
+    "Play Simon Says."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

@@ -1,0 +1,762 @@
+{
+  "lesson_id": "C1_U12_L07",
+  "level": "C1",
+  "unit_id": "C1_U12",
+  "lesson_number": 7,
+  "title_en": "Writing: Argument Paragraph",
+  "title_uz": "Yozish: Dalil paragrafi",
+  "duration_minutes": 12,
+  "topic": "writing: an argumentative paragraph",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: writing: an argumentative paragraph",
+      "uz": "Grammatikani qo'llash: writing: an argumentative paragraph"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U12_L06"
+  ],
+  "communication_outcome": "You can talk and write about: writing: an argumentative paragraph.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U12_L07_V01",
+      "en": "evidence",
+      "ipa": "/ˈevɪdəns/",
+      "pronunciation_uz": "evidens",
+      "uz": "dalil",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "writing: an argumentative paragraph",
+      "example_en": "Provide evidence.",
+      "example_uz": "Dalil keltiring.",
+      "collocations": "strong evidence",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U12_L07_V02",
+      "en": "statistic",
+      "ipa": "/stəˈtɪstɪk/",
+      "pronunciation_uz": "stetistik",
+      "uz": "statistika",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "writing: an argumentative paragraph",
+      "example_en": "A striking statistic.",
+      "example_uz": "Ajoyib statistika.",
+      "collocations": "cite a statistic",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U12_L07_V03",
+      "en": "illustrate",
+      "ipa": "/ˈɪləstreɪt/",
+      "pronunciation_uz": "ilestreyt",
+      "uz": "tasvirlamoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "writing: an argumentative paragraph",
+      "example_en": "Illustrate a point.",
+      "example_uz": "Fikrni tasvirlamoq.",
+      "collocations": "clearly illustrate",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U12_L07_V04",
+      "en": "elaborate",
+      "ipa": "/ɪˈlæbəreɪt/",
+      "pronunciation_uz": "ilabereyt",
+      "uz": "batafsil aytmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "writing: an argumentative paragraph",
+      "example_en": "Elaborate on this.",
+      "example_uz": "Bu haqida batafsil.",
+      "collocations": "elaborate further",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U12_L07_V05",
+      "en": "rebut",
+      "ipa": "/rɪˈbʌt/",
+      "pronunciation_uz": "ribat",
+      "uz": "rad etmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "writing: an argumentative paragraph",
+      "example_en": "Rebut a claim.",
+      "example_uz": "Da'voni rad etmoq.",
+      "collocations": "rebut an argument",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U12_L07_V06",
+      "en": "cohesive",
+      "ipa": "/kəʊˈhiːsɪv/",
+      "pronunciation_uz": "kohiisiv",
+      "uz": "bog'langan",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "writing: an argumentative paragraph",
+      "example_en": "A cohesive paragraph.",
+      "example_uz": "Bog'langan paragraf.",
+      "collocations": "highly cohesive",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U12_L07_V07",
+      "en": "persuasive",
+      "ipa": "/pəˈsweɪsɪv/",
+      "pronunciation_uz": "peysueysiv",
+      "uz": "ishontiruvchi",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "writing: an argumentative paragraph",
+      "example_en": "A persuasive case.",
+      "example_uz": "Ishontiruvchi dalil.",
+      "collocations": "highly persuasive",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U12_L07_V08",
+      "en": "logical",
+      "ipa": "/ˈlɒdʒɪkl/",
+      "pronunciation_uz": "lojikl",
+      "uz": "mantiqiy",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "writing: an argumentative paragraph",
+      "example_en": "A logical order.",
+      "example_uz": "Mantiqiy tartib.",
+      "collocations": "logical flow",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U12_L07_V09",
+      "en": "support",
+      "ipa": "/səˈpɔːt/",
+      "pronunciation_uz": "sepoot",
+      "uz": "qo'llab-quvvatlamoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "writing: an argumentative paragraph",
+      "example_en": "Support the claim.",
+      "example_uz": "Da'voni qo'llab-quvvatlamoq.",
+      "collocations": "fully support",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U12_L07_V10",
+      "en": "significance",
+      "ipa": "/sɪɡˈnɪfɪkəns/",
+      "pronunciation_uz": "signifikens",
+      "uz": "ahamiyat",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "writing: an argumentative paragraph",
+      "example_en": "Explain the significance.",
+      "example_uz": "Ahamiyatni tushuntiring.",
+      "collocations": "statistical significance",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U12_L07_V11",
+      "en": "anecdote",
+      "ipa": "/ˈænɪkdəʊt/",
+      "pronunciation_uz": "anikdout",
+      "uz": "hikoya",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "writing: an argumentative paragraph",
+      "example_en": "A brief anecdote.",
+      "example_uz": "Qisqa hikoya.",
+      "collocations": "personal anecdote",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U12_L07_V12",
+      "en": "weight",
+      "ipa": "/weɪt/",
+      "pronunciation_uz": "veyt",
+      "uz": "og'irlik",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "writing: an argumentative paragraph",
+      "example_en": "Carry weight.",
+      "example_uz": "Og'irlikka ega bo'lmoq.",
+      "collocations": "give weight to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A tutor reviews a paragraph using the PEEL structure.",
+    "context_uz": "Repetitor paragrafni PEEL tuzilmasi bo'yicha ko'rib chiqadi.",
+    "speakers": [
+      {
+        "name": "Tutor",
+        "role": "tutor"
+      },
+      {
+        "name": "Sana",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Tutor",
+        "en": "Your point is clear: exercise improves health.",
+        "uz": "Fikringiz aniq: mashq sog'liqni yaxshilaydi."
+      },
+      {
+        "line": 2,
+        "speaker": "Sana",
+        "en": "I added a statistic as evidence.",
+        "uz": "Dalil sifatida statistika qo'shdim."
+      },
+      {
+        "line": 3,
+        "speaker": "Tutor",
+        "en": "Good, but explain why it matters. That is the analysis.",
+        "uz": "Yaxshi, lekin nima uchun muhimligini tushuntiring. Bu tahlil."
+      },
+      {
+        "line": 4,
+        "speaker": "Sana",
+        "en": "Critics may argue that it takes too much time.",
+        "uz": "Tanqidchilar bu juda ko'p vaqt oladi deb bahslashishi mumkin."
+      },
+      {
+        "line": 5,
+        "speaker": "Tutor",
+        "en": "Rebut it, then link back to your thesis.",
+        "uz": "Rad eting, so'ng tezisga qayting."
+      },
+      {
+        "line": 6,
+        "speaker": "Sana",
+        "en": "This evidence therefore supports my overall argument.",
+        "uz": "Bu dalil mening umumiy dalilimni qo'llab-quvvatlaydi."
+      }
+    ],
+    "key_expressions": [
+      "Your point is clear: exercise improves health.",
+      "Good, but explain why it matters. That is the analysis.",
+      "Rebut it, then link back to your thesis."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is the point?",
+        "answer": "Exercise improves health."
+      },
+      {
+        "q": "What is the evidence?",
+        "answer": "A statistic."
+      },
+      {
+        "q": "What comes last?",
+        "answer": "A link to the thesis."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G639",
+      "pattern": "building an argumentative paragraph: topic sentence, evidence, analysis, counterargument, concluding link (PEEL)",
+      "explanation_uz": "PEEL: Point (mavzu gap), Evidence (dalil), Explanation (tahlil), Link (tezisga qaytish). Qarshi dalil: Critics may argue that..., however... Dalilni keltirgach, nima uchun muhimligini tushuntiring.",
+      "forms": {
+        "positive": "Critics may argue that the cost is excessive.",
+        "negative": "The evidence does not support that view.",
+        "question": "How does this evidence support the point?"
+      },
+      "examples": [
+        {
+          "en": "The first benefit is improved health.",
+          "uz": "Birinchi foyda — sog'liqning yaxshilanishi."
+        },
+        {
+          "en": "Critics may argue that the cost is excessive.",
+          "uz": "Tanqidchilar narx haddan tashqari deb bahslashishi mumkin."
+        },
+        {
+          "en": "This evidence therefore supports the thesis.",
+          "uz": "Bu dalil tezisni qo'llab-quvvatlaydi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Critics may argues that.",
+          "correct": "Critics may argue that.",
+          "note_uz": "argue."
+        },
+        {
+          "incorrect": "This evidence support the thesis.",
+          "correct": "This evidence supports the thesis.",
+          "note_uz": "supports."
+        },
+        {
+          "incorrect": "The evidence not support that view.",
+          "correct": "The evidence does not support that view.",
+          "note_uz": "does."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "critics / argue / may / that / cost / is / high",
+          "answer": "critics may argue that cost is high"
+        },
+        {
+          "prompt": "supports / evidence / this / thesis / the",
+          "answer": "this evidence supports the thesis"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "I added a statistic as evidence. Critics may argue that it takes too much time. This evidence therefore supports my overall argument.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p03_b.zip",
+      "file": "C1_U12_L07_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Point?",
+        "options": [
+          "Exercise helps",
+          "Time",
+          "Cost",
+          "Age"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "exercise."
+      },
+      {
+        "q": "Evidence?",
+        "options": [
+          "Rumour",
+          "Statistic",
+          "Joke",
+          "Song"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "statistic."
+      },
+      {
+        "q": "Counter?",
+        "options": [
+          "Is old",
+          "Is easy",
+          "Takes time",
+          "Is free"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "time."
+      },
+      {
+        "q": "End?",
+        "options": [
+          "Question",
+          "Quote",
+          "Title",
+          "Link"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "link."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "The first benefit is improved health.",
+        "uz": "Birinchi foyda — sog'liqning yaxshilanishi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Your point is clear: exercise improves health.",
+      "The first reason is ...",
+      "Critics may argue ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What is the point?",
+        "model_answer": "Exercise improves health."
+      },
+      {
+        "q": "What is the evidence?",
+        "model_answer": "A statistic."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: write a PEEL paragraph"
+  },
+  "reading": {
+    "title": "Building a Paragraph",
+    "text_en": "A persuasive paragraph is built, not poured. It opens with a clear point, supplies evidence such as a statistic or example, explains why the evidence matters and acknowledges a counterargument before rebutting it. A final sentence links back to the thesis, so the reader sees how the paragraph advances the whole essay. Evidence without explanation is the most common weakness, since the reader is left to guess its meaning. The closing sentence then returns to the original point in a stronger form, leaving the reader with a clear sense of what should be done or believed. Paragraphs constructed in this deliberate way persuade not through force but through the visible logic that connects each step.",
+    "text_uz": "Ishontiruvchi paragraf quyilmaydi, qurilmaydi. U aniq fikr bilan ochiladi, statistika yoki misol kabi dalil keltiradi, dalil nega muhimligini tushuntiradi va qarshi dalilni rad etishdan oldin tan oladi. Yakuniy gap tezisga bog'lanadi, shunda o'quvchi paragraf butun essega qanday hissa qo'shishini ko'radi. Tushuntirishsiz dalil eng keng tarqalgan zaiflik, chunki o'quvchi ma'nosini taxmin qilishga majbur. Yakuniy gap keyin asl fikrga kuchliroq shaklda qaytadi va o'quvchida nima qilish yoki nimaga ishonish kerakligi haqida aniq tasavvur qoldiradi. Shu tarzda ataylab qurilgan xatboshilar kuch bilan emas, har bir qadamni bog'laydigan ko'rinadigan mantiq bilan ishontiradi.",
+    "key_vocabulary": [
+      "poured",
+      "advances",
+      "weakness"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Building a paragraph."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "How does a persuasive paragraph open?",
+        "answer": "With a clear point."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What is the most common weakness?",
+        "answer": "Evidence without explanation."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p08.zip",
+      "file": "C1_U12_L07_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write a 5-sentence PEEL paragraph.",
+    "model_answer": "Exercise improves health. A recent study found a thirty percent drop in illness. This matters because illness is costly. Critics may argue that exercise takes time, but short sessions suffice. This therefore supports the thesis.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "Critics may argues that.",
+      "This evidence support the thesis."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U12_L07_MC1",
+        "q": "Critics may ___ that it is costly.",
+        "options": [
+          "argue",
+          "argued to",
+          "arguing",
+          "argues"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "argue."
+      },
+      {
+        "id": "C1_U12_L07_MC2",
+        "q": "This evidence ___ the thesis.",
+        "options": [
+          "supported to",
+          "supports",
+          "support",
+          "supporting"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "supports."
+      },
+      {
+        "id": "C1_U12_L07_MC3",
+        "q": "This ___ because illness is costly.",
+        "options": [
+          "matter",
+          "is matter",
+          "matters",
+          "mattering"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "matters."
+      },
+      {
+        "id": "C1_U12_L07_MC4",
+        "q": "A final ___ links back.",
+        "options": [
+          "sentenced",
+          "sentences to",
+          "sentencing",
+          "sentence"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "sentence."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U12_L07_FB1",
+        "sentence": "Critics may ____ that it is costly. (argue)",
+        "answer": "argue",
+        "explanation_uz": "argue."
+      },
+      {
+        "id": "C1_U12_L07_FB2",
+        "sentence": "This evidence ____ the thesis. (supports)",
+        "answer": "supports",
+        "explanation_uz": "supports."
+      },
+      {
+        "id": "C1_U12_L07_FB3",
+        "sentence": "A study found a ____. (statistic)",
+        "answer": "statistic",
+        "explanation_uz": "statistic."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U12_L07_SB1",
+        "words": [
+          "Critics",
+          "may",
+          "argue",
+          "that",
+          "it",
+          "is",
+          "costly",
+          "."
+        ],
+        "answer": "Critics may argue that it is costly.",
+        "explanation_uz": "counter"
+      },
+      {
+        "id": "C1_U12_L07_SB2",
+        "words": [
+          "This",
+          "evidence",
+          "supports",
+          "the",
+          "thesis",
+          "."
+        ],
+        "answer": "This evidence supports the thesis.",
+        "explanation_uz": "link"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U12_L07_TR1",
+        "direction": "en-uz",
+        "source": "Critics may argue that the cost is excessive.",
+        "answer": "Tanqidchilar narx haddan tashqari deb bahslashishi mumkin."
+      },
+      {
+        "id": "C1_U12_L07_TR2",
+        "direction": "uz-en",
+        "source": "Bu dalil tezisni qo'llab-quvvatlaydi.",
+        "answer": "This evidence supports the thesis."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U12_L07_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U12_L07_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U12_L07_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Exercise improves health."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U12_L07_RP1",
+      "scenario": "Writing",
+      "ai_role": "Tutor",
+      "learner_role": "You",
+      "goal": "Review a paragraph",
+      "useful_expressions": [
+        "evidence",
+        "analysis",
+        "counterargument"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "structured"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U12_L07_RP2",
+      "scenario": "Writing",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I will explain",
+        "critics may argue",
+        "link back"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "willing"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "evidence",
+      "statistic",
+      "illustrate",
+      "elaborate",
+      "rebut",
+      "cohesive",
+      "persuasive",
+      "logical",
+      "support",
+      "significance",
+      "anecdote",
+      "weight"
+    ],
+    "main_grammar": "PEEL argument paragraphs.",
+    "useful_expressions": [
+      "The first reason is ...",
+      "Critics may argue ...",
+      "This supports ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

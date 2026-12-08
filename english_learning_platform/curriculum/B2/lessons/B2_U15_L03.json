@@ -1,0 +1,783 @@
+{
+  "lesson_id": "B2_U15_L03",
+  "level": "B2",
+  "unit_id": "B2_U15",
+  "lesson_number": 3,
+  "title_en": "Leading a Meeting",
+  "title_uz": "Yig'ilishni boshqarish",
+  "duration_minutes": 12,
+  "topic": "leading meetings: opening, managing discussion and closing",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: leading meetings: opening, managing discussion and closing",
+      "uz": "Grammatikani qo'llash: leading meetings: opening, managing discussion and closing"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B2 skills",
+      "uz": "B2 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B2_U15_L02"
+  ],
+  "communication_outcome": "You can talk and write about: leading meetings: opening, managing discussion and closing.",
+  "vocabulary": [
+    {
+      "vocab_id": "B2_U15_L03_V01",
+      "en": "agenda",
+      "ipa": "/əˈdʒendə/",
+      "pronunciation_uz": "edjende",
+      "uz": "kun tartibi",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "leading meetings: opening, managing discussion and closing",
+      "example_en": "Follow the agenda.",
+      "example_uz": "Kun tartibiga amal qiling.",
+      "collocations": "on the agenda",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U15_L03_V02",
+      "en": "chair",
+      "ipa": "/tʃeə/",
+      "pronunciation_uz": "chee",
+      "uz": "raislik qilmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "leading meetings: opening, managing discussion and closing",
+      "example_en": "Chair a meeting.",
+      "example_uz": "Yig'ilishga raislik qiling.",
+      "collocations": "chair the meeting",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U15_L03_V03",
+      "en": "minutes",
+      "ipa": "/ˈmɪnɪts/",
+      "pronunciation_uz": "minits",
+      "uz": "bayonnoma",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "leading meetings: opening, managing discussion and closing",
+      "example_en": "Take the minutes.",
+      "example_uz": "Bayonnoma yuriting.",
+      "collocations": "circulate minutes",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U15_L03_V04",
+      "en": "item",
+      "ipa": "/ˈaɪtəm/",
+      "pronunciation_uz": "aytem",
+      "uz": "band",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "leading meetings: opening, managing discussion and closing",
+      "example_en": "The next item.",
+      "example_uz": "Keyingi band.",
+      "collocations": "agenda item",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U15_L03_V05",
+      "en": "reconvene",
+      "ipa": "/ˌriːkənˈviːn/",
+      "pronunciation_uz": "riikenviin",
+      "uz": "qayta yig'ilmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "leading meetings: opening, managing discussion and closing",
+      "example_en": "Reconvene on Friday.",
+      "example_uz": "Juma kuni qayta yig'iling.",
+      "collocations": "reconvene later",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U15_L03_V06",
+      "en": "interrupt",
+      "ipa": "/ˌɪntəˈrʌpt/",
+      "pronunciation_uz": "interapt",
+      "uz": "gapni bo'lmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "leading meetings: opening, managing discussion and closing",
+      "example_en": "May I interrupt?",
+      "example_uz": "Gapni bo'lsam maylimi?",
+      "collocations": "politely interrupt",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U15_L03_V07",
+      "en": "summarise",
+      "ipa": "/ˈsʌməraɪz/",
+      "pronunciation_uz": "sameray",
+      "uz": "xulosalamoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "leading meetings: opening, managing discussion and closing",
+      "example_en": "Summarise the points.",
+      "example_uz": "Fikrlarni xulosalang.",
+      "collocations": "briefly summarise",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U15_L03_V08",
+      "en": "action point",
+      "ipa": "/ˈækʃn pɔɪnt/",
+      "pronunciation_uz": "ekshn point",
+      "uz": "bajariladigan vazifa",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "leading meetings: opening, managing discussion and closing",
+      "example_en": "Agree action points.",
+      "example_uz": "Vazifalarni kelishing.",
+      "collocations": "assign action points",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U15_L03_V09",
+      "en": "deadline",
+      "ipa": "/ˈdedlaɪn/",
+      "pronunciation_uz": "dedlayn",
+      "uz": "muddat",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "leading meetings: opening, managing discussion and closing",
+      "example_en": "Set a deadline.",
+      "example_uz": "Muddat belgilang.",
+      "collocations": "meet a deadline",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U15_L03_V10",
+      "en": "delegate",
+      "ipa": "/ˈdelɪgeɪt/",
+      "pronunciation_uz": "deligeyt",
+      "uz": "topshirmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "leading meetings: opening, managing discussion and closing",
+      "example_en": "Delegate tasks.",
+      "example_uz": "Vazifalarni topshiring.",
+      "collocations": "delegate to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U15_L03_V11",
+      "en": "contribute",
+      "ipa": "/kənˈtrɪbjuːt/",
+      "pronunciation_uz": "kentribyut",
+      "uz": "hissa qo'shmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "leading meetings: opening, managing discussion and closing",
+      "example_en": "Contribute ideas.",
+      "example_uz": "G'oyalar bilan hissa qo'shing.",
+      "collocations": "contribute to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U15_L03_V12",
+      "en": "proposal",
+      "ipa": "/prəˈpəʊzl/",
+      "pronunciation_uz": "prepouzl",
+      "uz": "taklif",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "leading meetings: opening, managing discussion and closing",
+      "example_en": "Present a proposal.",
+      "example_uz": "Taklif taqdim eting.",
+      "collocations": "submit a proposal",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U15_L03_V13",
+      "en": "consensus",
+      "ipa": "/kənˈsensəs/",
+      "pronunciation_uz": "kensensas",
+      "uz": "kelishuv",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "leading meetings: opening, managing discussion and closing",
+      "example_en": "Reach a consensus.",
+      "example_uz": "Kelishuvga erishing.",
+      "collocations": "general consensus",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U15_L03_V14",
+      "en": "off topic",
+      "ipa": "/ɒf ˈtɒpɪk/",
+      "pronunciation_uz": "of topik",
+      "uz": "mavzudan chetga",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "leading meetings: opening, managing discussion and closing",
+      "example_en": "Go off topic.",
+      "example_uz": "Mavzudan chetga chiqing.",
+      "collocations": "drift off topic",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A team leader runs a weekly meeting.",
+    "context_uz": "Jamoa rahbari haftalik yig'ilishni olib boradi.",
+    "speakers": [
+      {
+        "name": "Rita",
+        "role": "leader"
+      },
+      {
+        "name": "Tom",
+        "role": "team member"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Rita",
+        "en": "Let's get started. The purpose of today's meeting is to review the budget.",
+        "uz": "Boshlaymiz. Bugungi yig'ilish maqsadi byudjetni ko'rib chiqish."
+      },
+      {
+        "line": 2,
+        "speaker": "Tom",
+        "en": "May I just interrupt? I have a proposal.",
+        "uz": "Gapni bo'lsam maylimi? Mening taklifim bor."
+      },
+      {
+        "line": 3,
+        "speaker": "Rita",
+        "en": "Of course. I'd like to hear from everyone on this.",
+        "uz": "Albatta. Bu haqda hammadan eshitmoqchiman."
+      },
+      {
+        "line": 4,
+        "speaker": "Tom",
+        "en": "I suggest we cut travel costs by ten per cent.",
+        "uz": "Sayohat xarajatlarini o'n foizga qisqartirishni taklif qilaman."
+      },
+      {
+        "line": 5,
+        "speaker": "Rita",
+        "en": "Good. Let's move on to the next item, then I'll sum up.",
+        "uz": "Yaxshi. Keyingi bandga o'tamiz, so'ng xulosa qilaman."
+      },
+      {
+        "line": 6,
+        "speaker": "Rita",
+        "en": "To sum up, Tom will prepare a plan, and we'll reconvene on Friday.",
+        "uz": "Xulosa: Tom reja tayyorlaydi, juma kuni qayta yig'ilamiz."
+      }
+    ],
+    "key_expressions": [
+      "Let's get started. The purpose of today's meeting is to review the budget.",
+      "Of course. I'd like to hear from everyone on this.",
+      "Good. Let's move on to the next item, then I'll sum up."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is the purpose?",
+        "answer": "Review the budget."
+      },
+      {
+        "q": "What does Tom propose?",
+        "answer": "Cut travel costs."
+      },
+      {
+        "q": "When will they meet again?",
+        "answer": "On Friday."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B2_G467",
+      "pattern": "meeting language: Let's get started, move on to, I'd like to hear from, to sum up, action points",
+      "explanation_uz": "Yig'ilishni boshqarish: Ochish: Let's get started. The purpose of today's meeting is to... Muhokama: Could we move on to...? I'd like to hear from Sara. Let's stick to the agenda. To'xtatish: May I just interrupt? Let's park that for now. Yakun: To sum up,...; The action points are...; Who will take care of that? We'll reconvene on Friday.",
+      "forms": {
+        "positive": "Let's move on to the next item.",
+        "negative": "We haven't covered everything yet.",
+        "question": "Could we hear from Sara?"
+      },
+      "examples": [
+        {
+          "en": "Let's get started.",
+          "uz": "Boshlaymiz."
+        },
+        {
+          "en": "Could we move on to the budget?",
+          "uz": "Byudjetga o'tsak bo'ladimi?"
+        },
+        {
+          "en": "To sum up, we agreed on three points.",
+          "uz": "Xulosa qilsak, uch banddan kelishdik."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "We start now the meeting.",
+          "correct": "Let's start the meeting.",
+          "note_uz": "let's."
+        },
+        {
+          "incorrect": "Can we go to next point?",
+          "correct": "Could we move on to the next point?",
+          "note_uz": "move on to."
+        },
+        {
+          "incorrect": "I conclude: ...",
+          "correct": "To sum up, ...",
+          "note_uz": "to sum up."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "get / let's / started",
+          "answer": "let's get started"
+        },
+        {
+          "prompt": "to / move / on / could / we / the / budget",
+          "answer": "could we move on to the budget"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "May I just interrupt? I have a proposal. I suggest we cut travel costs by ten per cent. To sum up, Tom will prepare a plan, and we'll reconvene on Friday.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B2_audio_p04_b.zip",
+      "file": "B2_U15_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Purpose?",
+        "options": [
+          "Plan a party",
+          "Hire staff",
+          "Review the budget",
+          "Sell shares"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "budget."
+      },
+      {
+        "q": "Tom suggests?",
+        "options": [
+          "Close early",
+          "Add holidays",
+          "Buy cars",
+          "Cut travel costs"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "costs."
+      },
+      {
+        "q": "Reconvene?",
+        "options": [
+          "On Friday",
+          "Never",
+          "Tonight",
+          "On Monday"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Friday."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Let's get started.",
+        "uz": "Boshlaymiz."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Let's get started. The purpose of today's meeting is to review the budget.",
+      "Let's get started.",
+      "I'd like to hear from ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What is the purpose?",
+        "model_answer": "Review the budget."
+      },
+      {
+        "q": "What does Tom propose?",
+        "model_answer": "Cut travel costs."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: lead a meeting from start to finish"
+  },
+  "reading": {
+    "title": "Running an Effective Meeting",
+    "text_en": "Good meetings start with a clear purpose and a written agenda. The chair opens with Let's get started and states why everyone is present. During the discussion, the chair invites quieter members to contribute with I'd like to hear from Sara, and keeps the group on topic by saying Let's stick to the agenda. Before closing, the chair summarises the decisions, assigns action points with deadlines and announces when the group will reconvene. Minutes are then circulated so that nothing is forgotten. Participants also have responsibilities, such as arriving on time, coming prepared and listening without interrupting. When everyone follows these simple habits, meetings become shorter and more productive. A useful final step is to ask for feedback so that the next meeting can be even better.",
+    "text_uz": "Yaxshi yig'ilishlar aniq maqsad va yozma kun tartibidan boshlanadi. Rais Let's get started bilan ochadi va hamma nega yig'ilganini aytadi. Muhokama davomida rais jimroq a'zolarni I'd like to hear from Sara bilan fikr bildirishga taklif qiladi va Let's stick to the agenda deb guruhni mavzuda ushlab turadi. Yopishdan oldin rais qarorlarni xulosalaydi, muddatlar bilan vazifalarni biriktiradi va guruh qachon qayta yig'ilishini e'lon qiladi. Keyin hech narsa unutilmasligi uchun bayonnoma tarqatiladi. Ishtirokchilarning ham vazifalari bor, masalan o'z vaqtida kelish, tayyorgarlik bilan kelish va gapni bo'lmasdan tinglash. Hamma shu oddiy odatlarga amal qilganda, yig'ilishlar qisqaroq va samaraliroq bo'ladi. Foydali oxirgi qadam fikr-mulohaza so'rash, shunda keyingi yig'ilish yanada yaxshi o'tadi.",
+    "key_vocabulary": [
+      "agenda",
+      "chair",
+      "minutes"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Running meetings."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What do good meetings start with?",
+        "answer": "A clear purpose and agenda."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What is circulated?",
+        "answer": "The minutes."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B2_reading_v2_p06.zip",
+      "file": "B2_U15_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 6 sentences a chair could say to open, manage and close a meeting.",
+    "model_answer": "Let's get started. Today's purpose is to review sales. I'd like to hear from Sara. Let's stick to the agenda. To sum up, we agreed on two points. We'll reconvene on Friday.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "We start now the meeting.",
+      "Can we go to next point?"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B2_U15_L03_MC1",
+        "q": "Let's get ___.",
+        "options": [
+          "start",
+          "starting",
+          "started",
+          "to start"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "get started."
+      },
+      {
+        "id": "B2_U15_L03_MC2",
+        "q": "Could we move ___ to the next item?",
+        "options": [
+          "at",
+          "in",
+          "by",
+          "on"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "move on."
+      },
+      {
+        "id": "B2_U15_L03_MC3",
+        "q": "To ___ up, we agreed.",
+        "options": [
+          "sum",
+          "total",
+          "add",
+          "count"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "sum up."
+      },
+      {
+        "id": "B2_U15_L03_MC4",
+        "q": "We'll ___ on Friday.",
+        "options": [
+          "reunite up",
+          "reconvene",
+          "convene off",
+          "reset"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "reconvene."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B2_U15_L03_FB1",
+        "sentence": "Let's ____ started.",
+        "answer": "get",
+        "explanation_uz": "get."
+      },
+      {
+        "id": "B2_U15_L03_FB2",
+        "sentence": "Could we move ____ to the budget?",
+        "answer": "on",
+        "explanation_uz": "on."
+      },
+      {
+        "id": "B2_U15_L03_FB3",
+        "sentence": "To ____ up, we agreed on three points.",
+        "answer": "sum",
+        "explanation_uz": "sum."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B2_U15_L03_SB1",
+        "words": [
+          "Let's",
+          "get",
+          "started",
+          "."
+        ],
+        "answer": "Let's get started.",
+        "explanation_uz": "let's get started"
+      },
+      {
+        "id": "B2_U15_L03_SB2",
+        "words": [
+          "Could",
+          "we",
+          "move",
+          "on",
+          "to",
+          "the",
+          "budget",
+          "?"
+        ],
+        "answer": "Could we move on to the budget?",
+        "explanation_uz": "move on"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B2_U15_L03_TR1",
+        "direction": "en-uz",
+        "source": "To sum up, we agreed on three points.",
+        "answer": "Xulosa qilsak, uch banddan kelishdik."
+      },
+      {
+        "id": "B2_U15_L03_TR2",
+        "direction": "uz-en",
+        "source": "Juma kuni qayta yig'ilamiz.",
+        "answer": "We will reconvene on Friday."
+      }
+    ],
+    "listening_task": {
+      "id": "B2_U15_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B2_U15_L03_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B2_U15_L03_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Let's get started."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B2_U15_L03_RP1",
+      "scenario": "Meeting",
+      "ai_role": "Chair",
+      "learner_role": "You",
+      "goal": "Open and manage a meeting",
+      "useful_expressions": [
+        "let's get started",
+        "I'd like to hear from",
+        "let's stick to the agenda"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B2_U15_L03_RP2",
+      "scenario": "Team",
+      "ai_role": "Leader",
+      "learner_role": "You",
+      "goal": "Close a meeting",
+      "useful_expressions": [
+        "to sum up",
+        "action points",
+        "reconvene"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "organised"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "agenda",
+      "chair",
+      "minutes",
+      "item",
+      "reconvene",
+      "interrupt",
+      "summarise",
+      "action point",
+      "deadline",
+      "delegate",
+      "contribute",
+      "proposal",
+      "consensus",
+      "off topic"
+    ],
+    "main_grammar": "meeting leadership language.",
+    "useful_expressions": [
+      "Let's get started.",
+      "I'd like to hear from ...",
+      "To sum up, ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

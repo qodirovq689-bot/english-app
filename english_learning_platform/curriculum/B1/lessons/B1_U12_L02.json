@@ -1,0 +1,756 @@
+{
+  "lesson_id": "B1_U12_L02",
+  "level": "B1",
+  "unit_id": "B1_U12",
+  "lesson_number": 2,
+  "title_en": "He Said He Would Come Tomorrow",
+  "title_uz": "U ertaga kelishini aytdi",
+  "duration_minutes": 12,
+  "topic": "Reported statements: pronouns and time words",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: reported statements: pronouns and time words",
+      "uz": "Grammatikani qo'llash: reported statements: pronouns and time words"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B1_U12_L01"
+  ],
+  "communication_outcome": "You can talk and write about: reported statements: pronouns and time words.",
+  "vocabulary": [
+    {
+      "vocab_id": "B1_U12_L02_V01",
+      "en": "tomorrow",
+      "ipa": "/təˈmɒrəʊ/",
+      "pronunciation_uz": "temorou",
+      "uz": "ertaga",
+      "part_of_speech": "adverb",
+      "level": "B1",
+      "topic": "Reported statements: pronouns and time words",
+      "example_en": "I'll see you tomorrow.",
+      "example_uz": "Ertaga ko'rishamiz.",
+      "collocations": "see you tomorrow",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L02_V02",
+      "en": "yesterday",
+      "ipa": "/ˈjestədeɪ/",
+      "pronunciation_uz": "yestedey",
+      "uz": "kecha",
+      "part_of_speech": "adverb",
+      "level": "B1",
+      "topic": "Reported statements: pronouns and time words",
+      "example_en": "I called yesterday.",
+      "example_uz": "Kecha qo'ng'iroq qildim.",
+      "collocations": "yesterday morning",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L02_V03",
+      "en": "the next day",
+      "ipa": "/ðə nekst deɪ/",
+      "pronunciation_uz": "de nekst dey",
+      "uz": "ertasi kuni",
+      "part_of_speech": "phrase",
+      "level": "B1",
+      "topic": "Reported statements: pronouns and time words",
+      "example_en": "He came the next day.",
+      "example_uz": "U ertasi kuni keldi.",
+      "collocations": "on the next day",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L02_V04",
+      "en": "the day before",
+      "ipa": "/ðə deɪ bɪˈfɔː/",
+      "pronunciation_uz": "de dey bifo",
+      "uz": "bir kun oldin",
+      "part_of_speech": "phrase",
+      "level": "B1",
+      "topic": "Reported statements: pronouns and time words",
+      "example_en": "It happened the day before.",
+      "example_uz": "Bu bir kun oldin bo'ldi.",
+      "collocations": "the day before yesterday",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L02_V05",
+      "en": "that day",
+      "ipa": "/ðæt deɪ/",
+      "pronunciation_uz": "zat dey",
+      "uz": "o'sha kuni",
+      "part_of_speech": "phrase",
+      "level": "B1",
+      "topic": "Reported statements: pronouns and time words",
+      "example_en": "She was busy that day.",
+      "example_uz": "U o'sha kuni band edi.",
+      "collocations": "on that day",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L02_V06",
+      "en": "the following week",
+      "ipa": "/ðə ˈfɒləʊɪŋ wiːk/",
+      "pronunciation_uz": "de folouing wiik",
+      "uz": "keyingi hafta",
+      "part_of_speech": "phrase",
+      "level": "B1",
+      "topic": "Reported statements: pronouns and time words",
+      "example_en": "We met the following week.",
+      "example_uz": "Biz keyingi hafta uchrashdik.",
+      "collocations": "the following month",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L02_V07",
+      "en": "the previous week",
+      "ipa": "/ðə ˈpriːviəs wiːk/",
+      "pronunciation_uz": "de priiviess wiik",
+      "uz": "oldingi hafta",
+      "part_of_speech": "phrase",
+      "level": "B1",
+      "topic": "Reported statements: pronouns and time words",
+      "example_en": "It was the previous week.",
+      "example_uz": "Bu oldingi hafta edi.",
+      "collocations": "the previous year",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L02_V08",
+      "en": "then",
+      "ipa": "/ðen/",
+      "pronunciation_uz": "zen",
+      "uz": "o'sha paytda",
+      "part_of_speech": "adverb",
+      "level": "B1",
+      "topic": "Reported statements: pronouns and time words",
+      "example_en": "He was ill then.",
+      "example_uz": "U o'shanda kasal edi.",
+      "collocations": "just then",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L02_V09",
+      "en": "there",
+      "ipa": "/ðeə/",
+      "pronunciation_uz": "zeə",
+      "uz": "o'sha yerda",
+      "part_of_speech": "adverb",
+      "level": "B1",
+      "topic": "Reported statements: pronouns and time words",
+      "example_en": "She was there.",
+      "example_uz": "U o'sha yerda edi.",
+      "collocations": "over there",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L02_V10",
+      "en": "recently",
+      "ipa": "/ˈriːsntli/",
+      "pronunciation_uz": "riisntli",
+      "uz": "yaqinda",
+      "part_of_speech": "adverb",
+      "level": "B1",
+      "topic": "Reported statements: pronouns and time words",
+      "example_en": "I saw him recently.",
+      "example_uz": "Uni yaqinda ko'rdim.",
+      "collocations": "until recently",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L02_V11",
+      "en": "appointment",
+      "ipa": "/əˈpɔɪntmənt/",
+      "pronunciation_uz": "apointment",
+      "uz": "uchrashuv",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Reported statements: pronouns and time words",
+      "example_en": "I have an appointment.",
+      "example_uz": "Mening uchrashuvim bor.",
+      "collocations": "make an appointment",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L02_V12",
+      "en": "deadline",
+      "ipa": "/ˈdedlaɪn/",
+      "pronunciation_uz": "dedlayn",
+      "uz": "muddat",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Reported statements: pronouns and time words",
+      "example_en": "The deadline is Friday.",
+      "example_uz": "Muddat juma.",
+      "collocations": "meet a deadline",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two friends report what their teacher said about a trip.",
+    "context_uz": "Ikki do'st o'qituvchi sayohat haqida nima degani haqida gaplashadi.",
+    "speakers": [
+      {
+        "name": "Dina",
+        "role": "student"
+      },
+      {
+        "name": "Raj",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Raj",
+        "en": "Dina, did the teacher say anything about the trip?",
+        "uz": "Dina, o'qituvchi sayohat haqida biror narsa dedimi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Dina",
+        "en": "Yes, she said we would leave the next day at eight.",
+        "uz": "Ha, u biz ertasi kuni sakkizda yo'lga chiqishimizni aytdi."
+      },
+      {
+        "line": 3,
+        "speaker": "Raj",
+        "en": "What about the permission forms?",
+        "uz": "Ruxsatnomalar-chi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Dina",
+        "en": "She said she had given them to us the week before.",
+        "uz": "U ularni bizga bir hafta oldin berganini aytdi."
+      },
+      {
+        "line": 5,
+        "speaker": "Raj",
+        "en": "Oh no, I lost mine! Did she say we could bring a friend?",
+        "uz": "Voy, meniki yo'qolgan! U do'stni olib kelsak bo'ladi dedimi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Dina",
+        "en": "She said that we couldn't, but that we could meet there afterwards.",
+        "uz": "U bo'lmasligini, lekin keyin u yerda uchrashishimiz mumkinligini aytdi."
+      }
+    ],
+    "key_expressions": [
+      "We would leave the next day.",
+      "She had given them the week before.",
+      "We could meet there afterwards."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "When will they leave?",
+        "answer": "The next day at eight."
+      },
+      {
+        "q": "What did Raj lose?",
+        "answer": "His permission form."
+      },
+      {
+        "q": "Can they bring friends?",
+        "answer": "No."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B1_G250",
+      "pattern": "pronoun and time/place changes in reported speech",
+      "explanation_uz": "Ko'chirma gapda olmosh va vaqt so'zlari o'zgaradi. I -> he/she, my -> his/her, we -> they. now -> then; today -> that day; tomorrow -> the next day; yesterday -> the day before; next week -> the following week; last week -> the week before; here -> there; this -> that. Misol: 'I'll come tomorrow.' -> He said he would come the next day.",
+      "forms": {
+        "positive": "He said he would come the next day.",
+        "negative": "She said she hadn't seen it.",
+        "question": "What did he say?"
+      },
+      "examples": [
+        {
+          "en": "'I'll call you tomorrow.' -> He said he would call me the next day.",
+          "uz": "'Ertaga qo'ng'iroq qilaman.' -> U ertasi kuni qo'ng'iroq qilishini aytdi."
+        },
+        {
+          "en": "'We are here.' -> They said they were there.",
+          "uz": "'Biz shu yerdamiz.' -> Ular o'sha yerda ekanini aytdi."
+        },
+        {
+          "en": "'I saw it yesterday.' -> She said she had seen it the day before.",
+          "uz": "'Buni kecha ko'rdim.' -> U buni bir kun oldin ko'rganini aytdi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "He said he would come tomorrow.(reported)",
+          "correct": "He said he would come the next day.",
+          "note_uz": "tomorrow -> the next day."
+        },
+        {
+          "incorrect": "She said she liked my dress.",
+          "correct": "She said she liked her dress.",
+          "note_uz": "olmosh: my -> her (agar o'zinikini aytsa)."
+        },
+        {
+          "incorrect": "They said they were here.",
+          "correct": "They said they were there.",
+          "note_uz": "here -> there."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "the next day / said / come / he / he would",
+          "answer": "He said he would come the next day."
+        },
+        {
+          "prompt": "the day before / had / she / it / seen / she said",
+          "answer": "She said she had seen it the day before."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: 'I'll see you tomorrow,' said Ken. B: So what did Ken say? A: He said he would see me the next day. B: And what about 'I called you yesterday'? A: He said he had called me the day before.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B1_audio_p03_b.zip",
+      "file": "B1_U12_L02_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Ken said?",
+        "options": [
+          "He saw you",
+          "He would see me",
+          "He sees me",
+          "He saw me"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "would see."
+      },
+      {
+        "q": "Time?",
+        "options": [
+          "Tomorrow",
+          "Yesterday",
+          "The next day",
+          "Last week"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "next day."
+      },
+      {
+        "q": "Call?",
+        "options": [
+          "Tomorrow",
+          "Next week",
+          "Today",
+          "The day before"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "day before."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "'I'll call you tomorrow.' -> He said he would call me the next day.",
+        "uz": "'Ertaga qo'ng'iroq qilaman.' -> U ertasi kuni qo'ng'iroq qilishini aytdi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Dina, did the teacher say anything about the trip?",
+      "He said he would come the next day.",
+      "She had seen it the day before."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "When will they leave?",
+        "model_answer": "The next day at eight."
+      },
+      {
+        "q": "What did Raj lose?",
+        "model_answer": "His permission form."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: report statements with correct time words"
+  },
+  "reading": {
+    "title": "Telling Someone Else's News",
+    "text_en": "When we tell other people what we heard, we often change small words. The pronouns change because the speaker changes, and the time words change because the time of speaking is different. If Anna says on Monday, 'I'm travelling tomorrow', then on Wednesday you can say, 'Anna said she was travelling the next day.' It sounds difficult at first, but with practice it becomes natural. The same rule applies to places, for example here often becomes there. Reported questions are a little different, because we use if or whether and the word order of a normal sentence. Try to report five sentences you heard today, and you will see how quickly you improve.",
+    "text_uz": "Boshqalarga eshitganlarimizni aytib berganimizda ko'pincha mayda so'zlarni o'zgartiramiz. Gapiruvchi o'zgargani uchun olmoshlar o'zgaradi, gapirish vaqti boshqacha bo'lgani uchun vaqt so'zlari ham o'zgaradi. Agar Anna dushanba kuni 'Men ertaga sayohat qilaman' desa, chorshanba kuni 'Anna ertasi kuni sayohat qilishini aytdi' deyishingiz mumkin. Dastlab qiyin tuyuladi, lekin mashq bilan tabiiy bo'ladi. Xuddi shu qoida joylarga ham tegishli, masalan here ko'pincha there ga aylanadi. O'zlashtirilgan savollar biroz boshqacha, chunki if yoki whether va oddiy gapdagi so'z tartibi ishlatiladi. Bugun eshitgan beshta gapingizni ko'chirma qilib ko'ring va qanchalik tez rivojlanishingizni ko'rasiz.",
+    "key_vocabulary": [
+      "pronoun",
+      "natural",
+      "practice"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Telling Someone Else's News"
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Pronouns.",
+        "answer": "Time words."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Anna.",
+        "answer": "Practice."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B1_reading_v2_p06.zip",
+      "file": "B1_U12_L02_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Report 6 sentences from a conversation, changing pronouns and time words.",
+    "model_answer": "Tom said he would visit his aunt the next day. Lisa said she had finished her report the day before. Mark told me he was meeting a client that day. They said they had moved there the previous year. She told me she would call me the following week. He said he couldn't come then.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "He said he would come tomorrow.(reported)",
+      "She said she liked my dress."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B1_U12_L02_MC1",
+        "q": "'I'll come tomorrow.' He said he would come ___.",
+        "options": [
+          "today",
+          "the next day",
+          "yesterday",
+          "tomorrow"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "the next day."
+      },
+      {
+        "id": "B1_U12_L02_MC2",
+        "q": "'I saw it yesterday.' She said she had seen it ___.",
+        "options": [
+          "now",
+          "tomorrow",
+          "the day before",
+          "yesterday"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "the day before."
+      },
+      {
+        "id": "B1_U12_L02_MC3",
+        "q": "'We are here.' They said they were ___.",
+        "options": [
+          "here",
+          "now",
+          "this",
+          "there"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "there."
+      },
+      {
+        "id": "B1_U12_L02_MC4",
+        "q": "'I am busy now.' He said he was busy ___.",
+        "options": [
+          "then",
+          "today",
+          "yesterday",
+          "now"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "then."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B1_U12_L02_FB1",
+        "sentence": "'I'll call tomorrow.' He said he would call the ____ day.",
+        "answer": "next",
+        "explanation_uz": "next."
+      },
+      {
+        "id": "B1_U12_L02_FB2",
+        "sentence": "'I'm here.' She said she was ____ .",
+        "answer": "there",
+        "explanation_uz": "there."
+      },
+      {
+        "id": "B1_U12_L02_FB3",
+        "sentence": "'I saw it yesterday.' He said he had seen it the day ____ .",
+        "answer": "before",
+        "explanation_uz": "before."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B1_U12_L02_SB1",
+        "words": [
+          "He",
+          "said",
+          "he",
+          "would",
+          "come",
+          "the",
+          "next",
+          "day",
+          "."
+        ],
+        "answer": "He said he would come the next day.",
+        "explanation_uz": "the next day"
+      },
+      {
+        "id": "B1_U12_L02_SB2",
+        "words": [
+          "She",
+          "said",
+          "she",
+          "had",
+          "seen",
+          "it",
+          "the",
+          "day",
+          "before",
+          "."
+        ],
+        "answer": "She said she had seen it the day before.",
+        "explanation_uz": "the day before"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B1_U12_L02_TR1",
+        "direction": "en-uz",
+        "source": "He said he couldn't come then.",
+        "answer": "U o'shanda kela olmasligini aytdi."
+      },
+      {
+        "id": "B1_U12_L02_TR2",
+        "direction": "uz-en",
+        "source": "U ertasi kuni kelishini aytdi.",
+        "answer": "He said he would come the next day."
+      }
+    ],
+    "listening_task": {
+      "id": "B1_U12_L02_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B1_U12_L02_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B1_U12_L02_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Tom said he would visit his aunt the next day."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B1_U12_L02_RP1",
+      "scenario": "School",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Report a teacher's message",
+      "useful_expressions": [
+        "She said we would ...",
+        "He told us ... the next day",
+        "They said ... there"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 reported statements",
+        "time words"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B1_U12_L02_RP2",
+      "scenario": "Office",
+      "ai_role": "Colleague",
+      "learner_role": "You",
+      "goal": "Report a meeting",
+      "useful_expressions": [
+        "He said he had ... the day before",
+        "She said she would ... the following week",
+        "They said ... then"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 reported statements",
+        "time words"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "tomorrow",
+      "yesterday",
+      "the next day",
+      "the day before",
+      "that day",
+      "the following week",
+      "the previous week",
+      "then",
+      "there",
+      "recently",
+      "appointment",
+      "deadline"
+    ],
+    "main_grammar": "Pronoun and time word changes.",
+    "useful_expressions": [
+      "He said he would come the next day.",
+      "She had seen it the day before.",
+      "They were there."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

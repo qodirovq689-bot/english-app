@@ -1,0 +1,785 @@
+{
+  "lesson_id": "B2_U11_L01",
+  "level": "B2",
+  "unit_id": "B2_U11",
+  "lesson_number": 1,
+  "title_en": "My Boss Made Me Redo It",
+  "title_uz": "Boshliq meni qayta qildirdi",
+  "duration_minutes": 12,
+  "topic": "make, let, have and get + object",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: make, let, have and get + object",
+      "uz": "Grammatikani qo'llash: make, let, have and get + object"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B2 skills",
+      "uz": "B2 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B2_U10_L08"
+  ],
+  "communication_outcome": "You can talk and write about: make, let, have and get + object.",
+  "vocabulary": [
+    {
+      "vocab_id": "B2_U11_L01_V01",
+      "en": "oblige",
+      "ipa": "/əˈblaɪdʒ/",
+      "pronunciation_uz": "eblayj",
+      "uz": "majbur qilmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "make, let, have and get + object",
+      "example_en": "Oblige someone to act.",
+      "example_uz": "Harakat qilishga majburlang.",
+      "collocations": "feel obliged",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U11_L01_V02",
+      "en": "force",
+      "ipa": "/fɔːs/",
+      "pronunciation_uz": "foos",
+      "uz": "majbur qilmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "make, let, have and get + object",
+      "example_en": "Force a decision.",
+      "example_uz": "Qarorga majburlang.",
+      "collocations": "force someone to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U11_L01_V03",
+      "en": "allow",
+      "ipa": "/əˈlaʊ/",
+      "pronunciation_uz": "elau",
+      "uz": "ruxsat bermoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "make, let, have and get + object",
+      "example_en": "Allow access.",
+      "example_uz": "Kirishga ruxsat bering.",
+      "collocations": "allow someone to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U11_L01_V04",
+      "en": "permit",
+      "ipa": "/pəˈmɪt/",
+      "pronunciation_uz": "pemit",
+      "uz": "ruxsat bermoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "make, let, have and get + object",
+      "example_en": "Permit entry.",
+      "example_uz": "Kirishga ruxsat bering.",
+      "collocations": "permit someone to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U11_L01_V05",
+      "en": "persuade",
+      "ipa": "/pəˈsweɪd/",
+      "pronunciation_uz": "peysweyd",
+      "uz": "ko'ndirmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "make, let, have and get + object",
+      "example_en": "Persuade him.",
+      "example_uz": "Uni ko'ndiring.",
+      "collocations": "persuade to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U11_L01_V06",
+      "en": "convince",
+      "ipa": "/kənˈvɪns/",
+      "pronunciation_uz": "kenvins",
+      "uz": "ishontirmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "make, let, have and get + object",
+      "example_en": "Convince her to stay.",
+      "example_uz": "Uni qolishga ishontiring.",
+      "collocations": "convince someone to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U11_L01_V07",
+      "en": "encourage",
+      "ipa": "/ɪnˈkʌrɪdʒ/",
+      "pronunciation_uz": "inkarij",
+      "uz": "rag'batlantirmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "make, let, have and get + object",
+      "example_en": "Encourage staff.",
+      "example_uz": "Xodimlarni rag'batlantiring.",
+      "collocations": "encourage to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U11_L01_V08",
+      "en": "demand",
+      "ipa": "/dɪˈmɑːnd/",
+      "pronunciation_uz": "dimaand",
+      "uz": "talab qilmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "make, let, have and get + object",
+      "example_en": "Demand an answer.",
+      "example_uz": "Javob talab qiling.",
+      "collocations": "demand that",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U11_L01_V09",
+      "en": "redo",
+      "ipa": "/ˌriːˈduː/",
+      "pronunciation_uz": "riiduu",
+      "uz": "qayta qilmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "make, let, have and get + object",
+      "example_en": "Redo the work.",
+      "example_uz": "Ishni qayta qiling.",
+      "collocations": "redo a task",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U11_L01_V10",
+      "en": "overtime",
+      "ipa": "/ˈəʊvətaɪm/",
+      "pronunciation_uz": "ouvetaym",
+      "uz": "qo'shimcha ish",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "make, let, have and get + object",
+      "example_en": "Work overtime.",
+      "example_uz": "Qo'shimcha ishlang.",
+      "collocations": "paid overtime",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U11_L01_V11",
+      "en": "flexible",
+      "ipa": "/ˈfleksəbl/",
+      "pronunciation_uz": "fleksibl",
+      "uz": "moslashuvchan",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "make, let, have and get + object",
+      "example_en": "Flexible hours.",
+      "example_uz": "Moslashuvchan soatlar.",
+      "collocations": "flexible schedule",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U11_L01_V12",
+      "en": "strict",
+      "ipa": "/strɪkt/",
+      "pronunciation_uz": "strikt",
+      "uz": "qat'iy",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "make, let, have and get + object",
+      "example_en": "A strict boss.",
+      "example_uz": "Qat'iy boshliq.",
+      "collocations": "strict rules",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U11_L01_V13",
+      "en": "complain",
+      "ipa": "/kəmˈpleɪn/",
+      "pronunciation_uz": "kempleyn",
+      "uz": "shikoyat qilmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "make, let, have and get + object",
+      "example_en": "Complain about it.",
+      "example_uz": "Bundan shikoyat qiling.",
+      "collocations": "complain about",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U11_L01_V14",
+      "en": "policy",
+      "ipa": "/ˈpɒləsi/",
+      "pronunciation_uz": "polesi",
+      "uz": "siyosat",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "make, let, have and get + object",
+      "example_en": "Company policy.",
+      "example_uz": "Kompaniya siyosati.",
+      "collocations": "a strict policy",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two colleagues talk about their manager.",
+    "context_uz": "Ikki hamkasb menejeri haqida gaplashadi.",
+    "speakers": [
+      {
+        "name": "Kit",
+        "role": "colleague"
+      },
+      {
+        "name": "Rae",
+        "role": "colleague"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Kit",
+        "en": "My boss made me redo the whole report.",
+        "uz": "Boshliq butun hisobotni qayta qildirdi."
+      },
+      {
+        "line": 2,
+        "speaker": "Rae",
+        "en": "Mine let us leave early on Friday.",
+        "uz": "Meniki juma kuni erta ketishga ruxsat berdi."
+      },
+      {
+        "line": 3,
+        "speaker": "Kit",
+        "en": "I had my assistant check the figures, but she still found errors.",
+        "uz": "Yordamchimga raqamlarni tekshirtirdim, lekin u baribir xato topdi."
+      },
+      {
+        "line": 4,
+        "speaker": "Rae",
+        "en": "Can you get him to explain the policy?",
+        "uz": "Uni siyosatni tushuntirishga ko'ndira olasanmi?"
+      },
+      {
+        "line": 5,
+        "speaker": "Kit",
+        "en": "I'll try. He helped me understand the last rule.",
+        "uz": "Urinib ko'raman. U oxirgi qoidani tushunishimga yordam berdi."
+      },
+      {
+        "line": 6,
+        "speaker": "Rae",
+        "en": "Good. Don't let him make you work overtime again.",
+        "uz": "Yaxshi. U seni yana qo'shimcha ishlashga majburlashiga yo'l qo'yma."
+      }
+    ],
+    "key_expressions": [
+      "My boss made me redo the report.",
+      "Mine let us leave early.",
+      "He helped me understand the rule."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What did Kit have to redo?",
+        "answer": "The report."
+      },
+      {
+        "q": "When can Rae leave early?",
+        "answer": "On Friday."
+      },
+      {
+        "q": "Who helped Kit?",
+        "answer": "The boss."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B2_G433",
+      "pattern": "make/let/have + object + V1; get + object + to V; help + object + (to) V",
+      "explanation_uz": "make + obj + V1 (majbur): The boss made me redo it. let + obj + V1 (ruxsat): She let us leave early. have + obj + V1 (buyurish/uyushtirish): I had him check it. get + obj + to V (ko'ndirish): I got him to check it. help + obj + (to) V: She helped me (to) finish. Passivda make + to V: I was made to redo it. let passivda ishlatilmaydi: be allowed to.",
+      "forms": {
+        "positive": "The boss made me redo it.",
+        "negative": "She didn't let us leave.",
+        "question": "Did you get him to help?"
+      },
+      "examples": [
+        {
+          "en": "The boss made me redo it.",
+          "uz": "Boshliq meni qayta qildirdi."
+        },
+        {
+          "en": "She let us leave early.",
+          "uz": "U bizga erta ketishga ruxsat berdi."
+        },
+        {
+          "en": "I got him to check it.",
+          "uz": "Men uni tekshirishga ko'ndirdim."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "She made me to wait.",
+          "correct": "She made me wait.",
+          "note_uz": "make + V1."
+        },
+        {
+          "incorrect": "I got him check it.",
+          "correct": "I got him to check it.",
+          "note_uz": "get + to."
+        },
+        {
+          "incorrect": "He let me to go.",
+          "correct": "He let me go.",
+          "note_uz": "let + V1."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "made / me / boss / redo / the / it",
+          "answer": "the boss made me redo it"
+        },
+        {
+          "prompt": "him / got / I / check / to / it",
+          "answer": "I got him to check it"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Mum made me tidy my room. B: Dad let me watch TV. A: I got my sister to help. B: She helped me finish.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B2_audio_p03_b.zip",
+      "file": "B2_U11_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "A tidied?",
+        "options": [
+          "The garden",
+          "The car",
+          "The room",
+          "The shop"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "room."
+      },
+      {
+        "q": "B watched?",
+        "options": [
+          "Football",
+          "Nothing",
+          "A film in cinema",
+          "TV"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "TV."
+      },
+      {
+        "q": "Sister?",
+        "options": [
+          "Helped",
+          "Left",
+          "Slept",
+          "Cried"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "helped."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "The boss made me redo it.",
+        "uz": "Boshliq meni qayta qildirdi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "My boss made me redo the whole report.",
+      "She made me ...",
+      "He let us ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What did Kit have to redo?",
+        "model_answer": "The report."
+      },
+      {
+        "q": "When can Rae leave early?",
+        "model_answer": "On Friday."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: use make, let, have, get and help correctly"
+  },
+  "reading": {
+    "title": "Causative Verbs",
+    "text_en": "Causative verbs show that one person makes something happen. Make means force: 'The boss made me redo it.' Let means allow: 'She let us leave.' Have is often used for instructions or arrangements: 'I had him check it.' Get usually needs to: 'I got him to check it.' Help can take either the base form or to. Note that all of these except get and help take a bare infinitive. In the passive, make needs to, as in 'I was made to wait,' and let is replaced by be allowed to.",
+    "text_uz": "Sababiy fe'llar bir kishi nimanidir sodir qilganini ko'rsatadi. Make majbur qilishni bildiradi: 'Boshliq meni qayta qildirdi.' Let ruxsat berishni: 'U bizga ketishga ruxsat berdi.' Have ko'pincha ko'rsatma yoki uyushtirish uchun ishlatiladi: 'Men uni tekshirtirdim.' Get odatda to talab qiladi: 'Men uni tekshirishga ko'ndirdim.' Help fe'l asosi yoki to bilan kela oladi. Get va help dan tashqari hammasi to'liq infinitiv bilan keladi. Majhul nisbatda make to talab qiladi, masalan 'I was made to wait', let esa be allowed to bilan almashtiriladi.",
+    "key_vocabulary": [
+      "force",
+      "allow",
+      "arrangements"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Causative verbs."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does make mean?",
+        "answer": "Force."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Which takes to?",
+        "answer": "Get."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B2_audio_p03_b.zip",
+      "file": "B2_U11_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 6 sentences with make, let, have, get and help.",
+    "model_answer": "My teacher made us rewrite the essay. My parents let me stay out late. I had the mechanic check the brakes. I got my brother to lend me his bike. She helped me carry the bags. They didn't let us enter.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "She made me to wait.",
+      "I got him check it."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B2_U11_L01_MC1",
+        "q": "She made me ___ again.",
+        "options": [
+          "waiting",
+          "to wait",
+          "wait",
+          "waited"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "make + V1."
+      },
+      {
+        "id": "B2_U11_L01_MC2",
+        "q": "I got him ___ help.",
+        "options": [
+          "-",
+          "for",
+          "at",
+          "to"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "get + to."
+      },
+      {
+        "id": "B2_U11_L01_MC3",
+        "q": "They let us ___ early.",
+        "options": [
+          "leave",
+          "to leave",
+          "leaving",
+          "left"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "let + V1."
+      },
+      {
+        "id": "B2_U11_L01_MC4",
+        "q": "He had me ___ it.",
+        "options": [
+          "checked to",
+          "check",
+          "to check",
+          "checking"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "have + V1."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B2_U11_L01_FB1",
+        "sentence": "The boss made me ____ it again.",
+        "answer": "redo",
+        "explanation_uz": "make + V1."
+      },
+      {
+        "id": "B2_U11_L01_FB2",
+        "sentence": "I got her ____ help me.",
+        "answer": "to",
+        "explanation_uz": "get + to."
+      },
+      {
+        "id": "B2_U11_L01_FB3",
+        "sentence": "She let us ____ early.",
+        "answer": "leave",
+        "explanation_uz": "let + V1."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B2_U11_L01_SB1",
+        "words": [
+          "The",
+          "boss",
+          "made",
+          "me",
+          "redo",
+          "it",
+          "."
+        ],
+        "answer": "The boss made me redo it.",
+        "explanation_uz": "made"
+      },
+      {
+        "id": "B2_U11_L01_SB2",
+        "words": [
+          "I",
+          "got",
+          "him",
+          "to",
+          "check",
+          "it",
+          "."
+        ],
+        "answer": "I got him to check it.",
+        "explanation_uz": "got"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B2_U11_L01_TR1",
+        "direction": "en-uz",
+        "source": "She let us leave early.",
+        "answer": "U bizga erta ketishga ruxsat berdi."
+      },
+      {
+        "id": "B2_U11_L01_TR2",
+        "direction": "uz-en",
+        "source": "Boshliq meni qayta qildirdi.",
+        "answer": "The boss made me redo it."
+      }
+    ],
+    "listening_task": {
+      "id": "B2_U11_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B2_U11_L01_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B2_U11_L01_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "My teacher made us rewrite the essay."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B2_U11_L01_RP1",
+      "scenario": "Office",
+      "ai_role": "Colleague",
+      "learner_role": "You",
+      "goal": "Describe your manager",
+      "useful_expressions": [
+        "made me ...",
+        "let us ...",
+        "got him to ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "causatives"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B2_U11_L01_RP2",
+      "scenario": "Home",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Talk about family rules",
+      "useful_expressions": [
+        "made me ...",
+        "let me ...",
+        "helped me ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "correct patterns"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "oblige",
+      "force",
+      "allow",
+      "permit",
+      "persuade",
+      "convince",
+      "encourage",
+      "demand",
+      "redo",
+      "overtime",
+      "flexible",
+      "strict",
+      "complain",
+      "policy"
+    ],
+    "main_grammar": "make/let/have/get/help + object.",
+    "useful_expressions": [
+      "She made me ...",
+      "He let us ...",
+      "I got him to ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

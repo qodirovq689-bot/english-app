@@ -1,0 +1,718 @@
+{
+  "lesson_id": "A1_U18_L04",
+  "level": "A1",
+  "unit_id": "A1_U18",
+  "lesson_number": 4,
+  "title_en": "You Should Rest",
+  "title_uz": "Dam olishingiz kerak",
+  "duration_minutes": 12,
+  "topic": "Giving advice",
+  "learning_objectives": [
+    {
+      "en": "Give simple advice with should/shouldn't",
+      "uz": "should/shouldn't bilan oddiy maslahat berish"
+    },
+    {
+      "en": "Use imperatives for advice",
+      "uz": "Maslahat uchun buyruq maylidan foydalanish"
+    },
+    {
+      "en": "Ask for advice",
+      "uz": "Maslahat so'rash"
+    }
+  ],
+  "prerequisites": [
+    "A1_U18_L03"
+  ],
+  "communication_outcome": "You can give and ask for simple health advice.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U18_L04_V01",
+      "en": "should",
+      "ipa": "/ʃʊd/",
+      "pronunciation_uz": "shud",
+      "uz": "kerak, lozim",
+      "part_of_speech": "modal",
+      "level": "A1",
+      "topic": "Giving advice",
+      "example_en": "You should rest.",
+      "example_uz": "Siz dam olishingiz kerak.",
+      "collocations": "you should",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L04_V02",
+      "en": "shouldn't",
+      "ipa": "/ˈʃʊdnt/",
+      "pronunciation_uz": "shudnt",
+      "uz": "kerak emas",
+      "part_of_speech": "modal",
+      "level": "A1",
+      "topic": "Giving advice",
+      "example_en": "You shouldn't work.",
+      "example_uz": "Siz ishlamasligingiz kerak.",
+      "collocations": "shouldn't go",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L04_V03",
+      "en": "advice",
+      "ipa": "/ədˈvaɪs/",
+      "pronunciation_uz": "edvays",
+      "uz": "maslahat",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Giving advice",
+      "example_en": "I need some advice.",
+      "example_uz": "Menga maslahat kerak.",
+      "collocations": "good advice",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L04_V04",
+      "en": "rest",
+      "ipa": "/rest/",
+      "pronunciation_uz": "rest",
+      "uz": "dam olmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Giving advice",
+      "example_en": "You should rest.",
+      "example_uz": "Dam olishingiz kerak.",
+      "collocations": "have a rest",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L04_V05",
+      "en": "drink",
+      "ipa": "/drɪŋk/",
+      "pronunciation_uz": "drink",
+      "uz": "ichmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Giving advice",
+      "example_en": "Drink a lot of water.",
+      "example_uz": "Ko'p suv iching.",
+      "collocations": "drink water",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L04_V06",
+      "en": "sleep",
+      "ipa": "/sliːp/",
+      "pronunciation_uz": "sliip",
+      "uz": "uxlamoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Giving advice",
+      "example_en": "You should sleep more.",
+      "example_uz": "Ko'proq uxlashingiz kerak.",
+      "collocations": "sleep well",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L04_V07",
+      "en": "stay",
+      "ipa": "/steɪ/",
+      "pronunciation_uz": "stey",
+      "uz": "qolmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Giving advice",
+      "example_en": "Stay in bed.",
+      "example_uz": "Yotoqda qoling.",
+      "collocations": "stay at home",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L04_V08",
+      "en": "fruit",
+      "ipa": "/fruːt/",
+      "pronunciation_uz": "fruut",
+      "uz": "meva",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Giving advice",
+      "example_en": "Eat more fruit.",
+      "example_uz": "Ko'proq meva eying.",
+      "collocations": "fresh fruit",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L04_V09",
+      "en": "vitamins",
+      "ipa": "/ˈvɪtəmɪnz/",
+      "pronunciation_uz": "vitaminz",
+      "uz": "vitaminlar",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Giving advice",
+      "example_en": "Fruit has vitamins.",
+      "example_uz": "Mevada vitaminlar bor.",
+      "collocations": "take vitamins",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L04_V10",
+      "en": "exercise",
+      "ipa": "/ˈeksəsaɪz/",
+      "pronunciation_uz": "eksesayz",
+      "uz": "mashq",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Giving advice",
+      "example_en": "Exercise is good for you.",
+      "example_uz": "Mashq sizga foydali.",
+      "collocations": "do exercise",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two friends talk about health problems.",
+    "context_uz": "Ikki do'st sog'liq muammolari haqida gaplashmoqda.",
+    "speakers": [
+      {
+        "name": "Anvar",
+        "role": "friend"
+      },
+      {
+        "name": "Kamila",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Anvar",
+        "en": "I have a bad cold. What should I do?",
+        "uz": "Qattiq shamollaganman. Nima qilishim kerak?"
+      },
+      {
+        "line": 2,
+        "speaker": "Kamila",
+        "en": "You should stay at home and rest.",
+        "uz": "Uyda qolib dam olishing kerak."
+      },
+      {
+        "line": 3,
+        "speaker": "Anvar",
+        "en": "Should I drink anything?",
+        "uz": "Biror narsa ichishim kerakmi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Kamila",
+        "en": "Yes, you should drink hot tea and a lot of water.",
+        "uz": "Ha, issiq choy va ko'p suv ichishing kerak."
+      },
+      {
+        "line": 5,
+        "speaker": "Anvar",
+        "en": "Can I go to work?",
+        "uz": "Ishga borsam bo'ladimi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Kamila",
+        "en": "No, you shouldn't. Stay in bed!",
+        "uz": "Yo'q, bormasliging kerak. Yotoqda qol!"
+      }
+    ],
+    "key_expressions": [
+      "What should I do?",
+      "You should rest.",
+      "You shouldn't go to work."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What does Anvar have?",
+        "answer": "A bad cold."
+      },
+      {
+        "q": "What should he drink?",
+        "answer": "Hot tea and water."
+      },
+      {
+        "q": "Should he go to work?",
+        "answer": "No, he shouldn't."
+      }
+    ],
+    "shadowing_task": "Say: You should stay at home and rest."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G140",
+      "pattern": "You should + verb. You shouldn't + verb. Should I ...? What should I do?",
+      "explanation_uz": "Maslahat: You should rest. (Dam olishing kerak.) Inkor: You shouldn't go to work. Savol: Should I drink water? What should I do? Barcha shaxslar bilan bir xil: I should, he should (should ga -s yo'q). should dan keyin asosiy fe'l (to yo'q): You should drink (to drink emas). Qisqa javob: Yes, you should. / No, you shouldn't.",
+      "forms": {
+        "positive": "You should rest. He should drink water.",
+        "negative": "You shouldn't work. She shouldn't eat sweets.",
+        "question": "What should I do? Should I stay in bed?"
+      },
+      "examples": [
+        {
+          "en": "You should sleep more.",
+          "uz": "Siz ko'proq uxlashingiz kerak."
+        },
+        {
+          "en": "He shouldn't go out.",
+          "uz": "U tashqariga chiqmasligi kerak."
+        },
+        {
+          "en": "Should I take medicine?",
+          "uz": "Dori ichishim kerakmi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "You should to rest.",
+          "correct": "You should rest.",
+          "note_uz": "to yo'q."
+        },
+        {
+          "incorrect": "He shoulds go.",
+          "correct": "He should go.",
+          "note_uz": "should ga -s yo'q."
+        },
+        {
+          "incorrect": "You don't should go.",
+          "correct": "You shouldn't go.",
+          "note_uz": "shouldn't."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "you / should / rest",
+          "answer": "You should rest."
+        },
+        {
+          "prompt": "he / shouldn't / work",
+          "answer": "He shouldn't work."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: I have a toothache. What should I do? B: You should see a dentist. A: Should I eat sweets? B: No, you shouldn't. A: Should I brush my teeth? B: Yes, you should, twice a day.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U18_L04_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What problem does A have?",
+        "options": [
+          "A cough",
+          "A fever",
+          "A toothache",
+          "A headache"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "a toothache."
+      },
+      {
+        "q": "What should A do?",
+        "options": [
+          "Go to work",
+          "Sleep",
+          "Eat sweets",
+          "See a dentist"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "see a dentist."
+      },
+      {
+        "q": "Should A eat sweets?",
+        "options": [
+          "No",
+          "A lot",
+          "Yes",
+          "Sometimes"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "No, you shouldn't."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "dentist",
+        "uz": "tish shifokori"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "You should rest.",
+      "You shouldn't work.",
+      "What should I do?",
+      "Drink water.",
+      "Eat more fruit."
+    ],
+    "pronunciation_focus": "'should' - shud, 'l' o'qilmaydi. 'exercise' - EK-se-sayz. 'vitamins' - VI-te-minz.",
+    "question_answer": [
+      {
+        "q": "I have a cold. What should I do?",
+        "model_answer": "You should rest."
+      },
+      {
+        "q": "Should I go to school?",
+        "model_answer": "No, you shouldn't."
+      }
+    ],
+    "sentence_construction": [
+      "Give advice for 4 problems.",
+      "Ask What should I do? 3 times."
+    ],
+    "short_monologue": "Give advice for 5 health problems (8 sentences).",
+    "ai_tutor_conversation": "The AI tutor has health problems. Give it advice."
+  },
+  "reading": {
+    "title": "Healthy Advice",
+    "text_en": "Here is some advice for a healthy life. You should eat fruit and vegetables every day. You should drink a lot of water. You should sleep eight hours. You should do exercise. You shouldn't eat too many sweets. You shouldn't sit all day.",
+    "text_uz": "Sog'lom hayot uchun maslahatlar. Har kuni meva va sabzavot yeyishingiz kerak. Ko'p suv ichishingiz kerak. Sakkiz soat uxlashingiz kerak. Mashq qilishingiz kerak. Ko'p shirinlik yemasligingiz kerak. Kun bo'yi o'tirmasligingiz kerak.",
+    "key_vocabulary": [
+      "healthy",
+      "sweets",
+      "all day"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Advice for a healthy life."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What should you eat every day?",
+        "answer": "Fruit and vegetables."
+      },
+      {
+        "q": "How many hours should you sleep?",
+        "answer": "Eight."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What shouldn't you do?",
+        "answer": "Eat too many sweets or sit all day."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U18_L04_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Sog'lom bo'lish uchun 8 ta maslahat yozing (should/shouldn't).",
+    "model_answer": "You should drink water. You should eat fruit. You should sleep well. You should do exercise. You shouldn't eat too many sweets. You shouldn't stay up late. You should walk every day. You shouldn't sit all day.",
+    "assessment_criteria": [
+      "Uses should/shouldn't",
+      "8 sentences"
+    ],
+    "common_mistakes": [
+      "should to",
+      "He shoulds"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U18_L04_MC1",
+        "q": "You ___ rest.",
+        "options": [
+          "are should",
+          "should to",
+          "should",
+          "shoulds"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "should."
+      },
+      {
+        "id": "A1_U18_L04_MC2",
+        "q": "You ___ go to work.",
+        "options": [
+          "shouldn't to",
+          "not should",
+          "don't should",
+          "shouldn't"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "shouldn't."
+      },
+      {
+        "id": "A1_U18_L04_MC3",
+        "q": "What ___ I do?",
+        "options": [
+          "should",
+          "shall to",
+          "must to",
+          "do"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "What should I do?"
+      },
+      {
+        "id": "A1_U18_L04_MC4",
+        "q": "He should ___ water.",
+        "options": [
+          "drinks",
+          "drink",
+          "drinking",
+          "to drink"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "should + drink."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U18_L04_FB1",
+        "sentence": "You ____ rest.",
+        "answer": "should",
+        "explanation_uz": "should."
+      },
+      {
+        "id": "A1_U18_L04_FB2",
+        "sentence": "You ____ eat too many sweets.",
+        "answer": "shouldn't",
+        "explanation_uz": "shouldn't."
+      },
+      {
+        "id": "A1_U18_L04_FB3",
+        "sentence": "What ____ I do?",
+        "answer": "should",
+        "explanation_uz": "should."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U18_L04_SB1",
+        "words": [
+          "You",
+          "should",
+          "rest",
+          "."
+        ],
+        "answer": "You should rest.",
+        "explanation_uz": "should + fe'l."
+      },
+      {
+        "id": "A1_U18_L04_SB2",
+        "words": [
+          "What",
+          "should",
+          "I",
+          "do",
+          "?"
+        ],
+        "answer": "What should I do?",
+        "explanation_uz": "What should I do?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U18_L04_TR1",
+        "direction": "en-uz",
+        "source": "You should sleep more.",
+        "answer": "Ko'proq uxlashingiz kerak."
+      },
+      {
+        "id": "A1_U18_L04_TR2",
+        "direction": "uz-en",
+        "source": "Siz ishlamasligingiz kerak.",
+        "answer": "You shouldn't work."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U18_L04_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va maslahatni toping."
+    },
+    "speaking_task": {
+      "id": "A1_U18_L04_ST1",
+      "instruction_uz": "Maslahat bering."
+    },
+    "writing_task": {
+      "id": "A1_U18_L04_WT1",
+      "instruction_uz": "Maslahat yozing.",
+      "model_answer": "You should rest. You should drink water. You shouldn't work."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U18_L04_RP1",
+      "scenario": "Friend",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Ask for advice",
+      "useful_expressions": [
+        "What should I do?",
+        "You should ...",
+        "You shouldn't ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 1 question",
+        "gave 2 pieces of advice"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U18_L04_RP2",
+      "scenario": "Health",
+      "ai_role": "Doctor",
+      "learner_role": "You",
+      "goal": "Give health advice",
+      "useful_expressions": [
+        "You should ...",
+        "Drink ...",
+        "Don't ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "gave 3 pieces of advice",
+        "used should"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "should",
+      "shouldn't",
+      "advice",
+      "rest",
+      "drink",
+      "sleep",
+      "stay",
+      "fruit",
+      "vitamins",
+      "exercise"
+    ],
+    "main_grammar": "You should/shouldn't + verb. What should I do? Should I ...?",
+    "useful_expressions": [
+      "You should rest.",
+      "You shouldn't go to work.",
+      "What should I do?"
+    ],
+    "checklist": [
+      "I can give advice with should",
+      "I can use shouldn't",
+      "I can ask for advice"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Give advice to a friend.",
+    "Write 8 pieces of advice."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

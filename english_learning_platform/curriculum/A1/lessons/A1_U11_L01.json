@@ -1,0 +1,731 @@
+{
+  "lesson_id": "A1_U11_L01",
+  "level": "A1",
+  "unit_id": "A1_U11",
+  "lesson_number": 1,
+  "title_en": "Tall or Short?",
+  "title_uz": "Novchanmi yoki pastmi?",
+  "duration_minutes": 12,
+  "topic": "Height and build",
+  "learning_objectives": [
+    {
+      "en": "Describe height and build",
+      "uz": "Bo'y va gavdani tasvirlash"
+    },
+    {
+      "en": "Use be + adjective",
+      "uz": "be + sifat ishlatish"
+    },
+    {
+      "en": "Ask Is he/she ...?",
+      "uz": "Is he/she ...? deb so'rash"
+    }
+  ],
+  "prerequisites": [
+    "A1_U10_L08"
+  ],
+  "communication_outcome": "You can say if a person is tall, short, slim or strong.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U11_L01_V01",
+      "en": "tall",
+      "ipa": "/tɔːl/",
+      "pronunciation_uz": "tool",
+      "uz": "novcha, baland bo'yli",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Height and build",
+      "example_en": "My brother is tall.",
+      "example_uz": "Akam novcha.",
+      "collocations": "a tall man",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U11_L01_V02",
+      "en": "short",
+      "ipa": "/ʃɔːt/",
+      "pronunciation_uz": "shoot",
+      "uz": "pakana",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Height and build",
+      "example_en": "My sister is short.",
+      "example_uz": "Singlim pakana.",
+      "collocations": "a short girl",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U11_L01_V03",
+      "en": "slim",
+      "ipa": "/slɪm/",
+      "pronunciation_uz": "slim",
+      "uz": "ozg'in, kelishgan",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Height and build",
+      "example_en": "She is slim.",
+      "example_uz": "U ozg'in.",
+      "collocations": "a slim woman",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U11_L01_V04",
+      "en": "strong",
+      "ipa": "/strɒŋ/",
+      "pronunciation_uz": "strong",
+      "uz": "kuchli",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Height and build",
+      "example_en": "He is strong.",
+      "example_uz": "U kuchli.",
+      "collocations": "a strong boy",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U11_L01_V05",
+      "en": "young",
+      "ipa": "/jʌŋ/",
+      "pronunciation_uz": "yang",
+      "uz": "yosh",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Height and build",
+      "example_en": "The teacher is young.",
+      "example_uz": "O'qituvchi yosh.",
+      "collocations": "a young man",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U11_L01_V06",
+      "en": "old",
+      "ipa": "/əʊld/",
+      "pronunciation_uz": "ould",
+      "uz": "keksa, eski",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Height and build",
+      "example_en": "My grandfather is old.",
+      "example_uz": "Bobom keksa.",
+      "collocations": "an old woman",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U11_L01_V07",
+      "en": "man",
+      "ipa": "/mæn/",
+      "pronunciation_uz": "men",
+      "uz": "erkak",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Height and build",
+      "example_en": "The man is tall.",
+      "example_uz": "Erkak novcha.",
+      "collocations": "a tall man",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U11_L01_V08",
+      "en": "woman",
+      "ipa": "/ˈwʊmən/",
+      "pronunciation_uz": "vumen",
+      "uz": "ayol",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Height and build",
+      "example_en": "The woman is short.",
+      "example_uz": "Ayol pakana.",
+      "collocations": "a young woman",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U11_L01_V09",
+      "en": "boy",
+      "ipa": "/bɔɪ/",
+      "pronunciation_uz": "boy",
+      "uz": "o'g'il bola",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Height and build",
+      "example_en": "The boy is strong.",
+      "example_uz": "O'g'il bola kuchli.",
+      "collocations": "a little boy",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U11_L01_V10",
+      "en": "girl",
+      "ipa": "/ɡɜːl/",
+      "pronunciation_uz": "gerl",
+      "uz": "qiz bola",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Height and build",
+      "example_en": "The girl is tall.",
+      "example_uz": "Qiz bola novcha.",
+      "collocations": "a young girl",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two students look at a photo of a basketball team.",
+    "context_uz": "Ikki talaba basketbol jamoasi suratiga qarayapti.",
+    "speakers": [
+      {
+        "name": "Lola",
+        "role": "student"
+      },
+      {
+        "name": "Anvar",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Lola",
+        "en": "Who is the tall boy in the photo?",
+        "uz": "Suratdagi novcha bola kim?"
+      },
+      {
+        "line": 2,
+        "speaker": "Anvar",
+        "en": "That is my brother, Timur.",
+        "uz": "Bu mening akam Timur."
+      },
+      {
+        "line": 3,
+        "speaker": "Lola",
+        "en": "Is he strong?",
+        "uz": "U kuchlimi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Anvar",
+        "en": "Yes, he is very strong. And he is a good player.",
+        "uz": "Ha, u juda kuchli. Va yaxshi o'yinchi."
+      },
+      {
+        "line": 5,
+        "speaker": "Lola",
+        "en": "Who is the short girl next to him?",
+        "uz": "Uning yonidagi pakana qiz kim?"
+      },
+      {
+        "line": 6,
+        "speaker": "Anvar",
+        "en": "She is my sister, Zilola. She is short but she is fast.",
+        "uz": "U mening singlim Zilola. U pakana, lekin tez."
+      },
+      {
+        "line": 7,
+        "speaker": "Lola",
+        "en": "Is she young?",
+        "uz": "U yoshmi?"
+      },
+      {
+        "line": 8,
+        "speaker": "Anvar",
+        "en": "Yes, she is fifteen.",
+        "uz": "Ha, u o'n besh yoshda."
+      }
+    ],
+    "key_expressions": [
+      "Who is the tall boy?",
+      "He is very strong.",
+      "She is short but fast."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Who is the tall boy?",
+        "answer": "Anvar's brother, Timur."
+      },
+      {
+        "q": "Is Timur strong?",
+        "answer": "Yes, he is."
+      },
+      {
+        "q": "How old is Zilola?",
+        "answer": "Fifteen."
+      }
+    ],
+    "shadowing_task": "Say: He is tall and strong. She is short."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G081",
+      "pattern": "be + adjective: He is tall. She is short. Is he tall? A tall man.",
+      "explanation_uz": "Sifat shaxsning xususiyatini bildiradi. 'be' (am/is/are) dan keyin keladi: He is tall. She is slim. They are strong. Sifat o'zgarmaydi (ko'plikda -s olmaydi): two tall boys (tall boys - to'g'ri, talls emas). Ot oldida: a tall man, a short woman. Savol: Is he tall? - Yes, he is. / No, he isn't. 'but' - lekin: She is short but strong.",
+      "forms": {
+        "positive": "He is tall. She is short.",
+        "negative": "He isn't tall. She isn't slim.",
+        "question": "Is he tall? Are they strong?"
+      },
+      "examples": [
+        {
+          "en": "The man is tall.",
+          "uz": "Erkak novcha."
+        },
+        {
+          "en": "The girls are short.",
+          "uz": "Qizlar pakana."
+        },
+        {
+          "en": "Is your brother strong?",
+          "uz": "Akangiz kuchlimi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "He tall.",
+          "correct": "He is tall.",
+          "note_uz": "'be' fe'li tushib qolmasin."
+        },
+        {
+          "incorrect": "two talls boys",
+          "correct": "two tall boys",
+          "note_uz": "Sifat ko'plik -s olmaydi."
+        },
+        {
+          "incorrect": "a man tall",
+          "correct": "a tall man",
+          "note_uz": "Sifat otdan oldin keladi."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "man / tall",
+          "answer": "He is tall."
+        },
+        {
+          "prompt": "girls / short",
+          "answer": "They are short."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Look at the new teacher. B: Which one? A: The tall man. He is young and strong. B: Is he very tall? A: Yes, he is. And his wife is short and slim.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U11_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Who is the new teacher?",
+        "options": [
+          "A tall young man",
+          "A strong boy",
+          "A short woman",
+          "An old man"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "tall man, young."
+      },
+      {
+        "q": "What is his wife like?",
+        "options": [
+          "Tall and strong",
+          "Short and slim",
+          "Old and tall",
+          "Young and tall"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "short and slim."
+      },
+      {
+        "q": "Is the teacher strong?",
+        "options": [
+          "We don't know",
+          "No",
+          "Yes",
+          "Maybe"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "strong."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Which one?",
+        "uz": "Qaysi biri?"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "He is tall.",
+      "She is short.",
+      "They are strong.",
+      "A tall man.",
+      "A short girl."
+    ],
+    "pronunciation_focus": "'tall' - uzun 'oo' (tool). 'short' - shoot. 'young' - yang, 'g' juda yengil.",
+    "question_answer": [
+      {
+        "q": "Is your father tall?",
+        "model_answer": "Yes, he is."
+      },
+      {
+        "q": "Are you tall or short?",
+        "model_answer": "I'm short."
+      }
+    ],
+    "sentence_construction": [
+      "Describe 3 people with tall, short, slim, strong.",
+      "Ask 2 questions: Is he ...?"
+    ],
+    "short_monologue": "Describe two people in your family with tall, short, slim or strong.",
+    "ai_tutor_conversation": "The AI tutor shows a photo. Describe the people in it."
+  },
+  "reading": {
+    "title": "A Basketball Team",
+    "text_en": "Timur is a tall and strong boy. He plays basketball every day. His sister Zilola is short and slim, but she is very fast. She is only fifteen, so she is young. Their grandfather is old, but he is also strong and he comes to watch the games.",
+    "text_uz": "Timur novcha va kuchli bola. U har kuni basketbol o'ynaydi. Uning singlisi Zilola pakana va ozg'in, lekin juda tez. U atigi o'n besh yoshda, shuning uchun yosh. Ularning bobosi keksa, lekin kuchli va u o'yinlarni tomosha qilgani keladi.",
+    "key_vocabulary": [
+      "fast",
+      "plays",
+      "watch"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A family of basketball players."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Who is tall?",
+        "answer": "Timur."
+      },
+      {
+        "q": "Who is short and slim?",
+        "answer": "Zilola."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Why does the grandfather come to the games?",
+        "answer": "To watch them."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U11_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Oila a'zolaringizdan biri haqida 5 gap yozing (tall, short, strong...).",
+    "model_answer": "My brother is tall and strong. My sister is short and slim. My father is not young, but he is strong. My mother is not tall. We are a happy family.",
+    "assessment_criteria": [
+      "Uses is/are with adjectives",
+      "Adjective position correct"
+    ],
+    "common_mistakes": [
+      "He tall",
+      "two talls"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U11_L01_MC1",
+        "q": "My brother ___ tall.",
+        "options": [
+          "is",
+          "are",
+          "be",
+          "am"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "he - is."
+      },
+      {
+        "id": "A1_U11_L01_MC2",
+        "q": "She is ___ girl.",
+        "options": [
+          "an short",
+          "a short",
+          "a shorts",
+          "short a"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "sifat + ot."
+      },
+      {
+        "id": "A1_U11_L01_MC3",
+        "q": "The boys ___ strong.",
+        "options": [
+          "be",
+          "is",
+          "are",
+          "am"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "boys - are."
+      },
+      {
+        "id": "A1_U11_L01_MC4",
+        "q": "Two ___ men.",
+        "options": [
+          "talls",
+          "a tall",
+          "tallest",
+          "tall"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "sifat ko'plik olmaydi."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U11_L01_FB1",
+        "sentence": "My father ____ tall.",
+        "answer": "is",
+        "explanation_uz": "he - is."
+      },
+      {
+        "id": "A1_U11_L01_FB2",
+        "sentence": "My sisters ____ short.",
+        "answer": "are",
+        "explanation_uz": "sisters - are."
+      },
+      {
+        "id": "A1_U11_L01_FB3",
+        "sentence": "A ____ man is in the room.",
+        "answer": "tall",
+        "explanation_uz": "sifat + ot."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U11_L01_SB1",
+        "words": [
+          "is",
+          "He",
+          "tall",
+          "."
+        ],
+        "answer": "He is tall.",
+        "explanation_uz": "He + is + sifat."
+      },
+      {
+        "id": "A1_U11_L01_SB2",
+        "words": [
+          "short",
+          "a",
+          "is",
+          "She",
+          "girl",
+          "."
+        ],
+        "answer": "She is a short girl.",
+        "explanation_uz": "a + sifat + ot."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U11_L01_TR1",
+        "direction": "en-uz",
+        "source": "She is short and slim.",
+        "answer": "U pakana va ozg'in."
+      },
+      {
+        "id": "A1_U11_L01_TR2",
+        "direction": "uz-en",
+        "source": "Akam kuchli.",
+        "answer": "My brother is strong."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U11_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va odamlarni toping."
+    },
+    "speaking_task": {
+      "id": "A1_U11_L01_ST1",
+      "instruction_uz": "Odamlarni tasvirlang."
+    },
+    "writing_task": {
+      "id": "A1_U11_L01_WT1",
+      "instruction_uz": "Ikki kishini tasvirlang.",
+      "model_answer": "My father is tall and strong. My mother is short and slim."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U11_L01_RP1",
+      "scenario": "Photo",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Describe the people in a photo",
+      "useful_expressions": [
+        "Who is ...?",
+        "He is ...",
+        "She is ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "described 2 people",
+        "used is/are"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U11_L01_RP2",
+      "scenario": "New teacher",
+      "ai_role": "Classmate",
+      "learner_role": "You",
+      "goal": "Ask about a new teacher",
+      "useful_expressions": [
+        "Is he tall?",
+        "Is she young?",
+        "Yes, he is."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 2 questions",
+        "answered"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "tall",
+      "short",
+      "slim",
+      "strong",
+      "young",
+      "old",
+      "man",
+      "woman",
+      "boy",
+      "girl"
+    ],
+    "main_grammar": "be + adjective: He is tall. Is she short? a tall man.",
+    "useful_expressions": [
+      "He is tall.",
+      "She is short.",
+      "They are strong."
+    ],
+    "checklist": [
+      "I can say tall and short",
+      "I can use be + adjective",
+      "I can ask Is he ...?"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write 6 sentences about 3 people.",
+    "Say 8 sentences with tall, short, slim, strong."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

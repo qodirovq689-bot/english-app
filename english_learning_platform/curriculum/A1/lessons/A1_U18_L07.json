@@ -1,0 +1,718 @@
+{
+  "lesson_id": "A1_U18_L07",
+  "level": "A1",
+  "unit_id": "A1_U18",
+  "lesson_number": 7,
+  "title_en": "Call an Ambulance!",
+  "title_uz": "Tez yordam chaqiring!",
+  "duration_minutes": 12,
+  "topic": "Emergencies",
+  "learning_objectives": [
+    {
+      "en": "Ask for help in an emergency",
+      "uz": "Favqulodda vaziyatda yordam so'rash"
+    },
+    {
+      "en": "Give simple information: where, what",
+      "uz": "Oddiy ma'lumot berish: qayerda, nima"
+    },
+    {
+      "en": "Use Help! Call ...!",
+      "uz": "Help! Call ...! ishlatish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U18_L06"
+  ],
+  "communication_outcome": "You can ask for help and give basic information in an emergency.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U18_L07_V01",
+      "en": "emergency",
+      "ipa": "/ɪˈmɜːdʒənsi/",
+      "pronunciation_uz": "imeejensi",
+      "uz": "favqulodda vaziyat",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Emergencies",
+      "example_en": "This is an emergency!",
+      "example_uz": "Bu favqulodda vaziyat!",
+      "collocations": "an emergency number",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L07_V02",
+      "en": "ambulance",
+      "ipa": "/ˈæmbjələns/",
+      "pronunciation_uz": "embyulens",
+      "uz": "tez yordam",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Emergencies",
+      "example_en": "Call an ambulance!",
+      "example_uz": "Tez yordam chaqiring!",
+      "collocations": "by ambulance",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L07_V03",
+      "en": "police",
+      "ipa": "/pəˈliːs/",
+      "pronunciation_uz": "polis",
+      "uz": "politsiya",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Emergencies",
+      "example_en": "Call the police!",
+      "example_uz": "Politsiyani chaqiring!",
+      "collocations": "the police station",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L07_V04",
+      "en": "fire",
+      "ipa": "/ˈfaɪə/",
+      "pronunciation_uz": "fayer",
+      "uz": "yong'in",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Emergencies",
+      "example_en": "There is a fire!",
+      "example_uz": "Yong'in bor!",
+      "collocations": "a big fire",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L07_V05",
+      "en": "accident",
+      "ipa": "/ˈæksɪdənt/",
+      "pronunciation_uz": "eksident",
+      "uz": "baxtsiz hodisa",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Emergencies",
+      "example_en": "There is an accident.",
+      "example_uz": "Baxtsiz hodisa bo'ldi.",
+      "collocations": "a car accident",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L07_V06",
+      "en": "help",
+      "ipa": "/help/",
+      "pronunciation_uz": "xelp",
+      "uz": "yordam",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Emergencies",
+      "example_en": "Help! I need help!",
+      "example_uz": "Yordam! Menga yordam kerak!",
+      "collocations": "ask for help",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L07_V07",
+      "en": "injured",
+      "ipa": "/ˈɪndʒəd/",
+      "pronunciation_uz": "injed",
+      "uz": "jarohatlangan",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Emergencies",
+      "example_en": "He is injured.",
+      "example_uz": "U jarohatlangan.",
+      "collocations": "badly injured",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L07_V08",
+      "en": "quickly",
+      "ipa": "/ˈkwɪkli/",
+      "pronunciation_uz": "kvikli",
+      "uz": "tez",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Emergencies",
+      "example_en": "Come quickly!",
+      "example_uz": "Tez keling!",
+      "collocations": "very quickly",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L07_V09",
+      "en": "address",
+      "ipa": "/əˈdres/",
+      "pronunciation_uz": "edres",
+      "uz": "manzil",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Emergencies",
+      "example_en": "What's your address?",
+      "example_uz": "Manzilingiz qanday?",
+      "collocations": "a home address",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L07_V10",
+      "en": "number",
+      "ipa": "/ˈnʌmbə/",
+      "pronunciation_uz": "nambe",
+      "uz": "raqam",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Emergencies",
+      "example_en": "What's the number?",
+      "example_uz": "Raqam nima?",
+      "collocations": "phone number",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A man calls an emergency number.",
+    "context_uz": "Erkak favqulodda xizmat raqamiga qo'ng'iroq qilmoqda.",
+    "speakers": [
+      {
+        "name": "Man",
+        "role": "caller"
+      },
+      {
+        "name": "Operator",
+        "role": "operator"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Operator",
+        "en": "Emergency services. What's the matter?",
+        "uz": "Favqulodda xizmat. Nima bo'ldi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Man",
+        "en": "There is a car accident. A man is injured. Send an ambulance, please!",
+        "uz": "Avtohalokat bo'ldi. Bir kishi jarohatlangan. Iltimos, tez yordam yuboring!"
+      },
+      {
+        "line": 3,
+        "speaker": "Operator",
+        "en": "Where are you?",
+        "uz": "Qayerdasiz?"
+      },
+      {
+        "line": 4,
+        "speaker": "Man",
+        "en": "On Main Street, next to the bank.",
+        "uz": "Asosiy ko'chada, bank yonida."
+      },
+      {
+        "line": 5,
+        "speaker": "Operator",
+        "en": "What's your name and number?",
+        "uz": "Ismingiz va telefon raqamingiz?"
+      },
+      {
+        "line": 6,
+        "speaker": "Operator",
+        "en": "Stay there. The ambulance is coming.",
+        "uz": "U yerda turing. Tez yordam kelmoqda."
+      }
+    ],
+    "key_expressions": [
+      "What's the matter?",
+      "Send an ambulance, please.",
+      "The ambulance is coming."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is the problem?",
+        "answer": "A car accident."
+      },
+      {
+        "q": "Where is it?",
+        "answer": "On Main Street, next to the bank."
+      },
+      {
+        "q": "What does the operator say?",
+        "answer": "The ambulance is coming."
+      }
+    ],
+    "shadowing_task": "Say: There is an accident. Send an ambulance!"
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G143",
+      "pattern": "There is a/an + noun. Call + noun! Send + noun! Where are you? I'm at/on ...",
+      "explanation_uz": "Favqulodda: There is a fire / an accident. (bor). Buyruq: Call the police! Call an ambulance! Send help! Come quickly! Joyni ayting: I'm on Main Street, next to the bank. Ismingiz: My name is ... Raqam: 103 (tez yordam), 102 (politsiya), 101 (o't o'chirish) - O'zbekistonda. 'Help!' - 'Yordam!'",
+      "forms": {
+        "positive": "There is a fire. Call the police!",
+        "negative": "Don't move. Don't panic.",
+        "question": "What's the matter? Where are you?"
+      },
+      "examples": [
+        {
+          "en": "Call an ambulance!",
+          "uz": "Tez yordam chaqiring!"
+        },
+        {
+          "en": "There is a fire.",
+          "uz": "Yong'in bor."
+        },
+        {
+          "en": "Where are you?",
+          "uz": "Qayerdasiz?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Is a fire.",
+          "correct": "There is a fire.",
+          "note_uz": "there is."
+        },
+        {
+          "incorrect": "Call to the police.",
+          "correct": "Call the police.",
+          "note_uz": "to yo'q."
+        },
+        {
+          "incorrect": "I am in Main Street.",
+          "correct": "I am on Main Street.",
+          "note_uz": "street - on."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "there / be / accident",
+          "answer": "There is an accident."
+        },
+        {
+          "prompt": "call / ambulance / quickly",
+          "answer": "Call an ambulance quickly!"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Help! There is a fire! B: Call the fire brigade! A: What's the number? B: One-oh-one. A: Where is the fire? B: In the kitchen. Get out quickly!",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U18_L07_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What is the problem?",
+        "options": [
+          "A fire",
+          "A storm",
+          "An accident",
+          "A thief"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "a fire."
+      },
+      {
+        "q": "What number to call?",
+        "options": [
+          "102",
+          "101",
+          "103",
+          "100"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "101."
+      },
+      {
+        "q": "Where is the fire?",
+        "options": [
+          "In the park",
+          "In the bank",
+          "In the kitchen",
+          "In the garden"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "in the kitchen."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "fire brigade",
+        "uz": "o't o'chiruvchilar"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Help!",
+      "Call an ambulance!",
+      "There is a fire!",
+      "Come quickly!",
+      "Where are you?"
+    ],
+    "pronunciation_focus": "'ambulance' - EM-byu-lens. 'emergency' - i-MEE-jen-si. 'injured' - IN-jed.",
+    "question_answer": [
+      {
+        "q": "What's the matter?",
+        "model_answer": "There is an accident."
+      },
+      {
+        "q": "Where are you?",
+        "model_answer": "On Main Street."
+      }
+    ],
+    "sentence_construction": [
+      "Role-play an emergency call.",
+      "Say the emergency numbers."
+    ],
+    "short_monologue": "Role-play: call the ambulance for an accident (8 lines).",
+    "ai_tutor_conversation": "The AI tutor is the emergency operator. Report an accident."
+  },
+  "reading": {
+    "title": "Emergency Numbers",
+    "text_en": "In an emergency you should stay calm. Call 103 for an ambulance, 102 for the police and 101 for the fire brigade. Say what the problem is and where you are. Give your name and phone number. Don't hang up until the operator says OK.",
+    "text_uz": "Favqulodda vaziyatda xotirjam bo'lishingiz kerak. Tez yordam uchun 103, politsiya uchun 102, o't o'chiruvchilar uchun 101 ga qo'ng'iroq qiling. Muammo nima va qayerdaligingizni ayting. Ismingiz va telefon raqamingizni bering. Operator 'yaxshi' demaguncha trubkani qo'ymang.",
+    "key_vocabulary": [
+      "calm",
+      "hang up",
+      "operator"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Emergency numbers and what to say."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Which number is for an ambulance?",
+        "answer": "103."
+      },
+      {
+        "q": "What should you say?",
+        "answer": "The problem and where you are."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "When can you hang up?",
+        "answer": "When the operator says OK."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U18_L07_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Favqulodda qo'ng'iroq dialogini yozing (8 qator).",
+    "model_answer": "Operator: What's the matter? Caller: There is a fire. Operator: Where are you? Caller: On Main Street. Operator: What's your name? Caller: Ali. Operator: Stay calm. We are coming.",
+    "assessment_criteria": [
+      "Uses emergency phrases",
+      "Dialogue is clear"
+    ],
+    "common_mistakes": [
+      "Is a fire",
+      "Call to police"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U18_L07_MC1",
+        "q": "___ is a fire!",
+        "options": [
+          "There",
+          "It",
+          "This",
+          "That is"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "There is."
+      },
+      {
+        "id": "A1_U18_L07_MC2",
+        "q": "Call ___ ambulance!",
+        "options": [
+          "-",
+          "an",
+          "the some",
+          "a"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "an ambulance."
+      },
+      {
+        "id": "A1_U18_L07_MC3",
+        "q": "I'm ___ Main Street.",
+        "options": [
+          "in",
+          "at the",
+          "on",
+          "to"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "on Main Street."
+      },
+      {
+        "id": "A1_U18_L07_MC4",
+        "q": "Come ___!",
+        "options": [
+          "quickness",
+          "fast",
+          "quick",
+          "quickly"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "quickly."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U18_L07_FB1",
+        "sentence": "____ is an accident.",
+        "answer": "There",
+        "explanation_uz": "There is."
+      },
+      {
+        "id": "A1_U18_L07_FB2",
+        "sentence": "Call an ____!",
+        "answer": "ambulance",
+        "explanation_uz": "ambulance."
+      },
+      {
+        "id": "A1_U18_L07_FB3",
+        "sentence": "I'm ____ Main Street.",
+        "answer": "on",
+        "explanation_uz": "on Main Street."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U18_L07_SB1",
+        "words": [
+          "Call",
+          "an",
+          "ambulance",
+          "!"
+        ],
+        "answer": "Call an ambulance!",
+        "explanation_uz": "Call + ot."
+      },
+      {
+        "id": "A1_U18_L07_SB2",
+        "words": [
+          "There",
+          "is",
+          "a",
+          "fire",
+          "!"
+        ],
+        "answer": "There is a fire!",
+        "explanation_uz": "There is a ..."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U18_L07_TR1",
+        "direction": "en-uz",
+        "source": "Call the police!",
+        "answer": "Politsiyani chaqiring!"
+      },
+      {
+        "id": "A1_U18_L07_TR2",
+        "direction": "uz-en",
+        "source": "Tez yordam chaqiring!",
+        "answer": "Call an ambulance!"
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U18_L07_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va favqulodda ma'lumotni toping."
+    },
+    "speaking_task": {
+      "id": "A1_U18_L07_ST1",
+      "instruction_uz": "Favqulodda qo'ng'iroqni mashq qiling."
+    },
+    "writing_task": {
+      "id": "A1_U18_L07_WT1",
+      "instruction_uz": "Favqulodda dialog yozing.",
+      "model_answer": "Operator: What's the matter? Caller: There is an accident. Send an ambulance!"
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U18_L07_RP1",
+      "scenario": "Emergency",
+      "ai_role": "Operator",
+      "learner_role": "You",
+      "goal": "Report an emergency",
+      "useful_expressions": [
+        "There is a/an ...",
+        "Send ...",
+        "I'm on ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "said problem",
+        "said place"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U18_L07_RP2",
+      "scenario": "Help",
+      "ai_role": "Passer-by",
+      "learner_role": "You",
+      "goal": "Ask for help",
+      "useful_expressions": [
+        "Help!",
+        "Call ...!",
+        "Come quickly!"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked for help",
+        "gave info"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "emergency",
+      "ambulance",
+      "police",
+      "fire",
+      "accident",
+      "help",
+      "injured",
+      "quickly",
+      "address",
+      "number"
+    ],
+    "main_grammar": "There is a/an ... Call ...! Send ...! Where are you? I'm on ...",
+    "useful_expressions": [
+      "There is an accident.",
+      "Call an ambulance!",
+      "Where are you?"
+    ],
+    "checklist": [
+      "I can ask for help",
+      "I can say where I am",
+      "I know emergency numbers"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Learn the emergency numbers.",
+    "Practise an emergency call."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

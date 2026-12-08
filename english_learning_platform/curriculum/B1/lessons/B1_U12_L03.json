@@ -1,0 +1,751 @@
+{
+  "lesson_id": "B1_U12_L03",
+  "level": "B1",
+  "unit_id": "B1_U12",
+  "lesson_number": 3,
+  "title_en": "She Asked If I Was Ready",
+  "title_uz": "U tayyormanmi deb so'radi",
+  "duration_minutes": 12,
+  "topic": "Reported yes/no questions",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: reported yes/no questions",
+      "uz": "Grammatikani qo'llash: reported yes/no questions"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B1_U12_L02"
+  ],
+  "communication_outcome": "You can talk and write about: reported yes/no questions.",
+  "vocabulary": [
+    {
+      "vocab_id": "B1_U12_L03_V01",
+      "en": "ask",
+      "ipa": "/ɑːsk/",
+      "pronunciation_uz": "aask",
+      "uz": "so'ramoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Reported yes/no questions",
+      "example_en": "She asked me a question.",
+      "example_uz": "U menga savol berdi.",
+      "collocations": "ask a question",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L03_V02",
+      "en": "wonder",
+      "ipa": "/ˈwʌndə/",
+      "pronunciation_uz": "wande",
+      "uz": "hayron bo'lib o'ylamoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Reported yes/no questions",
+      "example_en": "I wonder if he is home.",
+      "example_uz": "U uydami deb o'ylayman.",
+      "collocations": "I wonder if",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L03_V03",
+      "en": "whether",
+      "ipa": "/ˈweðə/",
+      "pronunciation_uz": "wedhe",
+      "uz": "...yoki yo'qligini",
+      "part_of_speech": "conjunction",
+      "level": "B1",
+      "topic": "Reported yes/no questions",
+      "example_en": "Ask whether it is open.",
+      "example_uz": "Ochiq yoki yo'qligini so'rang.",
+      "collocations": "whether or not",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L03_V04",
+      "en": "interview",
+      "ipa": "/ˈɪntəvjuː/",
+      "pronunciation_uz": "intevyuu",
+      "uz": "suhbat",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Reported yes/no questions",
+      "example_en": "I have an interview today.",
+      "example_uz": "Bugun suhbatim bor.",
+      "collocations": "a job interview",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L03_V05",
+      "en": "survey",
+      "ipa": "/ˈsɜːveɪ/",
+      "pronunciation_uz": "sovey",
+      "uz": "so'rovnoma",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Reported yes/no questions",
+      "example_en": "They did a survey.",
+      "example_uz": "Ular so'rovnoma o'tkazdi.",
+      "collocations": "a short survey",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L03_V06",
+      "en": "reply",
+      "ipa": "/rɪˈplaɪ/",
+      "pronunciation_uz": "riplay",
+      "uz": "javob bermoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Reported yes/no questions",
+      "example_en": "He replied quickly.",
+      "example_uz": "U tez javob berdi.",
+      "collocations": "reply to a letter",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L03_V07",
+      "en": "answer",
+      "ipa": "/ˈɑːnsə/",
+      "pronunciation_uz": "aanse",
+      "uz": "javob",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Reported yes/no questions",
+      "example_en": "I don't know the answer.",
+      "example_uz": "Javobni bilmayman.",
+      "collocations": "a correct answer",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L03_V08",
+      "en": "curious",
+      "ipa": "/ˈkjʊəriəs/",
+      "pronunciation_uz": "kyuriess",
+      "uz": "qiziquvchan",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Reported yes/no questions",
+      "example_en": "She is curious about it.",
+      "example_uz": "U bu haqida qiziqadi.",
+      "collocations": "be curious about",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L03_V09",
+      "en": "passport",
+      "ipa": "/ˈpɑːspɔːt/",
+      "pronunciation_uz": "paaspoot",
+      "uz": "pasport",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Reported yes/no questions",
+      "example_en": "Do you have your passport?",
+      "example_uz": "Pasportingiz bormi?",
+      "collocations": "show your passport",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L03_V10",
+      "en": "officer",
+      "ipa": "/ˈɒfɪsə/",
+      "pronunciation_uz": "ofise",
+      "uz": "xodim",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Reported yes/no questions",
+      "example_en": "The officer asked me questions.",
+      "example_uz": "Xodim menga savollar berdi.",
+      "collocations": "a police officer",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L03_V11",
+      "en": "purpose",
+      "ipa": "/ˈpɜːpəs/",
+      "pronunciation_uz": "pepes",
+      "uz": "maqsad",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Reported yes/no questions",
+      "example_en": "What is the purpose of your visit?",
+      "example_uz": "Tashrifingiz maqsadi nima?",
+      "collocations": "the purpose of",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L03_V12",
+      "en": "luggage",
+      "ipa": "/ˈlʌɡɪdʒ/",
+      "pronunciation_uz": "lagidj",
+      "uz": "yuk",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Reported yes/no questions",
+      "example_en": "Is this your luggage?",
+      "example_uz": "Bu sizning yukingizmi?",
+      "collocations": "heavy luggage",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Lena tells a friend about her passport check at the airport.",
+    "context_uz": "Lena do'stiga aeroportdagi pasport tekshiruvi haqida aytib beradi.",
+    "speakers": [
+      {
+        "name": "Lena",
+        "role": "traveller"
+      },
+      {
+        "name": "Jack",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Jack",
+        "en": "How was the airport, Lena?",
+        "uz": "Aeroport qanday edi, Lena?"
+      },
+      {
+        "line": 2,
+        "speaker": "Lena",
+        "en": "Fine. The officer asked if I was on holiday.",
+        "uz": "Yaxshi. Xodim ta'tilda ekanimni so'radi."
+      },
+      {
+        "line": 3,
+        "speaker": "Jack",
+        "en": "What else did he ask?",
+        "uz": "Yana nima so'radi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Lena",
+        "en": "He asked whether I had a return ticket, and if I had packed my bags myself.",
+        "uz": "U qaytish chiptam borligini va yukimni o'zim yig'ganimni so'radi."
+      },
+      {
+        "line": 5,
+        "speaker": "Jack",
+        "en": "Were you nervous?",
+        "uz": "Hayajonlandingmi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Lena",
+        "en": "A little, but he smiled and asked if I wanted to hurry. Then he let me go.",
+        "uz": "Ozgina, lekin u jilmaydi va shoshilyapmanmi deb so'radi. Keyin meni qo'yib yubordi."
+      }
+    ],
+    "key_expressions": [
+      "He asked if I was on holiday.",
+      "He asked whether I had a return ticket.",
+      "He asked if I had packed my bags."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Who asked the questions?",
+        "answer": "An officer."
+      },
+      {
+        "q": "Did she have a ticket?",
+        "answer": "Yes, a return ticket."
+      },
+      {
+        "q": "Was she nervous?",
+        "answer": "A little."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B1_G251",
+      "pattern": "reported yes/no questions with if / whether",
+      "explanation_uz": "Ha/yo'q savollari ko'chirma gapda: asked + if/whether + darak tartibi (ega + fe'l), yordamchi fe'l (do/does/did) tushadi, zamon bir qadam orqaga. 'Are you ready?' -> She asked if I was ready. 'Do you like tea?' -> He asked whether I liked tea. Savol belgisi qo'yilmaydi.",
+      "forms": {
+        "positive": "She asked if I was ready.",
+        "negative": "He asked if I didn't like it.",
+        "question": "What did she ask?"
+      },
+      "examples": [
+        {
+          "en": "'Are you tired?' -> He asked if I was tired.",
+          "uz": "'Charchadingmi?' -> U charchaganimni so'radi."
+        },
+        {
+          "en": "'Do you speak French?' -> She asked whether I spoke French.",
+          "uz": "'Fransuzcha gapirasanmi?' -> U fransuzcha gapirishimni so'radi."
+        },
+        {
+          "en": "'Did you call?' -> He asked if I had called.",
+          "uz": "'Qo'ng'iroq qildingmi?' -> U qo'ng'iroq qilganimni so'radi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "She asked if was I ready.",
+          "correct": "She asked if I was ready.",
+          "note_uz": "darak tartibi."
+        },
+        {
+          "incorrect": "He asked did I like it.",
+          "correct": "He asked if I liked it.",
+          "note_uz": "if + darak."
+        },
+        {
+          "incorrect": "She asked me are you tired.",
+          "correct": "She asked me if I was tired.",
+          "note_uz": "backshift."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "asked / if / she / ready / I / was",
+          "answer": "She asked if I was ready."
+        },
+        {
+          "prompt": "whether / he / spoke / I / French / asked",
+          "answer": "He asked whether I spoke French."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: What did the interviewer ask you? B: She asked if I had any experience. A: And then? B: She asked whether I could start on Monday.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B1_audio_p03_b.zip",
+      "file": "B1_U12_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Who asked?",
+        "options": [
+          "Teacher",
+          "Doctor",
+          "Driver",
+          "Interviewer"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "interviewer."
+      },
+      {
+        "q": "First question?",
+        "options": [
+          "Experience",
+          "Age",
+          "Salary",
+          "Name"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "experience."
+      },
+      {
+        "q": "Start day?",
+        "options": [
+          "Friday",
+          "Monday",
+          "Tuesday",
+          "Sunday"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Monday."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "'Are you tired?' -> He asked if I was tired.",
+        "uz": "'Charchadingmi?' -> U charchaganimni so'radi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "How was the airport, Lena?",
+      "She asked if I was ready.",
+      "He asked whether I liked tea."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "Who asked the questions?",
+        "model_answer": "An officer."
+      },
+      {
+        "q": "Did she have a ticket?",
+        "model_answer": "Yes, a return ticket."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: report yes/no questions"
+  },
+  "reading": {
+    "title": "The Survey",
+    "text_en": "Last month a company did a survey about transport. A young woman stopped me in the street and asked if I used the bus every day. I said I didn't. She asked whether I owned a car, and I answered yes. Then she asked if I would use the metro when the new line opened. I told her I would, because it would be quicker. After that, she thanked me for my time and wrote down my answers on a small tablet. I felt pleased that somebody wanted to hear my opinion, and I hope the company will really improve the city transport.",
+    "text_uz": "O'tgan oy bir kompaniya transport haqida so'rovnoma o'tkazdi. Yosh ayol ko'chada meni to'xtatib, har kuni avtobusdan foydalanamanmi deb so'radi. Yo'q dedim. U mashinam bor-yo'qligini so'radi, men ha dedim. Keyin yangi liniya ochilganda metrodan foydalanamanmi deb so'radi. Foydalanishimni aytdim, chunki u tezroq bo'ladi. Shundan so'ng u vaqtim uchun menga rahmat aytdi va javoblarimni kichik planshetga yozib oldi. Birov fikrimni eshitmoqchi bo'lganidan xursand bo'ldim va kompaniya shahar transportini haqiqatan yaxshilaydi degan umiddaman.",
+    "key_vocabulary": [
+      "company",
+      "transport",
+      "quicker"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "The Survey"
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Transport.",
+        "answer": "A car."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "The new metro line.",
+        "answer": "Quicker."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B1_reading_v2_p07.zip",
+      "file": "B1_U12_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Report 6 yes/no questions people asked you, using if or whether.",
+    "model_answer": "My mother asked if I had eaten. My friend asked whether I was coming to the party. The teacher asked if I had finished the homework. A stranger asked if the bus had left. My boss asked whether I could stay late. My brother asked if I had seen his keys.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "She asked if was I ready.",
+      "He asked did I like it."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B1_U12_L03_MC1",
+        "q": "'Are you ready?' She asked ___ I was ready.",
+        "options": [
+          "what",
+          "that",
+          "do",
+          "if"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "if."
+      },
+      {
+        "id": "B1_U12_L03_MC2",
+        "q": "'Do you like tea?' He asked whether I ___ tea.",
+        "options": [
+          "liked",
+          "do like",
+          "like",
+          "likes"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "liked."
+      },
+      {
+        "id": "B1_U12_L03_MC3",
+        "q": "'Did you call?' She asked if I ___ called.",
+        "options": [
+          "did",
+          "had",
+          "was",
+          "have"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "had."
+      },
+      {
+        "id": "B1_U12_L03_MC4",
+        "q": "She asked if ___ tired.",
+        "options": [
+          "am I",
+          "I am",
+          "I was",
+          "was I"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "I was."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B1_U12_L03_FB1",
+        "sentence": "She asked ____ I was ready.",
+        "answer": "if",
+        "explanation_uz": "if."
+      },
+      {
+        "id": "B1_U12_L03_FB2",
+        "sentence": "He asked ____ I liked tea.",
+        "answer": "whether",
+        "explanation_uz": "whether."
+      },
+      {
+        "id": "B1_U12_L03_FB3",
+        "sentence": "They asked if I ____ finished.",
+        "answer": "had",
+        "explanation_uz": "had."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B1_U12_L03_SB1",
+        "words": [
+          "She",
+          "asked",
+          "if",
+          "I",
+          "was",
+          "ready",
+          "."
+        ],
+        "answer": "She asked if I was ready.",
+        "explanation_uz": "asked if"
+      },
+      {
+        "id": "B1_U12_L03_SB2",
+        "words": [
+          "He",
+          "asked",
+          "whether",
+          "I",
+          "spoke",
+          "French",
+          "."
+        ],
+        "answer": "He asked whether I spoke French.",
+        "explanation_uz": "whether"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B1_U12_L03_TR1",
+        "direction": "en-uz",
+        "source": "I wonder if he is home.",
+        "answer": "U uydami deb o'ylayman."
+      },
+      {
+        "id": "B1_U12_L03_TR2",
+        "direction": "uz-en",
+        "source": "U charchaganimni so'radi.",
+        "answer": "He asked if I was tired."
+      }
+    ],
+    "listening_task": {
+      "id": "B1_U12_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B1_U12_L03_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B1_U12_L03_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "My mother asked if I had eaten."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B1_U12_L03_RP1",
+      "scenario": "Airport",
+      "ai_role": "Officer",
+      "learner_role": "You",
+      "goal": "Report check questions",
+      "useful_expressions": [
+        "He asked if ...",
+        "She asked whether ...",
+        "They asked if ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 reported questions",
+        "if/whether"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B1_U12_L03_RP2",
+      "scenario": "Home",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Report an interview",
+      "useful_expressions": [
+        "She asked if ...",
+        "He wondered whether ...",
+        "They asked if ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 reported questions",
+        "details"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "ask",
+      "wonder",
+      "whether",
+      "interview",
+      "survey",
+      "reply",
+      "answer",
+      "curious",
+      "passport",
+      "officer",
+      "purpose",
+      "luggage"
+    ],
+    "main_grammar": "asked + if/whether + statement order.",
+    "useful_expressions": [
+      "She asked if I was ready.",
+      "He asked whether I liked tea.",
+      "They asked if I had called."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

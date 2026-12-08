@@ -1,0 +1,753 @@
+{
+  "lesson_id": "A2_U18_L03",
+  "level": "A2",
+  "unit_id": "A2_U18",
+  "lesson_number": 3,
+  "title_en": "The Cash Machine Ate My Card",
+  "title_uz": "Bankomat kartamni yutib yubordi",
+  "duration_minutes": 12,
+  "topic": "Cards and ATMs",
+  "learning_objectives": [
+    {
+      "en": "Review and use: cards and atms",
+      "uz": "Takrorlash va qo'llash: cards and atms"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your A1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "A2_U18_L02"
+  ],
+  "communication_outcome": "You can handle a real-life situation: cards and atms.",
+  "vocabulary": [
+    {
+      "vocab_id": "A2_U18_L03_V01",
+      "en": "ATM",
+      "ipa": "/ˌeɪ tiː ˈem/",
+      "pronunciation_uz": "ey tii em",
+      "uz": "bankomat",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Cards and ATMs",
+      "example_en": "I'm at the ATM.",
+      "example_uz": "Bankomatdaman.",
+      "collocations": "use an ATM",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L03_V02",
+      "en": "card",
+      "ipa": "/kɑːd/",
+      "pronunciation_uz": "kaad",
+      "uz": "karta",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Cards and ATMs",
+      "example_en": "Insert your card.",
+      "example_uz": "Kartani kiriting.",
+      "collocations": "a bank card",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L03_V03",
+      "en": "PIN",
+      "ipa": "/pɪn/",
+      "pronunciation_uz": "pin",
+      "uz": "PIN-kod",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Cards and ATMs",
+      "example_en": "Enter your PIN.",
+      "example_uz": "PIN-kodni kiriting.",
+      "collocations": "a PIN number",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L03_V04",
+      "en": "insert",
+      "ipa": "/ɪnˈsɜːt/",
+      "pronunciation_uz": "insort",
+      "uz": "kiritmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Cards and ATMs",
+      "example_en": "Insert your card.",
+      "example_uz": "Kartani kiriting.",
+      "collocations": "insert a card",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L03_V05",
+      "en": "enter",
+      "ipa": "/ˈentə/",
+      "pronunciation_uz": "ente",
+      "uz": "kiritmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Cards and ATMs",
+      "example_en": "Enter your PIN.",
+      "example_uz": "PIN-kodni kiriting.",
+      "collocations": "enter a code",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L03_V06",
+      "en": "withdraw",
+      "ipa": "/wɪðˈdrɔː/",
+      "pronunciation_uz": "widhdroo",
+      "uz": "yechmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Cards and ATMs",
+      "example_en": "I withdrew cash.",
+      "example_uz": "Naqd pul yechdim.",
+      "collocations": "withdraw money",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L03_V07",
+      "en": "amount",
+      "ipa": "/əˈmaʊnt/",
+      "pronunciation_uz": "emaunt",
+      "uz": "miqdor",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Cards and ATMs",
+      "example_en": "Choose an amount.",
+      "example_uz": "Miqdorni tanlang.",
+      "collocations": "a large amount",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L03_V08",
+      "en": "out of order",
+      "ipa": "/aʊt əv ˈɔːdə/",
+      "pronunciation_uz": "aut ev oode",
+      "uz": "ishlamayapti",
+      "part_of_speech": "phrase",
+      "level": "A2",
+      "topic": "Cards and ATMs",
+      "example_en": "The ATM is out of order.",
+      "example_uz": "Bankomat ishlamayapti.",
+      "collocations": "out of order",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L03_V09",
+      "en": "keep",
+      "ipa": "/kiːp/",
+      "pronunciation_uz": "kiip",
+      "uz": "olib qolmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Cards and ATMs",
+      "example_en": "The machine kept my card.",
+      "example_uz": "Mashina kartamni olib qoldi.",
+      "collocations": "keep a card",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L03_V10",
+      "en": "block",
+      "ipa": "/blɒk/",
+      "pronunciation_uz": "blok",
+      "uz": "bloklamoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Cards and ATMs",
+      "example_en": "Please block my card.",
+      "example_uz": "Kartamni bloklang.",
+      "collocations": "block a card",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L03_V11",
+      "en": "safe",
+      "ipa": "/seɪf/",
+      "pronunciation_uz": "seyf",
+      "uz": "xavfsiz",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Cards and ATMs",
+      "example_en": "Is it safe?",
+      "example_uz": "Bu xavfsizmi?",
+      "collocations": "safe to use",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L03_V12",
+      "en": "helpline",
+      "ipa": "/ˈhelplaɪn/",
+      "pronunciation_uz": "helplayn",
+      "uz": "ishonch telefoni",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Cards and ATMs",
+      "example_en": "Call the helpline.",
+      "example_uz": "Ishonch telefoniga qo'ng'iroq qiling.",
+      "collocations": "a bank helpline",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A customer phones the bank about a card problem.",
+    "context_uz": "Mijoz karta muammosi haqida bankka qo'ng'iroq qiladi.",
+    "speakers": [
+      {
+        "name": "Agent",
+        "role": "bank agent"
+      },
+      {
+        "name": "Raj",
+        "role": "customer"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Agent",
+        "en": "Customer service. How can I help?",
+        "uz": "Mijozlarga xizmat. Qanday yordam bera olaman?"
+      },
+      {
+        "line": 2,
+        "speaker": "Raj",
+        "en": "Hello. The ATM kept my card this morning.",
+        "uz": "Salom. Bugun ertalab bankomat kartamni yutib yubordi."
+      },
+      {
+        "line": 3,
+        "speaker": "Agent",
+        "en": "I'm sorry. What happened exactly?",
+        "uz": "Afsuski. Aniq nima bo'ldi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Raj",
+        "en": "I inserted my card and entered my PIN, but I entered it wrong three times.",
+        "uz": "Kartani kiritib PIN-kodni tersam, uch marta xato terdim."
+      },
+      {
+        "line": 5,
+        "speaker": "Agent",
+        "en": "I see. For safety, the machine kept it. I'll block this card and send you a new one.",
+        "uz": "Tushunarli. Xavfsizlik uchun mashina uni oldi. Bu kartani bloklab, yangisini yuboraman."
+      },
+      {
+        "line": 6,
+        "speaker": "Raj",
+        "en": "How long will it take? I need cash today.",
+        "uz": "Qancha vaqt oladi? Menga bugun naqd pul kerak."
+      },
+      {
+        "line": 7,
+        "speaker": "Agent",
+        "en": "The new card will arrive in three days. Today you can withdraw cash at any branch with your ID.",
+        "uz": "Yangi karta uch kunda keladi. Bugun istalgan filialda hujjat bilan naqd pul yechishingiz mumkin."
+      }
+    ],
+    "key_expressions": [
+      "The ATM kept my card.",
+      "I entered my PIN wrong.",
+      "I'll block this card."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What happened to the card?",
+        "answer": "The machine kept it."
+      },
+      {
+        "q": "Why?",
+        "answer": "Wrong PIN three times."
+      },
+      {
+        "q": "What will the agent do?",
+        "answer": "Block it and send a new one."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A2_G139",
+      "pattern": "Describing ATM problems: The machine kept my card; I forgot my PIN; Past Simple; instructions (insert, enter, press, take).",
+      "explanation_uz": "Bankomat: Insert your card. Enter your PIN. Choose an amount. Take your cash and card. Muammo: The machine kept my card. I forgot my PIN. The ATM is out of order. Xavfsizlik: Don't tell anyone your PIN. Savol: What happened? What did you do?",
+      "forms": {
+        "positive": "Insert your card. The machine kept my card.",
+        "negative": "Don't tell anyone your PIN. It didn't give me cash.",
+        "question": "What happened? Did you call the bank?"
+      },
+      "examples": [
+        {
+          "en": "Insert your card and enter your PIN.",
+          "uz": "Kartani kiriting va PIN-kodni teling."
+        },
+        {
+          "en": "The machine kept my card.",
+          "uz": "Bankomat kartamni yutib yubordi."
+        },
+        {
+          "en": "Don't tell anyone your PIN.",
+          "uz": "PIN-kodingizni hech kimga aytmang."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I forgot my PIN code number.",
+          "correct": "I forgot my PIN.",
+          "note_uz": "PIN."
+        },
+        {
+          "incorrect": "Put your card in.",
+          "correct": "Insert your card.",
+          "note_uz": "insert."
+        },
+        {
+          "incorrect": "The machine didn't gave me cash.",
+          "correct": "The machine didn't give me cash.",
+          "note_uz": "didn't + asosiy fe'l."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "your / insert / card",
+          "answer": "Insert your card."
+        },
+        {
+          "prompt": "PIN / enter / your",
+          "answer": "Enter your PIN."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: The ATM is out of order. B: There's another one near the station. A: Is it safe? B: Yes. Just don't tell anyone your PIN.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A2_audio_p04_b.zip",
+      "file": "A2_U18_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Problem?",
+        "options": [
+          "Out of order",
+          "Stolen",
+          "Lost",
+          "Late"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "out of order."
+      },
+      {
+        "q": "Another?",
+        "options": [
+          "None",
+          "Near station",
+          "Far",
+          "Closed"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "station."
+      },
+      {
+        "q": "Advice?",
+        "options": [
+          "Ignore",
+          "Tell friend",
+          "Don't tell PIN",
+          "Write it"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "don't tell."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Insert your card and enter your PIN.",
+        "uz": "Kartani kiriting va PIN-kodni teling."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Customer service. How can I help?",
+      "Insert your card.",
+      "I forgot my PIN."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What happened to the card?",
+        "model_answer": "The machine kept it."
+      },
+      {
+        "q": "Why?",
+        "model_answer": "Wrong PIN three times."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: use an ATM and report card problems"
+  },
+  "reading": {
+    "title": "ATM Safety",
+    "text_en": "Always check the ATM before you use it. Cover the keypad when you enter your PIN, and never tell anybody your number. Take your card and cash before you leave. If the machine keeps your card, call your bank immediately. If you lose your card, ask the bank to block it. Do not accept help from strangers at the machine. If you see anything strange on the ATM, do not use it and tell the bank.",
+    "text_uz": "Foydalanishdan oldin doim bankomatni tekshiring. PIN-kodni terayotganda klaviaturani yoping va raqamingizni hech kimga aytmang. Ketishdan oldin karta va pulni oling. Bankomat kartani olib qolsa, darhol bankka qo'ng'iroq qiling. Kartani yo'qotsangiz, bankdan uni bloklashni so'rang. Bankomat oldida notanish odamlarning yordamini qabul qilmang. Agar bankomatda g'alati narsa ko'rsangiz, undan foydalanmang va bankka xabar bering.",
+    "key_vocabulary": [
+      "keypad",
+      "cover",
+      "immediately"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "ATM safety."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What should you cover?",
+        "answer": "The keypad."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What should you do if it keeps your card?",
+        "answer": "Call your bank."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A2_reading_v2_p08.zip",
+      "file": "A2_U18_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 6 instructions for using an ATM.",
+    "model_answer": "First, insert your card. Then enter your PIN. Choose the amount. Wait for the cash. Take your card and money. Don't tell anyone your PIN.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "I forgot my PIN code number.",
+      "Put your card in."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A2_U18_L03_MC1",
+        "q": "___ your card.",
+        "options": [
+          "Insert",
+          "Inserts",
+          "Inserting",
+          "Inserted"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Insert."
+      },
+      {
+        "id": "A2_U18_L03_MC2",
+        "q": "I ___ my PIN.",
+        "options": [
+          "forget",
+          "forgot",
+          "forgetted",
+          "forgotten"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "forgot."
+      },
+      {
+        "id": "A2_U18_L03_MC3",
+        "q": "The ATM is ___ of order.",
+        "options": [
+          "away",
+          "down",
+          "out",
+          "off"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "out."
+      },
+      {
+        "id": "A2_U18_L03_MC4",
+        "q": "The machine ___ my card.",
+        "options": [
+          "keeped",
+          "keeps",
+          "keep",
+          "kept"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "kept."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A2_U18_L03_FB1",
+        "sentence": "____ your card.",
+        "answer": "Insert",
+        "explanation_uz": "Insert."
+      },
+      {
+        "id": "A2_U18_L03_FB2",
+        "sentence": "I ____ my PIN.",
+        "answer": "forgot",
+        "explanation_uz": "forgot."
+      },
+      {
+        "id": "A2_U18_L03_FB3",
+        "sentence": "The machine ____ my card.",
+        "answer": "kept",
+        "explanation_uz": "kept."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A2_U18_L03_SB1",
+        "words": [
+          "Insert",
+          "your",
+          "card",
+          "."
+        ],
+        "answer": "Insert your card.",
+        "explanation_uz": "Imperative"
+      },
+      {
+        "id": "A2_U18_L03_SB2",
+        "words": [
+          "The",
+          "machine",
+          "kept",
+          "my",
+          "card",
+          "."
+        ],
+        "answer": "The machine kept my card.",
+        "explanation_uz": "kept"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A2_U18_L03_TR1",
+        "direction": "en-uz",
+        "source": "Enter your PIN.",
+        "answer": "PIN-kodni kiriting."
+      },
+      {
+        "id": "A2_U18_L03_TR2",
+        "direction": "uz-en",
+        "source": "Bankomat ishlamayapti.",
+        "answer": "The ATM is out of order."
+      }
+    ],
+    "listening_task": {
+      "id": "A2_U18_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "A2_U18_L03_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "A2_U18_L03_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "First, insert your card."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A2_U18_L03_RP1",
+      "scenario": "ATM",
+      "ai_role": "Customer",
+      "learner_role": "You",
+      "goal": "Describe a problem",
+      "useful_expressions": [
+        "The machine ...",
+        "I forgot ...",
+        "Could you block ...?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "described problem",
+        "asked for help"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A2_U18_L03_RP2",
+      "scenario": "Help",
+      "ai_role": "Agent",
+      "learner_role": "You",
+      "goal": "Give instructions",
+      "useful_expressions": [
+        "Insert ...",
+        "Enter ...",
+        "Don't tell ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "gave 3 instructions",
+        "gave safety advice"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "ATM",
+      "card",
+      "PIN",
+      "insert",
+      "enter",
+      "withdraw",
+      "amount",
+      "out of order",
+      "keep",
+      "block",
+      "safe",
+      "helpline"
+    ],
+    "main_grammar": "ATM instructions and card problems.",
+    "useful_expressions": [
+      "Insert your card.",
+      "I forgot my PIN.",
+      "The machine kept my card."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

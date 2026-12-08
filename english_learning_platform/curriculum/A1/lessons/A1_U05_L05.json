@@ -1,0 +1,733 @@
+{
+  "lesson_id": "A1_U05_L05",
+  "level": "A1",
+  "unit_id": "A1_U05",
+  "lesson_number": 5,
+  "title_en": "A Glass of Water, a Kilo of Rice",
+  "title_uz": "Bir stakan suv, bir kilo guruch",
+  "duration_minutes": 12,
+  "topic": "Containers and quantities",
+  "learning_objectives": [
+    {
+      "en": "Use a glass/cup/bottle of ...",
+      "uz": "a glass/cup/bottle of ... ishlatish"
+    },
+    {
+      "en": "Measure food with kilo, packet and piece",
+      "uz": "Ovqatni kilo, paket va bo'lak bilan o'lchash"
+    },
+    {
+      "en": "Order drinks and food with quantities",
+      "uz": "Miqdor bilan buyurtma berish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U05_L04"
+  ],
+  "communication_outcome": "You can ask for a quantity of food or drink.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U05_L05_V01",
+      "en": "glass",
+      "ipa": "/ɡlɑːs/",
+      "pronunciation_uz": "glaas",
+      "uz": "stakan",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Containers and quantities",
+      "example_en": "I'd like a glass of water.",
+      "example_uz": "Menga bir stakan suv kerak.",
+      "collocations": "a glass of milk",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U05_L05_V02",
+      "en": "cup",
+      "ipa": "/kʌp/",
+      "pronunciation_uz": "kap",
+      "uz": "piyola (choy uchun)",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Containers and quantities",
+      "example_en": "She drinks a cup of tea.",
+      "example_uz": "U bir piyola choy ichadi.",
+      "collocations": "a cup of coffee",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U05_L05_V03",
+      "en": "bottle",
+      "ipa": "/ˈbɒtl/",
+      "pronunciation_uz": "botl",
+      "uz": "shisha, butilka",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Containers and quantities",
+      "example_en": "We need a bottle of water.",
+      "example_uz": "Bizga bir shisha suv kerak.",
+      "collocations": "a bottle of juice",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U05_L05_V04",
+      "en": "packet",
+      "ipa": "/ˈpækɪt/",
+      "pronunciation_uz": "peket",
+      "uz": "paket, quti",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Containers and quantities",
+      "example_en": "He buys a packet of rice.",
+      "example_uz": "U bir paket guruch sotib oladi.",
+      "collocations": "a packet of sugar",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U05_L05_V05",
+      "en": "kilo",
+      "ipa": "/ˈkiːləʊ/",
+      "pronunciation_uz": "kiilou",
+      "uz": "kilogramm",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Containers and quantities",
+      "example_en": "I want a kilo of tomatoes.",
+      "example_uz": "Menga bir kilo pomidor kerak.",
+      "collocations": "a kilo of apples",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U05_L05_V06",
+      "en": "piece",
+      "ipa": "/piːs/",
+      "pronunciation_uz": "piis",
+      "uz": "bo'lak, dona",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Containers and quantities",
+      "example_en": "I'd like a piece of cake.",
+      "example_uz": "Menga bir bo'lak tort kerak.",
+      "collocations": "a piece of bread",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U05_L05_V07",
+      "en": "slice",
+      "ipa": "/slaɪs/",
+      "pronunciation_uz": "slays",
+      "uz": "bo'lak (yupqa)",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Containers and quantities",
+      "example_en": "He eats a slice of cheese.",
+      "example_uz": "U bir bo'lak pishloq yeydi.",
+      "collocations": "a slice of pizza",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U05_L05_V08",
+      "en": "bowl",
+      "ipa": "/bəʊl/",
+      "pronunciation_uz": "boul",
+      "uz": "kosa",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Containers and quantities",
+      "example_en": "I eat a bowl of soup.",
+      "example_uz": "Men bir kosa sho'rva yeyman.",
+      "collocations": "a bowl of rice",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U05_L05_V09",
+      "en": "litre",
+      "ipa": "/ˈliːtə/",
+      "pronunciation_uz": "liite",
+      "uz": "litr",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Containers and quantities",
+      "example_en": "Buy a litre of milk.",
+      "example_uz": "Bir litr sut sotib oling.",
+      "collocations": "a litre of water",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U05_L05_V10",
+      "en": "a lot of",
+      "ipa": "/ə ˈlɒt əv/",
+      "pronunciation_uz": "e lot ev",
+      "uz": "ko'p",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Containers and quantities",
+      "example_en": "She drinks a lot of water.",
+      "example_uz": "U ko'p suv ichadi.",
+      "collocations": "a lot of fruit",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A customer orders at a small café.",
+    "context_uz": "Mijoz kichik kafeda buyurtma bermoqda.",
+    "speakers": [
+      {
+        "name": "Customer",
+        "role": "guest"
+      },
+      {
+        "name": "Waitress",
+        "role": "waitress"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Waitress",
+        "en": "What would you like?",
+        "uz": "Nima buyurtma berasiz?"
+      },
+      {
+        "line": 2,
+        "speaker": "Customer",
+        "en": "A cup of tea and a piece of cake, please.",
+        "uz": "Bir piyola choy va bir bo'lak tort, iltimos."
+      },
+      {
+        "line": 3,
+        "speaker": "Waitress",
+        "en": "Anything else?",
+        "uz": "Yana nima?"
+      },
+      {
+        "line": 4,
+        "speaker": "Customer",
+        "en": "Yes, a bowl of soup and a slice of bread.",
+        "uz": "Ha, bir kosa sho'rva va bir bo'lak non."
+      },
+      {
+        "line": 5,
+        "speaker": "Waitress",
+        "en": "Would you like a bottle of water?",
+        "uz": "Bir shisha suv xohlaysizmi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Customer",
+        "en": "No, thanks. A glass of water, please.",
+        "uz": "Yo'q, rahmat. Bir stakan suv, iltimos."
+      },
+      {
+        "line": 7,
+        "speaker": "Waitress",
+        "en": "Of course. That's all?",
+        "uz": "Albatta. Hammasimi?"
+      },
+      {
+        "line": 8,
+        "speaker": "Customer",
+        "en": "Yes, thank you very much.",
+        "uz": "Ha, katta rahmat."
+      }
+    ],
+    "key_expressions": [
+      "A cup of tea, please.",
+      "A piece of cake.",
+      "Anything else?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What does the customer drink first?",
+        "answer": "A cup of tea."
+      },
+      {
+        "q": "What soup does the customer order?",
+        "answer": "A bowl of soup."
+      },
+      {
+        "q": "Does the customer want a bottle of water?",
+        "answer": "No, a glass of water."
+      }
+    ],
+    "shadowing_task": "Say: A cup of tea and a piece of cake, please."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G037",
+      "pattern": "a + container/measure + of + uncountable noun (a glass of water, a kilo of rice).",
+      "explanation_uz": "Sanalmaydigan narsalarni o'lchov yoki idish bilan sanash mumkin: a glass of water, a cup of tea, a bottle of milk, a kilo of rice, a piece of cake. Tuzilma: a/an + idish + of + ot. Ko'plikda idish so'zi -s oladi, 'of'dan keyingi ot o'zgarmaydi: two glasses of water, three kilos of rice. 'of' ni tushirib qoldirmang: 'a cup tea' emas, 'a cup of tea'. 'a lot of' ham of bilan ishlatiladi: a lot of water.",
+      "forms": {
+        "positive": "I'd like a cup of tea.",
+        "negative": "I don't want a bottle of juice.",
+        "question": "Would you like a glass of water?"
+      },
+      "examples": [
+        {
+          "en": "a glass of milk",
+          "uz": "bir stakan sut"
+        },
+        {
+          "en": "two kilos of rice",
+          "uz": "ikki kilo guruch"
+        },
+        {
+          "en": "a piece of cake",
+          "uz": "bir bo'lak tort"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "a cup tea",
+          "correct": "a cup of tea",
+          "note_uz": "Idish va ot orasida 'of' kerak."
+        },
+        {
+          "incorrect": "two glass of water",
+          "correct": "two glasses of water",
+          "note_uz": "Idish ko'plikda -es oladi."
+        },
+        {
+          "incorrect": "a kilo rice",
+          "correct": "a kilo of rice",
+          "note_uz": "'of' ni tushirmang."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Complete: a bottle ___ water",
+          "answer": "of"
+        },
+        {
+          "prompt": "Plural: three (kilo) of apples",
+          "answer": "three kilos of apples"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Waitress: Good afternoon. Customer: A glass of juice and a piece of cake, please. Waitress: Orange juice? Customer: Yes. And a bowl of soup. Waitress: Would you like some bread? Customer: Yes, a slice of bread. Waitress: And to drink with the soup? Customer: A cup of tea, please.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U05_L05_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What juice does the customer want?",
+        "options": [
+          "orange",
+          "apple",
+          "tomato",
+          "carrot"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Apelsin sharbati."
+      },
+      {
+        "q": "What does the customer want to eat first?",
+        "options": [
+          "a slice of pizza",
+          "a piece of cake",
+          "a bowl of soup",
+          "a packet of rice"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Birinchi tort bo'lagi."
+      },
+      {
+        "q": "What does the customer want with the soup?",
+        "options": [
+          "a glass of milk",
+          "a bowl of rice",
+          "a cup of tea",
+          "a bottle of water"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Choy."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Anything else?",
+        "uz": "Yana nima kerak?"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "A glass of water, please.",
+      "A cup of tea and a slice of cake.",
+      "Two kilos of rice.",
+      "A bowl of soup.",
+      "A bottle of milk."
+    ],
+    "pronunciation_focus": "'of' gapda zaif: /əv/ 'ev'. 'a cup of tea' - 'e-kap-ev-tii'. 'glass' - 'glaas' (cho'ziq a).",
+    "question_answer": [
+      {
+        "q": "What would you like to drink?",
+        "model_answer": "A glass of water, please."
+      },
+      {
+        "q": "What do you want to eat?",
+        "model_answer": "A bowl of soup, please."
+      }
+    ],
+    "sentence_construction": [
+      "Order 4 things with a + container + of.",
+      "Ask a friend: What would you like?"
+    ],
+    "short_monologue": "Order a full meal from a café using containers (6 sentences).",
+    "ai_tutor_conversation": "The AI tutor is a waiter and takes your order with quantities."
+  },
+  "reading": {
+    "title": "A Birthday Party",
+    "text_en": "Madina has a birthday party. She buys a lot of food. She buys two kilos of rice, a kilo of carrots and a bottle of juice. Her mother makes a big cake. Everyone has a piece of cake and a cup of tea. The children drink a lot of juice.",
+    "text_uz": "Madinaning tug'ilgan kun ziyofati bor. U juda ko'p ovqat sotib oladi. U ikki kilo guruch, bir kilo sabzi va bir shisha sharbat oladi. Onasi katta tort qiladi. Hamma bir bo'lak tort va bir piyola choy oladi. Bolalar ko'p sharbat ichadi.",
+    "key_vocabulary": [
+      "birthday party",
+      "buys",
+      "everyone"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Madina's birthday party food."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "How much rice does Madina buy?",
+        "answer": "Two kilos."
+      },
+      {
+        "q": "What do the children drink?",
+        "answer": "A lot of juice."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Does Madina's mother buy the cake?",
+        "answer": "No, she makes it."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U05_L05_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Do'konda nima sotib olishingizni 6 jumlada yozing (a kilo of, a bottle of).",
+    "model_answer": "I buy a kilo of apples. I buy two kilos of rice. I buy a bottle of juice. I buy a packet of sugar. I buy a litre of milk. I buy a piece of cheese.",
+    "assessment_criteria": [
+      "Uses a/two + measure + of",
+      "6 sentences"
+    ],
+    "common_mistakes": [
+      "a cup tea",
+      "two glass of water"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U05_L05_MC1",
+        "q": "a glass ___ water",
+        "options": [
+          "of",
+          "for",
+          "to",
+          "with"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "idish + of + ot."
+      },
+      {
+        "id": "A1_U05_L05_MC2",
+        "q": "two ___ of rice",
+        "options": [
+          "a kilo",
+          "kilos",
+          "kiloes",
+          "kilo"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "ikki kilo - ko'plik."
+      },
+      {
+        "id": "A1_U05_L05_MC3",
+        "q": "a bowl of ___",
+        "options": [
+          "an soup",
+          "a soup",
+          "soup",
+          "soups"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "soup sanalmaydi."
+      },
+      {
+        "id": "A1_U05_L05_MC4",
+        "q": "I'd like a ___ of milk.",
+        "options": [
+          "litres of",
+          "glasses",
+          "kilos",
+          "litre"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "a litre of milk."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U05_L05_FB1",
+        "sentence": "a cup ____ tea",
+        "answer": "of",
+        "explanation_uz": "idish + of + ot."
+      },
+      {
+        "id": "A1_U05_L05_FB2",
+        "sentence": "two ____ of water (glass)",
+        "answer": "glasses",
+        "explanation_uz": "glass - glasses."
+      },
+      {
+        "id": "A1_U05_L05_FB3",
+        "sentence": "a kilo ____ apples",
+        "answer": "of",
+        "explanation_uz": "o'lchov + of."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U05_L05_SB1",
+        "words": [
+          "of",
+          "a",
+          "tea",
+          "cup",
+          "."
+        ],
+        "answer": "A cup of tea.",
+        "explanation_uz": "a + cup + of + ot."
+      },
+      {
+        "id": "A1_U05_L05_SB2",
+        "words": [
+          "kilos",
+          "rice",
+          "I'd",
+          "two",
+          "like",
+          "of",
+          "."
+        ],
+        "answer": "I'd like two kilos of rice.",
+        "explanation_uz": "I'd like + son + o'lchov + of + ot."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U05_L05_TR1",
+        "direction": "en-uz",
+        "source": "a bowl of soup",
+        "answer": "bir kosa sho'rva"
+      },
+      {
+        "id": "A1_U05_L05_TR2",
+        "direction": "uz-en",
+        "source": "Bir stakan suv, iltimos.",
+        "answer": "A glass of water, please."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U05_L05_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va buyurtma berilgan narsalarni yozing."
+    },
+    "speaking_task": {
+      "id": "A1_U05_L05_ST1",
+      "instruction_uz": "Kafeda 4 ta narsani miqdor bilan buyurtma qiling."
+    },
+    "writing_task": {
+      "id": "A1_U05_L05_WT1",
+      "instruction_uz": "Do'kondan sotib olinadigan 5 narsani yozing.",
+      "model_answer": "I buy a kilo of rice. I buy a bottle of milk. I buy a packet of sugar. I buy a piece of cheese. I buy a litre of juice."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U05_L05_RP1",
+      "scenario": "Café order",
+      "ai_role": "Waiter",
+      "learner_role": "You",
+      "goal": "Order a drink and a food",
+      "useful_expressions": [
+        "A cup of ..., please.",
+        "A piece of ...",
+        "That's all."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Uses a ... of",
+        "Polite"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U05_L05_RP2",
+      "scenario": "Shop",
+      "ai_role": "Shopkeeper",
+      "learner_role": "You",
+      "goal": "Buy 3 foods in quantities",
+      "useful_expressions": [
+        "A kilo of ...",
+        "Two bottles of ...",
+        "How much is it?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 foods",
+        "Uses of"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "glass",
+      "cup",
+      "bottle",
+      "packet",
+      "kilo",
+      "piece",
+      "slice",
+      "bowl",
+      "litre",
+      "a lot of"
+    ],
+    "main_grammar": "a/two + idish/o'lchov + of + sanalmaydigan ot.",
+    "useful_expressions": [
+      "A cup of tea, please.",
+      "A kilo of ...",
+      "Anything else?"
+    ],
+    "checklist": [
+      "I can use a glass/cup/bottle of",
+      "I can order with quantities",
+      "I can say plurals like two kilos"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write a shopping list with 8 quantities.",
+    "Role-play a café order with family."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-05"
+  },
+  "content_version": "0.1.0"
+}

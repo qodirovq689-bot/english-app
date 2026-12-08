@@ -1,0 +1,783 @@
+{
+  "lesson_id": "B2_U20_L05",
+  "level": "B2",
+  "unit_id": "B2_U20",
+  "lesson_number": 5,
+  "title_en": "The Language of Advertising",
+  "title_uz": "Reklama tili",
+  "duration_minutes": 12,
+  "topic": "advertising language: slogans, appeals and claims",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: advertising language: slogans, appeals and claims",
+      "uz": "Grammatikani qo'llash: advertising language: slogans, appeals and claims"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B2 skills",
+      "uz": "B2 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B2_U20_L04"
+  ],
+  "communication_outcome": "You can talk and write about: advertising language: slogans, appeals and claims.",
+  "vocabulary": [
+    {
+      "vocab_id": "B2_U20_L05_V01",
+      "en": "advertisement",
+      "ipa": "/ədˈvɜːtɪsmənt/",
+      "pronunciation_uz": "edvertismənt",
+      "uz": "reklama",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "advertising language: slogans, appeals and claims",
+      "example_en": "An online advertisement.",
+      "example_uz": "Onlayn reklama.",
+      "collocations": "run an advertisement",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U20_L05_V02",
+      "en": "slogan",
+      "ipa": "/ˈsləʊgən/",
+      "pronunciation_uz": "slougen",
+      "uz": "shior",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "advertising language: slogans, appeals and claims",
+      "example_en": "A catchy slogan.",
+      "example_uz": "Esda qoladigan shior.",
+      "collocations": "brand slogan",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U20_L05_V03",
+      "en": "brand",
+      "ipa": "/brænd/",
+      "pronunciation_uz": "brend",
+      "uz": "brend",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "advertising language: slogans, appeals and claims",
+      "example_en": "A famous brand.",
+      "example_uz": "Mashhur brend.",
+      "collocations": "brand loyalty",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U20_L05_V04",
+      "en": "appeal",
+      "ipa": "/əˈpiːl/",
+      "pronunciation_uz": "epiil",
+      "uz": "murojaat",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "advertising language: slogans, appeals and claims",
+      "example_en": "An emotional appeal.",
+      "example_uz": "Emotsional murojaat.",
+      "collocations": "appeal to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U20_L05_V05",
+      "en": "claim",
+      "ipa": "/kleɪm/",
+      "pronunciation_uz": "kleym",
+      "uz": "da'vo",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "advertising language: slogans, appeals and claims",
+      "example_en": "A bold claim.",
+      "example_uz": "Dadil da'vo.",
+      "collocations": "make a claim",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U20_L05_V06",
+      "en": "hyperbole",
+      "ipa": "/haɪˈpɜːbəli/",
+      "pronunciation_uz": "haypeboli",
+      "uz": "bo'rttirish",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "advertising language: slogans, appeals and claims",
+      "example_en": "Pure hyperbole.",
+      "example_uz": "Sof bo'rttirish.",
+      "collocations": "use hyperbole",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U20_L05_V07",
+      "en": "imperative",
+      "ipa": "/ɪmˈperətɪv/",
+      "pronunciation_uz": "imperetiv",
+      "uz": "buyruq shakli",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "advertising language: slogans, appeals and claims",
+      "example_en": "Use imperatives.",
+      "example_uz": "Buyruq shaklidan foydalaning.",
+      "collocations": "imperative form",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U20_L05_V08",
+      "en": "endorse",
+      "ipa": "/ɪnˈdɔːs/",
+      "pronunciation_uz": "indoos",
+      "uz": "tavsiya qilmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "advertising language: slogans, appeals and claims",
+      "example_en": "A celebrity endorses it.",
+      "example_uz": "Mashhur shaxs uni tavsiya qiladi.",
+      "collocations": "celebrity endorsement",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U20_L05_V09",
+      "en": "target audience",
+      "ipa": "/ˈtɑːgɪt ˈɔːdiəns/",
+      "pronunciation_uz": "taagit oodiens",
+      "uz": "maqsadli auditoriya",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "advertising language: slogans, appeals and claims",
+      "example_en": "Know your target audience.",
+      "example_uz": "Maqsadli auditoriyani biling.",
+      "collocations": "reach the target audience",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U20_L05_V10",
+      "en": "promote",
+      "ipa": "/prəˈməʊt/",
+      "pronunciation_uz": "premout",
+      "uz": "targ'ib qilmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "advertising language: slogans, appeals and claims",
+      "example_en": "Promote a product.",
+      "example_uz": "Mahsulotni targ'ib qiling.",
+      "collocations": "heavily promote",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U20_L05_V11",
+      "en": "exaggerate",
+      "ipa": "/ɪgˈzædʒəreɪt/",
+      "pronunciation_uz": "igzedjereyt",
+      "uz": "bo'rttirmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "advertising language: slogans, appeals and claims",
+      "example_en": "Exaggerate benefits.",
+      "example_uz": "Foydani bo'rttiring.",
+      "collocations": "grossly exaggerate",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U20_L05_V12",
+      "en": "misleading",
+      "ipa": "/ˌmɪsˈliːdɪŋ/",
+      "pronunciation_uz": "misliiding",
+      "uz": "chalg'ituvchi",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "advertising language: slogans, appeals and claims",
+      "example_en": "A misleading ad.",
+      "example_uz": "Chalg'ituvchi reklama.",
+      "collocations": "highly misleading",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U20_L05_V13",
+      "en": "consumer",
+      "ipa": "/kənˈsjuːmə/",
+      "pronunciation_uz": "kensyuume",
+      "uz": "iste'molchi",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "advertising language: slogans, appeals and claims",
+      "example_en": "Protect consumers.",
+      "example_uz": "Iste'molchilarni himoya qiling.",
+      "collocations": "consumer rights",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U20_L05_V14",
+      "en": "persuade",
+      "ipa": "/pəˈsweɪd/",
+      "pronunciation_uz": "peysueyd",
+      "uz": "ishontirmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "advertising language: slogans, appeals and claims",
+      "example_en": "Persuade buyers.",
+      "example_uz": "Xaridorlarni ishontiring.",
+      "collocations": "persuade to buy",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two friends analyse an advertisement.",
+    "context_uz": "Ikki do'st reklamani tahlil qiladi.",
+    "speakers": [
+      {
+        "name": "Kim",
+        "role": "friend"
+      },
+      {
+        "name": "Raj",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Kim",
+        "en": "The slogan says 'Try it today and feel the difference!'",
+        "uz": "Shiorda 'Try it today and feel the difference!' deyilgan."
+      },
+      {
+        "line": 2,
+        "speaker": "Raj",
+        "en": "That's an imperative. It tells you what to do.",
+        "uz": "Bu buyruq shakli. U nima qilishni aytadi."
+      },
+      {
+        "line": 3,
+        "speaker": "Kim",
+        "en": "And it claims to be the fastest on the market.",
+        "uz": "Va u bozordagi eng tezkori ekanini da'vo qiladi."
+      },
+      {
+        "line": 4,
+        "speaker": "Raj",
+        "en": "Compared with what? That claim could be misleading.",
+        "uz": "Nimaga nisbatan? Bu da'vo chalg'ituvchi bo'lishi mumkin."
+      },
+      {
+        "line": 5,
+        "speaker": "Kim",
+        "en": "Still, the celebrity endorsement is persuasive.",
+        "uz": "Shunga qaramay, mashhur shaxsning tavsiyasi ishontiruvchi."
+      },
+      {
+        "line": 6,
+        "speaker": "Raj",
+        "en": "It targets young people, so the appeal is emotional.",
+        "uz": "U yoshlarni nishonga oladi, shuning uchun murojaat emotsional."
+      }
+    ],
+    "key_expressions": [
+      "The slogan says 'Try it today and feel the difference!'",
+      "And it claims to be the fastest on the market.",
+      "Still, the celebrity endorsement is persuasive."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is imperative?",
+        "answer": "Try it today."
+      },
+      {
+        "q": "What may be misleading?",
+        "answer": "The fastest claim."
+      },
+      {
+        "q": "What is the appeal?",
+        "answer": "Emotional."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B2_G509",
+      "pattern": "advertising language: imperatives, superlatives, hyperbole, emotive adjectives, claims (clinically proven), slogans, appeals (emotion, logic, authority)",
+      "explanation_uz": "Reklama tili: buyruq (Try it today!), orttirma darajasi (the best, the fastest), bo'rttirish (revolutionary), his-tuyg'uli sifatlar (fresh, natural), da'volar (clinically proven, 9 out of 10), shior (qisqa, qofiyali). Murojaat turlari: emotsional (pathos), mantiqiy (logos), obro' (ethos). Tanqidiy savollar: Is it proven? Compared with what? Ehtiyot: up to 50% off, from $9.99. Ismlar: brand, target audience, USP.",
+      "forms": {
+        "positive": "Try our new formula today.",
+        "negative": "It is not available in stores.",
+        "question": "Is this claim proven?"
+      },
+      "examples": [
+        {
+          "en": "Try it today and feel the difference!",
+          "uz": "Bugun sinab ko'ring va farqni his qiling!"
+        },
+        {
+          "en": "It's the fastest on the market.",
+          "uz": "Bu bozordagi eng tezkori."
+        },
+        {
+          "en": "Nine out of ten doctors recommend it.",
+          "uz": "O'ntadan to'qqiz shifokor buni tavsiya qiladi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "It is the more fast.",
+          "correct": "It is the fastest.",
+          "note_uz": "orttirma."
+        },
+        {
+          "incorrect": "Up to 50% off means everything.",
+          "correct": "Up to 50% off does not mean everything.",
+          "note_uz": "aniqlik."
+        },
+        {
+          "incorrect": "The best of all ever.",
+          "correct": "The best on the market.",
+          "note_uz": "aniq taqqoslash."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "today / try / it",
+          "answer": "try it today"
+        },
+        {
+          "prompt": "market / on / the / fastest / the",
+          "answer": "the fastest on the market"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "That's an imperative. It tells you what to do. Compared with what? That claim could be misleading. It targets young people, so the appeal is emotional.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B2_audio_p05_c.zip",
+      "file": "B2_U20_L05_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Imperative?",
+        "options": [
+          "He said so",
+          "Try it today",
+          "They like it",
+          "It is fast"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "imperative."
+      },
+      {
+        "q": "Misleading?",
+        "options": [
+          "The font",
+          "The size",
+          "Fastest claim",
+          "The colour"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "claim."
+      },
+      {
+        "q": "Appeal?",
+        "options": [
+          "Legal",
+          "Silent",
+          "Boring",
+          "Emotional"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "emotional."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Try it today and feel the difference!",
+        "uz": "Bugun sinab ko'ring va farqni his qiling!"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "The slogan says 'Try it today and feel the difference!'",
+      "Try ... today!",
+      "It is the ... on the market."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What is imperative?",
+        "model_answer": "Try it today."
+      },
+      {
+        "q": "What may be misleading?",
+        "model_answer": "The fastest claim."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: analyse and write advertising language"
+  },
+  "reading": {
+    "title": "How Adverts Persuade",
+    "text_en": "Advertisers use language carefully to influence buyers. Imperatives such as try it today create urgency, superlatives such as the fastest suggest superiority, and hyperbole exaggerates benefits. Claims backed by figures, for example nine out of ten recommend it, appeal to logic, while celebrity endorsement appeals to authority and glamorous images appeal to emotion. Catchy slogans make brands memorable. Critical consumers ask whether a claim is proven and what it is being compared with. Visual design also plays a role, since colours, fonts and images are chosen to create a particular mood. Even a short phrase can shape how a product is perceived. By recognising these techniques, consumers can enjoy advertising without being easily misled by it.",
+    "text_uz": "Reklamachilar xaridorlarga ta'sir qilish uchun tilni ehtiyotkorlik bilan tanlaydi. Try it today kabi buyruq shakllari shoshilinchlik yaratadi, the fastest kabi orttirma darajalar ustunlikni anglatadi, bo'rttirish esa foydani oshirib ko'rsatadi. Nine out of ten recommend it kabi raqamlar bilan tasdiqlangan da'volar mantiqqa, mashhur shaxs tavsiyasi obro'ga, jozibali tasvirlar esa his-tuyg'uga murojaat qiladi. Esda qoladigan shiorlar brendlarni yodda qoldiradi. Tanqidiy iste'molchilar da'vo isbotlanganmi va nima bilan solishtirilayotganini so'raydi. Vizual dizayn ham rol o'ynaydi, chunki ranglar, shriftlar va rasmlar ma'lum kayfiyat yaratish uchun tanlanadi. Hatto qisqa ibora ham mahsulot qanday qabul qilinishini shakllantirishi mumkin. Bu usullarni tanib olgan iste'molchilar reklamadan zavq olishi va uning ta'sirida osongina aldanmasligi mumkin.",
+    "key_vocabulary": [
+      "urgency",
+      "superlatives",
+      "endorsement"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Advertising language."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What do imperatives create?",
+        "answer": "Urgency."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What do critical consumers ask?",
+        "answer": "Is it proven and compared with what."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B2_reading_v2_p09.zip",
+      "file": "B2_U20_L05_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write a 5-line advertisement for a fictional product using an imperative, a superlative and a claim.",
+    "model_answer": "Meet Zest, the freshest juice in town. Try it today! Nine out of ten customers love it. Feel the energy. Zest: taste the morning.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "It is the more fast.",
+      "Up to 50% off means everything."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B2_U20_L05_MC1",
+        "q": "___ it today!",
+        "options": [
+          "Trying",
+          "Try",
+          "Tries",
+          "To try"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "imperative."
+      },
+      {
+        "id": "B2_U20_L05_MC2",
+        "q": "It is the ___ on the market.",
+        "options": [
+          "faster",
+          "most fast",
+          "fastest",
+          "fast"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "superlative."
+      },
+      {
+        "id": "B2_U20_L05_MC3",
+        "q": "Nine ___ ten recommend it.",
+        "options": [
+          "by",
+          "in",
+          "from",
+          "out of"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "out of."
+      },
+      {
+        "id": "B2_U20_L05_MC4",
+        "q": "The claim could be ___.",
+        "options": [
+          "misleading",
+          "mislead",
+          "misled of",
+          "misleads"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "adj."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B2_U20_L05_FB1",
+        "sentence": "____ it today and feel the difference!",
+        "answer": "Try",
+        "explanation_uz": "Try."
+      },
+      {
+        "id": "B2_U20_L05_FB2",
+        "sentence": "It is the ____ on the market.",
+        "answer": "fastest",
+        "explanation_uz": "fastest."
+      },
+      {
+        "id": "B2_U20_L05_FB3",
+        "sentence": "The claim may be ____.",
+        "answer": "misleading",
+        "explanation_uz": "misleading."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B2_U20_L05_SB1",
+        "words": [
+          "Try",
+          "it",
+          "today",
+          "."
+        ],
+        "answer": "Try it today.",
+        "explanation_uz": "imperative"
+      },
+      {
+        "id": "B2_U20_L05_SB2",
+        "words": [
+          "It",
+          "is",
+          "the",
+          "fastest",
+          "on",
+          "the",
+          "market",
+          "."
+        ],
+        "answer": "It is the fastest on the market.",
+        "explanation_uz": "superlative"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B2_U20_L05_TR1",
+        "direction": "en-uz",
+        "source": "Try it today and feel the difference!",
+        "answer": "Bugun sinab ko'ring va farqni his qiling!"
+      },
+      {
+        "id": "B2_U20_L05_TR2",
+        "direction": "uz-en",
+        "source": "Bu da'vo chalg'ituvchi bo'lishi mumkin.",
+        "answer": "This claim could be misleading."
+      }
+    ],
+    "listening_task": {
+      "id": "B2_U20_L05_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B2_U20_L05_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B2_U20_L05_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Meet Zest, the freshest juice in town."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B2_U20_L05_RP1",
+      "scenario": "Marketing",
+      "ai_role": "Analyst",
+      "learner_role": "You",
+      "goal": "Analyse an ad",
+      "useful_expressions": [
+        "imperative",
+        "superlative",
+        "claim"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "critical"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B2_U20_L05_RP2",
+      "scenario": "Class",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Write a slogan",
+      "useful_expressions": [
+        "catchy",
+        "appeal",
+        "target audience"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "creative"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "advertisement",
+      "slogan",
+      "brand",
+      "appeal",
+      "claim",
+      "hyperbole",
+      "imperative",
+      "endorse",
+      "target audience",
+      "promote",
+      "exaggerate",
+      "misleading",
+      "consumer",
+      "persuade"
+    ],
+    "main_grammar": "language of advertising.",
+    "useful_expressions": [
+      "Try ... today!",
+      "It is the ... on the market.",
+      "Nine out of ten ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

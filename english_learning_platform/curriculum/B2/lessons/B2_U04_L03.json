@@ -1,0 +1,788 @@
+{
+  "lesson_id": "B2_U04_L03",
+  "level": "B2",
+  "unit_id": "B2_U04",
+  "lesson_number": 3,
+  "title_en": "Provided That You Pay on Time",
+  "title_uz": "Vaqtida to'lagan taqdiringizda",
+  "duration_minutes": 12,
+  "topic": "unless, provided that, as long as, on condition that",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: unless, provided that, as long as, on condition that",
+      "uz": "Grammatikani qo'llash: unless, provided that, as long as, on condition that"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B2 skills",
+      "uz": "B2 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B2_U04_L02"
+  ],
+  "communication_outcome": "You can talk and write about: unless, provided that, as long as, on condition that.",
+  "vocabulary": [
+    {
+      "vocab_id": "B2_U04_L03_V01",
+      "en": "unless",
+      "ipa": "/ənˈles/",
+      "pronunciation_uz": "enles",
+      "uz": "agar ... bo'lmasa",
+      "part_of_speech": "conjunction",
+      "level": "B2",
+      "topic": "unless, provided that, as long as, on condition that",
+      "example_en": "Unless you hurry, you'll be late.",
+      "example_uz": "Shoshilmasangiz, kech qolasiz.",
+      "collocations": "unless you",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U04_L03_V02",
+      "en": "provided that",
+      "ipa": "/prəˈvaɪdɪd ðæt/",
+      "pronunciation_uz": "prevaydid dat",
+      "uz": "shu shart bilan",
+      "part_of_speech": "conjunction",
+      "level": "B2",
+      "topic": "unless, provided that, as long as, on condition that",
+      "example_en": "Provided that you pay.",
+      "example_uz": "To'lagan taqdiringizda.",
+      "collocations": "provided that",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U04_L03_V03",
+      "en": "as long as",
+      "ipa": "/æz lɒŋ æz/",
+      "pronunciation_uz": "az long az",
+      "uz": "...ekan",
+      "part_of_speech": "conjunction",
+      "level": "B2",
+      "topic": "unless, provided that, as long as, on condition that",
+      "example_en": "As long as you're careful.",
+      "example_uz": "Ehtiyotkor bo'lsangiz.",
+      "collocations": "as long as",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U04_L03_V04",
+      "en": "on condition that",
+      "ipa": "/ɒn kənˈdɪʃn ðæt/",
+      "pronunciation_uz": "on kendishn dat",
+      "uz": "shart bilan",
+      "part_of_speech": "phrase",
+      "level": "B2",
+      "topic": "unless, provided that, as long as, on condition that",
+      "example_en": "On condition that you sign.",
+      "example_uz": "Imzolasangiz.",
+      "collocations": "on condition that",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U04_L03_V05",
+      "en": "in case",
+      "ipa": "/ɪn keɪs/",
+      "pronunciation_uz": "in keys",
+      "uz": "...bo'lsa ham ehtiyot",
+      "part_of_speech": "conjunction",
+      "level": "B2",
+      "topic": "unless, provided that, as long as, on condition that",
+      "example_en": "In case it rains.",
+      "example_uz": "Yomg'ir yog'ib qolsa.",
+      "collocations": "just in case",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U04_L03_V06",
+      "en": "otherwise",
+      "ipa": "/ˈʌðəwaɪz/",
+      "pronunciation_uz": "adewayz",
+      "uz": "aks holda",
+      "part_of_speech": "adverb",
+      "level": "B2",
+      "topic": "unless, provided that, as long as, on condition that",
+      "example_en": "Hurry; otherwise you'll miss it.",
+      "example_uz": "Shoshiling; aks holda ulgurmaysiz.",
+      "collocations": "or otherwise",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U04_L03_V07",
+      "en": "terms",
+      "ipa": "/tɜːmz/",
+      "pronunciation_uz": "temz",
+      "uz": "shartlar",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "unless, provided that, as long as, on condition that",
+      "example_en": "Terms and conditions.",
+      "example_uz": "Shartlar.",
+      "collocations": "agree to terms",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U04_L03_V08",
+      "en": "agreement",
+      "ipa": "/əˈɡriːmənt/",
+      "pronunciation_uz": "egriiment",
+      "uz": "kelishuv",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "unless, provided that, as long as, on condition that",
+      "example_en": "We signed an agreement.",
+      "example_uz": "Kelishuvni imzoladik.",
+      "collocations": "reach an agreement",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U04_L03_V09",
+      "en": "deposit",
+      "ipa": "/dɪˈpɒzɪt/",
+      "pronunciation_uz": "dipozit",
+      "uz": "kafolat puli",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "unless, provided that, as long as, on condition that",
+      "example_en": "A refundable deposit.",
+      "example_uz": "Qaytariladigan kafolat puli.",
+      "collocations": "pay a deposit",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U04_L03_V10",
+      "en": "refund",
+      "ipa": "/ˈriːfʌnd/",
+      "pronunciation_uz": "riifand",
+      "uz": "pulni qaytarish",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "unless, provided that, as long as, on condition that",
+      "example_en": "A full refund.",
+      "example_uz": "To'liq qaytarish.",
+      "collocations": "get a refund",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U04_L03_V11",
+      "en": "penalty",
+      "ipa": "/ˈpenəlti/",
+      "pronunciation_uz": "peneltı",
+      "uz": "jarima",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "unless, provided that, as long as, on condition that",
+      "example_en": "A late penalty.",
+      "example_uz": "Kechikish jarimasi.",
+      "collocations": "pay a penalty",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U04_L03_V12",
+      "en": "cancel",
+      "ipa": "/ˈkænsl/",
+      "pronunciation_uz": "kansl",
+      "uz": "bekor qilmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "unless, provided that, as long as, on condition that",
+      "example_en": "Cancel the booking.",
+      "example_uz": "Bronni bekor qiling.",
+      "collocations": "cancel an order",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U04_L03_V13",
+      "en": "renew",
+      "ipa": "/rɪˈnjuː/",
+      "pronunciation_uz": "rinyuu",
+      "uz": "yangilamoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "unless, provided that, as long as, on condition that",
+      "example_en": "Renew the contract.",
+      "example_uz": "Shartnomani yangilang.",
+      "collocations": "renew a licence",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U04_L03_V14",
+      "en": "liable",
+      "ipa": "/ˈlaɪəbl/",
+      "pronunciation_uz": "layebl",
+      "uz": "mas'ul",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "unless, provided that, as long as, on condition that",
+      "example_en": "You are liable for damage.",
+      "example_uz": "Zarar uchun mas'ulsiz.",
+      "collocations": "be liable for",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A landlord and tenant discuss a contract.",
+    "context_uz": "Uy egasi va ijarachi shartnomani muhokama qiladi.",
+    "speakers": [
+      {
+        "name": "Landlord",
+        "role": "landlord"
+      },
+      {
+        "name": "Tenant",
+        "role": "tenant"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Landlord",
+        "en": "You can rent the flat provided that you pay a deposit.",
+        "uz": "Kvartirani ijaraga olishingiz mumkin, kafolat pulini to'lasangiz."
+      },
+      {
+        "line": 2,
+        "speaker": "Tenant",
+        "en": "And will I get it back?",
+        "uz": "Uni qaytarib olamanmi?"
+      },
+      {
+        "line": 3,
+        "speaker": "Landlord",
+        "en": "As long as there's no damage. Unless you leave it clean, I'll keep part of it.",
+        "uz": "Zarar bo'lmasa. Toza qoldirmasangiz, bir qismini ushlab qolaman."
+      },
+      {
+        "line": 4,
+        "speaker": "Tenant",
+        "en": "Can I keep a cat?",
+        "uz": "Mushuk saqlasam bo'ladimi?"
+      },
+      {
+        "line": 5,
+        "speaker": "Landlord",
+        "en": "On condition that it stays indoors. And take out insurance in case anything breaks.",
+        "uz": "Uyda tursa. Va biror narsa sinib qolsa deb sug'urta oling."
+      },
+      {
+        "line": 6,
+        "speaker": "Tenant",
+        "en": "Fine. Otherwise I'd be liable, wouldn't I?",
+        "uz": "Yaxshi. Aks holda men mas'ul bo'laman, to'g'rimi?"
+      }
+    ],
+    "key_expressions": [
+      "You can rent it provided that you pay a deposit.",
+      "Unless you leave it clean, I'll keep part of it.",
+      "Take out insurance in case anything breaks."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What must the tenant pay?",
+        "answer": "A deposit."
+      },
+      {
+        "q": "When will he get it back?",
+        "answer": "If there's no damage."
+      },
+      {
+        "q": "What condition for the cat?",
+        "answer": "It stays indoors."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B2_G379",
+      "pattern": "conditional connectors: unless, provided/providing (that), as long as, on condition that, in case, otherwise",
+      "explanation_uz": "if o'rniga: unless = if ... not (Unless you pay, we'll cancel). provided / providing (that), as long as = faqat shu shart bilan (We'll lend it provided that you return it). on condition that (rasmiy). in case = ehtiyot chorasi (Take an umbrella in case it rains). Otherwise = aks holda. Eslatma: unless bilan inkor ishlatilmaydi (Unless you don't...).",
+      "forms": {
+        "positive": "We'll go provided that it doesn't rain.",
+        "negative": "Unless you pay, we'll cancel.",
+        "question": "What if the plan fails?"
+      },
+      "examples": [
+        {
+          "en": "Unless you pay, we'll cancel the order.",
+          "uz": "To'lamasangiz, buyurtmani bekor qilamiz."
+        },
+        {
+          "en": "You can borrow it as long as you return it.",
+          "uz": "Qaytarsangiz, olib turishingiz mumkin."
+        },
+        {
+          "en": "Take an umbrella in case it rains.",
+          "uz": "Yomg'ir yog'ib qolsa, soyabon oling."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Unless you don't pay, we'll cancel.",
+          "correct": "Unless you pay, we'll cancel.",
+          "note_uz": "unless + ijobiy."
+        },
+        {
+          "incorrect": "As long as will you return it, ...",
+          "correct": "As long as you return it, ...",
+          "note_uz": "oddiy zamon."
+        },
+        {
+          "incorrect": "Take it if case it rains.",
+          "correct": "Take it in case it rains.",
+          "note_uz": "in case."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "unless / pay / you / we'll / cancel",
+          "answer": "Unless you pay we'll cancel"
+        },
+        {
+          "prompt": "in / take / umbrella / case / rains / an / it",
+          "answer": "Take an umbrella in case it rains"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Can I borrow your car? B: As long as you fill the tank. A: Of course. B: And return it by six, otherwise I'll need a taxi.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B2_audio_p01_c.zip",
+      "file": "B2_U04_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "A asks?",
+        "options": [
+          "Sell car",
+          "Buy car",
+          "Wash car",
+          "Borrow car"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "borrow."
+      },
+      {
+        "q": "Condition?",
+        "options": [
+          "Fill tank",
+          "Sing",
+          "Drive fast",
+          "Pay"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "fill."
+      },
+      {
+        "q": "Deadline?",
+        "options": [
+          "Midnight",
+          "Six",
+          "Nine",
+          "Noon"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "six."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Unless you pay, we'll cancel the order.",
+        "uz": "To'lamasangiz, buyurtmani bekor qilamiz."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "You can rent the flat provided that you pay a deposit.",
+      "Unless you pay, ...",
+      "provided that ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What must the tenant pay?",
+        "model_answer": "A deposit."
+      },
+      {
+        "q": "When will he get it back?",
+        "model_answer": "If there's no damage."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: state conditions precisely"
+  },
+  "reading": {
+    "title": "Reading the Small Print",
+    "text_en": "Contracts are full of conditional language. A gym may let you cancel your membership provided that you give 30 days' notice. A bank may give you a loan on condition that you have a regular income. As long as you understand these terms, there is little to fear; unless you read them carefully, however, you may agree to penalties without knowing it. Experts advise keeping a copy of every agreement in case a dispute arises. It is also worth asking whether any fees will be added later, since hidden costs are a common source of disagreement. If anything remains unclear, you may request a written explanation before you sign. A few extra minutes spent on the details can save a great deal of money and frustration afterwards.",
+    "text_uz": "Shartnomalar shartli tilga boy. Sport zali a'zolikni 30 kun oldin xabar bersangiz bekor qilishga ruxsat berishi mumkin. Bank doimiy daromadingiz bo'lsa, qarz berishi mumkin. Bu shartlarni tushunsangiz, qo'rqadigan narsa kam; biroq ularni ehtiyotkorlik bilan o'qimasangiz, bilmagan holda jarimalarga rozi bo'lishingiz mumkin. Mutaxassislar nizo chiqib qolsa deb har bir kelishuv nusxasini saqlashni maslahat beradi. Keyinchalik qo'shimcha to'lovlar qo'shilish-qo'shilmasligini so'rash ham o'rinli, chunki yashirin xarajatlar kelishmovchilikning keng tarqalgan sababidir. Biror narsa tushunarsiz qolsa, imzolashdan oldin yozma tushuntirish so'rashingiz mumkin. Tafsilotlarga sarflangan bir necha daqiqa keyinchalik ko'p pul va asabiylikdan saqlashi mumkin.",
+    "key_vocabulary": [
+      "notice",
+      "dispute",
+      "penalties"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Contract conditions."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "When may a gym let you cancel?",
+        "answer": "If you give 30 days' notice."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Why keep a copy?",
+        "answer": "In case a dispute arises."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B2_reading_v2_p02.zip",
+      "file": "B2_U04_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 6 sentences with unless, provided that, as long as, in case, otherwise.",
+    "model_answer": "I'll lend you the book provided that you return it. You can stay as long as you are quiet. Unless you hurry, we'll be late. Take a coat in case it gets cold. Leave now; otherwise you'll miss the train. I'll sign on condition that the price is lower.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "Unless you don't pay, we'll cancel.",
+      "As long as will you return it, ..."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B2_U04_L03_MC1",
+        "q": "___ you pay, we'll cancel.",
+        "options": [
+          "As long",
+          "In case",
+          "Provided",
+          "Unless"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "unless."
+      },
+      {
+        "id": "B2_U04_L03_MC2",
+        "q": "You can stay ___ you're quiet.",
+        "options": [
+          "as long as",
+          "in case",
+          "unless",
+          "otherwise"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "as long as."
+      },
+      {
+        "id": "B2_U04_L03_MC3",
+        "q": "Take a coat ___ it rains.",
+        "options": [
+          "unless",
+          "in case",
+          "as long",
+          "provided"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "in case."
+      },
+      {
+        "id": "B2_U04_L03_MC4",
+        "q": "Hurry; ___ you'll be late.",
+        "options": [
+          "provided",
+          "unless",
+          "otherwise",
+          "as long as"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "otherwise."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B2_U04_L03_FB1",
+        "sentence": "____ you pay, we'll cancel.",
+        "answer": "Unless",
+        "explanation_uz": "Unless."
+      },
+      {
+        "id": "B2_U04_L03_FB2",
+        "sentence": "You can stay as ____ as you're quiet.",
+        "answer": "long",
+        "explanation_uz": "long."
+      },
+      {
+        "id": "B2_U04_L03_FB3",
+        "sentence": "Take a coat ____ case it rains.",
+        "answer": "in",
+        "explanation_uz": "in."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B2_U04_L03_SB1",
+        "words": [
+          "Unless",
+          "you",
+          "pay",
+          ",",
+          "we'll",
+          "cancel",
+          "the",
+          "order",
+          "."
+        ],
+        "answer": "Unless you pay, we'll cancel the order.",
+        "explanation_uz": "unless"
+      },
+      {
+        "id": "B2_U04_L03_SB2",
+        "words": [
+          "Take",
+          "an",
+          "umbrella",
+          "in",
+          "case",
+          "it",
+          "rains",
+          "."
+        ],
+        "answer": "Take an umbrella in case it rains.",
+        "explanation_uz": "in case"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B2_U04_L03_TR1",
+        "direction": "en-uz",
+        "source": "You can borrow it as long as you return it.",
+        "answer": "Qaytarsangiz, olib turishingiz mumkin."
+      },
+      {
+        "id": "B2_U04_L03_TR2",
+        "direction": "uz-en",
+        "source": "To'lamasangiz, bekor qilamiz.",
+        "answer": "Unless you pay, we'll cancel."
+      }
+    ],
+    "listening_task": {
+      "id": "B2_U04_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B2_U04_L03_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B2_U04_L03_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "I'll lend you the book provided that you return it."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B2_U04_L03_RP1",
+      "scenario": "Flat",
+      "ai_role": "Landlord",
+      "learner_role": "You",
+      "goal": "Agree conditions",
+      "useful_expressions": [
+        "provided that ...",
+        "as long as ...",
+        "Unless ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "conditions"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B2_U04_L03_RP2",
+      "scenario": "Gym",
+      "ai_role": "Advisor",
+      "learner_role": "You",
+      "goal": "Explain contract terms",
+      "useful_expressions": [
+        "on condition that ...",
+        "in case ...",
+        "otherwise ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "terms"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "unless",
+      "provided that",
+      "as long as",
+      "on condition that",
+      "in case",
+      "otherwise",
+      "terms",
+      "agreement",
+      "deposit",
+      "refund",
+      "penalty",
+      "cancel",
+      "renew",
+      "liable"
+    ],
+    "main_grammar": "Conditional connectors.",
+    "useful_expressions": [
+      "Unless you pay, ...",
+      "provided that ...",
+      "as long as ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

@@ -1,0 +1,732 @@
+{
+  "lesson_id": "A1_U05_L07",
+  "level": "A1",
+  "unit_id": "A1_U05",
+  "lesson_number": 7,
+  "title_en": "Putting It Together: Ordering a Meal",
+  "title_uz": "Hammasini birlashtiramiz: ovqat buyurtma qilish",
+  "duration_minutes": 15,
+  "topic": "Review: food and drink",
+  "learning_objectives": [
+    {
+      "en": "Combine a/an, some, any and of",
+      "uz": "a/an, some, any va of ni birlashtirish"
+    },
+    {
+      "en": "Order a full meal in a restaurant",
+      "uz": "Restoranda to'liq ovqat buyurtma qilish"
+    },
+    {
+      "en": "Talk about food you like",
+      "uz": "Yoqtirgan ovqat haqida gapirish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U05_L06"
+  ],
+  "communication_outcome": "You can order a meal and talk about food in a restaurant.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U05_L07_V01",
+      "en": "menu",
+      "ipa": "/ˈmenjuː/",
+      "pronunciation_uz": "menyu",
+      "uz": "menyu",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Review: food and drink",
+      "example_en": "Can I see the menu?",
+      "example_uz": "Menyuni ko'rsam bo'ladimi?",
+      "collocations": "a lunch menu",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U05_L07_V02",
+      "en": "order",
+      "ipa": "/ˈɔːdə/",
+      "pronunciation_uz": "oode",
+      "uz": "buyurtma bermoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Review: food and drink",
+      "example_en": "I'd like to order.",
+      "example_uz": "Men buyurtma bermoqchiman.",
+      "collocations": "order a drink",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U05_L07_V03",
+      "en": "starter",
+      "ipa": "/ˈstɑːtə/",
+      "pronunciation_uz": "staate",
+      "uz": "birinchi taom",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Review: food and drink",
+      "example_en": "I'd like soup as a starter.",
+      "example_uz": "Birinchi taom sifatida sho'rva xohlayman.",
+      "collocations": "a cold starter",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U05_L07_V04",
+      "en": "main course",
+      "ipa": "/meɪn kɔːs/",
+      "pronunciation_uz": "meyn koos",
+      "uz": "asosiy taom",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Review: food and drink",
+      "example_en": "The main course is chicken.",
+      "example_uz": "Asosiy taom - tovuq.",
+      "collocations": "a main course",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U05_L07_V05",
+      "en": "dessert",
+      "ipa": "/dɪˈzɜːt/",
+      "pronunciation_uz": "dizert",
+      "uz": "shirinlik",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Review: food and drink",
+      "example_en": "I'd like cake for dessert.",
+      "example_uz": "Shirinlikka tort xohlayman.",
+      "collocations": "a sweet dessert",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U05_L07_V06",
+      "en": "chicken",
+      "ipa": "/ˈtʃɪkɪn/",
+      "pronunciation_uz": "chikin",
+      "uz": "tovuq go'shti",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Review: food and drink",
+      "example_en": "I'd like chicken and rice.",
+      "example_uz": "Tovuq go'shti va guruch xohlayman.",
+      "collocations": "grilled chicken",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U05_L07_V07",
+      "en": "salad",
+      "ipa": "/ˈsæləd/",
+      "pronunciation_uz": "seled",
+      "uz": "salat",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Review: food and drink",
+      "example_en": "I'll have a salad.",
+      "example_uz": "Men salat olaman.",
+      "collocations": "a fresh salad",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U05_L07_V08",
+      "en": "bill",
+      "ipa": "/bɪl/",
+      "pronunciation_uz": "bil",
+      "uz": "hisob",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Review: food and drink",
+      "example_en": "Can I have the bill, please?",
+      "example_uz": "Hisobni olsam bo'ladimi?",
+      "collocations": "pay the bill",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U05_L07_V09",
+      "en": "table",
+      "ipa": "/ˈteɪbl/",
+      "pronunciation_uz": "teybl",
+      "uz": "stol",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Review: food and drink",
+      "example_en": "A table for two, please.",
+      "example_uz": "Ikki kishilik stol, iltimos.",
+      "collocations": "book a table",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U05_L07_V10",
+      "en": "delicious",
+      "ipa": "/dɪˈlɪʃəs/",
+      "pronunciation_uz": "dilishes",
+      "uz": "mazali",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Review: food and drink",
+      "example_en": "The soup is delicious.",
+      "example_uz": "Sho'rva mazali.",
+      "collocations": "a delicious meal",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A couple orders dinner in a restaurant.",
+    "context_uz": "Er-xotin restoranda kechki ovqat buyurtma qilmoqda.",
+    "speakers": [
+      {
+        "name": "Waiter",
+        "role": "waiter"
+      },
+      {
+        "name": "Ali",
+        "role": "guest"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Waiter",
+        "en": "Good evening. A table for two?",
+        "uz": "Xayrli kech. Ikki kishilik stolmi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Ali",
+        "en": "Yes, please. Can we see the menu?",
+        "uz": "Ha, iltimos. Menyuni ko'rsak bo'ladimi?"
+      },
+      {
+        "line": 3,
+        "speaker": "Waiter",
+        "en": "Of course. Are you ready to order?",
+        "uz": "Albatta. Buyurtma berishga tayyormisiz?"
+      },
+      {
+        "line": 4,
+        "speaker": "Ali",
+        "en": "Yes. A bowl of soup and a salad for the starter.",
+        "uz": "Ha. Birinchi taomga bir kosa sho'rva va salat."
+      },
+      {
+        "line": 5,
+        "speaker": "Waiter",
+        "en": "And for the main course?",
+        "uz": "Asosiy taomga-chi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Ali",
+        "en": "Chicken and rice, please. And some water.",
+        "uz": "Tovuq va guruch, iltimos. Va suv ham."
+      },
+      {
+        "line": 7,
+        "speaker": "Waiter",
+        "en": "Would you like any dessert?",
+        "uz": "Shirinlik xohlaysizmi?"
+      },
+      {
+        "line": 8,
+        "speaker": "Ali",
+        "en": "Yes, a piece of cake. The food is delicious!",
+        "uz": "Ha, bir bo'lak tort. Ovqat mazali!"
+      }
+    ],
+    "key_expressions": [
+      "A table for two, please.",
+      "I'd like ...",
+      "Can I have the bill, please?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "How many people are at the table?",
+        "answer": "Two."
+      },
+      {
+        "q": "What is the main course?",
+        "answer": "Chicken and rice."
+      },
+      {
+        "q": "What does Ali have for dessert?",
+        "answer": "A piece of cake."
+      }
+    ],
+    "shadowing_task": "Say: I'd like ... for the starter / main course."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G039",
+      "pattern": "I'd like + a/an/some + food; a ... of; Would you like any ...?",
+      "explanation_uz": "Restoranda buyurtma berish uchun I'd like ... (Men ... xohlayman) ishlatiladi. U 'I want' dan muloyimroq. Ot turiga qarab: sanaladigan birlik - a/an (a salad), sanalmaydigan - some (some water), o'lchov - a bowl of soup. Taklifda some, so'rovda any: Would you like any dessert? Hisob so'rash: Can I have the bill, please? Muloyimlik uchun 'please' va 'thank you' ni unutmang.",
+      "forms": {
+        "positive": "I'd like a salad.",
+        "negative": "I don't want any dessert.",
+        "question": "Would you like any dessert?"
+      },
+      "examples": [
+        {
+          "en": "I'd like some water.",
+          "uz": "Menga suv bo'lsa."
+        },
+        {
+          "en": "I'd like a bowl of soup.",
+          "uz": "Menga bir kosa sho'rva bo'lsa."
+        },
+        {
+          "en": "Would you like any dessert?",
+          "uz": "Shirinlik xohlaysizmi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I want water.",
+          "correct": "I'd like some water.",
+          "note_uz": "Restoranda I'd like muloyimroq."
+        },
+        {
+          "incorrect": "I'd like a rice.",
+          "correct": "I'd like some rice.",
+          "note_uz": "rice sanalmaydi."
+        },
+        {
+          "incorrect": "Can I have bill?",
+          "correct": "Can I have the bill?",
+          "note_uz": "the bill - aniq hisob."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Order a salad politely.",
+          "answer": "I'd like a salad, please."
+        },
+        {
+          "prompt": "Ask for water politely.",
+          "answer": "Can I have some water, please?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Waiter: Are you ready to order? Guest: Yes, I'd like a salad for the starter. Waiter: And for the main course? Guest: Fish and potatoes, please. Waiter: Anything to drink? Guest: A glass of juice, please. Waiter: Would you like any dessert? Guest: No, thank you. Can I have the bill, please?",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U05_L07_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What is the starter?",
+        "options": [
+          "a salad",
+          "cheese",
+          "soup",
+          "an egg"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Birinchi taom - salat."
+      },
+      {
+        "q": "What does the guest drink?",
+        "options": [
+          "some water",
+          "a glass of juice",
+          "a cup of tea",
+          "coffee"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Bir stakan sharbat."
+      },
+      {
+        "q": "Does the guest want dessert?",
+        "options": [
+          "Yes, fruit",
+          "Yes, tea",
+          "No",
+          "Yes, cake"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Yo'q, rahmat."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Are you ready to order?",
+        "uz": "Buyurtma berishga tayyormisiz?"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "A table for two, please.",
+      "I'd like a salad.",
+      "Can I see the menu?",
+      "The food is delicious!",
+      "Can I have the bill, please?"
+    ],
+    "pronunciation_focus": "'delicious' - 'di-LI-shes'. 'dessert' - 'di-ZERT' (desert emas!). 'I'd like' - 'ayd layk'.",
+    "question_answer": [
+      {
+        "q": "Are you ready to order?",
+        "model_answer": "Yes, I'd like ..."
+      },
+      {
+        "q": "Would you like any dessert?",
+        "model_answer": "Yes, please. / No, thank you."
+      }
+    ],
+    "sentence_construction": [
+      "Order a starter, a main course and a drink.",
+      "Ask for the bill politely."
+    ],
+    "short_monologue": "Describe your favourite meal in a restaurant (6 sentences).",
+    "ai_tutor_conversation": "The AI tutor is a waiter. Order a full meal."
+  },
+  "reading": {
+    "title": "Dinner Out",
+    "text_en": "On Friday Nargiza and her husband go to a restaurant. They have a table near the window. Nargiza orders a salad and chicken with rice. Her husband likes fish, so he orders fish and potatoes. They drink some water. For dessert they have a piece of cake. The food is delicious and they leave a small tip.",
+    "text_uz": "Juma kuni Nargiza va uning eri restoranga boradi. Ularning stoli deraza yonida. Nargiza salat va guruchli tovuq buyurtma qiladi. Eriga baliq yoqadi, shuning uchun baliq va kartoshka buyurtma qiladi. Ular suv ichadi. Shirinlikka bir bo'lak tort yeyishadi. Ovqat mazali, ular kichik choy puli qoldirishadi.",
+    "key_vocabulary": [
+      "window",
+      "tip",
+      "leave"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A dinner in a restaurant."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does Nargiza order?",
+        "answer": "A salad and chicken with rice."
+      },
+      {
+        "q": "What does her husband order?",
+        "answer": "Fish and potatoes."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Do they like the food?",
+        "answer": "Yes, they do."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U05_L07_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Restoranda nima buyurtma qilishingiz haqida 6 jumla yozing.",
+    "model_answer": "I'd like a salad for the starter. I'd like chicken and rice for the main course. I'd like some water. I'd like a piece of cake for dessert. The food is delicious. Can I have the bill, please?",
+    "assessment_criteria": [
+      "Uses I'd like",
+      "Uses some/a/an correctly"
+    ],
+    "common_mistakes": [
+      "I want water",
+      "I'd like a rice"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U05_L07_MC1",
+        "q": "I'd like ___ water.",
+        "options": [
+          "some",
+          "two",
+          "a",
+          "an"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "water sanalmaydi."
+      },
+      {
+        "id": "A1_U05_L07_MC2",
+        "q": "Would you like ___ dessert?",
+        "options": [
+          "an",
+          "any",
+          "a",
+          "are"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "savolda any."
+      },
+      {
+        "id": "A1_U05_L07_MC3",
+        "q": "I'd like a ___ of soup.",
+        "options": [
+          "kilo",
+          "piece of",
+          "bowl",
+          "bowls"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "a bowl of soup."
+      },
+      {
+        "id": "A1_U05_L07_MC4",
+        "q": "Can I have ___ bill?",
+        "options": [
+          "any",
+          "some",
+          "a lot",
+          "the"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "the bill."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U05_L07_FB1",
+        "sentence": "I'd like ____ salad.",
+        "answer": "a",
+        "explanation_uz": "salad - sanaladi."
+      },
+      {
+        "id": "A1_U05_L07_FB2",
+        "sentence": "I'd like ____ rice.",
+        "answer": "some",
+        "explanation_uz": "rice - sanalmaydi."
+      },
+      {
+        "id": "A1_U05_L07_FB3",
+        "sentence": "Can I have the ____, please?",
+        "answer": "bill",
+        "explanation_uz": "Hisobni so'rash."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U05_L07_SB1",
+        "words": [
+          "like",
+          "I'd",
+          "a",
+          "salad",
+          "."
+        ],
+        "answer": "I'd like a salad.",
+        "explanation_uz": "I'd like + a/an + ot."
+      },
+      {
+        "id": "A1_U05_L07_SB2",
+        "words": [
+          "the",
+          "I",
+          "Can",
+          "bill",
+          "have",
+          "?"
+        ],
+        "answer": "Can I have the bill?",
+        "explanation_uz": "Can I have + the + ot?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U05_L07_TR1",
+        "direction": "en-uz",
+        "source": "A table for two, please.",
+        "answer": "Ikki kishilik stol, iltimos."
+      },
+      {
+        "id": "A1_U05_L07_TR2",
+        "direction": "uz-en",
+        "source": "Menyuni ko'rsam bo'ladimi?",
+        "answer": "Can I see the menu?"
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U05_L07_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va mehmon buyurtmasini yozing."
+    },
+    "speaking_task": {
+      "id": "A1_U05_L07_ST1",
+      "instruction_uz": "Restoranda buyurtma bering."
+    },
+    "writing_task": {
+      "id": "A1_U05_L07_WT1",
+      "instruction_uz": "Restoran dialogini yozing (6 qator).",
+      "model_answer": "Waiter: Are you ready to order? Guest: I'd like soup. Waiter: And to drink? Guest: Some water, please. Waiter: Dessert? Guest: No, thank you."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U05_L07_RP1",
+      "scenario": "Restaurant",
+      "ai_role": "Waiter",
+      "learner_role": "You",
+      "goal": "Order a full meal",
+      "useful_expressions": [
+        "A table for two.",
+        "I'd like ...",
+        "Can I have the bill?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Orders 3 courses",
+        "Uses I'd like"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U05_L07_RP2",
+      "scenario": "Café",
+      "ai_role": "Waiter",
+      "learner_role": "You",
+      "goal": "Order a snack and drink",
+      "useful_expressions": [
+        "A cup of ...",
+        "A piece of ...",
+        "That's all."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Uses a ... of",
+        "Polite"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "menu",
+      "order",
+      "starter",
+      "main course",
+      "dessert",
+      "chicken",
+      "salad",
+      "bill",
+      "table",
+      "delicious"
+    ],
+    "main_grammar": "I'd like + a/an/some/a ... of; Would you like any ...?",
+    "useful_expressions": [
+      "I'd like ...",
+      "Can I have the bill?",
+      "Would you like any dessert?"
+    ],
+    "checklist": [
+      "I can order a meal",
+      "I can use a/an/some/any",
+      "I can ask for the bill"
+    ]
+  },
+  "homework": [
+    "Review all Unit 5 vocabulary.",
+    "Write a restaurant dialogue.",
+    "Role-play ordering a meal with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-05"
+  },
+  "content_version": "0.1.0"
+}

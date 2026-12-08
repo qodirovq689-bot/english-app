@@ -1,0 +1,755 @@
+{
+  "lesson_id": "B1_U06_L04",
+  "level": "B1",
+  "unit_id": "B1_U06",
+  "lesson_number": 4,
+  "title_en": "Could You Tell Me the Platform?",
+  "title_uz": "Perronni ayta olasizmi?",
+  "duration_minutes": 12,
+  "topic": "Travel enquiries",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: travel enquiries",
+      "uz": "Grammatikani qo'llash: travel enquiries"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B1_U06_L03"
+  ],
+  "communication_outcome": "You can talk and write about: travel enquiries.",
+  "vocabulary": [
+    {
+      "vocab_id": "B1_U06_L04_V01",
+      "en": "platform",
+      "ipa": "/ˈplætfɔːm/",
+      "pronunciation_uz": "platfoom",
+      "uz": "perron",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Travel enquiries",
+      "example_en": "The train leaves from platform two.",
+      "example_uz": "Poyezd ikkinchi perrondan jo'naydi.",
+      "collocations": "a station platform",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U06_L04_V02",
+      "en": "departure",
+      "ipa": "/dɪˈpɑːtʃə/",
+      "pronunciation_uz": "dipaachche",
+      "uz": "jo'nash",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Travel enquiries",
+      "example_en": "The departure is at nine.",
+      "example_uz": "Jo'nash to'qqizda.",
+      "collocations": "departure time",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U06_L04_V03",
+      "en": "arrival",
+      "ipa": "/əˈraɪvl/",
+      "pronunciation_uz": "arayvl",
+      "uz": "kelish",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Travel enquiries",
+      "example_en": "What is the arrival time?",
+      "example_uz": "Kelish vaqti qachon?",
+      "collocations": "arrival time",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U06_L04_V04",
+      "en": "single",
+      "ipa": "/ˈsɪŋɡl/",
+      "pronunciation_uz": "singl",
+      "uz": "bir tomonga",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Travel enquiries",
+      "example_en": "A single ticket, please.",
+      "example_uz": "Bir tomonga chipta, iltimos.",
+      "collocations": "a single ticket",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U06_L04_V05",
+      "en": "return",
+      "ipa": "/rɪˈtɜːn/",
+      "pronunciation_uz": "ritoon",
+      "uz": "borib-kelish",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Travel enquiries",
+      "example_en": "A return ticket, please.",
+      "example_uz": "Borib-kelish chipta, iltimos.",
+      "collocations": "a return ticket",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U06_L04_V06",
+      "en": "connection",
+      "ipa": "/kəˈnekʃn/",
+      "pronunciation_uz": "kenekshn",
+      "uz": "ulanish (reys)",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Travel enquiries",
+      "example_en": "I have a connection.",
+      "example_uz": "Menda ulanuvchi reys bor.",
+      "collocations": "miss a connection",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U06_L04_V07",
+      "en": "delay",
+      "ipa": "/dɪˈleɪ/",
+      "pronunciation_uz": "dilei",
+      "uz": "kechikish",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Travel enquiries",
+      "example_en": "There is a delay.",
+      "example_uz": "Kechikish bor.",
+      "collocations": "a long delay",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U06_L04_V08",
+      "en": "timetable",
+      "ipa": "/ˈtaɪmteɪbl/",
+      "pronunciation_uz": "taymteybl",
+      "uz": "jadval",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Travel enquiries",
+      "example_en": "Check the timetable.",
+      "example_uz": "Jadvalni tekshiring.",
+      "collocations": "a bus timetable",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U06_L04_V09",
+      "en": "seat",
+      "ipa": "/siːt/",
+      "pronunciation_uz": "siit",
+      "uz": "o'rindiq",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Travel enquiries",
+      "example_en": "Is this seat free?",
+      "example_uz": "Bu o'rindiq bo'shmi?",
+      "collocations": "reserve a seat",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U06_L04_V10",
+      "en": "luggage",
+      "ipa": "/ˈlʌɡɪdʒ/",
+      "pronunciation_uz": "lagij",
+      "uz": "bagaj",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Travel enquiries",
+      "example_en": "Where can I leave my luggage?",
+      "example_uz": "Bagajni qayerga qoldirsam bo'ladi?",
+      "collocations": "hand luggage",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U06_L04_V11",
+      "en": "gate",
+      "ipa": "/ɡeɪt/",
+      "pronunciation_uz": "geyt",
+      "uz": "chiqish eshigi",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Travel enquiries",
+      "example_en": "Which gate is it?",
+      "example_uz": "U qaysi eshik?",
+      "collocations": "boarding gate",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U06_L04_V12",
+      "en": "cancel",
+      "ipa": "/ˈkænsl/",
+      "pronunciation_uz": "kensl",
+      "uz": "bekor qilmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Travel enquiries",
+      "example_en": "The flight was cancelled.",
+      "example_uz": "Reys bekor qilindi.",
+      "collocations": "cancel a flight",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A traveller asks at a station information desk.",
+    "context_uz": "Sayohatchi bekat ma'lumot peshtaxtasida so'raydi.",
+    "speakers": [
+      {
+        "name": "Clerk",
+        "role": "information clerk"
+      },
+      {
+        "name": "Nina",
+        "role": "traveller"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Nina",
+        "en": "Excuse me. Could you tell me which platform the train to Bukhara leaves from?",
+        "uz": "Kechirasiz. Buxoroga poyezd qaysi perrondan jo'nashini ayta olasizmi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Clerk",
+        "en": "Platform four. It leaves at ten past two.",
+        "uz": "To'rtinchi perron. U ikkidan o'n daqiqa o'tganda jo'naydi."
+      },
+      {
+        "line": 3,
+        "speaker": "Nina",
+        "en": "Do you know whether it's delayed?",
+        "uz": "U kechikkanmi, bilasizmi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Clerk",
+        "en": "No, it's on time. Do you have a ticket?",
+        "uz": "Yo'q, o'z vaqtida. Chiptangiz bormi?"
+      },
+      {
+        "line": 5,
+        "speaker": "Nina",
+        "en": "Not yet. Can you tell me how much a return ticket costs?",
+        "uz": "Hali yo'q. Borib-kelish chipta qancha turishini ayta olasizmi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Nina",
+        "en": "And could you tell me where I can leave my luggage?",
+        "uz": "Bagajimni qayerga qoldirishimni ham ayta olasizmi?"
+      }
+    ],
+    "key_expressions": [
+      "Which platform does it leave from?",
+      "It's on time.",
+      "Where can I leave my luggage?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Which platform?",
+        "answer": "Four."
+      },
+      {
+        "q": "Is the train delayed?",
+        "answer": "No."
+      },
+      {
+        "q": "What does Nina want to leave?",
+        "answer": "Her luggage."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B1_G204",
+      "pattern": "Indirect questions about times, platforms and prices",
+      "explanation_uz": "Sayohat savollari: Do you know which platform the train to Samarkand leaves from? Could you tell me what time the next bus is? Can you tell me whether this train stops at Bukhara? Preposition gap oxirida: which platform it leaves from.",
+      "forms": {
+        "positive": "I'd like to know what time the train leaves.",
+        "negative": "I don't know which platform it leaves from.",
+        "question": "Could you tell me when the next bus is?"
+      },
+      "examples": [
+        {
+          "en": "Could you tell me which platform the train leaves from?",
+          "uz": "Poyezd qaysi perrondan jo'nashini ayta olasizmi?"
+        },
+        {
+          "en": "Do you know what time the next bus is?",
+          "uz": "Keyingi avtobus soat nechadaligini bilasizmi?"
+        },
+        {
+          "en": "Can you tell me whether this train stops at Bukhara?",
+          "uz": "Bu poyezd Buxoroda to'xtashini ayta olasizmi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Do you know which platform does it leave from?",
+          "correct": "Do you know which platform it leaves from?",
+          "note_uz": "do yo'q."
+        },
+        {
+          "incorrect": "Could you tell me what time is the bus?",
+          "correct": "Could you tell me what time the bus is?",
+          "note_uz": "tartib."
+        },
+        {
+          "incorrect": "Can you tell me does it stop?",
+          "correct": "Can you tell me whether it stops?",
+          "note_uz": "whether."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "platform / which / know / do / from / leaves / you / it",
+          "answer": "Do you know which platform it leaves from?"
+        },
+        {
+          "prompt": "next / when / bus / is / the / tell / me / you / could",
+          "answer": "Could you tell me when the next bus is?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Excuse me, do you know if this bus goes to the airport? B: Yes, it does. It leaves every twenty minutes. A: Could you tell me how long the journey takes? B: About forty minutes.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B1_audio_p02_a.zip",
+      "file": "B1_U06_L04_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Goes to?",
+        "options": [
+          "Market",
+          "Airport",
+          "Station",
+          "Hotel"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "airport."
+      },
+      {
+        "q": "Every?",
+        "options": [
+          "Hour",
+          "Day",
+          "Twenty minutes",
+          "Five minutes"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "twenty."
+      },
+      {
+        "q": "Journey?",
+        "options": [
+          "Ten",
+          "Day",
+          "One hour",
+          "Forty minutes"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "forty."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Could you tell me which platform the train leaves from?",
+        "uz": "Poyezd qaysi perrondan jo'nashini ayta olasizmi?"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Excuse me. Could you tell me which platform the train to Bukhara leaves from?",
+      "Could you tell me which platform it leaves from?",
+      "Do you know what time the next bus is?"
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "Which platform?",
+        "model_answer": "Four."
+      },
+      {
+        "q": "Is the train delayed?",
+        "model_answer": "No."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: ask travel questions politely"
+  },
+  "reading": {
+    "title": "Travelling Smoothly",
+    "text_en": "Travelling in another country is easier when you know how to ask questions. At a station, you might say: 'Could you tell me which platform the train leaves from?' At an airport: 'Do you know which gate the flight to Dubai is?' If something goes wrong, stay calm and ask: 'Can you tell me what I should do now?' Most staff are very helpful if you are polite. It also helps to learn a few useful phrases before you leave, such as Excuse me, could you repeat that, please? If you do not understand the answer, you can ask the person to speak more slowly. Travellers who try to speak the local language often receive a warm welcome.",
+    "text_uz": "Boshqa mamlakatda sayohat savol berishni bilsangiz osonroq. Bekatda: 'Poyezd qaysi perrondan jo'nashini ayta olasizmi?' Aeroportda: 'Dubayga reys qaysi eshikdan ekanini bilasizmi?' Biror narsa noto'g'ri ketsa, xotirjam bo'ling va so'rang: 'Endi nima qilishim kerakligini ayta olasizmi?' Muloyim bo'lsangiz, ko'p xodimlar juda yordamchi. Ketishdan oldin bir nechta foydali iborani o'rganib olish ham yordam beradi, masalan Kechirasiz, buni takrorlay olasizmi? Agar javobni tushunmasangiz, odamdan sekinroq gapirishni so'rashingiz mumkin. Mahalliy tilda gapirishga harakat qilgan sayyohlar ko'pincha iliq kutib olinadi.",
+    "key_vocabulary": [
+      "smoothly",
+      "gate",
+      "helpful"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Travelling Smoothly"
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Easier.",
+        "answer": "Platform."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Gate.",
+        "answer": "Polite."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B1_reading_v2_p03.zip",
+      "file": "B1_U06_L04_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 8 indirect questions for a station or airport.",
+    "model_answer": "Could you tell me which platform the train leaves from? Do you know what time the next bus is? Can you tell me whether the flight is delayed? Could you tell me where I can buy a ticket? Do you know how much a return ticket costs? Could you tell me which gate I should go to? Do you know if there is a café nearby? Can you tell me where I can leave my luggage?",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "Do you know which platform does it leave from?",
+      "Could you tell me what time is the bus?"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B1_U06_L04_MC1",
+        "q": "Do you know which platform it ___ from?",
+        "options": [
+          "leaving",
+          "leaves",
+          "leave it",
+          "does leave"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "leaves."
+      },
+      {
+        "id": "B1_U06_L04_MC2",
+        "q": "Could you tell me what time the bus ___?",
+        "options": [
+          "is it",
+          "does",
+          "is",
+          "are"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "is."
+      },
+      {
+        "id": "B1_U06_L04_MC3",
+        "q": "Can you tell me ___ it stops?",
+        "options": [
+          "what",
+          "do",
+          "does",
+          "whether"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "whether."
+      },
+      {
+        "id": "B1_U06_L04_MC4",
+        "q": "Could you tell me where I ___ buy a ticket?",
+        "options": [
+          "can",
+          "am",
+          "can I",
+          "do"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "can."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B1_U06_L04_FB1",
+        "sentence": "Do you know which platform it ____ from?",
+        "answer": "leaves",
+        "explanation_uz": "leaves."
+      },
+      {
+        "id": "B1_U06_L04_FB2",
+        "sentence": "Could you tell me what time it ____?",
+        "answer": "starts",
+        "explanation_uz": "starts."
+      },
+      {
+        "id": "B1_U06_L04_FB3",
+        "sentence": "A ____ ticket, please.",
+        "answer": "return",
+        "explanation_uz": "return."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B1_U06_L04_SB1",
+        "words": [
+          "Could",
+          "you",
+          "tell",
+          "me",
+          "when",
+          "the",
+          "next",
+          "bus",
+          "is",
+          "?"
+        ],
+        "answer": "Could you tell me when the next bus is?",
+        "explanation_uz": "when"
+      },
+      {
+        "id": "B1_U06_L04_SB2",
+        "words": [
+          "Do",
+          "you",
+          "know",
+          "which",
+          "gate",
+          "it",
+          "is",
+          "?"
+        ],
+        "answer": "Do you know which gate it is?",
+        "explanation_uz": "which"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B1_U06_L04_TR1",
+        "direction": "en-uz",
+        "source": "The train is delayed.",
+        "answer": "Poyezd kechikdi."
+      },
+      {
+        "id": "B1_U06_L04_TR2",
+        "direction": "uz-en",
+        "source": "Bagajimni qayerga qoldirsam bo'ladi?",
+        "answer": "Where can I leave my luggage?"
+      }
+    ],
+    "listening_task": {
+      "id": "B1_U06_L04_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B1_U06_L04_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B1_U06_L04_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Could you tell me which platform the train leaves from? Do you know what time the next bus is? Can you tell me whether the flight is delayed? Could you tell me where I can buy a ticket? Do you know how much a return ticket costs? Could you tell me which gate I should go to? Do you know if there is a café nearby? Can you tell me where I can leave my luggage?."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B1_U06_L04_RP1",
+      "scenario": "Station",
+      "ai_role": "Clerk",
+      "learner_role": "You",
+      "goal": "Ask about a train",
+      "useful_expressions": [
+        "Could you tell me which platform ...?",
+        "Do you know whether ...?",
+        "How much ...?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 indirect questions",
+        "polite"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B1_U06_L04_RP2",
+      "scenario": "Airport",
+      "ai_role": "Staff",
+      "learner_role": "You",
+      "goal": "Ask about a flight",
+      "useful_expressions": [
+        "Do you know which gate ...?",
+        "Can you tell me if ...?",
+        "Thank you"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "2 questions",
+        "thanks"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "platform",
+      "departure",
+      "arrival",
+      "single",
+      "return",
+      "connection",
+      "delay",
+      "timetable",
+      "seat",
+      "luggage",
+      "gate",
+      "cancel"
+    ],
+    "main_grammar": "Indirect questions about travel information.",
+    "useful_expressions": [
+      "Could you tell me which platform it leaves from?",
+      "Do you know what time the next bus is?",
+      "Can you tell me whether it stops?"
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

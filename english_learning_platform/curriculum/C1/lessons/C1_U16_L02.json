@@ -1,0 +1,759 @@
+{
+  "lesson_id": "C1_U16_L02",
+  "level": "C1",
+  "unit_id": "C1_U16",
+  "lesson_number": 2,
+  "title_en": "Reviewing Works",
+  "title_uz": "Asarlarni taqriz qilish",
+  "duration_minutes": 12,
+  "topic": "reviewing books and films",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: reviewing books and films",
+      "uz": "Grammatikani qo'llash: reviewing books and films"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U16_L01"
+  ],
+  "communication_outcome": "You can talk and write about: reviewing books and films.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U16_L02_V01",
+      "en": "plot",
+      "ipa": "/plɒt/",
+      "pronunciation_uz": "plot",
+      "uz": "syujet",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reviewing books and films",
+      "example_en": "A complex plot.",
+      "example_uz": "Murakkab syujet.",
+      "collocations": "plot twist",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L02_V02",
+      "en": "protagonist",
+      "ipa": "/prəˈtæɡənɪst/",
+      "pronunciation_uz": "pretagenist",
+      "uz": "bosh qahramon",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reviewing books and films",
+      "example_en": "The protagonist.",
+      "example_uz": "Bosh qahramon.",
+      "collocations": "flawed protagonist",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L02_V03",
+      "en": "narrative",
+      "ipa": "/ˈnærətɪv/",
+      "pronunciation_uz": "naretiv",
+      "uz": "hikoya",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reviewing books and films",
+      "example_en": "A gripping narrative.",
+      "example_uz": "Qiziqarli hikoya.",
+      "collocations": "narrative voice",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L02_V04",
+      "en": "pacing",
+      "ipa": "/ˈpeɪsɪŋ/",
+      "pronunciation_uz": "peysing",
+      "uz": "sur'at",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reviewing books and films",
+      "example_en": "Uneven pacing.",
+      "example_uz": "Notekis sur'at.",
+      "collocations": "slow pacing",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L02_V05",
+      "en": "explore",
+      "ipa": "/ɪkˈsplɔː/",
+      "pronunciation_uz": "iksploo",
+      "uz": "o'rganmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "reviewing books and films",
+      "example_en": "Explore a theme.",
+      "example_uz": "Mavzuni o'rganmoq.",
+      "collocations": "explore the idea",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L02_V06",
+      "en": "centre on",
+      "ipa": "/ˈsentə ɒn/",
+      "pronunciation_uz": "sente on",
+      "uz": "markazida bo'lmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "reviewing books and films",
+      "example_en": "Centre on a family.",
+      "example_uz": "Oila markazida.",
+      "collocations": "centres on",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L02_V07",
+      "en": "fall short",
+      "ipa": "/fɔːl ʃɔːt/",
+      "pronunciation_uz": "fool shoot",
+      "uz": "yetib bormaslik",
+      "part_of_speech": "phrase",
+      "level": "C1",
+      "topic": "reviewing books and films",
+      "example_en": "Fall short of hopes.",
+      "example_uz": "Umidlarga yetmaslik.",
+      "collocations": "fall short of",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L02_V08",
+      "en": "live up to",
+      "ipa": "/lɪv ʌp tuː/",
+      "pronunciation_uz": "liv ap tu",
+      "uz": "oqlamoq",
+      "part_of_speech": "phrase",
+      "level": "C1",
+      "topic": "reviewing books and films",
+      "example_en": "Live up to the hype.",
+      "example_uz": "Shov-shuvni oqlamoq.",
+      "collocations": "live up to expectations",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L02_V09",
+      "en": "spoiler",
+      "ipa": "/ˈspɔɪlə/",
+      "pronunciation_uz": "spoyle",
+      "uz": "spoyler",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reviewing books and films",
+      "example_en": "Avoid spoilers.",
+      "example_uz": "Spoylerdan qoching.",
+      "collocations": "spoiler alert",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L02_V10",
+      "en": "verdict",
+      "ipa": "/ˈvɜːdɪkt/",
+      "pronunciation_uz": "veedikt",
+      "uz": "hukm",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reviewing books and films",
+      "example_en": "The final verdict.",
+      "example_uz": "Yakuniy hukm.",
+      "collocations": "deliver a verdict",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L02_V11",
+      "en": "recommend",
+      "ipa": "/ˌrekəˈmend/",
+      "pronunciation_uz": "rekemend",
+      "uz": "tavsiya qilmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "reviewing books and films",
+      "example_en": "Highly recommend.",
+      "example_uz": "Qattiq tavsiya qilaman.",
+      "collocations": "strongly recommend",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L02_V12",
+      "en": "gripping",
+      "ipa": "/ˈɡrɪpɪŋ/",
+      "pronunciation_uz": "griping",
+      "uz": "qiziqarli",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "reviewing books and films",
+      "example_en": "A gripping thriller.",
+      "example_uz": "Qiziqarli triller.",
+      "collocations": "utterly gripping",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A blogger and an editor plan a book review.",
+    "context_uz": "Bloger va muharrir kitob taqrizini rejalashtiradi.",
+    "speakers": [
+      {
+        "name": "Editor",
+        "role": "editor"
+      },
+      {
+        "name": "Kira",
+        "role": "blogger"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Kira",
+        "en": "The novel follows a young doctor in a remote village.",
+        "uz": "Roman chekka qishloqdagi yosh shifokorni kuzatadi."
+      },
+      {
+        "line": 2,
+        "speaker": "Editor",
+        "en": "Good. Present tense, and no spoilers. Now evaluate.",
+        "uz": "Yaxshi. Hozirgi zamon va spoylersiz. Endi baholang."
+      },
+      {
+        "line": 3,
+        "speaker": "Kira",
+        "en": "The narrative is gripping, though the pacing slows in the middle.",
+        "uz": "Hikoya qiziqarli, garchi o'rtada sur'at sekinlashadi."
+      },
+      {
+        "line": 4,
+        "speaker": "Editor",
+        "en": "Add the theme: it explores isolation.",
+        "uz": "Mavzuni qo'shing: u yolg'izlikni o'rganadi."
+      },
+      {
+        "line": 5,
+        "speaker": "Kira",
+        "en": "It falls short of her first book but is well worth reading.",
+        "uz": "U uning birinchi kitobidan past, lekin o'qishga arziydi."
+      },
+      {
+        "line": 6,
+        "speaker": "Editor",
+        "en": "That's a balanced verdict. Recommend it to readers of quiet fiction.",
+        "uz": "Bu muvozanatli hukm. Tinch badiiy adabiyot ixlosmandlariga tavsiya qiling."
+      }
+    ],
+    "key_expressions": [
+      "The novel follows a young doctor in a remote village.",
+      "The narrative is gripping, though the pacing slows in the middle.",
+      "It falls short of her first book but is well worth reading."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Whom does the novel follow?",
+        "answer": "A young doctor."
+      },
+      {
+        "q": "What slows?",
+        "answer": "The pacing."
+      },
+      {
+        "q": "Verdict?",
+        "answer": "Well worth reading."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G666",
+      "pattern": "review structure: brief summary without spoilers, evaluation of key elements (plot, character, style), comparison, recommendation; present tense for plot",
+      "explanation_uz": "Taqriz tuzilmasi: qisqa mazmun (hozirgi zamon, spoilersiz), baholash (syujet, qahramon, uslub), taqqoslash, tavsiya. Frazalar: centres on, follows, explores, falls short of, is well worth reading.",
+      "forms": {
+        "positive": "The novel explores the theme of memory.",
+        "negative": "The film does not live up to the hype.",
+        "question": "Would you recommend it to a friend?"
+      },
+      "examples": [
+        {
+          "en": "The novel follows a young doctor.",
+          "uz": "Roman yosh shifokorni kuzatadi."
+        },
+        {
+          "en": "The film falls short of its ambition.",
+          "uz": "Film o'z intilishidan past qoladi."
+        },
+        {
+          "en": "It is well worth reading.",
+          "uz": "Uni o'qishga arziydi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "The novel followed a doctor.",
+          "correct": "The novel follows a doctor.",
+          "note_uz": "present."
+        },
+        {
+          "incorrect": "It falls short its ambition.",
+          "correct": "It falls short of its ambition.",
+          "note_uz": "of."
+        },
+        {
+          "incorrect": "It is worth to read.",
+          "correct": "It is worth reading.",
+          "note_uz": "-ing."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "follows / novel / the / doctor / a",
+          "answer": "the novel follows a doctor"
+        },
+        {
+          "prompt": "short / falls / it / of / ambition / its",
+          "answer": "it falls short of its ambition"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Good. Present tense, and no spoilers. Now evaluate. Add the theme: it explores isolation. That's a balanced verdict. Recommend it to readers of quiet fiction.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p04_a.zip",
+      "file": "C1_U16_L02_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Follows?",
+        "options": [
+          "A king",
+          "A chef",
+          "A pilot",
+          "A doctor"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "doctor."
+      },
+      {
+        "q": "Slows?",
+        "options": [
+          "Pacing",
+          "Story",
+          "Cover",
+          "Title"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "pacing."
+      },
+      {
+        "q": "Theme?",
+        "options": [
+          "War",
+          "Isolation",
+          "Food",
+          "Sport"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "isolation."
+      },
+      {
+        "q": "Verdict?",
+        "options": [
+          "Burn",
+          "Avoid",
+          "Worth reading",
+          "Ignore"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "worth."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "The novel follows a young doctor.",
+        "uz": "Roman yosh shifokorni kuzatadi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "The novel follows a young doctor in a remote village.",
+      "The novel follows ...",
+      "It explores ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "Whom does the novel follow?",
+        "model_answer": "A young doctor."
+      },
+      {
+        "q": "What slows?",
+        "model_answer": "The pacing."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: write a review"
+  },
+  "reading": {
+    "title": "Writing a Review",
+    "text_en": "A good review informs and judges. It opens with a brief summary in the present tense, avoiding spoilers, then evaluates plot, characters and style with specific evidence. Verbs such as follows, centres on and explores describe the work, while falls short of and lives up to give the verdict. A concluding recommendation tells readers who will enjoy it, so that the review remains useful. A reviewer should also acknowledge the creator's intentions, judging the work by what it sets out to achieve rather than by what the reviewer might have preferred. Balanced praise and criticism, supported by short and relevant examples, will make the opinion more persuasive and more trusted by readers.",
+    "text_uz": "Yaxshi taqriz xabar beradi va baholaydi. U hozirgi zamonda qisqa mazmun bilan, spoylersiz boshlanadi, so'ng syujet, qahramonlar va uslubni aniq dalil bilan baholaydi. Follows, centres on va explores kabi fe'llar asarni tasvirlaydi, falls short of va lives up to hukm beradi. Yakuniy tavsiya kimga yoqishini aytadi, shunda taqriz foydali bo'lib qoladi. Sharhlovchi ijodkorning niyatlarini ham e'tirof etishi, asarni o'zi xohlagan narsaga emas, balki u erishmoqchi bo'lgan maqsadga qarab baholashi kerak. Qisqa va tegishli misollar bilan qo'llab-quvvatlangan muvozanatli maqtov va tanqid fikrni ishonarliroq va o'quvchilar nazdida ishonchliroq qiladi.",
+    "key_vocabulary": [
+      "informs",
+      "spoilers",
+      "useful"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Writing a review."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does a review open with?",
+        "answer": "A brief summary."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Which tense is used for plot?",
+        "answer": "Present."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p10.zip",
+      "file": "C1_U16_L02_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write a 5-sentence mini review.",
+    "model_answer": "The novel follows a young doctor. It explores isolation. The narrative is gripping, though the pacing slows. It falls short of her first book. It is well worth reading.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "The novel followed a doctor.",
+      "It falls short its ambition."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U16_L02_MC1",
+        "q": "The novel ___ a doctor.",
+        "options": [
+          "follow",
+          "following",
+          "followed",
+          "follows"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "follows."
+      },
+      {
+        "id": "C1_U16_L02_MC2",
+        "q": "It ___ short of the hype.",
+        "options": [
+          "falls",
+          "fall",
+          "fell to",
+          "falling"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "falls short."
+      },
+      {
+        "id": "C1_U16_L02_MC3",
+        "q": "It is worth ___.",
+        "options": [
+          "to read",
+          "reading",
+          "reads",
+          "read"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "worth -ing."
+      },
+      {
+        "id": "C1_U16_L02_MC4",
+        "q": "It ___ isolation.",
+        "options": [
+          "explored to",
+          "exploring",
+          "explores",
+          "explore"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "explores."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U16_L02_FB1",
+        "sentence": "The novel ____ a doctor. (follows)",
+        "answer": "follows",
+        "explanation_uz": "follows."
+      },
+      {
+        "id": "C1_U16_L02_FB2",
+        "sentence": "It ____ short of hype. (falls)",
+        "answer": "falls",
+        "explanation_uz": "falls."
+      },
+      {
+        "id": "C1_U16_L02_FB3",
+        "sentence": "It is worth ____. (reading)",
+        "answer": "reading",
+        "explanation_uz": "reading."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U16_L02_SB1",
+        "words": [
+          "The",
+          "novel",
+          "follows",
+          "a",
+          "doctor",
+          "."
+        ],
+        "answer": "The novel follows a doctor.",
+        "explanation_uz": "summary"
+      },
+      {
+        "id": "C1_U16_L02_SB2",
+        "words": [
+          "It",
+          "is",
+          "worth",
+          "reading",
+          "."
+        ],
+        "answer": "It is worth reading.",
+        "explanation_uz": "verdict"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U16_L02_TR1",
+        "direction": "en-uz",
+        "source": "It is well worth reading.",
+        "answer": "Uni o'qishga arziydi."
+      },
+      {
+        "id": "C1_U16_L02_TR2",
+        "direction": "uz-en",
+        "source": "Roman yosh shifokorni kuzatadi.",
+        "answer": "The novel follows a young doctor."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U16_L02_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U16_L02_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U16_L02_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "The novel follows a young doctor."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U16_L02_RP1",
+      "scenario": "Blog",
+      "ai_role": "Editor",
+      "learner_role": "You",
+      "goal": "Plan a review",
+      "useful_expressions": [
+        "follows",
+        "explores",
+        "falls short of"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "editorial"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U16_L02_RP2",
+      "scenario": "Blog",
+      "ai_role": "Blogger",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "no spoilers",
+        "verdict",
+        "recommend"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "willing"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "plot",
+      "protagonist",
+      "narrative",
+      "pacing",
+      "explore",
+      "centre on",
+      "fall short",
+      "live up to",
+      "spoiler",
+      "verdict",
+      "recommend",
+      "gripping"
+    ],
+    "main_grammar": "review structure and verbs.",
+    "useful_expressions": [
+      "The novel follows ...",
+      "It explores ...",
+      "It falls short of ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

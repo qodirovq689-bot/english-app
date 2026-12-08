@@ -1,0 +1,731 @@
+{
+  "lesson_id": "A1_U13_L04",
+  "level": "A1",
+  "unit_id": "A1_U13",
+  "lesson_number": 4,
+  "title_en": "What Can You See?",
+  "title_uz": "Siz nimani ko'ra olasiz?",
+  "duration_minutes": 12,
+  "topic": "Can in questions with Wh-",
+  "learning_objectives": [
+    {
+      "en": "Use can with see, hear, find",
+      "uz": "see, hear, find bilan can ishlatish"
+    },
+    {
+      "en": "Ask What/Who/Where can ...?",
+      "uz": "What/Who/Where can ...? deb so'rash"
+    },
+    {
+      "en": "Describe a picture",
+      "uz": "Rasmni tasvirlash"
+    }
+  ],
+  "prerequisites": [
+    "A1_U13_L03"
+  ],
+  "communication_outcome": "You can ask and answer questions about what you can see or hear.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U13_L04_V01",
+      "en": "see",
+      "ipa": "/siː/",
+      "pronunciation_uz": "sii",
+      "uz": "ko'rmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Can in questions with Wh-",
+      "example_en": "I can see a bird.",
+      "example_uz": "Men qush ko'ra olaman.",
+      "collocations": "see a film",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L04_V02",
+      "en": "hear",
+      "ipa": "/hɪə/",
+      "pronunciation_uz": "hiye",
+      "uz": "eshitmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Can in questions with Wh-",
+      "example_en": "I can hear music.",
+      "example_uz": "Men musiqa eshita olaman.",
+      "collocations": "hear a noise",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L04_V03",
+      "en": "find",
+      "ipa": "/faɪnd/",
+      "pronunciation_uz": "faynd",
+      "uz": "topmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Can in questions with Wh-",
+      "example_en": "I can't find my keys.",
+      "example_uz": "Men kalitlarimni topa olmayapman.",
+      "collocations": "find a key",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L04_V04",
+      "en": "bird",
+      "ipa": "/bɜːd/",
+      "pronunciation_uz": "beed",
+      "uz": "qush",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Can in questions with Wh-",
+      "example_en": "The bird can fly.",
+      "example_uz": "Qush ucha oladi.",
+      "collocations": "a small bird",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L04_V05",
+      "en": "fly",
+      "ipa": "/flaɪ/",
+      "pronunciation_uz": "flay",
+      "uz": "uchmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Can in questions with Wh-",
+      "example_en": "Birds can fly.",
+      "example_uz": "Qushlar ucha oladi.",
+      "collocations": "fly high",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L04_V06",
+      "en": "tree",
+      "ipa": "/triː/",
+      "pronunciation_uz": "trii",
+      "uz": "daraxt",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Can in questions with Wh-",
+      "example_en": "I can see a big tree.",
+      "example_uz": "Men katta daraxt ko'ra olaman.",
+      "collocations": "a tall tree",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L04_V07",
+      "en": "window",
+      "ipa": "/ˈwɪndəʊ/",
+      "pronunciation_uz": "vindou",
+      "uz": "deraza",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Can in questions with Wh-",
+      "example_en": "I can see it from the window.",
+      "example_uz": "Men uni derazadan ko'ra olaman.",
+      "collocations": "open the window",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L04_V08",
+      "en": "noise",
+      "ipa": "/nɔɪz/",
+      "pronunciation_uz": "noyz",
+      "uz": "shovqin",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Can in questions with Wh-",
+      "example_en": "I can hear a noise.",
+      "example_uz": "Men shovqin eshita olaman.",
+      "collocations": "a loud noise",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L04_V09",
+      "en": "picture",
+      "ipa": "/ˈpɪktʃə/",
+      "pronunciation_uz": "pikche",
+      "uz": "rasm",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Can in questions with Wh-",
+      "example_en": "I can see a picture.",
+      "example_uz": "Men rasm ko'ra olaman.",
+      "collocations": "in the picture",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L04_V10",
+      "en": "far",
+      "ipa": "/fɑː/",
+      "pronunciation_uz": "faa",
+      "uz": "uzoq",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Can in questions with Wh-",
+      "example_en": "I can't see far.",
+      "example_uz": "Men uzoqni ko'ra olmayman.",
+      "collocations": "very far",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A mother and a child look out of a window.",
+    "context_uz": "Ona va bola derazadan tashqariga qarayapti.",
+    "speakers": [
+      {
+        "name": "Mother",
+        "role": "mother"
+      },
+      {
+        "name": "Child",
+        "role": "child"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Mother",
+        "en": "What can you see from the window?",
+        "uz": "Derazadan nimani ko'rayapsan?"
+      },
+      {
+        "line": 2,
+        "speaker": "Child",
+        "en": "I can see a big tree and a small bird.",
+        "uz": "Men katta daraxt va kichik qush ko'ryapman."
+      },
+      {
+        "line": 3,
+        "speaker": "Mother",
+        "en": "Can you hear the bird?",
+        "uz": "Qushning ovozini eshityapsanmi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Child",
+        "en": "Yes, I can. It can sing very well!",
+        "uz": "Ha. U juda yaxshi kuylay oladi!"
+      },
+      {
+        "line": 5,
+        "speaker": "Mother",
+        "en": "Where can you see the cat?",
+        "uz": "Mushukni qayerda ko'rayapsan?"
+      },
+      {
+        "line": 6,
+        "speaker": "Child",
+        "en": "I can see it under the tree.",
+        "uz": "Men uni daraxt tagida ko'ryapman."
+      },
+      {
+        "line": 7,
+        "speaker": "Mother",
+        "en": "Can you see the dog?",
+        "uz": "Itni ko'rayapsanmi?"
+      },
+      {
+        "line": 8,
+        "speaker": "Child",
+        "en": "No, I can't. It's too far.",
+        "uz": "Yo'q. U juda uzoqda."
+      }
+    ],
+    "key_expressions": [
+      "What can you see?",
+      "I can hear a noise.",
+      "It's too far."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What can the child see?",
+        "answer": "A tree and a bird."
+      },
+      {
+        "q": "Where can he see the cat?",
+        "answer": "Under the tree."
+      },
+      {
+        "q": "Can he see the dog?",
+        "answer": "No, he can't."
+      }
+    ],
+    "shadowing_task": "Say: I can see a big tree and a small bird."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G100",
+      "pattern": "What/Who/Where + can + subject + verb? (What can you see?)",
+      "explanation_uz": "Wh- savol + can: What can you see? Where can I find it? Who can help? Tartib: so'roq so'z + can + ega + fe'l. Faqat 'Who can help?' da ega so'roq so'zning o'zi: Who can help? - I can. Hissiyot fe'llari (see, hear) bilan can ko'pincha ishlatiladi: I can see = Men ko'ryapman (hozir). 'I see a bird' - ishlatilmaydi, 'I can see' deyiladi.",
+      "forms": {
+        "positive": "I can see a bird.",
+        "negative": "I can't hear anything.",
+        "question": "What can you see? Where can I find it?"
+      },
+      "examples": [
+        {
+          "en": "What can you hear?",
+          "uz": "Nimani eshityapsiz?"
+        },
+        {
+          "en": "Where can I find a pen?",
+          "uz": "Ruchkani qayerdan topa olaman?"
+        },
+        {
+          "en": "Who can help me?",
+          "uz": "Kim menga yordam bera oladi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "What you can see?",
+          "correct": "What can you see?",
+          "note_uz": "can + ega."
+        },
+        {
+          "incorrect": "I see a bird now.",
+          "correct": "I can see a bird.",
+          "note_uz": "hozirgi ko'rish uchun can see."
+        },
+        {
+          "incorrect": "Where can I to find it?",
+          "correct": "Where can I find it?",
+          "note_uz": "to yo'q."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "what / can / you / see",
+          "answer": "What can you see?"
+        },
+        {
+          "prompt": "where / can / I / find / pen",
+          "answer": "Where can I find a pen?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: What can you see in the picture? B: I can see a boy and a dog. A: Where can you see the boy? B: He is next to the tree. A: What can you hear? B: I can hear music.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U13_L04_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What can B see?",
+        "options": [
+          "A girl",
+          "A bird",
+          "A cat",
+          "A boy and a dog"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "a boy and a dog."
+      },
+      {
+        "q": "Where is the boy?",
+        "options": [
+          "Next to the tree",
+          "In the car",
+          "At school",
+          "Under the table"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "next to the tree."
+      },
+      {
+        "q": "What can B hear?",
+        "options": [
+          "A noise",
+          "Music",
+          "A bird",
+          "Nothing"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "music."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "next to",
+        "uz": "yonida"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "What can you see?",
+      "I can hear music.",
+      "Where can I find it?",
+      "Who can help me?",
+      "It's too far."
+    ],
+    "pronunciation_focus": "'hear' - hiye. 'bird' - beed, r o'qilmaydi. 'picture' - PIK-che.",
+    "question_answer": [
+      {
+        "q": "What can you see in the picture?",
+        "model_answer": "I can see a dog and a tree."
+      },
+      {
+        "q": "What can you hear?",
+        "model_answer": "I can hear a bird."
+      }
+    ],
+    "sentence_construction": [
+      "Describe a picture with I can see ...",
+      "Ask 3 questions with What/Where can ..."
+    ],
+    "short_monologue": "Describe the view from your window (6 sentences).",
+    "ai_tutor_conversation": "The AI tutor describes a picture. Ask what it can see and where."
+  },
+  "reading": {
+    "title": "View from My Window",
+    "text_en": "I can see a lot from my window. I can see a big tree and some small birds. I can hear them sing in the morning. I can see my neighbour's cat too. It sleeps under the tree. I can't see the river because it's too far.",
+    "text_uz": "Derazamdan ko'p narsa ko'rinadi. Katta daraxt va bir nechta kichik qushni ko'ra olaman. Ertalab ularning kuylashini eshita olaman. Qo'shnimning mushugini ham ko'ra olaman. U daraxt tagida uxlaydi. Daryoni ko'ra olmayman, chunki u juda uzoqda.",
+    "key_vocabulary": [
+      "neighbour",
+      "river",
+      "sleep"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "The view from a window."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What can the writer see?",
+        "answer": "A tree, birds and a cat."
+      },
+      {
+        "q": "What can he hear?",
+        "answer": "Birds singing."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Why can't he see the river?",
+        "answer": "It's too far."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U13_L04_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Derazangizdan ko'rinish haqida 6 gap yozing (I can see/hear).",
+    "model_answer": "I can see a park and a school from my window. I can see many children. I can hear them play. I can see trees and flowers. I can't see the river. It's too far.",
+    "assessment_criteria": [
+      "Uses I can see/hear",
+      "6 sentences"
+    ],
+    "common_mistakes": [
+      "What you can see",
+      "I see now"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U13_L04_MC1",
+        "q": "What ___ you see?",
+        "options": [
+          "are",
+          "does",
+          "do can",
+          "can"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "What can you see?"
+      },
+      {
+        "id": "A1_U13_L04_MC2",
+        "q": "I can ___ a bird.",
+        "options": [
+          "see",
+          "seeing",
+          "sees",
+          "to see"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "can + fe'l."
+      },
+      {
+        "id": "A1_U13_L04_MC3",
+        "q": "Where ___ I find it?",
+        "options": [
+          "do",
+          "can",
+          "am",
+          "does"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Where can I ...?"
+      },
+      {
+        "id": "A1_U13_L04_MC4",
+        "q": "It's ___ far.",
+        "options": [
+          "enough",
+          "so many",
+          "too",
+          "very much"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "too far."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U13_L04_FB1",
+        "sentence": "What ____ you hear?",
+        "answer": "can",
+        "explanation_uz": "What can."
+      },
+      {
+        "id": "A1_U13_L04_FB2",
+        "sentence": "I can ____ a noise.",
+        "answer": "hear",
+        "explanation_uz": "can + hear."
+      },
+      {
+        "id": "A1_U13_L04_FB3",
+        "sentence": "I can't see it. It's ____ far.",
+        "answer": "too",
+        "explanation_uz": "too far."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U13_L04_SB1",
+        "words": [
+          "What",
+          "can",
+          "you",
+          "see",
+          "?"
+        ],
+        "answer": "What can you see?",
+        "explanation_uz": "What can you ...?"
+      },
+      {
+        "id": "A1_U13_L04_SB2",
+        "words": [
+          "I",
+          "can",
+          "hear",
+          "music",
+          "."
+        ],
+        "answer": "I can hear music.",
+        "explanation_uz": "I can + hear."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U13_L04_TR1",
+        "direction": "en-uz",
+        "source": "What can you see?",
+        "answer": "Siz nimani ko'ryapsiz?"
+      },
+      {
+        "id": "A1_U13_L04_TR2",
+        "direction": "uz-en",
+        "source": "Men qushni eshita olaman.",
+        "answer": "I can hear a bird."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U13_L04_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va nimani ko'rish va eshitishni toping."
+    },
+    "speaking_task": {
+      "id": "A1_U13_L04_ST1",
+      "instruction_uz": "Rasmni tasvirlang."
+    },
+    "writing_task": {
+      "id": "A1_U13_L04_WT1",
+      "instruction_uz": "Derazadan ko'rinishni yozing.",
+      "model_answer": "I can see a tree and a bird. I can hear music."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U13_L04_RP1",
+      "scenario": "Picture",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Describe a picture",
+      "useful_expressions": [
+        "What can you see?",
+        "I can see ...",
+        "Where is ...?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 2 questions",
+        "described 3 things"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U13_L04_RP2",
+      "scenario": "Phone call",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Say what you see and hear",
+      "useful_expressions": [
+        "I can see ...",
+        "I can hear ...",
+        "I can't see ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "used can correctly"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "see",
+      "hear",
+      "find",
+      "bird",
+      "fly",
+      "tree",
+      "window",
+      "noise",
+      "picture",
+      "far"
+    ],
+    "main_grammar": "What/Where/Who + can + subject + verb? I can see/hear ...",
+    "useful_expressions": [
+      "What can you see?",
+      "I can hear music.",
+      "Where can I find it?"
+    ],
+    "checklist": [
+      "I can ask What can you see?",
+      "I can describe a view",
+      "I can use can see/hear"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Describe your room with I can see.",
+    "Ask 3 Wh- can questions."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

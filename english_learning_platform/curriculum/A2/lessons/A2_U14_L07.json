@@ -1,0 +1,750 @@
+{
+  "lesson_id": "A2_U14_L07",
+  "level": "A2",
+  "unit_id": "A2_U14",
+  "lesson_number": 7,
+  "title_en": "I Was Walking When I Saw It",
+  "title_uz": "Yurib ketayotib uni ko'rdim",
+  "duration_minutes": 12,
+  "topic": "Past Continuous vs Past Simple",
+  "learning_objectives": [
+    {
+      "en": "Review and use: past continuous vs past simple",
+      "uz": "Takrorlash va qo'llash: past continuous vs past simple"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your A1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "A2_U14_L06"
+  ],
+  "communication_outcome": "You can handle a real-life situation: past continuous vs past simple.",
+  "vocabulary": [
+    {
+      "vocab_id": "A2_U14_L07_V01",
+      "en": "accident",
+      "ipa": "/ˈæksɪdənt/",
+      "pronunciation_uz": "eksident",
+      "uz": "avariya",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Past Continuous vs Past Simple",
+      "example_en": "I saw an accident.",
+      "example_uz": "Avariya ko'rdim.",
+      "collocations": "a car accident",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U14_L07_V02",
+      "en": "suddenly",
+      "ipa": "/ˈsʌdənli/",
+      "pronunciation_uz": "sadenli",
+      "uz": "birdan",
+      "part_of_speech": "adverb",
+      "level": "A2",
+      "topic": "Past Continuous vs Past Simple",
+      "example_en": "Suddenly it stopped.",
+      "example_uz": "Birdan to'xtadi.",
+      "collocations": "suddenly appear",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U14_L07_V03",
+      "en": "while",
+      "ipa": "/waɪl/",
+      "pronunciation_uz": "wayl",
+      "uz": "...paytida",
+      "part_of_speech": "conjunction",
+      "level": "A2",
+      "topic": "Past Continuous vs Past Simple",
+      "example_en": "While I was walking, I fell.",
+      "example_uz": "Yurib ketayotib yiqildim.",
+      "collocations": "while you wait",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U14_L07_V04",
+      "en": "when",
+      "ipa": "/wen/",
+      "pronunciation_uz": "wen",
+      "uz": "qachon, ... paytida",
+      "part_of_speech": "conjunction",
+      "level": "A2",
+      "topic": "Past Continuous vs Past Simple",
+      "example_en": "When it started, I was at home.",
+      "example_uz": "Boshlanganida uyda edim.",
+      "collocations": "when I arrived",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U14_L07_V05",
+      "en": "notice",
+      "ipa": "/ˈnəʊtɪs/",
+      "pronunciation_uz": "noutis",
+      "uz": "payqamoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Past Continuous vs Past Simple",
+      "example_en": "I noticed a bag.",
+      "example_uz": "Sumkani payqadim.",
+      "collocations": "notice a change",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U14_L07_V06",
+      "en": "hear",
+      "ipa": "/hɪə/",
+      "pronunciation_uz": "hie",
+      "uz": "eshitmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Past Continuous vs Past Simple",
+      "example_en": "I heard a noise.",
+      "example_uz": "Shovqin eshitdim.",
+      "collocations": "hear a sound",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U14_L07_V07",
+      "en": "fall",
+      "ipa": "/fɔːl/",
+      "pronunciation_uz": "fool",
+      "uz": "yiqilmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Past Continuous vs Past Simple",
+      "example_en": "I fell on the ice.",
+      "example_uz": "Muzda yiqildim.",
+      "collocations": "fall asleep",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U14_L07_V08",
+      "en": "crash",
+      "ipa": "/kræʃ/",
+      "pronunciation_uz": "kresh",
+      "uz": "to'qnashuv",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Past Continuous vs Past Simple",
+      "example_en": "There was a crash.",
+      "example_uz": "To'qnashuv bo'ldi.",
+      "collocations": "a car crash",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U14_L07_V09",
+      "en": "ambulance",
+      "ipa": "/ˈæmbjələns/",
+      "pronunciation_uz": "embyulens",
+      "uz": "tez yordam",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Past Continuous vs Past Simple",
+      "example_en": "Call an ambulance.",
+      "example_uz": "Tez yordam chaqiring.",
+      "collocations": "an ambulance siren",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U14_L07_V10",
+      "en": "lucky",
+      "ipa": "/ˈlʌki/",
+      "pronunciation_uz": "laki",
+      "uz": "omadli",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Past Continuous vs Past Simple",
+      "example_en": "We were lucky.",
+      "example_uz": "Omadimiz keldi.",
+      "collocations": "very lucky",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U14_L07_V11",
+      "en": "shout",
+      "ipa": "/ʃaʊt/",
+      "pronunciation_uz": "shaut",
+      "uz": "qichqirmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Past Continuous vs Past Simple",
+      "example_en": "Someone shouted.",
+      "example_uz": "Kimdir qichqirdi.",
+      "collocations": "shout for help",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U14_L07_V12",
+      "en": "run",
+      "ipa": "/rʌn/",
+      "pronunciation_uz": "ran",
+      "uz": "yugurmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Past Continuous vs Past Simple",
+      "example_en": "I ran to help.",
+      "example_uz": "Yordamga yugurdim.",
+      "collocations": "run away",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A witness describes what he saw.",
+    "context_uz": "Guvoh ko'rganini tasvirlaydi.",
+    "speakers": [
+      {
+        "name": "Officer",
+        "role": "police officer"
+      },
+      {
+        "name": "Witness",
+        "role": "witness"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Officer",
+        "en": "What were you doing when the accident happened?",
+        "uz": "Avariya bo'lganda nima qilayotgan edingiz?"
+      },
+      {
+        "line": 2,
+        "speaker": "Witness",
+        "en": "I was walking to the bus stop when I heard a loud crash.",
+        "uz": "Avtobus bekatiga ketayotgan edim, baland to'qnashuv ovozini eshitdim."
+      },
+      {
+        "line": 3,
+        "speaker": "Officer",
+        "en": "What did you see?",
+        "uz": "Nimani ko'rdingiz?"
+      },
+      {
+        "line": 4,
+        "speaker": "Witness",
+        "en": "A red car was turning left when a van hit it.",
+        "uz": "Qizil mashina chapga burilayotgan edi, shunda mikroavtobus uni urdi."
+      },
+      {
+        "line": 5,
+        "speaker": "Officer",
+        "en": "Was anybody hurt?",
+        "uz": "Birov jarohat oldimi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Witness",
+        "en": "No, they were lucky. I called an ambulance while someone was shouting for help.",
+        "uz": "Yo'q, omadlari keldi. Kimdir yordam so'rab qichqirayotganda men tez yordam chaqirdim."
+      }
+    ],
+    "key_expressions": [
+      "What were you doing?",
+      "I was walking when I heard a crash.",
+      "They were lucky."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What was the witness doing?",
+        "answer": "Walking to the bus stop."
+      },
+      {
+        "q": "What did he hear?",
+        "answer": "A loud crash."
+      },
+      {
+        "q": "Was anybody hurt?",
+        "answer": "No."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A2_G111",
+      "pattern": "Past Continuous for the background action, Past Simple for the shorter interrupting action: I was walking when I saw an accident.",
+      "explanation_uz": "Fon va voqea: I was walking when I saw an accident. (uzoq harakat + qisqa voqea). Past Continuous davom etayotgan fon, Past Simple qisqa voqea. when bilan Past Simple: ... when it started to rain. Savol: What were you doing when it happened?",
+      "forms": {
+        "positive": "I was walking when I saw it.",
+        "negative": "I wasn't looking when it happened.",
+        "question": "What were you doing when it started?"
+      },
+      "examples": [
+        {
+          "en": "I was walking when I saw an accident.",
+          "uz": "Yurib ketayotib avariyani ko'rdim."
+        },
+        {
+          "en": "It started to rain while we were driving.",
+          "uz": "Haydab ketayotganimizda yomg'ir boshlandi."
+        },
+        {
+          "en": "What were you doing when it happened?",
+          "uz": "Bu bo'lganda nima qilayotgan edingiz?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I walked when I saw it.",
+          "correct": "I was walking when I saw it.",
+          "note_uz": "Fon: Continuous."
+        },
+        {
+          "incorrect": "I was seeing an accident.",
+          "correct": "I saw an accident.",
+          "note_uz": "see - qisqa voqea: Simple."
+        },
+        {
+          "incorrect": "What did you do when it was happening?",
+          "correct": "What were you doing when it happened?",
+          "note_uz": "Savolda fon."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "walking / when / was / I / saw / I / it",
+          "answer": "I was walking when I saw it."
+        },
+        {
+          "prompt": "were / doing / what / you",
+          "answer": "What were you doing?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Why were you late? B: I was driving to work when I had a flat tyre. A: What did you do? B: I stopped and changed it. It took an hour.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A2_audio_p03.zip",
+      "file": "A2_U14_L07_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Late?",
+        "options": [
+          "Flat tyre",
+          "Sick",
+          "Slept",
+          "Lost"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "flat tyre."
+      },
+      {
+        "q": "Doing?",
+        "options": [
+          "Cooking",
+          "Driving",
+          "Cycling",
+          "Walking"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "driving."
+      },
+      {
+        "q": "Time?",
+        "options": [
+          "Ten min",
+          "Day",
+          "An hour",
+          "Week"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "an hour."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "I was walking when I saw an accident.",
+        "uz": "Yurib ketayotib avariyani ko'rdim."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "What were you doing when the accident happened?",
+      "I was walking when I saw it.",
+      "What were you doing?"
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What was the witness doing?",
+        "model_answer": "Walking to the bus stop."
+      },
+      {
+        "q": "What did he hear?",
+        "model_answer": "A loud crash."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: tell what happened using both past tenses"
+  },
+  "reading": {
+    "title": "A Surprising Day",
+    "text_en": "Yesterday I was walking in the park when I saw a small dog. It was running around alone, and it looked scared. I called my neighbour while I was holding the dog. We found its owner quickly. She was crying, but she was very happy and thanked us. The owner told us that the dog had run away from the garden while she was cooking. She gave us a box of sweets and a big hug. I felt proud, and on the way home I was smiling the whole time.",
+    "text_uz": "Kecha parkda sayr qilayotib, kichkina itni ko'rdim. U yolg'iz yugurib yurar va qo'rqqan ko'rinardi. Itni ushlab turganimda qo'shnimga qo'ng'iroq qildim. Egasini tez topdik. U yig'layotgan edi, lekin juda xursand bo'lib, bizga rahmat aytdi. Egasi bizga it u ovqat pishirayotganda bog'dan qochib chiqqanini aytdi. U bizga bir quti shirinlik va qattiq quchoq berdi. Men g'ururlandim va uyga qaytayotganda butun yo'l jilmayib bordim.",
+    "key_vocabulary": [
+      "scared",
+      "owner",
+      "thanked"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A surprising day."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Where was the writer?",
+        "answer": "In the park."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What did he see?",
+        "answer": "A small dog."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A2_reading_v2_p06.zip",
+      "file": "A2_U14_L07_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write a short story (7 sentences) with was/were -ing and Past Simple.",
+    "model_answer": "I was walking home when I heard a noise. I stopped and looked around. A cat was sitting on a wall. It was crying. I took it home. My mother was cooking dinner. She gave it some milk.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "I walked when I saw it.",
+      "I was seeing an accident."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A2_U14_L07_MC1",
+        "q": "I ___ walking when I saw it.",
+        "options": [
+          "was",
+          "am",
+          "were",
+          "did"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "was."
+      },
+      {
+        "id": "A2_U14_L07_MC2",
+        "q": "It ___ to rain while we were driving.",
+        "options": [
+          "start",
+          "started",
+          "starts",
+          "was starting"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "started."
+      },
+      {
+        "id": "A2_U14_L07_MC3",
+        "q": "What ___ you doing?",
+        "options": [
+          "was",
+          "are",
+          "were",
+          "did"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "were."
+      },
+      {
+        "id": "A2_U14_L07_MC4",
+        "q": "She was crying ___ I arrived.",
+        "options": [
+          "during",
+          "while",
+          "since",
+          "when"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "when."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A2_U14_L07_FB1",
+        "sentence": "I ____ walking.",
+        "answer": "was",
+        "explanation_uz": "was."
+      },
+      {
+        "id": "A2_U14_L07_FB2",
+        "sentence": "I ____ a noise.",
+        "answer": "heard",
+        "explanation_uz": "heard."
+      },
+      {
+        "id": "A2_U14_L07_FB3",
+        "sentence": "What ____ you doing?",
+        "answer": "were",
+        "explanation_uz": "were."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A2_U14_L07_SB1",
+        "words": [
+          "I",
+          "was",
+          "walking",
+          "when",
+          "I",
+          "saw",
+          "it",
+          "."
+        ],
+        "answer": "I was walking when I saw it.",
+        "explanation_uz": "was -ing when + Past Simple"
+      },
+      {
+        "id": "A2_U14_L07_SB2",
+        "words": [
+          "It",
+          "started",
+          "to",
+          "rain",
+          "."
+        ],
+        "answer": "It started to rain.",
+        "explanation_uz": "Past Simple event"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A2_U14_L07_TR1",
+        "direction": "en-uz",
+        "source": "I was driving when it stopped.",
+        "answer": "Haydab ketayotganimda to'xtadi."
+      },
+      {
+        "id": "A2_U14_L07_TR2",
+        "direction": "uz-en",
+        "source": "Ular omadli edi.",
+        "answer": "They were lucky."
+      }
+    ],
+    "listening_task": {
+      "id": "A2_U14_L07_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "A2_U14_L07_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "A2_U14_L07_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "I was walking home when I heard a noise."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A2_U14_L07_RP1",
+      "scenario": "Witness",
+      "ai_role": "Officer",
+      "learner_role": "You",
+      "goal": "Describe an event",
+      "useful_expressions": [
+        "I was ...-ing when ...",
+        "I saw ...",
+        "It happened ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "used both tenses",
+        "described events"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A2_U14_L07_RP2",
+      "scenario": "Story",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Tell a story",
+      "useful_expressions": [
+        "I was ...-ing when ...",
+        "Suddenly ...",
+        "Then I ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "used suddenly",
+        "used 2 tenses"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "accident",
+      "suddenly",
+      "while",
+      "when",
+      "notice",
+      "hear",
+      "fall",
+      "crash",
+      "ambulance",
+      "lucky",
+      "shout",
+      "run"
+    ],
+    "main_grammar": "Past Continuous and Past Simple together.",
+    "useful_expressions": [
+      "I was walking when I saw it.",
+      "What were you doing?",
+      "It started to rain."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

@@ -1,0 +1,800 @@
+{
+  "lesson_id": "B2_U23_L05",
+  "level": "B2",
+  "unit_id": "B2_U23",
+  "lesson_number": 5,
+  "title_en": "Climate Action",
+  "title_uz": "Iqlim bo'yicha harakat",
+  "duration_minutes": 12,
+  "topic": "climate action: mixed conditionals and inversion",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: climate action: mixed conditionals and inversion",
+      "uz": "Grammatikani qo'llash: climate action: mixed conditionals and inversion"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B2 skills",
+      "uz": "B2 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B2_U23_L04"
+  ],
+  "communication_outcome": "You can talk and write about: climate action: mixed conditionals and inversion.",
+  "vocabulary": [
+    {
+      "vocab_id": "B2_U23_L05_V01",
+      "en": "campaign",
+      "ipa": "/kæmˈpeɪn/",
+      "pronunciation_uz": "kempeyn",
+      "uz": "kampaniya",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "climate action: mixed conditionals and inversion",
+      "example_en": "Run a campaign.",
+      "example_uz": "Kampaniya olib boring.",
+      "collocations": "launch a campaign",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L05_V02",
+      "en": "pledge",
+      "ipa": "/pledʒ/",
+      "pronunciation_uz": "pledj",
+      "uz": "va'da",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "climate action: mixed conditionals and inversion",
+      "example_en": "Make a pledge.",
+      "example_uz": "Va'da bering.",
+      "collocations": "make a pledge",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L05_V03",
+      "en": "target",
+      "ipa": "/ˈtɑːɡɪt/",
+      "pronunciation_uz": "taagit",
+      "uz": "maqsad",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "climate action: mixed conditionals and inversion",
+      "example_en": "Meet the target.",
+      "example_uz": "Maqsadga erishing.",
+      "collocations": "set a target",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L05_V04",
+      "en": "legislation",
+      "ipa": "/ˌledʒɪsˈleɪʃn/",
+      "pronunciation_uz": "ledjisleyshn",
+      "uz": "qonunchilik",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "climate action: mixed conditionals and inversion",
+      "example_en": "New legislation.",
+      "example_uz": "Yangi qonunchilik.",
+      "collocations": "pass legislation",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L05_V05",
+      "en": "subsidy",
+      "ipa": "/ˈsʌbsədi/",
+      "pronunciation_uz": "sabsidi",
+      "uz": "subsidiya",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "climate action: mixed conditionals and inversion",
+      "example_en": "A government subsidy.",
+      "example_uz": "Hukumat subsidiyasi.",
+      "collocations": "receive a subsidy",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L05_V06",
+      "en": "recycle",
+      "ipa": "/ˌriːˈsaɪkl/",
+      "pronunciation_uz": "riisaykl",
+      "uz": "qayta ishlamoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "climate action: mixed conditionals and inversion",
+      "example_en": "Recycle plastic.",
+      "example_uz": "Plastikni qayta ishlang.",
+      "collocations": "recycle waste",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L05_V07",
+      "en": "invest",
+      "ipa": "/ɪnˈvest/",
+      "pronunciation_uz": "invest",
+      "uz": "sarmoya kiritmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "climate action: mixed conditionals and inversion",
+      "example_en": "Invest in solar.",
+      "example_uz": "Quyoshga sarmoya kiriting.",
+      "collocations": "invest heavily",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L05_V08",
+      "en": "ban",
+      "ipa": "/bæn/",
+      "pronunciation_uz": "ben",
+      "uz": "taqiqlamoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "climate action: mixed conditionals and inversion",
+      "example_en": "Ban plastic bags.",
+      "example_uz": "Plastik paketlarni taqiqlang.",
+      "collocations": "ban outright",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L05_V09",
+      "en": "phase out",
+      "ipa": "/feɪz aʊt/",
+      "pronunciation_uz": "feyz aut",
+      "uz": "bosqichma-bosqich to'xtatmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "climate action: mixed conditionals and inversion",
+      "example_en": "Phase out coal.",
+      "example_uz": "Ko'mirni bosqichma-bosqich to'xtating.",
+      "collocations": "phase out gradually",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L05_V10",
+      "en": "offset",
+      "ipa": "/ˈɒfset/",
+      "pronunciation_uz": "ofset",
+      "uz": "qoplamoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "climate action: mixed conditionals and inversion",
+      "example_en": "Offset emissions.",
+      "example_uz": "Chiqindilarni qoplang.",
+      "collocations": "offset carbon",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L05_V11",
+      "en": "urgent",
+      "ipa": "/ˈɜːdʒənt/",
+      "pronunciation_uz": "erjent",
+      "uz": "shoshilinch",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "climate action: mixed conditionals and inversion",
+      "example_en": "Urgent action.",
+      "example_uz": "Shoshilinch harakat.",
+      "collocations": "urgent need",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L05_V12",
+      "en": "ambitious",
+      "ipa": "/æmˈbɪʃəs/",
+      "pronunciation_uz": "embishes",
+      "uz": "shijoatli",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "climate action: mixed conditionals and inversion",
+      "example_en": "An ambitious plan.",
+      "example_uz": "Shijoatli reja.",
+      "collocations": "ambitious target",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L05_V13",
+      "en": "effective",
+      "ipa": "/ɪˈfektɪv/",
+      "pronunciation_uz": "ifektiv",
+      "uz": "samarali",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "climate action: mixed conditionals and inversion",
+      "example_en": "Effective policy.",
+      "example_uz": "Samarali siyosat.",
+      "collocations": "highly effective",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L05_V14",
+      "en": "accountable",
+      "ipa": "/əˈkaʊntəbl/",
+      "pronunciation_uz": "ekauntebl",
+      "uz": "javobgar",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "climate action: mixed conditionals and inversion",
+      "example_en": "Hold them accountable.",
+      "example_uz": "Ularni javobgar qiling.",
+      "collocations": "hold accountable",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two activists talk about what should have been done.",
+    "context_uz": "Ikki faol nima qilinishi kerak edi haqida gaplashadi.",
+    "speakers": [
+      {
+        "name": "Nina",
+        "role": "activist"
+      },
+      {
+        "name": "Paul",
+        "role": "activist"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Nina",
+        "en": "If we had acted twenty years ago, we would be in a better position now.",
+        "uz": "Yigirma yil oldin harakat qilganimizda, hozir yaxshiroq ahvolda bo'lardik."
+      },
+      {
+        "line": 2,
+        "speaker": "Paul",
+        "en": "True. Had governments passed stronger legislation, emissions would be lower today.",
+        "uz": "To'g'ri. Hukumatlar kuchliroq qonun qabul qilganida, chiqindilar bugun kam bo'lardi."
+      },
+      {
+        "line": 3,
+        "speaker": "Nina",
+        "en": "Were it not for subsidies, solar power would still be too expensive.",
+        "uz": "Subsidiyalar bo'lmasa, quyosh energiyasi hali ham juda qimmat bo'lardi."
+      },
+      {
+        "line": 4,
+        "speaker": "Paul",
+        "en": "Should the targets be missed, who will be held accountable?",
+        "uz": "Maqsadlarga erishilmasa, kim javob beradi?"
+      },
+      {
+        "line": 5,
+        "speaker": "Nina",
+        "en": "We must campaign for urgent and ambitious action.",
+        "uz": "Biz shoshilinch va shijoatli harakat uchun kurashishimiz kerak."
+      },
+      {
+        "line": 6,
+        "speaker": "Paul",
+        "en": "Had we not started, nothing would have changed.",
+        "uz": "Boshlamaganimizda, hech narsa o'zgarmagan bo'lardi."
+      }
+    ],
+    "key_expressions": [
+      "If we had acted twenty years ago, we would be in a better position now.",
+      "Were it not for subsidies, solar power would still be too expensive.",
+      "We must campaign for urgent and ambitious action."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What would be better if they had acted?",
+        "answer": "Our position."
+      },
+      {
+        "q": "What made solar cheaper?",
+        "answer": "Subsidies."
+      },
+      {
+        "q": "What must they campaign for?",
+        "answer": "Urgent action."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B2_G533",
+      "pattern": "mixed conditionals (If we had acted earlier, we would be safer now) and inversion (Had we known, Should you need, Were it not for)",
+      "explanation_uz": "Aralash shart: If + past perfect, would + infinitive (o'tmish sababi, hozirgi oqibat). Inversiya: Had we acted = If we had acted; Were it not for = If it weren't for; Should you need = If you need. Rasmiy uslubda ishlatiladi.",
+      "forms": {
+        "positive": "Had we acted earlier, we would be safer now.",
+        "negative": "Had we not acted, the damage would be worse.",
+        "question": "Were it not for solar power, what would we use?"
+      },
+      "examples": [
+        {
+          "en": "If we had acted earlier, we would be safer now.",
+          "uz": "Agar ertaroq harakat qilganimizda, hozir xavfsizroq bo'lardik."
+        },
+        {
+          "en": "Had we known, we would have changed.",
+          "uz": "Bilganimizda, o'zgargan bo'lardik."
+        },
+        {
+          "en": "Should you need help, call us.",
+          "uz": "Yordam kerak bo'lsa, bizga qo'ng'iroq qiling."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "If we had acted, we would be safe now.",
+          "correct": "If we had acted, we would be safe now.",
+          "note_uz": "to'g'ri."
+        },
+        {
+          "incorrect": "Had we known, we would changed.",
+          "correct": "Had we known, we would have changed.",
+          "note_uz": "have."
+        },
+        {
+          "incorrect": "Were not it for wind, we would suffer.",
+          "correct": "Were it not for wind, we would suffer.",
+          "note_uz": "tartib."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "acted / had / we / earlier",
+          "answer": "had we acted earlier"
+        },
+        {
+          "prompt": "not / for / were / it / solar",
+          "answer": "were it not for solar"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "True. Had governments passed stronger legislation, emissions would be lower today. Should the targets be missed, who will be held accountable? Had we not started, nothing would have changed.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B2_audio_p06_b.zip",
+      "file": "B2_U23_L05_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Acted when?",
+        "options": [
+          "Never",
+          "Twenty years ago",
+          "Yesterday",
+          "Tomorrow"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "20 years."
+      },
+      {
+        "q": "Helped solar?",
+        "options": [
+          "Taxes only",
+          "Luck",
+          "Subsidies",
+          "Rain"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "subsidies."
+      },
+      {
+        "q": "Question?",
+        "options": [
+          "Where is lunch?",
+          "Who sings?",
+          "What time?",
+          "Who is accountable?"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "accountable."
+      },
+      {
+        "q": "Campaign for?",
+        "options": [
+          "Urgent action",
+          "Fashion",
+          "Silence",
+          "Holidays"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "urgent."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "If we had acted earlier, we would be safer now.",
+        "uz": "Agar ertaroq harakat qilganimizda, hozir xavfsizroq bo'lardik."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "If we had acted twenty years ago, we would be in a better position now.",
+      "Had we ..., we would ...",
+      "Were it not for ..., ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What would be better if they had acted?",
+        "model_answer": "Our position."
+      },
+      {
+        "q": "What made solar cheaper?",
+        "model_answer": "Subsidies."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: use inversion in formal conditionals"
+  },
+  "reading": {
+    "title": "A Different Past",
+    "text_en": "Had the world acted decisively in the 1990s, the climate crisis might be far less severe today. Were it not for a lack of political will, many pledges would have become reality. Should governments fail to meet their targets, citizens will demand accountability. Experts argue that, had ambitious legislation been passed earlier, renewable energy would already dominate. Nevertheless, it is not too late: should we invest heavily now, the worst outcomes can still be avoided. Such reflections are not meant to assign blame but to show how choices shape the future. Had leaders listened more closely to scientists, the path ahead might now look considerably brighter, and the lesson is clear for the decisions we make today.",
+    "text_uz": "Agar dunyo 1990-yillarda qat'iy harakat qilganida, iqlim inqirozi bugun ancha yengil bo'lishi mumkin edi. Siyosiy iroda yetishmasligi bo'lmasa, ko'p va'dalar amalga oshgan bo'lardi. Hukumatlar maqsadlarga erisha olmasa, fuqarolar hisob so'raydi. Mutaxassislar fikricha, shijoatli qonunlar ertaroq qabul qilinganida, qayta tiklanuvchi energiya allaqachon ustun bo'lardi. Shunday bo'lsa-da, kech emas: hozir ko'p sarmoya kiritsak, eng yomon oqibatlardan qochish mumkin. Bunday mulohazalar ayblash uchun emas, tanlovlar kelajakni qanday shakllantirishini ko'rsatish uchun mo'ljallangan. Agar yetakchilar olimlarni diqqatliroq tinglaganida, oldimizdagi yo'l hozir ancha yorqinroq ko'rinishi mumkin edi va bugungi qarorlarimiz uchun saboq aniq.",
+    "key_vocabulary": [
+      "inversion",
+      "political will",
+      "accountability"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A different past."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What might be less severe?",
+        "answer": "The climate crisis."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What will citizens demand?",
+        "answer": "Accountability."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B2_reading_v2_p11.zip",
+      "file": "B2_U23_L05_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 5 sentences about what should have been done, using inversion.",
+    "model_answer": "Had we recycled more, waste would be lower. Were it not for subsidies, solar would cost more. Should you need help, ask. Had they known, they would have acted. Had I voted, things might differ.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "If we had acted, we would be safe now.",
+      "Had we known, we would changed."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B2_U23_L05_MC1",
+        "q": "___ we known, we would have acted.",
+        "options": [
+          "Have",
+          "Had",
+          "If had",
+          "Did"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Had we known."
+      },
+      {
+        "id": "B2_U23_L05_MC2",
+        "q": "___ it not for wind, we would suffer.",
+        "options": [
+          "Be",
+          "Was",
+          "Were",
+          "Is"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Were it not for."
+      },
+      {
+        "id": "B2_U23_L05_MC3",
+        "q": "___ you need help, call us.",
+        "options": [
+          "Did",
+          "Might",
+          "Would",
+          "Should"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Should you need."
+      },
+      {
+        "id": "B2_U23_L05_MC4",
+        "q": "If I had studied, I ___ a better job now.",
+        "options": [
+          "would have",
+          "will have",
+          "had",
+          "would had"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "mixed."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B2_U23_L05_FB1",
+        "sentence": "____ we acted earlier, we would be safer. (had)",
+        "answer": "Had",
+        "explanation_uz": "Had."
+      },
+      {
+        "id": "B2_U23_L05_FB2",
+        "sentence": "____ it not for rain, we would struggle. (were)",
+        "answer": "Were",
+        "explanation_uz": "Were."
+      },
+      {
+        "id": "B2_U23_L05_FB3",
+        "sentence": "____ you need help, call me. (should)",
+        "answer": "Should",
+        "explanation_uz": "Should."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B2_U23_L05_SB1",
+        "words": [
+          "Had",
+          "we",
+          "acted",
+          "earlier",
+          "we",
+          "would",
+          "be",
+          "safer",
+          "."
+        ],
+        "answer": "Had we acted earlier, we would be safer.",
+        "explanation_uz": "inversion"
+      },
+      {
+        "id": "B2_U23_L05_SB2",
+        "words": [
+          "Were",
+          "it",
+          "not",
+          "for",
+          "wind",
+          "we",
+          "would",
+          "suffer",
+          "."
+        ],
+        "answer": "Were it not for wind, we would suffer.",
+        "explanation_uz": "were it not for"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B2_U23_L05_TR1",
+        "direction": "en-uz",
+        "source": "Had we known, we would have changed.",
+        "answer": "Bilganimizda, o'zgargan bo'lardik."
+      },
+      {
+        "id": "B2_U23_L05_TR2",
+        "direction": "uz-en",
+        "source": "Yordam kerak bo'lsa, qo'ng'iroq qiling.",
+        "answer": "Should you need help, call us."
+      }
+    ],
+    "listening_task": {
+      "id": "B2_U23_L05_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B2_U23_L05_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B2_U23_L05_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Had we recycled more, waste would be lower."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B2_U23_L05_RP1",
+      "scenario": "Debate",
+      "ai_role": "Activist",
+      "learner_role": "You",
+      "goal": "Argue for faster action",
+      "useful_expressions": [
+        "had we acted",
+        "were it not for",
+        "should we fail"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "inversion"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B2_U23_L05_RP2",
+      "scenario": "Speech",
+      "ai_role": "Speaker",
+      "learner_role": "You",
+      "goal": "Regret and hope",
+      "useful_expressions": [
+        "if we had",
+        "would be",
+        "should"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "campaign",
+      "pledge",
+      "target",
+      "legislation",
+      "subsidy",
+      "recycle",
+      "invest",
+      "ban",
+      "phase out",
+      "offset",
+      "urgent",
+      "ambitious",
+      "effective",
+      "accountable"
+    ],
+    "main_grammar": "mixed conditionals and inversion in climate talk.",
+    "useful_expressions": [
+      "Had we ..., we would ...",
+      "Were it not for ..., ...",
+      "Should you ..., ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

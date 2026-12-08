@@ -1,0 +1,797 @@
+{
+  "lesson_id": "C1_U06_L05",
+  "level": "C1",
+  "unit_id": "C1_U06",
+  "lesson_number": 5,
+  "title_en": "Concession Clauses",
+  "title_uz": "Qarshilik gaplari",
+  "duration_minutes": 12,
+  "topic": "concession and contrast clause combinations",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: concession and contrast clause combinations",
+      "uz": "Grammatikani qo'llash: concession and contrast clause combinations"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U06_L04"
+  ],
+  "communication_outcome": "You can talk and write about: concession and contrast clause combinations.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U06_L05_V01",
+      "en": "admire",
+      "ipa": "/ədˈmaɪə/",
+      "pronunciation_uz": "edmaye",
+      "uz": "hayrat qilmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "concession and contrast clause combinations",
+      "example_en": "Admire her courage.",
+      "example_uz": "Jasoratiga qoyil qoling.",
+      "collocations": "greatly admire",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L05_V02",
+      "en": "persistent",
+      "ipa": "/pəˈsɪstənt/",
+      "pronunciation_uz": "pesistent",
+      "uz": "qat'iyatli",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "concession and contrast clause combinations",
+      "example_en": "Persistent effort.",
+      "example_uz": "Qat'iyatli harakat.",
+      "collocations": "highly persistent",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L05_V03",
+      "en": "stubborn",
+      "ipa": "/ˈstʌbən/",
+      "pronunciation_uz": "staben",
+      "uz": "o'jar",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "concession and contrast clause combinations",
+      "example_en": "A stubborn refusal.",
+      "example_uz": "O'jar rad.",
+      "collocations": "stubborn resistance",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L05_V04",
+      "en": "reluctant",
+      "ipa": "/rɪˈlʌktənt/",
+      "pronunciation_uz": "rilaktent",
+      "uz": "ikkilanayotgan",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "concession and contrast clause combinations",
+      "example_en": "Reluctant to agree.",
+      "example_uz": "Rozi bo'lishga ikkilanish.",
+      "collocations": "deeply reluctant",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L05_V05",
+      "en": "regardless",
+      "ipa": "/rɪˈɡɑːdləs/",
+      "pronunciation_uz": "rigaadles",
+      "uz": "...ga qaramay",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "concession and contrast clause combinations",
+      "example_en": "Regardless of cost.",
+      "example_uz": "Xarajatga qaramay.",
+      "collocations": "regardless of",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L05_V06",
+      "en": "whatsoever",
+      "ipa": "/ˌwɒtsəʊˈevə/",
+      "pronunciation_uz": "wotsouever",
+      "uz": "umuman",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "concession and contrast clause combinations",
+      "example_en": "No doubt whatsoever.",
+      "example_uz": "Zarracha shubha yo'q.",
+      "collocations": "none whatsoever",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L05_V07",
+      "en": "outcome",
+      "ipa": "/ˈaʊtkʌm/",
+      "pronunciation_uz": "autkam",
+      "uz": "natija",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "concession and contrast clause combinations",
+      "example_en": "Whatever the outcome.",
+      "example_uz": "Natija qanday bo'lmasin.",
+      "collocations": "uncertain outcome",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L05_V08",
+      "en": "uphold",
+      "ipa": "/ʌpˈhəʊld/",
+      "pronunciation_uz": "aphould",
+      "uz": "qo'llab-quvvatlamoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "concession and contrast clause combinations",
+      "example_en": "Uphold the ruling.",
+      "example_uz": "Hukmni qo'llab-quvvatlang.",
+      "collocations": "uphold principles",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L05_V09",
+      "en": "verdict",
+      "ipa": "/ˈvɜːdɪkt/",
+      "pronunciation_uz": "veedikt",
+      "uz": "hukm",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "concession and contrast clause combinations",
+      "example_en": "A fair verdict.",
+      "example_uz": "Adolatli hukm.",
+      "collocations": "reach a verdict",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L05_V10",
+      "en": "appeal",
+      "ipa": "/əˈpiːl/",
+      "pronunciation_uz": "epiil",
+      "uz": "apellyatsiya",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "concession and contrast clause combinations",
+      "example_en": "Lodge an appeal.",
+      "example_uz": "Apellyatsiya bering.",
+      "collocations": "lodge an appeal",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L05_V11",
+      "en": "endeavour",
+      "ipa": "/ɪnˈdevə/",
+      "pronunciation_uz": "indeve",
+      "uz": "harakat qilmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "concession and contrast clause combinations",
+      "example_en": "Endeavour to succeed.",
+      "example_uz": "Muvaffaqiyatga intiling.",
+      "collocations": "endeavour to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L05_V12",
+      "en": "fruitless",
+      "ipa": "/ˈfruːtləs/",
+      "pronunciation_uz": "fruutles",
+      "uz": "besamar",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "concession and contrast clause combinations",
+      "example_en": "A fruitless search.",
+      "example_uz": "Besamar izlash.",
+      "collocations": "ultimately fruitless",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L05_V13",
+      "en": "tenacious",
+      "ipa": "/təˈneɪʃəs/",
+      "pronunciation_uz": "teneyshes",
+      "uz": "qat'iyatli",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "concession and contrast clause combinations",
+      "example_en": "A tenacious defender.",
+      "example_uz": "Qat'iyatli himoyachi.",
+      "collocations": "remarkably tenacious",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L05_V14",
+      "en": "compromise",
+      "ipa": "/ˈkɒmprəmaɪz/",
+      "pronunciation_uz": "komprimayz",
+      "uz": "murosa",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "concession and contrast clause combinations",
+      "example_en": "Reach a compromise.",
+      "example_uz": "Murosaga keling.",
+      "collocations": "willing to compromise",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two lawyers discuss a stubborn client.",
+    "context_uz": "Ikki yurist o'jar mijozni muhokama qiladi.",
+    "speakers": [
+      {
+        "name": "Lawyer",
+        "role": "lawyer"
+      },
+      {
+        "name": "Partner",
+        "role": "partner"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Lawyer",
+        "en": "Much as I admire his tenacity, he refuses to compromise.",
+        "uz": "Uning qat'iyatiga qoyilman, lekin murosaga kelishni rad etadi."
+      },
+      {
+        "line": 2,
+        "speaker": "Partner",
+        "en": "However hard we argue, he won't move.",
+        "uz": "Qanchalik bahslashmaylik, u qimirlamaydi."
+      },
+      {
+        "line": 3,
+        "speaker": "Lawyer",
+        "en": "Stubborn though he is, he has a point.",
+        "uz": "O'jar bo'lsa-da, uning haqligi bor."
+      },
+      {
+        "line": 4,
+        "speaker": "Partner",
+        "en": "Whatever the verdict, he will appeal.",
+        "uz": "Hukm qanday bo'lmasin, u apellyatsiya beradi."
+      },
+      {
+        "line": 5,
+        "speaker": "Lawyer",
+        "en": "Try as we might, we cannot change his mind.",
+        "uz": "Qanchalik urinmaylik, fikrini o'zgartira olmaymiz."
+      },
+      {
+        "line": 6,
+        "speaker": "Partner",
+        "en": "Regardless of the cost, he wants to proceed.",
+        "uz": "Xarajatga qaramay, u davom etishni xohlaydi."
+      }
+    ],
+    "key_expressions": [
+      "Much as I admire his tenacity, he refuses to compromise.",
+      "Stubborn though he is, he has a point.",
+      "Try as we might, we cannot change his mind."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What does the lawyer admire?",
+        "answer": "His tenacity."
+      },
+      {
+        "q": "What will he do after the verdict?",
+        "answer": "Appeal."
+      },
+      {
+        "q": "Can they change his mind?",
+        "answer": "No."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G589",
+      "pattern": "much as, however + adj, whatever/whoever/wherever, try as he might, granted, be + adj + though, whereas/while contrast",
+      "explanation_uz": "Qarshilik: Much as I admire her, ... (admire qilsam ham). However hard he tried,... Try as he might,... Tired though he was,... Whatever you decide,... Whereas/While + qarama-qarshilik. Adabiy: Rich as he was, ...",
+      "forms": {
+        "positive": "Much as I admire her, I disagree.",
+        "negative": "However hard he tried, he did not succeed.",
+        "question": "Whatever you decide, will it matter?"
+      },
+      "examples": [
+        {
+          "en": "Much as I admire her, I disagree.",
+          "uz": "Uni qanchalik hurmat qilsam ham, men rozi emasman."
+        },
+        {
+          "en": "However hard he tried, he failed.",
+          "uz": "U qanchalik urinmasin, muvaffaq bo'lmadi."
+        },
+        {
+          "en": "Tired though he was, he continued.",
+          "uz": "Charchagan bo'lsa-da, u davom etdi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Much I admire her, I disagree.",
+          "correct": "Much as I admire her, I disagree.",
+          "note_uz": "as."
+        },
+        {
+          "incorrect": "However he tried hard, he failed.",
+          "correct": "However hard he tried, he failed.",
+          "note_uz": "tartib."
+        },
+        {
+          "incorrect": "Though he was tired, continued.",
+          "correct": "Tired though he was, he continued.",
+          "note_uz": "tartib."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "admire / as / much / her / i / disagree",
+          "answer": "much as i admire her i disagree"
+        },
+        {
+          "prompt": "hard / however / tried / he / failed",
+          "answer": "however hard he tried he failed"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "However hard we argue, he won't move. Whatever the verdict, he will appeal. Regardless of the cost, he wants to proceed.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p02_a.zip",
+      "file": "C1_U06_L05_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Admires?",
+        "options": [
+          "Wealth",
+          "Tenacity",
+          "Voice",
+          "Style"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "tenacity."
+      },
+      {
+        "q": "Client?",
+        "options": [
+          "Absent",
+          "Shy",
+          "Stubborn",
+          "Flexible"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "stubborn."
+      },
+      {
+        "q": "After verdict?",
+        "options": [
+          "Retire",
+          "Sleep",
+          "Sing",
+          "Appeal"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "appeal."
+      },
+      {
+        "q": "Cost?",
+        "options": [
+          "Regardless",
+          "Zero",
+          "Crucial",
+          "Free"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "regardless."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Much as I admire her, I disagree.",
+        "uz": "Uni qanchalik hurmat qilsam ham, men rozi emasman."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Much as I admire his tenacity, he refuses to compromise.",
+      "Much as I ..., ...",
+      "However hard ..., ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What does the lawyer admire?",
+        "model_answer": "His tenacity."
+      },
+      {
+        "q": "What will he do after the verdict?",
+        "model_answer": "Appeal."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: concede and contrast"
+  },
+  "reading": {
+    "title": "Conceding and Contrasting",
+    "text_en": "Advanced concessive structures allow writers to acknowledge one point before asserting another. Much as I respect the court, I disagree with the ruling; however carefully they planned, the scheme failed; stubborn though he was, he listened. Inversion with though and as places the adjective first for emphasis, giving the sentence a literary flavour. Whatever, whoever and wherever introduce open-ended concessions that cover every possibility. Such constructions lend a measured, thoughtful tone to argument, showing that the writer has weighed the opposing position rather than dismissed it. Used sparingly, they add rhythm and authority, whereas overuse can make a text sound mannered, so judgement is required.",
+    "text_uz": "Ilg'or qarshilik tuzilmalari yozuvchiga bir fikrni tan olib, boshqasini bildirish imkonini beradi. Much as I respect the court, I disagree with the ruling; however carefully they planned, the scheme failed; stubborn though he was, he listened. Though va as bilan inversiya sifatni oldinga chiqarib, gapga adabiy tus beradi. Whatever, whoever va wherever barcha imkoniyatlarni qamrab oluvchi ochiq qarshiliklarni kiritadi. Bunday tuzilmalar bahsga o'lchovli va mulohazali ohang beradi, bu esa yozuvchi qarama-qarshi fikrni rad etmasdan, balki tarozida o'lchaganini ko'rsatadi. Kam qo'llansa, ular ritm va ishonchlilik qo'shadi, haddan oshsa matn sun'iy tuyuladi, shuning uchun mulohaza kerak.",
+    "key_vocabulary": [
+      "concessive",
+      "open-ended",
+      "literary flavour"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Conceding and contrasting."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What do concessive structures allow?",
+        "answer": "Acknowledging one point before another."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What does inversion with though do?",
+        "answer": "Places adjective first."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p04.zip",
+      "file": "C1_U06_L05_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 5 concessive sentences.",
+    "model_answer": "Much as I admire her, I disagree. However hard he tried, he failed. Tired though he was, he continued. Whatever you decide, I'll support you. Try as she might, she could not win.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "Much I admire her, I disagree.",
+      "However he tried hard, he failed."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U06_L05_MC1",
+        "q": "___ as I admire her, I disagree.",
+        "options": [
+          "Very",
+          "Much",
+          "Many",
+          "So"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "much as."
+      },
+      {
+        "id": "C1_U06_L05_MC2",
+        "q": "However ___ he tried, he failed.",
+        "options": [
+          "harder to",
+          "hardly",
+          "hard",
+          "hardness"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "however hard."
+      },
+      {
+        "id": "C1_U06_L05_MC3",
+        "q": "Tired ___ he was, he went on.",
+        "options": [
+          "that",
+          "but",
+          "so",
+          "though"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "though."
+      },
+      {
+        "id": "C1_U06_L05_MC4",
+        "q": "___ you decide, I'll help.",
+        "options": [
+          "Whatever",
+          "However",
+          "Whenever to",
+          "Wherever of"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "whatever."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U06_L05_FB1",
+        "sentence": "____ as I admire her, I disagree. (much)",
+        "answer": "Much",
+        "explanation_uz": "Much."
+      },
+      {
+        "id": "C1_U06_L05_FB2",
+        "sentence": "However ____ he tried, he failed. (hard)",
+        "answer": "hard",
+        "explanation_uz": "hard."
+      },
+      {
+        "id": "C1_U06_L05_FB3",
+        "sentence": "Tired ____ he was, he went on. (though)",
+        "answer": "though",
+        "explanation_uz": "though."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U06_L05_SB1",
+        "words": [
+          "Much",
+          "as",
+          "I",
+          "admire",
+          "her",
+          "I",
+          "disagree",
+          "."
+        ],
+        "answer": "Much as I admire her, I disagree.",
+        "explanation_uz": "much as"
+      },
+      {
+        "id": "C1_U06_L05_SB2",
+        "words": [
+          "However",
+          "hard",
+          "he",
+          "tried",
+          "he",
+          "failed",
+          "."
+        ],
+        "answer": "However hard he tried, he failed.",
+        "explanation_uz": "however"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U06_L05_TR1",
+        "direction": "en-uz",
+        "source": "Try as we might, we cannot change his mind.",
+        "answer": "Qanchalik urinmaylik, fikrini o'zgartira olmaymiz."
+      },
+      {
+        "id": "C1_U06_L05_TR2",
+        "direction": "uz-en",
+        "source": "Charchagan bo'lsa-da, u davom etdi.",
+        "answer": "Tired though he was, he continued."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U06_L05_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U06_L05_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U06_L05_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Much as I admire her, I disagree."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U06_L05_RP1",
+      "scenario": "Case review",
+      "ai_role": "Lawyer",
+      "learner_role": "You",
+      "goal": "Discuss the client",
+      "useful_expressions": [
+        "much as",
+        "however hard",
+        "stubborn though"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U06_L05_RP2",
+      "scenario": "Case review",
+      "ai_role": "Partner",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "whatever",
+        "try as we might",
+        "regardless of"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "admire",
+      "persistent",
+      "stubborn",
+      "reluctant",
+      "regardless",
+      "whatsoever",
+      "outcome",
+      "uphold",
+      "verdict",
+      "appeal",
+      "endeavour",
+      "fruitless",
+      "tenacious",
+      "compromise"
+    ],
+    "main_grammar": "concessive clause combinations.",
+    "useful_expressions": [
+      "Much as I ..., ...",
+      "However hard ..., ...",
+      "Tired though he was, ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

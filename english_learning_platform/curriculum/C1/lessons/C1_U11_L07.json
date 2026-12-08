@@ -1,0 +1,760 @@
+{
+  "lesson_id": "C1_U11_L07",
+  "level": "C1",
+  "unit_id": "C1_U11",
+  "lesson_number": 7,
+  "title_en": "Writing: Concise Paragraphs",
+  "title_uz": "Yozish: Ixcham paragraflar",
+  "duration_minutes": 12,
+  "topic": "writing: concise and cohesive paragraphs",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: writing: concise and cohesive paragraphs",
+      "uz": "Grammatikani qo'llash: writing: concise and cohesive paragraphs"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U11_L06"
+  ],
+  "communication_outcome": "You can talk and write about: writing: concise and cohesive paragraphs.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U11_L07_V01",
+      "en": "revise",
+      "ipa": "/rɪˈvaɪz/",
+      "pronunciation_uz": "rivayz",
+      "uz": "qayta ko'rmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "writing: concise and cohesive paragraphs",
+      "example_en": "Revise the draft.",
+      "example_uz": "Qoralamani qayta ko'rmoq.",
+      "collocations": "revise carefully",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L07_V02",
+      "en": "trim",
+      "ipa": "/trɪm/",
+      "pronunciation_uz": "trim",
+      "uz": "qisqartirmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "writing: concise and cohesive paragraphs",
+      "example_en": "Trim the text.",
+      "example_uz": "Matnni qisqartirmoq.",
+      "collocations": "trim excess",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L07_V03",
+      "en": "redundancy",
+      "ipa": "/rɪˈdʌndənsi/",
+      "pronunciation_uz": "ridandensi",
+      "uz": "ortiqchalik",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "writing: concise and cohesive paragraphs",
+      "example_en": "Remove redundancy.",
+      "example_uz": "Ortiqchalikni olib tashlang.",
+      "collocations": "avoid redundancy",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L07_V04",
+      "en": "wordiness",
+      "ipa": "/ˈwɜːdinəs/",
+      "pronunciation_uz": "weedines",
+      "uz": "so'zga boylik",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "writing: concise and cohesive paragraphs",
+      "example_en": "Cut wordiness.",
+      "example_uz": "So'zbozlikni kesing.",
+      "collocations": "reduce wordiness",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L07_V05",
+      "en": "draft",
+      "ipa": "/drɑːft/",
+      "pronunciation_uz": "draaft",
+      "uz": "qoralama",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "writing: concise and cohesive paragraphs",
+      "example_en": "A rough draft.",
+      "example_uz": "Dastlabki qoralama.",
+      "collocations": "first draft",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L07_V06",
+      "en": "coherent",
+      "ipa": "/kəʊˈhɪərənt/",
+      "pronunciation_uz": "kohierent",
+      "uz": "izchil",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "writing: concise and cohesive paragraphs",
+      "example_en": "A coherent text.",
+      "example_uz": "Izchil matn.",
+      "collocations": "logically coherent",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L07_V07",
+      "en": "tighten",
+      "ipa": "/ˈtaɪtn/",
+      "pronunciation_uz": "taytn",
+      "uz": "ixchamlashtirmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "writing: concise and cohesive paragraphs",
+      "example_en": "Tighten the prose.",
+      "example_uz": "Nasrni ixchamlashtirmoq.",
+      "collocations": "tighten up",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L07_V08",
+      "en": "clarity",
+      "ipa": "/ˈklærəti/",
+      "pronunciation_uz": "klareti",
+      "uz": "aniqlik",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "writing: concise and cohesive paragraphs",
+      "example_en": "Ensure clarity.",
+      "example_uz": "Aniqlikni ta'minlang.",
+      "collocations": "for clarity",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L07_V09",
+      "en": "preserve",
+      "ipa": "/prɪˈzɜːv/",
+      "pronunciation_uz": "prizeev",
+      "uz": "saqlamoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "writing: concise and cohesive paragraphs",
+      "example_en": "Preserve the meaning.",
+      "example_uz": "Ma'noni saqlamoq.",
+      "collocations": "preserve meaning",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L07_V10",
+      "en": "proofread",
+      "ipa": "/ˈpruːfriːd/",
+      "pronunciation_uz": "pruufriid",
+      "uz": "tekshirmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "writing: concise and cohesive paragraphs",
+      "example_en": "Proofread the essay.",
+      "example_uz": "Essani tekshirmoq.",
+      "collocations": "proofread carefully",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L07_V11",
+      "en": "transition",
+      "ipa": "/trænˈzɪʃn/",
+      "pronunciation_uz": "tranzishn",
+      "uz": "o'tish",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "writing: concise and cohesive paragraphs",
+      "example_en": "A smooth transition.",
+      "example_uz": "Silliq o'tish.",
+      "collocations": "transition between",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L07_V12",
+      "en": "fluent",
+      "ipa": "/ˈfluːənt/",
+      "pronunciation_uz": "fluuent",
+      "uz": "ravon",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "writing: concise and cohesive paragraphs",
+      "example_en": "Fluent prose.",
+      "example_uz": "Ravon nasr.",
+      "collocations": "fluent style",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A student and tutor revise a paragraph together.",
+    "context_uz": "Talaba va repetitor paragrafni birga tahrirlaydi.",
+    "speakers": [
+      {
+        "name": "Tutor",
+        "role": "tutor"
+      },
+      {
+        "name": "Mira",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Tutor",
+        "en": "Your paragraph names the policy five times. Trim it.",
+        "uz": "Paragrafingiz siyosat nomini besh marta aytadi. Qisqartiring."
+      },
+      {
+        "line": 2,
+        "speaker": "Mira",
+        "en": "I could write the first one and the second one.",
+        "uz": "Birinchisi va ikkinchisi deb yozsam bo'ladimi?"
+      },
+      {
+        "line": 3,
+        "speaker": "Tutor",
+        "en": "Yes, or the former and the latter, if it is clear.",
+        "uz": "Ha, yoki aniq bo'lsa, the former va the latter."
+      },
+      {
+        "line": 4,
+        "speaker": "Mira",
+        "en": "Some critics oppose it, others do not.",
+        "uz": "Ba'zi tanqidchilar qarshi, boshqalar yo'q."
+      },
+      {
+        "line": 5,
+        "speaker": "Tutor",
+        "en": "Good ellipsis. Now check that this has a clear antecedent.",
+        "uz": "Yaxshi ellipsis. Endi this ning aniq oldingi so'zi borligini tekshiring."
+      },
+      {
+        "line": 6,
+        "speaker": "Mira",
+        "en": "I'll proofread it once more for clarity.",
+        "uz": "Aniqlik uchun yana bir marta tekshiraman."
+      }
+    ],
+    "key_expressions": [
+      "Your paragraph names the policy five times. Trim it.",
+      "Yes, or the former and the latter, if it is clear.",
+      "Good ellipsis. Now check that this has a clear antecedent."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "How often is the policy named?",
+        "answer": "Five times."
+      },
+      {
+        "q": "What is good ellipsis?",
+        "answer": "Others do not."
+      },
+      {
+        "q": "What will Mira do?",
+        "answer": "Proofread."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G631",
+      "pattern": "revising a paragraph for concision using ellipsis, substitution and reference while keeping every pronoun clear",
+      "explanation_uz": "Tahrir qadamlari: takrorni toping, ellipsis yoki one/do so bilan almashtiring, this/the former aniq ishora qilishini tekshiring, ma'no yo'qolmaganini sinab ko'ring.",
+      "forms": {
+        "positive": "The first draft was long, but the second was concise.",
+        "negative": "Neither version repeats the same noun needlessly.",
+        "question": "Can every pronoun be traced to a clear antecedent?"
+      },
+      "examples": [
+        {
+          "en": "The first draft was long, but the second was concise.",
+          "uz": "Birinchi qoralama uzun edi, ikkinchisi esa ixcham."
+        },
+        {
+          "en": "Some readers want detail, others do not.",
+          "uz": "Ba'zi o'quvchilar tafsilot xohlaydi, boshqalar yo'q."
+        },
+        {
+          "en": "This change improves the flow of the text.",
+          "uz": "Bu o'zgarish matn oqimini yaxshilaydi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "The first was long, but the second was concise was.",
+          "correct": "The first was long, but the second was concise.",
+          "note_uz": "ortiqcha."
+        },
+        {
+          "incorrect": "Some want detail, others don't want detail.",
+          "correct": "Some want detail, others don't.",
+          "note_uz": "tushirish."
+        },
+        {
+          "incorrect": "This change improve the flow.",
+          "correct": "This change improves the flow.",
+          "note_uz": "improves."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "long / first / the / was / second / concise / but / the",
+          "answer": "the first was long but the second concise"
+        },
+        {
+          "prompt": "others / some / do / want / not / detail",
+          "answer": "some want detail others do not"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "I could write the first one and the second one. Some critics oppose it, others do not. I'll proofread it once more for clarity.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p03_b.zip",
+      "file": "C1_U11_L07_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Policy named?",
+        "options": [
+          "Five times",
+          "Never",
+          "Twice",
+          "Once"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "five."
+      },
+      {
+        "q": "Option?",
+        "options": [
+          "Joke",
+          "Former and latter",
+          "Poem",
+          "Slang"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "former."
+      },
+      {
+        "q": "Ellipsis?",
+        "options": [
+          "none",
+          "other",
+          "others do not",
+          "others are"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "ellipsis."
+      },
+      {
+        "q": "Next?",
+        "options": [
+          "Quit",
+          "Burn",
+          "Print",
+          "Proofread"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "proofread."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "The first draft was long, but the second was concise.",
+        "uz": "Birinchi qoralama uzun edi, ikkinchisi esa ixcham."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Your paragraph names the policy five times. Trim it.",
+      "Some ..., others do not.",
+      "The former ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "How often is the policy named?",
+        "model_answer": "Five times."
+      },
+      {
+        "q": "What is good ellipsis?",
+        "model_answer": "Others do not."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: revise a paragraph"
+  },
+  "reading": {
+    "title": "Revising for Concision",
+    "text_en": "Revision turns a correct draft into an elegant one. The writer first looks for repeated nouns and clauses, then replaces them with substitution, ellipsis or reference. Each change is tested: can the reader still recover the meaning, and does every this or it point to an exact antecedent? Concision is not about cutting length for its own sake but about removing whatever the reader does not need. If a change blurs the sense or weakens the tone, the writer should restore the original wording without hesitation. Concision is therefore a matter of judgement, not mechanical cutting, and the aim is always to say more with fewer, better chosen words.",
+    "text_uz": "Tahrir to'g'ri qoralamani nafis matnga aylantiradi. Yozuvchi avval takrorlangan otlar va gaplarni qidiradi, so'ng ularni substitutsiya, ellipsis yoki reference bilan almashtiradi. Har bir o'zgarish sinaladi: o'quvchi ma'noni hali ham tiklay oladimi va har bir this yoki it aniq oldingi so'zga ishora qiladimi? Ixchamlik uzunlikni o'z-o'zicha kesish emas, o'quvchiga kerak bo'lmagan narsani olib tashlashdir. Agar o'zgarish ma'noni xiralashtirsa yoki ohangni susaytirsa, yozuvchi ikkilanmasdan asl ifodani tiklashi kerak. Shuning uchun ixchamlik mexanik qisqartirish emas, mulohaza masalasi va maqsad doim kamroq, yaxshiroq tanlangan so'z bilan ko'proq aytishdir.",
+    "key_vocabulary": [
+      "elegant",
+      "antecedent",
+      "for its own sake"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Revising for concision."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does revision do?",
+        "answer": "Turns a correct draft into an elegant one."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What is concision not about?",
+        "answer": "Cutting length for its own sake."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p07.zip",
+      "file": "C1_U11_L07_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Revise a repetitive paragraph using ellipsis, substitution and reference.",
+    "model_answer": "Some critics oppose the policy, others do not. The former group is larger. This division shapes the debate.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "The first was long, but the second was concise was.",
+      "Some want detail, others don't want detail."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U11_L07_MC1",
+        "q": "Some oppose it, others ___.",
+        "options": [
+          "do not",
+          "does",
+          "are not",
+          "not do"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "ellipsis."
+      },
+      {
+        "id": "C1_U11_L07_MC2",
+        "q": "The ___ group is larger.",
+        "options": [
+          "forming",
+          "former",
+          "formal",
+          "form"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "former."
+      },
+      {
+        "id": "C1_U11_L07_MC3",
+        "q": "___ division shapes the debate.",
+        "options": [
+          "That's",
+          "These",
+          "This",
+          "Them"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "reference."
+      },
+      {
+        "id": "C1_U11_L07_MC4",
+        "q": "Trim the ___.",
+        "options": [
+          "redo",
+          "redundant to",
+          "redundantly",
+          "redundancy"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "noun."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U11_L07_FB1",
+        "sentence": "Some oppose it, others do ____. (not)",
+        "answer": "not",
+        "explanation_uz": "not."
+      },
+      {
+        "id": "C1_U11_L07_FB2",
+        "sentence": "The ____ group is larger. (former)",
+        "answer": "former",
+        "explanation_uz": "former."
+      },
+      {
+        "id": "C1_U11_L07_FB3",
+        "sentence": "Trim the ____. (redundancy)",
+        "answer": "redundancy",
+        "explanation_uz": "redundancy."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U11_L07_SB1",
+        "words": [
+          "Some",
+          "want",
+          "detail",
+          "others",
+          "do",
+          "not",
+          "."
+        ],
+        "answer": "Some want detail others do not.",
+        "explanation_uz": "ellipsis"
+      },
+      {
+        "id": "C1_U11_L07_SB2",
+        "words": [
+          "This",
+          "change",
+          "improves",
+          "flow",
+          "."
+        ],
+        "answer": "This change improves flow.",
+        "explanation_uz": "reference"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U11_L07_TR1",
+        "direction": "en-uz",
+        "source": "Some readers want detail, others do not.",
+        "answer": "Ba'zi o'quvchilar tafsilot xohlaydi, boshqalar yo'q."
+      },
+      {
+        "id": "C1_U11_L07_TR2",
+        "direction": "uz-en",
+        "source": "Bu o'zgarish matn oqimini yaxshilaydi.",
+        "answer": "This change improves the flow of the text."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U11_L07_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U11_L07_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U11_L07_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Some critics oppose the policy, others do not."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U11_L07_RP1",
+      "scenario": "Revision",
+      "ai_role": "Tutor",
+      "learner_role": "You",
+      "goal": "Guide a revision",
+      "useful_expressions": [
+        "trim",
+        "the former",
+        "clear antecedent"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "guiding"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U11_L07_RP2",
+      "scenario": "Revision",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I will revise",
+        "ellipsis here",
+        "proofread"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "eager"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "revise",
+      "trim",
+      "redundancy",
+      "wordiness",
+      "draft",
+      "coherent",
+      "tighten",
+      "clarity",
+      "preserve",
+      "proofread",
+      "transition",
+      "fluent"
+    ],
+    "main_grammar": "revision for concision and cohesion.",
+    "useful_expressions": [
+      "Some ..., others do not.",
+      "The former ...",
+      "This ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

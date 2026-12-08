@@ -1,0 +1,730 @@
+{
+  "lesson_id": "A1_U13_L05",
+  "level": "A1",
+  "unit_id": "A1_U13",
+  "lesson_number": 5,
+  "title_en": "Birds Can Fly, Fish Can Swim",
+  "title_uz": "Qushlar ucha oladi, baliqlar suza oladi",
+  "duration_minutes": 12,
+  "topic": "Animals and what they can do",
+  "learning_objectives": [
+    {
+      "en": "Say what animals can and can't do",
+      "uz": "Hayvonlar nima qila olishini va olmasligini aytish"
+    },
+    {
+      "en": "Use can for general facts",
+      "uz": "Umumiy faktlar uchun can ishlatish"
+    },
+    {
+      "en": "Compare animals",
+      "uz": "Hayvonlarni solishtirish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U13_L04"
+  ],
+  "communication_outcome": "You can talk about animals and general facts with can.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U13_L05_V01",
+      "en": "animal",
+      "ipa": "/ˈænɪml/",
+      "pronunciation_uz": "enimel",
+      "uz": "hayvon",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Animals and what they can do",
+      "example_en": "A horse is an animal.",
+      "example_uz": "Ot - hayvon.",
+      "collocations": "a wild animal",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L05_V02",
+      "en": "fish",
+      "ipa": "/fɪʃ/",
+      "pronunciation_uz": "fish",
+      "uz": "baliq",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Animals and what they can do",
+      "example_en": "Fish can swim.",
+      "example_uz": "Baliqlar suza oladi.",
+      "collocations": "a big fish",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L05_V03",
+      "en": "horse",
+      "ipa": "/hɔːs/",
+      "pronunciation_uz": "hoos",
+      "uz": "ot",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Animals and what they can do",
+      "example_en": "A horse can run fast.",
+      "example_uz": "Ot tez yugura oladi.",
+      "collocations": "ride a horse",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L05_V04",
+      "en": "monkey",
+      "ipa": "/ˈmʌŋki/",
+      "pronunciation_uz": "manki",
+      "uz": "maymun",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Animals and what they can do",
+      "example_en": "A monkey can climb trees.",
+      "example_uz": "Maymun daraxtga chiqa oladi.",
+      "collocations": "a funny monkey",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L05_V05",
+      "en": "climb",
+      "ipa": "/klaɪm/",
+      "pronunciation_uz": "klaym",
+      "uz": "chiqmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Animals and what they can do",
+      "example_en": "Cats can climb trees.",
+      "example_uz": "Mushuklar daraxtga chiqa oladi.",
+      "collocations": "climb a tree",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L05_V06",
+      "en": "run",
+      "ipa": "/rʌn/",
+      "pronunciation_uz": "ran",
+      "uz": "yugurmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Animals and what they can do",
+      "example_en": "Horses can run fast.",
+      "example_uz": "Otlar tez yugura oladi.",
+      "collocations": "run fast",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L05_V07",
+      "en": "fast",
+      "ipa": "/fɑːst/",
+      "pronunciation_uz": "faast",
+      "uz": "tez",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Animals and what they can do",
+      "example_en": "A horse can run fast.",
+      "example_uz": "Ot tez yugura oladi.",
+      "collocations": "very fast",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L05_V08",
+      "en": "slowly",
+      "ipa": "/ˈsləʊli/",
+      "pronunciation_uz": "slouli",
+      "uz": "sekin",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Animals and what they can do",
+      "example_en": "A snail moves slowly.",
+      "example_uz": "Shilliqqurt sekin harakatlanadi.",
+      "collocations": "walk slowly",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L05_V09",
+      "en": "talk",
+      "ipa": "/tɔːk/",
+      "pronunciation_uz": "took",
+      "uz": "gapirmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Animals and what they can do",
+      "example_en": "Parrots can talk.",
+      "example_uz": "To'tilar gapira oladi.",
+      "collocations": "talk to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L05_V10",
+      "en": "parrot",
+      "ipa": "/ˈpærət/",
+      "pronunciation_uz": "perret",
+      "uz": "to'ti",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Animals and what they can do",
+      "example_en": "A parrot can say words.",
+      "example_uz": "To'ti so'zlarni ayta oladi.",
+      "collocations": "a green parrot",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A boy and his sister visit the zoo.",
+    "context_uz": "Bola va uning opasi hayvonot bog'iga boradi.",
+    "speakers": [
+      {
+        "name": "Akbar",
+        "role": "boy"
+      },
+      {
+        "name": "Gulchehra",
+        "role": "sister"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Akbar",
+        "en": "Look at the monkey! It can climb very fast.",
+        "uz": "Maymunga qara! U juda tez chiqa oladi."
+      },
+      {
+        "line": 2,
+        "speaker": "Gulchehra",
+        "en": "Can it swim?",
+        "uz": "U suza oladimi?"
+      },
+      {
+        "line": 3,
+        "speaker": "Akbar",
+        "en": "No, it can't. But fish can swim.",
+        "uz": "Yo'q. Lekin baliqlar suza oladi."
+      },
+      {
+        "line": 4,
+        "speaker": "Gulchehra",
+        "en": "Look at the parrot. It can talk!",
+        "uz": "To'tiga qara. U gapira oladi!"
+      },
+      {
+        "line": 5,
+        "speaker": "Akbar",
+        "en": "Really? What can it say?",
+        "uz": "Rostdanmi? U nima deya oladi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Gulchehra",
+        "en": "It can say 'hello' and 'goodbye'.",
+        "uz": "U 'salom' va 'xayr' deya oladi."
+      },
+      {
+        "line": 7,
+        "speaker": "Akbar",
+        "en": "Can a horse fly?",
+        "uz": "Ot ucha oladimi?"
+      },
+      {
+        "line": 8,
+        "speaker": "Gulchehra",
+        "en": "No, it can't, but it can run very fast!",
+        "uz": "Yo'q, lekin juda tez yugura oladi!"
+      }
+    ],
+    "key_expressions": [
+      "It can climb very fast.",
+      "Fish can swim.",
+      "Parrots can talk."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What can the monkey do?",
+        "answer": "It can climb fast."
+      },
+      {
+        "q": "Can a monkey swim?",
+        "answer": "No, it can't."
+      },
+      {
+        "q": "What can the parrot say?",
+        "answer": "Hello and goodbye."
+      }
+    ],
+    "shadowing_task": "Say: A parrot can talk."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G101",
+      "pattern": "Plural subject + can + verb. (Birds can fly.) It can ... Animals can't ...",
+      "explanation_uz": "Umumiy fakt: ko'plik ega + can + fe'l: Birds can fly. Fish can swim. Birlik: A horse can run. It can swim. Inkor: Dogs can't fly. Savol: Can a monkey swim? Yes, it can. / No, it can't. Hayvon uchun 'it' ishlatiladi, ko'plikda 'they': They can run fast. Solishtirish: A horse can run fast, but a snail can't.",
+      "forms": {
+        "positive": "Birds can fly.",
+        "negative": "Fish can't fly.",
+        "question": "Can a monkey swim? Yes, it can. / No, it can't."
+      },
+      "examples": [
+        {
+          "en": "Cats can climb trees.",
+          "uz": "Mushuklar daraxtga chiqa oladi."
+        },
+        {
+          "en": "Fish can't walk.",
+          "uz": "Baliqlar yura olmaydi."
+        },
+        {
+          "en": "Can a parrot talk?",
+          "uz": "To'ti gapira oladimi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Birds cans fly.",
+          "correct": "Birds can fly.",
+          "note_uz": "can ga -s yo'q."
+        },
+        {
+          "incorrect": "A dog can't flies.",
+          "correct": "A dog can't fly.",
+          "note_uz": "can't + asosiy fe'l."
+        },
+        {
+          "incorrect": "Can fish to swim?",
+          "correct": "Can fish swim?",
+          "note_uz": "to yo'q."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "birds / can / fly",
+          "answer": "Birds can fly."
+        },
+        {
+          "prompt": "fish / can't / walk",
+          "answer": "Fish can't walk."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: What can a monkey do? B: It can climb trees and it can run fast. A: Can it swim? B: No, it can't. A: What about a parrot? B: A parrot can fly and talk, but it can't swim.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U13_L05_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What can a monkey do?",
+        "options": [
+          "Fly",
+          "Climb trees and run",
+          "Talk",
+          "Swim"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "climb trees and run fast."
+      },
+      {
+        "q": "Can a monkey swim?",
+        "options": [
+          "Fast",
+          "Yes",
+          "No",
+          "Well"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "No, it can't."
+      },
+      {
+        "q": "What can a parrot do?",
+        "options": [
+          "Climb only",
+          "Run fast",
+          "Swim",
+          "Fly and talk"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "fly and talk."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "What about ...?",
+        "uz": "... -chi?"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Birds can fly.",
+      "Fish can swim.",
+      "A monkey can climb.",
+      "Can it swim?",
+      "No, it can't."
+    ],
+    "pronunciation_focus": "'monkey' - MAN-ki. 'parrot' - PE-ret. 'climb' - klaym, b o'qilmaydi.",
+    "question_answer": [
+      {
+        "q": "What can a horse do?",
+        "model_answer": "It can run very fast."
+      },
+      {
+        "q": "Can a fish fly?",
+        "model_answer": "No, it can't."
+      }
+    ],
+    "sentence_construction": [
+      "Say 5 facts about animals.",
+      "Ask 3 Can a ...? questions."
+    ],
+    "short_monologue": "Describe your favourite animal: 3 things it can and can't do.",
+    "ai_tutor_conversation": "The AI tutor plays an animal quiz with Can a ...? questions."
+  },
+  "reading": {
+    "title": "At the Zoo",
+    "text_en": "We go to the zoo on Sunday. We can see monkeys, parrots, horses and fish. The monkeys can climb very fast. The parrot can talk. The horses can run fast, but they can't climb. The fish can swim, but they can't walk. We love the zoo!",
+    "text_uz": "Yakshanba kuni hayvonot bog'iga boramiz. Maymunlar, to'tilar, otlar va baliqlarni ko'ra olamiz. Maymunlar juda tez chiqa oladi. To'ti gapira oladi. Otlar tez yugura oladi, lekin chiqa olmaydi. Baliqlar suza oladi, lekin yura olmaydi. Biz hayvonot bog'ini yaxshi ko'ramiz!",
+    "key_vocabulary": [
+      "zoo",
+      "love",
+      "Sunday"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A visit to the zoo."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What can the parrot do?",
+        "answer": "It can talk."
+      },
+      {
+        "q": "Can the horses climb?",
+        "answer": "No, they can't."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Why do they love the zoo?",
+        "answer": "They can see many animals."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U13_L05_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Sevimli hayvoningiz haqida can/can't bilan 6 gap yozing.",
+    "model_answer": "My favourite animal is the horse. It can run very fast. It can swim a little. It can't fly. It can't climb trees. People can ride horses.",
+    "assessment_criteria": [
+      "Uses can/can't for animals",
+      "6 sentences"
+    ],
+    "common_mistakes": [
+      "Birds cans fly",
+      "Can fish to swim"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U13_L05_MC1",
+        "q": "Birds ___ fly.",
+        "options": [
+          "is can",
+          "can",
+          "can to",
+          "cans"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "can."
+      },
+      {
+        "id": "A1_U13_L05_MC2",
+        "q": "Fish ___ walk.",
+        "options": [
+          "isn't",
+          "not",
+          "can't",
+          "don't can"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "can't."
+      },
+      {
+        "id": "A1_U13_L05_MC3",
+        "q": "Can a monkey ___?",
+        "options": [
+          "climbing",
+          "to climb",
+          "climbs",
+          "climb"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Can + fe'l."
+      },
+      {
+        "id": "A1_U13_L05_MC4",
+        "q": "A horse can run ___.",
+        "options": [
+          "fast",
+          "hardly",
+          "quick",
+          "fastly"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "fast."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U13_L05_FB1",
+        "sentence": "Birds ____ fly.",
+        "answer": "can",
+        "explanation_uz": "can."
+      },
+      {
+        "id": "A1_U13_L05_FB2",
+        "sentence": "Fish ____ walk.",
+        "answer": "can't",
+        "explanation_uz": "can't."
+      },
+      {
+        "id": "A1_U13_L05_FB3",
+        "sentence": "Can a parrot ____?",
+        "answer": "talk",
+        "explanation_uz": "Can + talk."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U13_L05_SB1",
+        "words": [
+          "Birds",
+          "can",
+          "fly",
+          "."
+        ],
+        "answer": "Birds can fly.",
+        "explanation_uz": "Birds can fly."
+      },
+      {
+        "id": "A1_U13_L05_SB2",
+        "words": [
+          "Can",
+          "a",
+          "monkey",
+          "swim",
+          "?"
+        ],
+        "answer": "Can a monkey swim?",
+        "explanation_uz": "Can a monkey ...?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U13_L05_TR1",
+        "direction": "en-uz",
+        "source": "Fish can swim.",
+        "answer": "Baliqlar suza oladi."
+      },
+      {
+        "id": "A1_U13_L05_TR2",
+        "direction": "uz-en",
+        "source": "Ot tez yugura oladi.",
+        "answer": "A horse can run fast."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U13_L05_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va hayvonlarni toping."
+    },
+    "speaking_task": {
+      "id": "A1_U13_L05_ST1",
+      "instruction_uz": "Hayvonlar haqida ayting."
+    },
+    "writing_task": {
+      "id": "A1_U13_L05_WT1",
+      "instruction_uz": "Hayvon haqida yozing.",
+      "model_answer": "A horse can run fast. It can't fly. It can't climb."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U13_L05_RP1",
+      "scenario": "Zoo quiz",
+      "ai_role": "Guide",
+      "learner_role": "You",
+      "goal": "Answer questions about animals",
+      "useful_expressions": [
+        "Can a ... ?",
+        "Yes, it can.",
+        "No, it can't."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "answered 3 questions",
+        "used it can"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U13_L05_RP2",
+      "scenario": "Animal talk",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Describe an animal",
+      "useful_expressions": [
+        "It can ...",
+        "It can't ...",
+        "It can ... fast"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "used can/can't"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "animal",
+      "fish",
+      "horse",
+      "monkey",
+      "climb",
+      "run",
+      "fast",
+      "slowly",
+      "talk",
+      "parrot"
+    ],
+    "main_grammar": "Animals + can/can't + verb. Can a monkey swim? Yes, it can.",
+    "useful_expressions": [
+      "Birds can fly.",
+      "Fish can't walk.",
+      "Can a parrot talk?"
+    ],
+    "checklist": [
+      "I can name 8 animals",
+      "I can say animal facts",
+      "I can ask Can a ...?"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write 6 facts about animals.",
+    "Make an animal quiz."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

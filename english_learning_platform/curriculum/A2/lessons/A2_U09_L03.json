@@ -1,0 +1,747 @@
+{
+  "lesson_id": "A2_U09_L03",
+  "level": "A2",
+  "unit_id": "A2_U09",
+  "lesson_number": 3,
+  "title_en": "I Don't Feel Well",
+  "title_uz": "O'zimni yaxshi his qilmayapman",
+  "duration_minutes": 12,
+  "topic": "Symptoms and illness",
+  "learning_objectives": [
+    {
+      "en": "Review and use: symptoms and illness",
+      "uz": "Takrorlash va qo'llash: symptoms and illness"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your A1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "A2_U09_L02"
+  ],
+  "communication_outcome": "You can handle a real-life situation: symptoms and illness.",
+  "vocabulary": [
+    {
+      "vocab_id": "A2_U09_L03_V01",
+      "en": "symptom",
+      "ipa": "/ˈsɪmptəm/",
+      "pronunciation_uz": "simptem",
+      "uz": "belgi",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Symptoms and illness",
+      "example_en": "Fever is a symptom.",
+      "example_uz": "Isitma — belgi.",
+      "collocations": "a common symptom",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U09_L03_V02",
+      "en": "sore throat",
+      "ipa": "/sɔː θrəʊt/",
+      "pronunciation_uz": "soo throut",
+      "uz": "tomoq og'rig'i",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Symptoms and illness",
+      "example_en": "I have a sore throat.",
+      "example_uz": "Tomog'im og'riyapti.",
+      "collocations": "a bad sore throat",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U09_L03_V03",
+      "en": "cough",
+      "ipa": "/kɒf/",
+      "pronunciation_uz": "kof",
+      "uz": "yo'tal",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Symptoms and illness",
+      "example_en": "I have a cough.",
+      "example_uz": "Yo'talim bor.",
+      "collocations": "a dry cough",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U09_L03_V04",
+      "en": "fever",
+      "ipa": "/ˈfiːvə/",
+      "pronunciation_uz": "fiive",
+      "uz": "isitma",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Symptoms and illness",
+      "example_en": "I have a high fever.",
+      "example_uz": "Qattiq isitmam bor.",
+      "collocations": "get a fever",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U09_L03_V05",
+      "en": "hurt",
+      "ipa": "/hɜːt/",
+      "pronunciation_uz": "heet",
+      "uz": "og'rimoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Symptoms and illness",
+      "example_en": "My back hurts.",
+      "example_uz": "Belim og'riyapti.",
+      "collocations": "hurt a lot",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U09_L03_V06",
+      "en": "stomach",
+      "ipa": "/ˈstʌmək/",
+      "pronunciation_uz": "stamek",
+      "uz": "qorin, oshqozon",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Symptoms and illness",
+      "example_en": "My stomach hurts.",
+      "example_uz": "Qornim og'riyapti.",
+      "collocations": "stomach ache",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U09_L03_V07",
+      "en": "dizzy",
+      "ipa": "/ˈdɪzi/",
+      "pronunciation_uz": "dizi",
+      "uz": "boshi aylangan",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Symptoms and illness",
+      "example_en": "I feel dizzy.",
+      "example_uz": "Boshim aylanyapti.",
+      "collocations": "feel dizzy",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U09_L03_V08",
+      "en": "sick",
+      "ipa": "/sɪk/",
+      "pronunciation_uz": "sik",
+      "uz": "ko'ngli aynigan, kasal",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Symptoms and illness",
+      "example_en": "I feel sick.",
+      "example_uz": "Ko'nglim ayniyapti.",
+      "collocations": "feel sick",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U09_L03_V09",
+      "en": "temperature",
+      "ipa": "/ˈtemprətʃə/",
+      "pronunciation_uz": "tempriche",
+      "uz": "harorat",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Symptoms and illness",
+      "example_en": "Take your temperature.",
+      "example_uz": "Haroratingizni o'lchang.",
+      "collocations": "a high temperature",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U09_L03_V10",
+      "en": "cold",
+      "ipa": "/kəʊld/",
+      "pronunciation_uz": "kould",
+      "uz": "shamollash",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Symptoms and illness",
+      "example_en": "I have a cold.",
+      "example_uz": "Men shamolladim.",
+      "collocations": "catch a cold",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U09_L03_V11",
+      "en": "flu",
+      "ipa": "/fluː/",
+      "pronunciation_uz": "fluu",
+      "uz": "gripp",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Symptoms and illness",
+      "example_en": "He has the flu.",
+      "example_uz": "Unda gripp bor.",
+      "collocations": "get the flu",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U09_L03_V12",
+      "en": "matter",
+      "ipa": "/ˈmætə/",
+      "pronunciation_uz": "mete",
+      "uz": "muammo",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Symptoms and illness",
+      "example_en": "What's the matter?",
+      "example_uz": "Nima gap?",
+      "collocations": "what's the matter",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A patient describes symptoms to a doctor.",
+    "context_uz": "Bemor shifokorga kasallik belgilarini tasvirlaydi.",
+    "speakers": [
+      {
+        "name": "Doctor",
+        "role": "doctor"
+      },
+      {
+        "name": "Patient",
+        "role": "patient"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Doctor",
+        "en": "Good morning. What's the matter?",
+        "uz": "Xayrli tong. Nima gap?"
+      },
+      {
+        "line": 2,
+        "speaker": "Patient",
+        "en": "I don't feel well. I have a sore throat and a cough.",
+        "uz": "O'zimni yaxshi his qilmayapman. Tomog'im og'riyapti va yo'talim bor."
+      },
+      {
+        "line": 3,
+        "speaker": "Doctor",
+        "en": "How long have you had them?",
+        "uz": "Qancha vaqtdan beri?"
+      },
+      {
+        "line": 4,
+        "speaker": "Patient",
+        "en": "For three days. My head hurts and I feel dizzy.",
+        "uz": "Uch kundan beri. Boshim og'riyapti va boshim aylanyapti."
+      },
+      {
+        "line": 5,
+        "speaker": "Doctor",
+        "en": "Let me take your temperature. You have a fever. I think you have the flu.",
+        "uz": "Haroratingizni o'lchay. Isitmangiz bor. Menimcha sizda gripp."
+      },
+      {
+        "line": 6,
+        "speaker": "Patient",
+        "en": "Do I have to stay in bed?",
+        "uz": "Yotib dam olishim kerakmi?"
+      }
+    ],
+    "key_expressions": [
+      "What's the matter?",
+      "I have a sore throat.",
+      "My head hurts."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What are his symptoms?",
+        "answer": "Sore throat, cough, headache, dizziness."
+      },
+      {
+        "q": "How long has he been ill?",
+        "answer": "Three days."
+      },
+      {
+        "q": "What does the doctor think?",
+        "answer": "He has the flu."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A2_G067",
+      "pattern": "I have a + symptom; My ... hurts; I feel + adjective; How long have you ...? (since/for intro: for two days)",
+      "explanation_uz": "Kasallik belgilari: I have a headache / a cough / a fever / a sore throat. Tana: My head hurts. My stomach hurts. His legs hurt. His: Yoki: I feel dizzy / sick / tired. Davomiylik: I've had it for two days (Present Perfect - tanishtiruv). Shifokor savollari: What's the matter? Where does it hurt? How long ...?",
+      "forms": {
+        "positive": "I have a sore throat. My head hurts.",
+        "negative": "I don't feel well. It doesn't hurt much.",
+        "question": "What's the matter? Where does it hurt?"
+      },
+      "examples": [
+        {
+          "en": "I have a sore throat and a cough.",
+          "uz": "Tomog'im og'riyapti va yo'talim bor."
+        },
+        {
+          "en": "My stomach hurts.",
+          "uz": "Qornim og'riyapti."
+        },
+        {
+          "en": "I don't feel well.",
+          "uz": "O'zimni yaxshi his qilmayapman."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I have a head pain.",
+          "correct": "I have a headache.",
+          "note_uz": "headache - bitta so'z."
+        },
+        {
+          "incorrect": "My legs hurts.",
+          "correct": "My legs hurt.",
+          "note_uz": "ko'plik: hurt."
+        },
+        {
+          "incorrect": "I am having a cough.",
+          "correct": "I have a cough.",
+          "note_uz": "Holat: have."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "sore / have / I / a / throat",
+          "answer": "I have a sore throat."
+        },
+        {
+          "prompt": "hurts / my / stomach",
+          "answer": "My stomach hurts."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: What's the matter? B: My stomach hurts and I feel sick. A: Did you eat anything strange? B: Maybe the fish at lunch. A: You should rest and drink water.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A2_audio_p02_c.zip",
+      "file": "A2_U09_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Where does it hurt?",
+        "options": [
+          "Back",
+          "Stomach",
+          "Leg",
+          "Head"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "stomach."
+      },
+      {
+        "q": "How does B feel?",
+        "options": [
+          "Dizzy",
+          "Tired",
+          "Sick",
+          "Hot"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "sick."
+      },
+      {
+        "q": "Advice?",
+        "options": [
+          "Eat more",
+          "Run",
+          "Work",
+          "Rest and drink water"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "rest and water."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "I have a sore throat and a cough.",
+        "uz": "Tomog'im og'riyapti va yo'talim bor."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Good morning. What's the matter?",
+      "What's the matter?",
+      "I have a sore throat."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What are his symptoms?",
+        "model_answer": "Sore throat, cough, headache, dizziness."
+      },
+      {
+        "q": "How long has he been ill?",
+        "model_answer": "Three days."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: describe your symptoms to a doctor"
+  },
+  "reading": {
+    "title": "A Day Off",
+    "text_en": "Yesterday I didn't go to work because I didn't feel well. I had a sore throat, a cough and a fever. My head hurt too. I stayed in bed, drank hot tea and took my temperature every few hours. Today I feel much better. I called my manager in the morning and told him about my health. He was very kind and said I should rest for one more day. Tomorrow I plan to go back to work.",
+    "text_uz": "Kecha o'zimni yaxshi his qilmaganim uchun ishga bormadim. Tomog'im og'rib, yo'talim va isitmam bor edi. Boshim ham og'ridi. Yotib, issiq choy ichdim va har bir necha soatda haroratimni o'lchadim. Bugun ancha yaxshiman. Ertalab menejerimga qo'ng'iroq qilib sog'ligim haqida aytdim. U juda mehribon edi va yana bir kun dam olishim kerakligini aytdi. Ertaga ishga qaytishni rejalashtiryapman.",
+    "key_vocabulary": [
+      "fever",
+      "tea",
+      "much better"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A day off."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Why didn't he work?",
+        "answer": "He didn't feel well."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What did he drink?",
+        "answer": "Hot tea."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A2_reading_v2_p04.zip",
+      "file": "A2_U09_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Describe your symptoms to a doctor (6 sentences).",
+    "model_answer": "I don't feel well. I have a headache and a cough. My throat hurts. I have a fever. I feel dizzy. I've had it for two days.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "I have a head pain.",
+      "My legs hurts."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A2_U09_L03_MC1",
+        "q": "I ___ a sore throat.",
+        "options": [
+          "hurt",
+          "have",
+          "feel",
+          "am"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "have."
+      },
+      {
+        "id": "A2_U09_L03_MC2",
+        "q": "My legs ___.",
+        "options": [
+          "is hurt",
+          "hurting",
+          "hurt",
+          "hurts"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "hurt."
+      },
+      {
+        "id": "A2_U09_L03_MC3",
+        "q": "I ___ dizzy.",
+        "options": [
+          "have",
+          "hurt",
+          "am having",
+          "feel"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "feel."
+      },
+      {
+        "id": "A2_U09_L03_MC4",
+        "q": "What's the ___?",
+        "options": [
+          "matter",
+          "material",
+          "matters",
+          "mattering"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "matter."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A2_U09_L03_FB1",
+        "sentence": "I ____ a sore throat.",
+        "answer": "have",
+        "explanation_uz": "have."
+      },
+      {
+        "id": "A2_U09_L03_FB2",
+        "sentence": "My head ____.",
+        "answer": "hurts",
+        "explanation_uz": "hurts."
+      },
+      {
+        "id": "A2_U09_L03_FB3",
+        "sentence": "What's the ____?",
+        "answer": "matter",
+        "explanation_uz": "matter."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A2_U09_L03_SB1",
+        "words": [
+          "I",
+          "have",
+          "a",
+          "sore",
+          "throat",
+          "."
+        ],
+        "answer": "I have a sore throat.",
+        "explanation_uz": "have + symptom"
+      },
+      {
+        "id": "A2_U09_L03_SB2",
+        "words": [
+          "My",
+          "stomach",
+          "hurts",
+          "."
+        ],
+        "answer": "My stomach hurts.",
+        "explanation_uz": "My + body part + hurts"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A2_U09_L03_TR1",
+        "direction": "en-uz",
+        "source": "I don't feel well.",
+        "answer": "O'zimni yaxshi his qilmayapman."
+      },
+      {
+        "id": "A2_U09_L03_TR2",
+        "direction": "uz-en",
+        "source": "Boshim og'riyapti.",
+        "answer": "My head hurts."
+      }
+    ],
+    "listening_task": {
+      "id": "A2_U09_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "A2_U09_L03_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "A2_U09_L03_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "I don't feel well."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A2_U09_L03_RP1",
+      "scenario": "Doctor",
+      "ai_role": "Doctor",
+      "learner_role": "You",
+      "goal": "Describe symptoms",
+      "useful_expressions": [
+        "I have a ...",
+        "My ... hurts.",
+        "I feel ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "gave 3 symptoms",
+        "used hurts"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A2_U09_L03_RP2",
+      "scenario": "Questions",
+      "ai_role": "Doctor",
+      "learner_role": "You",
+      "goal": "Answer questions",
+      "useful_expressions": [
+        "What's the matter?",
+        "Where does it hurt?",
+        "How long ...?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "answered 2 questions",
+        "gave duration"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "symptom",
+      "sore throat",
+      "cough",
+      "fever",
+      "hurt",
+      "stomach",
+      "dizzy",
+      "sick",
+      "temperature",
+      "cold",
+      "flu",
+      "matter"
+    ],
+    "main_grammar": "I have a + symptom; My ... hurts; I feel + adjective.",
+    "useful_expressions": [
+      "What's the matter?",
+      "I have a sore throat.",
+      "My head hurts."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

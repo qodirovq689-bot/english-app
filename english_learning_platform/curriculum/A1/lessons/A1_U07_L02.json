@@ -1,0 +1,731 @@
+{
+  "lesson_id": "A1_U07_L02",
+  "level": "A1",
+  "unit_id": "A1_U07",
+  "lesson_number": 2,
+  "title_en": "What's in the Room?",
+  "title_uz": "Xonada nima bor?",
+  "duration_minutes": 12,
+  "topic": "Furniture",
+  "learning_objectives": [
+    {
+      "en": "Name common furniture",
+      "uz": "Oddiy mebellarni nomlash"
+    },
+    {
+      "en": "Use There are with plural nouns",
+      "uz": "Ko'plik otlar bilan There are ishlatish"
+    },
+    {
+      "en": "Ask What's in the room?",
+      "uz": "Xonada nima bor? deb so'rash"
+    }
+  ],
+  "prerequisites": [
+    "A1_U07_L01"
+  ],
+  "communication_outcome": "You can say what furniture is in a room.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U07_L02_V01",
+      "en": "bed",
+      "ipa": "/bed/",
+      "pronunciation_uz": "bed",
+      "uz": "krovat",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Furniture",
+      "example_en": "There is a bed in my room.",
+      "example_uz": "Xonamda krovat bor.",
+      "collocations": "a double bed",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L02_V02",
+      "en": "table",
+      "ipa": "/ˈteɪbl/",
+      "pronunciation_uz": "teybl",
+      "uz": "stol",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Furniture",
+      "example_en": "There is a table in the kitchen.",
+      "example_uz": "Oshxonada stol bor.",
+      "collocations": "a wooden table",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L02_V03",
+      "en": "chair",
+      "ipa": "/tʃeə/",
+      "pronunciation_uz": "chee",
+      "uz": "stul",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Furniture",
+      "example_en": "There are four chairs.",
+      "example_uz": "To'rtta stul bor.",
+      "collocations": "a comfortable chair",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L02_V04",
+      "en": "sofa",
+      "ipa": "/ˈsəʊfə/",
+      "pronunciation_uz": "soufe",
+      "uz": "divan",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Furniture",
+      "example_en": "There is a sofa in the living room.",
+      "example_uz": "Mehmonxonada divan bor.",
+      "collocations": "a big sofa",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L02_V05",
+      "en": "lamp",
+      "ipa": "/læmp/",
+      "pronunciation_uz": "lemp",
+      "uz": "chiroq",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Furniture",
+      "example_en": "There is a lamp on the table.",
+      "example_uz": "Stolda chiroq bor.",
+      "collocations": "a table lamp",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L02_V06",
+      "en": "wardrobe",
+      "ipa": "/ˈwɔːdrəʊb/",
+      "pronunciation_uz": "woodroub",
+      "uz": "shkaf",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Furniture",
+      "example_en": "My clothes are in the wardrobe.",
+      "example_uz": "Kiyimlarim shkafda.",
+      "collocations": "a big wardrobe",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L02_V07",
+      "en": "shelf",
+      "ipa": "/ʃelf/",
+      "pronunciation_uz": "shelf",
+      "uz": "javon",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Furniture",
+      "example_en": "There are books on the shelf.",
+      "example_uz": "Javonda kitoblar bor.",
+      "collocations": "a book shelf",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L02_V08",
+      "en": "desk",
+      "ipa": "/desk/",
+      "pronunciation_uz": "desk",
+      "uz": "yozuv stoli",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Furniture",
+      "example_en": "There is a desk by the window.",
+      "example_uz": "Deraza yonida yozuv stoli bor.",
+      "collocations": "a small desk",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L02_V09",
+      "en": "carpet",
+      "ipa": "/ˈkɑːpɪt/",
+      "pronunciation_uz": "kaapit",
+      "uz": "gilam",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Furniture",
+      "example_en": "The carpet is blue.",
+      "example_uz": "Gilam ko'k.",
+      "collocations": "a soft carpet",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L02_V10",
+      "en": "TV",
+      "ipa": "/ˌtiː ˈviː/",
+      "pronunciation_uz": "tii vii",
+      "uz": "televizor",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Furniture",
+      "example_en": "There is a TV in the living room.",
+      "example_uz": "Mehmonxonada televizor bor.",
+      "collocations": "watch TV",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A tenant describes a room.",
+    "context_uz": "Ijarachi xonani tasvirlamoqda.",
+    "speakers": [
+      {
+        "name": "Agent",
+        "role": "agent"
+      },
+      {
+        "name": "Tina",
+        "role": "tenant"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Agent",
+        "en": "This is the living room.",
+        "uz": "Bu mehmonxona."
+      },
+      {
+        "line": 2,
+        "speaker": "Tina",
+        "en": "What's in the room?",
+        "uz": "Xonada nima bor?"
+      },
+      {
+        "line": 3,
+        "speaker": "Agent",
+        "en": "There is a sofa and a TV.",
+        "uz": "Divan va televizor bor."
+      },
+      {
+        "line": 4,
+        "speaker": "Tina",
+        "en": "Are there any chairs?",
+        "uz": "Stullar bormi?"
+      },
+      {
+        "line": 5,
+        "speaker": "Agent",
+        "en": "Yes, there are two chairs and a table.",
+        "uz": "Ha, ikkita stul va stol bor."
+      },
+      {
+        "line": 6,
+        "speaker": "Tina",
+        "en": "Is there a lamp?",
+        "uz": "Chiroq bormi?"
+      },
+      {
+        "line": 7,
+        "speaker": "Agent",
+        "en": "Yes, there is a lamp by the sofa.",
+        "uz": "Ha, divan yonida chiroq bor."
+      },
+      {
+        "line": 8,
+        "speaker": "Tina",
+        "en": "Great. I like it.",
+        "uz": "Zo'r. Menga yoqdi."
+      }
+    ],
+    "key_expressions": [
+      "What's in the room?",
+      "There are two chairs.",
+      "Are there any ...?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is in the living room?",
+        "answer": "A sofa and a TV."
+      },
+      {
+        "q": "How many chairs are there?",
+        "answer": "Two."
+      },
+      {
+        "q": "Where is the lamp?",
+        "answer": "By the sofa."
+      }
+    ],
+    "shadowing_task": "Say: There are two chairs. There is a lamp."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G050",
+      "pattern": "There are + plural noun. There aren't any + plural noun. Are there any + plural noun?",
+      "explanation_uz": "Ko'plikdagi narsalar uchun There are: There are two chairs. Inkor: There aren't any chairs. Savol: Are there any chairs? - Yes, there are. / No, there aren't. 'any' savol va inkorda ishlatiladi; tasdiqda 'some' yoki son ishlatiladi: There are some books. Birlik: There is a chair. Ko'plik: There are chairs.",
+      "forms": {
+        "positive": "There are two chairs.",
+        "negative": "There aren't any chairs.",
+        "question": "Are there any chairs?"
+      },
+      "examples": [
+        {
+          "en": "There are two chairs.",
+          "uz": "Ikkita stul bor."
+        },
+        {
+          "en": "There aren't any lamps.",
+          "uz": "Hech qanday chiroq yo'q."
+        },
+        {
+          "en": "Are there any books?",
+          "uz": "Kitoblar bormi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "There is two chairs.",
+          "correct": "There are two chairs.",
+          "note_uz": "Ko'plik - there are."
+        },
+        {
+          "incorrect": "There aren't chairs.",
+          "correct": "There aren't any chairs.",
+          "note_uz": "Inkorda any kerak."
+        },
+        {
+          "incorrect": "Are there some chairs?",
+          "correct": "Are there any chairs?",
+          "note_uz": "Savolda any."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Say two beds.",
+          "answer": "There are two beds."
+        },
+        {
+          "prompt": "Ask about books.",
+          "answer": "Are there any books?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Tina: What's in the bedroom? Agent: There is a bed and a wardrobe. Tina: Are there any chairs? Agent: No, there aren't any chairs. But there is a desk. Tina: Are there any books? Agent: Yes, there are some books on the shelf.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U07_L02_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What is in the bedroom?",
+        "options": [
+          "a table",
+          "a TV",
+          "a sofa",
+          "a bed and a wardrobe"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Krovat va shkaf."
+      },
+      {
+        "q": "Are there chairs?",
+        "options": [
+          "No",
+          "Two",
+          "Yes",
+          "Four"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Stul yo'q."
+      },
+      {
+        "q": "Where are the books?",
+        "options": [
+          "on the bed",
+          "on the shelf",
+          "on the desk",
+          "in the wardrobe"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Javonda."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "tenant",
+        "uz": "ijarachi"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "There is a bed.",
+      "There are two chairs.",
+      "Are there any books?",
+      "There aren't any lamps.",
+      "It's very comfortable."
+    ],
+    "pronunciation_focus": "'wardrobe' - WOO-droub. 'chair' - 'chee', 'r' o'qilmaydi. 'shelf' - 'shelf'.",
+    "question_answer": [
+      {
+        "q": "Are there any chairs?",
+        "model_answer": "Yes, there are."
+      },
+      {
+        "q": "Are there any lamps?",
+        "model_answer": "No, there aren't."
+      }
+    ],
+    "sentence_construction": [
+      "Name 6 things in a room.",
+      "Use There is / There are."
+    ],
+    "short_monologue": "Describe your bedroom with 6 sentences.",
+    "ai_tutor_conversation": "The AI tutor is a friend. Say what is in your room."
+  },
+  "reading": {
+    "title": "My Bedroom",
+    "text_en": "My bedroom is small but nice. There is a bed and a wardrobe. There is a desk by the window. On the desk there is a lamp and there are some books. There aren't any chairs, but there is a soft carpet. I like my room.",
+    "text_uz": "Mening yotoqxonam kichik, lekin yoqimli. Krovat va shkaf bor. Deraza yonida yozuv stoli bor. Stolda chiroq va ba'zi kitoblar bor. Stul yo'q, lekin yumshoq gilam bor. Menga xonam yoqadi.",
+    "key_vocabulary": [
+      "small",
+      "nice",
+      "soft"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "The writer's bedroom."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Where is the desk?",
+        "answer": "By the window."
+      },
+      {
+        "q": "Are there any chairs?",
+        "answer": "No, there aren't."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Does the writer like the room?",
+        "answer": "Yes, he or she does."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U07_L02_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Xonangiz haqida 6 ta gap yozing (There is / There are).",
+    "model_answer": "There is a bed in my room. There is a desk. There are two shelves. There are some books. There isn't a sofa. There aren't any chairs.",
+    "assessment_criteria": [
+      "Uses There is / are",
+      "Uses any"
+    ],
+    "common_mistakes": [
+      "There is two",
+      "There aren't chairs"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U07_L02_MC1",
+        "q": "There ___ two chairs.",
+        "options": [
+          "be",
+          "am",
+          "is",
+          "are"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "ko'plik - there are."
+      },
+      {
+        "id": "A1_U07_L02_MC2",
+        "q": "Are there ___ books?",
+        "options": [
+          "any",
+          "a",
+          "one",
+          "an"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "savolda any."
+      },
+      {
+        "id": "A1_U07_L02_MC3",
+        "q": "There ___ any lamps.",
+        "options": [
+          "not",
+          "aren't",
+          "isn't",
+          "don't"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "there aren't any."
+      },
+      {
+        "id": "A1_U07_L02_MC4",
+        "q": "There is ___ sofa.",
+        "options": [
+          "some",
+          "two",
+          "a",
+          "an"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "a sofa."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U07_L02_FB1",
+        "sentence": "There ____ two beds.",
+        "answer": "are",
+        "explanation_uz": "there are."
+      },
+      {
+        "id": "A1_U07_L02_FB2",
+        "sentence": "Are there ____ chairs?",
+        "answer": "any",
+        "explanation_uz": "are there any."
+      },
+      {
+        "id": "A1_U07_L02_FB3",
+        "sentence": "There ____ a lamp.",
+        "answer": "is",
+        "explanation_uz": "there is."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U07_L02_SB1",
+        "words": [
+          "are",
+          "There",
+          "two",
+          "chairs",
+          "."
+        ],
+        "answer": "There are two chairs.",
+        "explanation_uz": "There are + son + ot."
+      },
+      {
+        "id": "A1_U07_L02_SB2",
+        "words": [
+          "any",
+          "Are",
+          "there",
+          "books",
+          "?"
+        ],
+        "answer": "Are there any books?",
+        "explanation_uz": "Are there any + ot?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U07_L02_TR1",
+        "direction": "en-uz",
+        "source": "There are two chairs in the kitchen.",
+        "answer": "Oshxonada ikkita stul bor."
+      },
+      {
+        "id": "A1_U07_L02_TR2",
+        "direction": "uz-en",
+        "source": "Javonda kitoblar bor.",
+        "answer": "There are books on the shelf."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U07_L02_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va xonadagi narsalarni yozing."
+    },
+    "speaking_task": {
+      "id": "A1_U07_L02_ST1",
+      "instruction_uz": "Xonangizdagi narsalarni ayting."
+    },
+    "writing_task": {
+      "id": "A1_U07_L02_WT1",
+      "instruction_uz": "Xona haqida yozing.",
+      "model_answer": "There is a bed. There are two chairs. There aren't any lamps. Are there any books?"
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U07_L02_RP1",
+      "scenario": "Furniture shopping",
+      "ai_role": "Shop assistant",
+      "learner_role": "You",
+      "goal": "Ask what furniture there is",
+      "useful_expressions": [
+        "What's in the room?",
+        "There is a ...",
+        "There are ... "
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Asks 3 questions",
+        "Uses there is / are"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U07_L02_RP2",
+      "scenario": "Describe a room",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Say 5 things in your room",
+      "useful_expressions": [
+        "There is a ...",
+        "There are two ...",
+        "There aren't any ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "Correct is / are"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "bed",
+      "table",
+      "chair",
+      "sofa",
+      "lamp",
+      "wardrobe",
+      "shelf",
+      "desk",
+      "carpet",
+      "TV"
+    ],
+    "main_grammar": "There is + a + birlik. There are + ko'plik. any - savol va inkorda.",
+    "useful_expressions": [
+      "There is a ...",
+      "There are ...",
+      "Are there any ...?"
+    ],
+    "checklist": [
+      "I can name furniture",
+      "I can use there are",
+      "I can ask Are there any?"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write 8 sentences about a room.",
+    "Name furniture in your home in English."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-05"
+  },
+  "content_version": "0.1.0"
+}

@@ -1,0 +1,755 @@
+{
+  "lesson_id": "B1_U06_L05",
+  "level": "B1",
+  "unit_id": "B1_U06",
+  "lesson_number": 5,
+  "title_en": "Where Can I Find...?",
+  "title_uz": "Qayerdan topsam bo'ladi ...?",
+  "duration_minutes": 12,
+  "topic": "Hotel and tourist information",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: hotel and tourist information",
+      "uz": "Grammatikani qo'llash: hotel and tourist information"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B1_U06_L04"
+  ],
+  "communication_outcome": "You can talk and write about: hotel and tourist information.",
+  "vocabulary": [
+    {
+      "vocab_id": "B1_U06_L05_V01",
+      "en": "concierge",
+      "ipa": "/ˈkɒnsieəʒ/",
+      "pronunciation_uz": "konsiezh",
+      "uz": "konsyerj",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Hotel and tourist information",
+      "example_en": "Ask the concierge.",
+      "example_uz": "Konsyerjdan so'rang.",
+      "collocations": "a hotel concierge",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U06_L05_V02",
+      "en": "sightseeing",
+      "ipa": "/ˈsaɪtsiːɪŋ/",
+      "pronunciation_uz": "saytsiing",
+      "uz": "diqqatga sazovor joylarni ko'rish",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Hotel and tourist information",
+      "example_en": "We went sightseeing.",
+      "example_uz": "Biz sayrga chiqdik.",
+      "collocations": "go sightseeing",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U06_L05_V03",
+      "en": "attraction",
+      "ipa": "/əˈtrækʃn/",
+      "pronunciation_uz": "atrekshn",
+      "uz": "ko'rgazmali joy",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Hotel and tourist information",
+      "example_en": "The tower is a main attraction.",
+      "example_uz": "Minora asosiy ko'rgazmali joy.",
+      "collocations": "a tourist attraction",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U06_L05_V04",
+      "en": "map",
+      "ipa": "/mæp/",
+      "pronunciation_uz": "mep",
+      "uz": "xarita",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Hotel and tourist information",
+      "example_en": "Could I have a map?",
+      "example_uz": "Xarita olsam bo'ladimi?",
+      "collocations": "a city map",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U06_L05_V05",
+      "en": "recommend",
+      "ipa": "/ˌrekəˈmend/",
+      "pronunciation_uz": "rekemend",
+      "uz": "tavsiya qilmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Hotel and tourist information",
+      "example_en": "Could you recommend a restaurant?",
+      "example_uz": "Restoran tavsiya qila olasizmi?",
+      "collocations": "highly recommend",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U06_L05_V06",
+      "en": "ticket office",
+      "ipa": "/ˈtɪkɪt ˈɒfɪs/",
+      "pronunciation_uz": "tikit ofis",
+      "uz": "chipta kassasi",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Hotel and tourist information",
+      "example_en": "Where is the ticket office?",
+      "example_uz": "Kassa qayerda?",
+      "collocations": "at the ticket office",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U06_L05_V07",
+      "en": "guided tour",
+      "ipa": "/ˈɡaɪdɪd tʊə/",
+      "pronunciation_uz": "gaydid tue",
+      "uz": "gid bilan ekskursiya",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Hotel and tourist information",
+      "example_en": "Is there a guided tour?",
+      "example_uz": "Gid bilan ekskursiya bormi?",
+      "collocations": "a guided tour",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U06_L05_V08",
+      "en": "entrance",
+      "ipa": "/ˈentrəns/",
+      "pronunciation_uz": "entrens",
+      "uz": "kirish",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Hotel and tourist information",
+      "example_en": "Where is the entrance?",
+      "example_uz": "Kirish qayerda?",
+      "collocations": "the main entrance",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U06_L05_V09",
+      "en": "souvenir",
+      "ipa": "/ˌsuːvəˈnɪə/",
+      "pronunciation_uz": "suuveniie",
+      "uz": "esdalik sovg'a",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Hotel and tourist information",
+      "example_en": "Where can I buy souvenirs?",
+      "example_uz": "Esdalik sovg'alarni qayerdan olsam bo'ladi?",
+      "collocations": "buy a souvenir",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U06_L05_V10",
+      "en": "walking distance",
+      "ipa": "/ˈwɔːkɪŋ ˈdɪstəns/",
+      "pronunciation_uz": "wooking distens",
+      "uz": "piyoda yetish mumkin",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Hotel and tourist information",
+      "example_en": "It's within walking distance.",
+      "example_uz": "U piyoda yetib boriladi.",
+      "collocations": "within walking distance",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U06_L05_V11",
+      "en": "open late",
+      "ipa": "/ˈəʊpn leɪt/",
+      "pronunciation_uz": "oupn leyt",
+      "uz": "kech ochiq",
+      "part_of_speech": "phrase",
+      "level": "B1",
+      "topic": "Hotel and tourist information",
+      "example_en": "Is it open late?",
+      "example_uz": "U kech ochiqmi?",
+      "collocations": "open late",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U06_L05_V12",
+      "en": "local",
+      "ipa": "/ˈləʊkl/",
+      "pronunciation_uz": "loukl",
+      "uz": "mahalliy",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Hotel and tourist information",
+      "example_en": "Try the local food.",
+      "example_uz": "Mahalliy taomni tatib ko'ring.",
+      "collocations": "a local guide",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A hotel guest asks the concierge for tourist advice.",
+    "context_uz": "Mehmon konsyerjdan sayyohlik maslahatini so'raydi.",
+    "speakers": [
+      {
+        "name": "Guest",
+        "role": "hotel guest"
+      },
+      {
+        "name": "Concierge",
+        "role": "concierge"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Guest",
+        "en": "Good afternoon. Could you tell me what to see in the old town?",
+        "uz": "Xayrli kun. Eski shaharda nimani ko'rishni ayta olasizmi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Concierge",
+        "en": "Certainly. The main attraction is the fortress, and it's within walking distance.",
+        "uz": "Albatta. Asosiy joy qal'a va u piyoda yetib boriladi."
+      },
+      {
+        "line": 3,
+        "speaker": "Guest",
+        "en": "Do you know how to get there?",
+        "uz": "U yerga qanday borishni bilasizmi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Concierge",
+        "en": "Turn left outside the hotel and go straight for ten minutes. I'll mark it on a map.",
+        "uz": "Mehmonxonadan chiqib chapga buriling va o'n daqiqa to'g'ri yuring. Xaritada belgilab beraman."
+      },
+      {
+        "line": 5,
+        "speaker": "Guest",
+        "en": "Could you recommend a place to eat nearby?",
+        "uz": "Yaqin atrofda ovqatlanish uchun joy tavsiya qila olasizmi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Concierge",
+        "en": "Of course. There's a lovely local restaurant that is open late.",
+        "uz": "Albatta. Kech ochiq turadigan ajoyib mahalliy restoran bor."
+      }
+    ],
+    "key_expressions": [
+      "What to see in the old town?",
+      "How to get there?",
+      "A restaurant that is open late."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is the main attraction?",
+        "answer": "The fortress."
+      },
+      {
+        "q": "How far is it?",
+        "answer": "Ten minutes on foot."
+      },
+      {
+        "q": "What does the concierge recommend?",
+        "answer": "A local restaurant."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B1_G205",
+      "pattern": "Indirect questions with prepositions and 'to-infinitive' question words",
+      "explanation_uz": "Qisqa shakl: Could you tell me where to find a taxi? Do you know how to get to the museum? I'd like to know what to see in the city. Question word + to + V1 = savol so'zi + infinitiv. Predlog gap oxirida: the person I should talk to.",
+      "forms": {
+        "positive": "I'd like to know what to see in the city.",
+        "negative": "I don't know how to get there.",
+        "question": "Could you tell me where to find a taxi?"
+      },
+      "examples": [
+        {
+          "en": "Could you tell me where to find a taxi?",
+          "uz": "Taksini qayerdan topishni ayta olasizmi?"
+        },
+        {
+          "en": "Do you know how to get to the museum?",
+          "uz": "Muzeyga qanday borishni bilasizmi?"
+        },
+        {
+          "en": "I'd like to know what to see in the city.",
+          "uz": "Shaharda nimani ko'rishni bilmoqchiman."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Do you know how get there?",
+          "correct": "Do you know how to get there?",
+          "note_uz": "to."
+        },
+        {
+          "incorrect": "Tell me where find a taxi.",
+          "correct": "Tell me where to find a taxi.",
+          "note_uz": "to + V1."
+        },
+        {
+          "incorrect": "I don't know what see.",
+          "correct": "I don't know what to see.",
+          "note_uz": "to see."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "where / tell / could / find / to / taxi / me / you / a",
+          "answer": "Could you tell me where to find a taxi?"
+        },
+        {
+          "prompt": "how / get / know / do / to / there / you",
+          "answer": "Do you know how to get there?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Do you know where to buy tickets for the tour? B: At the ticket office by the entrance. A: Could you tell me how much a guided tour costs? B: Twelve dollars, and it lasts two hours.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B1_audio_p02_a.zip",
+      "file": "B1_U06_L05_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Buy where?",
+        "options": [
+          "Bus",
+          "Hotel",
+          "Market",
+          "Ticket office"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "office."
+      },
+      {
+        "q": "Cost?",
+        "options": [
+          "Twelve dollars",
+          "Fifty",
+          "Two",
+          "Free"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "twelve."
+      },
+      {
+        "q": "Lasts?",
+        "options": [
+          "Ten minutes",
+          "Two hours",
+          "Five",
+          "One"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "two hours."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Could you tell me where to find a taxi?",
+        "uz": "Taksini qayerdan topishni ayta olasizmi?"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Good afternoon. Could you tell me what to see in the old town?",
+      "Could you tell me where to find a taxi?",
+      "Do you know how to get there?"
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What is the main attraction?",
+        "model_answer": "The fortress."
+      },
+      {
+        "q": "How far is it?",
+        "model_answer": "Ten minutes on foot."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: ask a concierge for advice"
+  },
+  "reading": {
+    "title": "A Weekend in the City",
+    "text_en": "On our first day we asked the hotel concierge what to see. She gave us a map and told us how to get to the old town on foot. We visited the fortress, took a guided tour and bought a few souvenirs. In the evening we asked a local where to eat, and he sent us to a small family restaurant. It was the best meal of the trip. We were tired but happy when we got back to the hotel. Next time we would like to stay a few days longer.",
+    "text_uz": "Birinchi kuni mehmonxona konsyerjidan nimani ko'rishni so'radik. U bizga xarita berdi va eski shaharga piyoda qanday borishni tushuntirdi. Qal'ani ko'rdik, gid bilan ekskursiya qildik va bir nechta esdalik sovg'a oldik. Kechqurun mahalliy odamdan qayerda ovqatlanishni so'radik va u bizni kichik oilaviy restoranga yubordi. Bu sayohatdagi eng yaxshi taom edi. Mehmonxonaga qaytganimizda charchagan, lekin xursand edik. Keyingi safar bir necha kun uzoqroq qolishni xohlaymiz.",
+    "key_vocabulary": [
+      "fortress",
+      "lasts",
+      "family restaurant"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A Weekend in the City"
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Concierge.",
+        "answer": "Old town."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Souvenirs.",
+        "answer": "Family restaurant."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B1_reading_v2_p03.zip",
+      "file": "B1_U06_L05_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 8 questions with where/how/what + to to ask a tourist office.",
+    "model_answer": "Could you tell me where to buy a ticket? Do you know how to get to the museum? I'd like to know what to see in two days. Could you tell me where to find a pharmacy? Do you know how to book a guided tour? Can you tell me which bus to take? Could you recommend where to eat? Do you know when to arrive at the castle?",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "Do you know how get there?",
+      "Tell me where find a taxi."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B1_U06_L05_MC1",
+        "q": "Could you tell me where ___ find a taxi?",
+        "options": [
+          "I",
+          "does",
+          "do I",
+          "to"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "to."
+      },
+      {
+        "id": "B1_U06_L05_MC2",
+        "q": "Do you know how ___ get there?",
+        "options": [
+          "to",
+          "does",
+          "I",
+          "do"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "to."
+      },
+      {
+        "id": "B1_U06_L05_MC3",
+        "q": "I'd like to know what ___ see.",
+        "options": [
+          "for",
+          "to",
+          "do",
+          "I do"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "to."
+      },
+      {
+        "id": "B1_U06_L05_MC4",
+        "q": "Could you recommend a place ___ eat?",
+        "options": [
+          "in",
+          "for",
+          "to",
+          "at"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "to."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B1_U06_L05_FB1",
+        "sentence": "Where ____ find a taxi?",
+        "answer": "to",
+        "explanation_uz": "to."
+      },
+      {
+        "id": "B1_U06_L05_FB2",
+        "sentence": "How ____ get there?",
+        "answer": "to",
+        "explanation_uz": "to."
+      },
+      {
+        "id": "B1_U06_L05_FB3",
+        "sentence": "What ____ see?",
+        "answer": "to",
+        "explanation_uz": "to."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B1_U06_L05_SB1",
+        "words": [
+          "Do",
+          "you",
+          "know",
+          "how",
+          "to",
+          "get",
+          "there",
+          "?"
+        ],
+        "answer": "Do you know how to get there?",
+        "explanation_uz": "how to"
+      },
+      {
+        "id": "B1_U06_L05_SB2",
+        "words": [
+          "Could",
+          "you",
+          "tell",
+          "me",
+          "where",
+          "to",
+          "find",
+          "a",
+          "taxi",
+          "?"
+        ],
+        "answer": "Could you tell me where to find a taxi?",
+        "explanation_uz": "where to"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B1_U06_L05_TR1",
+        "direction": "en-uz",
+        "source": "Where is the entrance?",
+        "answer": "Kirish qayerda?"
+      },
+      {
+        "id": "B1_U06_L05_TR2",
+        "direction": "uz-en",
+        "source": "Piyoda yetib boriladi.",
+        "answer": "It's within walking distance."
+      }
+    ],
+    "listening_task": {
+      "id": "B1_U06_L05_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B1_U06_L05_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B1_U06_L05_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Could you tell me where to buy a ticket? Do you know how to get to the museum? I'd like to know what to see in two days."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B1_U06_L05_RP1",
+      "scenario": "Hotel",
+      "ai_role": "Concierge",
+      "learner_role": "You",
+      "goal": "Ask for tourist advice",
+      "useful_expressions": [
+        "Could you tell me what to see?",
+        "Do you know how to get ...?",
+        "Could you recommend ...?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 questions",
+        "polite"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B1_U06_L05_RP2",
+      "scenario": "Street",
+      "ai_role": "Local",
+      "learner_role": "You",
+      "goal": "Ask where to eat",
+      "useful_expressions": [
+        "Excuse me, ...",
+        "Where is a good ...?",
+        "Thank you"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked",
+        "thanked"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "concierge",
+      "sightseeing",
+      "attraction",
+      "map",
+      "recommend",
+      "ticket office",
+      "guided tour",
+      "entrance",
+      "souvenir",
+      "walking distance",
+      "open late",
+      "local"
+    ],
+    "main_grammar": "Question word + to-infinitive for information.",
+    "useful_expressions": [
+      "Could you tell me where to find a taxi?",
+      "Do you know how to get there?",
+      "I'd like to know what to see."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

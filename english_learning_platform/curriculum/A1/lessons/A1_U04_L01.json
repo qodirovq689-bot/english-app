@@ -1,0 +1,730 @@
+{
+  "lesson_id": "A1_U04_L01",
+  "level": "A1",
+  "unit_id": "A1_U04",
+  "lesson_number": 1,
+  "title_en": "Days of the Week",
+  "title_uz": "Hafta kunlari",
+  "duration_minutes": 12,
+  "topic": "Days of the week",
+  "learning_objectives": [
+    {
+      "en": "Say and spell the seven days",
+      "uz": "Yetti kunni aytish va harflab o'qish"
+    },
+    {
+      "en": "Use on + day",
+      "uz": "on + kun ishlatish"
+    },
+    {
+      "en": "Ask What day is it today?",
+      "uz": "What day is it today? deb so'rash"
+    }
+  ],
+  "prerequisites": [
+    "A1_U03_L08"
+  ],
+  "communication_outcome": "You can name the days of the week and say what you do on each day.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U04_L01_V01",
+      "en": "Monday",
+      "ipa": "/ˈmʌndeɪ/",
+      "pronunciation_uz": "mandey",
+      "uz": "dushanba",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Days of the week",
+      "example_en": "I work on Monday.",
+      "example_uz": "Men dushanba kuni ishlayman.",
+      "collocations": "on Monday",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L01_V02",
+      "en": "Tuesday",
+      "ipa": "/ˈtjuːzdeɪ/",
+      "pronunciation_uz": "tyuuzdey",
+      "uz": "seshanba",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Days of the week",
+      "example_en": "We have English on Tuesday.",
+      "example_uz": "Bizda seshanba kuni ingliz tili bor.",
+      "collocations": "on Tuesday",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L01_V03",
+      "en": "Wednesday",
+      "ipa": "/ˈwenzdeɪ/",
+      "pronunciation_uz": "venzdey",
+      "uz": "chorshanba",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Days of the week",
+      "example_en": "I visit my aunt on Wednesday.",
+      "example_uz": "Men chorshanba kuni xolamnikiga boraman.",
+      "collocations": "on Wednesday",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L01_V04",
+      "en": "Thursday",
+      "ipa": "/ˈθɜːzdeɪ/",
+      "pronunciation_uz": "thazdey",
+      "uz": "payshanba",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Days of the week",
+      "example_en": "The market is open on Thursday.",
+      "example_uz": "Bozor payshanba kuni ochiq.",
+      "collocations": "on Thursday",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L01_V05",
+      "en": "Friday",
+      "ipa": "/ˈfraɪdeɪ/",
+      "pronunciation_uz": "fraydey",
+      "uz": "juma",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Days of the week",
+      "example_en": "I pray at the mosque on Friday.",
+      "example_uz": "Men juma kuni masjidda namoz o'qiyman.",
+      "collocations": "on Friday",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L01_V06",
+      "en": "Saturday",
+      "ipa": "/ˈsætədeɪ/",
+      "pronunciation_uz": "saterdey",
+      "uz": "shanba",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Days of the week",
+      "example_en": "I clean the house on Saturday.",
+      "example_uz": "Men shanba kuni uyni tozalayman.",
+      "collocations": "on Saturday",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L01_V07",
+      "en": "Sunday",
+      "ipa": "/ˈsʌndeɪ/",
+      "pronunciation_uz": "sandey",
+      "uz": "yakshanba",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Days of the week",
+      "example_en": "We relax on Sunday.",
+      "example_uz": "Biz yakshanba kuni dam olamiz.",
+      "collocations": "on Sunday",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L01_V08",
+      "en": "weekend",
+      "ipa": "/ˌwiːkˈend/",
+      "pronunciation_uz": "viikend",
+      "uz": "dam olish kunlari",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Days of the week",
+      "example_en": "I sleep late at the weekend.",
+      "example_uz": "Men dam olish kunlari kech uxlayman.",
+      "collocations": "at the weekend",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L01_V09",
+      "en": "today",
+      "ipa": "/təˈdeɪ/",
+      "pronunciation_uz": "tudey",
+      "uz": "bugun",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Days of the week",
+      "example_en": "Today is Monday.",
+      "example_uz": "Bugun dushanba.",
+      "collocations": "today morning",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L01_V10",
+      "en": "tomorrow",
+      "ipa": "/təˈmɒrəʊ/",
+      "pronunciation_uz": "tumorou",
+      "uz": "ertaga",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Days of the week",
+      "example_en": "Tomorrow is Tuesday.",
+      "example_uz": "Ertaga seshanba.",
+      "collocations": "see you tomorrow",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two classmates talk about their week.",
+    "context_uz": "Ikki sinfdosh haftasi haqida gaplashmoqda.",
+    "speakers": [
+      {
+        "name": "Dilnoza",
+        "role": "student"
+      },
+      {
+        "name": "Tom",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Tom",
+        "en": "What day is it today?",
+        "uz": "Bugun hafta kunlaridan qaysi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Dilnoza",
+        "en": "It's Wednesday.",
+        "uz": "Chorshanba."
+      },
+      {
+        "line": 3,
+        "speaker": "Tom",
+        "en": "Do you have English class on Thursday?",
+        "uz": "Payshanba kuni ingliz tili darsingiz bormi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Dilnoza",
+        "en": "No, I don't. I have English on Monday and Friday.",
+        "uz": "Yo'q. Menda dushanba va juma kuni ingliz tili bor."
+      },
+      {
+        "line": 5,
+        "speaker": "Tom",
+        "en": "What do you do at the weekend?",
+        "uz": "Dam olish kunlari nima qilasiz?"
+      },
+      {
+        "line": 6,
+        "speaker": "Dilnoza",
+        "en": "On Saturday I visit my grandmother. On Sunday I relax.",
+        "uz": "Shanba kuni buvimnikiga boraman. Yakshanba kuni dam olaman."
+      },
+      {
+        "line": 7,
+        "speaker": "Tom",
+        "en": "Nice! See you on Friday.",
+        "uz": "Yaxshi! Juma kuni ko'rishamiz."
+      },
+      {
+        "line": 8,
+        "speaker": "Dilnoza",
+        "en": "See you on Friday!",
+        "uz": "Juma kuni ko'rishamiz!"
+      }
+    ],
+    "key_expressions": [
+      "What day is it today?",
+      "on Monday",
+      "See you on Friday."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What day is it today?",
+        "answer": "It's Wednesday."
+      },
+      {
+        "q": "When does Dilnoza have English?",
+        "answer": "On Monday and Friday."
+      },
+      {
+        "q": "What does she do on Saturday?",
+        "answer": "She visits her grandmother."
+      }
+    ],
+    "shadowing_task": "Say: Today is ... On ... I ..."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G025",
+      "pattern": "on + day: on Monday, on Friday",
+      "explanation_uz": "Hafta kunlari oldidan 'on' ishlatiladi: on Monday (dushanba kuni), on Friday (juma kuni). Hafta kunlari har doim bosh harf bilan yoziladi: Monday, Friday (o'zbek tilidan farqli). Ko'plik 'on Mondays' - har dushanba. 'at the weekend' - dam olish kunlari (inglizcha 'on' emas, 'at' bilan). Savol: What day is it today? - It's Monday.",
+      "forms": {
+        "positive": "I work on Monday.",
+        "negative": "I don't work on Sunday.",
+        "question": "Do you work on Saturday?"
+      },
+      "examples": [
+        {
+          "en": "I have class on Tuesday.",
+          "uz": "Seshanba kuni darsim bor."
+        },
+        {
+          "en": "We don't work on Sunday.",
+          "uz": "Yakshanba kuni ishlamaymiz."
+        },
+        {
+          "en": "What day is it today?",
+          "uz": "Bugun qaysi kun?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I work in Monday.",
+          "correct": "I work on Monday.",
+          "note_uz": "Kun oldidan 'on' ishlatiladi, 'in' emas."
+        },
+        {
+          "incorrect": "It is monday.",
+          "correct": "It is Monday.",
+          "note_uz": "Hafta kunlari bosh harf bilan yoziladi."
+        },
+        {
+          "incorrect": "I relax on the weekend.",
+          "correct": "I relax at the weekend.",
+          "note_uz": "Britaniya inglizchasida 'at the weekend' deyiladi (AQShda 'on the weekend' ham bor)."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Complete: I study ___ Tuesday.",
+          "answer": "on"
+        },
+        {
+          "prompt": "Write correctly: it is friday",
+          "answer": "It is Friday."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Anna",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "My week is busy. On Monday and Wednesday I have English class. On Tuesday I work in the shop. On Thursday I visit my aunt. On Friday I clean the house. At the weekend I relax. On Saturday I watch films and on Sunday I read books.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U04_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What does Anna do on Tuesday?",
+        "options": [
+          "Visits her aunt",
+          "Works in the shop",
+          "Cleans the house",
+          "Has English class"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "On Tuesday I work in the shop."
+      },
+      {
+        "q": "When does she visit her aunt?",
+        "options": [
+          "Monday",
+          "Sunday",
+          "Thursday",
+          "Friday"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "On Thursday I visit my aunt."
+      },
+      {
+        "q": "What does she do on Sunday?",
+        "options": [
+          "Has class",
+          "Works",
+          "Watches films",
+          "Reads books"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "On Sunday I read books."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "busy",
+        "uz": "band"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "What day is it today?",
+      "It's Monday.",
+      "I have class on Tuesday.",
+      "I relax at the weekend.",
+      "See you on Friday."
+    ],
+    "pronunciation_focus": "'Tuesday' - 'TYUUZ-dey', 'Wednesday' - 'VENZ-dey' (d aytilmaydi). 'Thursday' - th tovushi: tilni tishlar orasiga qo'ying.",
+    "question_answer": [
+      {
+        "q": "What day is it today?",
+        "model_answer": "It's ..."
+      },
+      {
+        "q": "What do you do on Sunday?",
+        "model_answer": "On Sunday I ..."
+      }
+    ],
+    "sentence_construction": [
+      "Say 3 sentences with on + day.",
+      "Say what you do at the weekend."
+    ],
+    "short_monologue": "Describe your week in 6 sentences: Monday to Sunday.",
+    "ai_tutor_conversation": "The AI tutor asks what you do on different days. Answer with on + day."
+  },
+  "reading": {
+    "title": "Sara's Week",
+    "text_en": "Sara is a student. On Monday and Wednesday she has English class. On Tuesday and Thursday she works in a café. On Friday she meets her friends. At the weekend she doesn't study. On Saturday she visits her family and on Sunday she relaxes at home. Tomorrow is Monday. She has English class!",
+    "text_uz": "Sara talaba. Dushanba va chorshanba kunlari uning ingliz tili darsi bor. Seshanba va payshanba kunlari kafeda ishlaydi. Juma kuni do'stlari bilan uchrashadi. Dam olish kunlari o'qimaydi. Shanba kuni oilasinikiga boradi, yakshanba kuni uyda dam oladi. Ertaga dushanba. Uning ingliz tili darsi bor!",
+    "key_vocabulary": [
+      "English class",
+      "café",
+      "meets",
+      "relaxes"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Sara's week."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "When does Sara work in a café?",
+        "answer": "On Tuesday and Thursday."
+      },
+      {
+        "q": "What does she do on Saturday?",
+        "answer": "She visits her family."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Does Sara study at the weekend?",
+        "answer": "No, she doesn't."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U04_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Haftangiz haqida 6 jumla yozing. Kamida 4 ta hafta kunini ishlating.",
+    "model_answer": "On Monday I go to work. On Tuesday I have English class. On Wednesday I visit my friend. On Friday I clean the house. At the weekend I relax. On Sunday I read a book.",
+    "assessment_criteria": [
+      "Uses on + day",
+      "Capital letters for days",
+      "At least 4 days"
+    ],
+    "common_mistakes": [
+      "in Monday",
+      "monday"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U04_L01_MC1",
+        "q": "I have class ___ Monday.",
+        "options": [
+          "in",
+          "on",
+          "at",
+          "to"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "on + hafta kuni."
+      },
+      {
+        "id": "A1_U04_L01_MC2",
+        "q": "Which is correct?",
+        "options": [
+          "It's friday.",
+          "Its Friday.",
+          "It's Friday.",
+          "It Friday."
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Bosh harf va 'It's'."
+      },
+      {
+        "id": "A1_U04_L01_MC3",
+        "q": "Today is Tuesday. Tomorrow is ___.",
+        "options": [
+          "Sunday",
+          "Thursday",
+          "Monday",
+          "Wednesday"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Seshanbadan keyin chorshanba."
+      },
+      {
+        "id": "A1_U04_L01_MC4",
+        "q": "I relax ___ the weekend.",
+        "options": [
+          "at",
+          "on",
+          "to",
+          "in"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "at the weekend."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U04_L01_FB1",
+        "sentence": "I work ____ Monday. (kuni)",
+        "answer": "on",
+        "explanation_uz": "on + kun."
+      },
+      {
+        "id": "A1_U04_L01_FB2",
+        "sentence": "What day ____ it today?",
+        "answer": "is",
+        "explanation_uz": "What day is it today?"
+      },
+      {
+        "id": "A1_U04_L01_FB3",
+        "sentence": "We don't work ____ Sunday.",
+        "answer": "on",
+        "explanation_uz": "on Sunday."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U04_L01_SB1",
+        "words": [
+          "on",
+          "I",
+          "Monday",
+          "work",
+          "."
+        ],
+        "answer": "I work on Monday.",
+        "explanation_uz": "ega + fe'l + on + kun."
+      },
+      {
+        "id": "A1_U04_L01_SB2",
+        "words": [
+          "day",
+          "What",
+          "it",
+          "is",
+          "today",
+          "?"
+        ],
+        "answer": "What day is it today?",
+        "explanation_uz": "What day is it today?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U04_L01_TR1",
+        "direction": "en-uz",
+        "source": "We have English on Thursday.",
+        "answer": "Bizda payshanba kuni ingliz tili bor."
+      },
+      {
+        "id": "A1_U04_L01_TR2",
+        "direction": "uz-en",
+        "source": "Yakshanba kuni dam olaman.",
+        "answer": "I relax on Sunday."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U04_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va Anna haftasini jadvalga yozing."
+    },
+    "speaking_task": {
+      "id": "A1_U04_L01_ST1",
+      "instruction_uz": "Haftangizni on + day bilan ayting."
+    },
+    "writing_task": {
+      "id": "A1_U04_L01_WT1",
+      "instruction_uz": "Dushanbadan yakshanbagacha 5 jumla yozing.",
+      "model_answer": "On Monday I work. On Tuesday I have class. On Friday I clean. On Saturday I visit my family. On Sunday I relax."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U04_L01_RP1",
+      "scenario": "Arranging a meeting with a friend",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Choose a day to meet",
+      "useful_expressions": [
+        "Are you free on ...?",
+        "I'm busy on ...",
+        "See you on ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Names 2 days",
+        "Agrees on a day"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U04_L01_RP2",
+      "scenario": "Asking about class days",
+      "ai_role": "Receptionist",
+      "learner_role": "You",
+      "goal": "Find out which days the English class is",
+      "useful_expressions": [
+        "What day is the class?",
+        "On Monday and Friday.",
+        "Thank you."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Asks the question",
+        "Understands the days"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday",
+      "weekend",
+      "today",
+      "tomorrow"
+    ],
+    "main_grammar": "on + day; days have capital letters; at the weekend.",
+    "useful_expressions": [
+      "What day is it today?",
+      "on Monday",
+      "See you on Friday."
+    ],
+    "checklist": [
+      "I can say 7 days",
+      "I can use on + day",
+      "I can ask What day is it?"
+    ]
+  },
+  "homework": [
+    "Review 10 words with the schedule.",
+    "Write your week: 6 sentences.",
+    "Ask a friend: What do you do on Saturday?"
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-05"
+  },
+  "content_version": "0.1.0"
+}

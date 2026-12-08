@@ -1,0 +1,722 @@
+{
+  "lesson_id": "A1_U16_L08",
+  "level": "A1",
+  "unit_id": "A1_U16",
+  "lesson_number": 8,
+  "title_en": "Weather Report",
+  "title_uz": "Ob-havo hisoboti",
+  "duration_minutes": 12,
+  "topic": "Unit review: weather project",
+  "learning_objectives": [
+    {
+      "en": "Review weather, seasons, clothes and forecast",
+      "uz": "Ob-havo, fasllar, kiyim va bashoratni takrorlash"
+    },
+    {
+      "en": "Present a weather report",
+      "uz": "Ob-havo hisobotini taqdim etish"
+    },
+    {
+      "en": "Give advice for the weather",
+      "uz": "Ob-havo uchun maslahat berish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U16_L07"
+  ],
+  "communication_outcome": "You can describe weather, seasons and give advice.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U16_L08_V01",
+      "en": "report",
+      "ipa": "/rɪˈpɔːt/",
+      "pronunciation_uz": "ripoot",
+      "uz": "hisobot",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit review: weather project",
+      "example_en": "I read a weather report.",
+      "example_uz": "Men ob-havo hisobotini o'qiyman.",
+      "collocations": "a news report",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L08_V02",
+      "en": "presenter",
+      "ipa": "/prɪˈzentə/",
+      "pronunciation_uz": "prizente",
+      "uz": "taqdimotchi",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit review: weather project",
+      "example_en": "The presenter is on TV.",
+      "example_uz": "Taqdimotchi televizorda.",
+      "collocations": "a TV presenter",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L08_V03",
+      "en": "area",
+      "ipa": "/ˈeəriə/",
+      "pronunciation_uz": "eeria",
+      "uz": "hudud",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit review: weather project",
+      "example_en": "The weather in this area is cold.",
+      "example_uz": "Bu hududda ob-havo sovuq.",
+      "collocations": "in the north area",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L08_V04",
+      "en": "north",
+      "ipa": "/nɔːθ/",
+      "pronunciation_uz": "nooth",
+      "uz": "shimol",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit review: weather project",
+      "example_en": "It's cold in the north.",
+      "example_uz": "Shimolda sovuq.",
+      "collocations": "in the north",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L08_V05",
+      "en": "south",
+      "ipa": "/saʊθ/",
+      "pronunciation_uz": "sauth",
+      "uz": "janub",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit review: weather project",
+      "example_en": "It's hot in the south.",
+      "example_uz": "Janubda issiq.",
+      "collocations": "in the south",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L08_V06",
+      "en": "east",
+      "ipa": "/iːst/",
+      "pronunciation_uz": "iist",
+      "uz": "sharq",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit review: weather project",
+      "example_en": "It's rainy in the east.",
+      "example_uz": "Sharqda yomg'irli.",
+      "collocations": "in the east",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L08_V07",
+      "en": "west",
+      "ipa": "/west/",
+      "pronunciation_uz": "vest",
+      "uz": "g'arb",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit review: weather project",
+      "example_en": "It's windy in the west.",
+      "example_uz": "G'arbda shamolli.",
+      "collocations": "in the west",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L08_V08",
+      "en": "expect",
+      "ipa": "/ɪkˈspekt/",
+      "pronunciation_uz": "ikspekt",
+      "uz": "kutmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Unit review: weather project",
+      "example_en": "We expect rain.",
+      "example_uz": "Biz yomg'irni kutamiz.",
+      "collocations": "expect rain",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L08_V09",
+      "en": "advice",
+      "ipa": "/ədˈvaɪs/",
+      "pronunciation_uz": "edvays",
+      "uz": "maslahat",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit review: weather project",
+      "example_en": "This is good advice.",
+      "example_uz": "Bu yaxshi maslahat.",
+      "collocations": "give advice",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L08_V10",
+      "en": "safe",
+      "ipa": "/seɪf/",
+      "pronunciation_uz": "seyf",
+      "uz": "xavfsiz",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Unit review: weather project",
+      "example_en": "Stay safe in the storm.",
+      "example_uz": "Bo'ronda xavfsiz bo'ling.",
+      "collocations": "stay safe",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A TV presenter gives a weather report.",
+    "context_uz": "Teleko'rsatuvchi ob-havo hisobotini bermoqda.",
+    "speakers": [
+      {
+        "name": "Presenter",
+        "role": "TV presenter"
+      },
+      {
+        "name": "Viewer",
+        "role": "viewer"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Presenter",
+        "en": "Good evening. Here is the weather report.",
+        "uz": "Xayrli kech. Mana ob-havo hisoboti."
+      },
+      {
+        "line": 2,
+        "speaker": "Presenter",
+        "en": "In the north it's cold and it's going to snow.",
+        "uz": "Shimolda sovuq va qor yog'adi."
+      },
+      {
+        "line": 3,
+        "speaker": "Presenter",
+        "en": "In the south it's hot and sunny. It's going to be thirty degrees.",
+        "uz": "Janubda issiq va quyoshli. O'ttiz daraja bo'ladi."
+      },
+      {
+        "line": 4,
+        "speaker": "Viewer",
+        "en": "What about the east?",
+        "uz": "Sharq-chi?"
+      },
+      {
+        "line": 5,
+        "speaker": "Presenter",
+        "en": "In the east it often rains. Take an umbrella.",
+        "uz": "Sharqda tez-tez yomg'ir yog'adi. Soyabon oling."
+      },
+      {
+        "line": 6,
+        "speaker": "Presenter",
+        "en": "In the west it's windy. Stay safe. Goodnight!",
+        "uz": "G'arbda shamolli. Xavfsiz bo'ling. Xayrli tun!"
+      }
+    ],
+    "key_expressions": [
+      "Here is the weather report.",
+      "It's going to snow.",
+      "Stay safe."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is the weather in the north?",
+        "answer": "Cold and snowy."
+      },
+      {
+        "q": "What is the weather in the south?",
+        "answer": "Hot and sunny."
+      },
+      {
+        "q": "What does the presenter say for the east?",
+        "answer": "Take an umbrella."
+      }
+    ],
+    "shadowing_task": "Say: In the north it's going to snow. In the south it's hot."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G128",
+      "pattern": "Review: It's + weather; adverbs; When ..., I ...; It's going to + verb; Wear/Take + clothes.",
+      "explanation_uz": "Birlik takrori: 1) What's the weather like? It's sunny. 2) in spring/summer/autumn/winter; in January. 3) Wear a coat. Take an umbrella. You need boots. 4) When it rains, I read. 5) It often rains. It's always hot. It never snows. 6) It's going to snow. 7) in the north/south/east/west. Xatolar: Today is sunny, on summer, It going to rain, When will rain.",
+      "forms": {
+        "positive": "In the north it's going to snow. It's cold. Wear a coat.",
+        "negative": "It isn't going to rain in the south.",
+        "question": "What's the weather like? Is it going to rain?"
+      },
+      "examples": [
+        {
+          "en": "In the east it often rains.",
+          "uz": "Sharqda tez-tez yomg'ir yog'adi."
+        },
+        {
+          "en": "Take an umbrella.",
+          "uz": "Soyabon oling."
+        },
+        {
+          "en": "It's going to be hot in the south.",
+          "uz": "Janubda issiq bo'ladi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "In north it's cold.",
+          "correct": "In the north it's cold.",
+          "note_uz": "the north."
+        },
+        {
+          "incorrect": "It going to snow.",
+          "correct": "It's going to snow.",
+          "note_uz": "is."
+        },
+        {
+          "incorrect": "on winter",
+          "correct": "in winter",
+          "note_uz": "fasl bilan in."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "in / the / north / cold",
+          "answer": "In the north it is cold."
+        },
+        {
+          "prompt": "it / going / rain / east",
+          "answer": "It is going to rain in the east."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: What's the weather like in the south? B: It's hot and sunny. It usually doesn't rain there. A: Is it going to rain tomorrow? B: No, it isn't. A: Great! Let's go to the beach.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U16_L08_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What is the south like?",
+        "options": [
+          "Hot and sunny",
+          "Snowy",
+          "Cold",
+          "Windy"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "hot and sunny."
+      },
+      {
+        "q": "Is it going to rain tomorrow?",
+        "options": [
+          "In the evening",
+          "No",
+          "Maybe",
+          "Yes"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "No, it isn't."
+      },
+      {
+        "q": "What do they decide?",
+        "options": [
+          "Go shopping",
+          "Go to the north",
+          "Go to the beach",
+          "Stay home"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "go to the beach."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "beach",
+        "uz": "plyaj"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Here is the weather report.",
+      "In the north it's cold.",
+      "It's going to rain.",
+      "Take an umbrella.",
+      "Stay safe."
+    ],
+    "pronunciation_focus": "'presenter' - pri-ZEN-te. 'expect' - ik-SPEKT. 'advice' - ed-VAYS.",
+    "question_answer": [
+      {
+        "q": "What's the weather like in the north?",
+        "model_answer": "It's cold and snowy."
+      },
+      {
+        "q": "What should I wear?",
+        "model_answer": "A coat and a scarf."
+      }
+    ],
+    "sentence_construction": [
+      "Present your weather report (8 sentences).",
+      "Give advice for each area."
+    ],
+    "short_monologue": "Be a TV presenter: report the weather for 4 areas and give advice.",
+    "ai_tutor_conversation": "The AI tutor is a viewer. Give it a weather report and advice."
+  },
+  "reading": {
+    "title": "Weather for the Week",
+    "text_en": "Welcome to our weather report. In the north it's cold and it's going to snow, so wear a coat and gloves. In the south it's hot and sunny, so take sunglasses. In the east it often rains, so take an umbrella. In the west it's windy, so stay safe. Have a nice week!",
+    "text_uz": "Ob-havo hisobotimizga xush kelibsiz. Shimolda sovuq va qor yog'adi, shuning uchun palto va qo'lqop kiying. Janubda issiq va quyoshli, shuning uchun quyosh ko'zoynagi oling. Sharqda tez-tez yomg'ir yog'adi, shuning uchun soyabon oling. G'arbda shamolli, xavfsiz bo'ling. Yaxshi hafta o'tkazing!",
+    "key_vocabulary": [
+      "welcome",
+      "gloves",
+      "week"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A weather report for four areas."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What is the weather in the north?",
+        "answer": "Cold and snowy."
+      },
+      {
+        "q": "What should you take in the east?",
+        "answer": "An umbrella."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Why take sunglasses in the south?",
+        "answer": "It's hot and sunny."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U16_L08_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "4 hudud uchun ob-havo hisoboti va maslahat yozing (8 gap).",
+    "model_answer": "In the north it's cold. It's going to snow. Wear a coat. In the south it's hot. It's going to be sunny. Wear a hat. In the east it's rainy. Take an umbrella.",
+    "assessment_criteria": [
+      "8 sentences",
+      "Weather + advice"
+    ],
+    "common_mistakes": [
+      "In north",
+      "It going to"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U16_L08_MC1",
+        "q": "In ___ north it's cold.",
+        "options": [
+          "the",
+          "-",
+          "a",
+          "an"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "in the north."
+      },
+      {
+        "id": "A1_U16_L08_MC2",
+        "q": "It ___ going to snow.",
+        "options": [
+          "does",
+          "is",
+          "are",
+          "do"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "it is going to."
+      },
+      {
+        "id": "A1_U16_L08_MC3",
+        "q": "Take ___ umbrella.",
+        "options": [
+          "a",
+          "-",
+          "an",
+          "the some"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "an umbrella."
+      },
+      {
+        "id": "A1_U16_L08_MC4",
+        "q": "When it rains, I ___ at home.",
+        "options": [
+          "will stay",
+          "staying",
+          "stays",
+          "stay"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "I stay."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U16_L08_FB1",
+        "sentence": "In ____ north it's cold.",
+        "answer": "the",
+        "explanation_uz": "the north."
+      },
+      {
+        "id": "A1_U16_L08_FB2",
+        "sentence": "It's going ____ rain.",
+        "answer": "to",
+        "explanation_uz": "going to."
+      },
+      {
+        "id": "A1_U16_L08_FB3",
+        "sentence": "____ an umbrella.",
+        "answer": "Take",
+        "explanation_uz": "Take."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U16_L08_SB1",
+        "words": [
+          "In",
+          "the",
+          "north",
+          "it",
+          "is",
+          "cold",
+          "."
+        ],
+        "answer": "In the north it is cold.",
+        "explanation_uz": "in the north."
+      },
+      {
+        "id": "A1_U16_L08_SB2",
+        "words": [
+          "It",
+          "is",
+          "going",
+          "to",
+          "rain",
+          "."
+        ],
+        "answer": "It is going to rain.",
+        "explanation_uz": "going to."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U16_L08_TR1",
+        "direction": "en-uz",
+        "source": "In the south it's hot and sunny.",
+        "answer": "Janubda issiq va quyoshli."
+      },
+      {
+        "id": "A1_U16_L08_TR2",
+        "direction": "uz-en",
+        "source": "Ertaga yomg'ir yog'adi.",
+        "answer": "It's going to rain tomorrow."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U16_L08_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va hududlar bo'yicha ob-havoni toping."
+    },
+    "speaking_task": {
+      "id": "A1_U16_L08_ST1",
+      "instruction_uz": "Ob-havo hisobotini taqdim eting."
+    },
+    "writing_task": {
+      "id": "A1_U16_L08_WT1",
+      "instruction_uz": "Ob-havo hisobotini yozing.",
+      "model_answer": "In the north it's cold. In the south it's hot. Take an umbrella in the east."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U16_L08_RP1",
+      "scenario": "TV",
+      "ai_role": "Viewer",
+      "learner_role": "You",
+      "goal": "Give a weather report",
+      "useful_expressions": [
+        "Here is the weather report.",
+        "In the north ...",
+        "Take/Wear ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "reported 3 areas",
+        "gave advice"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U16_L08_RP2",
+      "scenario": "Advice",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Advise a friend",
+      "useful_expressions": [
+        "What's the weather like?",
+        "It's going to ...",
+        "Wear ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "said weather",
+        "gave advice"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "report",
+      "presenter",
+      "area",
+      "north",
+      "south",
+      "east",
+      "west",
+      "expect",
+      "advice",
+      "safe"
+    ],
+    "main_grammar": "Review: weather, seasons, clothes, when, adverbs, going to, directions (north/south...).",
+    "useful_expressions": [
+      "Here is the weather report.",
+      "It's going to snow in the north.",
+      "Take an umbrella."
+    ],
+    "checklist": [
+      "I can report the weather",
+      "I can give advice",
+      "I can use going to"
+    ]
+  },
+  "homework": [
+    "Review all Unit 16 words.",
+    "Make a weather report video.",
+    "Present it to a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

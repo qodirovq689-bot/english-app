@@ -1,0 +1,753 @@
+{
+  "lesson_id": "B1_U12_L07",
+  "level": "B1",
+  "unit_id": "B1_U12",
+  "lesson_number": 7,
+  "title_en": "What the Mayor Said",
+  "title_uz": "Mer nima dedi",
+  "duration_minutes": 12,
+  "topic": "Reading: A newspaper interview",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: reading: a newspaper interview",
+      "uz": "Grammatikani qo'llash: reading: a newspaper interview"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B1_U12_L06"
+  ],
+  "communication_outcome": "You can talk and write about: reading: a newspaper interview.",
+  "vocabulary": [
+    {
+      "vocab_id": "B1_U12_L07_V01",
+      "en": "mayor",
+      "ipa": "/meə/",
+      "pronunciation_uz": "meə",
+      "uz": "shahar hokimi",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Reading: A newspaper interview",
+      "example_en": "The mayor spoke on TV.",
+      "example_uz": "Hokim televizorda gapirdi.",
+      "collocations": "the mayor of",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L07_V02",
+      "en": "council",
+      "ipa": "/ˈkaʊnsl/",
+      "pronunciation_uz": "kaunsl",
+      "uz": "kengash",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Reading: A newspaper interview",
+      "example_en": "The council approved the plan.",
+      "example_uz": "Kengash rejani ma'qulladi.",
+      "collocations": "town council",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L07_V03",
+      "en": "budget",
+      "ipa": "/ˈbʌdʒɪt/",
+      "pronunciation_uz": "badjit",
+      "uz": "byudjet",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Reading: A newspaper interview",
+      "example_en": "The budget is small.",
+      "example_uz": "Byudjet kichik.",
+      "collocations": "a tight budget",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L07_V04",
+      "en": "state",
+      "ipa": "/steɪt/",
+      "pronunciation_uz": "steyt",
+      "uz": "bayon qilmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Reading: A newspaper interview",
+      "example_en": "He stated his opinion.",
+      "example_uz": "U fikrini bayon qildi.",
+      "collocations": "state clearly",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L07_V05",
+      "en": "add",
+      "ipa": "/æd/",
+      "pronunciation_uz": "ad",
+      "uz": "qo'shimcha qilmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Reading: A newspaper interview",
+      "example_en": "She added a comment.",
+      "example_uz": "U izoh qo'shdi.",
+      "collocations": "add that",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L07_V06",
+      "en": "point out",
+      "ipa": "/pɔɪnt aʊt/",
+      "pronunciation_uz": "point aut",
+      "uz": "ta'kidlamoq",
+      "part_of_speech": "phrasal verb",
+      "level": "B1",
+      "topic": "Reading: A newspaper interview",
+      "example_en": "He pointed out a mistake.",
+      "example_uz": "U xatoni ta'kidladi.",
+      "collocations": "point out that",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L07_V07",
+      "en": "according to",
+      "ipa": "/əˈkɔːdɪŋ tuː/",
+      "pronunciation_uz": "akoding tuu",
+      "uz": "...ga ko'ra",
+      "part_of_speech": "preposition",
+      "level": "B1",
+      "topic": "Reading: A newspaper interview",
+      "example_en": "According to him, it is safe.",
+      "example_uz": "Uning aytishicha, bu xavfsiz.",
+      "collocations": "according to experts",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L07_V08",
+      "en": "project",
+      "ipa": "/ˈprɒdʒekt/",
+      "pronunciation_uz": "prodjekt",
+      "uz": "loyiha",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Reading: A newspaper interview",
+      "example_en": "The project starts soon.",
+      "example_uz": "Loyiha tez orada boshlanadi.",
+      "collocations": "a new project",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L07_V09",
+      "en": "resident",
+      "ipa": "/ˈrezɪdənt/",
+      "pronunciation_uz": "rezident",
+      "uz": "aholi",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Reading: A newspaper interview",
+      "example_en": "Residents asked for a park.",
+      "example_uz": "Aholi bog' so'radi.",
+      "collocations": "local residents",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L07_V10",
+      "en": "improve",
+      "ipa": "/ɪmˈpruːv/",
+      "pronunciation_uz": "impruuv",
+      "uz": "yaxshilamoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Reading: A newspaper interview",
+      "example_en": "It will improve life.",
+      "example_uz": "Bu hayotni yaxshilaydi.",
+      "collocations": "improve conditions",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L07_V11",
+      "en": "traffic",
+      "ipa": "/ˈtræfɪk/",
+      "pronunciation_uz": "trafik",
+      "uz": "transport harakati",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Reading: A newspaper interview",
+      "example_en": "Traffic is heavy.",
+      "example_uz": "Harakat zich.",
+      "collocations": "heavy traffic",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U12_L07_V12",
+      "en": "reduce",
+      "ipa": "/rɪˈdjuːs/",
+      "pronunciation_uz": "ridyuus",
+      "uz": "kamaytirmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Reading: A newspaper interview",
+      "example_en": "It will reduce traffic.",
+      "example_uz": "Bu harakatni kamaytiradi.",
+      "collocations": "reduce costs",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A radio host and a listener discuss what the mayor announced.",
+    "context_uz": "Radio boshlovchisi va tinglovchi hokim nimani e'lon qilgani haqida gaplashadi.",
+    "speakers": [
+      {
+        "name": "Host",
+        "role": "radio host"
+      },
+      {
+        "name": "Listener",
+        "role": "listener"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Host",
+        "en": "Did you hear what the mayor said this morning?",
+        "uz": "Bugun ertalab hokim nima degani eshitdingizmi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Listener",
+        "en": "Yes, he said the council had approved a new park.",
+        "uz": "Ha, u kengash yangi bog'ni ma'qullagani haqida aytdi."
+      },
+      {
+        "line": 3,
+        "speaker": "Host",
+        "en": "And when will it open?",
+        "uz": "U qachon ochiladi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Listener",
+        "en": "He announced that it would open in June, and he added that it wouldn't cost much.",
+        "uz": "U iyunda ochilishini e'lon qildi va bu qimmatga tushmasligini qo'shimcha qildi."
+      },
+      {
+        "line": 5,
+        "speaker": "Host",
+        "en": "Did he mention traffic?",
+        "uz": "U transport harakati haqida aytdimi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Listener",
+        "en": "Yes, he pointed out that the new road would reduce traffic in the centre.",
+        "uz": "Ha, u yangi yo'l markazda harakatni kamaytirishini ta'kidladi."
+      }
+    ],
+    "key_expressions": [
+      "He said the council had approved a park.",
+      "It would open in June.",
+      "The road would reduce traffic."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What did the council do?",
+        "answer": "Approved a new park."
+      },
+      {
+        "q": "When will it open?",
+        "answer": "In June."
+      },
+      {
+        "q": "What will reduce traffic?",
+        "answer": "The new road."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B1_G255",
+      "pattern": "Reported speech in a news report",
+      "explanation_uz": "Yangiliklarda ko'chirma gap keng ishlatiladi: The mayor said (that) ...; According to the mayor, ...; She added that ...; He pointed out that ... Zamon orqaga suriladi, lekin hozir ham to'g'ri bo'lgan faktlar uchun present qoladi. Fe'llar: announce, state, add, point out, explain.",
+      "forms": {
+        "positive": "The mayor said the park would open soon.",
+        "negative": "She said it wouldn't cost much.",
+        "question": "What did the mayor announce?"
+      },
+      "examples": [
+        {
+          "en": "The mayor said the new park would open in June.",
+          "uz": "Mer yangi bog' iyunda ochilishini aytdi."
+        },
+        {
+          "en": "She added that it wouldn't cost much.",
+          "uz": "U bu qimmatga tushmasligini qo'shimcha qildi."
+        },
+        {
+          "en": "He pointed out that many people had asked for it.",
+          "uz": "U ko'p odam buni so'ragani haqida ta'kidladi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "The mayor said the park will open.",
+          "correct": "The mayor said the park would open.",
+          "note_uz": "will -> would."
+        },
+        {
+          "incorrect": "She added it didn't cost much.",
+          "correct": "She added that it wouldn't cost much.",
+          "note_uz": "would."
+        },
+        {
+          "incorrect": "He said me about it.",
+          "correct": "He told me about it.",
+          "note_uz": "told + kishi."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "said / the / mayor / open / would / the park",
+          "answer": "The mayor said the park would open."
+        },
+        {
+          "prompt": "added / she / that / cost / wouldn't / it / much",
+          "answer": "She added that it wouldn't cost much."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: According to the news, the school will close for repairs. B: Did the director say when? A: He said it would close next Monday and reopen in September.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B1_audio_p03_b.zip",
+      "file": "B1_U12_L07_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "School will?",
+        "options": [
+          "Burn",
+          "Grow",
+          "Close",
+          "Move"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "close."
+      },
+      {
+        "q": "Closing date?",
+        "options": [
+          "Today",
+          "Friday",
+          "July",
+          "Next Monday"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Monday."
+      },
+      {
+        "q": "Reopen?",
+        "options": [
+          "September",
+          "May",
+          "March",
+          "June"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "September."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "The mayor said the new park would open in June.",
+        "uz": "Mer yangi bog' iyunda ochilishini aytdi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Did you hear what the mayor said this morning?",
+      "The mayor said the park would open.",
+      "She added that it was cheap."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What did the council do?",
+        "model_answer": "Approved a new park."
+      },
+      {
+        "q": "When will it open?",
+        "model_answer": "In June."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: read and write news reports"
+  },
+  "reading": {
+    "title": "Interview with the Mayor",
+    "text_en": "In an interview yesterday, the mayor said that the city was growing fast and that more homes were needed. He explained that the council had a limited budget, but he promised to build two new schools. When the journalist asked if taxes would rise, he replied that they would stay the same this year. Residents said they were pleased with the plans. The mayor added that the new schools would be built near the river, and that the work would begin in spring. He said that he hoped parents would visit the sites and give their opinions. Some residents asked whether the old library would be repaired as well, and the council said that it was still considering the idea.",
+    "text_uz": "Kecha bergan intervyusida hokim shahar tez o'sayotgani va ko'proq uy kerakligini aytdi. U kengashning byudjeti cheklanganini tushuntirdi, lekin ikkita yangi maktab qurishga va'da berdi. Jurnalist soliqlar oshadimi deb so'raganda, u bu yil o'zgarmasligini javob qildi. Aholi rejalardan mamnun ekanini aytdi. Mer yangi maktablar daryo yaqinida qurilishini va ish bahorda boshlanishini qo'shimcha qildi. U ota-onalar qurilish joylariga kelib, fikr bildirishiga umid qilishini aytdi. Ba'zi aholi eski kutubxona ham ta'mirlanadimi, deb so'radi va kengash bu g'oyani hali ko'rib chiqayotganini aytdi.",
+    "key_vocabulary": [
+      "journalist",
+      "taxes",
+      "pleased"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Interview with the Mayor"
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "City growing.",
+        "answer": "Limited budget."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Two schools.",
+        "answer": "Same taxes."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B1_reading_v2_p07.zip",
+      "file": "B1_U12_L07_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write a short news report of 6 sentences using reported speech.",
+    "model_answer": "The headteacher said that the school would open a new library next month. She explained that students had asked for more books. She added that the building had been repaired in the summer. A parent said she was very happy. Another parent asked whether the library would be open at weekends. The headteacher replied that it would.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "The mayor said the park will open.",
+      "She added it didn't cost much."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B1_U12_L07_MC1",
+        "q": "The mayor said the park ___ open in June.",
+        "options": [
+          "will",
+          "can",
+          "would",
+          "is"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "would."
+      },
+      {
+        "id": "B1_U12_L07_MC2",
+        "q": "She added ___ it wouldn't cost much.",
+        "options": [
+          "to",
+          "which",
+          "what",
+          "that"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "that."
+      },
+      {
+        "id": "B1_U12_L07_MC3",
+        "q": "He ___ out that many people had asked.",
+        "options": [
+          "pointed",
+          "told",
+          "said",
+          "asked"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "pointed."
+      },
+      {
+        "id": "B1_U12_L07_MC4",
+        "q": "The journalist asked if taxes ___ rise.",
+        "options": [
+          "do",
+          "would",
+          "are",
+          "will"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "would."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B1_U12_L07_FB1",
+        "sentence": "The mayor said the park ____ open soon.",
+        "answer": "would",
+        "explanation_uz": "would."
+      },
+      {
+        "id": "B1_U12_L07_FB2",
+        "sentence": "She added ____ it was free.",
+        "answer": "that",
+        "explanation_uz": "that."
+      },
+      {
+        "id": "B1_U12_L07_FB3",
+        "sentence": "He announced that it ____ finished.",
+        "answer": "had",
+        "explanation_uz": "had."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B1_U12_L07_SB1",
+        "words": [
+          "The",
+          "mayor",
+          "said",
+          "the",
+          "park",
+          "would",
+          "open",
+          "."
+        ],
+        "answer": "The mayor said the park would open.",
+        "explanation_uz": "would open"
+      },
+      {
+        "id": "B1_U12_L07_SB2",
+        "words": [
+          "She",
+          "added",
+          "that",
+          "it",
+          "wouldn't",
+          "cost",
+          "much",
+          "."
+        ],
+        "answer": "She added that it wouldn't cost much.",
+        "explanation_uz": "added that"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B1_U12_L07_TR1",
+        "direction": "en-uz",
+        "source": "According to him, it is safe.",
+        "answer": "Uning aytishicha, bu xavfsiz."
+      },
+      {
+        "id": "B1_U12_L07_TR2",
+        "direction": "uz-en",
+        "source": "Hokim yangi bog' haqida aytdi.",
+        "answer": "The mayor spoke about the new park."
+      }
+    ],
+    "listening_task": {
+      "id": "B1_U12_L07_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B1_U12_L07_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B1_U12_L07_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "The headteacher said that the school would open a new library next month."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B1_U12_L07_RP1",
+      "scenario": "Radio",
+      "ai_role": "Listener",
+      "learner_role": "You",
+      "goal": "Discuss the news",
+      "useful_expressions": [
+        "He said that ...",
+        "She added ...",
+        "According to ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 reported sentences",
+        "news style"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B1_U12_L07_RP2",
+      "scenario": "Class",
+      "ai_role": "Teacher",
+      "learner_role": "You",
+      "goal": "Summarise an interview",
+      "useful_expressions": [
+        "He explained that ...",
+        "She asked if ...",
+        "They promised to ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 reported sentences",
+        "reporting verbs"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "mayor",
+      "council",
+      "budget",
+      "state",
+      "add",
+      "point out",
+      "according to",
+      "project",
+      "resident",
+      "improve",
+      "traffic",
+      "reduce"
+    ],
+    "main_grammar": "Reported speech in a news report.",
+    "useful_expressions": [
+      "The mayor said the park would open.",
+      "She added that it was cheap.",
+      "He pointed out the benefits."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

@@ -1,0 +1,798 @@
+{
+  "lesson_id": "C1_U03_L04",
+  "level": "C1",
+  "unit_id": "C1_U03",
+  "lesson_number": 4,
+  "title_en": "Conditional and So/Such",
+  "title_uz": "Shartli va So/Such inversiya",
+  "duration_minutes": 12,
+  "topic": "conditional inversion and so/such inversion",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: conditional inversion and so/such inversion",
+      "uz": "Grammatikani qo'llash: conditional inversion and so/such inversion"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U03_L03"
+  ],
+  "communication_outcome": "You can talk and write about: conditional inversion and so/such inversion.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U03_L04_V01",
+      "en": "urgent",
+      "ipa": "/ˈɜːdʒənt/",
+      "pronunciation_uz": "eejent",
+      "uz": "shoshilinch",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "conditional inversion and so/such inversion",
+      "example_en": "An urgent need.",
+      "example_uz": "Shoshilinch ehtiyoj.",
+      "collocations": "desperately urgent",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U03_L04_V02",
+      "en": "force",
+      "ipa": "/fɔːs/",
+      "pronunciation_uz": "foos",
+      "uz": "kuch",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "conditional inversion and so/such inversion",
+      "example_en": "The force of the wind.",
+      "example_uz": "Shamol kuchi.",
+      "collocations": "sheer force",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U03_L04_V03",
+      "en": "extent",
+      "ipa": "/ɪkˈstent/",
+      "pronunciation_uz": "ikstent",
+      "uz": "ko'lam",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "conditional inversion and so/such inversion",
+      "example_en": "The extent of damage.",
+      "example_uz": "Zarar ko'lami.",
+      "collocations": "full extent",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U03_L04_V04",
+      "en": "magnitude",
+      "ipa": "/ˈmæɡnɪtjuːd/",
+      "pronunciation_uz": "megnityuud",
+      "uz": "kattalik",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "conditional inversion and so/such inversion",
+      "example_en": "The magnitude of the crisis.",
+      "example_uz": "Inqiroz kattaligi.",
+      "collocations": "vast magnitude",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U03_L04_V05",
+      "en": "intervene",
+      "ipa": "/ˌɪntəˈviːn/",
+      "pronunciation_uz": "intevin",
+      "uz": "aralashmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "conditional inversion and so/such inversion",
+      "example_en": "Intervene early.",
+      "example_uz": "Erta aralashing.",
+      "collocations": "intervene directly",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U03_L04_V06",
+      "en": "avert",
+      "ipa": "/əˈvɜːt/",
+      "pronunciation_uz": "evvert",
+      "uz": "oldini olmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "conditional inversion and so/such inversion",
+      "example_en": "Avert disaster.",
+      "example_uz": "Falokatning oldini oling.",
+      "collocations": "narrowly avert",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U03_L04_V07",
+      "en": "prevail",
+      "ipa": "/prɪˈveɪl/",
+      "pronunciation_uz": "priveyl",
+      "uz": "g'alaba qozonmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "conditional inversion and so/such inversion",
+      "example_en": "Common sense prevailed.",
+      "example_uz": "Aql g'alaba qildi.",
+      "collocations": "prevail over",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U03_L04_V08",
+      "en": "catastrophic",
+      "ipa": "/ˌkætəˈstrɒfɪk/",
+      "pronunciation_uz": "ketestrofik",
+      "uz": "falokatli",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "conditional inversion and so/such inversion",
+      "example_en": "Catastrophic failure.",
+      "example_uz": "Falokatli nosozlik.",
+      "collocations": "potentially catastrophic",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U03_L04_V09",
+      "en": "provision",
+      "ipa": "/prəˈvɪʒn/",
+      "pronunciation_uz": "pervizhn",
+      "uz": "ta'minot, shart",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "conditional inversion and so/such inversion",
+      "example_en": "Make provision for.",
+      "example_uz": "Ta'minot ko'ring.",
+      "collocations": "legal provision",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U03_L04_V10",
+      "en": "contingency",
+      "ipa": "/kənˈtɪndʒənsi/",
+      "pronunciation_uz": "kentindjensi",
+      "uz": "favqulodda reja",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "conditional inversion and so/such inversion",
+      "example_en": "A contingency plan.",
+      "example_uz": "Favqulodda reja.",
+      "collocations": "contingency fund",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U03_L04_V11",
+      "en": "evacuate",
+      "ipa": "/ɪˈvækjueɪt/",
+      "pronunciation_uz": "ivekyueyt",
+      "uz": "evakuatsiya qilmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "conditional inversion and so/such inversion",
+      "example_en": "Evacuate residents.",
+      "example_uz": "Aholini evakuatsiya qiling.",
+      "collocations": "evacuate swiftly",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U03_L04_V12",
+      "en": "devastation",
+      "ipa": "/ˌdevəˈsteɪʃn/",
+      "pronunciation_uz": "devesteyshn",
+      "uz": "vayronagarchilik",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "conditional inversion and so/such inversion",
+      "example_en": "Widespread devastation.",
+      "example_uz": "Keng tarqalgan vayronagarchilik.",
+      "collocations": "total devastation",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U03_L04_V13",
+      "en": "relief",
+      "ipa": "/rɪˈliːf/",
+      "pronunciation_uz": "riliif",
+      "uz": "yengillik, yordam",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "conditional inversion and so/such inversion",
+      "example_en": "Disaster relief.",
+      "example_uz": "Ofatga yordam.",
+      "collocations": "immense relief",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U03_L04_V14",
+      "en": "resolve",
+      "ipa": "/rɪˈzɒlv/",
+      "pronunciation_uz": "rizolv",
+      "uz": "qat'iyat",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "conditional inversion and so/such inversion",
+      "example_en": "Steely resolve.",
+      "example_uz": "Po'lat qat'iyat.",
+      "collocations": "strengthen resolve",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Rescuers talk after a storm.",
+    "context_uz": "Qutqaruvchilar bo'rondan keyin gaplashadi.",
+    "speakers": [
+      {
+        "name": "Chief",
+        "role": "rescue chief"
+      },
+      {
+        "name": "Medic",
+        "role": "medic"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Chief",
+        "en": "Had we evacuated earlier, fewer would have been hurt.",
+        "uz": "Ertaroq evakuatsiya qilganimizda, kamroq odam jarohat olardi."
+      },
+      {
+        "line": 2,
+        "speaker": "Medic",
+        "en": "True. So severe was the flooding that roads vanished.",
+        "uz": "To'g'ri. Toshqin shu qadar kuchli ediki, yo'llar g'oyib bo'ldi."
+      },
+      {
+        "line": 3,
+        "speaker": "Chief",
+        "en": "Such was the magnitude of the storm that no plan could cope.",
+        "uz": "Bo'ron kattaligi shunchalik ediki, hech bir reja bardosh bera olmasdi."
+      },
+      {
+        "line": 4,
+        "speaker": "Medic",
+        "en": "Were it not for the volunteers, the devastation would be worse.",
+        "uz": "Ko'ngillilar bo'lmasa, vayronagarchilik battarroq bo'lardi."
+      },
+      {
+        "line": 5,
+        "speaker": "Chief",
+        "en": "Should further aid be needed, we will request it at once.",
+        "uz": "Qo'shimcha yordam kerak bo'lsa, darhol so'raymiz."
+      },
+      {
+        "line": 6,
+        "speaker": "Medic",
+        "en": "Resolve has prevailed, thankfully.",
+        "uz": "Xudoga shukr, qat'iyat g'alaba qildi."
+      }
+    ],
+    "key_expressions": [
+      "Had we evacuated earlier, fewer would have been hurt.",
+      "Such was the magnitude of the storm that no plan could cope.",
+      "Should further aid be needed, we will request it at once."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What would have helped?",
+        "answer": "Earlier evacuation."
+      },
+      {
+        "q": "What vanished?",
+        "answer": "Roads."
+      },
+      {
+        "q": "Who limited the devastation?",
+        "answer": "Volunteers."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G564",
+      "pattern": "inversion in conditionals (Had I known, Were he to..., Should you...) and So + adj + be...; Such + be + noun + that...",
+      "explanation_uz": "Shartli inversiya: Had + S + V3, ...; Were + S + to + inf, ...; Should + S + inf, .... So + sifat + be + S + that...: So urgent was the need that... Such + be + ot: Such was the force of the storm that...",
+      "forms": {
+        "positive": "Had I known, I would have called.",
+        "negative": "Were it not for you, we would have failed.",
+        "question": "Should you need help, will you ask?"
+      },
+      "examples": [
+        {
+          "en": "Had I known, I would have called.",
+          "uz": "Bilganimda, qo'ng'iroq qilgan bo'lardim."
+        },
+        {
+          "en": "So urgent was the need that aid arrived within hours.",
+          "uz": "Ehtiyoj shu qadar shoshilinch ediki, yordam bir necha soatda keldi."
+        },
+        {
+          "en": "Such was the force of the storm that trees fell.",
+          "uz": "Bo'ronning kuchi shunchalik ediki, daraxtlar qulab tushdi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Had known I, I would call.",
+          "correct": "Had I known, I would have called.",
+          "note_uz": "tartib."
+        },
+        {
+          "incorrect": "So was urgent the need",
+          "correct": "So urgent was the need",
+          "note_uz": "tartib."
+        },
+        {
+          "incorrect": "Such the force was",
+          "correct": "Such was the force",
+          "note_uz": "was."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "known / had / i / would / called / have / I",
+          "answer": "had i known i would have called"
+        },
+        {
+          "prompt": "force / was / such / the",
+          "answer": "such was the force"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "True. So severe was the flooding that roads vanished. Were it not for the volunteers, the devastation would be worse. Resolve has prevailed, thankfully.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p01_b.zip",
+      "file": "C1_U03_L04_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Earlier?",
+        "options": [
+          "Sleep",
+          "Sing",
+          "Eat",
+          "Evacuate"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "evacuated."
+      },
+      {
+        "q": "Flooding?",
+        "options": [
+          "Severe",
+          "Mild",
+          "Joyful",
+          "None"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "severe."
+      },
+      {
+        "q": "Volunteers?",
+        "options": [
+          "Hindered",
+          "Helped",
+          "Argued",
+          "Left"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "helped."
+      },
+      {
+        "q": "Prevailed?",
+        "options": [
+          "Chaos",
+          "Silence",
+          "Resolve",
+          "Fear"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "resolve."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Had I known, I would have called.",
+        "uz": "Bilganimda, qo'ng'iroq qilgan bo'lardim."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Had we evacuated earlier, fewer would have been hurt.",
+      "Had I known, ...",
+      "Were it not for ..., ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What would have helped?",
+        "model_answer": "Earlier evacuation."
+      },
+      {
+        "q": "What vanished?",
+        "model_answer": "Roads."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: use formal conditional inversion"
+  },
+  "reading": {
+    "title": "Formal Conditionals",
+    "text_en": "In formal English, conditional clauses can drop if and invert the auxiliary: had we known replaces if we had known, were it not for replaces if it were not for, and should you require assistance replaces if you require assistance. Inversion also follows so and such for dramatic effect: so catastrophic was the failure that inquiries were launched; such was the scale of damage that relief took months. These patterns lend gravity to reports and speeches. Writers should nevertheless resist the temptation to overuse them, since a text crowded with inverted clauses may strike readers as mannered. Reserved for moments of genuine emphasis, they preserve their rhetorical force and signal a considered, deliberate style.",
+    "text_uz": "Rasmiy ingliz tilida shart ergash gaplar if ni tushirib, yordamchi fe'lni inversiya qilishi mumkin: had we known if we had known o'rniga, were it not for if it were not for o'rniga, should you require assistance esa if you require assistance o'rniga. Inversiya so va such dan keyin ham dramatik ta'sir uchun keladi: so catastrophic was the failure that inquiries were launched; such was the scale of damage that relief took months. Bu shakllar hisobot va nutqqa salmoq beradi. Shunga qaramay, yozuvchilar ulardan ortiqcha foydalanish vasvasasiga qarshi turishi kerak, chunki inversiyali gaplarga to'la matn o'quvchiga yasama tuyulishi mumkin. Haqiqiy urg'u kerak bo'lgan paytlarga saqlansa, ular o'zining ritorik kuchini saqlab qoladi va o'ylangan, ongli uslubdan dalolat beradi.",
+    "key_vocabulary": [
+      "gravity",
+      "catastrophic",
+      "relief"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Formal conditionals."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What can conditional clauses drop?",
+        "answer": "If."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What follows so and such?",
+        "answer": "Inversion."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p02.zip",
+      "file": "C1_U03_L04_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 5 sentences with conditional inversion and so/such inversion.",
+    "model_answer": "Had I known, I would have helped. Were it not for you, we would fail. Should you need help, call. So urgent was it that we left. Such was the damage that it took years.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "Had known I, I would call.",
+      "So was urgent the need"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U03_L04_MC1",
+        "q": "___ I known, I would have called.",
+        "options": [
+          "Did",
+          "If had",
+          "Have",
+          "Had"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Had I known."
+      },
+      {
+        "id": "C1_U03_L04_MC2",
+        "q": "___ it not for you, we would fail.",
+        "options": [
+          "Were",
+          "Was",
+          "Should",
+          "Had"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Were it not for."
+      },
+      {
+        "id": "C1_U03_L04_MC3",
+        "q": "___ you need help, call me.",
+        "options": [
+          "Had",
+          "Should",
+          "Would",
+          "Did"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Should you."
+      },
+      {
+        "id": "C1_U03_L04_MC4",
+        "q": "So urgent ___ the need that aid came.",
+        "options": [
+          "is to",
+          "has",
+          "was",
+          "did"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "was the need."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U03_L04_FB1",
+        "sentence": "____ I known, I would have called. (had)",
+        "answer": "Had",
+        "explanation_uz": "Had."
+      },
+      {
+        "id": "C1_U03_L04_FB2",
+        "sentence": "____ you need help, call me. (should)",
+        "answer": "Should",
+        "explanation_uz": "Should."
+      },
+      {
+        "id": "C1_U03_L04_FB3",
+        "sentence": "So urgent ____ the need. (be)",
+        "answer": "was",
+        "explanation_uz": "was."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U03_L04_SB1",
+        "words": [
+          "Had",
+          "I",
+          "known",
+          "I",
+          "would",
+          "have",
+          "called",
+          "."
+        ],
+        "answer": "Had I known, I would have called.",
+        "explanation_uz": "had I"
+      },
+      {
+        "id": "C1_U03_L04_SB2",
+        "words": [
+          "Such",
+          "was",
+          "the",
+          "force",
+          "of",
+          "the",
+          "storm",
+          "."
+        ],
+        "answer": "Such was the force of the storm.",
+        "explanation_uz": "such"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U03_L04_TR1",
+        "direction": "en-uz",
+        "source": "Had we evacuated earlier, fewer would have been hurt.",
+        "answer": "Ertaroq evakuatsiya qilganimizda, kamroq odam jarohat olardi."
+      },
+      {
+        "id": "C1_U03_L04_TR2",
+        "direction": "uz-en",
+        "source": "Bo'ron kuchi shunchalik ediki, daraxtlar qulab tushdi.",
+        "answer": "Such was the force of the storm that trees fell."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U03_L04_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U03_L04_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U03_L04_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Had I known, I would have helped."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U03_L04_RP1",
+      "scenario": "Debrief",
+      "ai_role": "Chief",
+      "learner_role": "You",
+      "goal": "Reflect on a storm",
+      "useful_expressions": [
+        "had we",
+        "so severe was",
+        "such was"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U03_L04_RP2",
+      "scenario": "Debrief",
+      "ai_role": "Medic",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "were it not for",
+        "should",
+        "resolve"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "urgent",
+      "force",
+      "extent",
+      "magnitude",
+      "intervene",
+      "avert",
+      "prevail",
+      "catastrophic",
+      "provision",
+      "contingency",
+      "evacuate",
+      "devastation",
+      "relief",
+      "resolve"
+    ],
+    "main_grammar": "conditional and so/such inversion.",
+    "useful_expressions": [
+      "Had I known, ...",
+      "Were it not for ..., ...",
+      "So urgent was ... that ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

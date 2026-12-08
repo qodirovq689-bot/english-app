@@ -1,0 +1,755 @@
+{
+  "lesson_id": "B1_U13_L05",
+  "level": "B1",
+  "unit_id": "B1_U13",
+  "lesson_number": 5,
+  "title_en": "If I Had Studied, I Would Have Passed",
+  "title_uz": "O'qiganimda, o'tgan bo'lardim",
+  "duration_minutes": 12,
+  "topic": "Third conditional: unreal past",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: third conditional: unreal past",
+      "uz": "Grammatikani qo'llash: third conditional: unreal past"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B1_U13_L04"
+  ],
+  "communication_outcome": "You can talk and write about: third conditional: unreal past.",
+  "vocabulary": [
+    {
+      "vocab_id": "B1_U13_L05_V01",
+      "en": "miss",
+      "ipa": "/mɪs/",
+      "pronunciation_uz": "mis",
+      "uz": "o'tkazib yubormoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Third conditional: unreal past",
+      "example_en": "She missed the train.",
+      "example_uz": "U poyezdni o'tkazib yubordi.",
+      "collocations": "miss a bus",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U13_L05_V02",
+      "en": "fail",
+      "ipa": "/feɪl/",
+      "pronunciation_uz": "feyl",
+      "uz": "yiqilmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Third conditional: unreal past",
+      "example_en": "He failed the exam.",
+      "example_uz": "U imtihondan yiqildi.",
+      "collocations": "fail a test",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U13_L05_V03",
+      "en": "pass",
+      "ipa": "/pɑːs/",
+      "pronunciation_uz": "paas",
+      "uz": "o'tmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Third conditional: unreal past",
+      "example_en": "I passed the exam.",
+      "example_uz": "Men imtihondan o'tdim.",
+      "collocations": "pass a test",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U13_L05_V04",
+      "en": "lose",
+      "ipa": "/luːz/",
+      "pronunciation_uz": "luuz",
+      "uz": "yo'qotmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Third conditional: unreal past",
+      "example_en": "I lost my keys.",
+      "example_uz": "Kalitlarimni yo'qotdim.",
+      "collocations": "lose a game",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U13_L05_V05",
+      "en": "win",
+      "ipa": "/wɪn/",
+      "pronunciation_uz": "vin",
+      "uz": "yutmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Third conditional: unreal past",
+      "example_en": "We won the match.",
+      "example_uz": "Biz o'yinda yutdik.",
+      "collocations": "win a prize",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U13_L05_V06",
+      "en": "accident",
+      "ipa": "/ˈæksɪdənt/",
+      "pronunciation_uz": "aksident",
+      "uz": "baxtsiz hodisa",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Third conditional: unreal past",
+      "example_en": "He had an accident.",
+      "example_uz": "U baxtsiz hodisaga uchradi.",
+      "collocations": "a car accident",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U13_L05_V07",
+      "en": "injure",
+      "ipa": "/ˈɪndʒə/",
+      "pronunciation_uz": "indje",
+      "uz": "jarohatlamoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Third conditional: unreal past",
+      "example_en": "He injured his leg.",
+      "example_uz": "U oyog'ini jarohatladi.",
+      "collocations": "injure oneself",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U13_L05_V08",
+      "en": "escape",
+      "ipa": "/ɪˈskeɪp/",
+      "pronunciation_uz": "iskeyp",
+      "uz": "qutulmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Third conditional: unreal past",
+      "example_en": "He escaped from danger.",
+      "example_uz": "U xavfdan qutuldi.",
+      "collocations": "escape from",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U13_L05_V09",
+      "en": "warn",
+      "ipa": "/wɔːn/",
+      "pronunciation_uz": "woon",
+      "uz": "ogohlantirmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Third conditional: unreal past",
+      "example_en": "I warned him.",
+      "example_uz": "Men uni ogohlantirdim.",
+      "collocations": "warn about",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U13_L05_V10",
+      "en": "chance",
+      "ipa": "/tʃɑːns/",
+      "pronunciation_uz": "chaans",
+      "uz": "imkoniyat",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Third conditional: unreal past",
+      "example_en": "I missed my chance.",
+      "example_uz": "Imkoniyatni boy berdim.",
+      "collocations": "a second chance",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U13_L05_V11",
+      "en": "mistake",
+      "ipa": "/mɪˈsteɪk/",
+      "pronunciation_uz": "misteyk",
+      "uz": "xato",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Third conditional: unreal past",
+      "example_en": "It was a big mistake.",
+      "example_uz": "Bu katta xato edi.",
+      "collocations": "make a mistake",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U13_L05_V12",
+      "en": "result",
+      "ipa": "/rɪˈzʌlt/",
+      "pronunciation_uz": "rizalt",
+      "uz": "natija",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Third conditional: unreal past",
+      "example_en": "The result was bad.",
+      "example_uz": "Natija yomon edi.",
+      "collocations": "exam results",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A student talks to his friend about a failed exam.",
+    "context_uz": "O'quvchi do'stiga yiqilgan imtihon haqida gapirib beradi.",
+    "speakers": [
+      {
+        "name": "Leo",
+        "role": "student"
+      },
+      {
+        "name": "Mina",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Mina",
+        "en": "Leo, what happened with your exam?",
+        "uz": "Leo, imtihoningda nima bo'ldi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Leo",
+        "en": "I failed. If I had studied more, I would have passed.",
+        "uz": "Yiqildim. Ko'proq o'qiganimda, o'tgan bo'lardim."
+      },
+      {
+        "line": 3,
+        "speaker": "Mina",
+        "en": "If you hadn't gone out last night, you would have had more time.",
+        "uz": "Kecha tashqariga chiqmaganingda, vaqting ko'proq bo'lardi."
+      },
+      {
+        "line": 4,
+        "speaker": "Leo",
+        "en": "I know. If I had known the questions were so hard, I would have stayed home.",
+        "uz": "Bilaman. Savollar shunchalik qiyinligini bilganimda, uyda qolgan bo'lardim."
+      },
+      {
+        "line": 5,
+        "speaker": "Mina",
+        "en": "What would you have done differently?",
+        "uz": "Nimani boshqacha qilgan bo'lardingiz?"
+      },
+      {
+        "line": 6,
+        "speaker": "Leo",
+        "en": "I would have started earlier. Next time I will!",
+        "uz": "Erta boshlagan bo'lardim. Keyingi safar boshlayman!"
+      }
+    ],
+    "key_expressions": [
+      "If I had studied more, I would have passed.",
+      "If you hadn't gone out, you would have had more time.",
+      "I would have started earlier."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Did Leo pass?",
+        "answer": "No."
+      },
+      {
+        "q": "What did he do last night?",
+        "answer": "Went out."
+      },
+      {
+        "q": "What will he do next time?",
+        "answer": "Start earlier."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B1_G261",
+      "pattern": "third conditional: If + past perfect, would have + V3",
+      "explanation_uz": "Uchinchi shart gap: o'tgan zamondagi xayoliy vaziyat. If + past perfect, would have + V3. If I had studied, I would have passed (lekin o'qimadim, o'tmadim). Inkor: hadn't / wouldn't have. Savol: What would you have done if ...? Qisqa: I'd have, I hadn't. Natija o'tgan zamonga tegishli.",
+      "forms": {
+        "positive": "If I had studied, I would have passed.",
+        "negative": "If she hadn't been late, she wouldn't have missed it.",
+        "question": "What would you have done?"
+      },
+      "examples": [
+        {
+          "en": "If I had known, I would have called.",
+          "uz": "Bilganimda, qo'ng'iroq qilgan bo'lardim."
+        },
+        {
+          "en": "If it hadn't rained, we would have gone out.",
+          "uz": "Yomg'ir yog'masa, chiqqan bo'lardik."
+        },
+        {
+          "en": "What would you have done if you had seen him?",
+          "uz": "Uni ko'rganingda nima qilgan bo'larding?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "If I would have known, I would call.",
+          "correct": "If I had known, I would have called.",
+          "note_uz": "had + V3."
+        },
+        {
+          "incorrect": "If she wouldn't have been late, she'd see it.",
+          "correct": "If she hadn't been late, she would have seen it.",
+          "note_uz": "hadn't."
+        },
+        {
+          "incorrect": "If I had studied, I would pass.",
+          "correct": "If I had studied, I would have passed.",
+          "note_uz": "would have."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "had / if / known / I / called / would have / I",
+          "answer": "If I had known, I would have called."
+        },
+        {
+          "prompt": "passed / would / I / have / studied / I / had / if",
+          "answer": "If I had studied, I would have passed."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: If I had left earlier, I wouldn't have missed the train. B: If the taxi hadn't been late, you would have caught it. A: Yes, and I would have arrived on time. B: Next time, call a different taxi!",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B1_audio_p03_c.zip",
+      "file": "B1_U13_L05_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What was missed?",
+        "options": [
+          "The plane",
+          "The film",
+          "The train",
+          "The bus"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "train."
+      },
+      {
+        "q": "Who was late?",
+        "options": [
+          "Mum",
+          "Dad",
+          "The train",
+          "The taxi"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "taxi."
+      },
+      {
+        "q": "Advice?",
+        "options": [
+          "Another taxi",
+          "Walk",
+          "Sleep",
+          "Wait"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "another taxi."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "If I had known, I would have called.",
+        "uz": "Bilganimda, qo'ng'iroq qilgan bo'lardim."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Leo, what happened with your exam?",
+      "If I had studied, I would have passed.",
+      "If I had known, I would have called."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "Did Leo pass?",
+        "model_answer": "No."
+      },
+      {
+        "q": "What did he do last night?",
+        "model_answer": "Went out."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: talk about unreal past situations"
+  },
+  "reading": {
+    "title": "A Lucky Escape",
+    "text_en": "Last winter, Daniel nearly had a bad accident. If he hadn't stopped to talk to a neighbour, he would have driven into a fallen tree. When he arrived, the road was blocked. If he had taken the other road, he would have been late for work. 'If I had left five minutes earlier, I wouldn't be here now,' he told us. He felt very grateful afterwards and told his family the whole story. If he had not been so talkative that morning, the day might have ended very differently, and he now smiles whenever he thinks about it.",
+    "text_uz": "O'tgan qishda Daniel jiddiy baxtsiz hodisaga uchrashiga oz qoldi. Agar qo'shnisi bilan gaplashish uchun to'xtamaganida, qulagan daraxtga urilgan bo'lardi. U yetib kelganda yo'l yopilgan edi. Agar boshqa yo'ldan yurganida, ishga kechikkan bo'lardi. 'Agar besh daqiqa oldin chiqqanimda, hozir bu yerda bo'lmasdim,' dedi u bizga. Keyin u juda minnatdor bo'ldi va butun voqeani oilasiga aytib berdi. Agar o'sha ertalab u bunchalik gapdon bo'lmaganida, kun butunlay boshqacha tugashi mumkin edi va hozir bu haqda o'ylaganda jilmayadi.",
+    "key_vocabulary": [
+      "nearly",
+      "fallen",
+      "blocked"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A Lucky Escape"
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "A neighbour.",
+        "answer": "A tree."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "The other road.",
+        "answer": "Five minutes."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B1_reading_v2_p07.zip",
+      "file": "B1_U13_L05_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 6 sentences about things that would have been different if you had acted differently.",
+    "model_answer": "If I had got up earlier, I wouldn't have missed the bus. If I had studied harder, I would have got a better grade. If it hadn't rained, we would have had a picnic. If I had known, I would have called you. If she had come, we would have been happy. If I had saved money, I would have bought a bike.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "If I would have known, I would call.",
+      "If she wouldn't have been late, she'd see it."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B1_U13_L05_MC1",
+        "q": "If I ___ known, I would have called.",
+        "options": [
+          "have",
+          "would have",
+          "had",
+          "did"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "had."
+      },
+      {
+        "id": "B1_U13_L05_MC2",
+        "q": "If it hadn't rained, we ___ have gone out.",
+        "options": [
+          "can",
+          "did",
+          "will",
+          "would"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "would."
+      },
+      {
+        "id": "B1_U13_L05_MC3",
+        "q": "She would have passed if she ___ studied.",
+        "options": [
+          "had",
+          "have",
+          "has",
+          "did"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "had."
+      },
+      {
+        "id": "B1_U13_L05_MC4",
+        "q": "What ___ you have done?",
+        "options": [
+          "do",
+          "would",
+          "will",
+          "did"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "would."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B1_U13_L05_FB1",
+        "sentence": "If I ____ known, I would have called.",
+        "answer": "had",
+        "explanation_uz": "had."
+      },
+      {
+        "id": "B1_U13_L05_FB2",
+        "sentence": "We would ____ gone if it hadn't rained.",
+        "answer": "have",
+        "explanation_uz": "have."
+      },
+      {
+        "id": "B1_U13_L05_FB3",
+        "sentence": "If she ____ studied, she would have passed.",
+        "answer": "had",
+        "explanation_uz": "had."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B1_U13_L05_SB1",
+        "words": [
+          "If",
+          "I",
+          "had",
+          "known",
+          "I",
+          "would",
+          "have",
+          "called",
+          "."
+        ],
+        "answer": "If I had known, I would have called.",
+        "explanation_uz": "had known"
+      },
+      {
+        "id": "B1_U13_L05_SB2",
+        "words": [
+          "If",
+          "I",
+          "had",
+          "studied",
+          "I",
+          "would",
+          "have",
+          "passed",
+          "."
+        ],
+        "answer": "If I had studied, I would have passed.",
+        "explanation_uz": "would have passed"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B1_U13_L05_TR1",
+        "direction": "en-uz",
+        "source": "I missed my chance.",
+        "answer": "Imkoniyatni boy berdim."
+      },
+      {
+        "id": "B1_U13_L05_TR2",
+        "direction": "uz-en",
+        "source": "Bilganimda, qo'ng'iroq qilgan bo'lardim.",
+        "answer": "If I had known, I would have called."
+      }
+    ],
+    "listening_task": {
+      "id": "B1_U13_L05_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B1_U13_L05_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B1_U13_L05_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "If I had got up earlier, I wouldn't have missed the bus."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B1_U13_L05_RP1",
+      "scenario": "School",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Talk about a missed chance",
+      "useful_expressions": [
+        "If I had ...",
+        "I would have ...",
+        "What would you have ...?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 conditionals",
+        "past perfect"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B1_U13_L05_RP2",
+      "scenario": "Home",
+      "ai_role": "Family",
+      "learner_role": "You",
+      "goal": "Discuss a lucky escape",
+      "useful_expressions": [
+        "If it hadn't ...",
+        "We would have ...",
+        "If he had ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 conditionals",
+        "details"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "miss",
+      "fail",
+      "pass",
+      "lose",
+      "win",
+      "accident",
+      "injure",
+      "escape",
+      "warn",
+      "chance",
+      "mistake",
+      "result"
+    ],
+    "main_grammar": "If + past perfect, would have + V3.",
+    "useful_expressions": [
+      "If I had studied, I would have passed.",
+      "If I had known, I would have called.",
+      "What would you have done?"
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

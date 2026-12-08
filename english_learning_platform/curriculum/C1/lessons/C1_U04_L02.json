@@ -1,0 +1,796 @@
+{
+  "lesson_id": "C1_U04_L02",
+  "level": "C1",
+  "unit_id": "C1_U04",
+  "lesson_number": 2,
+  "title_en": "Wh-Clefts",
+  "title_uz": "Wh-bilan ajratilgan gaplar",
+  "duration_minutes": 12,
+  "topic": "wh-clefts and pseudo-clefts",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: wh-clefts and pseudo-clefts",
+      "uz": "Grammatikani qo'llash: wh-clefts and pseudo-clefts"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U04_L01"
+  ],
+  "communication_outcome": "You can talk and write about: wh-clefts and pseudo-clefts.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U04_L02_V01",
+      "en": "essential",
+      "ipa": "/ɪˈsenʃl/",
+      "pronunciation_uz": "isenshl",
+      "uz": "zarur",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "wh-clefts and pseudo-clefts",
+      "example_en": "An essential skill.",
+      "example_uz": "Zarur ko'nikma.",
+      "collocations": "absolutely essential",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U04_L02_V02",
+      "en": "priority",
+      "ipa": "/praɪˈɒrəti/",
+      "pronunciation_uz": "prayoreti",
+      "uz": "ustuvorlik",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "wh-clefts and pseudo-clefts",
+      "example_en": "Top priority.",
+      "example_uz": "Eng muhim ustuvorlik.",
+      "collocations": "set priorities",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U04_L02_V03",
+      "en": "genuine",
+      "ipa": "/ˈdʒenjuɪn/",
+      "pronunciation_uz": "djenyuin",
+      "uz": "chin",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "wh-clefts and pseudo-clefts",
+      "example_en": "Genuine concern.",
+      "example_uz": "Chin xavotir.",
+      "collocations": "genuine interest",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U04_L02_V04",
+      "en": "intention",
+      "ipa": "/ɪnˈtenʃn/",
+      "pronunciation_uz": "intenshn",
+      "uz": "niyat",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "wh-clefts and pseudo-clefts",
+      "example_en": "Good intentions.",
+      "example_uz": "Yaxshi niyatlar.",
+      "collocations": "original intention",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U04_L02_V05",
+      "en": "misunderstand",
+      "ipa": "/ˌmɪsʌndəˈstænd/",
+      "pronunciation_uz": "misandestend",
+      "uz": "noto'g'ri tushunmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "wh-clefts and pseudo-clefts",
+      "example_en": "Misunderstand the point.",
+      "example_uz": "Fikrni noto'g'ri tushuning.",
+      "collocations": "completely misunderstand",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U04_L02_V06",
+      "en": "clarify",
+      "ipa": "/ˈklærɪfaɪ/",
+      "pronunciation_uz": "klerifay",
+      "uz": "oydinlashtirmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "wh-clefts and pseudo-clefts",
+      "example_en": "Clarify the position.",
+      "example_uz": "Pozitsiyani oydinlashtiring.",
+      "collocations": "clarify the issue",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U04_L02_V07",
+      "en": "crucial",
+      "ipa": "/ˈkruːʃl/",
+      "pronunciation_uz": "kruushl",
+      "uz": "hal qiluvchi",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "wh-clefts and pseudo-clefts",
+      "example_en": "A crucial point.",
+      "example_uz": "Hal qiluvchi nuqta.",
+      "collocations": "absolutely crucial",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U04_L02_V08",
+      "en": "assume",
+      "ipa": "/əˈsjuːm/",
+      "pronunciation_uz": "esyuum",
+      "uz": "taxmin qilmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "wh-clefts and pseudo-clefts",
+      "example_en": "Assume nothing.",
+      "example_uz": "Hech narsani taxmin qilmang.",
+      "collocations": "wrongly assume",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U04_L02_V09",
+      "en": "overlook",
+      "ipa": "/ˌəʊvəˈlʊk/",
+      "pronunciation_uz": "ouvelook",
+      "uz": "e'tibordan chetda qoldirmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "wh-clefts and pseudo-clefts",
+      "example_en": "Overlook a detail.",
+      "example_uz": "Tafsilotni e'tiborsiz qoldiring.",
+      "collocations": "easily overlooked",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U04_L02_V10",
+      "en": "deserve",
+      "ipa": "/dɪˈzɜːv/",
+      "pronunciation_uz": "dizeev",
+      "uz": "loyiq bo'lmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "wh-clefts and pseudo-clefts",
+      "example_en": "Deserve credit.",
+      "example_uz": "Maqtovga loyiq bo'ling.",
+      "collocations": "richly deserve",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U04_L02_V11",
+      "en": "frustrate",
+      "ipa": "/frʌˈstreɪt/",
+      "pronunciation_uz": "frastreyt",
+      "uz": "hafsalani pir qilmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "wh-clefts and pseudo-clefts",
+      "example_en": "Frustrate efforts.",
+      "example_uz": "Harakatlarni puchga chiqaring.",
+      "collocations": "deeply frustrate",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U04_L02_V12",
+      "en": "persist",
+      "ipa": "/pəˈsɪst/",
+      "pronunciation_uz": "pesist",
+      "uz": "davom etmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "wh-clefts and pseudo-clefts",
+      "example_en": "Persist despite delays.",
+      "example_uz": "Kechikishlarga qaramay davom eting.",
+      "collocations": "persist in",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U04_L02_V13",
+      "en": "outcome",
+      "ipa": "/ˈaʊtkʌm/",
+      "pronunciation_uz": "autkam",
+      "uz": "natija",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "wh-clefts and pseudo-clefts",
+      "example_en": "The final outcome.",
+      "example_uz": "Yakuniy natija.",
+      "collocations": "positive outcome",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U04_L02_V14",
+      "en": "tact",
+      "ipa": "/tækt/",
+      "pronunciation_uz": "tekt",
+      "uz": "xushmuomalalik",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "wh-clefts and pseudo-clefts",
+      "example_en": "Handle with tact.",
+      "example_uz": "Xushmuomalalik bilan hal qiling.",
+      "collocations": "diplomatic tact",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A manager and an employee clear up a misunderstanding.",
+    "context_uz": "Menejer va xodim tushunmovchilikni bartaraf etadi.",
+    "speakers": [
+      {
+        "name": "Manager",
+        "role": "manager"
+      },
+      {
+        "name": "Eli",
+        "role": "employee"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Eli",
+        "en": "I think you misunderstood my email.",
+        "uz": "Sizning emailimni noto'g'ri tushungandirsiz."
+      },
+      {
+        "line": 2,
+        "speaker": "Manager",
+        "en": "What confused me was that it mentioned two deadlines.",
+        "uz": "Meni chalkashtirgan narsa unda ikkita muddat borligi edi."
+      },
+      {
+        "line": 3,
+        "speaker": "Eli",
+        "en": "What I meant was that the second one is flexible.",
+        "uz": "Aytmoqchi bo'lganim shuki, ikkinchisi moslashuvchan."
+      },
+      {
+        "line": 4,
+        "speaker": "Manager",
+        "en": "All I need is a clear date to report upwards.",
+        "uz": "Menga kerakli narsa — yuqoriga hisobot berish uchun aniq sana."
+      },
+      {
+        "line": 5,
+        "speaker": "Eli",
+        "en": "What I'll do is send you a revised schedule today.",
+        "uz": "Men qiladigan ish — bugun sizga yangilangan jadval yuborish."
+      },
+      {
+        "line": 6,
+        "speaker": "Manager",
+        "en": "That is exactly what I was hoping for.",
+        "uz": "Aynan shuni umid qilgan edim."
+      }
+    ],
+    "key_expressions": [
+      "I think you misunderstood my email.",
+      "What I meant was that the second one is flexible.",
+      "What I'll do is send you a revised schedule today."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What confused the manager?",
+        "answer": "Two deadlines."
+      },
+      {
+        "q": "What does the manager need?",
+        "answer": "A clear date."
+      },
+      {
+        "q": "What will Eli do?",
+        "answer": "Send a revised schedule."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G570",
+      "pattern": "wh-clefts: What I need is...; What happened was that...; All I want is...; The thing that...; reversed wh-clefts",
+      "explanation_uz": "Wh-cleft: What + S + V + be + ta'kidlangan qism. What I need is more time. What happened was that the power failed. All I want is peace. Teskari: More time is what I need. Fe'l: What I did was (to) call.",
+      "forms": {
+        "positive": "What I need is more time.",
+        "negative": "What he said was not what he meant.",
+        "question": "What do you want me to do?"
+      },
+      "examples": [
+        {
+          "en": "What I need is more time.",
+          "uz": "Menga kerakli narsa — ko'proq vaqt."
+        },
+        {
+          "en": "What happened was that the power failed.",
+          "uz": "Bo'lgan narsa shuki, elektr o'chdi."
+        },
+        {
+          "en": "All I want is a little peace.",
+          "uz": "Men istagan narsa — ozgina tinchlik."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "What I need more time.",
+          "correct": "What I need is more time.",
+          "note_uz": "is."
+        },
+        {
+          "incorrect": "What happened that the power failed.",
+          "correct": "What happened was that the power failed.",
+          "note_uz": "was."
+        },
+        {
+          "incorrect": "All I want a peace.",
+          "correct": "All I want is peace.",
+          "note_uz": "is."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "need / what / is / i / time",
+          "answer": "what i need is time"
+        },
+        {
+          "prompt": "want / all / is / i / peace",
+          "answer": "all i want is peace"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "What confused me was that it mentioned two deadlines. All I need is a clear date to report upwards. That is exactly what I was hoping for.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p01_c.zip",
+      "file": "C1_U04_L02_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Confused by?",
+        "options": [
+          "Fonts",
+          "Spelling",
+          "Two deadlines",
+          "Colours"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "deadlines."
+      },
+      {
+        "q": "Needs?",
+        "options": [
+          "A gift",
+          "Silence",
+          "A holiday",
+          "A clear date"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "date."
+      },
+      {
+        "q": "Eli will?",
+        "options": [
+          "Send schedule",
+          "Resign",
+          "Sleep",
+          "Argue"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "schedule."
+      },
+      {
+        "q": "Second deadline?",
+        "options": [
+          "Fixed",
+          "Flexible",
+          "Lost",
+          "Early"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "flexible."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "What I need is more time.",
+        "uz": "Menga kerakli narsa — ko'proq vaqt."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "I think you misunderstood my email.",
+      "What I need is ...",
+      "All I want is ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What confused the manager?",
+        "model_answer": "Two deadlines."
+      },
+      {
+        "q": "What does the manager need?",
+        "model_answer": "A clear date."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: use wh-clefts to clarify"
+  },
+  "reading": {
+    "title": "Wh-Clefts in Everyday Talk",
+    "text_en": "Wh-clefts divide a sentence in two, saving the key information for the end: what I need is more time, all I want is some quiet. They are useful in negotiation and clarification because they signal exactly what matters and soften demands with a conversational rhythm. Pseudo-clefts with what happened was that are common in narration, while reversed forms, such as more time is what I need, shift the emphasis to the front. What worries me is not the cost but the delay, and what we should do is agree on a realistic timetable before anything else. Used sparingly, such structures lend speech a deliberate, thoughtful quality, whereas overuse can make a speaker sound rehearsed or theatrical.",
+    "text_uz": "Wh-cleft gapni ikkiga bo'lib, asosiy ma'lumotni oxiriga qoldiradi: what I need is more time, all I want is some quiet. Ular muzokara va oydinlashtirishda foydali, chunki aynan nima muhimligini ko'rsatadi va talablarni suhbat ritmi bilan yumshatadi. What happened was that bilan boshlanuvchi pseudo-cleftlar hikoyada keng uchraydi, teskari shakllar, masalan more time is what I need, ta'kidni boshiga ko'chiradi. Meni tashvishga solayotgani xarajat emas, balki kechikish, va biz qilishimiz kerak bo'lgan narsa hamma narsadan oldin real jadvalga kelishib olishdir. Kam ishlatilganda bunday tuzilmalar nutqqa o'ylangan, mulohazali tus beradi, haddan tashqari ko'p ishlatilganda esa so'zlovchi tayyorlab kelgandek yoki teatrdagidek ko'rinishi mumkin.",
+    "key_vocabulary": [
+      "conversational rhythm",
+      "pseudo-clefts",
+      "reversed forms"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Wh-clefts in everyday talk."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What do wh-clefts do?",
+        "answer": "Save the key information for the end."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Where are pseudo-clefts common?",
+        "answer": "In narration."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p02.zip",
+      "file": "C1_U04_L02_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 5 wh-cleft sentences about your needs and plans.",
+    "model_answer": "What I need is more time. All I want is some peace. What happened was that the power failed. What I'll do is call you today. More time is what I need.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "What I need more time.",
+      "What happened that the power failed."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U04_L02_MC1",
+        "q": "What I need ___ more time.",
+        "options": [
+          "does",
+          "has",
+          "is",
+          "are"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "is."
+      },
+      {
+        "id": "C1_U04_L02_MC2",
+        "q": "___ happened was that the power failed.",
+        "options": [
+          "That",
+          "Which",
+          "Who",
+          "What"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "What."
+      },
+      {
+        "id": "C1_U04_L02_MC3",
+        "q": "All I want ___ some peace.",
+        "options": [
+          "is",
+          "has",
+          "does",
+          "to"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "is."
+      },
+      {
+        "id": "C1_U04_L02_MC4",
+        "q": "What I'll do ___ call you.",
+        "options": [
+          "are",
+          "is",
+          "does to",
+          "has"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "is."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U04_L02_FB1",
+        "sentence": "What I need ____ more time. (be)",
+        "answer": "is",
+        "explanation_uz": "is."
+      },
+      {
+        "id": "C1_U04_L02_FB2",
+        "sentence": "What ____ was that it failed. (happen)",
+        "answer": "happened",
+        "explanation_uz": "happened."
+      },
+      {
+        "id": "C1_U04_L02_FB3",
+        "sentence": "____ I want is peace. (all)",
+        "answer": "All",
+        "explanation_uz": "All."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U04_L02_SB1",
+        "words": [
+          "What",
+          "I",
+          "need",
+          "is",
+          "more",
+          "time",
+          "."
+        ],
+        "answer": "What I need is more time.",
+        "explanation_uz": "wh-cleft"
+      },
+      {
+        "id": "C1_U04_L02_SB2",
+        "words": [
+          "All",
+          "I",
+          "want",
+          "is",
+          "some",
+          "peace",
+          "."
+        ],
+        "answer": "All I want is some peace.",
+        "explanation_uz": "all"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U04_L02_TR1",
+        "direction": "en-uz",
+        "source": "What I need is more time.",
+        "answer": "Menga kerakli narsa — ko'proq vaqt."
+      },
+      {
+        "id": "C1_U04_L02_TR2",
+        "direction": "uz-en",
+        "source": "Bo'lgan narsa shuki, elektr o'chdi.",
+        "answer": "What happened was that the power failed."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U04_L02_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U04_L02_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U04_L02_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "What I need is more time."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U04_L02_RP1",
+      "scenario": "Clarification",
+      "ai_role": "Manager",
+      "learner_role": "You",
+      "goal": "Clarify needs",
+      "useful_expressions": [
+        "what I need is",
+        "all I want is",
+        "what confused me"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U04_L02_RP2",
+      "scenario": "Clarification",
+      "ai_role": "Employee",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "what I meant was",
+        "what I'll do is",
+        "exactly"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "polite"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "essential",
+      "priority",
+      "genuine",
+      "intention",
+      "misunderstand",
+      "clarify",
+      "crucial",
+      "assume",
+      "overlook",
+      "deserve",
+      "frustrate",
+      "persist",
+      "outcome",
+      "tact"
+    ],
+    "main_grammar": "wh-clefts.",
+    "useful_expressions": [
+      "What I need is ...",
+      "All I want is ...",
+      "What happened was that ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

@@ -1,0 +1,713 @@
+{
+  "lesson_id": "A2_U01_L02",
+  "level": "A2",
+  "unit_id": "A2_U01",
+  "lesson_number": 2,
+  "title_en": "What Are You Doing Right Now?",
+  "title_uz": "Hozir nima qilyapsiz?",
+  "duration_minutes": 12,
+  "topic": "Present Continuous for now",
+  "learning_objectives": [
+    {
+      "en": "Review and use: present continuous for now",
+      "uz": "Takrorlash va qo'llash: present continuous for now"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your A1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "A2_U01_L01"
+  ],
+  "communication_outcome": "You can handle a real-life situation: present continuous for now.",
+  "vocabulary": [
+    {
+      "vocab_id": "A2_U01_L02_V01",
+      "en": "at the moment",
+      "ipa": "/æt ðə ˈməʊmənt/",
+      "pronunciation_uz": "et dhe moument",
+      "uz": "hozir",
+      "part_of_speech": "phrase",
+      "level": "A2",
+      "topic": "Present Continuous for now",
+      "example_en": "I'm busy at the moment.",
+      "example_uz": "Hozir bandman.",
+      "collocations": "busy at the moment",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U01_L02_V02",
+      "en": "wait",
+      "ipa": "/weɪt/",
+      "pronunciation_uz": "weyt",
+      "uz": "kutmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Present Continuous for now",
+      "example_en": "I'm waiting for you.",
+      "example_uz": "Men sizni kutyapman.",
+      "collocations": "wait for",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U01_L02_V03",
+      "en": "cook",
+      "ipa": "/kʊk/",
+      "pronunciation_uz": "kuk",
+      "uz": "pishirmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Present Continuous for now",
+      "example_en": "He's cooking dinner.",
+      "example_uz": "U kechki ovqat pishiryapti.",
+      "collocations": "cook dinner",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U01_L02_V04",
+      "en": "listen",
+      "ipa": "/ˈlɪsn/",
+      "pronunciation_uz": "lisn",
+      "uz": "tinglamoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Present Continuous for now",
+      "example_en": "I'm listening to music.",
+      "example_uz": "Men musiqa tinglayapman.",
+      "collocations": "listen to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U01_L02_V05",
+      "en": "watch",
+      "ipa": "/wɒtʃ/",
+      "pronunciation_uz": "woch",
+      "uz": "tomosha qilmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Present Continuous for now",
+      "example_en": "They're watching a film.",
+      "example_uz": "Ular film ko'ryapti.",
+      "collocations": "watch TV",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U01_L02_V06",
+      "en": "rain",
+      "ipa": "/reɪn/",
+      "pronunciation_uz": "reyn",
+      "uz": "yomg'ir yog'moq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Present Continuous for now",
+      "example_en": "It's raining today.",
+      "example_uz": "Bugun yomg'ir yog'yapti.",
+      "collocations": "heavy rain",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U01_L02_V07",
+      "en": "talk",
+      "ipa": "/tɔːk/",
+      "pronunciation_uz": "took",
+      "uz": "gaplashmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Present Continuous for now",
+      "example_en": "She's talking to a friend.",
+      "example_uz": "U do'sti bilan gaplashyapti.",
+      "collocations": "talk about",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U01_L02_V08",
+      "en": "write",
+      "ipa": "/raɪt/",
+      "pronunciation_uz": "rayt",
+      "uz": "yozmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Present Continuous for now",
+      "example_en": "I'm writing an email.",
+      "example_uz": "Men xat yozyapman.",
+      "collocations": "write a letter",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U01_L02_V09",
+      "en": "busy",
+      "ipa": "/ˈbɪzi/",
+      "pronunciation_uz": "bizi",
+      "uz": "band",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Present Continuous for now",
+      "example_en": "I'm very busy today.",
+      "example_uz": "Bugun juda bandman.",
+      "collocations": "a busy day",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U01_L02_V10",
+      "en": "outside",
+      "ipa": "/ˌaʊtˈsaɪd/",
+      "pronunciation_uz": "autsayd",
+      "uz": "tashqarida",
+      "part_of_speech": "adverb",
+      "level": "A2",
+      "topic": "Present Continuous for now",
+      "example_en": "The children are playing outside.",
+      "example_uz": "Bolalar tashqarida o'ynayapti.",
+      "collocations": "wait outside",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two friends talk on the phone and describe what they are doing.",
+    "context_uz": "Ikki do'st telefonda gaplashib, nima qilayotganini aytadi.",
+    "speakers": [
+      {
+        "name": "Ali",
+        "role": "friend"
+      },
+      {
+        "name": "Sara",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Ali",
+        "en": "Hi, Sara. Are you busy at the moment?",
+        "uz": "Salom, Sara. Hozir bandmisiz?"
+      },
+      {
+        "line": 2,
+        "speaker": "Sara",
+        "en": "A little. I'm cooking dinner and my brother is watching TV.",
+        "uz": "Biroz. Men kechki ovqat pishiryapman, akam esa televizor ko'ryapti."
+      },
+      {
+        "line": 3,
+        "speaker": "Ali",
+        "en": "What are the children doing?",
+        "uz": "Bolalar nima qilyapti?"
+      },
+      {
+        "line": 4,
+        "speaker": "Sara",
+        "en": "They're playing outside. It isn't raining today.",
+        "uz": "Ular tashqarida o'ynayapti. Bugun yomg'ir yog'mayapti."
+      },
+      {
+        "line": 5,
+        "speaker": "Ali",
+        "en": "Good. I'm waiting for the bus, so I'm calling you.",
+        "uz": "Yaxshi. Men avtobus kutyapman, shuning uchun sizga qo'ng'iroq qilyapman."
+      },
+      {
+        "line": 6,
+        "speaker": "Sara",
+        "en": "Are you coming for dinner? I'm making your favourite soup.",
+        "uz": "Kechki ovqatga kelasizmi? Sevimli sho'rvangizni pishiryapman."
+      }
+    ],
+    "key_expressions": [
+      "What are you doing?",
+      "I'm cooking dinner.",
+      "It isn't raining."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is Sara doing?",
+        "answer": "Cooking dinner."
+      },
+      {
+        "q": "Where are the children?",
+        "answer": "Outside."
+      },
+      {
+        "q": "What is Ali waiting for?",
+        "answer": "The bus."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A2_G002",
+      "pattern": "am/is/are + verb-ing; now, at the moment, today",
+      "explanation_uz": "Present Continuous hozir yoki shu kunlarda sodir bo'layotgan ishni bildiradi: I'm reading. She's cooking dinner. They're working today. Inkor: I'm not working. Savol: Are you listening? What is he doing? Imlo: make-making, run-running, study-studying.",
+      "forms": {
+        "positive": "I'm reading. She's cooking.",
+        "negative": "He isn't sleeping. We aren't working today.",
+        "question": "What are you doing? Is it raining?"
+      },
+      "examples": [
+        {
+          "en": "I'm waiting for the bus.",
+          "uz": "Men avtobusni kutyapman."
+        },
+        {
+          "en": "She's talking on the phone.",
+          "uz": "U telefonda gaplashyapti."
+        },
+        {
+          "en": "What are you doing?",
+          "uz": "Nima qilyapsiz?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I reading now.",
+          "correct": "I'm reading now.",
+          "note_uz": "am + fe'l-ing."
+        },
+        {
+          "incorrect": "She is cook.",
+          "correct": "She is cooking.",
+          "note_uz": "is dan keyin -ing."
+        },
+        {
+          "incorrect": "He is runing.",
+          "correct": "He is running.",
+          "note_uz": "run - running (n ikkilanadi)."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "is / she / cooking / now",
+          "answer": "She is cooking now."
+        },
+        {
+          "prompt": "are / what / doing / you",
+          "answer": "What are you doing?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: What are you doing? B: I'm writing an email to my boss. A: Is your sister helping you? B: No, she isn't. She's talking on the phone. A: And what's the weather like? B: It's raining, so we're staying at home.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A2_audio_p01.zip",
+      "file": "A2_U01_L02_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What is B writing?",
+        "options": [
+          "A book",
+          "A text",
+          "An email",
+          "A letter"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "an email."
+      },
+      {
+        "q": "What is the sister doing?",
+        "options": [
+          "Helping",
+          "Sleeping",
+          "Cooking",
+          "Talking on the phone"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "talking on the phone."
+      },
+      {
+        "q": "Why are they at home?",
+        "options": [
+          "It's raining",
+          "They're busy",
+          "They're ill",
+          "It's late"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "it's raining."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "I'm waiting for the bus.",
+        "uz": "Men avtobusni kutyapman."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Hi, Sara. Are you busy at the moment?",
+      "What are you doing?",
+      "I'm cooking dinner."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What is Sara doing?",
+        "model_answer": "Cooking dinner."
+      },
+      {
+        "q": "Where are the children?",
+        "model_answer": "Outside."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: describe what is happening now"
+  },
+  "reading": {
+    "title": "A Busy Evening",
+    "text_en": "It's seven o'clock and the whole family is busy. Dad is cooking dinner in the kitchen. Mum is talking on the phone. The children aren't watching TV. They are doing their homework. Outside it's raining and everybody is staying at home. Grandma is sitting in the living room and she is reading a book. The cat is sleeping next to her on the sofa. Soon Dad is going to call everybody to the table, and the family will eat dinner together.",
+    "text_uz": "Soat yetti va butun oila band. Dada oshxonada kechki ovqat pishiryapti. Oyi telefonda gaplashyapti. Bolalar televizor ko'rmayapti. Ular uy vazifasini qilyapti. Tashqarida yomg'ir yog'yapti va hamma uyda. Buvim mehmonxonada o'tirib, kitob o'qiyapti. Mushuk uning yonida divanda uxlayapti. Tez orada dadam hammani dasturxonga chaqiradi va oila birga kechki ovqat yeydi.",
+    "key_vocabulary": [
+      "kitchen",
+      "homework",
+      "everybody"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A family evening."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What is Dad doing?",
+        "answer": "Cooking dinner."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What are the children doing?",
+        "answer": "Their homework."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A2_reading_v2_p01.zip",
+      "file": "A2_U01_L02_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Describe what is happening around you now (6 sentences).",
+    "model_answer": "I'm sitting in my room. I'm writing this text. My mother is cooking. My brother isn't studying. He is playing a game. It's raining outside.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "I reading now.",
+      "She is cook."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A2_U01_L02_MC1",
+        "q": "I ___ a book now.",
+        "options": [
+          "read",
+          "to read",
+          "am reading",
+          "reads"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "am reading."
+      },
+      {
+        "id": "A2_U01_L02_MC2",
+        "q": "She ___ working today.",
+        "options": [
+          "doesn't",
+          "not",
+          "don't",
+          "isn't"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "isn't working."
+      },
+      {
+        "id": "A2_U01_L02_MC3",
+        "q": "What ___ they doing?",
+        "options": [
+          "are",
+          "is",
+          "does",
+          "do"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "are they."
+      },
+      {
+        "id": "A2_U01_L02_MC4",
+        "q": "It is ___ outside.",
+        "options": [
+          "rains",
+          "raining",
+          "rain",
+          "to rain"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "is raining."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A2_U01_L02_FB1",
+        "sentence": "I am ____ for the bus.",
+        "answer": "waiting",
+        "explanation_uz": "waiting."
+      },
+      {
+        "id": "A2_U01_L02_FB2",
+        "sentence": "She is ____ dinner.",
+        "answer": "cooking",
+        "explanation_uz": "cooking."
+      },
+      {
+        "id": "A2_U01_L02_FB3",
+        "sentence": "They ____ playing outside.",
+        "answer": "are",
+        "explanation_uz": "are playing."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A2_U01_L02_SB1",
+        "words": [
+          "I",
+          "am",
+          "cooking",
+          "dinner",
+          "."
+        ],
+        "answer": "I am cooking dinner.",
+        "explanation_uz": "am + -ing"
+      },
+      {
+        "id": "A2_U01_L02_SB2",
+        "words": [
+          "What",
+          "are",
+          "you",
+          "doing",
+          "?"
+        ],
+        "answer": "What are you doing?",
+        "explanation_uz": "What are you doing?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A2_U01_L02_TR1",
+        "direction": "en-uz",
+        "source": "She's talking on the phone.",
+        "answer": "U telefonda gaplashyapti."
+      },
+      {
+        "id": "A2_U01_L02_TR2",
+        "direction": "uz-en",
+        "source": "Hozir yomg'ir yog'yapti.",
+        "answer": "It's raining now."
+      }
+    ],
+    "listening_task": {
+      "id": "A2_U01_L02_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "A2_U01_L02_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "A2_U01_L02_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "I'm sitting in my room."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A2_U01_L02_RP1",
+      "scenario": "Call",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Say what you're doing",
+      "useful_expressions": [
+        "I'm ...-ing",
+        "My brother is ...-ing",
+        "It's raining."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "said 3 actions",
+        "used be + -ing"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A2_U01_L02_RP2",
+      "scenario": "Check",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Ask what others do",
+      "useful_expressions": [
+        "What are you doing?",
+        "Are they ...-ing?",
+        "Is it ...?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 2 questions",
+        "used correct be"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "at the moment",
+      "wait",
+      "cook",
+      "listen",
+      "watch",
+      "rain",
+      "talk",
+      "write",
+      "busy",
+      "outside"
+    ],
+    "main_grammar": "Present Continuous: am/is/are + -ing; not; questions.",
+    "useful_expressions": [
+      "What are you doing?",
+      "I'm cooking dinner.",
+      "It isn't raining."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

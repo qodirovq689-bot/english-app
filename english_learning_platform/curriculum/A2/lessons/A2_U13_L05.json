@@ -1,0 +1,751 @@
+{
+  "lesson_id": "A2_U13_L05",
+  "level": "A2",
+  "unit_id": "A2_U13",
+  "lesson_number": 5,
+  "title_en": "How Long Have You Had It?",
+  "title_uz": "Unga qancha vaqtdan beri egasiz?",
+  "duration_minutes": 12,
+  "topic": "for and since",
+  "learning_objectives": [
+    {
+      "en": "Review and use: for and since",
+      "uz": "Takrorlash va qo'llash: for and since"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your A1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "A2_U13_L04"
+  ],
+  "communication_outcome": "You can handle a real-life situation: for and since.",
+  "vocabulary": [
+    {
+      "vocab_id": "A2_U13_L05_V01",
+      "en": "since",
+      "ipa": "/sɪns/",
+      "pronunciation_uz": "sins",
+      "uz": "...dan beri",
+      "part_of_speech": "preposition",
+      "level": "A2",
+      "topic": "for and since",
+      "example_en": "I've waited since noon.",
+      "example_uz": "Peshindan beri kutyapman.",
+      "collocations": "since Monday",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U13_L05_V02",
+      "en": "for",
+      "ipa": "/fɔː/",
+      "pronunciation_uz": "foo",
+      "uz": "davomida",
+      "part_of_speech": "preposition",
+      "level": "A2",
+      "topic": "for and since",
+      "example_en": "I've lived here for years.",
+      "example_uz": "Bu yerda yillar davomida yashayman.",
+      "collocations": "for a week",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U13_L05_V03",
+      "en": "long",
+      "ipa": "/lɒŋ/",
+      "pronunciation_uz": "long",
+      "uz": "uzoq",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "for and since",
+      "example_en": "How long have you waited?",
+      "example_uz": "Qancha vaqt kutdingiz?",
+      "collocations": "how long",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U13_L05_V04",
+      "en": "own",
+      "ipa": "/əʊn/",
+      "pronunciation_uz": "oun",
+      "uz": "egalik qilmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "for and since",
+      "example_en": "I've owned it for a year.",
+      "example_uz": "Unga bir yildan beri egaman.",
+      "collocations": "own a car",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U13_L05_V05",
+      "en": "know",
+      "ipa": "/nəʊ/",
+      "pronunciation_uz": "nou",
+      "uz": "bilmoq, tanimoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "for and since",
+      "example_en": "I've known her for years.",
+      "example_uz": "Uni yillardan beri taniyman.",
+      "collocations": "know someone",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U13_L05_V06",
+      "en": "live",
+      "ipa": "/lɪv/",
+      "pronunciation_uz": "liv",
+      "uz": "yashamoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "for and since",
+      "example_en": "I've lived here since May.",
+      "example_uz": "May oyidan beri bu yerda yashayman.",
+      "collocations": "live in",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U13_L05_V07",
+      "en": "work",
+      "ipa": "/wɜːk/",
+      "pronunciation_uz": "vork",
+      "uz": "ishlamoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "for and since",
+      "example_en": "He has worked here for ten years.",
+      "example_uz": "U bu yerda o'n yildan beri ishlaydi.",
+      "collocations": "work for",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U13_L05_V08",
+      "en": "married",
+      "ipa": "/ˈmærid/",
+      "pronunciation_uz": "merid",
+      "uz": "uylangan",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "for and since",
+      "example_en": "They've been married for five years.",
+      "example_uz": "Ular besh yildan beri turmush qurgan.",
+      "collocations": "get married",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U13_L05_V09",
+      "en": "friends",
+      "ipa": "/frendz/",
+      "pronunciation_uz": "frendz",
+      "uz": "do'stlar",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "for and since",
+      "example_en": "We've been friends since school.",
+      "example_uz": "Maktabdan beri do'stmiz.",
+      "collocations": "close friends",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U13_L05_V10",
+      "en": "a few",
+      "ipa": "/ə fjuː/",
+      "pronunciation_uz": "e fyu",
+      "uz": "bir necha",
+      "part_of_speech": "determiner",
+      "level": "A2",
+      "topic": "for and since",
+      "example_en": "I've had it a few days.",
+      "example_uz": "U menda bir necha kun.",
+      "collocations": "a few weeks",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U13_L05_V11",
+      "en": "since then",
+      "ipa": "/sɪns ðen/",
+      "pronunciation_uz": "sins dhen",
+      "uz": "o'shandan beri",
+      "part_of_speech": "phrase",
+      "level": "A2",
+      "topic": "for and since",
+      "example_en": "I've used it since then.",
+      "example_uz": "O'shandan beri foydalanaman.",
+      "collocations": "ever since",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U13_L05_V12",
+      "en": "recently",
+      "ipa": "/ˈriːsntli/",
+      "pronunciation_uz": "riisntli",
+      "uz": "yaqinda",
+      "part_of_speech": "adverb",
+      "level": "A2",
+      "topic": "for and since",
+      "example_en": "I've recently bought it.",
+      "example_uz": "Yaqinda sotib oldim.",
+      "collocations": "until recently",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A seller asks a customer about an old laptop.",
+    "context_uz": "Sotuvchi mijozdan eski noutbuk haqida so'raydi.",
+    "speakers": [
+      {
+        "name": "Seller",
+        "role": "seller"
+      },
+      {
+        "name": "Ken",
+        "role": "customer"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Seller",
+        "en": "How long have you had this laptop, Ken?",
+        "uz": "Bu noutbuk sizda qancha vaqtdan beri, Ken?"
+      },
+      {
+        "line": 2,
+        "speaker": "Ken",
+        "en": "I've had it for four years. I bought it in 2022.",
+        "uz": "To'rt yildan beri. 2022-yilda sotib olganman."
+      },
+      {
+        "line": 3,
+        "speaker": "Seller",
+        "en": "Has it worked well?",
+        "uz": "Yaxshi ishladimi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Ken",
+        "en": "Yes, but it hasn't worked properly since last month.",
+        "uz": "Ha, lekin o'tgan oydan beri to'g'ri ishlamayapti."
+      },
+      {
+        "line": 5,
+        "speaker": "Seller",
+        "en": "How long have you used this brand?",
+        "uz": "Bu brenddan qancha vaqtdan beri foydalanasiz?"
+      },
+      {
+        "line": 6,
+        "speaker": "Ken",
+        "en": "For about ten years. I've known the company since I was a student.",
+        "uz": "Taxminan o'n yildan beri. Kompaniyani talaba paytimdan beri bilaman."
+      }
+    ],
+    "key_expressions": [
+      "How long have you had it?",
+      "I've had it for four years.",
+      "It hasn't worked since last month."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "How long has Ken had the laptop?",
+        "answer": "Four years."
+      },
+      {
+        "q": "Since when hasn't it worked?",
+        "answer": "Since last month."
+      },
+      {
+        "q": "How long has he used the brand?",
+        "answer": "About ten years."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A2_G101",
+      "pattern": "How long have you ...? for + period, since + starting point (since 2020, since Monday).",
+      "explanation_uz": "Davomiylik: How long have you had this phone? I've had it for two years. / since 2022. for + muddat (for three days, for a year). since + boshlanish nuqtasi (since Monday, since 2020, since I was ten). Holat fe'llari bilan: have, know, live, work.",
+      "forms": {
+        "positive": "I've had it for two years. I've lived here since 2020.",
+        "negative": "I haven't used it since Monday.",
+        "question": "How long have you had it? How long has she worked here?"
+      },
+      "examples": [
+        {
+          "en": "I've had this phone for two years.",
+          "uz": "Bu telefon menda ikki yildan beri bor."
+        },
+        {
+          "en": "She has worked here since 2019.",
+          "uz": "U bu yerda 2019-yildan beri ishlaydi."
+        },
+        {
+          "en": "How long have you known him?",
+          "uz": "Uni qancha vaqtdan beri bilasiz?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I have it since two years.",
+          "correct": "I've had it for two years.",
+          "note_uz": "for + muddat; have - had."
+        },
+        {
+          "incorrect": "I live here for 2020.",
+          "correct": "I've lived here since 2020.",
+          "note_uz": "since + nuqta."
+        },
+        {
+          "incorrect": "How long do you have it?",
+          "correct": "How long have you had it?",
+          "note_uz": "Present Perfect."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "had / I've / for / it / years / two",
+          "answer": "I've had it for two years."
+        },
+        {
+          "prompt": "since / lived / I've / here / 2020",
+          "answer": "I've lived here since 2020."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: How long have you lived here? B: Since 2019. A: Do you like it? B: Yes. I've made a lot of friends. A: How long have you known Tom? B: For three years.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A2_audio_p03.zip",
+      "file": "A2_U13_L05_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Living here?",
+        "options": [
+          "Since 2019",
+          "For 3 days",
+          "Since 2024",
+          "Never"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "since 2019."
+      },
+      {
+        "q": "Friends?",
+        "options": [
+          "None",
+          "A lot",
+          "Few",
+          "Two"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "a lot."
+      },
+      {
+        "q": "Tom?",
+        "options": [
+          "Always",
+          "5 days",
+          "3 years",
+          "1 year"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "three."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "I've had this phone for two years.",
+        "uz": "Bu telefon menda ikki yildan beri bor."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "How long have you had this laptop, Ken?",
+      "I've had it for two years.",
+      "I've lived here since 2020."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "How long has Ken had the laptop?",
+        "model_answer": "Four years."
+      },
+      {
+        "q": "Since when hasn't it worked?",
+        "model_answer": "Since last month."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: say how long something has lasted"
+  },
+  "reading": {
+    "title": "Old Friends",
+    "text_en": "Maya and I have been friends since school. We've known each other for fifteen years. She has lived in London since 2020, but we've talked online every week since then. I haven't seen her for a year, so I'm visiting her next month. We plan to visit the museums and walk along the river together. I am bringing her a small gift from Uzbekistan, and I cannot wait to see her smile again.",
+    "text_uz": "Maya va men maktabdan beri do'stmiz. Bir-birimizni o'n besh yildan beri bilamiz. U 2020-yildan beri Londonda yashaydi, lekin o'shandan beri har hafta onlayn gaplashamiz. Uni bir yildan beri ko'rmadim, shuning uchun kelasi oy borib ko'raman. Biz muzeylarga borishni va daryo bo'ylab birga sayr qilishni rejalashtiryapmiz. Unga O'zbekistondan kichik sovg'a olib boryapman va uning tabassumini yana ko'rishni sabrsizlik bilan kutyapman.",
+    "key_vocabulary": [
+      "each other",
+      "online",
+      "visiting"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Old friends."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Since when are they friends?",
+        "answer": "Since school."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Where does Maya live?",
+        "answer": "In London."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A2_reading_v2_p06.zip",
+      "file": "A2_U13_L05_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write about something you've had/known for a long time (6 sentences) with for/since.",
+    "model_answer": "I've had my bike for five years. I've lived in this city since I was born. I've known my best friend since 2015. I've studied English for two years. I haven't seen my cousin since March. I've worked here since last year.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "I have it since two years.",
+      "I live here for 2020."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A2_U13_L05_MC1",
+        "q": "I've had it ___ two years.",
+        "options": [
+          "for",
+          "from",
+          "since",
+          "in"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "for."
+      },
+      {
+        "id": "A2_U13_L05_MC2",
+        "q": "She has lived here ___ 2020.",
+        "options": [
+          "for",
+          "since",
+          "at",
+          "from"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "since."
+      },
+      {
+        "id": "A2_U13_L05_MC3",
+        "q": "How ___ have you waited?",
+        "options": [
+          "far",
+          "many",
+          "long",
+          "much"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "how long."
+      },
+      {
+        "id": "A2_U13_L05_MC4",
+        "q": "I've ___ him for years.",
+        "options": [
+          "know",
+          "knowing",
+          "knew",
+          "known"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "known."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A2_U13_L05_FB1",
+        "sentence": "I've had it ____ a year.",
+        "answer": "for",
+        "explanation_uz": "for."
+      },
+      {
+        "id": "A2_U13_L05_FB2",
+        "sentence": "I've lived here ____ 2020.",
+        "answer": "since",
+        "explanation_uz": "since."
+      },
+      {
+        "id": "A2_U13_L05_FB3",
+        "sentence": "How ____ have you known her?",
+        "answer": "long",
+        "explanation_uz": "long."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A2_U13_L05_SB1",
+        "words": [
+          "I've",
+          "had",
+          "it",
+          "for",
+          "two",
+          "years",
+          "."
+        ],
+        "answer": "I've had it for two years.",
+        "explanation_uz": "for + period"
+      },
+      {
+        "id": "A2_U13_L05_SB2",
+        "words": [
+          "How",
+          "long",
+          "have",
+          "you",
+          "lived",
+          "here",
+          "?"
+        ],
+        "answer": "How long have you lived here?",
+        "explanation_uz": "How long have you + p.p."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A2_U13_L05_TR1",
+        "direction": "en-uz",
+        "source": "I've known her since school.",
+        "answer": "Uni maktabdan beri bilaman."
+      },
+      {
+        "id": "A2_U13_L05_TR2",
+        "direction": "uz-en",
+        "source": "U besh yildan beri bu yerda ishlaydi.",
+        "answer": "She has worked here for five years."
+      }
+    ],
+    "listening_task": {
+      "id": "A2_U13_L05_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "A2_U13_L05_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "A2_U13_L05_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "I've had my bike for five years."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A2_U13_L05_RP1",
+      "scenario": "Shop",
+      "ai_role": "Seller",
+      "learner_role": "You",
+      "goal": "Talk about how long you've had something",
+      "useful_expressions": [
+        "How long have you ...?",
+        "I've had it for ...",
+        "since ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "used for and since",
+        "asked how long"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A2_U13_L05_RP2",
+      "scenario": "Friends",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Tell how long you've known someone",
+      "useful_expressions": [
+        "We've been friends since ...",
+        "I've known ... for ...",
+        "How long ...?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "gave 2 time phrases",
+        "asked a question"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "since",
+      "for",
+      "long",
+      "own",
+      "know",
+      "live",
+      "work",
+      "married",
+      "friends",
+      "a few",
+      "since then",
+      "recently"
+    ],
+    "main_grammar": "for and since with Present Perfect.",
+    "useful_expressions": [
+      "I've had it for two years.",
+      "I've lived here since 2020.",
+      "How long have you known him?"
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

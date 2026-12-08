@@ -1,0 +1,754 @@
+{
+  "lesson_id": "B1_U07_L03",
+  "level": "B1",
+  "unit_id": "B1_U07",
+  "lesson_number": 3,
+  "title_en": "If We Miss the Flight...",
+  "title_uz": "Reysdan qolsak ...",
+  "duration_minutes": 12,
+  "topic": "Travel plans and possibilities",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: travel plans and possibilities",
+      "uz": "Grammatikani qo'llash: travel plans and possibilities"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B1_U07_L02"
+  ],
+  "communication_outcome": "You can talk and write about: travel plans and possibilities.",
+  "vocabulary": [
+    {
+      "vocab_id": "B1_U07_L03_V01",
+      "en": "flight",
+      "ipa": "/flaɪt/",
+      "pronunciation_uz": "flayt",
+      "uz": "reys",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Travel plans and possibilities",
+      "example_en": "Our flight is at nine.",
+      "example_uz": "Reysimiz to'qqizda.",
+      "collocations": "book a flight",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U07_L03_V02",
+      "en": "boarding pass",
+      "ipa": "/ˈbɔːdɪŋ pɑːs/",
+      "pronunciation_uz": "booding paas",
+      "uz": "chiqish kartasi",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Travel plans and possibilities",
+      "example_en": "Show your boarding pass.",
+      "example_uz": "Chiqish kartangizni ko'rsating.",
+      "collocations": "a boarding pass",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U07_L03_V03",
+      "en": "customs",
+      "ipa": "/ˈkʌstəmz/",
+      "pronunciation_uz": "kastemz",
+      "uz": "bojxona",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Travel plans and possibilities",
+      "example_en": "We go through customs.",
+      "example_uz": "Biz bojxonadan o'tamiz.",
+      "collocations": "pass through customs",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U07_L03_V04",
+      "en": "insurance",
+      "ipa": "/ɪnˈʃʊərəns/",
+      "pronunciation_uz": "inshuerens",
+      "uz": "sug'urta",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Travel plans and possibilities",
+      "example_en": "Get travel insurance.",
+      "example_uz": "Sayohat sug'urtasini oling.",
+      "collocations": "travel insurance",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U07_L03_V05",
+      "en": "passport",
+      "ipa": "/ˈpɑːspɔːt/",
+      "pronunciation_uz": "paaspoot",
+      "uz": "pasport",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Travel plans and possibilities",
+      "example_en": "Don't lose your passport.",
+      "example_uz": "Pasportni yo'qotmang.",
+      "collocations": "a valid passport",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U07_L03_V06",
+      "en": "hotel",
+      "ipa": "/həʊˈtel/",
+      "pronunciation_uz": "houtel",
+      "uz": "mehmonxona",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Travel plans and possibilities",
+      "example_en": "We'll book a hotel.",
+      "example_uz": "Mehmonxona band qilamiz.",
+      "collocations": "a cheap hotel",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U07_L03_V07",
+      "en": "budget",
+      "ipa": "/ˈbʌdʒɪt/",
+      "pronunciation_uz": "badjit",
+      "uz": "byudjet",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Travel plans and possibilities",
+      "example_en": "We have a small budget.",
+      "example_uz": "Bizning byudjetimiz kichik.",
+      "collocations": "on a budget",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U07_L03_V08",
+      "en": "backup plan",
+      "ipa": "/ˈbækʌp plæn/",
+      "pronunciation_uz": "bekap plen",
+      "uz": "zaxira reja",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Travel plans and possibilities",
+      "example_en": "Have a backup plan.",
+      "example_uz": "Zaxira rejangiz bo'lsin.",
+      "collocations": "a backup plan",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U07_L03_V09",
+      "en": "delay",
+      "ipa": "/dɪˈleɪ/",
+      "pronunciation_uz": "dilei",
+      "uz": "kechikish",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Travel plans and possibilities",
+      "example_en": "If there's a delay, we'll wait.",
+      "example_uz": "Kechikish bo'lsa, kutamiz.",
+      "collocations": "a flight delay",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U07_L03_V10",
+      "en": "miss",
+      "ipa": "/mɪs/",
+      "pronunciation_uz": "mis",
+      "uz": "o'tkazib yubormoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Travel plans and possibilities",
+      "example_en": "We might miss the train.",
+      "example_uz": "Poyezdni o'tkazib yuborishimiz mumkin.",
+      "collocations": "miss a flight",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U07_L03_V11",
+      "en": "rent",
+      "ipa": "/rent/",
+      "pronunciation_uz": "rent",
+      "uz": "ijaraga olmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Travel plans and possibilities",
+      "example_en": "We could rent a car.",
+      "example_uz": "Mashina ijaraga olishimiz mumkin.",
+      "collocations": "rent a flat",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U07_L03_V12",
+      "en": "excursion",
+      "ipa": "/ɪkˈskɜːʃn/",
+      "pronunciation_uz": "ikskoshn",
+      "uz": "ekskursiya",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Travel plans and possibilities",
+      "example_en": "We might take an excursion.",
+      "example_uz": "Ekskursiyaga chiqishimiz mumkin.",
+      "collocations": "a day excursion",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A couple plans a trip and thinks about possible problems.",
+    "context_uz": "Er-xotin sayohat rejalashtirib, mumkin bo'lgan muammolarni muhokama qiladi.",
+    "speakers": [
+      {
+        "name": "Mira",
+        "role": "wife"
+      },
+      {
+        "name": "Dan",
+        "role": "husband"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Mira",
+        "en": "If we book now, we'll get cheaper tickets.",
+        "uz": "Hozir band qilsak, arzonroq chiptalar olamiz."
+      },
+      {
+        "line": 2,
+        "speaker": "Dan",
+        "en": "True. But what will we do if we miss the connecting flight?",
+        "uz": "To'g'ri. Lekin ulanuvchi reysdan qolsak nima qilamiz?"
+      },
+      {
+        "line": 3,
+        "speaker": "Mira",
+        "en": "If we miss it, we might have to wait six hours. We could have lunch at the airport.",
+        "uz": "Qolsak, olti soat kutishimiz kerak bo'lishi mumkin. Aeroportda tushlik qilishimiz mumkin."
+      },
+      {
+        "line": 4,
+        "speaker": "Dan",
+        "en": "And if the hotel is full, we may need a backup plan.",
+        "uz": "Mehmonxona to'la bo'lsa, zaxira reja kerak bo'lishi mumkin."
+      },
+      {
+        "line": 5,
+        "speaker": "Mira",
+        "en": "If that happens, we could stay with my cousin. He lives nearby.",
+        "uz": "Shunday bo'lsa, amakivachcham bilan qolishimiz mumkin. U yaqin yerda yashaydi."
+      },
+      {
+        "line": 6,
+        "speaker": "Dan",
+        "en": "Great. Let's also buy insurance. If something goes wrong, we won't lose our money.",
+        "uz": "Zo'r. Sug'urta ham olaylik. Biror narsa noto'g'ri ketsa, pulimizni yo'qotmaymiz."
+      }
+    ],
+    "key_expressions": [
+      "If we book now, we'll get cheaper tickets.",
+      "We might have to wait six hours.",
+      "We could stay with my cousin."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What if they miss the flight?",
+        "answer": "Wait six hours."
+      },
+      {
+        "q": "What if the hotel is full?",
+        "answer": "Stay with a cousin."
+      },
+      {
+        "q": "What will they buy?",
+        "answer": "Insurance."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B1_G211",
+      "pattern": "First Conditional with modals: might, could, may in the result clause",
+      "explanation_uz": "Natija bo'lagida will o'rniga might/could/may: If it rains, we might stay at home (ehtimol). If you have time, you could visit the museum. If we leave early, we may arrive before dark. Might - aniq emas, will - aniq. Savol: What will you do if you miss the flight?",
+      "forms": {
+        "positive": "If it rains, we might stay at home.",
+        "negative": "If we're late, we may not get a seat.",
+        "question": "What will you do if you miss the flight?"
+      },
+      "examples": [
+        {
+          "en": "If it rains, we might stay at home.",
+          "uz": "Yomg'ir yog'sa, ehtimol uyda qolamiz."
+        },
+        {
+          "en": "If you have time, you could visit the museum.",
+          "uz": "Vaqtingiz bo'lsa, muzeyga borishingiz mumkin."
+        },
+        {
+          "en": "If we leave early, we may arrive before dark.",
+          "uz": "Erta chiqsak, qorong'ilikdan oldin yetishimiz mumkin."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "If it rains, we might to stay.",
+          "correct": "If it rains, we might stay.",
+          "note_uz": "might + V1."
+        },
+        {
+          "incorrect": "If I will have time, I could go.",
+          "correct": "If I have time, I could go.",
+          "note_uz": "Present."
+        },
+        {
+          "incorrect": "If we're late, we may don't get a seat.",
+          "correct": "If we're late, we may not get a seat.",
+          "note_uz": "may not."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "rains / might / if / stay / it / we / home",
+          "answer": "If it rains, we might stay home."
+        },
+        {
+          "prompt": "could / time / have / you / if / go / you",
+          "answer": "If you have time, you could go."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: What will you do if the weather is bad on holiday? B: We might visit a museum. A: And if we run out of money? B: We could borrow some from my brother.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B1_audio_p02_b.zip",
+      "file": "B1_U07_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Bad weather?",
+        "options": [
+          "Hike",
+          "Beach",
+          "Museum",
+          "Sleep"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "museum."
+      },
+      {
+        "q": "No money?",
+        "options": [
+          "Steal",
+          "Cancel",
+          "Work",
+          "Borrow"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "borrow."
+      },
+      {
+        "q": "From?",
+        "options": [
+          "Brother",
+          "Bank",
+          "Friend",
+          "Boss"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "brother."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "If it rains, we might stay at home.",
+        "uz": "Yomg'ir yog'sa, ehtimol uyda qolamiz."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "If we book now, we'll get cheaper tickets.",
+      "If it rains, we might stay home.",
+      "If you have time, you could visit it."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What if they miss the flight?",
+        "model_answer": "Wait six hours."
+      },
+      {
+        "q": "What if the hotel is full?",
+        "model_answer": "Stay with a cousin."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: discuss possible travel problems"
+  },
+  "reading": {
+    "title": "Expect the Unexpected",
+    "text_en": "Experienced travellers always have a backup plan. If the flight is delayed, they might read a book or explore the airport. If they lose their passport, they will go straight to the embassy. If their hotel booking is cancelled, they could ask a local for a recommendation. They never panic, because they know that most problems have a solution. They also keep copies of their documents and some extra money in a safe place. If they stay calm and think clearly, they will usually find a solution quickly, and the problem will become just another story to tell their friends later.",
+    "text_uz": "Tajribali sayohatchilar doim zaxira rejaga ega. Reys kechiksa, kitob o'qishlari yoki aeroportni aylanishlari mumkin. Pasportni yo'qotsalar, to'g'ri elchixonaga borishadi. Mehmonxona broni bekor qilinsa, mahalliy odamdan tavsiya so'rashlari mumkin. Ular hech qachon vahimaga tushmaydi, chunki ko'p muammolarning yechimi borligini bilishadi. Ular shuningdek hujjatlarining nusxalarini va qo'shimcha pulni xavfsiz joyda saqlaydi. Agar ular xotirjam bo'lib, aniq fikrlasa, odatda yechimni tez topadi va muammo keyinchalik do'stlarga aytib beradigan yana bir hikoyaga aylanadi.",
+    "key_vocabulary": [
+      "embassy",
+      "panic",
+      "solution"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Expect the Unexpected"
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Backup plan.",
+        "answer": "Explore the airport."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Embassy.",
+        "answer": "Panic."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B1_reading_v2_p04.zip",
+      "file": "B1_U07_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 8 sentences about possible problems on a trip and what you might or could do.",
+    "model_answer": "If the flight is cancelled, we might take a train. If we miss the bus, we could take a taxi. If the hotel is full, we may stay with friends. If it rains, we could visit museums. If we run out of money, we might borrow some. If I lose my phone, I'll call from a shop. If we get lost, we could ask a local. If we are tired, we may rest at a café.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "If it rains, we might to stay.",
+      "If I will have time, I could go."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B1_U07_L03_MC1",
+        "q": "If it rains, we ___ stay home.",
+        "options": [
+          "might to",
+          "will to",
+          "might",
+          "are"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "might."
+      },
+      {
+        "id": "B1_U07_L03_MC2",
+        "q": "If you have time, you ___ visit it.",
+        "options": [
+          "could to",
+          "are",
+          "can to",
+          "could"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "could."
+      },
+      {
+        "id": "B1_U07_L03_MC3",
+        "q": "If we're late, we ___ not get a seat.",
+        "options": [
+          "may",
+          "will to",
+          "are",
+          "do"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "may."
+      },
+      {
+        "id": "B1_U07_L03_MC4",
+        "q": "If we miss it, we ___ wait six hours.",
+        "options": [
+          "have might",
+          "might have to",
+          "might to",
+          "can't"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "might have to."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B1_U07_L03_FB1",
+        "sentence": "If it rains, we ____ stay home.",
+        "answer": "might",
+        "explanation_uz": "might."
+      },
+      {
+        "id": "B1_U07_L03_FB2",
+        "sentence": "You ____ visit the museum.",
+        "answer": "could",
+        "explanation_uz": "could."
+      },
+      {
+        "id": "B1_U07_L03_FB3",
+        "sentence": "We ____ not get a seat.",
+        "answer": "may",
+        "explanation_uz": "may."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B1_U07_L03_SB1",
+        "words": [
+          "If",
+          "it",
+          "rains",
+          "we",
+          "might",
+          "stay",
+          "home",
+          "."
+        ],
+        "answer": "If it rains we might stay home.",
+        "explanation_uz": "might"
+      },
+      {
+        "id": "B1_U07_L03_SB2",
+        "words": [
+          "If",
+          "you",
+          "have",
+          "time",
+          "you",
+          "could",
+          "visit",
+          "it",
+          "."
+        ],
+        "answer": "If you have time you could visit it.",
+        "explanation_uz": "could"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B1_U07_L03_TR1",
+        "direction": "en-uz",
+        "source": "We need a backup plan.",
+        "answer": "Bizga zaxira reja kerak."
+      },
+      {
+        "id": "B1_U07_L03_TR2",
+        "direction": "uz-en",
+        "source": "Reysdan qolsak, kutamiz.",
+        "answer": "If we miss the flight, we'll wait."
+      }
+    ],
+    "listening_task": {
+      "id": "B1_U07_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B1_U07_L03_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B1_U07_L03_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "If the flight is cancelled, we might take a train."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B1_U07_L03_RP1",
+      "scenario": "Home",
+      "ai_role": "Partner",
+      "learner_role": "You",
+      "goal": "Plan a trip",
+      "useful_expressions": [
+        "If we ..., we'll ...",
+        "We might ...",
+        "What if ...?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 conditionals",
+        "backup plan"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B1_U07_L03_RP2",
+      "scenario": "Agency",
+      "ai_role": "Agent",
+      "learner_role": "You",
+      "goal": "Discuss problems",
+      "useful_expressions": [
+        "What happens if ...?",
+        "You could ...",
+        "We might ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "2 questions",
+        "advice"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "flight",
+      "boarding pass",
+      "customs",
+      "insurance",
+      "passport",
+      "hotel",
+      "budget",
+      "backup plan",
+      "delay",
+      "miss",
+      "rent",
+      "excursion"
+    ],
+    "main_grammar": "First Conditional with might/could/may.",
+    "useful_expressions": [
+      "If it rains, we might stay home.",
+      "If you have time, you could visit it.",
+      "If we miss it, we might wait."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

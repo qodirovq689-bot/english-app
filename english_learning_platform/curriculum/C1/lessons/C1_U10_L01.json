@@ -1,0 +1,758 @@
+{
+  "lesson_id": "C1_U10_L01",
+  "level": "C1",
+  "unit_id": "C1_U10",
+  "lesson_number": 1,
+  "title_en": "Formal vs Informal",
+  "title_uz": "Rasmiy va norasmiy uslub",
+  "duration_minutes": 12,
+  "topic": "formal and informal register",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: formal and informal register",
+      "uz": "Grammatikani qo'llash: formal and informal register"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U09_L08"
+  ],
+  "communication_outcome": "You can talk and write about: formal and informal register.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U10_L01_V01",
+      "en": "register",
+      "ipa": "/ˈredʒɪstə/",
+      "pronunciation_uz": "rejiste",
+      "uz": "uslub darajasi",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "formal and informal register",
+      "example_en": "A formal register.",
+      "example_uz": "Rasmiy uslub.",
+      "collocations": "shift register",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U10_L01_V02",
+      "en": "formal",
+      "ipa": "/ˈfɔːml/",
+      "pronunciation_uz": "foomel",
+      "uz": "rasmiy",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "formal and informal register",
+      "example_en": "Formal language.",
+      "example_uz": "Rasmiy til.",
+      "collocations": "formal tone",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U10_L01_V03",
+      "en": "colloquial",
+      "ipa": "/kəˈləʊkwiəl/",
+      "pronunciation_uz": "kelokviel",
+      "uz": "so'zlashuv",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "formal and informal register",
+      "example_en": "Colloquial speech.",
+      "example_uz": "So'zlashuv nutqi.",
+      "collocations": "colloquial expression",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U10_L01_V04",
+      "en": "assist",
+      "ipa": "/əˈsɪst/",
+      "pronunciation_uz": "esist",
+      "uz": "yordam bermoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "formal and informal register",
+      "example_en": "Assist customers.",
+      "example_uz": "Mijozlarga yordam bermoq.",
+      "collocations": "assist with",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U10_L01_V05",
+      "en": "purchase",
+      "ipa": "/ˈpɜːtʃəs/",
+      "pronunciation_uz": "peechis",
+      "uz": "sotib olmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "formal and informal register",
+      "example_en": "Purchase goods.",
+      "example_uz": "Tovar sotib olmoq.",
+      "collocations": "purchase online",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U10_L01_V06",
+      "en": "commence",
+      "ipa": "/kəˈmens/",
+      "pronunciation_uz": "kemens",
+      "uz": "boshlamoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "formal and informal register",
+      "example_en": "Commence work.",
+      "example_uz": "Ishni boshlamoq.",
+      "collocations": "commence proceedings",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U10_L01_V07",
+      "en": "anticipate",
+      "ipa": "/ænˈtɪsɪpeɪt/",
+      "pronunciation_uz": "antisipeyt",
+      "uz": "kutmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "formal and informal register",
+      "example_en": "Anticipate problems.",
+      "example_uz": "Muammolarni kutmoq.",
+      "collocations": "anticipate delays",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U10_L01_V08",
+      "en": "regarding",
+      "ipa": "/rɪˈɡɑːdɪŋ/",
+      "pronunciation_uz": "rigaading",
+      "uz": "haqida",
+      "part_of_speech": "preposition",
+      "level": "C1",
+      "topic": "formal and informal register",
+      "example_en": "Regarding your letter.",
+      "example_uz": "Xatingiz haqida.",
+      "collocations": "regarding the matter",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U10_L01_V09",
+      "en": "inform",
+      "ipa": "/ɪnˈfɔːm/",
+      "pronunciation_uz": "infoom",
+      "uz": "xabardor qilmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "formal and informal register",
+      "example_en": "Inform the client.",
+      "example_uz": "Mijozni xabardor qilmoq.",
+      "collocations": "inform you that",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U10_L01_V10",
+      "en": "slang",
+      "ipa": "/slæŋ/",
+      "pronunciation_uz": "sleng",
+      "uz": "jargon",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "formal and informal register",
+      "example_en": "Avoid slang.",
+      "example_uz": "Jargondan qoching.",
+      "collocations": "use slang",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U10_L01_V11",
+      "en": "tone",
+      "ipa": "/təʊn/",
+      "pronunciation_uz": "toun",
+      "uz": "ohang",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "formal and informal register",
+      "example_en": "A polite tone.",
+      "example_uz": "Xushmuomala ohang.",
+      "collocations": "set the tone",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U10_L01_V12",
+      "en": "audience",
+      "ipa": "/ˈɔːdiəns/",
+      "pronunciation_uz": "oodiens",
+      "uz": "auditoriya",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "formal and informal register",
+      "example_en": "Know your audience.",
+      "example_uz": "Auditoriyangizni biling.",
+      "collocations": "target audience",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two colleagues rewrite a message for a client.",
+    "context_uz": "Ikki hamkasb xabarni mijoz uchun qayta yozadi.",
+    "speakers": [
+      {
+        "name": "Pam",
+        "role": "assistant"
+      },
+      {
+        "name": "Lee",
+        "role": "manager"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Pam",
+        "en": "I wrote: We're gonna sort it out ASAP.",
+        "uz": "Men yozdim: Biz buni tezda hal qilamiz."
+      },
+      {
+        "line": 2,
+        "speaker": "Lee",
+        "en": "That's too colloquial for a client. Use formal language.",
+        "uz": "Bu mijoz uchun juda so'zlashuv. Rasmiy tilni ishlating."
+      },
+      {
+        "line": 3,
+        "speaker": "Pam",
+        "en": "How about: We shall resolve the matter promptly?",
+        "uz": "Qanday: Masalani tez hal qilamiz?"
+      },
+      {
+        "line": 4,
+        "speaker": "Lee",
+        "en": "Better. And replace get back to you with respond.",
+        "uz": "Yaxshiroq. Va get back to you ni respond bilan almashtiring."
+      },
+      {
+        "line": 5,
+        "speaker": "Pam",
+        "en": "Should I start with Regarding your enquiry?",
+        "uz": "Regarding your enquiry bilan boshlaymi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Lee",
+        "en": "Yes. We do not want to sound cold, though.",
+        "uz": "Ha. Lekin biz sovuq eshitilishni xohlamaymiz."
+      }
+    ],
+    "key_expressions": [
+      "I wrote: We're gonna sort it out ASAP.",
+      "How about: We shall resolve the matter promptly?",
+      "Should I start with Regarding your enquiry?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What was too colloquial?",
+        "answer": "Gonna sort it out ASAP."
+      },
+      {
+        "q": "What opening is suggested?",
+        "answer": "Regarding your enquiry."
+      },
+      {
+        "q": "What should they avoid?",
+        "answer": "Sounding cold."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G617",
+      "pattern": "register choice: formal vs informal vocabulary, contractions, phrasal verbs, personal pronouns and sentence length",
+      "explanation_uz": "Rasmiy uslub: qisqartmasiz, uzunroq gaplar, aniq so'zlar (purchase, assist). Norasmiy: qisqartmalar, phrasal fe'llar (buy, help out). Uslubni auditoriya va maqsadga moslang.",
+      "forms": {
+        "positive": "We would be grateful if you could assist us.",
+        "negative": "We do not anticipate any delay.",
+        "question": "Would it be possible to reschedule the meeting?"
+      },
+      "examples": [
+        {
+          "en": "We would be grateful for your assistance.",
+          "uz": "Yordamingiz uchun minnatdor bo'lardik."
+        },
+        {
+          "en": "Can you give us a hand?",
+          "uz": "Bizga yordam bera olasizmi?"
+        },
+        {
+          "en": "We do not anticipate any delay.",
+          "uz": "Hech qanday kechikish kutmaymiz."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "We gonna assist you.",
+          "correct": "We will assist you.",
+          "note_uz": "gonna norasmiy."
+        },
+        {
+          "incorrect": "We don't anticipate delays, sir.",
+          "correct": "We do not anticipate delays.",
+          "note_uz": "rasmiyda qisqartma yo'q."
+        },
+        {
+          "incorrect": "Could you help out us?",
+          "correct": "Could you help us out?",
+          "note_uz": "phrasal ob'ekt."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "be / grateful / would / we",
+          "answer": "we would be grateful"
+        },
+        {
+          "prompt": "not / we / anticipate / do / delay",
+          "answer": "we do not anticipate delay"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "That's too colloquial for a client. Use formal language. Better. And replace get back to you with respond. Yes. We do not want to sound cold, though.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p03_a.zip",
+      "file": "C1_U10_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Problem?",
+        "options": [
+          "Too formal",
+          "Too colloquial",
+          "Too long",
+          "Too short"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "colloquial."
+      },
+      {
+        "q": "Replace?",
+        "options": [
+          "Hello",
+          "Dear",
+          "Get back to you",
+          "Thanks"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "get back."
+      },
+      {
+        "q": "Opening?",
+        "options": [
+          "Hey",
+          "Hi",
+          "Yo",
+          "Regarding"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "regarding."
+      },
+      {
+        "q": "Danger?",
+        "options": [
+          "Sounding cold",
+          "Being polite",
+          "Length",
+          "Typo"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "cold."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "We would be grateful for your assistance.",
+        "uz": "Yordamingiz uchun minnatdor bo'lardik."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "I wrote: We're gonna sort it out ASAP.",
+      "We shall ...",
+      "Regarding ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What was too colloquial?",
+        "model_answer": "Gonna sort it out ASAP."
+      },
+      {
+        "q": "What opening is suggested?",
+        "model_answer": "Regarding your enquiry."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: adapt register for a client"
+  },
+  "reading": {
+    "title": "Choosing Register",
+    "text_en": "Register is the level of formality chosen for a given audience and purpose. Formal language prefers single Latinate verbs such as assist and commence, avoids contractions and keeps personal pronouns to a minimum. Informal language uses phrasal verbs, slang and shorter sentences. Neither is better in itself, and the skill lies in recognising what each situation expects while keeping a warm, human tone. A job application, for instance, calls for a polished and respectful tone, whereas a message to a close friend would sound strangely stiff in the same language. Skilled writers therefore shift register smoothly, sometimes within a single document, according to who is reading and what response they hope to receive, and they check their draft for any word that jars with the intended mood.",
+    "text_uz": "Register — muayyan auditoriya va maqsad uchun tanlangan rasmiylik darajasi. Rasmiy til assist va commence kabi lotincha bir so'zli fe'llarni afzal ko'radi, qisqartmalardan qochadi va shaxs olmoshlarini kamaytiradi. Norasmiy til phrasal fe'llar, jargon va qisqa gaplardan foydalanadi. Hech biri o'z-o'zidan yaxshi emas, mahorat har bir vaziyat nimani kutishini bilishda, iliq tonni saqlagan holda. Masalan, ishga ariza sayqallangan va hurmatli ohangni talab qiladi, yaqin do'stga xabar esa shunday tilda g'alati rasmiy eshitiladi. Mohir yozuvchilar shuning uchun registrni, ba'zan bitta hujjat ichida ham, kim o'qishiga va qanday javob olishni umid qilishiga qarab, silliq o'zgartiradi va qoralamada kutilgan kayfiyatga zid keladigan so'z bor-yo'qligini tekshiradi.",
+    "key_vocabulary": [
+      "Latinate",
+      "purpose",
+      "warm"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Choosing register."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What is register?",
+        "answer": "Level of formality."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Is either style better in itself?",
+        "answer": "No."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p06.zip",
+      "file": "C1_U10_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 5 formal versions of informal sentences.",
+    "model_answer": "We shall resolve the matter promptly. We do not anticipate any delay. Please inform us of your decision. We would be grateful for your assistance. The meeting will commence at nine.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "We gonna assist you.",
+      "We don't anticipate delays, sir."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U10_L01_MC1",
+        "q": "We ___ the meeting at nine.",
+        "options": [
+          "get going",
+          "commence",
+          "start up",
+          "kick off to"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "formal."
+      },
+      {
+        "id": "C1_U10_L01_MC2",
+        "q": "We ___ no delay.",
+        "options": [
+          "guess up",
+          "look out",
+          "anticipate",
+          "think up"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "anticipate."
+      },
+      {
+        "id": "C1_U10_L01_MC3",
+        "q": "___ your enquiry, we reply.",
+        "options": [
+          "About",
+          "Re",
+          "On",
+          "Regarding"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "regarding."
+      },
+      {
+        "id": "C1_U10_L01_MC4",
+        "q": "Please ___ us.",
+        "options": [
+          "inform",
+          "fill",
+          "let know",
+          "tell off"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "inform."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U10_L01_FB1",
+        "sentence": "We will ____ you. (assist)",
+        "answer": "assist",
+        "explanation_uz": "assist."
+      },
+      {
+        "id": "C1_U10_L01_FB2",
+        "sentence": "The meeting will ____. (commence)",
+        "answer": "commence",
+        "explanation_uz": "commence."
+      },
+      {
+        "id": "C1_U10_L01_FB3",
+        "sentence": "____ your letter, we reply. (Regarding)",
+        "answer": "Regarding",
+        "explanation_uz": "Regarding."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U10_L01_SB1",
+        "words": [
+          "We",
+          "will",
+          "assist",
+          "you",
+          "."
+        ],
+        "answer": "We will assist you.",
+        "explanation_uz": "formal"
+      },
+      {
+        "id": "C1_U10_L01_SB2",
+        "words": [
+          "The",
+          "meeting",
+          "will",
+          "commence",
+          "."
+        ],
+        "answer": "The meeting will commence.",
+        "explanation_uz": "formal"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U10_L01_TR1",
+        "direction": "en-uz",
+        "source": "We do not anticipate any delay.",
+        "answer": "Hech qanday kechikish kutmaymiz."
+      },
+      {
+        "id": "C1_U10_L01_TR2",
+        "direction": "uz-en",
+        "source": "Yordamingiz uchun minnatdor bo'lardik.",
+        "answer": "We would be grateful for your assistance."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U10_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U10_L01_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U10_L01_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "We shall resolve the matter promptly."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U10_L01_RP1",
+      "scenario": "Office",
+      "ai_role": "Assistant",
+      "learner_role": "You",
+      "goal": "Rewrite for a client",
+      "useful_expressions": [
+        "we shall",
+        "regarding",
+        "we would be grateful"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U10_L01_RP2",
+      "scenario": "Office",
+      "ai_role": "Manager",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "better",
+        "too casual",
+        "keep it warm"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "guiding"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "register",
+      "formal",
+      "colloquial",
+      "assist",
+      "purchase",
+      "commence",
+      "anticipate",
+      "regarding",
+      "inform",
+      "slang",
+      "tone",
+      "audience"
+    ],
+    "main_grammar": "formal and informal register.",
+    "useful_expressions": [
+      "We shall ...",
+      "Regarding ...",
+      "We do not ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

@@ -1,0 +1,720 @@
+{
+  "lesson_id": "A1_U16_L01",
+  "level": "A1",
+  "unit_id": "A1_U16",
+  "lesson_number": 1,
+  "title_en": "What's the Weather Like?",
+  "title_uz": "Ob-havo qanday?",
+  "duration_minutes": 12,
+  "topic": "Weather words",
+  "learning_objectives": [
+    {
+      "en": "Name basic weather types",
+      "uz": "Asosiy ob-havo turlarini nomlash"
+    },
+    {
+      "en": "Ask What's the weather like?",
+      "uz": "What's the weather like? deb so'rash"
+    },
+    {
+      "en": "Use It's + weather adjective",
+      "uz": "It's + ob-havo sifati ishlatish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U15_L08"
+  ],
+  "communication_outcome": "You can ask about and describe the weather.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U16_L01_V01",
+      "en": "weather",
+      "ipa": "/ˈweðə/",
+      "pronunciation_uz": "vedhe",
+      "uz": "ob-havo",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Weather words",
+      "example_en": "The weather is nice.",
+      "example_uz": "Ob-havo yaxshi.",
+      "collocations": "good weather",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L01_V02",
+      "en": "sunny",
+      "ipa": "/ˈsʌni/",
+      "pronunciation_uz": "sani",
+      "uz": "quyoshli",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Weather words",
+      "example_en": "It's sunny today.",
+      "example_uz": "Bugun quyoshli.",
+      "collocations": "a sunny day",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L01_V03",
+      "en": "rainy",
+      "ipa": "/ˈreɪni/",
+      "pronunciation_uz": "reyni",
+      "uz": "yomg'irli",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Weather words",
+      "example_en": "It's rainy in spring.",
+      "example_uz": "Bahorda yomg'irli.",
+      "collocations": "a rainy day",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L01_V04",
+      "en": "cloudy",
+      "ipa": "/ˈklaʊdi/",
+      "pronunciation_uz": "klaudi",
+      "uz": "bulutli",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Weather words",
+      "example_en": "It's cloudy this morning.",
+      "example_uz": "Bugun ertalab bulutli.",
+      "collocations": "a cloudy sky",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L01_V05",
+      "en": "windy",
+      "ipa": "/ˈwɪndi/",
+      "pronunciation_uz": "vindi",
+      "uz": "shamolli",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Weather words",
+      "example_en": "It's windy outside.",
+      "example_uz": "Tashqarida shamol bor.",
+      "collocations": "very windy",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L01_V06",
+      "en": "snowy",
+      "ipa": "/ˈsnəʊi/",
+      "pronunciation_uz": "snoui",
+      "uz": "qorli",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Weather words",
+      "example_en": "It's snowy in January.",
+      "example_uz": "Yanvarda qorli.",
+      "collocations": "a snowy day",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L01_V07",
+      "en": "hot",
+      "ipa": "/hɒt/",
+      "pronunciation_uz": "xot",
+      "uz": "issiq",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Weather words",
+      "example_en": "It's hot in summer.",
+      "example_uz": "Yozda issiq.",
+      "collocations": "very hot",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L01_V08",
+      "en": "cold",
+      "ipa": "/kəʊld/",
+      "pronunciation_uz": "kould",
+      "uz": "sovuq",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Weather words",
+      "example_en": "It's cold in winter.",
+      "example_uz": "Qishda sovuq.",
+      "collocations": "ice cold",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L01_V09",
+      "en": "warm",
+      "ipa": "/wɔːm/",
+      "pronunciation_uz": "woom",
+      "uz": "iliq",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Weather words",
+      "example_en": "It's warm today.",
+      "example_uz": "Bugun iliq.",
+      "collocations": "warm weather",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L01_V10",
+      "en": "today",
+      "ipa": "/təˈdeɪ/",
+      "pronunciation_uz": "tudey",
+      "uz": "bugun",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Weather words",
+      "example_en": "What's the weather like today?",
+      "example_uz": "Bugun ob-havo qanday?",
+      "collocations": "today's weather",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two friends talk on the phone about the weather.",
+    "context_uz": "Ikki do'st telefonda ob-havo haqida gaplashmoqda.",
+    "speakers": [
+      {
+        "name": "Dilshod",
+        "role": "friend"
+      },
+      {
+        "name": "Munisa",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Dilshod",
+        "en": "Hello, Munisa. What's the weather like today?",
+        "uz": "Salom, Munisa. Bugun ob-havo qanday?"
+      },
+      {
+        "line": 2,
+        "speaker": "Munisa",
+        "en": "It's sunny and warm. And in your city?",
+        "uz": "Quyoshli va iliq. Sizning shahringizda-chi?"
+      },
+      {
+        "line": 3,
+        "speaker": "Dilshod",
+        "en": "It's cloudy and windy.",
+        "uz": "Bulutli va shamolli."
+      },
+      {
+        "line": 4,
+        "speaker": "Munisa",
+        "en": "Is it cold?",
+        "uz": "Sovuqmi?"
+      },
+      {
+        "line": 5,
+        "speaker": "Dilshod",
+        "en": "Yes, it is. It's ten degrees.",
+        "uz": "Ha. O'n daraja."
+      },
+      {
+        "line": 6,
+        "speaker": "Munisa",
+        "en": "Take a coat, then!",
+        "uz": "Palto olib chiq, unda!"
+      }
+    ],
+    "key_expressions": [
+      "What's the weather like?",
+      "It's sunny and warm.",
+      "Take a coat."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What's the weather like in Munisa's city?",
+        "answer": "Sunny and warm."
+      },
+      {
+        "q": "What is the weather like in Dilshod's city?",
+        "answer": "Cloudy and windy."
+      },
+      {
+        "q": "Is it cold there?",
+        "answer": "Yes, ten degrees."
+      }
+    ],
+    "shadowing_task": "Say: It's sunny and warm today."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G121",
+      "pattern": "What's the weather like? It's + sunny/rainy/cloudy/windy/snowy/hot/cold/warm.",
+      "explanation_uz": "Ob-havo haqida so'rash: What's the weather like (today)? Javob: It's sunny. It's rainy and cold. 'it' - ob-havoda ega sifatida ishlatiladi (u 'bu' degani emas). Ob-havo sifatlari: sunny, rainy, cloudy, windy, snowy. Harorat: hot, warm, cool, cold. 'It's' = It is. Inkor: It isn't sunny. Savol: Is it cold?",
+      "forms": {
+        "positive": "It's sunny and warm.",
+        "negative": "It isn't cold today.",
+        "question": "What's the weather like? Is it windy?"
+      },
+      "examples": [
+        {
+          "en": "It's rainy today.",
+          "uz": "Bugun yomg'irli."
+        },
+        {
+          "en": "It isn't hot.",
+          "uz": "Issiq emas."
+        },
+        {
+          "en": "Is it cold?",
+          "uz": "Sovuqmi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Today is sunny.",
+          "correct": "It's sunny today.",
+          "note_uz": "ob-havoda 'it'."
+        },
+        {
+          "incorrect": "The weather is rainy.",
+          "correct": "It's rainy.",
+          "note_uz": "It's + sifat."
+        },
+        {
+          "incorrect": "It is have wind.",
+          "correct": "It's windy.",
+          "note_uz": "windy."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "it / be / sunny / today",
+          "answer": "It's sunny today."
+        },
+        {
+          "prompt": "what / weather / like",
+          "answer": "What's the weather like?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: What's the weather like in Tashkent? B: It's hot and sunny. A: Is it windy? B: No, it isn't. A: What about in Samarkand? B: It's cloudy and a bit cold.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U16_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What is the weather like in Tashkent?",
+        "options": [
+          "Hot and sunny",
+          "Rainy",
+          "Cloudy and cold",
+          "Snowy"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "hot and sunny."
+      },
+      {
+        "q": "Is it windy there?",
+        "options": [
+          "Very",
+          "No",
+          "Yes",
+          "A little"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "No, it isn't."
+      },
+      {
+        "q": "What is Samarkand like?",
+        "options": [
+          "Windy",
+          "Hot",
+          "Cloudy and a bit cold",
+          "Sunny"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "cloudy and a bit cold."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "a bit",
+        "uz": "biroz"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "What's the weather like?",
+      "It's sunny.",
+      "It's rainy.",
+      "It's cold and windy.",
+      "It isn't hot."
+    ],
+    "pronunciation_focus": "'weather' - VE-dhe. 'cloudy' - KLAU-di. 'windy' - VIN-di.",
+    "question_answer": [
+      {
+        "q": "What's the weather like today?",
+        "model_answer": "It's sunny."
+      },
+      {
+        "q": "Is it cold?",
+        "model_answer": "No, it's warm."
+      }
+    ],
+    "sentence_construction": [
+      "Describe today's weather.",
+      "Ask 3 weather questions."
+    ],
+    "short_monologue": "Describe the weather in 3 cities (6 sentences).",
+    "ai_tutor_conversation": "The AI tutor asks about weather in your city. Answer."
+  },
+  "reading": {
+    "title": "A Weather Call",
+    "text_en": "Dilshod and Munisa live in different cities. Today it is sunny and warm in Munisa's city. In Dilshod's city it is cloudy, windy and cold. The temperature is only ten degrees. Munisa says, 'Take a coat!' Dilshod laughs. Munisa is happy. Dilshod wants to go to her city.",
+    "text_uz": "Dilshod va Munisa turli shaharlarda yashaydi. Bugun Munisaning shahrida quyoshli va iliq. Dilshodning shahrida bulutli, shamolli va sovuq. Harorat atigi o'n daraja. Munisa: 'Palto olib chiq!' deydi. Dilshod kuladi. Munisa xursand. Dilshod uning shahriga bormoqchi.",
+    "key_vocabulary": [
+      "temperature",
+      "degrees",
+      "laugh"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "The weather in two cities."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What is the weather in Munisa's city?",
+        "answer": "Sunny and warm."
+      },
+      {
+        "q": "What is the temperature in Dilshod's city?",
+        "answer": "Ten degrees."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What does Munisa say?",
+        "answer": "Take a coat."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_reading_v2_p01.zip",
+      "file": "A1_U16_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Bugungi ob-havo haqida 6 gap yozing.",
+    "model_answer": "It's sunny today. It's warm. It isn't windy. There are no clouds. It's twenty degrees. It's a nice day.",
+    "assessment_criteria": [
+      "Uses It's + adjective",
+      "6 sentences"
+    ],
+    "common_mistakes": [
+      "Today is sunny",
+      "The weather is rainy"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U16_L01_MC1",
+        "q": "___ the weather like?",
+        "options": [
+          "What's",
+          "How's",
+          "Where's",
+          "Who's"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "What's."
+      },
+      {
+        "id": "A1_U16_L01_MC2",
+        "q": "___ sunny today.",
+        "options": [
+          "He's",
+          "It's",
+          "Is",
+          "There's"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "It's."
+      },
+      {
+        "id": "A1_U16_L01_MC3",
+        "q": "It ___ cold.",
+        "options": [
+          "don't",
+          "doesn't",
+          "isn't",
+          "not"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "isn't."
+      },
+      {
+        "id": "A1_U16_L01_MC4",
+        "q": "Is it ___?",
+        "options": [
+          "winded",
+          "wind",
+          "a wind",
+          "windy"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Is it windy?"
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U16_L01_FB1",
+        "sentence": "What's the ____ like?",
+        "answer": "weather",
+        "explanation_uz": "weather."
+      },
+      {
+        "id": "A1_U16_L01_FB2",
+        "sentence": "It's ____ today. (quyoshli)",
+        "answer": "sunny",
+        "explanation_uz": "sunny."
+      },
+      {
+        "id": "A1_U16_L01_FB3",
+        "sentence": "It ____ cold. (emas)",
+        "answer": "isn't",
+        "explanation_uz": "isn't."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U16_L01_SB1",
+        "words": [
+          "It",
+          "is",
+          "sunny",
+          "today",
+          "."
+        ],
+        "answer": "It is sunny today.",
+        "explanation_uz": "It is + sifat."
+      },
+      {
+        "id": "A1_U16_L01_SB2",
+        "words": [
+          "What",
+          "is",
+          "the",
+          "weather",
+          "like",
+          "?"
+        ],
+        "answer": "What is the weather like?",
+        "explanation_uz": "What is the weather like?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U16_L01_TR1",
+        "direction": "en-uz",
+        "source": "It's cold and windy.",
+        "answer": "Sovuq va shamolli."
+      },
+      {
+        "id": "A1_U16_L01_TR2",
+        "direction": "uz-en",
+        "source": "Bugun yomg'irli.",
+        "answer": "It's rainy today."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U16_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va ob-havoni toping."
+    },
+    "speaking_task": {
+      "id": "A1_U16_L01_ST1",
+      "instruction_uz": "Ob-havoni tasvirlang."
+    },
+    "writing_task": {
+      "id": "A1_U16_L01_WT1",
+      "instruction_uz": "Bugungi ob-havo haqida yozing.",
+      "model_answer": "It's sunny and warm today. It isn't windy."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U16_L01_RP1",
+      "scenario": "Phone",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Ask about weather",
+      "useful_expressions": [
+        "What's the weather like?",
+        "It's ...",
+        "Is it ...?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 1 question",
+        "described 2 types"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U16_L01_RP2",
+      "scenario": "Forecast",
+      "ai_role": "Reporter",
+      "learner_role": "You",
+      "goal": "Tell the weather",
+      "useful_expressions": [
+        "It's sunny in ...",
+        "It's cold in ...",
+        "It isn't windy."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 sentences",
+        "correct adjectives"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "weather",
+      "sunny",
+      "rainy",
+      "cloudy",
+      "windy",
+      "snowy",
+      "hot",
+      "cold",
+      "warm",
+      "today"
+    ],
+    "main_grammar": "What's the weather like? It's sunny/rainy/cloudy/windy/snowy/hot/cold.",
+    "useful_expressions": [
+      "What's the weather like?",
+      "It's sunny and warm.",
+      "It isn't cold."
+    ],
+    "checklist": [
+      "I know 10 weather words",
+      "I can ask What's the weather like?",
+      "I can say It's ..."
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Look at today's weather and describe it.",
+    "Ask 3 people."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

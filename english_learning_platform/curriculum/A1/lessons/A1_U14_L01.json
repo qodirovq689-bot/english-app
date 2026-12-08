@@ -1,0 +1,731 @@
+{
+  "lesson_id": "A1_U14_L01",
+  "level": "A1",
+  "unit_id": "A1_U14",
+  "lesson_number": 1,
+  "title_en": "Where Is the Bank?",
+  "title_uz": "Bank qayerda?",
+  "duration_minutes": 12,
+  "topic": "Places in town",
+  "learning_objectives": [
+    {
+      "en": "Name places in a town",
+      "uz": "Shahardagi joylarni nomlash"
+    },
+    {
+      "en": "Ask where a place is",
+      "uz": "Joy qayerdaligini so'rash"
+    },
+    {
+      "en": "Use Is there a ... near here?",
+      "uz": "Is there a ... near here? ishlatish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U13_L08"
+  ],
+  "communication_outcome": "You can ask where common places are in a town.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U14_L01_V01",
+      "en": "bank",
+      "ipa": "/bæŋk/",
+      "pronunciation_uz": "benk",
+      "uz": "bank",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places in town",
+      "example_en": "The bank is near the park.",
+      "example_uz": "Bank bog' yonida.",
+      "collocations": "go to the bank",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L01_V02",
+      "en": "post office",
+      "ipa": "/ˈpəʊst ɒfɪs/",
+      "pronunciation_uz": "poust ofis",
+      "uz": "pochta",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places in town",
+      "example_en": "The post office is open.",
+      "example_uz": "Pochta ochiq.",
+      "collocations": "at the post office",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L01_V03",
+      "en": "pharmacy",
+      "ipa": "/ˈfɑːməsi/",
+      "pronunciation_uz": "faamesi",
+      "uz": "dorixona",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places in town",
+      "example_en": "The pharmacy is on the corner.",
+      "example_uz": "Dorixona burchakda.",
+      "collocations": "a pharmacy near here",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L01_V04",
+      "en": "supermarket",
+      "ipa": "/ˈsuːpəmɑːkɪt/",
+      "pronunciation_uz": "suupemaakit",
+      "uz": "supermarket",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places in town",
+      "example_en": "I go to the supermarket.",
+      "example_uz": "Men supermarketga boraman.",
+      "collocations": "a big supermarket",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L01_V05",
+      "en": "bus stop",
+      "ipa": "/bʌs stɒp/",
+      "pronunciation_uz": "bas stop",
+      "uz": "avtobus bekati",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places in town",
+      "example_en": "The bus stop is here.",
+      "example_uz": "Avtobus bekati shu yerda.",
+      "collocations": "at the bus stop",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L01_V06",
+      "en": "hospital",
+      "ipa": "/ˈhɒspɪtl/",
+      "pronunciation_uz": "hospitl",
+      "uz": "kasalxona",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places in town",
+      "example_en": "The hospital is big.",
+      "example_uz": "Kasalxona katta.",
+      "collocations": "a city hospital",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L01_V07",
+      "en": "library",
+      "ipa": "/ˈlaɪbrəri/",
+      "pronunciation_uz": "laybreri",
+      "uz": "kutubxona",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places in town",
+      "example_en": "The library is quiet.",
+      "example_uz": "Kutubxona sokin.",
+      "collocations": "a school library",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L01_V08",
+      "en": "market",
+      "ipa": "/ˈmɑːkɪt/",
+      "pronunciation_uz": "maakit",
+      "uz": "bozor",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Places in town",
+      "example_en": "I buy fruit at the market.",
+      "example_uz": "Men bozordan meva olaman.",
+      "collocations": "a local market",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L01_V09",
+      "en": "near",
+      "ipa": "/nɪə/",
+      "pronunciation_uz": "niye",
+      "uz": "yaqin",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Places in town",
+      "example_en": "The park is near here.",
+      "example_uz": "Bog' shu yerga yaqin.",
+      "collocations": "near the school",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L01_V10",
+      "en": "here",
+      "ipa": "/hɪə/",
+      "pronunciation_uz": "hiye",
+      "uz": "bu yerda",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Places in town",
+      "example_en": "Is there a bank near here?",
+      "example_uz": "Shu yerda bank bormi?",
+      "collocations": "near here",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A tourist asks a passer-by about places.",
+    "context_uz": "Sayyoh o'tkinchidan joylar haqida so'ramoqda.",
+    "speakers": [
+      {
+        "name": "Tourist",
+        "role": "tourist"
+      },
+      {
+        "name": "Passer-by",
+        "role": "local"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Tourist",
+        "en": "Excuse me. Where is the bank?",
+        "uz": "Kechirasiz. Bank qayerda?"
+      },
+      {
+        "line": 2,
+        "speaker": "Passer-by",
+        "en": "It's next to the post office.",
+        "uz": "U pochta yonida."
+      },
+      {
+        "line": 3,
+        "speaker": "Tourist",
+        "en": "Is there a pharmacy near here?",
+        "uz": "Shu yerda dorixona bormi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Passer-by",
+        "en": "Yes, there is. It's on the corner.",
+        "uz": "Ha, bor. U burchakda."
+      },
+      {
+        "line": 5,
+        "speaker": "Tourist",
+        "en": "And is there a supermarket?",
+        "uz": "Supermarket-chi, bormi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Passer-by",
+        "en": "No, there isn't. But there is a market.",
+        "uz": "Yo'q. Lekin bozor bor."
+      },
+      {
+        "line": 7,
+        "speaker": "Tourist",
+        "en": "Where is the bus stop?",
+        "uz": "Avtobus bekati qayerda?"
+      },
+      {
+        "line": 8,
+        "speaker": "Passer-by",
+        "en": "It's in front of the library.",
+        "uz": "U kutubxona oldida."
+      }
+    ],
+    "key_expressions": [
+      "Where is the bank?",
+      "Is there a pharmacy near here?",
+      "It's next to the post office."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Where is the bank?",
+        "answer": "Next to the post office."
+      },
+      {
+        "q": "Is there a supermarket?",
+        "answer": "No, there isn't."
+      },
+      {
+        "q": "Where is the bus stop?",
+        "answer": "In front of the library."
+      }
+    ],
+    "shadowing_task": "Say: Excuse me, where is the bank?"
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G105",
+      "pattern": "Where is + the place? Is there a + place + near here? Yes, there is. / No, there isn't.",
+      "explanation_uz": "Joyni so'rash: Where is the bank? Javob: It's next to / near / in front of ... 'Is there a ... near here?' - Shu yerda ... bormi? Yes, there is. / No, there isn't. Muloyim murojaat: Excuse me, ... (Kechirasiz). Joy nomlari oldida 'the': the bank, the post office. Savolda 'a' ishlatiladi: Is there a bank? (noma'lum bir bank).",
+      "forms": {
+        "positive": "There is a bank near here.",
+        "negative": "There isn't a pharmacy near here.",
+        "question": "Is there a bank near here? Where is the bank?"
+      },
+      "examples": [
+        {
+          "en": "Where is the library?",
+          "uz": "Kutubxona qayerda?"
+        },
+        {
+          "en": "There is a market near here.",
+          "uz": "Shu yerda bozor bor."
+        },
+        {
+          "en": "Is there a hospital here?",
+          "uz": "Shu yerda kasalxona bormi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Where the bank is?",
+          "correct": "Where is the bank?",
+          "note_uz": "savolda is oldin."
+        },
+        {
+          "incorrect": "Is there bank near here?",
+          "correct": "Is there a bank near here?",
+          "note_uz": "a kerak."
+        },
+        {
+          "incorrect": "Yes, there have.",
+          "correct": "Yes, there is.",
+          "note_uz": "there is."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "where / is / the / bank",
+          "answer": "Where is the bank?"
+        },
+        {
+          "prompt": "is / there / a / pharmacy / near here",
+          "answer": "Is there a pharmacy near here?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Excuse me. Is there a bank near here? B: Yes, there is. It's next to the market. A: Is there a bus stop? B: Yes, it's in front of the library.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U14_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What does A ask about first?",
+        "options": [
+          "A bank",
+          "A hospital",
+          "A school",
+          "A pharmacy"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "a bank."
+      },
+      {
+        "q": "Where is the bank?",
+        "options": [
+          "On the corner",
+          "Next to the market",
+          "Near the park",
+          "At school"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "next to the market."
+      },
+      {
+        "q": "Where is the bus stop?",
+        "options": [
+          "Near the market",
+          "At the hospital",
+          "In front of the library",
+          "Next to the bank"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "in front of the library."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "next to",
+        "uz": "yonida"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Where is the bank?",
+      "Is there a pharmacy near here?",
+      "Excuse me.",
+      "It's near here.",
+      "Yes, there is."
+    ],
+    "pronunciation_focus": "'pharmacy' - FAA-me-si. 'hospital' - HOS-pi-tl. 'library' - LAY-bre-ri.",
+    "question_answer": [
+      {
+        "q": "Where is the library?",
+        "model_answer": "It's next to the school."
+      },
+      {
+        "q": "Is there a hospital near here?",
+        "model_answer": "Yes, there is."
+      }
+    ],
+    "sentence_construction": [
+      "Ask where 4 places are.",
+      "Answer with Yes, there is / No, there isn't."
+    ],
+    "short_monologue": "Ask for 3 places in town and answer 3 questions.",
+    "ai_tutor_conversation": "The AI tutor is a local person. Ask where places are."
+  },
+  "reading": {
+    "title": "My Town",
+    "text_en": "My town is small, but it has many places. There is a bank near my house. There is a pharmacy next to the bank. There is a big market in the centre. There isn't a hospital, but there is a small clinic. The library is quiet and the bus stop is in front of it.",
+    "text_uz": "Mening shahrim kichik, lekin joylar ko'p. Uyim yaqinida bank bor. Bank yonida dorixona bor. Markazda katta bozor bor. Kasalxona yo'q, lekin kichik poliklinika bor. Kutubxona sokin, avtobus bekati uning oldida.",
+    "key_vocabulary": [
+      "centre",
+      "clinic",
+      "quiet"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A small town and its places."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What is next to the bank?",
+        "answer": "A pharmacy."
+      },
+      {
+        "q": "Where is the bus stop?",
+        "answer": "In front of the library."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Is there a hospital?",
+        "answer": "No, but there is a clinic."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U14_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Shahringizdagi joylar haqida 6 gap yozing (there is/there isn't).",
+    "model_answer": "There is a market near my house. There is a bank next to the market. There isn't a hospital. There is a library near school. There is a bus stop in front of it. There is a pharmacy on the corner.",
+    "assessment_criteria": [
+      "Uses there is/isn't",
+      "6 sentences"
+    ],
+    "common_mistakes": [
+      "Where the bank is",
+      "Is there bank"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U14_L01_MC1",
+        "q": "Where ___ the bank?",
+        "options": [
+          "is",
+          "do",
+          "are",
+          "does"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Where is."
+      },
+      {
+        "id": "A1_U14_L01_MC2",
+        "q": "Is there ___ pharmacy near here?",
+        "options": [
+          "some",
+          "a",
+          "the",
+          "an"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "a pharmacy."
+      },
+      {
+        "id": "A1_U14_L01_MC3",
+        "q": "Yes, there ___.",
+        "options": [
+          "are",
+          "has",
+          "is",
+          "does"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "there is."
+      },
+      {
+        "id": "A1_U14_L01_MC4",
+        "q": "The bank is ___ the post office.",
+        "options": [
+          "in",
+          "on",
+          "at",
+          "next to"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "next to."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U14_L01_FB1",
+        "sentence": "Where ____ the library?",
+        "answer": "is",
+        "explanation_uz": "Where is."
+      },
+      {
+        "id": "A1_U14_L01_FB2",
+        "sentence": "Is there ____ bank near here?",
+        "answer": "a",
+        "explanation_uz": "a bank."
+      },
+      {
+        "id": "A1_U14_L01_FB3",
+        "sentence": "No, there ____.",
+        "answer": "isn't",
+        "explanation_uz": "there isn't."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U14_L01_SB1",
+        "words": [
+          "Where",
+          "is",
+          "the",
+          "bank",
+          "?"
+        ],
+        "answer": "Where is the bank?",
+        "explanation_uz": "Where is ...?"
+      },
+      {
+        "id": "A1_U14_L01_SB2",
+        "words": [
+          "Is",
+          "there",
+          "a",
+          "market",
+          "?"
+        ],
+        "answer": "Is there a market?",
+        "explanation_uz": "Is there a ...?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U14_L01_TR1",
+        "direction": "en-uz",
+        "source": "Where is the bank?",
+        "answer": "Bank qayerda?"
+      },
+      {
+        "id": "A1_U14_L01_TR2",
+        "direction": "uz-en",
+        "source": "Shu yerda dorixona bormi?",
+        "answer": "Is there a pharmacy near here?"
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U14_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va joylarni toping."
+    },
+    "speaking_task": {
+      "id": "A1_U14_L01_ST1",
+      "instruction_uz": "Joylar qayerdaligini so'rang."
+    },
+    "writing_task": {
+      "id": "A1_U14_L01_WT1",
+      "instruction_uz": "Shahringiz haqida yozing.",
+      "model_answer": "There is a market near my house. There isn't a hospital."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U14_L01_RP1",
+      "scenario": "Tourist",
+      "ai_role": "Local",
+      "learner_role": "You",
+      "goal": "Ask where places are",
+      "useful_expressions": [
+        "Excuse me, where is ...?",
+        "Is there a ... near here?",
+        "Thank you!"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 2 questions",
+        "used excuse me"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U14_L01_RP2",
+      "scenario": "My town",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Describe your town",
+      "useful_expressions": [
+        "There is a ...",
+        "There isn't a ...",
+        "It's next to ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "correct there is/isn't"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "bank",
+      "post office",
+      "pharmacy",
+      "supermarket",
+      "bus stop",
+      "hospital",
+      "library",
+      "market",
+      "near",
+      "here"
+    ],
+    "main_grammar": "Where is ...? Is there a ... near here? Yes, there is. / No, there isn't.",
+    "useful_expressions": [
+      "Where is the bank?",
+      "Is there a pharmacy?",
+      "It's next to the market."
+    ],
+    "checklist": [
+      "I can name 8 places",
+      "I can ask where places are",
+      "I can use Is there a ...?"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Draw a map of your street and label it.",
+    "Ask 3 where questions."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

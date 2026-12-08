@@ -1,0 +1,749 @@
+{
+  "lesson_id": "A2_U13_L03",
+  "level": "A2",
+  "unit_id": "A2_U13",
+  "lesson_number": 3,
+  "title_en": "Have You Ever Used a Drone?",
+  "title_uz": "Hech dron ishlatganmisiz?",
+  "duration_minutes": 12,
+  "topic": "ever and never",
+  "learning_objectives": [
+    {
+      "en": "Review and use: ever and never",
+      "uz": "Takrorlash va qo'llash: ever and never"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your A1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "A2_U13_L02"
+  ],
+  "communication_outcome": "You can handle a real-life situation: ever and never.",
+  "vocabulary": [
+    {
+      "vocab_id": "A2_U13_L03_V01",
+      "en": "drone",
+      "ipa": "/drəʊn/",
+      "pronunciation_uz": "droun",
+      "uz": "dron",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "ever and never",
+      "example_en": "I've never used a drone.",
+      "example_uz": "Hech dron ishlatmaganman.",
+      "collocations": "fly a drone",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U13_L03_V02",
+      "en": "robot",
+      "ipa": "/ˈrəʊbɒt/",
+      "pronunciation_uz": "roubot",
+      "uz": "robot",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "ever and never",
+      "example_en": "I've seen a robot.",
+      "example_uz": "Robot ko'rganman.",
+      "collocations": "a robot vacuum",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U13_L03_V03",
+      "en": "virtual",
+      "ipa": "/ˈvɜːtʃuəl/",
+      "pronunciation_uz": "vorchuel",
+      "uz": "virtual",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "ever and never",
+      "example_en": "I've tried virtual reality.",
+      "example_uz": "Virtual reallikni sinaganman.",
+      "collocations": "virtual reality",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U13_L03_V04",
+      "en": "try",
+      "ipa": "/traɪ/",
+      "pronunciation_uz": "tray",
+      "uz": "sinab ko'rmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "ever and never",
+      "example_en": "Have you tried it?",
+      "example_uz": "Sinab ko'rdingizmi?",
+      "collocations": "try something new",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U13_L03_V05",
+      "en": "ever",
+      "ipa": "/ˈevə/",
+      "pronunciation_uz": "eve",
+      "uz": "hech (savolda)",
+      "part_of_speech": "adverb",
+      "level": "A2",
+      "topic": "ever and never",
+      "example_en": "Have you ever flown?",
+      "example_uz": "Hech uchganmisiz?",
+      "collocations": "hardly ever",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U13_L03_V06",
+      "en": "never",
+      "ipa": "/ˈnevə/",
+      "pronunciation_uz": "neve",
+      "uz": "hech qachon",
+      "part_of_speech": "adverb",
+      "level": "A2",
+      "topic": "ever and never",
+      "example_en": "I've never flown.",
+      "example_uz": "Hech uchmaganman.",
+      "collocations": "never mind",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U13_L03_V07",
+      "en": "online",
+      "ipa": "/ˌɒnˈlaɪn/",
+      "pronunciation_uz": "onlayn",
+      "uz": "onlayn",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "ever and never",
+      "example_en": "I've shopped online.",
+      "example_uz": "Onlayn xarid qilganman.",
+      "collocations": "go online",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U13_L03_V08",
+      "en": "video call",
+      "ipa": "/ˈvɪdiəʊ kɔːl/",
+      "pronunciation_uz": "vidiou kool",
+      "uz": "video qo'ng'iroq",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "ever and never",
+      "example_en": "I've made a video call.",
+      "example_uz": "Video qo'ng'iroq qilganman.",
+      "collocations": "a video call",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U13_L03_V09",
+      "en": "social media",
+      "ipa": "/ˌsəʊʃl ˈmiːdiə/",
+      "pronunciation_uz": "soushl miidie",
+      "uz": "ijtimoiy tarmoqlar",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "ever and never",
+      "example_en": "I use social media.",
+      "example_uz": "Ijtimoiy tarmoqlardan foydalanaman.",
+      "collocations": "on social media",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U13_L03_V10",
+      "en": "website",
+      "ipa": "/ˈwebsaɪt/",
+      "pronunciation_uz": "vebsayt",
+      "uz": "veb-sayt",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "ever and never",
+      "example_en": "I've built a website.",
+      "example_uz": "Veb-sayt yaratganman.",
+      "collocations": "a company website",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U13_L03_V11",
+      "en": "experience",
+      "ipa": "/ɪkˈspɪəriəns/",
+      "pronunciation_uz": "ikspierieans",
+      "uz": "tajriba",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "ever and never",
+      "example_en": "It was a new experience.",
+      "example_uz": "Bu yangi tajriba edi.",
+      "collocations": "a great experience",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U13_L03_V12",
+      "en": "amazing",
+      "ipa": "/əˈmeɪzɪŋ/",
+      "pronunciation_uz": "emeyzing",
+      "uz": "hayratlanarli",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "ever and never",
+      "example_en": "It was amazing.",
+      "example_uz": "Bu hayratlanarli edi.",
+      "collocations": "an amazing trip",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Friends ask about new technology experiences.",
+    "context_uz": "Do'stlar yangi texnologiya tajribalari haqida so'rashadi.",
+    "speakers": [
+      {
+        "name": "Lin",
+        "role": "friend"
+      },
+      {
+        "name": "Sam",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Lin",
+        "en": "Have you ever used a drone, Sam?",
+        "uz": "Hech dron ishlatganmisiz, Sem?"
+      },
+      {
+        "line": 2,
+        "speaker": "Sam",
+        "en": "No, I haven't. I've never tried one. Have you?",
+        "uz": "Yo'q. Hech sinab ko'rmaganman. Siz-chi?"
+      },
+      {
+        "line": 3,
+        "speaker": "Lin",
+        "en": "Yes, I have. I've flown one at a festival. It was amazing!",
+        "uz": "Ha. Festivalda uchirganman. Hayratlanarli edi!"
+      },
+      {
+        "line": 4,
+        "speaker": "Sam",
+        "en": "Have you ever tried virtual reality?",
+        "uz": "Hech virtual reallikni sinaganmisiz?"
+      },
+      {
+        "line": 5,
+        "speaker": "Lin",
+        "en": "Yes, I've tried it twice. I've never felt so dizzy!",
+        "uz": "Ha, ikki marta. Hech bunchalik boshim aylanmagan!"
+      },
+      {
+        "line": 6,
+        "speaker": "Sam",
+        "en": "I've only used video calls. I'd like to try something new.",
+        "uz": "Men faqat video qo'ng'iroq ishlatganman. Yangi narsa sinagim keladi."
+      }
+    ],
+    "key_expressions": [
+      "Have you ever used a drone?",
+      "I've never tried one.",
+      "I've tried it twice."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Has Sam used a drone?",
+        "answer": "No."
+      },
+      {
+        "q": "Where did Lin fly one?",
+        "answer": "At a festival."
+      },
+      {
+        "q": "What has Sam used?",
+        "answer": "Video calls."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A2_G099",
+      "pattern": "Have you ever ...? Yes, I have. / No, I haven't. I've never ...; been to / gone to.",
+      "explanation_uz": "Tajriba: Have you ever used a drone? Yes, I have. / No, I never have. I've never seen one. ever savolda: Have you ever ...? never inkor ma'nosida: I've never tried it. been to = borib qaytgan: I've been to London. gone to = ketgan (hali qaytmagan). Qisqa javoblar: Yes, I have. No, I haven't.",
+      "forms": {
+        "positive": "I've used a drone. Yes, I have.",
+        "negative": "I've never tried it. No, I haven't.",
+        "question": "Have you ever used a drone? Has she ever been abroad?"
+      },
+      "examples": [
+        {
+          "en": "Have you ever used a drone?",
+          "uz": "Hech dron ishlatganmisiz?"
+        },
+        {
+          "en": "I've never seen one.",
+          "uz": "Men hech ko'rmaganman."
+        },
+        {
+          "en": "She has been to London twice.",
+          "uz": "U Londonda ikki marta bo'lgan."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Did you ever use?",
+          "correct": "Have you ever used it?",
+          "note_uz": "Hayotdagi tajriba: Present Perfect."
+        },
+        {
+          "incorrect": "I never have tried.",
+          "correct": "I've never tried it.",
+          "note_uz": "have + never + p.p."
+        },
+        {
+          "incorrect": "She has gone to London twice.",
+          "correct": "She has been to London twice.",
+          "note_uz": "borib qaytgan: been."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "ever / have / used / you / a / drone",
+          "answer": "Have you ever used a drone?"
+        },
+        {
+          "prompt": "never / seen / I've / one",
+          "answer": "I've never seen one."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Have you ever been to a robot restaurant? B: No, I haven't. A: Have you ever shopped online? B: Yes, many times. A: What's the best thing you've bought? B: A smartwatch.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A2_audio_p03.zip",
+      "file": "A2_U13_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Robot restaurant?",
+        "options": [
+          "Twice",
+          "No",
+          "Often",
+          "Yes"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "no."
+      },
+      {
+        "q": "Online?",
+        "options": [
+          "Once",
+          "Rarely",
+          "Many times",
+          "Never"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "many times."
+      },
+      {
+        "q": "Best?",
+        "options": [
+          "Car",
+          "Book",
+          "House",
+          "Smartwatch"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "smartwatch."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Have you ever used a drone?",
+        "uz": "Hech dron ishlatganmisiz?"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Have you ever used a drone, Sam?",
+      "Have you ever used a drone?",
+      "I've never tried one."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "Has Sam used a drone?",
+        "model_answer": "No."
+      },
+      {
+        "q": "Where did Lin fly one?",
+        "model_answer": "At a festival."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: ask and talk about life experiences"
+  },
+  "reading": {
+    "title": "New Experiences",
+    "text_en": "I like trying new technology. I've used a drone and I've tried virtual reality. I've never travelled in a self-driving car, but I'd love to. My friend has been to a robot hotel in Japan. She says it was amazing. I would also like to try a flying taxi one day. My friend promises to show me her photos from Japan, and I think they will be great.",
+    "text_uz": "Men yangi texnologiyalarni sinashni yoqtiraman. Dron ishlatganman va virtual reallikni sinaganman. O'zi haydaydigan mashinada hech sayohat qilmaganman, lekin juda xohlayman. Do'stim Yaponiyada robot mehmonxonada bo'lgan. U buning hayratlanarli ekanini aytadi. Men bir kun uchuvchi taksini ham sinab ko'rmoqchiman. Do'stim menga Yaponiyadan olgan suratlarini ko'rsatishga va'da berdi va ular ajoyib bo'ladi deb o'ylayman.",
+    "key_vocabulary": [
+      "self-driving",
+      "love",
+      "Japan"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "New experiences."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What has he used?",
+        "answer": "A drone."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Where has his friend been?",
+        "answer": "A robot hotel."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A2_reading_v2_p06.zip",
+      "file": "A2_U13_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write about 5 things you have/haven't done (7 sentences).",
+    "model_answer": "I've used a drone. I've never travelled abroad. I've tried sushi. I've never been to Japan. I've written a blog. I haven't driven a car. I've watched many online videos.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "Did you ever use?",
+      "I never have tried."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A2_U13_L03_MC1",
+        "q": "Have you ___ used a drone?",
+        "options": [
+          "yet",
+          "ever",
+          "never",
+          "already"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "ever."
+      },
+      {
+        "id": "A2_U13_L03_MC2",
+        "q": "I've ___ tried it.",
+        "options": [
+          "yet",
+          "still",
+          "never",
+          "ever"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "never."
+      },
+      {
+        "id": "A2_U13_L03_MC3",
+        "q": "She has ___ to London twice.",
+        "options": [
+          "went",
+          "go",
+          "gone",
+          "been"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "been."
+      },
+      {
+        "id": "A2_U13_L03_MC4",
+        "q": "No, I ___.",
+        "options": [
+          "haven't",
+          "don't",
+          "wasn't",
+          "didn't"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "haven't."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A2_U13_L03_FB1",
+        "sentence": "Have you ____ used it?",
+        "answer": "ever",
+        "explanation_uz": "ever."
+      },
+      {
+        "id": "A2_U13_L03_FB2",
+        "sentence": "I've ____ seen one.",
+        "answer": "never",
+        "explanation_uz": "never."
+      },
+      {
+        "id": "A2_U13_L03_FB3",
+        "sentence": "She has ____ to Paris.",
+        "answer": "been",
+        "explanation_uz": "been."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A2_U13_L03_SB1",
+        "words": [
+          "Have",
+          "you",
+          "ever",
+          "used",
+          "a",
+          "drone",
+          "?"
+        ],
+        "answer": "Have you ever used a drone?",
+        "explanation_uz": "Have you ever + p.p."
+      },
+      {
+        "id": "A2_U13_L03_SB2",
+        "words": [
+          "I've",
+          "never",
+          "tried",
+          "it",
+          "."
+        ],
+        "answer": "I've never tried it.",
+        "explanation_uz": "never + p.p."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A2_U13_L03_TR1",
+        "direction": "en-uz",
+        "source": "I've never flown.",
+        "answer": "Hech uchmaganman."
+      },
+      {
+        "id": "A2_U13_L03_TR2",
+        "direction": "uz-en",
+        "source": "Hech virtual reallikni sinaganmisiz?",
+        "answer": "Have you ever tried virtual reality?"
+      }
+    ],
+    "listening_task": {
+      "id": "A2_U13_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "A2_U13_L03_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "A2_U13_L03_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "I've used a drone."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A2_U13_L03_RP1",
+      "scenario": "Chat",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Ask about experiences",
+      "useful_expressions": [
+        "Have you ever ...?",
+        "Yes, I have",
+        "No, I've never ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 3 questions",
+        "answered 3"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A2_U13_L03_RP2",
+      "scenario": "Tech",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Compare experiences",
+      "useful_expressions": [
+        "I've tried ...",
+        "I've never ...",
+        "It was ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "gave experiences",
+        "gave opinion"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "drone",
+      "robot",
+      "virtual",
+      "try",
+      "ever",
+      "never",
+      "online",
+      "video call",
+      "social media",
+      "website",
+      "experience",
+      "amazing"
+    ],
+    "main_grammar": "Present Perfect with ever and never.",
+    "useful_expressions": [
+      "Have you ever used a drone?",
+      "I've never tried one.",
+      "She has been to London."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

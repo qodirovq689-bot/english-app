@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GrammarTopic",
+  "type": "object",
+  "required": ["grammar_id", "pattern", "explanation_uz", "forms", "examples", "common_mistakes_uz_learners"],
+  "properties": {
+    "grammar_id": { "type": "string" },
+    "pattern": { "type": "string" },
+    "explanation_uz": { "type": "string" },
+    "forms": { "type": "object" },
+    "examples": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["en", "uz"],
+        "properties": { "en": { "type": "string" }, "uz": { "type": "string" } }
+      }
+    },
+    "common_mistakes_uz_learners": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["incorrect", "correct", "note_uz"],
+        "properties": {
+          "incorrect": { "type": "string" },
+          "correct": { "type": "string" },
+          "note_uz": { "type": "string" }
+        }
+      }
+    },
+    "practice": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["prompt", "answer"],
+        "properties": { "prompt": { "type": "string" }, "answer": { "type": "string" } }
+      }
+    }
+  }
+}

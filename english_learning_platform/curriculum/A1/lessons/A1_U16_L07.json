@@ -1,0 +1,722 @@
+{
+  "lesson_id": "A1_U16_L07",
+  "level": "A1",
+  "unit_id": "A1_U16",
+  "lesson_number": 7,
+  "title_en": "Tomorrow Will Be Sunny",
+  "title_uz": "Ertaga quyoshli bo'ladi",
+  "duration_minutes": 12,
+  "topic": "Weather forecast",
+  "learning_objectives": [
+    {
+      "en": "Understand a simple weather forecast",
+      "uz": "Oddiy ob-havo bashoratini tushunish"
+    },
+    {
+      "en": "Use It's going to be ... (simple)",
+      "uz": "It's going to be ... ishlatish"
+    },
+    {
+      "en": "Read a weather map",
+      "uz": "Ob-havo xaritasini o'qish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U16_L06"
+  ],
+  "communication_outcome": "You can understand and give a simple weather forecast.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U16_L07_V01",
+      "en": "forecast",
+      "ipa": "/ˈfɔːkɑːst/",
+      "pronunciation_uz": "fookaast",
+      "uz": "bashorat",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Weather forecast",
+      "example_en": "The forecast says rain.",
+      "example_uz": "Bashoratga ko'ra yomg'ir.",
+      "collocations": "weather forecast",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L07_V02",
+      "en": "tomorrow",
+      "ipa": "/təˈmɒrəʊ/",
+      "pronunciation_uz": "tumorou",
+      "uz": "ertaga",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Weather forecast",
+      "example_en": "It's going to rain tomorrow.",
+      "example_uz": "Ertaga yomg'ir yog'adi.",
+      "collocations": "tomorrow morning",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L07_V03",
+      "en": "tonight",
+      "ipa": "/təˈnaɪt/",
+      "pronunciation_uz": "tunayt",
+      "uz": "bugun kechqurun",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Weather forecast",
+      "example_en": "It's going to be cold tonight.",
+      "example_uz": "Bugun kechqurun sovuq bo'ladi.",
+      "collocations": "tonight's weather",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L07_V04",
+      "en": "going to",
+      "ipa": "/ˈɡəʊɪŋ tuː/",
+      "pronunciation_uz": "going tu",
+      "uz": "...moqchi, ...adi",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Weather forecast",
+      "example_en": "It's going to snow.",
+      "example_uz": "Qor yog'adi.",
+      "collocations": "going to be",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L07_V05",
+      "en": "storm",
+      "ipa": "/stɔːm/",
+      "pronunciation_uz": "stoom",
+      "uz": "bo'ron",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Weather forecast",
+      "example_en": "A storm is coming.",
+      "example_uz": "Bo'ron kelmoqda.",
+      "collocations": "a big storm",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L07_V06",
+      "en": "thunder",
+      "ipa": "/ˈθʌndə/",
+      "pronunciation_uz": "thande",
+      "uz": "momaqaldiroq",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Weather forecast",
+      "example_en": "I hear thunder.",
+      "example_uz": "Momaqaldiroqni eshitaman.",
+      "collocations": "loud thunder",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L07_V07",
+      "en": "lightning",
+      "ipa": "/ˈlaɪtnɪŋ/",
+      "pronunciation_uz": "laytning",
+      "uz": "chaqmoq",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Weather forecast",
+      "example_en": "There is lightning.",
+      "example_uz": "Chaqmoq chaqyapti.",
+      "collocations": "a flash of lightning",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L07_V08",
+      "en": "sky",
+      "ipa": "/skaɪ/",
+      "pronunciation_uz": "skay",
+      "uz": "osmon",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Weather forecast",
+      "example_en": "The sky is blue.",
+      "example_uz": "Osmon ko'k.",
+      "collocations": "a clear sky",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L07_V09",
+      "en": "clear",
+      "ipa": "/klɪə/",
+      "pronunciation_uz": "kliye",
+      "uz": "ochiq",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Weather forecast",
+      "example_en": "The sky is clear.",
+      "example_uz": "Osmon ochiq.",
+      "collocations": "a clear day",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L07_V10",
+      "en": "weekend",
+      "ipa": "/ˌwiːkˈend/",
+      "pronunciation_uz": "viikend",
+      "uz": "dam olish kunlari",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Weather forecast",
+      "example_en": "The weekend will be sunny.",
+      "example_uz": "Dam olish kunlari quyoshli bo'ladi.",
+      "collocations": "at the weekend",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A family listens to the weather forecast.",
+    "context_uz": "Oila ob-havo bashoratini tinglamoqda.",
+    "speakers": [
+      {
+        "name": "Father",
+        "role": "father"
+      },
+      {
+        "name": "Child",
+        "role": "child"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Child",
+        "en": "What does the forecast say for tomorrow?",
+        "uz": "Ertangi kunga bashorat nima deydi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Father",
+        "en": "It's going to be sunny and warm.",
+        "uz": "Quyoshli va iliq bo'ladi."
+      },
+      {
+        "line": 3,
+        "speaker": "Child",
+        "en": "Great! Can we have a picnic?",
+        "uz": "Zo'r! Piknik qilsak bo'ladimi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Father",
+        "en": "Yes, but it's going to be windy in the evening.",
+        "uz": "Ha, lekin kechqurun shamol bo'ladi."
+      },
+      {
+        "line": 5,
+        "speaker": "Child",
+        "en": "What about the weekend?",
+        "uz": "Dam olish kunlari-chi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Father",
+        "en": "It's going to rain. We stay at home.",
+        "uz": "Yomg'ir yog'adi. Uyda qolamiz."
+      }
+    ],
+    "key_expressions": [
+      "What does the forecast say?",
+      "It's going to be sunny.",
+      "It's going to rain."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is tomorrow going to be like?",
+        "answer": "Sunny and warm."
+      },
+      {
+        "q": "When will it be windy?",
+        "answer": "In the evening."
+      },
+      {
+        "q": "What is the weekend going to be like?",
+        "answer": "Rainy."
+      }
+    ],
+    "shadowing_task": "Say: Tomorrow it's going to be sunny."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G127",
+      "pattern": "It's going to + verb/be + weather. tomorrow, tonight, at the weekend.",
+      "explanation_uz": "Kelajak ob-havosi: It's going to rain (yomg'ir yog'adi). It's going to be sunny (quyoshli bo'ladi). going to + fe'l/be. Vaqt: tomorrow (ertaga), tonight (bugun kechqurun), at the weekend. Inkor: It isn't going to rain. Savol: Is it going to rain tomorrow? Bashoratda 'The forecast says ...' (bashoratga ko'ra ...).",
+      "forms": {
+        "positive": "It's going to be sunny tomorrow.",
+        "negative": "It isn't going to rain.",
+        "question": "Is it going to rain tomorrow?"
+      },
+      "examples": [
+        {
+          "en": "It's going to snow.",
+          "uz": "Qor yog'adi."
+        },
+        {
+          "en": "It isn't going to be hot.",
+          "uz": "Issiq bo'lmaydi."
+        },
+        {
+          "en": "Is it going to rain tonight?",
+          "uz": "Bugun kechqurun yomg'ir yog'adimi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "It going to rain.",
+          "correct": "It's going to rain.",
+          "note_uz": "is kerak."
+        },
+        {
+          "incorrect": "It's going to rains.",
+          "correct": "It's going to rain.",
+          "note_uz": "going to + asosiy fe'l."
+        },
+        {
+          "incorrect": "Tomorrow is going sunny.",
+          "correct": "Tomorrow it's going to be sunny.",
+          "note_uz": "going to be + sifat."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "it / going / rain / tomorrow",
+          "answer": "It's going to rain tomorrow."
+        },
+        {
+          "prompt": "it / going / be / sunny",
+          "answer": "It's going to be sunny."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: What's the forecast for the weekend? B: Saturday is going to be sunny. A: And Sunday? B: It's going to rain in the afternoon. A: So let's go to the park on Saturday. B: Good idea.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U16_L07_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What is Saturday going to be like?",
+        "options": [
+          "Snowy",
+          "Sunny",
+          "Windy",
+          "Rainy"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "sunny."
+      },
+      {
+        "q": "When is it going to rain?",
+        "options": [
+          "Friday",
+          "Saturday",
+          "Sunday afternoon",
+          "Sunday morning"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Sunday afternoon."
+      },
+      {
+        "q": "What do they decide?",
+        "options": [
+          "Stay home",
+          "Go to a museum",
+          "Go on Sunday",
+          "Go to the park on Saturday"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "park on Saturday."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "afternoon",
+        "uz": "tushdan keyin"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "What's the forecast?",
+      "It's going to rain.",
+      "It's going to be sunny.",
+      "tomorrow",
+      "at the weekend"
+    ],
+    "pronunciation_focus": "'forecast' - FOO-kaast. 'thunder' - THAN-de. 'lightning' - LAYT-ning.",
+    "question_answer": [
+      {
+        "q": "What's the weather going to be like tomorrow?",
+        "model_answer": "It's going to be sunny."
+      },
+      {
+        "q": "Is it going to rain?",
+        "model_answer": "No, it isn't."
+      }
+    ],
+    "sentence_construction": [
+      "Give a 3-day forecast.",
+      "Ask Is it going to ...? 3 times."
+    ],
+    "short_monologue": "Make a weather forecast for 3 days (6 sentences).",
+    "ai_tutor_conversation": "The AI tutor asks about tomorrow's weather. Give a forecast."
+  },
+  "reading": {
+    "title": "This Week's Forecast",
+    "text_en": "Here is the weather forecast. Tomorrow is going to be sunny and warm. Tonight it is going to be clear and cold. On Saturday it is going to be windy. On Sunday there is going to be a big storm with thunder and lightning. Please stay at home on Sunday.",
+    "text_uz": "Mana ob-havo bashorati. Ertaga quyoshli va iliq bo'ladi. Bugun kechqurun ochiq va sovuq bo'ladi. Shanba kuni shamolli bo'ladi. Yakshanba kuni momaqaldiroq va chaqmoq bilan katta bo'ron bo'ladi. Iltimos, yakshanba kuni uyda qoling.",
+    "key_vocabulary": [
+      "storm",
+      "thunder",
+      "lightning"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A weather forecast."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What is tomorrow going to be like?",
+        "answer": "Sunny and warm."
+      },
+      {
+        "q": "What is Sunday going to be like?",
+        "answer": "A big storm."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What should people do on Sunday?",
+        "answer": "Stay at home."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U16_L07_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "3 kunlik ob-havo bashoratini yozing (It's going to ...).",
+    "model_answer": "Tomorrow it's going to be sunny. It's going to be warm. On Saturday it's going to rain. It's going to be cold. On Sunday it's going to be windy. It isn't going to snow.",
+    "assessment_criteria": [
+      "Uses going to",
+      "3 days covered"
+    ],
+    "common_mistakes": [
+      "It going to",
+      "going to rains"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U16_L07_MC1",
+        "q": "It ___ going to rain.",
+        "options": [
+          "are",
+          "is",
+          "does",
+          "do"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "It is."
+      },
+      {
+        "id": "A1_U16_L07_MC2",
+        "q": "It's going to ___ sunny.",
+        "options": [
+          "being",
+          "been",
+          "be",
+          "is"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "going to be."
+      },
+      {
+        "id": "A1_U16_L07_MC3",
+        "q": "It isn't going to ___.",
+        "options": [
+          "snows",
+          "snowed",
+          "snowing",
+          "snow"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "going to snow."
+      },
+      {
+        "id": "A1_U16_L07_MC4",
+        "q": "___ it going to rain?",
+        "options": [
+          "Is",
+          "Do",
+          "Are",
+          "Does"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Is it going to rain?"
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U16_L07_FB1",
+        "sentence": "It's ____ to rain.",
+        "answer": "going",
+        "explanation_uz": "going to."
+      },
+      {
+        "id": "A1_U16_L07_FB2",
+        "sentence": "It's going ____ be sunny.",
+        "answer": "to",
+        "explanation_uz": "going to be."
+      },
+      {
+        "id": "A1_U16_L07_FB3",
+        "sentence": "____ it going to snow?",
+        "answer": "Is",
+        "explanation_uz": "Is it going to?"
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U16_L07_SB1",
+        "words": [
+          "It",
+          "is",
+          "going",
+          "to",
+          "rain",
+          "."
+        ],
+        "answer": "It is going to rain.",
+        "explanation_uz": "It is going to + fe'l."
+      },
+      {
+        "id": "A1_U16_L07_SB2",
+        "words": [
+          "It",
+          "is",
+          "going",
+          "to",
+          "be",
+          "sunny",
+          "."
+        ],
+        "answer": "It is going to be sunny.",
+        "explanation_uz": "going to be + sifat."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U16_L07_TR1",
+        "direction": "en-uz",
+        "source": "It's going to rain tomorrow.",
+        "answer": "Ertaga yomg'ir yog'adi."
+      },
+      {
+        "id": "A1_U16_L07_TR2",
+        "direction": "uz-en",
+        "source": "Dam olish kunlari quyoshli bo'ladi.",
+        "answer": "It's going to be sunny at the weekend."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U16_L07_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va bashoratni toping."
+    },
+    "speaking_task": {
+      "id": "A1_U16_L07_ST1",
+      "instruction_uz": "Ertangi ob-havoni ayting."
+    },
+    "writing_task": {
+      "id": "A1_U16_L07_WT1",
+      "instruction_uz": "Bashorat yozing.",
+      "model_answer": "Tomorrow it's going to be sunny. On Saturday it's going to rain."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U16_L07_RP1",
+      "scenario": "Forecast",
+      "ai_role": "Reporter",
+      "learner_role": "You",
+      "goal": "Give the forecast",
+      "useful_expressions": [
+        "Tomorrow it's going to ...",
+        "On Saturday ...",
+        "It isn't going to ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 days",
+        "used going to"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U16_L07_RP2",
+      "scenario": "Plan",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Plan using the forecast",
+      "useful_expressions": [
+        "Is it going to ...?",
+        "Then let's ...",
+        "OK!"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 1 question",
+        "made 1 plan"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "forecast",
+      "tomorrow",
+      "tonight",
+      "going to",
+      "storm",
+      "thunder",
+      "lightning",
+      "sky",
+      "clear",
+      "weekend"
+    ],
+    "main_grammar": "It's going to + verb / be + adjective. tomorrow, tonight, at the weekend.",
+    "useful_expressions": [
+      "It's going to rain.",
+      "It's going to be sunny.",
+      "Is it going to snow?"
+    ],
+    "checklist": [
+      "I can understand a forecast",
+      "I can use going to",
+      "I can give a forecast"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Watch a real forecast.",
+    "Write a forecast for tomorrow."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

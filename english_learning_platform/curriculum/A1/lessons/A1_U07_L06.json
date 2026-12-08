@@ -1,0 +1,731 @@
+{
+  "lesson_id": "A1_U07_L06",
+  "level": "A1",
+  "unit_id": "A1_U07",
+  "lesson_number": 6,
+  "title_en": "Where Do You Live?",
+  "title_uz": "Siz qayerda yashaysiz?",
+  "duration_minutes": 12,
+  "topic": "Where I live",
+  "learning_objectives": [
+    {
+      "en": "Say where I live",
+      "uz": "Qayerda yashashimni aytish"
+    },
+    {
+      "en": "Use live + in/at/on",
+      "uz": "live + in/at/on ishlatish"
+    },
+    {
+      "en": "Describe my neighbourhood",
+      "uz": "Mahallamni tasvirlash"
+    }
+  ],
+  "prerequisites": [
+    "A1_U07_L05"
+  ],
+  "communication_outcome": "You can say where you live and describe your area.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U07_L06_V01",
+      "en": "live",
+      "ipa": "/lɪv/",
+      "pronunciation_uz": "liv",
+      "uz": "yashamoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Where I live",
+      "example_en": "I live in Tashkent.",
+      "example_uz": "Men Toshkentda yashayman.",
+      "collocations": "live in",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L06_V02",
+      "en": "city",
+      "ipa": "/ˈsɪti/",
+      "pronunciation_uz": "siti",
+      "uz": "shahar",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Where I live",
+      "example_en": "I live in a big city.",
+      "example_uz": "Men katta shaharda yashayman.",
+      "collocations": "a big city",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L06_V03",
+      "en": "town",
+      "ipa": "/taʊn/",
+      "pronunciation_uz": "taun",
+      "uz": "shaharcha",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Where I live",
+      "example_en": "My town is small.",
+      "example_uz": "Mening shaharchamni kichik.",
+      "collocations": "a small town",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L06_V04",
+      "en": "village",
+      "ipa": "/ˈvɪlɪdʒ/",
+      "pronunciation_uz": "vilidj",
+      "uz": "qishloq",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Where I live",
+      "example_en": "Her grandmother lives in a village.",
+      "example_uz": "Uning buvisi qishloqda yashaydi.",
+      "collocations": "a quiet village",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L06_V05",
+      "en": "street",
+      "ipa": "/striːt/",
+      "pronunciation_uz": "striit",
+      "uz": "ko'cha",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Where I live",
+      "example_en": "I live on Green Street.",
+      "example_uz": "Men Yashil ko'chada yashayman.",
+      "collocations": "on the street",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L06_V06",
+      "en": "neighbour",
+      "ipa": "/ˈneɪbə/",
+      "pronunciation_uz": "neybe",
+      "uz": "qo'shni",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Where I live",
+      "example_en": "My neighbour is friendly.",
+      "example_uz": "Qo'shnim do'stona.",
+      "collocations": "a good neighbour",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L06_V07",
+      "en": "near",
+      "ipa": "/nɪə/",
+      "pronunciation_uz": "nie",
+      "uz": "yaqin",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Where I live",
+      "example_en": "I live near the park.",
+      "example_uz": "Men bog' yaqinida yashayman.",
+      "collocations": "near here",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L06_V08",
+      "en": "far",
+      "ipa": "/fɑː/",
+      "pronunciation_uz": "faa",
+      "uz": "uzoq",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Where I live",
+      "example_en": "The school is far.",
+      "example_uz": "Maktab uzoq.",
+      "collocations": "far from home",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L06_V09",
+      "en": "shop",
+      "ipa": "/ʃɒp/",
+      "pronunciation_uz": "shop",
+      "uz": "do'kon",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Where I live",
+      "example_en": "There is a shop near my house.",
+      "example_uz": "Uyim yaqinida do'kon bor.",
+      "collocations": "a small shop",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L06_V10",
+      "en": "park",
+      "ipa": "/pɑːk/",
+      "pronunciation_uz": "paak",
+      "uz": "bog' (park)",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Where I live",
+      "example_en": "There is a park next to my flat.",
+      "example_uz": "Kvartiram yonida park bor.",
+      "collocations": "a big park",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two new neighbours meet.",
+    "context_uz": "Ikki yangi qo'shni tanishmoqda.",
+    "speakers": [
+      {
+        "name": "Dan",
+        "role": "neighbour"
+      },
+      {
+        "name": "Eva",
+        "role": "neighbour"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Dan",
+        "en": "Hello! Do you live here?",
+        "uz": "Salom! Siz shu yerda yashaysizmi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Eva",
+        "en": "Yes, I live at number 12, on Green Street.",
+        "uz": "Ha, men Yashil ko'chada 12-uyda yashayman."
+      },
+      {
+        "line": 3,
+        "speaker": "Dan",
+        "en": "Nice! I live next door.",
+        "uz": "Zo'r! Men yonida yashayman."
+      },
+      {
+        "line": 4,
+        "speaker": "Eva",
+        "en": "Is there a shop near here?",
+        "uz": "Yaqin atrofda do'kon bormi?"
+      },
+      {
+        "line": 5,
+        "speaker": "Dan",
+        "en": "Yes, there is a small shop on the corner.",
+        "uz": "Ha, burchakda kichik do'kon bor."
+      },
+      {
+        "line": 6,
+        "speaker": "Eva",
+        "en": "Is there a park?",
+        "uz": "Park bormi?"
+      },
+      {
+        "line": 7,
+        "speaker": "Dan",
+        "en": "Yes, it's not far. There is a big park near the school.",
+        "uz": "Ha, uzoq emas. Maktab yonida katta park bor."
+      },
+      {
+        "line": 8,
+        "speaker": "Eva",
+        "en": "Great. This is a quiet area.",
+        "uz": "Zo'r. Bu tinch hudud."
+      }
+    ],
+    "key_expressions": [
+      "Do you live here?",
+      "I live on ...",
+      "It's not far."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Where does Eva live?",
+        "answer": "At number 12, Green Street."
+      },
+      {
+        "q": "Where is the shop?",
+        "answer": "On the corner."
+      },
+      {
+        "q": "Is the park far?",
+        "answer": "No, it isn't."
+      }
+    ],
+    "shadowing_task": "Say: I live in ... on ... Street."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G054",
+      "pattern": "I live in + city / at + number / on + street.",
+      "explanation_uz": "Yashash joyi: I live in Tashkent (shahar - in). I live on Green Street (ko'cha - on). I live at 12 Green Street (aniq manzil - at). Savol: Where do you live? Do you live here? 'he/she' bilan: He lives in ... (-s qo'shiladi). Eslatma: 'live' fe'li 'a/the' siz joy nomi bilan ishlatilganda 'in' kerak.",
+      "forms": {
+        "positive": "I live in a big city.",
+        "negative": "I don't live in a village.",
+        "question": "Where do you live?"
+      },
+      "examples": [
+        {
+          "en": "I live in Tashkent.",
+          "uz": "Men Toshkentda yashayman."
+        },
+        {
+          "en": "She lives on Green Street.",
+          "uz": "U Yashil ko'chada yashaydi."
+        },
+        {
+          "en": "Where do you live?",
+          "uz": "Qayerda yashaysiz?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I live at Tashkent.",
+          "correct": "I live in Tashkent.",
+          "note_uz": "Shahar - in."
+        },
+        {
+          "incorrect": "She live in London.",
+          "correct": "She lives in London.",
+          "note_uz": "she + -s."
+        },
+        {
+          "incorrect": "I live in Green Street.",
+          "correct": "I live on Green Street.",
+          "note_uz": "Ko'cha - on."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Ask: where / you / live",
+          "answer": "Where do you live?"
+        },
+        {
+          "prompt": "Answer: Tashkent",
+          "answer": "I live in Tashkent."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Eva: Hello. I live in a small town. It is near a big city. There is a park next to my house. There is a shop on my street. My neighbours are very kind. I like my town.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U07_L06_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Where does Eva live?",
+        "options": [
+          "in a big city",
+          "on a farm",
+          "in a small town",
+          "in a village"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Kichik shaharchada."
+      },
+      {
+        "q": "What is next to her house?",
+        "options": [
+          "a school",
+          "a bank",
+          "a shop",
+          "a park"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Park."
+      },
+      {
+        "q": "How are her neighbours?",
+        "options": [
+          "kind",
+          "new",
+          "noisy",
+          "old"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Mehribon."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "kind",
+        "uz": "mehribon"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Where do you live?",
+      "I live in Tashkent.",
+      "She lives on Green Street.",
+      "It's near the park.",
+      "It's not far."
+    ],
+    "pronunciation_focus": "'live' - liv (qisqa i). 'neighbour' - NEY-be ('gh' o'qilmaydi). 'village' - VI-lidj.",
+    "question_answer": [
+      {
+        "q": "Where do you live?",
+        "model_answer": "I live in Tashkent."
+      },
+      {
+        "q": "Do you live near a park?",
+        "model_answer": "Yes, I do."
+      }
+    ],
+    "sentence_construction": [
+      "Say where you live in 3 ways.",
+      "Ask 3 neighbour questions."
+    ],
+    "short_monologue": "Write 6 sentences about where you live.",
+    "ai_tutor_conversation": "The AI tutor is a new neighbour. Say where you live."
+  },
+  "reading": {
+    "title": "My Neighbourhood",
+    "text_en": "Eva lives on Green Street. She lives in a flat near a park. There is a small shop on the corner and a school is not far. Eva's neighbours are friendly. In the evening the street is quiet. She likes her neighbourhood very much.",
+    "text_uz": "Eva Yashil ko'chada yashaydi. U park yaqinidagi kvartirada yashaydi. Burchakda kichik do'kon bor va maktab uzoq emas. Evaning qo'shnilari do'stona. Kechqurun ko'cha tinch. U mahallasini juda yaxshi ko'radi.",
+    "key_vocabulary": [
+      "corner",
+      "friendly",
+      "evening"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Where Eva lives."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Where is the shop?",
+        "answer": "On the corner."
+      },
+      {
+        "q": "Is the street noisy?",
+        "answer": "No, it's quiet."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Does Eva like her area?",
+        "answer": "Yes, she does."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U07_L06_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Mahallangiz haqida 6 ta gap yozing.",
+    "model_answer": "I live in Tashkent. I live on Green Street. There is a park near my house. There is a small shop. My neighbours are kind. The street is quiet.",
+    "assessment_criteria": [
+      "Uses live in/on",
+      "Uses there is"
+    ],
+    "common_mistakes": [
+      "live at city",
+      "She live"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U07_L06_MC1",
+        "q": "I live ___ Tashkent.",
+        "options": [
+          "at the",
+          "on",
+          "in",
+          "to"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "shahar - in."
+      },
+      {
+        "id": "A1_U07_L06_MC2",
+        "q": "She ___ on Green Street.",
+        "options": [
+          "is live",
+          "live",
+          "living",
+          "lives"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "she + lives."
+      },
+      {
+        "id": "A1_U07_L06_MC3",
+        "q": "Where ___ you live?",
+        "options": [
+          "do",
+          "does",
+          "are",
+          "is"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "you + do."
+      },
+      {
+        "id": "A1_U07_L06_MC4",
+        "q": "I live ___ Green Street.",
+        "options": [
+          "at the",
+          "on",
+          "to",
+          "in"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "ko'cha - on."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U07_L06_FB1",
+        "sentence": "I ____ in Tashkent.",
+        "answer": "live",
+        "explanation_uz": "I live."
+      },
+      {
+        "id": "A1_U07_L06_FB2",
+        "sentence": "He ____ near the park.",
+        "answer": "lives",
+        "explanation_uz": "he + -s."
+      },
+      {
+        "id": "A1_U07_L06_FB3",
+        "sentence": "Where ____ you live?",
+        "answer": "do",
+        "explanation_uz": "you + do."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U07_L06_SB1",
+        "words": [
+          "live",
+          "I",
+          "Tashkent",
+          "in",
+          "."
+        ],
+        "answer": "I live in Tashkent.",
+        "explanation_uz": "I live in + joy."
+      },
+      {
+        "id": "A1_U07_L06_SB2",
+        "words": [
+          "do",
+          "Where",
+          "live",
+          "you",
+          "?"
+        ],
+        "answer": "Where do you live?",
+        "explanation_uz": "Where do you live?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U07_L06_TR1",
+        "direction": "en-uz",
+        "source": "I live near a big park.",
+        "answer": "Men katta park yaqinida yashayman."
+      },
+      {
+        "id": "A1_U07_L06_TR2",
+        "direction": "uz-en",
+        "source": "U Yashil ko'chada yashaydi.",
+        "answer": "She lives on Green Street."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U07_L06_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va kim qayerda yashashini yozing."
+    },
+    "speaking_task": {
+      "id": "A1_U07_L06_ST1",
+      "instruction_uz": "Qayerda yashashingizni ayting."
+    },
+    "writing_task": {
+      "id": "A1_U07_L06_WT1",
+      "instruction_uz": "Yashash joyi haqida yozing.",
+      "model_answer": "I live in Tashkent. I live on Green Street. There is a park near my house."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U07_L06_RP1",
+      "scenario": "New neighbour",
+      "ai_role": "Neighbour",
+      "learner_role": "You",
+      "goal": "Say where you live and ask about the area",
+      "useful_expressions": [
+        "Where do you live?",
+        "I live ...",
+        "Is there a shop?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Says address",
+        "Asks 2 questions"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U07_L06_RP2",
+      "scenario": "Describe the area",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Say 4 things in your area",
+      "useful_expressions": [
+        "There is a ...",
+        "It's near ...",
+        "It's not far."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 things",
+        "Correct there is"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "live",
+      "city",
+      "town",
+      "village",
+      "street",
+      "neighbour",
+      "near",
+      "far",
+      "shop",
+      "park"
+    ],
+    "main_grammar": "live in (shahar) / on (ko'cha) / at (raqam). Where do you live?",
+    "useful_expressions": [
+      "Where do you live?",
+      "I live in ...",
+      "It's near ..."
+    ],
+    "checklist": [
+      "I can say where I live",
+      "I can use in/on/at",
+      "I can describe my area"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write 8 sentences about your neighbourhood.",
+    "Tell someone in English where you live."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-05"
+  },
+  "content_version": "0.1.0"
+}

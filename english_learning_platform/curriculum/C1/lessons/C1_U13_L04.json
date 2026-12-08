@@ -1,0 +1,760 @@
+{
+  "lesson_id": "C1_U13_L04",
+  "level": "C1",
+  "unit_id": "C1_U13",
+  "lesson_number": 4,
+  "title_en": "Research Methods",
+  "title_uz": "Tadqiqot metodlari",
+  "duration_minutes": 12,
+  "topic": "describing research methods",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: describing research methods",
+      "uz": "Grammatikani qo'llash: describing research methods"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U13_L03"
+  ],
+  "communication_outcome": "You can talk and write about: describing research methods.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U13_L04_V01",
+      "en": "participant",
+      "ipa": "/pɑːˈtɪsɪpənt/",
+      "pronunciation_uz": "paatisipent",
+      "uz": "ishtirokchi",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "describing research methods",
+      "example_en": "Recruit participants.",
+      "example_uz": "Ishtirokchilarni jalb qilmoq.",
+      "collocations": "study participants",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L04_V02",
+      "en": "random",
+      "ipa": "/ˈrændəm/",
+      "pronunciation_uz": "rendem",
+      "uz": "tasodifiy",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "describing research methods",
+      "example_en": "A random sample.",
+      "example_uz": "Tasodifiy tanlama.",
+      "collocations": "at random",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L04_V03",
+      "en": "collect",
+      "ipa": "/kəˈlekt/",
+      "pronunciation_uz": "kelekt",
+      "uz": "yig'moq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "describing research methods",
+      "example_en": "Collect data.",
+      "example_uz": "Ma'lumot yig'moq.",
+      "collocations": "collect data",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L04_V04",
+      "en": "interview",
+      "ipa": "/ˈɪntəvjuː/",
+      "pronunciation_uz": "intevyu",
+      "uz": "intervyu",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "describing research methods",
+      "example_en": "Conduct an interview.",
+      "example_uz": "Intervyu o'tkazmoq.",
+      "collocations": "semi-structured interview",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L04_V05",
+      "en": "questionnaire",
+      "ipa": "/ˌkwestʃəˈneə/",
+      "pronunciation_uz": "kwestshene",
+      "uz": "so'rovnoma",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "describing research methods",
+      "example_en": "Distribute a questionnaire.",
+      "example_uz": "So'rovnoma tarqatmoq.",
+      "collocations": "complete a questionnaire",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L04_V06",
+      "en": "qualitative",
+      "ipa": "/ˈkwɒlɪtətɪv/",
+      "pronunciation_uz": "kwolitetiv",
+      "uz": "sifat jihatidan",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "describing research methods",
+      "example_en": "Qualitative data.",
+      "example_uz": "Sifat ma'lumotlari.",
+      "collocations": "qualitative research",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L04_V07",
+      "en": "quantitative",
+      "ipa": "/ˈkwɒntɪtətɪv/",
+      "pronunciation_uz": "kwontitetiv",
+      "uz": "miqdor jihatidan",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "describing research methods",
+      "example_en": "Quantitative analysis.",
+      "example_uz": "Miqdoriy tahlil.",
+      "collocations": "quantitative data",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L04_V08",
+      "en": "subsequently",
+      "ipa": "/ˈsʌbsɪkwəntli/",
+      "pronunciation_uz": "sabsikventli",
+      "uz": "keyinchalik",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "describing research methods",
+      "example_en": "Subsequently analysed.",
+      "example_uz": "Keyinchalik tahlil qilindi.",
+      "collocations": "and subsequently",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L04_V09",
+      "en": "administer",
+      "ipa": "/ədˈmɪnɪstə/",
+      "pronunciation_uz": "edministe",
+      "uz": "o'tkazmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "describing research methods",
+      "example_en": "Administer a test.",
+      "example_uz": "Test o'tkazmoq.",
+      "collocations": "administer a survey",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L04_V10",
+      "en": "consent",
+      "ipa": "/kənˈsent/",
+      "pronunciation_uz": "kensent",
+      "uz": "rozilik",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "describing research methods",
+      "example_en": "Informed consent.",
+      "example_uz": "Ongli rozilik.",
+      "collocations": "obtain consent",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L04_V11",
+      "en": "control group",
+      "ipa": "/kənˈtrəʊl ɡruːp/",
+      "pronunciation_uz": "kentroul gruup",
+      "uz": "nazorat guruhi",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "describing research methods",
+      "example_en": "A control group.",
+      "example_uz": "Nazorat guruhi.",
+      "collocations": "assign to a control group",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L04_V12",
+      "en": "replicate",
+      "ipa": "/ˈreplɪkeɪt/",
+      "pronunciation_uz": "replikeyt",
+      "uz": "takrorlamoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "describing research methods",
+      "example_en": "Replicate the study.",
+      "example_uz": "Tadqiqotni takrorlamoq.",
+      "collocations": "fail to replicate",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A supervisor reviews a methods section.",
+    "context_uz": "Rahbar metodlar bo'limini ko'rib chiqadi.",
+    "speakers": [
+      {
+        "name": "Supervisor",
+        "role": "supervisor"
+      },
+      {
+        "name": "Ayla",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Supervisor",
+        "en": "Methods sections use the passive. Why?",
+        "uz": "Metodlar bo'limi passivdan foydalanadi. Nega?"
+      },
+      {
+        "line": 2,
+        "speaker": "Ayla",
+        "en": "The focus is on what was done, not who did it.",
+        "uz": "Diqqat kim emas, nima qilingani."
+      },
+      {
+        "line": 3,
+        "speaker": "Supervisor",
+        "en": "Right. Say: Participants were selected at random.",
+        "uz": "To'g'ri. Deng: Participants were selected at random."
+      },
+      {
+        "line": 4,
+        "speaker": "Ayla",
+        "en": "And data was collected or were collected?",
+        "uz": "Va data was collected yoki were collected?"
+      },
+      {
+        "line": 5,
+        "speaker": "Supervisor",
+        "en": "In formal writing, data were collected, then analysed.",
+        "uz": "Rasmiy yozuvda data were collected, so'ng analysed."
+      },
+      {
+        "line": 6,
+        "speaker": "Ayla",
+        "en": "I'll add that consent was obtained from all participants.",
+        "uz": "Barcha ishtirokchilardan rozilik olingani haqida qo'shaman."
+      }
+    ],
+    "key_expressions": [
+      "Methods sections use the passive. Why?",
+      "Right. Say: Participants were selected at random.",
+      "In formal writing, data were collected, then analysed."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Why passive?",
+        "answer": "Focus on actions."
+      },
+      {
+        "q": "How were participants chosen?",
+        "answer": "At random."
+      },
+      {
+        "q": "What was obtained?",
+        "answer": "Consent."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G644",
+      "pattern": "methods language: passive voice (data were collected), purpose clauses (in order to), sequence (initially, subsequently), sampling and analysis vocabulary",
+      "explanation_uz": "Metodlar bo'limida passiv ko'p: Data were collected..., Participants were selected... Maqsad: in order to / so as to. Ketma-ketlik: initially, subsequently, finally. Data — ko'plik: data were.",
+      "forms": {
+        "positive": "Participants were selected at random.",
+        "negative": "No incentives were offered.",
+        "question": "How were the data analysed?"
+      },
+      "examples": [
+        {
+          "en": "Participants were selected at random.",
+          "uz": "Ishtirokchilar tasodifiy tanlandi."
+        },
+        {
+          "en": "Data were collected through interviews.",
+          "uz": "Ma'lumotlar intervyular orqali yig'ildi."
+        },
+        {
+          "en": "The results were subsequently analysed.",
+          "uz": "Natijalar keyinchalik tahlil qilindi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Data was collected by survey.",
+          "correct": "Data were collected by survey.",
+          "note_uz": "were."
+        },
+        {
+          "incorrect": "Participants selected randomly.",
+          "correct": "Participants were selected randomly.",
+          "note_uz": "were."
+        },
+        {
+          "incorrect": "In order for collect data.",
+          "correct": "In order to collect data.",
+          "note_uz": "to."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "were / data / collected / interviews / through",
+          "answer": "data were collected through interviews"
+        },
+        {
+          "prompt": "selected / were / participants / random / at",
+          "answer": "participants were selected at random"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "The focus is on what was done, not who did it. And data was collected or were collected? I'll add that consent was obtained from all participants.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p03_c.zip",
+      "file": "C1_U13_L04_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Passive?",
+        "options": [
+          "Jokes",
+          "Poems",
+          "Methods",
+          "Songs"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "methods."
+      },
+      {
+        "q": "Participants?",
+        "options": [
+          "By age",
+          "By name",
+          "By force",
+          "At random"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "random."
+      },
+      {
+        "q": "Data?",
+        "options": [
+          "were collected",
+          "are collect",
+          "was collect",
+          "to collect"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "were."
+      },
+      {
+        "q": "Consent?",
+        "options": [
+          "Hidden",
+          "Obtained",
+          "Sold",
+          "Lost"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "obtained."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Participants were selected at random.",
+        "uz": "Ishtirokchilar tasodifiy tanlandi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Methods sections use the passive. Why?",
+      "Participants were ...",
+      "Data were ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "Why passive?",
+        "model_answer": "Focus on actions."
+      },
+      {
+        "q": "How were participants chosen?",
+        "model_answer": "At random."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: describe research methods"
+  },
+  "reading": {
+    "title": "Writing the Methods",
+    "text_en": "A methods section tells the reader exactly how the study was carried out so that others can replicate it. The passive voice keeps attention on the procedure, as in participants were selected at random. Sequence words such as initially and subsequently order the stages, and purpose clauses with in order to explain why each step was taken. In formal writing, data is often treated as plural. Passive constructions are favoured here because the focus lies on the actions rather than on the researchers themselves. Precise measurements, clear units and a neutral tone further ensure that another team could replicate the study and verify its findings independently.",
+    "text_uz": "Metodlar bo'limi o'quvchiga tadqiqot qanday o'tkazilganini aniq aytadi, shunda boshqalar uni takrorlay oladi. Passiv ovoz diqqatni jarayonda ushlab turadi: participants were selected at random. Initially va subsequently kabi ketma-ketlik so'zlari bosqichlarni tartiblaydi, in order to bilan maqsad gaplari har bir qadam nima uchun qo'yilganini tushuntiradi. Rasmiy yozuvda data ko'pincha ko'plik sifatida qaraladi. Bu yerda majhul nisbat afzal ko'riladi, chunki e'tibor tadqiqotchilarning o'ziga emas, harakatlarga qaratiladi. Aniq o'lchovlar, ravshan birliklar va neytral ohang boshqa guruh tadqiqotni takrorlab, natijalarni mustaqil tekshira olishini ham ta'minlaydi.",
+    "key_vocabulary": [
+      "replicate",
+      "procedure",
+      "plural"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Writing the methods."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does a methods section explain?",
+        "answer": "How the study was carried out."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Why is the passive used?",
+        "answer": "To focus on the procedure."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p08.zip",
+      "file": "C1_U13_L04_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 5 sentences describing a study's methods.",
+    "model_answer": "Participants were selected at random. Data were collected through interviews. A questionnaire was administered initially. Results were subsequently analysed. Consent was obtained from all participants.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "Data was collected by survey.",
+      "Participants selected randomly."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U13_L04_MC1",
+        "q": "Participants ___ selected at random.",
+        "options": [
+          "was",
+          "are to",
+          "were",
+          "been"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "were."
+      },
+      {
+        "id": "C1_U13_L04_MC2",
+        "q": "Data ___ collected.",
+        "options": [
+          "is",
+          "been",
+          "was",
+          "were"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "data were."
+      },
+      {
+        "id": "C1_U13_L04_MC3",
+        "q": "Consent ___ obtained.",
+        "options": [
+          "was",
+          "did",
+          "were",
+          "is to"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "was."
+      },
+      {
+        "id": "C1_U13_L04_MC4",
+        "q": "It was done in ___ to compare.",
+        "options": [
+          "orders",
+          "order",
+          "ordered",
+          "ordering"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "in order to."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U13_L04_FB1",
+        "sentence": "Participants ____ selected. (were)",
+        "answer": "were",
+        "explanation_uz": "were."
+      },
+      {
+        "id": "C1_U13_L04_FB2",
+        "sentence": "Data ____ collected. (were)",
+        "answer": "were",
+        "explanation_uz": "were."
+      },
+      {
+        "id": "C1_U13_L04_FB3",
+        "sentence": "Consent ____ obtained. (was)",
+        "answer": "was",
+        "explanation_uz": "was."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U13_L04_SB1",
+        "words": [
+          "Participants",
+          "were",
+          "selected",
+          "at",
+          "random",
+          "."
+        ],
+        "answer": "Participants were selected at random.",
+        "explanation_uz": "passive"
+      },
+      {
+        "id": "C1_U13_L04_SB2",
+        "words": [
+          "Data",
+          "were",
+          "collected",
+          "through",
+          "interviews",
+          "."
+        ],
+        "answer": "Data were collected through interviews.",
+        "explanation_uz": "passive"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U13_L04_TR1",
+        "direction": "en-uz",
+        "source": "Data were collected through interviews.",
+        "answer": "Ma'lumotlar intervyular orqali yig'ildi."
+      },
+      {
+        "id": "C1_U13_L04_TR2",
+        "direction": "uz-en",
+        "source": "Ishtirokchilar tasodifiy tanlandi.",
+        "answer": "Participants were selected at random."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U13_L04_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U13_L04_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U13_L04_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Participants were selected at random."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U13_L04_RP1",
+      "scenario": "Research",
+      "ai_role": "Supervisor",
+      "learner_role": "You",
+      "goal": "Review methods",
+      "useful_expressions": [
+        "were selected",
+        "were collected",
+        "in order to"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "exact"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U13_L04_RP2",
+      "scenario": "Research",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I will revise",
+        "consent",
+        "initially"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "careful"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "participant",
+      "random",
+      "collect",
+      "interview",
+      "questionnaire",
+      "qualitative",
+      "quantitative",
+      "subsequently",
+      "administer",
+      "consent",
+      "control group",
+      "replicate"
+    ],
+    "main_grammar": "methods-section language.",
+    "useful_expressions": [
+      "Participants were ...",
+      "Data were ...",
+      "... in order to ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

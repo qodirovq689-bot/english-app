@@ -1,0 +1,757 @@
+{
+  "lesson_id": "A1_U01_L04",
+  "level": "A1",
+  "unit_id": "A1_U01",
+  "lesson_number": 4,
+  "title_en": "Numbers 0-20 and Phone Numbers",
+  "title_uz": "0-20 gacha sonlar va telefon raqamlari",
+  "duration_minutes": 12,
+  "topic": "Numbers and Personal Information",
+  "learning_objectives": [
+    {
+      "en": "Count from 0 to 20",
+      "uz": "0 dan 20 gacha sanash"
+    },
+    {
+      "en": "Say your age and phone number",
+      "uz": "Yoshingiz va telefon raqamingizni aytish"
+    },
+    {
+      "en": "Ask 'How old are you?' and 'What's your number?'",
+      "uz": "'How old are you?' va 'What's your number?' deb so'rash"
+    }
+  ],
+  "prerequisites": [
+    "A1_U01_L03"
+  ],
+  "communication_outcome": "You can say numbers up to 20, your age and your phone number.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U01_L04_V01",
+      "en": "zero",
+      "ipa": "/ˈzɪərəʊ/",
+      "pronunciation_uz": "ziro",
+      "uz": "nol",
+      "part_of_speech": "number",
+      "level": "A1",
+      "topic": "Numbers and Personal Information",
+      "example_en": "My phone number has a zero.",
+      "example_uz": "Telefon raqamimda nol bor.",
+      "collocations": "zero, oh",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L04_V02",
+      "en": "one",
+      "ipa": "/wʌn/",
+      "pronunciation_uz": "van",
+      "uz": "bir",
+      "part_of_speech": "number",
+      "level": "A1",
+      "topic": "Numbers and Personal Information",
+      "example_en": "I have one brother.",
+      "example_uz": "Mening bitta akam bor.",
+      "collocations": "one book",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L04_V03",
+      "en": "two",
+      "ipa": "/tuː/",
+      "pronunciation_uz": "tu",
+      "uz": "ikki",
+      "part_of_speech": "number",
+      "level": "A1",
+      "topic": "Numbers and Personal Information",
+      "example_en": "She has two sisters.",
+      "example_uz": "Uning ikkita singlisi bor.",
+      "collocations": "two cups",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L04_V04",
+      "en": "three",
+      "ipa": "/θriː/",
+      "pronunciation_uz": "thri",
+      "uz": "uch",
+      "part_of_speech": "number",
+      "level": "A1",
+      "topic": "Numbers and Personal Information",
+      "example_en": "Three students are here.",
+      "example_uz": "Bu yerda uch talaba bor.",
+      "collocations": "three friends",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L04_V05",
+      "en": "five",
+      "ipa": "/faɪv/",
+      "pronunciation_uz": "fayv",
+      "uz": "besh",
+      "part_of_speech": "number",
+      "level": "A1",
+      "topic": "Numbers and Personal Information",
+      "example_en": "I am here at five.",
+      "example_uz": "Men beshda shu yerdaman.",
+      "collocations": "five minutes",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L04_V06",
+      "en": "ten",
+      "ipa": "/ten/",
+      "pronunciation_uz": "ten",
+      "uz": "o'n",
+      "part_of_speech": "number",
+      "level": "A1",
+      "topic": "Numbers and Personal Information",
+      "example_en": "Ten plus ten is twenty.",
+      "example_uz": "O'n qo'shuv o'n yigirma bo'ladi.",
+      "collocations": "ten people",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L04_V07",
+      "en": "fifteen",
+      "ipa": "/ˌfɪfˈtiːn/",
+      "pronunciation_uz": "fiftin",
+      "uz": "o'n besh",
+      "part_of_speech": "number",
+      "level": "A1",
+      "topic": "Numbers and Personal Information",
+      "example_en": "He is fifteen minutes late.",
+      "example_uz": "U o'n besh daqiqa kechikdi.",
+      "collocations": "fifteen minutes",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L04_V08",
+      "en": "twenty",
+      "ipa": "/ˈtwenti/",
+      "pronunciation_uz": "tventi",
+      "uz": "yigirma",
+      "part_of_speech": "number",
+      "level": "A1",
+      "topic": "Numbers and Personal Information",
+      "example_en": "My brother is twenty.",
+      "example_uz": "Akam yigirma yoshda.",
+      "collocations": "twenty years old",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L04_V09",
+      "en": "old",
+      "ipa": "/əʊld/",
+      "pronunciation_uz": "ould",
+      "uz": "keksa; yoshda",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Numbers and Personal Information",
+      "example_en": "How old are you?",
+      "example_uz": "Siz necha yoshdasiz?",
+      "collocations": "how old, years old",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L04_V10",
+      "en": "age",
+      "ipa": "/eɪdʒ/",
+      "pronunciation_uz": "eyj",
+      "uz": "yosh",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Numbers and Personal Information",
+      "example_en": "What is your age?",
+      "example_uz": "Yoshingiz nechada?",
+      "collocations": "age group",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L04_V11",
+      "en": "phone number",
+      "ipa": "/ˈfəʊn ˌnʌmbə/",
+      "pronunciation_uz": "foun nambe",
+      "uz": "telefon raqami",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Numbers and Personal Information",
+      "example_en": "What's your phone number?",
+      "example_uz": "Telefon raqamingiz nima?",
+      "collocations": "give a phone number",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L04_V12",
+      "en": "how",
+      "ipa": "/haʊ/",
+      "pronunciation_uz": "hau",
+      "uz": "qanday; qancha",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Numbers and Personal Information",
+      "example_en": "How are you?",
+      "example_uz": "Qandaysiz?",
+      "collocations": "how old, how much",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A receptionist at a language school registers a new student.",
+    "context_uz": "Til maktabidagi administrator yangi talabani ro'yxatga oladi.",
+    "speakers": [
+      {
+        "name": "Receptionist",
+        "role": "school staff"
+      },
+      {
+        "name": "Bobur",
+        "role": "new student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Receptionist",
+        "en": "Hello. What's your name, please?",
+        "uz": "Salom. Ismingiz nima, iltimos?"
+      },
+      {
+        "line": 2,
+        "speaker": "Bobur",
+        "en": "My name is Bobur Aliev.",
+        "uz": "Mening ismim Bobur Aliyev."
+      },
+      {
+        "line": 3,
+        "speaker": "Receptionist",
+        "en": "How old are you, Bobur?",
+        "uz": "Necha yoshdasiz, Bobur?"
+      },
+      {
+        "line": 4,
+        "speaker": "Bobur",
+        "en": "I'm eighteen.",
+        "uz": "Men o'n sakkiz yoshdaman."
+      },
+      {
+        "line": 5,
+        "speaker": "Receptionist",
+        "en": "And what's your phone number?",
+        "uz": "Telefon raqamingiz nima?"
+      },
+      {
+        "line": 6,
+        "speaker": "Bobur",
+        "en": "It's nine, zero, one, two, three, four, five.",
+        "uz": "To'qqiz, nol, bir, ikki, uch, to'rt, besh."
+      },
+      {
+        "line": 7,
+        "speaker": "Receptionist",
+        "en": "Thank you. Nice to meet you, Bobur.",
+        "uz": "Rahmat. Tanishganimdan xursandman, Bobur."
+      }
+    ],
+    "key_expressions": [
+      "How old are you?",
+      "I'm ... years old",
+      "What's your phone number?",
+      "It's ..."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "How old is Bobur?",
+        "answer": "He is eighteen."
+      },
+      {
+        "q": "What is Bobur's last name?",
+        "answer": "Aliev."
+      },
+      {
+        "q": "Where is Bobur?",
+        "answer": "At a language school."
+      }
+    ],
+    "shadowing_task": "Repeat each line. Then say your own age and the first five digits of your phone number."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G004",
+      "pattern": "How old + am/is/are + subject? / I am + number",
+      "explanation_uz": "Yoshni so'rash uchun 'How old are you?' deb aytiladi. Javob: 'I am twenty' yoki 'I'm twenty years old'. O'zbek tilidagi 'yigirma yoshdaman' inglizchada 'to be' (am/is/are) bilan quriladi: I am twenty. 'I have twenty years' deyish xato. Telefon raqami raqamma-raqam o'qiladi, 0 'zero' yoki 'oh' deb aytiladi.",
+      "forms": {
+        "positive": "I am twenty. / She is fifteen.",
+        "negative": "I am not twenty. / He is not ten.",
+        "question": "How old are you? / How old is he?"
+      },
+      "examples": [
+        {
+          "en": "I am nineteen.",
+          "uz": "Men o'n to'qqiz yoshdaman."
+        },
+        {
+          "en": "How old is your sister?",
+          "uz": "Opangiz/singlingiz necha yoshda?"
+        },
+        {
+          "en": "She is twelve years old.",
+          "uz": "U o'n ikki yoshda."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I have twenty years.",
+          "correct": "I am twenty.",
+          "note_uz": "O'zbekchadan so'zma-so'z tarjima: inglizchada yosh 'to be' bilan aytiladi, 'have' bilan emas."
+        },
+        {
+          "incorrect": "How old you are?",
+          "correct": "How old are you?",
+          "note_uz": "Savolda 'are' 'you' dan oldin keladi."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Complete: I ___ twenty.",
+          "answer": "am"
+        },
+        {
+          "prompt": "Complete: How old ___ she?",
+          "answer": "is"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Teacher",
+        "accent": "British"
+      },
+      {
+        "name": "Student",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Teacher: What's your phone number, Mina? Student: It's zero, seven, one, five, two, zero, nine. Teacher: And how old are you? Student: I'm sixteen. Teacher: Thank you, Mina.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U01_L04_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "How old is Mina?",
+        "options": [
+          "Fifteen",
+          "Seventeen",
+          "Sixteen",
+          "Twenty"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Mina: 'I'm sixteen.'"
+      },
+      {
+        "q": "What is the last digit of her number?",
+        "options": [
+          "2",
+          "5",
+          "0",
+          "9"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Raqam: 0715209 - oxirgisi 9."
+      },
+      {
+        "q": "Who asks the questions?",
+        "options": [
+          "The teacher",
+          "A friend",
+          "A doctor",
+          "Mina"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Teacher so'rayapti."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "sixteen",
+        "uz": "o'n olti (teen - 'tiin' cho'ziq)"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "One, two, three, four, five.",
+      "How old are you?",
+      "I'm twenty years old.",
+      "What's your phone number?",
+      "It's zero, nine, zero..."
+    ],
+    "pronunciation_focus": "'thirteen' va 'thirty' farqi: -teen urg'u oxirida (thir-TEEN), -ty urg'u boshida (THIR-ty). 'three' /θriː/ - tilni tishlar orasiga qo'ying.",
+    "question_answer": [
+      {
+        "q": "How old are you?",
+        "model_answer": "I'm ... years old."
+      },
+      {
+        "q": "What's your phone number?",
+        "model_answer": "It's ..."
+      }
+    ],
+    "sentence_construction": [
+      "Say numbers from one to twenty.",
+      "Say your phone number digit by digit."
+    ],
+    "short_monologue": "Say: My name is ... I am ... years old. My phone number is ...",
+    "ai_tutor_conversation": "The AI tutor is a receptionist. Give your name, age and a phone number (you may use a made-up number)."
+  },
+  "reading": {
+    "title": "Three Friends",
+    "text_en": "Ali is eighteen. Nodira is seventeen. Jamshid is twenty. They are friends. Ali's phone number is nine, zero, one, two, three, four, five. They are in the same English class. The class is at five o'clock. They like English. The teacher is kind and friendly.",
+    "text_uz": "Ali o'n sakkiz yoshda. Nodira o'n yetti yoshda. Jamshid yigirma yoshda. Ular do'st. Alining telefon raqami 9012345. Ular bir xil ingliz tili guruhida. Dars soat beshda. Ular ingliz tilini yaxshi ko'radi. O'qituvchi mehribon va xushmuomala.",
+    "key_vocabulary": [
+      "friends",
+      "phone number",
+      "class",
+      "o'clock"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Three friends and their ages."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "How old is Nodira?",
+        "answer": "Seventeen."
+      },
+      {
+        "q": "Who is twenty?",
+        "answer": "Jamshid."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Who is the youngest?",
+        "answer": "Nodira."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_reading_v2_p01.zip",
+      "file": "A1_U01_L04_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Do'stingiz haqida 3 jumla yozing: ismi, yoshi, telefon raqamining oxirgi uch raqami.",
+    "model_answer": "My friend is Lola. She is nineteen. Her number ends with seven, eight, nine.",
+    "assessment_criteria": [
+      "Uses 'is' with she/he",
+      "Numbers written as words",
+      "3 sentences"
+    ],
+    "common_mistakes": [
+      "Using 'have' for age",
+      "Forgetting 'is'"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U01_L04_MC1",
+        "q": "How old ___ you?",
+        "options": [
+          "am",
+          "be",
+          "are",
+          "is"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "'you' bilan 'are'."
+      },
+      {
+        "id": "A1_U01_L04_MC2",
+        "q": "She ___ fifteen.",
+        "options": [
+          "has",
+          "am",
+          "are",
+          "is"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "She + is; yosh 'have' bilan aytilmaydi."
+      },
+      {
+        "id": "A1_U01_L04_MC3",
+        "q": "Which number is 13?",
+        "options": [
+          "thirteen",
+          "thirty",
+          "three",
+          "fourteen"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "13 = thirteen."
+      },
+      {
+        "id": "A1_U01_L04_MC4",
+        "q": "'Necha yoshdasiz?' in English:",
+        "options": [
+          "How many are you?",
+          "How old are you?",
+          "Who old are you?",
+          "What age you?"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "How old are you?"
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U01_L04_FB1",
+        "sentence": "I ____ twenty years old.",
+        "answer": "am",
+        "explanation_uz": "I + am."
+      },
+      {
+        "id": "A1_U01_L04_FB2",
+        "sentence": "How ____ is your brother?",
+        "answer": "old",
+        "explanation_uz": "How old is ...?"
+      },
+      {
+        "id": "A1_U01_L04_FB3",
+        "sentence": "Ten plus five is ____.",
+        "answer": "fifteen",
+        "explanation_uz": "10 + 5 = fifteen."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U01_L04_SB1",
+        "words": [
+          "old",
+          "How",
+          "you",
+          "are",
+          "?"
+        ],
+        "answer": "How old are you?",
+        "explanation_uz": "Savol tartibi: How old + are + you."
+      },
+      {
+        "id": "A1_U01_L04_SB2",
+        "words": [
+          "is",
+          "She",
+          "twelve",
+          "years",
+          "old"
+        ],
+        "answer": "She is twelve years old",
+        "explanation_uz": "Subyekt + is + son + years old."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U01_L04_TR1",
+        "direction": "en-uz",
+        "source": "I'm sixteen years old.",
+        "answer": "Men o'n olti yoshdaman."
+      },
+      {
+        "id": "A1_U01_L04_TR2",
+        "direction": "uz-en",
+        "source": "Mening telefon raqamim 9012345.",
+        "answer": "My phone number is nine, zero, one, two, three, four, five."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U01_L04_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va telefon raqamining oxirgi raqamini yozing."
+    },
+    "speaking_task": {
+      "id": "A1_U01_L04_ST1",
+      "instruction_uz": "Yoshingizni va telefon raqamingizni inglizcha ayting."
+    },
+    "writing_task": {
+      "id": "A1_U01_L04_WT1",
+      "instruction_uz": "Yoshingiz haqida 2 jumla yozing.",
+      "model_answer": "I am twenty. My brother is fifteen."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U01_L04_RP1",
+      "scenario": "Registering at a gym",
+      "ai_role": "Receptionist",
+      "learner_role": "New member",
+      "goal": "Give your name, age and phone number",
+      "useful_expressions": [
+        "I'm ... years old",
+        "It's ...",
+        "My number is ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Says age with 'am'",
+        "Says phone number digit by digit"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U01_L04_RP2",
+      "scenario": "Meeting a new classmate",
+      "ai_role": "Classmate",
+      "learner_role": "Student",
+      "goal": "Ask and answer about age",
+      "useful_expressions": [
+        "How old are you?",
+        "I'm ...",
+        "Really?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Asks 'How old are you?'",
+        "Answers correctly"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "zero",
+      "one",
+      "two",
+      "three",
+      "five",
+      "ten",
+      "fifteen",
+      "twenty",
+      "old",
+      "age",
+      "phone number",
+      "how"
+    ],
+    "main_grammar": "I am + number; How old are you?",
+    "useful_expressions": [
+      "How old are you?",
+      "I'm ... years old",
+      "What's your phone number?",
+      "It's ..."
+    ],
+    "checklist": [
+      "I can count to 20",
+      "I can say my age",
+      "I can say my phone number"
+    ]
+  },
+  "homework": [
+    "Count 1-20 aloud twice.",
+    "Write the ages of 4 family members using 'is/are'."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

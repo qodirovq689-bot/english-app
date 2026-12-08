@@ -1,0 +1,762 @@
+{
+  "lesson_id": "C1_U20_L02",
+  "level": "C1",
+  "unit_id": "C1_U20",
+  "lesson_number": 2,
+  "title_en": "Review: Complex Sentences",
+  "title_uz": "Takrorlash: murakkab gaplar",
+  "duration_minutes": 12,
+  "topic": "review of complex sentences",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: review of complex sentences",
+      "uz": "Grammatikani qo'llash: review of complex sentences"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U20_L01"
+  ],
+  "communication_outcome": "You can talk and write about: review of complex sentences.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U20_L02_V01",
+      "en": "inversion",
+      "ipa": "/ɪnˈvɜːʃn/",
+      "pronunciation_uz": "invyorshn",
+      "uz": "inversiya",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "review of complex sentences",
+      "example_en": "Use inversion.",
+      "example_uz": "Inversiyadan foydalaning.",
+      "collocations": "subject-verb inversion",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U20_L02_V02",
+      "en": "cleft sentence",
+      "ipa": "/kleft ˈsentəns/",
+      "pronunciation_uz": "kleft sentens",
+      "uz": "ajratilgan gap",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "review of complex sentences",
+      "example_en": "A cleft sentence.",
+      "example_uz": "Ajratilgan gap.",
+      "collocations": "form a cleft sentence",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U20_L02_V03",
+      "en": "conditional",
+      "ipa": "/kənˈdɪʃənl/",
+      "pronunciation_uz": "kendishenl",
+      "uz": "shart gap",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "review of complex sentences",
+      "example_en": "A mixed conditional.",
+      "example_uz": "Aralash shart gap.",
+      "collocations": "third conditional",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U20_L02_V04",
+      "en": "clause",
+      "ipa": "/klɔːz/",
+      "pronunciation_uz": "klooz",
+      "uz": "gap qismi",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "review of complex sentences",
+      "example_en": "A relative clause.",
+      "example_uz": "Aniqlovchi gap.",
+      "collocations": "main clause",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U20_L02_V05",
+      "en": "emphasis",
+      "ipa": "/ˈemfəsɪs/",
+      "pronunciation_uz": "emfesis",
+      "uz": "urg'u",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "review of complex sentences",
+      "example_en": "Add emphasis.",
+      "example_uz": "Urg'u qo'shmoq.",
+      "collocations": "place emphasis",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U20_L02_V06",
+      "en": "participle",
+      "ipa": "/ˈpɑːtɪsɪpl/",
+      "pronunciation_uz": "paatisipl",
+      "uz": "sifatdosh",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "review of complex sentences",
+      "example_en": "A past participle.",
+      "example_uz": "O'tgan zamon sifatdoshi.",
+      "collocations": "present participle",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U20_L02_V07",
+      "en": "subordinate",
+      "ipa": "/səˈbɔːdɪnət/",
+      "pronunciation_uz": "sebordinet",
+      "uz": "tobe",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "review of complex sentences",
+      "example_en": "A subordinate clause.",
+      "example_uz": "Ergash gap.",
+      "collocations": "subordinate clause",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U20_L02_V08",
+      "en": "fronting",
+      "ipa": "/ˈfrʌntɪŋ/",
+      "pronunciation_uz": "franting",
+      "uz": "oldinga chiqarish",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "review of complex sentences",
+      "example_en": "Use fronting.",
+      "example_uz": "Oldinga chiqarishdan foydalaning.",
+      "collocations": "adverbial fronting",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U20_L02_V09",
+      "en": "rarely",
+      "ipa": "/ˈreəli/",
+      "pronunciation_uz": "reeli",
+      "uz": "kamdan-kam",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "review of complex sentences",
+      "example_en": "Rarely seen.",
+      "example_uz": "Kamdan-kam ko'riladi.",
+      "collocations": "rarely if ever",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U20_L02_V10",
+      "en": "scarcely",
+      "ipa": "/ˈskeəsli/",
+      "pronunciation_uz": "skeesli",
+      "uz": "zo'rg'a",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "review of complex sentences",
+      "example_en": "Scarcely finished.",
+      "example_uz": "Zo'rg'a tugatdi.",
+      "collocations": "scarcely ever",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U20_L02_V11",
+      "en": "hardly",
+      "ipa": "/ˈhɑːdli/",
+      "pronunciation_uz": "haadli",
+      "uz": "deyarli",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "review of complex sentences",
+      "example_en": "Hardly noticed.",
+      "example_uz": "Deyarli sezilmadi.",
+      "collocations": "hardly any",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U20_L02_V12",
+      "en": "syntax",
+      "ipa": "/ˈsɪntæks/",
+      "pronunciation_uz": "sintaks",
+      "uz": "sintaksis",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "review of complex sentences",
+      "example_en": "Complex syntax.",
+      "example_uz": "Murakkab sintaksis.",
+      "collocations": "English syntax",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A tutor and student polish complex sentences.",
+    "context_uz": "Repetitor va talaba murakkab gaplarni sayqallaydi.",
+    "speakers": [
+      {
+        "name": "Ms Reed",
+        "role": "tutor"
+      },
+      {
+        "name": "Paolo",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Ms Reed",
+        "en": "Try adding emphasis with inversion: not only did you finish, but you improved.",
+        "uz": "Inversiya bilan urg'u qo'shing: nafaqat tugatdingiz, balki yaxshilandingiz."
+      },
+      {
+        "line": 2,
+        "speaker": "Paolo",
+        "en": "Hardly had I started when the bell rang.",
+        "uz": "Zo'rg'a boshlagan edim, qo'ng'iroq chaldi."
+      },
+      {
+        "line": 3,
+        "speaker": "Ms Reed",
+        "en": "Perfect. Now a cleft: what matters is clear syntax.",
+        "uz": "Mukammal. Endi cleft: muhimi aniq sintaksis."
+      },
+      {
+        "line": 4,
+        "speaker": "Paolo",
+        "en": "Had I known the rule, I would have used it earlier.",
+        "uz": "Qoidani bilganimda, uni oldinroq ishlatgan bo'lardim."
+      },
+      {
+        "line": 5,
+        "speaker": "Ms Reed",
+        "en": "Rarely do students master a mixed conditional so fast.",
+        "uz": "Talabalar aralash shartni bunchalik tez kamdan-kam o'zlashtiradi."
+      },
+      {
+        "line": 6,
+        "speaker": "Paolo",
+        "en": "Having practised daily, I feel more confident.",
+        "uz": "Har kuni mashq qilgach, o'zimni ishonchliroq his qilaman."
+      }
+    ],
+    "key_expressions": [
+      "Try adding emphasis with inversion: not only did you finish, but you improved.",
+      "Perfect. Now a cleft: what matters is clear syntax.",
+      "Rarely do students master a mixed conditional so fast."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What does Ms Reed teach?",
+        "answer": "Inversion and clefts."
+      },
+      {
+        "q": "What did Paolo use?",
+        "answer": "A mixed conditional."
+      },
+      {
+        "q": "How does Paolo feel?",
+        "answer": "More confident."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G698",
+      "pattern": "complex sentence review: inversion, cleft sentences, mixed conditionals, participle clauses; patterns such as not only did, what matters is, had I known",
+      "explanation_uz": "Murakkab shakllar: inversiya (Not only did she win...), cleft (What matters is...), aralash shart (Had I known, I would have called), sifatdosh gap (Having finished, she left).",
+      "forms": {
+        "positive": "Not only did she win, but she also smiled.",
+        "negative": "Never had I seen such a view.",
+        "question": "What matters most here?"
+      },
+      "examples": [
+        {
+          "en": "Not only did she win, but she also smiled.",
+          "uz": "U nafaqat yutdi, balki jilmaydi ham."
+        },
+        {
+          "en": "Had I known, I would have called.",
+          "uz": "Bilganimda, qo'ng'iroq qilgan bo'lardim."
+        },
+        {
+          "en": "What matters is the result.",
+          "uz": "Muhimi natija."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Not only she did win.",
+          "correct": "Not only did she win.",
+          "note_uz": "did she."
+        },
+        {
+          "incorrect": "Had I knew, I would call.",
+          "correct": "Had I known, I would have called.",
+          "note_uz": "known, would have called."
+        },
+        {
+          "incorrect": "What matter is the result.",
+          "correct": "What matters is the result.",
+          "note_uz": "matters."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "only / did / not / she / win",
+          "answer": "not only did she win"
+        },
+        {
+          "prompt": "known / I / had / would / called / have / I",
+          "answer": "had I known I would have called"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Hardly had I started when the bell rang. Had I known the rule, I would have used it earlier. Having practised daily, I feel more confident.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p05_b.zip",
+      "file": "C1_U20_L02_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Hardly had I ___?",
+        "options": [
+          "start",
+          "started",
+          "starting",
+          "starts"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "started."
+      },
+      {
+        "q": "Cleft?",
+        "options": [
+          "Syntax",
+          "Is syntax",
+          "What matters is syntax",
+          "I like syntax"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "cleft."
+      },
+      {
+        "q": "Paolo practised?",
+        "options": [
+          "Once",
+          "Rarely",
+          "Never",
+          "Daily"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "daily."
+      },
+      {
+        "q": "Ms Reed is?",
+        "options": [
+          "Impressed",
+          "Bored",
+          "Lost",
+          "Angry"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "impressed."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Not only did she win, but she also smiled.",
+        "uz": "U nafaqat yutdi, balki jilmaydi ham."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Try adding emphasis with inversion: not only did you finish, but you improved.",
+      "Not only did...",
+      "What matters is..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What does Ms Reed teach?",
+        "model_answer": "Inversion and clefts."
+      },
+      {
+        "q": "What did Paolo use?",
+        "model_answer": "A mixed conditional."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: vary your syntax"
+  },
+  "reading": {
+    "title": "Sentences That Carry Emphasis",
+    "text_en": "Complex structures give writing variety and emphasis. Inversion after negative adverbs, such as rarely or hardly, sounds formal and dramatic. Cleft sentences highlight the key idea, while mixed conditionals link past conditions with present results. Participle clauses compress information, as in having finished the draft, she relaxed. Skilful writers vary syntax so that readers stay engaged. It is often the unexpected placement of a clause that gives a sentence its force, as in the phrase Not once did she doubt that the plan would succeed. Had writers relied only on simple patterns, much of this subtlety would have been lost. Experimenting with these structures in your own drafts, and then reading them aloud, is the surest way to judge whether they sound natural or merely ornate.",
+    "text_uz": "Murakkab tuzilmalar yozuvga xilma-xillik va urg'u beradi. Rarely yoki hardly kabi inkor ravishlardan keyingi inversiya rasmiy va ta'sirchan eshitiladi. Cleft gaplar asosiy g'oyani ajratib ko'rsatadi, aralash shartlar esa o'tgan shartlarni hozirgi natijalar bilan bog'laydi. Sifatdosh gaplar ma'lumotni ixchamlaydi. Mohir yozuvchilar o'quvchilar qiziqishini saqlash uchun sintaksisni xilma-xil qiladi. Ko'pincha gapga kuch beradigan narsa gap bo'lagining kutilmagan joylashuvi bo'ladi, masalan, u rejaning muvaffaqiyatli bo'lishiga bir marta ham shubha qilmadi iborasida. Agar yozuvchilar faqat oddiy qoliplarga tayanganlarida, bu nozikliklarning ko'pi yo'qolgan bo'lardi. Bu tuzilmalarni o'z qoralamalaringizda sinab ko'rish va keyin ularni ovoz chiqarib o'qish ularning tabiiy yoki shunchaki bezakli eshitilishini baholashning eng ishonchli yo'lidir.",
+    "key_vocabulary": [
+      "inversion",
+      "key idea",
+      "variety"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Complex sentences."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does inversion sound like?",
+        "answer": "Formal and dramatic."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What do cleft sentences do?",
+        "answer": "Highlight the key idea."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p12.zip",
+      "file": "C1_U20_L02_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 5 complex sentences using inversion, a cleft and a conditional.",
+    "model_answer": "Not only did I finish, but I improved. Hardly had I started when it rained. What matters is clear syntax. Had I known, I would have called. Having practised, I feel ready.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "Not only she did win.",
+      "Had I knew, I would call."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U20_L02_MC1",
+        "q": "Not only ___ she win?",
+        "options": [
+          "does",
+          "did",
+          "has",
+          "do"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "did."
+      },
+      {
+        "id": "C1_U20_L02_MC2",
+        "q": "Had I ___, I would have called.",
+        "options": [
+          "know",
+          "knew",
+          "known",
+          "knowing"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "known."
+      },
+      {
+        "id": "C1_U20_L02_MC3",
+        "q": "What ___ is clarity.",
+        "options": [
+          "mattered to",
+          "matter",
+          "mattering",
+          "matters"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "matters."
+      },
+      {
+        "id": "C1_U20_L02_MC4",
+        "q": "Hardly ___ I started.",
+        "options": [
+          "had",
+          "have",
+          "did",
+          "was"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "had."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U20_L02_FB1",
+        "sentence": "Not only ____ she win? (did)",
+        "answer": "did",
+        "explanation_uz": "did."
+      },
+      {
+        "id": "C1_U20_L02_FB2",
+        "sentence": "Had I ____, I would have called. (known)",
+        "answer": "known",
+        "explanation_uz": "known."
+      },
+      {
+        "id": "C1_U20_L02_FB3",
+        "sentence": "What ____ is clarity. (matters)",
+        "answer": "matters",
+        "explanation_uz": "matters."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U20_L02_SB1",
+        "words": [
+          "Not",
+          "only",
+          "did",
+          "she",
+          "win",
+          "."
+        ],
+        "answer": "Not only did she win.",
+        "explanation_uz": "inversion"
+      },
+      {
+        "id": "C1_U20_L02_SB2",
+        "words": [
+          "Had",
+          "I",
+          "known",
+          "I",
+          "would",
+          "have",
+          "called",
+          "."
+        ],
+        "answer": "Had I known I would have called.",
+        "explanation_uz": "conditional"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U20_L02_TR1",
+        "direction": "en-uz",
+        "source": "Never had I seen such a view.",
+        "answer": "Hech qachon bunday manzarani ko'rmagan edim."
+      },
+      {
+        "id": "C1_U20_L02_TR2",
+        "direction": "uz-en",
+        "source": "Muhimi aniq sintaksis.",
+        "answer": "What matters is clear syntax."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U20_L02_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U20_L02_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U20_L02_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Not only did I finish, but I improved."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U20_L02_RP1",
+      "scenario": "Tutorial",
+      "ai_role": "Tutor",
+      "learner_role": "You",
+      "goal": "Coach sentence variety",
+      "useful_expressions": [
+        "inversion",
+        "cleft",
+        "emphasis"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "encouraging"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U20_L02_RP2",
+      "scenario": "Tutorial",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Show progress",
+      "useful_expressions": [
+        "hardly had",
+        "had I known",
+        "having practised"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "proud"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "inversion",
+      "cleft sentence",
+      "conditional",
+      "clause",
+      "emphasis",
+      "participle",
+      "subordinate",
+      "fronting",
+      "rarely",
+      "scarcely",
+      "hardly",
+      "syntax"
+    ],
+    "main_grammar": "reviewing complex sentences.",
+    "useful_expressions": [
+      "Not only did...",
+      "What matters is...",
+      "Had I known,..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

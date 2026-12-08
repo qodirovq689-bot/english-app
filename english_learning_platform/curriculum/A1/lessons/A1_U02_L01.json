@@ -1,0 +1,727 @@
+{
+  "lesson_id": "A1_U02_L01",
+  "level": "A1",
+  "unit_id": "A1_U02",
+  "lesson_number": 1,
+  "title_en": "My Family",
+  "title_uz": "Mening oilam",
+  "duration_minutes": 12,
+  "topic": "Family",
+  "learning_objectives": [
+    {
+      "en": "Name close family members",
+      "uz": "Yaqin oila a'zolarini nomlash"
+    },
+    {
+      "en": "Use my and your",
+      "uz": "my va your so'zlaridan foydalanish"
+    },
+    {
+      "en": "Say who is in your family",
+      "uz": "Oilangizda kimlar borligini aytish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U01_L08"
+  ],
+  "communication_outcome": "You can name your close family members and say 'This is my ...'.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U02_L01_V01",
+      "en": "family",
+      "ipa": "/ˈfæməli/",
+      "pronunciation_uz": "femili",
+      "uz": "oila",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Family",
+      "example_en": "I love my family.",
+      "example_uz": "Men oilamni yaxshi ko'raman.",
+      "collocations": "a big family",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U02_L01_V02",
+      "en": "mother",
+      "ipa": "/ˈmʌðə/",
+      "pronunciation_uz": "madha",
+      "uz": "ona",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Family",
+      "example_en": "My mother is a teacher.",
+      "example_uz": "Onam o'qituvchi.",
+      "collocations": "my mother",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U02_L01_V03",
+      "en": "father",
+      "ipa": "/ˈfɑːðə/",
+      "pronunciation_uz": "fadha",
+      "uz": "ota",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Family",
+      "example_en": "My father is a driver.",
+      "example_uz": "Otam haydovchi.",
+      "collocations": "my father",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U02_L01_V04",
+      "en": "brother",
+      "ipa": "/ˈbrʌðə/",
+      "pronunciation_uz": "bradha",
+      "uz": "aka yoki uka",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Family",
+      "example_en": "This is my brother.",
+      "example_uz": "Bu mening akam (ukam).",
+      "collocations": "older brother",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U02_L01_V05",
+      "en": "sister",
+      "ipa": "/ˈsɪstə/",
+      "pronunciation_uz": "sista",
+      "uz": "opa yoki singil",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Family",
+      "example_en": "Her sister is a nurse.",
+      "example_uz": "Uning opasi (singlisi) hamshira.",
+      "collocations": "younger sister",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U02_L01_V06",
+      "en": "parents",
+      "ipa": "/ˈpeərənts/",
+      "pronunciation_uz": "perents",
+      "uz": "ota-ona",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Family",
+      "example_en": "My parents are at home.",
+      "example_uz": "Ota-onam uyda.",
+      "collocations": "my parents",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U02_L01_V07",
+      "en": "son",
+      "ipa": "/sʌn/",
+      "pronunciation_uz": "san",
+      "uz": "o'g'il",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Family",
+      "example_en": "He is my son.",
+      "example_uz": "U mening o'g'lim.",
+      "collocations": "a young son",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U02_L01_V08",
+      "en": "daughter",
+      "ipa": "/ˈdɔːtə/",
+      "pronunciation_uz": "dota",
+      "uz": "qiz (farzand)",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Family",
+      "example_en": "She is my daughter.",
+      "example_uz": "U mening qizim.",
+      "collocations": "a little daughter",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U02_L01_V09",
+      "en": "my",
+      "ipa": "/maɪ/",
+      "pronunciation_uz": "may",
+      "uz": "mening",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "Family",
+      "example_en": "My name is Ali.",
+      "example_uz": "Mening ismim Ali.",
+      "collocations": "my family",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U02_L01_V10",
+      "en": "your",
+      "ipa": "/jɔː/",
+      "pronunciation_uz": "yo",
+      "uz": "sizning, sening",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "Family",
+      "example_en": "Is this your brother?",
+      "example_uz": "Bu sizning akangizmi?",
+      "collocations": "your name",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two classmates look at a family photo.",
+    "context_uz": "Ikki sinfdosh oilaviy suratga qarashmoqda.",
+    "speakers": [
+      {
+        "name": "Dilya",
+        "role": "student"
+      },
+      {
+        "name": "Tom",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Tom",
+        "en": "Is this your family, Dilya?",
+        "uz": "Bu sizning oilangizmi, Dilya?"
+      },
+      {
+        "line": 2,
+        "speaker": "Dilya",
+        "en": "Yes, it is. This is my mother.",
+        "uz": "Ha, shunday. Bu mening onam."
+      },
+      {
+        "line": 3,
+        "speaker": "Tom",
+        "en": "And who is this?",
+        "uz": "Bu kim?"
+      },
+      {
+        "line": 4,
+        "speaker": "Dilya",
+        "en": "This is my father. He is a driver.",
+        "uz": "Bu mening otam. U haydovchi."
+      },
+      {
+        "line": 5,
+        "speaker": "Tom",
+        "en": "Is this your sister?",
+        "uz": "Bu sizning opangizmi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Dilya",
+        "en": "No, it is my brother. His name is Aziz.",
+        "uz": "Yo'q, bu akam. Uning ismi Aziz."
+      },
+      {
+        "line": 7,
+        "speaker": "Tom",
+        "en": "You have a nice family!",
+        "uz": "Sizning oilangiz chiroyli ekan!"
+      }
+    ],
+    "key_expressions": [
+      "This is my ...",
+      "Is this your ...?",
+      "Who is this?",
+      "You have a nice family!"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Who is the man?",
+        "answer": "He is Dilya's father."
+      },
+      {
+        "q": "Is Aziz Dilya's sister?",
+        "answer": "No, he is her brother."
+      },
+      {
+        "q": "What is Dilya's father's job?",
+        "answer": "He is a driver."
+      }
+    ],
+    "shadowing_task": "Look at a family photo and say 'This is my ...' for each person."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G009",
+      "pattern": "my / your + noun",
+      "explanation_uz": "Egalik olmoshlari ot oldidan keladi: my (mening), your (sizning/sening). O'zbek tilida qo'shimcha qo'shiladi (onam, otangiz), inglizchada esa ot oldiga alohida so'z qo'yiladi: my mother, your father. my va your doim ot bilan birga ishlatiladi va a/an bilan birga kelmaydi.",
+      "forms": {
+        "positive": "This is my mother. That is your brother.",
+        "negative": "This isn't my sister.",
+        "question": "Is this your father? Who is this?"
+      },
+      "examples": [
+        {
+          "en": "This is my sister.",
+          "uz": "Bu mening opam (singlim)."
+        },
+        {
+          "en": "Is this your brother?",
+          "uz": "Bu sizning akangizmi?"
+        },
+        {
+          "en": "My parents are teachers.",
+          "uz": "Ota-onam o'qituvchilar."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "This is a my brother.",
+          "correct": "This is my brother.",
+          "note_uz": "my bilan a ishlatilmaydi."
+        },
+        {
+          "incorrect": "Mother my is a nurse.",
+          "correct": "My mother is a nurse.",
+          "note_uz": "Egalik olmoshi ot oldidan keladi."
+        },
+        {
+          "incorrect": "I am name Ali.",
+          "correct": "My name is Ali.",
+          "note_uz": "'I am name' emas, 'My name is' deyiladi."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Complete: This is ___ mother. (men)",
+          "answer": "my"
+        },
+        {
+          "prompt": "Complete: Is this ___ father? (siz)",
+          "answer": "your"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Anna",
+        "accent": "British"
+      },
+      {
+        "name": "Ben",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Ben: Who is this, Anna? Anna: This is my mother. Her name is Helen. Ben: And this? Anna: This is my father. He is a doctor. Ben: Is this your brother? Anna: No, it is my son. His name is Max.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U02_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Who is Helen?",
+        "options": [
+          "Anna's daughter",
+          "Anna's mother",
+          "Anna's sister",
+          "Ben's mother"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "This is my mother. Her name is Helen."
+      },
+      {
+        "q": "What is Anna's father's job?",
+        "options": [
+          "Teacher",
+          "Driver",
+          "Doctor",
+          "Nurse"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "He is a doctor."
+      },
+      {
+        "q": "Who is Max?",
+        "options": [
+          "Anna's father",
+          "Anna's brother",
+          "Ben's son",
+          "Anna's son"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "It is my son. His name is Max."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Who is this?",
+        "uz": "Bu kim?"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "This is my mother.",
+      "Is this your brother?",
+      "My parents are teachers.",
+      "Who is this?",
+      "You have a nice family."
+    ],
+    "pronunciation_focus": "'th' tovushi: mother /ˈmʌðə/, father /ˈfɑːðə/, brother /ˈbrʌðə/ - tilingizni tishlar orasiga qo'ying.",
+    "question_answer": [
+      {
+        "q": "Who is this? (your mother)",
+        "model_answer": "This is my mother."
+      },
+      {
+        "q": "Is this your sister? (no, brother)",
+        "model_answer": "No, it is my brother."
+      }
+    ],
+    "sentence_construction": [
+      "Make a sentence with 'my father'.",
+      "Ask about a person in a photo with 'Is this your ...?'"
+    ],
+    "short_monologue": "Say three sentences: 'This is my ... He/She is a ...'.",
+    "ai_tutor_conversation": "The AI tutor is a new friend looking at your family photo. Name three people: 'This is my ...'."
+  },
+  "reading": {
+    "title": "Dilya's Family",
+    "text_en": "This is my family. This is my mother. Her name is Gulnora. She is a teacher. This is my father. His name is Rustam. He is a driver. I have a brother. His name is Aziz. He is a student. We are a happy family.",
+    "text_uz": "Bu mening oilam. Bu mening onam. Uning ismi Gulnora. U o'qituvchi. Bu mening otam. Uning ismi Rustam. U haydovchi. Mening akam bor. Uning ismi Aziz. U talaba. Biz baxtli oilamiz.",
+    "key_vocabulary": [
+      "family",
+      "mother",
+      "father",
+      "brother"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Dilya's family."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What is Gulnora's job?",
+        "answer": "She is a teacher."
+      },
+      {
+        "q": "Who is Aziz?",
+        "answer": "Dilya's brother."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Is Dilya's family happy?",
+        "answer": "Yes, it is."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U02_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "O'z oilangiz haqida 4 ta jumla yozing: This is my ... His/Her name is ...",
+    "model_answer": "This is my mother. Her name is Nodira. This is my father. His name is Karim.",
+    "assessment_criteria": [
+      "Uses my correctly",
+      "Capital letters for names",
+      "Full stops"
+    ],
+    "common_mistakes": [
+      "a my mother",
+      "Missing capital letters"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U02_L01_MC1",
+        "q": "This is ___ mother.",
+        "options": [
+          "a my",
+          "my",
+          "me",
+          "I"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Ot oldidan my ishlatiladi."
+      },
+      {
+        "id": "A1_U02_L01_MC2",
+        "q": "Is this ___ brother? (siz)",
+        "options": [
+          "yours",
+          "a your",
+          "your",
+          "you"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "your + ot."
+      },
+      {
+        "id": "A1_U02_L01_MC3",
+        "q": "'Ota-onam' inglizchada:",
+        "options": [
+          "I parents",
+          "me parents",
+          "my parent",
+          "my parents"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "parents - ota-ona."
+      },
+      {
+        "id": "A1_U02_L01_MC4",
+        "q": "Which sentence is correct?",
+        "options": [
+          "This is my sister.",
+          "This is sister my.",
+          "This my is sister.",
+          "This is a my sister."
+        ],
+        "correct_index": 0,
+        "explanation_uz": "This is my sister."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U02_L01_FB1",
+        "sentence": "This is ____ father. (men)",
+        "answer": "my",
+        "explanation_uz": "my + ot."
+      },
+      {
+        "id": "A1_U02_L01_FB2",
+        "sentence": "Is this ____ sister? (siz)",
+        "answer": "your",
+        "explanation_uz": "your + ot."
+      },
+      {
+        "id": "A1_U02_L01_FB3",
+        "sentence": "My ____ is a teacher. (ona)",
+        "answer": "mother",
+        "explanation_uz": "mother - ona."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U02_L01_SB1",
+        "words": [
+          "is",
+          "This",
+          "my",
+          "brother"
+        ],
+        "answer": "This is my brother",
+        "explanation_uz": "Tartib: This is my + ot."
+      },
+      {
+        "id": "A1_U02_L01_SB2",
+        "words": [
+          "your",
+          "Is",
+          "this",
+          "mother",
+          "?"
+        ],
+        "answer": "Is this your mother?",
+        "explanation_uz": "Savol: Is this your + ot?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U02_L01_TR1",
+        "direction": "en-uz",
+        "source": "This is my family.",
+        "answer": "Bu mening oilam."
+      },
+      {
+        "id": "A1_U02_L01_TR2",
+        "direction": "uz-en",
+        "source": "Bu mening otam.",
+        "answer": "This is my father."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U02_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va oila a'zolarining ismlarini yozing."
+    },
+    "speaking_task": {
+      "id": "A1_U02_L01_ST1",
+      "instruction_uz": "Oilangizdagi 3 kishini tanishtiring: This is my ..."
+    },
+    "writing_task": {
+      "id": "A1_U02_L01_WT1",
+      "instruction_uz": "4 jumlada oilangizni tavsiflang.",
+      "model_answer": "This is my family. This is my mother. This is my father. This is my brother."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U02_L01_RP1",
+      "scenario": "Showing a family photo",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Introduce three family members",
+      "useful_expressions": [
+        "This is my ...",
+        "Is this your ...?",
+        "Who is this?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Names 3 people",
+        "Uses my correctly"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U02_L01_RP2",
+      "scenario": "Asking about a friend's photo",
+      "ai_role": "Friend with a photo",
+      "learner_role": "You",
+      "goal": "Ask who people are",
+      "useful_expressions": [
+        "Who is this?",
+        "Is this your ...?",
+        "Nice family!"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Asks 2 questions",
+        "Uses your correctly"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "family",
+      "mother",
+      "father",
+      "brother",
+      "sister",
+      "parents",
+      "son",
+      "daughter",
+      "my",
+      "your"
+    ],
+    "main_grammar": "my / your + noun",
+    "useful_expressions": [
+      "This is my ...",
+      "Is this your ...?",
+      "Who is this?"
+    ],
+    "checklist": [
+      "I can name my family",
+      "I can use my and your",
+      "I can ask Who is this?"
+    ]
+  },
+  "homework": [
+    "Learn the 10 words using the review schedule.",
+    "Write 4 sentences about your family.",
+    "Say 'This is my ...' for 3 people at home."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-05"
+  },
+  "content_version": "0.1.0"
+}

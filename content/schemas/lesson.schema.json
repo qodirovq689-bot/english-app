@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Lesson",
+  "type": "object",
+  "required": [
+    "lesson_id",
+    "level",
+    "unit_id",
+    "lesson_number",
+    "title_en",
+    "title_uz",
+    "duration_minutes",
+    "topic",
+    "learning_objectives",
+    "prerequisites",
+    "communication_outcome",
+    "vocabulary",
+    "dialogue",
+    "grammar",
+    "listening",
+    "speaking",
+    "reading",
+    "writing",
+    "exercises",
+    "ai_roleplays",
+    "lesson_summary",
+    "homework",
+    "review_schedule",
+    "assessment",
+    "content_version"
+  ],
+  "properties": {
+    "lesson_id": { "type": "string", "pattern": "^(A1|A2|B1|B2|C1)_U[0-9]{2}_L0[1-8]$" },
+    "level": { "type": "string", "enum": ["A1", "A2", "B1", "B2", "C1"] },
+    "unit_id": { "type": "string" },
+    "lesson_number": { "type": "integer", "minimum": 1, "maximum": 8 },
+    "title_en": { "type": "string" },
+    "title_uz": { "type": "string" },
+    "duration_minutes": { "type": "integer", "minimum": 1 },
+    "topic": { "type": "string" },
+    "communication_outcome": { "type": "string" },
+    "learning_objectives": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["en", "uz"],
+        "properties": { "en": { "type": "string" }, "uz": { "type": "string" } }
+      }
+    },
+    "prerequisites": { "type": "array", "items": { "type": "string" } },
+    "vocabulary": { "type": "array" },
+    "dialogue": { "type": "object" },
+    "grammar": { "type": "array" },
+    "listening": { "type": "object" },
+    "speaking": { "type": "object" },
+    "reading": { "type": "object" },
+    "writing": { "type": "object" },
+    "exercises": {
+      "type": "object",
+      "required": ["multiple_choice", "fill_in_blank", "sentence_building", "translation"]
+    },
+    "ai_roleplays": { "type": "array" },
+    "lesson_summary": { "type": "object" },
+    "homework": { "type": "array", "items": { "type": "string" } },
+    "review_schedule": { "type": "array" },
+    "assessment": { "type": "object" },
+    "content_version": { "type": "string" }
+  }
+}

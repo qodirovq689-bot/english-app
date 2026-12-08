@@ -1,0 +1,733 @@
+{
+  "lesson_id": "A1_U07_L07",
+  "level": "A1",
+  "unit_id": "A1_U07",
+  "lesson_number": 7,
+  "title_en": "I'd Like to Rent a Flat",
+  "title_uz": "Men kvartira ijaraga olmoqchiman",
+  "duration_minutes": 12,
+  "topic": "Renting a flat",
+  "learning_objectives": [
+    {
+      "en": "Ask about a flat for rent",
+      "uz": "Ijaraga kvartira haqida so'rash"
+    },
+    {
+      "en": "Understand rent and rooms",
+      "uz": "Ijara haqi va xonalarni tushunish"
+    },
+    {
+      "en": "Use How many ...? and How much ...?",
+      "uz": "How many ...? va How much ...? ishlatish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U07_L06"
+  ],
+  "communication_outcome": "You can ask simple questions about a flat to rent.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U07_L07_V01",
+      "en": "rent",
+      "ipa": "/rent/",
+      "pronunciation_uz": "rent",
+      "uz": "ijara",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Renting a flat",
+      "example_en": "The rent is five hundred dollars.",
+      "example_uz": "Ijara haqi besh yuz dollar.",
+      "collocations": "pay the rent",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L07_V02",
+      "en": "rent (verb)",
+      "ipa": "/rent/",
+      "pronunciation_uz": "rent",
+      "uz": "ijaraga olmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Renting a flat",
+      "example_en": "I'd like to rent a flat.",
+      "example_uz": "Men kvartira ijaraga olmoqchiman.",
+      "collocations": "rent a flat",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L07_V03",
+      "en": "landlord",
+      "ipa": "/ˈlændlɔːd/",
+      "pronunciation_uz": "lendlood",
+      "uz": "uy egasi",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Renting a flat",
+      "example_en": "The landlord is kind.",
+      "example_uz": "Uy egasi mehribon.",
+      "collocations": "a good landlord",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L07_V04",
+      "en": "floor",
+      "ipa": "/flɔː/",
+      "pronunciation_uz": "floo",
+      "uz": "qavat; pol",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Renting a flat",
+      "example_en": "The flat is on the second floor.",
+      "example_uz": "Kvartira ikkinchi qavatda.",
+      "collocations": "the ground floor",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L07_V05",
+      "en": "lift",
+      "ipa": "/lɪft/",
+      "pronunciation_uz": "lift",
+      "uz": "lift",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Renting a flat",
+      "example_en": "There is a lift in the building.",
+      "example_uz": "Binoda lift bor.",
+      "collocations": "take the lift",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L07_V06",
+      "en": "furnished",
+      "ipa": "/ˈfɜːnɪʃt/",
+      "pronunciation_uz": "fenisht",
+      "uz": "mebelli",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Renting a flat",
+      "example_en": "The flat is furnished.",
+      "example_uz": "Kvartira mebelli.",
+      "collocations": "a furnished flat",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L07_V07",
+      "en": "month",
+      "ipa": "/mʌnθ/",
+      "pronunciation_uz": "manth",
+      "uz": "oy",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Renting a flat",
+      "example_en": "The rent is four hundred dollars a month.",
+      "example_uz": "Ijara haqi oyiga to'rt yuz dollar.",
+      "collocations": "per month",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L07_V08",
+      "en": "available",
+      "ipa": "/əˈveɪləbl/",
+      "pronunciation_uz": "eveyleble",
+      "uz": "mavjud, bo'sh",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Renting a flat",
+      "example_en": "Is the flat available now?",
+      "example_uz": "Kvartira hozir bo'shmi?",
+      "collocations": "available now",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L07_V09",
+      "en": "building",
+      "ipa": "/ˈbɪldɪŋ/",
+      "pronunciation_uz": "bilding",
+      "uz": "bino",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Renting a flat",
+      "example_en": "It's an old building.",
+      "example_uz": "Bu eski bino.",
+      "collocations": "a tall building",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L07_V10",
+      "en": "address",
+      "ipa": "/əˈdres/",
+      "pronunciation_uz": "edres",
+      "uz": "manzil",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Renting a flat",
+      "example_en": "What is your address?",
+      "example_uz": "Manzilingiz qanday?",
+      "collocations": "a home address",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A student calls about a flat.",
+    "context_uz": "Talaba kvartira haqida qo'ng'iroq qilmoqda.",
+    "speakers": [
+      {
+        "name": "Student",
+        "role": "caller"
+      },
+      {
+        "name": "Landlord",
+        "role": "landlord"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Student",
+        "en": "Hello. I'd like to rent a flat.",
+        "uz": "Salom. Men kvartira ijaraga olmoqchiman."
+      },
+      {
+        "line": 2,
+        "speaker": "Landlord",
+        "en": "Yes, I have one. It's on the second floor.",
+        "uz": "Ha, bittasi bor. Ikkinchi qavatda."
+      },
+      {
+        "line": 3,
+        "speaker": "Student",
+        "en": "How many rooms are there?",
+        "uz": "Nechta xona bor?"
+      },
+      {
+        "line": 4,
+        "speaker": "Landlord",
+        "en": "There are two rooms and a kitchen.",
+        "uz": "Ikkita xona va oshxona bor."
+      },
+      {
+        "line": 5,
+        "speaker": "Student",
+        "en": "How much is the rent?",
+        "uz": "Ijara haqi qancha?"
+      },
+      {
+        "line": 6,
+        "speaker": "Landlord",
+        "en": "It's four hundred dollars a month.",
+        "uz": "Oyiga to'rt yuz dollar."
+      },
+      {
+        "line": 7,
+        "speaker": "Student",
+        "en": "Is it furnished? Is there a lift?",
+        "uz": "Mebellimi? Lift bormi?"
+      },
+      {
+        "line": 8,
+        "speaker": "Landlord",
+        "en": "Yes, it's furnished, and there is a lift.",
+        "uz": "Ha, mebelli va lift bor."
+      }
+    ],
+    "key_expressions": [
+      "I'd like to rent ...",
+      "How many rooms ...?",
+      "How much is the rent?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Which floor is the flat on?",
+        "answer": "The second floor."
+      },
+      {
+        "q": "How many rooms are there?",
+        "answer": "Two rooms and a kitchen."
+      },
+      {
+        "q": "How much is the rent?",
+        "answer": "Four hundred dollars a month."
+      }
+    ],
+    "shadowing_task": "Say: How many rooms are there? How much is the rent?"
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G055",
+      "pattern": "How many + plural noun + are there? How much + is + noun?",
+      "explanation_uz": "How many - sanaladigan ko'plik ot bilan: How many rooms are there? (There are two.) How much - narx yoki sanalmaydigan ot bilan: How much is the rent? Tartib: How many + ko'plik ot + are there? 'How many room' - xato. Ijara haqi: It's 400 dollars a month.",
+      "forms": {
+        "positive": "There are two rooms.",
+        "negative": "There aren't any chairs.",
+        "question": "How many rooms are there?"
+      },
+      "examples": [
+        {
+          "en": "How many rooms are there?",
+          "uz": "Nechta xona bor?"
+        },
+        {
+          "en": "How much is the rent?",
+          "uz": "Ijara haqi qancha?"
+        },
+        {
+          "en": "There are two rooms.",
+          "uz": "Ikkita xona bor."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "How many room are there?",
+          "correct": "How many rooms are there?",
+          "note_uz": "many dan keyin ko'plik."
+        },
+        {
+          "incorrect": "How many is the rent?",
+          "correct": "How much is the rent?",
+          "note_uz": "Narx - how much."
+        },
+        {
+          "incorrect": "How much rooms?",
+          "correct": "How many rooms?",
+          "note_uz": "Sanaladigan - how many."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Ask: rooms",
+          "answer": "How many rooms are there?"
+        },
+        {
+          "prompt": "Ask: rent",
+          "answer": "How much is the rent?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Student: How many bedrooms are there? Landlord: There is one bedroom and a living room. Student: How much is the rent? Landlord: It's three hundred dollars a month. Student: Is it available now? Landlord: Yes, you can see it on Monday.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U07_L07_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "How many bedrooms?",
+        "options": [
+          "one",
+          "two",
+          "three",
+          "four"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Bitta."
+      },
+      {
+        "q": "How much is the rent?",
+        "options": [
+          "400 dollars",
+          "300 dollars",
+          "200 dollars",
+          "500 dollars"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "300 dollar."
+      },
+      {
+        "q": "When can the student see it?",
+        "options": [
+          "Sunday",
+          "Tuesday",
+          "Monday",
+          "Friday"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Dushanba."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "bedroom",
+        "uz": "yotoqxona"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "I'd like to rent a flat.",
+      "How many rooms are there?",
+      "How much is the rent?",
+      "Is it furnished?",
+      "It's available now."
+    ],
+    "pronunciation_focus": "'landlord' - LEND-lood. 'furnished' - FE-nisht. 'available' - e-VEY-le-bl.",
+    "question_answer": [
+      {
+        "q": "How many rooms are there?",
+        "model_answer": "There are two."
+      },
+      {
+        "q": "How much is the rent?",
+        "model_answer": "It's four hundred a month."
+      }
+    ],
+    "sentence_construction": [
+      "Ask 5 questions about a flat.",
+      "Role-play a call."
+    ],
+    "short_monologue": "Write a short dialogue about renting a flat (8 sentences).",
+    "ai_tutor_conversation": "The AI tutor is a landlord. Ask about the flat."
+  },
+  "reading": {
+    "title": "A Flat for Rent",
+    "text_en": "Maya wants to rent a flat. She calls a landlord. The flat is on the third floor. There are three rooms and a small kitchen. The rent is five hundred dollars a month. The building has a lift. The flat is furnished and available now. Maya goes to see it on Saturday.",
+    "text_uz": "Maya kvartira ijaraga olmoqchi. U uy egasiga qo'ng'iroq qiladi. Kvartira uchinchi qavatda. Uchta xona va kichik oshxona bor. Ijara haqi oyiga besh yuz dollar. Binoda lift bor. Kvartira mebelli va hozir bo'sh. Maya shanba kuni uni ko'rgani boradi.",
+    "key_vocabulary": [
+      "wants",
+      "calls",
+      "goes"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Maya looks for a flat."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Which floor is the flat on?",
+        "answer": "The third floor."
+      },
+      {
+        "q": "How much is the rent?",
+        "answer": "Five hundred dollars a month."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Is there a lift?",
+        "answer": "Yes, there is."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U07_L07_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Ijaraga kvartira haqida 5 ta savol yozing.",
+    "model_answer": "How many rooms are there? How much is the rent? Is it furnished? Is there a lift? Is it available now?",
+    "assessment_criteria": [
+      "Uses How many",
+      "Uses How much"
+    ],
+    "common_mistakes": [
+      "How many room",
+      "How many is the rent"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U07_L07_MC1",
+        "q": "How ___ rooms are there?",
+        "options": [
+          "many",
+          "long",
+          "old",
+          "much"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "sanaladigan - many."
+      },
+      {
+        "id": "A1_U07_L07_MC2",
+        "q": "How ___ is the rent?",
+        "options": [
+          "long",
+          "much",
+          "old",
+          "many"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "narx - much."
+      },
+      {
+        "id": "A1_U07_L07_MC3",
+        "q": "I'd like ___ rent a flat.",
+        "options": [
+          "for",
+          "at",
+          "to",
+          "of"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "I'd like to rent."
+      },
+      {
+        "id": "A1_U07_L07_MC4",
+        "q": "There ___ two rooms.",
+        "options": [
+          "am",
+          "is",
+          "be",
+          "are"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "ko'plik - are."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U07_L07_FB1",
+        "sentence": "How ____ rooms are there?",
+        "answer": "many",
+        "explanation_uz": "sanaladigan - many."
+      },
+      {
+        "id": "A1_U07_L07_FB2",
+        "sentence": "How ____ is the rent?",
+        "answer": "much",
+        "explanation_uz": "narx - much."
+      },
+      {
+        "id": "A1_U07_L07_FB3",
+        "sentence": "I'd like to ____ a flat.",
+        "answer": "rent",
+        "explanation_uz": "ijaraga olmoq - rent."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U07_L07_SB1",
+        "words": [
+          "many",
+          "How",
+          "rooms",
+          "are",
+          "there",
+          "?"
+        ],
+        "answer": "How many rooms are there?",
+        "explanation_uz": "How many + ot + are there?"
+      },
+      {
+        "id": "A1_U07_L07_SB2",
+        "words": [
+          "the",
+          "How",
+          "rent",
+          "is",
+          "much",
+          "?"
+        ],
+        "answer": "How much is the rent?",
+        "explanation_uz": "How much is + the + ot?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U07_L07_TR1",
+        "direction": "en-uz",
+        "source": "How many rooms are there?",
+        "answer": "Nechta xona bor?"
+      },
+      {
+        "id": "A1_U07_L07_TR2",
+        "direction": "uz-en",
+        "source": "Ijara haqi qancha?",
+        "answer": "How much is the rent?"
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U07_L07_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va ijara haqini yozing."
+    },
+    "speaking_task": {
+      "id": "A1_U07_L07_ST1",
+      "instruction_uz": "Kvartira haqida savollar bering."
+    },
+    "writing_task": {
+      "id": "A1_U07_L07_WT1",
+      "instruction_uz": "Savollar yozing.",
+      "model_answer": "How many rooms are there? How much is the rent? Is it furnished?"
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U07_L07_RP1",
+      "scenario": "Phone call",
+      "ai_role": "Landlord",
+      "learner_role": "You",
+      "goal": "Ask 4 questions about a flat",
+      "useful_expressions": [
+        "I'd like to rent ...",
+        "How many ...?",
+        "How much ...?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 questions",
+        "Polite tone"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U07_L07_RP2",
+      "scenario": "Viewing the flat",
+      "ai_role": "Landlord",
+      "learner_role": "You",
+      "goal": "Ask about the building",
+      "useful_expressions": [
+        "Is there a lift?",
+        "What floor?",
+        "Is it available?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 questions",
+        "Understands answers"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "rent",
+      "rent (verb)",
+      "landlord",
+      "floor",
+      "lift",
+      "furnished",
+      "month",
+      "available",
+      "building",
+      "address"
+    ],
+    "main_grammar": "How many + ko'plik ot? How much + is + ot? I'd like to rent ...",
+    "useful_expressions": [
+      "I'd like to rent ...",
+      "How many rooms ...?",
+      "How much is the rent?"
+    ],
+    "checklist": [
+      "I can ask about a flat",
+      "I can use How many/much",
+      "I can understand rent"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write 8 questions for a landlord.",
+    "Role-play renting a flat with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-05"
+  },
+  "content_version": "0.1.0"
+}

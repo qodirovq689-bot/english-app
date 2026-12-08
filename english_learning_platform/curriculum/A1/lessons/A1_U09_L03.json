@@ -1,0 +1,732 @@
+{
+  "lesson_id": "A1_U09_L03",
+  "level": "A1",
+  "unit_id": "A1_U09",
+  "lesson_number": 3,
+  "title_en": "Do You Have This in Medium?",
+  "title_uz": "Buning o'rtacha o'lchami bormi?",
+  "duration_minutes": 12,
+  "topic": "Asking for sizes",
+  "learning_objectives": [
+    {
+      "en": "Say clothing sizes",
+      "uz": "Kiyim o'lchamlarini aytish"
+    },
+    {
+      "en": "Ask for a different size",
+      "uz": "Boshqa o'lcham so'rash"
+    },
+    {
+      "en": "Use too big/too small",
+      "uz": "too big/too small ishlatish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U09_L02"
+  ],
+  "communication_outcome": "You can ask for a size and say if something is too big or too small.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U09_L03_V01",
+      "en": "size",
+      "ipa": "/saɪz/",
+      "pronunciation_uz": "sayz",
+      "uz": "o'lcham",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Asking for sizes",
+      "example_en": "What size are you?",
+      "example_uz": "Sizning o'lchamingiz qanday?",
+      "collocations": "my size",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U09_L03_V02",
+      "en": "small",
+      "ipa": "/smɔːl/",
+      "pronunciation_uz": "smool",
+      "uz": "kichik (S)",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Asking for sizes",
+      "example_en": "I'm size small.",
+      "example_uz": "Mening o'lchamim kichik.",
+      "collocations": "a small shirt",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U09_L03_V03",
+      "en": "medium",
+      "ipa": "/ˈmiːdiəm/",
+      "pronunciation_uz": "miidiem",
+      "uz": "o'rtacha (M)",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Asking for sizes",
+      "example_en": "Do you have medium?",
+      "example_uz": "O'rtacha o'lcham bormi?",
+      "collocations": "size medium",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U09_L03_V04",
+      "en": "large",
+      "ipa": "/lɑːdʒ/",
+      "pronunciation_uz": "laaj",
+      "uz": "katta (L)",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Asking for sizes",
+      "example_en": "I need a large jacket.",
+      "example_uz": "Menga katta o'lchamli kurtka kerak.",
+      "collocations": "size large",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U09_L03_V05",
+      "en": "big",
+      "ipa": "/bɪɡ/",
+      "pronunciation_uz": "big",
+      "uz": "katta",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Asking for sizes",
+      "example_en": "This shirt is too big.",
+      "example_uz": "Bu ko'ylak juda katta.",
+      "collocations": "too big",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U09_L03_V06",
+      "en": "too",
+      "ipa": "/tuː/",
+      "pronunciation_uz": "tuu",
+      "uz": "juda, ortiqcha",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Asking for sizes",
+      "example_en": "It's too small.",
+      "example_uz": "U juda kichik.",
+      "collocations": "too long",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U09_L03_V07",
+      "en": "another",
+      "ipa": "/əˈnʌðə/",
+      "pronunciation_uz": "enader",
+      "uz": "boshqa",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "Asking for sizes",
+      "example_en": "Do you have another one?",
+      "example_uz": "Boshqasi bormi?",
+      "collocations": "another size",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U09_L03_V08",
+      "en": "try on",
+      "ipa": "/traɪ ɒn/",
+      "pronunciation_uz": "tray on",
+      "uz": "kiyib ko'rmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Asking for sizes",
+      "example_en": "Can I try on this jacket?",
+      "example_uz": "Bu kurtkani kiyib ko'rsam bo'ladimi?",
+      "collocations": "try on shoes",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U09_L03_V09",
+      "en": "fitting room",
+      "ipa": "/ˈfɪtɪŋ ruːm/",
+      "pronunciation_uz": "fiting ruum",
+      "uz": "kiyinish xonasi",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Asking for sizes",
+      "example_en": "The fitting room is over there.",
+      "example_uz": "Kiyinish xonasi o'sha yerda.",
+      "collocations": "use the fitting room",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U09_L03_V10",
+      "en": "fit",
+      "ipa": "/fɪt/",
+      "pronunciation_uz": "fit",
+      "uz": "mos kelmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Asking for sizes",
+      "example_en": "These jeans fit me.",
+      "example_uz": "Bu jinsi shim menga mos.",
+      "collocations": "fit well",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A customer asks a shop assistant about a jacket.",
+    "context_uz": "Xaridor sotuvchidan kurtka haqida so'ramoqda.",
+    "speakers": [
+      {
+        "name": "Customer",
+        "role": "buyer"
+      },
+      {
+        "name": "Assistant",
+        "role": "shop assistant"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Customer",
+        "en": "Excuse me. Do you have this jacket in medium?",
+        "uz": "Kechirasiz. Bu kurtkaning o'rtacha o'lchami bormi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Assistant",
+        "en": "Let me see. Yes, here you are.",
+        "uz": "Ko'rib chiqay. Ha, marhamat."
+      },
+      {
+        "line": 3,
+        "speaker": "Customer",
+        "en": "Can I try it on?",
+        "uz": "Kiyib ko'rsam bo'ladimi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Assistant",
+        "en": "Of course. The fitting room is over there.",
+        "uz": "Albatta. Kiyinish xonasi o'sha yerda."
+      },
+      {
+        "line": 5,
+        "speaker": "Customer",
+        "en": "It's too big. Do you have a small?",
+        "uz": "U juda katta. Kichik o'lchami bormi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Assistant",
+        "en": "Yes, here is a small.",
+        "uz": "Ha, mana kichik."
+      },
+      {
+        "line": 7,
+        "speaker": "Customer",
+        "en": "It fits well. Thank you!",
+        "uz": "Yaxshi mos keldi. Rahmat!"
+      },
+      {
+        "line": 8,
+        "speaker": "Assistant",
+        "en": "You're welcome.",
+        "uz": "Arzimaydi."
+      }
+    ],
+    "key_expressions": [
+      "Do you have this in medium?",
+      "Can I try it on?",
+      "It's too big."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What size does the customer ask for first?",
+        "answer": "Medium."
+      },
+      {
+        "q": "Is the medium jacket OK?",
+        "answer": "No, it's too big."
+      },
+      {
+        "q": "What size fits well?",
+        "answer": "Small."
+      }
+    ],
+    "shadowing_task": "Say: Do you have this in medium? It's too big."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G067",
+      "pattern": "Do you have + this/these in + size? It's too + adjective.",
+      "explanation_uz": "O'lchamni so'rash: Do you have this in medium? (Buning o'rtachasi bormi?) Ko'plik: Do you have these in size 42? 'too' + sifat = 'juda, me'yoridan ortiq': too big, too small, too long. Kiyib ko'rish: Can I try it on? 'it' bitta narsa, 'them' ko'plik: Can I try them on? Mos kelsa: It fits. / They fit.",
+      "forms": {
+        "positive": "It fits well. They fit me.",
+        "negative": "It doesn't fit. It's too big.",
+        "question": "Do you have this in medium? Can I try it on?"
+      },
+      "examples": [
+        {
+          "en": "Do you have this in small?",
+          "uz": "Buning kichik o'lchami bormi?"
+        },
+        {
+          "en": "It's too big.",
+          "uz": "U juda katta."
+        },
+        {
+          "en": "Can I try them on?",
+          "uz": "Ularni kiyib ko'rsam bo'ladimi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Do you have this in the medium?",
+          "correct": "Do you have this in medium?",
+          "note_uz": "O'lchamdan oldin 'the' qo'yilmaydi."
+        },
+        {
+          "incorrect": "It's too much big.",
+          "correct": "It's too big.",
+          "note_uz": "too + sifat, 'much' kerak emas."
+        },
+        {
+          "incorrect": "Can I try on it?",
+          "correct": "Can I try it on?",
+          "note_uz": "Olmosh try va on orasida."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "big (shirt)",
+          "answer": "It's too big."
+        },
+        {
+          "prompt": "small (shoes)",
+          "answer": "They're too small."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Assistant: Can I help you? Customer: Yes. Do you have these shoes in size forty-two? Assistant: Let me look. Here you are. Customer: They are too small. Do you have a bigger size? Assistant: Yes, forty-three. Customer: They fit well. I'll take them.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U09_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What does the customer want?",
+        "options": [
+          "shoes",
+          "jeans",
+          "a hat",
+          "a jacket"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Shoes."
+      },
+      {
+        "q": "Why does he want another size?",
+        "options": [
+          "They are red",
+          "They are too small",
+          "They are old",
+          "They are too big"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Too small."
+      },
+      {
+        "q": "Which size fits?",
+        "options": [
+          "forty-two",
+          "forty",
+          "forty-three",
+          "forty-four"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "43."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "I'll take them",
+        "uz": "men ularni olaman"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Do you have this in medium?",
+      "Can I try it on?",
+      "It's too big.",
+      "It fits well.",
+      "I'll take it."
+    ],
+    "pronunciation_focus": "'medium' - MII-diem. 'size' - sayz. 'fitting' - FI-ting (qisqa i).",
+    "question_answer": [
+      {
+        "q": "What size are you?",
+        "model_answer": "I'm medium."
+      },
+      {
+        "q": "Is it too big?",
+        "model_answer": "Yes, it is."
+      }
+    ],
+    "sentence_construction": [
+      "Ask for a different size.",
+      "Say a shirt is too small."
+    ],
+    "short_monologue": "Talk to a shop assistant about size for 6 sentences.",
+    "ai_tutor_conversation": "The AI tutor is a shop assistant. Ask for a size and try on a jacket."
+  },
+  "reading": {
+    "title": "A New Jacket",
+    "text_en": "Ali needs a new jacket. In the shop he sees a nice blue jacket. The assistant gives him a medium, but it is too big. Ali tries a small. It fits well and it is not expensive. Ali buys the jacket and says thank you.",
+    "text_uz": "Aliga yangi kurtka kerak. Do'konda u chiroyli ko'k kurtkani ko'radi. Sotuvchi unga o'rtacha o'lchamni beradi, lekin u juda katta. Ali kichikni kiyib ko'radi. U yaxshi mos keladi va qimmat emas. Ali kurtkani sotib oladi va rahmat aytadi.",
+    "key_vocabulary": [
+      "need",
+      "expensive",
+      "assistant"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What does Ali need?",
+        "answer": "A new jacket."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What size is too big?",
+        "answer": "Medium."
+      },
+      {
+        "q": "Does the small fit?",
+        "answer": "Yes, it does."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Is the jacket expensive?",
+        "answer": "No, it isn't."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U09_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Do'konda o'lcham so'rash haqida qisqa dialog yozing.",
+    "model_answer": "A: Do you have this in small? B: Yes. A: Can I try it on? B: Of course. A: It's too big. Do you have another size?",
+    "assessment_criteria": [
+      "Uses Do you have ... in ...",
+      "Uses too + adjective"
+    ],
+    "common_mistakes": [
+      "too much big",
+      "try on it"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U09_L03_MC1",
+        "q": "Do you have this ___ medium?",
+        "options": [
+          "in",
+          "to",
+          "at",
+          "on"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "in + size."
+      },
+      {
+        "id": "A1_U09_L03_MC2",
+        "q": "It's ___ big.",
+        "options": [
+          "so much",
+          "too",
+          "enough",
+          "very much"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "too + sifat."
+      },
+      {
+        "id": "A1_U09_L03_MC3",
+        "q": "Can I try ___ on?",
+        "options": [
+          "I",
+          "its",
+          "it",
+          "is"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "try it on."
+      },
+      {
+        "id": "A1_U09_L03_MC4",
+        "q": "The shirt ___ well.",
+        "options": [
+          "to fit",
+          "fit",
+          "fitting",
+          "fits"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "it fits."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U09_L03_FB1",
+        "sentence": "Do you have this ____ small?",
+        "answer": "in",
+        "explanation_uz": "size oldidan in."
+      },
+      {
+        "id": "A1_U09_L03_FB2",
+        "sentence": "It's ____ small for me.",
+        "answer": "too",
+        "explanation_uz": "too + sifat."
+      },
+      {
+        "id": "A1_U09_L03_FB3",
+        "sentence": "They ____ me well.",
+        "answer": "fit",
+        "explanation_uz": "they + fit."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U09_L03_SB1",
+        "words": [
+          "this",
+          "Do",
+          "you",
+          "have",
+          "in",
+          "medium",
+          "?"
+        ],
+        "answer": "Do you have this in medium?",
+        "explanation_uz": "Savol tuzilishi."
+      },
+      {
+        "id": "A1_U09_L03_SB2",
+        "words": [
+          "too",
+          "big",
+          "It's",
+          "."
+        ],
+        "answer": "It's too big.",
+        "explanation_uz": "too + sifat."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U09_L03_TR1",
+        "direction": "en-uz",
+        "source": "Can I try it on?",
+        "answer": "Uni kiyib ko'rsam bo'ladimi?"
+      },
+      {
+        "id": "A1_U09_L03_TR2",
+        "direction": "uz-en",
+        "source": "U juda kichik.",
+        "answer": "It's too small."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U09_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va o'lchamni belgilang."
+    },
+    "speaking_task": {
+      "id": "A1_U09_L03_ST1",
+      "instruction_uz": "Sotuvchi bilan o'lcham haqida suhbat qiling."
+    },
+    "writing_task": {
+      "id": "A1_U09_L03_WT1",
+      "instruction_uz": "O'lcham haqida 4 gap yozing.",
+      "model_answer": "Do you have this in medium? Can I try it on? It's too big. Do you have a small?"
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U09_L03_RP1",
+      "scenario": "Clothes shop",
+      "ai_role": "Assistant",
+      "learner_role": "You",
+      "goal": "Find your size",
+      "useful_expressions": [
+        "Do you have ...?",
+        "Can I try ...?",
+        "It's too ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked size",
+        "tried on"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U09_L03_RP2",
+      "scenario": "Shoe shop",
+      "ai_role": "Assistant",
+      "learner_role": "You",
+      "goal": "Buy shoes",
+      "useful_expressions": [
+        "size forty-two",
+        "They fit",
+        "I'll take them"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 sentences",
+        "polite"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "size",
+      "small",
+      "medium",
+      "large",
+      "big",
+      "too",
+      "another",
+      "try on",
+      "fitting room",
+      "fit"
+    ],
+    "main_grammar": "Do you have this in + size? It's too + adjective.",
+    "useful_expressions": [
+      "Do you have this in medium?",
+      "Can I try it on?",
+      "It fits."
+    ],
+    "checklist": [
+      "I can ask for a size",
+      "I can say too big/small",
+      "I can ask to try on"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write a 6-line shop dialogue about sizes.",
+    "Say your size in clothes and shoes."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

@@ -1,0 +1,714 @@
+{
+  "lesson_id": "A1_U20_L05",
+  "level": "A1",
+  "unit_id": "A1_U20",
+  "lesson_number": 5,
+  "title_en": "Where Is the Station?",
+  "title_uz": "Vokzal qayerda?",
+  "duration_minutes": 12,
+  "topic": "Directions and transport",
+  "learning_objectives": [
+    {
+      "en": "Review and use: directions and transport",
+      "uz": "Takrorlash va qo'llash: directions and transport"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your A1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U20_L04"
+  ],
+  "communication_outcome": "You can handle a real-life situation: directions and transport.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U20_L05_V01",
+      "en": "straight",
+      "ipa": "/streɪt/",
+      "pronunciation_uz": "streyt",
+      "uz": "to'g'ri",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Directions and transport",
+      "example_en": "Go straight on.",
+      "example_uz": "To'g'ri yuring.",
+      "collocations": "go straight",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U20_L05_V02",
+      "en": "left",
+      "ipa": "/left/",
+      "pronunciation_uz": "left",
+      "uz": "chap",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Directions and transport",
+      "example_en": "Turn left.",
+      "example_uz": "Chapga buriling.",
+      "collocations": "on the left",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U20_L05_V03",
+      "en": "right",
+      "ipa": "/raɪt/",
+      "pronunciation_uz": "rayt",
+      "uz": "o'ng",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Directions and transport",
+      "example_en": "Turn right.",
+      "example_uz": "O'ngga buriling.",
+      "collocations": "on the right",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U20_L05_V04",
+      "en": "corner",
+      "ipa": "/ˈkɔːnə/",
+      "pronunciation_uz": "koone",
+      "uz": "burchak",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Directions and transport",
+      "example_en": "Turn left at the corner.",
+      "example_uz": "Burchakda chapga buriling.",
+      "collocations": "the street corner",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U20_L05_V05",
+      "en": "next to",
+      "ipa": "/nekst tə/",
+      "pronunciation_uz": "nekst te",
+      "uz": "yonida",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Directions and transport",
+      "example_en": "It's next to the bank.",
+      "example_uz": "U bankning yonida.",
+      "collocations": "next to the park",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U20_L05_V06",
+      "en": "opposite",
+      "ipa": "/ˈɒpəzɪt/",
+      "pronunciation_uz": "opezit",
+      "uz": "qarshisida",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Directions and transport",
+      "example_en": "It's opposite the hotel.",
+      "example_uz": "U mehmonxonaning qarshisida.",
+      "collocations": "opposite the station",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U20_L05_V07",
+      "en": "between",
+      "ipa": "/bɪˈtwiːn/",
+      "pronunciation_uz": "bitwiin",
+      "uz": "o'rtasida",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Directions and transport",
+      "example_en": "It's between the bank and the cafe.",
+      "example_uz": "U bank va kafe o'rtasida.",
+      "collocations": "between two shops",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U20_L05_V08",
+      "en": "far",
+      "ipa": "/fɑː/",
+      "pronunciation_uz": "faa",
+      "uz": "uzoq",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Directions and transport",
+      "example_en": "Is it far?",
+      "example_uz": "Uzoqmi?",
+      "collocations": "not far",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U20_L05_V09",
+      "en": "station",
+      "ipa": "/ˈsteɪʃn/",
+      "pronunciation_uz": "steyshn",
+      "uz": "vokzal, bekat",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Directions and transport",
+      "example_en": "Where is the station?",
+      "example_uz": "Vokzal qayerda?",
+      "collocations": "a bus station",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U20_L05_V10",
+      "en": "on foot",
+      "ipa": "/ɒn fʊt/",
+      "pronunciation_uz": "on fut",
+      "uz": "piyoda",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Directions and transport",
+      "example_en": "I go there on foot.",
+      "example_uz": "Men u yerga piyoda boraman.",
+      "collocations": "go on foot",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A tourist asks a local for directions.",
+    "context_uz": "Sayyoh mahalliy aholidan yo'l so'raydi.",
+    "speakers": [
+      {
+        "name": "Tourist",
+        "role": "visitor"
+      },
+      {
+        "name": "Local",
+        "role": "resident"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Tourist",
+        "en": "Excuse me, where is the station?",
+        "uz": "Kechirasiz, vokzal qayerda?"
+      },
+      {
+        "line": 2,
+        "speaker": "Local",
+        "en": "Go straight and turn left at the bank.",
+        "uz": "To'g'ri yuring va bankda chapga buriling."
+      },
+      {
+        "line": 3,
+        "speaker": "Tourist",
+        "en": "Is it far from here?",
+        "uz": "Bu yerdan uzoqmi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Local",
+        "en": "No, it's about five minutes on foot.",
+        "uz": "Yo'q, piyoda taxminan besh daqiqa."
+      },
+      {
+        "line": 5,
+        "speaker": "Tourist",
+        "en": "Is there a cafe near the station?",
+        "uz": "Vokzal yaqinida kafe bormi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Local",
+        "en": "Yes, it's next to the station, opposite the hotel.",
+        "uz": "Ha, u vokzal yonida, mehmonxona qarshisida."
+      }
+    ],
+    "key_expressions": [
+      "Where is the station?",
+      "Turn left at the bank.",
+      "Is it far?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Where does the tourist turn left?",
+        "answer": "At the bank."
+      },
+      {
+        "q": "How long on foot?",
+        "answer": "Five minutes."
+      },
+      {
+        "q": "Where is the cafe?",
+        "answer": "Next to the station."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G157",
+      "pattern": "Where is ...? / Turn left-right / Go straight / prepositions of place / by bus",
+      "explanation_uz": "Yo'l so'rash: Where is the station? Is there a bank near here? Javob: Go straight. Turn left at the corner. It's next to the park, opposite the hotel, between the bank and the cafe. Transport: by bus, by train, on foot.",
+      "forms": {
+        "positive": "Turn left. It's next to the bank.",
+        "negative": "Don't turn right. It isn't far.",
+        "question": "Where is the station? How do I get to the museum?"
+      },
+      "examples": [
+        {
+          "en": "Where is the station?",
+          "uz": "Vokzal qayerda?"
+        },
+        {
+          "en": "Turn left at the bank.",
+          "uz": "Bankda chapga buriling."
+        },
+        {
+          "en": "It's opposite the hotel.",
+          "uz": "U mehmonxonaning qarshisida."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Turn to left.",
+          "correct": "Turn left.",
+          "note_uz": "left oldida to yo'q."
+        },
+        {
+          "incorrect": "It's in front the bank.",
+          "correct": "It's in front of the bank.",
+          "note_uz": "in front of."
+        },
+        {
+          "incorrect": "I go by the bus.",
+          "correct": "I go by bus.",
+          "note_uz": "by dan keyin the yo'q."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "left / turn / at / the / corner",
+          "answer": "Turn left at the corner."
+        },
+        {
+          "prompt": "is / station / where / the",
+          "answer": "Where is the station?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Excuse me, where is the museum? B: Go straight, then turn right at the corner. A: Is it far? B: No, it's between the library and the park. You can go on foot.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U20_L05_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Where does A turn right?",
+        "options": [
+          "At the park",
+          "At the hotel",
+          "At the bank",
+          "At the corner"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "at the corner."
+      },
+      {
+        "q": "Where is the museum?",
+        "options": [
+          "Between the library and the park",
+          "Opposite the station",
+          "Near the cafe",
+          "Next to the bank"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "between."
+      },
+      {
+        "q": "How can A go?",
+        "options": [
+          "By bus",
+          "On foot",
+          "By train",
+          "By taxi"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "on foot."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Where is the station?",
+        "uz": "Vokzal qayerda?"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Excuse me, where is the station?",
+      "Where is the station?",
+      "Turn left at the bank."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "Where does the tourist turn left?",
+        "model_answer": "At the bank."
+      },
+      {
+        "q": "How long on foot?",
+        "model_answer": "Five minutes."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: ask for and give directions"
+  },
+  "reading": {
+    "title": "My Town",
+    "text_en": "My town is small. The station is in the centre, next to the park. The bank is opposite the station. Between the bank and the cafe there is a small shop. I usually go to school on foot, but my father goes to work by bus.",
+    "text_uz": "Mening shahrim kichik. Vokzal markazda, bog' yonida. Bank vokzal qarshisida. Bank va kafe o'rtasida kichik do'kon bor. Men maktabga odatda piyoda boraman, otam esa ishga avtobusda boradi.",
+    "key_vocabulary": [
+      "centre",
+      "opposite",
+      "between"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Describing a small town."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Where is the station?",
+        "answer": "In the centre, next to the park."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "How does father go to work?",
+        "answer": "By bus."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U20_L05_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Give directions from your school to a shop (6 sentences).",
+    "model_answer": "Go straight. Turn left at the corner. The shop is next to the bank. It's opposite the park. It's not far. You can go on foot.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "Turn to left.",
+      "It's in front the bank."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U20_L05_MC1",
+        "q": "___ is the station?",
+        "options": [
+          "Who",
+          "When",
+          "What",
+          "Where"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Where."
+      },
+      {
+        "id": "A1_U20_L05_MC2",
+        "q": "Turn ___ at the bank.",
+        "options": [
+          "left",
+          "the left",
+          "on left",
+          "to left"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Turn left."
+      },
+      {
+        "id": "A1_U20_L05_MC3",
+        "q": "It's ___ to the park.",
+        "options": [
+          "near of",
+          "next",
+          "front",
+          "beside of"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "next to."
+      },
+      {
+        "id": "A1_U20_L05_MC4",
+        "q": "I go ___ bus.",
+        "options": [
+          "in",
+          "with",
+          "by",
+          "on the"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "by bus."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U20_L05_FB1",
+        "sentence": "Go ____ on.",
+        "answer": "straight",
+        "explanation_uz": "straight."
+      },
+      {
+        "id": "A1_U20_L05_FB2",
+        "sentence": "It's ____ the hotel.",
+        "answer": "opposite",
+        "explanation_uz": "opposite."
+      },
+      {
+        "id": "A1_U20_L05_FB3",
+        "sentence": "I go ____ foot.",
+        "answer": "on",
+        "explanation_uz": "on foot."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U20_L05_SB1",
+        "words": [
+          "Turn",
+          "left",
+          "at",
+          "the",
+          "bank",
+          "."
+        ],
+        "answer": "Turn left at the bank.",
+        "explanation_uz": "Turn left ..."
+      },
+      {
+        "id": "A1_U20_L05_SB2",
+        "words": [
+          "Where",
+          "is",
+          "the",
+          "station",
+          "?"
+        ],
+        "answer": "Where is the station?",
+        "explanation_uz": "Where is ...?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U20_L05_TR1",
+        "direction": "en-uz",
+        "source": "It's next to the park.",
+        "answer": "U bog' yonida."
+      },
+      {
+        "id": "A1_U20_L05_TR2",
+        "direction": "uz-en",
+        "source": "U uzoq emas.",
+        "answer": "It isn't far."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U20_L05_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "A1_U20_L05_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "A1_U20_L05_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Go straight."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U20_L05_RP1",
+      "scenario": "Street",
+      "ai_role": "Local",
+      "learner_role": "You",
+      "goal": "Ask for directions",
+      "useful_expressions": [
+        "Excuse me, where is ...?",
+        "Is it far?",
+        "Thank you."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked place",
+        "said thanks"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U20_L05_RP2",
+      "scenario": "Guide",
+      "ai_role": "Tourist",
+      "learner_role": "You",
+      "goal": "Give directions",
+      "useful_expressions": [
+        "Go straight.",
+        "Turn left ...",
+        "It's next to ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "used 2 directions",
+        "used a place word"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "straight",
+      "left",
+      "right",
+      "corner",
+      "next to",
+      "opposite",
+      "between",
+      "far",
+      "station",
+      "on foot"
+    ],
+    "main_grammar": "Where is ...? Turn left/right. Go straight. next to / opposite / between. by bus / on foot.",
+    "useful_expressions": [
+      "Where is the station?",
+      "Turn left at the bank.",
+      "It's next to the park."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

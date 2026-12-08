@@ -1,0 +1,752 @@
+{
+  "lesson_id": "B1_U20_L02",
+  "level": "B1",
+  "unit_id": "B1_U20",
+  "lesson_number": 2,
+  "title_en": "How Long Have You Had It?",
+  "title_uz": "Qancha vaqtdan beri bor?",
+  "duration_minutes": 12,
+  "topic": "At the doctor's: describing symptoms",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: at the doctor's: describing symptoms",
+      "uz": "Grammatikani qo'llash: at the doctor's: describing symptoms"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B1_U20_L01"
+  ],
+  "communication_outcome": "You can talk and write about: at the doctor's: describing symptoms.",
+  "vocabulary": [
+    {
+      "vocab_id": "B1_U20_L02_V01",
+      "en": "matter",
+      "ipa": "/ˈmætə/",
+      "pronunciation_uz": "mate",
+      "uz": "muammo",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "At the doctor's: describing symptoms",
+      "example_en": "What's the matter?",
+      "example_uz": "Nima bo'ldi?",
+      "collocations": "no matter",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U20_L02_V02",
+      "en": "hurt",
+      "ipa": "/hɜːt/",
+      "pronunciation_uz": "hert",
+      "uz": "og'rimoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "At the doctor's: describing symptoms",
+      "example_en": "My leg hurts.",
+      "example_uz": "Oyog'im og'riyapti.",
+      "collocations": "hurt badly",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U20_L02_V03",
+      "en": "ache",
+      "ipa": "/eɪk/",
+      "pronunciation_uz": "eyk",
+      "uz": "og'riq",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "At the doctor's: describing symptoms",
+      "example_en": "I have an ache.",
+      "example_uz": "Menda og'riq bor.",
+      "collocations": "aches and pains",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U20_L02_V04",
+      "en": "dizzy",
+      "ipa": "/ˈdɪzi/",
+      "pronunciation_uz": "dizi",
+      "uz": "boshi aylanuvchi",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "At the doctor's: describing symptoms",
+      "example_en": "I feel dizzy.",
+      "example_uz": "Boshim aylanyapti.",
+      "collocations": "feel dizzy",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U20_L02_V05",
+      "en": "sick",
+      "ipa": "/sɪk/",
+      "pronunciation_uz": "sik",
+      "uz": "ko'ngli aynigan",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "At the doctor's: describing symptoms",
+      "example_en": "I feel sick.",
+      "example_uz": "Ko'nglim aynayapti.",
+      "collocations": "feel sick",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U20_L02_V06",
+      "en": "temperature",
+      "ipa": "/ˈtemprətʃə/",
+      "pronunciation_uz": "temprəche",
+      "uz": "harorat",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "At the doctor's: describing symptoms",
+      "example_en": "I have a temperature.",
+      "example_uz": "Haroratim bor.",
+      "collocations": "take a temperature",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U20_L02_V07",
+      "en": "prescription",
+      "ipa": "/prɪˈskrɪpʃn/",
+      "pronunciation_uz": "priskripshn",
+      "uz": "retsept",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "At the doctor's: describing symptoms",
+      "example_en": "Here's your prescription.",
+      "example_uz": "Mana retseptingiz.",
+      "collocations": "get a prescription",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U20_L02_V08",
+      "en": "tablet",
+      "ipa": "/ˈtæblət/",
+      "pronunciation_uz": "teblet",
+      "uz": "tabletka",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "At the doctor's: describing symptoms",
+      "example_en": "Take two tablets.",
+      "example_uz": "Ikkita tabletka iching.",
+      "collocations": "a tablet a day",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U20_L02_V09",
+      "en": "appointment",
+      "ipa": "/əˈpɔɪntmənt/",
+      "pronunciation_uz": "apointment",
+      "uz": "qabul",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "At the doctor's: describing symptoms",
+      "example_en": "I have an appointment.",
+      "example_uz": "Qabulim bor.",
+      "collocations": "make an appointment",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U20_L02_V10",
+      "en": "examine",
+      "ipa": "/ɪɡˈzæmɪn/",
+      "pronunciation_uz": "igzamin",
+      "uz": "ko'rikdan o'tkazmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "At the doctor's: describing symptoms",
+      "example_en": "The doctor examined me.",
+      "example_uz": "Shifokor meni ko'rikdan o'tkazdi.",
+      "collocations": "examine a patient",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U20_L02_V11",
+      "en": "allergic",
+      "ipa": "/əˈlɜːdʒɪk/",
+      "pronunciation_uz": "aledjik",
+      "uz": "allergik",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "At the doctor's: describing symptoms",
+      "example_en": "I'm allergic to nuts.",
+      "example_uz": "Yong'oqqa allergiyam bor.",
+      "collocations": "allergic to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U20_L02_V12",
+      "en": "twice a day",
+      "ipa": "/twaɪs ə deɪ/",
+      "pronunciation_uz": "tways e dey",
+      "uz": "kuniga ikki marta",
+      "part_of_speech": "phrase",
+      "level": "B1",
+      "topic": "At the doctor's: describing symptoms",
+      "example_en": "Take it twice a day.",
+      "example_uz": "Kuniga ikki marta iching.",
+      "collocations": "once a day",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A patient visits a doctor.",
+    "context_uz": "Bemor shifokorga boradi.",
+    "speakers": [
+      {
+        "name": "Doctor",
+        "role": "doctor"
+      },
+      {
+        "name": "Patient",
+        "role": "patient"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Doctor",
+        "en": "Good morning. What's the matter?",
+        "uz": "Xayrli tong. Nima bo'ldi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Patient",
+        "en": "I've had a cough and a sore throat for three days.",
+        "uz": "Uch kundan beri yo'talim va tomoq og'rig'im bor."
+      },
+      {
+        "line": 3,
+        "speaker": "Doctor",
+        "en": "Do you have a temperature? Where does it hurt?",
+        "uz": "Haroratingiz bormi? Qayeringiz og'riyapti?"
+      },
+      {
+        "line": 4,
+        "speaker": "Patient",
+        "en": "My chest hurts when I cough. I've felt dizzy since yesterday.",
+        "uz": "Yo'talganimda ko'kragim og'riydi. Kechadan beri boshim aylanyapti."
+      },
+      {
+        "line": 5,
+        "speaker": "Doctor",
+        "en": "Let me examine you. Are you allergic to any medicine?",
+        "uz": "Sizni ko'rikdan o'tkazay. Biror dorilarga allergiyangiz bormi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Patient",
+        "en": "No. Doctor, how long will it take to recover?",
+        "uz": "Yo'q. Shifokor, tuzalishim qancha vaqt oladi?"
+      }
+    ],
+    "key_expressions": [
+      "I've had a cough for three days.",
+      "I've felt dizzy since yesterday.",
+      "Are you allergic to any medicine?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "How long has he had a cough?",
+        "answer": "Three days."
+      },
+      {
+        "q": "When did he feel dizzy?",
+        "answer": "Since yesterday."
+      },
+      {
+        "q": "Is he allergic?",
+        "answer": "No."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B1_G314",
+      "pattern": "describing symptoms: present perfect with for/since, and What's the matter?",
+      "explanation_uz": "Shifokor qabulida: What's the matter? Where does it hurt? How long have you had it? I've had a cough for three days / since Monday. My head hurts. It hurts here. I feel dizzy / sick / tired. For + davomiylik, since + boshlanish nuqtasi. Shifokor: Take two tablets twice a day.",
+      "forms": {
+        "positive": "I've had a cough for three days.",
+        "negative": "I haven't slept since Monday.",
+        "question": "How long have you had it?"
+      },
+      "examples": [
+        {
+          "en": "I've had a headache since Monday.",
+          "uz": "Dushanbadan beri boshim og'riyapti."
+        },
+        {
+          "en": "I've had a cough for three days.",
+          "uz": "Uch kundan beri yo'talim bor."
+        },
+        {
+          "en": "Where does it hurt?",
+          "uz": "Qayeringiz og'riyapti?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I have a cough since Monday.",
+          "correct": "I've had a cough since Monday.",
+          "note_uz": "present perfect."
+        },
+        {
+          "incorrect": "I've had it since three days.",
+          "correct": "I've had it for three days.",
+          "note_uz": "for."
+        },
+        {
+          "incorrect": "It hurting here.",
+          "correct": "It hurts here.",
+          "note_uz": "hurts."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "had / I've / a cough / for / three days",
+          "answer": "I've had a cough for three days."
+        },
+        {
+          "prompt": "Monday / I've / since / a headache / had",
+          "answer": "I've had a headache since Monday."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: How long have you had the pain? B: Since Monday. A: Take two tablets twice a day. B: Thank you. Should I come back?",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B1_audio_p05_a.zip",
+      "file": "B1_U20_L02_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Pain since?",
+        "options": [
+          "Friday",
+          "June",
+          "Sunday",
+          "Monday"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Monday."
+      },
+      {
+        "q": "Dose?",
+        "options": [
+          "Two tablets twice a day",
+          "One a week",
+          "None",
+          "Five a day"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "twice."
+      },
+      {
+        "q": "B asks?",
+        "options": [
+          "Stay?",
+          "Come back?",
+          "Leave?",
+          "Pay?"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "come back."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "I've had a headache since Monday.",
+        "uz": "Dushanbadan beri boshim og'riyapti."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Good morning. What's the matter?",
+      "I've had a cough for three days.",
+      "I've had a headache since Monday."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "How long has he had a cough?",
+        "model_answer": "Three days."
+      },
+      {
+        "q": "When did he feel dizzy?",
+        "model_answer": "Since yesterday."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: describe symptoms to a doctor"
+  },
+  "reading": {
+    "title": "A Visit to the Doctor",
+    "text_en": "Last week I felt terrible. I had had a sore throat for several days, and I hadn't slept well since Sunday. I made an appointment, and the doctor examined me. She said it was a viral infection and told me to rest. She gave me a prescription for tablets, which I take twice a day. I've felt much better since Thursday. I also drank a lot of water and stayed at home for three days, because I didn't want to infect anybody. My friends sent me messages every day, and my neighbour brought me some soup. Next time I will see a doctor earlier, because I know that waiting too long only makes things worse.",
+    "text_uz": "O'tgan hafta o'zimni juda yomon his qildim. Bir necha kundan beri tomog'im og'rirdi va yakshanbadan beri yaxshi uxlamagan edim. Qabulga yozildim va shifokor meni ko'rikdan o'tkazdi. U virusli infeksiya ekanini aytdi va dam olishimni buyurdi. Menga tabletkalar uchun retsept yozdi, ularni kuniga ikki marta ichaman. Payshanbadan beri o'zimni ancha yaxshi his qilyapman. Men ko'p suv ichdim va uch kun uyda qoldim, chunki hech kimni yuqtirishni xohlamadim. Do'stlarim har kuni menga xabar yozishdi va qo'shnim sho'rva olib keldi. Keyingi safar shifokorga ertaroq boraman, chunki juda uzoq kutish ishni faqat yomonlashtirishini bilaman.",
+    "key_vocabulary": [
+      "viral",
+      "infection",
+      "several"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A Visit to the Doctor"
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Sore throat.",
+        "answer": "Appointment."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Prescription.",
+        "answer": "Better since Thursday."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B1_reading_v2_p11.zip",
+      "file": "B1_U20_L02_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write a dialogue (6 lines) between a doctor and a patient describing symptoms.",
+    "model_answer": "Doctor: What's the matter? Patient: I've had a headache since Monday. Doctor: Where does it hurt? Patient: Mostly here, at the front. Doctor: Take one tablet twice a day. Patient: Thank you.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "I have a cough since Monday.",
+      "I've had it since three days."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B1_U20_L02_MC1",
+        "q": "I've had a cough ___ three days.",
+        "options": [
+          "since",
+          "from",
+          "during",
+          "for"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "for."
+      },
+      {
+        "id": "B1_U20_L02_MC2",
+        "q": "I've had a headache ___ Monday.",
+        "options": [
+          "since",
+          "for",
+          "by",
+          "from"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "since."
+      },
+      {
+        "id": "B1_U20_L02_MC3",
+        "q": "Where does it ___ ?",
+        "options": [
+          "hurted",
+          "hurt",
+          "hurts to",
+          "hurting"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "hurt."
+      },
+      {
+        "id": "B1_U20_L02_MC4",
+        "q": "How long ___ you had it?",
+        "options": [
+          "did",
+          "do",
+          "have",
+          "are"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "have."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B1_U20_L02_FB1",
+        "sentence": "I've had a cough ____ three days.",
+        "answer": "for",
+        "explanation_uz": "for."
+      },
+      {
+        "id": "B1_U20_L02_FB2",
+        "sentence": "I've had a headache ____ Monday.",
+        "answer": "since",
+        "explanation_uz": "since."
+      },
+      {
+        "id": "B1_U20_L02_FB3",
+        "sentence": "How long ____ you had it?",
+        "answer": "have",
+        "explanation_uz": "have."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B1_U20_L02_SB1",
+        "words": [
+          "I've",
+          "had",
+          "a",
+          "cough",
+          "for",
+          "three",
+          "days",
+          "."
+        ],
+        "answer": "I've had a cough for three days.",
+        "explanation_uz": "for"
+      },
+      {
+        "id": "B1_U20_L02_SB2",
+        "words": [
+          "I've",
+          "had",
+          "a",
+          "headache",
+          "since",
+          "Monday",
+          "."
+        ],
+        "answer": "I've had a headache since Monday.",
+        "explanation_uz": "since"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B1_U20_L02_TR1",
+        "direction": "en-uz",
+        "source": "I feel dizzy.",
+        "answer": "Boshim aylanyapti."
+      },
+      {
+        "id": "B1_U20_L02_TR2",
+        "direction": "uz-en",
+        "source": "Qayeringiz og'riyapti?",
+        "answer": "Where does it hurt?"
+      }
+    ],
+    "listening_task": {
+      "id": "B1_U20_L02_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B1_U20_L02_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B1_U20_L02_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Doctor: What's the matter? Patient: I've had a headache since Monday."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B1_U20_L02_RP1",
+      "scenario": "Clinic",
+      "ai_role": "Doctor",
+      "learner_role": "You",
+      "goal": "Describe symptoms",
+      "useful_expressions": [
+        "I've had ... for ...",
+        "I've felt ... since ...",
+        "It hurts ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "for/since"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B1_U20_L02_RP2",
+      "scenario": "Home",
+      "ai_role": "Family",
+      "learner_role": "You",
+      "goal": "Say how you feel",
+      "useful_expressions": [
+        "My ... hurts",
+        "I feel ...",
+        "I've had ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 sentences",
+        "symptoms"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "matter",
+      "hurt",
+      "ache",
+      "dizzy",
+      "sick",
+      "temperature",
+      "prescription",
+      "tablet",
+      "appointment",
+      "examine",
+      "allergic",
+      "twice a day"
+    ],
+    "main_grammar": "Symptoms with for and since.",
+    "useful_expressions": [
+      "I've had a cough for three days.",
+      "I've had a headache since Monday.",
+      "How long have you had it?"
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

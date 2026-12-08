@@ -1,0 +1,750 @@
+{
+  "lesson_id": "B1_U02_L02",
+  "level": "B1",
+  "unit_id": "B1_U02",
+  "lesson_number": 2,
+  "title_en": "Places I Have Been",
+  "title_uz": "Men bo'lgan joylar",
+  "duration_minutes": 12,
+  "topic": "Travel experiences",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: travel experiences",
+      "uz": "Grammatikani qo'llash: travel experiences"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B1_U02_L01"
+  ],
+  "communication_outcome": "You can talk and write about: travel experiences.",
+  "vocabulary": [
+    {
+      "vocab_id": "B1_U02_L02_V01",
+      "en": "destination",
+      "ipa": "/ˌdestɪˈneɪʃn/",
+      "pronunciation_uz": "destineyshn",
+      "uz": "manzil",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Travel experiences",
+      "example_en": "Paris is a popular destination.",
+      "example_uz": "Parij mashhur manzil.",
+      "collocations": "a tourist destination",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U02_L02_V02",
+      "en": "passport",
+      "ipa": "/ˈpɑːspɔːt/",
+      "pronunciation_uz": "paaspoot",
+      "uz": "pasport",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Travel experiences",
+      "example_en": "I have lost my passport.",
+      "example_uz": "Men pasportimni yo'qotganman.",
+      "collocations": "renew a passport",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U02_L02_V03",
+      "en": "sightseeing",
+      "ipa": "/ˈsaɪtsiːɪŋ/",
+      "pronunciation_uz": "saytsiiing",
+      "uz": "diqqatga sazovor joylarni ko'rish",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Travel experiences",
+      "example_en": "We went sightseeing.",
+      "example_uz": "Biz joylarni ko'rib chiqdik.",
+      "collocations": "go sightseeing",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U02_L02_V04",
+      "en": "luggage",
+      "ipa": "/ˈlʌɡɪdʒ/",
+      "pronunciation_uz": "lagij",
+      "uz": "bagaj",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Travel experiences",
+      "example_en": "I have packed my luggage.",
+      "example_uz": "Men bagajimni tayyorlaganman.",
+      "collocations": "carry luggage",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U02_L02_V05",
+      "en": "tourist",
+      "ipa": "/ˈtʊərɪst/",
+      "pronunciation_uz": "tuerist",
+      "uz": "turist",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Travel experiences",
+      "example_en": "Many tourists visit Bukhara.",
+      "example_uz": "Ko'p turistlar Buxoroga keladi.",
+      "collocations": "a tourist attraction",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U02_L02_V06",
+      "en": "explore",
+      "ipa": "/ɪkˈsplɔː/",
+      "pronunciation_uz": "iksploo",
+      "uz": "kashf etmoq, aylanib ko'rmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Travel experiences",
+      "example_en": "We explored the old town.",
+      "example_uz": "Biz eski shaharni aylanib ko'rdik.",
+      "collocations": "explore a city",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U02_L02_V07",
+      "en": "culture",
+      "ipa": "/ˈkʌltʃə/",
+      "pronunciation_uz": "kalche",
+      "uz": "madaniyat",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Travel experiences",
+      "example_en": "I love learning about culture.",
+      "example_uz": "Madaniyatni o'rganishni yaxshi ko'raman.",
+      "collocations": "local culture",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U02_L02_V08",
+      "en": "souvenir",
+      "ipa": "/ˌsuːvəˈnɪə/",
+      "pronunciation_uz": "suuveniie",
+      "uz": "esdalik sovg'a",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Travel experiences",
+      "example_en": "I bought a souvenir.",
+      "example_uz": "Men esdalik sovg'a oldim.",
+      "collocations": "buy a souvenir",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U02_L02_V09",
+      "en": "itinerary",
+      "ipa": "/aɪˈtɪnərəri/",
+      "pronunciation_uz": "aytinerari",
+      "uz": "sayohat yo'nalishi",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Travel experiences",
+      "example_en": "We have planned the itinerary.",
+      "example_uz": "Biz yo'nalishni rejalashtirganmiz.",
+      "collocations": "a travel itinerary",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U02_L02_V10",
+      "en": "journey",
+      "ipa": "/ˈdʒɜːni/",
+      "pronunciation_uz": "djoni",
+      "uz": "safar",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Travel experiences",
+      "example_en": "The journey was long.",
+      "example_uz": "Safar uzoq edi.",
+      "collocations": "a long journey",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U02_L02_V11",
+      "en": "coast",
+      "ipa": "/kəʊst/",
+      "pronunciation_uz": "koust",
+      "uz": "qirg'oq",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Travel experiences",
+      "example_en": "We have visited the coast.",
+      "example_uz": "Biz qirg'oqda bo'lganmiz.",
+      "collocations": "the Black Sea coast",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U02_L02_V12",
+      "en": "landmark",
+      "ipa": "/ˈlændmɑːk/",
+      "pronunciation_uz": "lendmaak",
+      "uz": "mashhur obida",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Travel experiences",
+      "example_en": "Registan is a famous landmark.",
+      "example_uz": "Registon mashhur obida.",
+      "collocations": "a historic landmark",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A travel agent and a customer talk about places the customer has visited.",
+    "context_uz": "Sayohat agenti va mijoz borgan joylar haqida gaplashadi.",
+    "speakers": [
+      {
+        "name": "Agent",
+        "role": "travel agent"
+      },
+      {
+        "name": "Rustam",
+        "role": "customer"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Agent",
+        "en": "Have you been abroad before, Mr Rustam?",
+        "uz": "Rustam janob, ilgari chet elda bo'lganmisiz?"
+      },
+      {
+        "line": 2,
+        "speaker": "Rustam",
+        "en": "Yes, I have been to Turkey twice and to Dubai once.",
+        "uz": "Ha, Turkiyada ikki marta va Dubayda bir marta bo'lganman."
+      },
+      {
+        "line": 3,
+        "speaker": "Agent",
+        "en": "Have you ever been to Europe?",
+        "uz": "Hech Yevropada bo'lganmisiz?"
+      },
+      {
+        "line": 4,
+        "speaker": "Rustam",
+        "en": "No, I haven't. My wife has been to Italy, but I have never gone with her.",
+        "uz": "Yo'q. Xotinim Italiyada bo'lgan, lekin men u bilan hech borganim yo'q."
+      },
+      {
+        "line": 5,
+        "speaker": "Agent",
+        "en": "Then I recommend a ten-day tour. It has a great itinerary.",
+        "uz": "Unda o'n kunlik turni tavsiya qilaman. Uning ajoyib yo'nalishi bor."
+      },
+      {
+        "line": 6,
+        "speaker": "Rustam",
+        "en": "Sounds good. Where has your last group gone?",
+        "uz": "Yaxshi eshitiladi. Oxirgi guruhingiz qayerga ketdi?"
+      }
+    ],
+    "key_expressions": [
+      "Have you been abroad before?",
+      "I have been to Turkey twice.",
+      "Where has your last group gone?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Where has Rustam been?",
+        "answer": "Turkey and Dubai."
+      },
+      {
+        "q": "Has he been to Europe?",
+        "answer": "No."
+      },
+      {
+        "q": "How long is the tour?",
+        "answer": "Ten days."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B1_G170",
+      "pattern": "have been to / have gone to; been vs gone",
+      "explanation_uz": "Have been to - bo'lib qaytgan (tajriba): I have been to Turkey. Have gone to - ketgan, hali qaytmagan: She has gone to Turkey (u hozir u yerda). In/at emas, to ishlatiladi: been to.",
+      "forms": {
+        "positive": "I have been to Turkey.",
+        "negative": "He hasn't been to Asia.",
+        "question": "Have you been to Samarkand?"
+      },
+      "examples": [
+        {
+          "en": "I have been to Turkey twice.",
+          "uz": "Men Turkiyada ikki marta bo'lganman."
+        },
+        {
+          "en": "She has gone to the bank. She isn't here.",
+          "uz": "U bankka ketgan. U bu yerda emas."
+        },
+        {
+          "en": "Have you ever been to Samarkand?",
+          "uz": "Samarqandda bo'lganmisiz?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I have been in Turkey.",
+          "correct": "I have been to Turkey.",
+          "note_uz": "been to."
+        },
+        {
+          "incorrect": "He has gone to Spain and he is back.",
+          "correct": "He has been to Spain.",
+          "note_uz": "qaytgan bo'lsa been."
+        },
+        {
+          "incorrect": "Have you ever be to Paris?",
+          "correct": "Have you ever been to Paris?",
+          "note_uz": "been - be ning V3."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "been / I / have / Turkey / to",
+          "answer": "I have been to Turkey."
+        },
+        {
+          "prompt": "gone / she / bank / has / the / to",
+          "answer": "She has gone to the bank."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Where is Sara? B: She has gone to the airport. A: Has she been to London before? B: Yes, she has been there three times. A: Then she will enjoy it again.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B1_audio_p01_a.zip",
+      "file": "B1_U02_L02_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Where is Sara?",
+        "options": [
+          "At the airport",
+          "At work",
+          "In London",
+          "At home"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "gone to the airport."
+      },
+      {
+        "q": "Times in London?",
+        "options": [
+          "One",
+          "Three",
+          "Five",
+          "None"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "three."
+      },
+      {
+        "q": "Enjoy?",
+        "options": [
+          "Not sure",
+          "Never",
+          "Again",
+          "Less"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "again."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "I have been to Turkey twice.",
+        "uz": "Men Turkiyada ikki marta bo'lganman."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Have you been abroad before, Mr Rustam?",
+      "I have been to Turkey.",
+      "She has gone to the bank."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "Where has Rustam been?",
+        "model_answer": "Turkey and Dubai."
+      },
+      {
+        "q": "Has he been to Europe?",
+        "model_answer": "No."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: talk about trips you have taken"
+  },
+  "reading": {
+    "title": "Around Uzbekistan",
+    "text_en": "I have been to many cities in Uzbekistan. I have walked in the old streets of Bukhara and I have explored the blue domes of Samarkand. I haven't been to Khiva yet, but I have heard it is like an open-air museum. Next spring I have planned a trip there with my cousin. I have already bought a small guidebook and a camera. I have also read a few articles about the best time to travel, and it seems that spring is ideal because the weather is mild. My cousin has promised to take me to the old fortress and the local bazaar. I have never been so excited about a journey.",
+    "text_uz": "Men O'zbekistonning ko'p shaharlarida bo'lganman. Buxoroning eski ko'chalarida yurganman va Samarqandning ko'k gumbazlarini aylanib ko'rganman. Xivada hali bo'lmaganman, lekin u ochiq osmon ostidagi muzey kabi ekanini eshitganman. Kelasi bahor amakivachcham bilan u yerga sayohat rejalashtirganman. Allaqachon kichik qo'llanma va kamera sotib olganman. Sayohat qilish uchun eng yaxshi vaqt haqida bir nechta maqola ham o'qidim va bahor eng qulay ko'rinadi, chunki havo mo'tadil. Amakivachcham meni qadimiy qal'a va mahalliy bozorga olib borishga va'da berdi. Hech qachon sayohatdan bunchalik hayajonlanmaganman.",
+    "key_vocabulary": [
+      "dome",
+      "open-air",
+      "guidebook"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Around Uzbekistan"
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Bukhara and Samarkand.",
+        "answer": "Khiva."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "With his cousin.",
+        "answer": "A guidebook and a camera."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B1_reading_v2_p01.zip",
+      "file": "B1_U02_L02_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write about places you have been to and a place you have never visited (8 sentences).",
+    "model_answer": "I have been to Tashkent many times. I have visited Samarkand twice. I have never been to Khiva. I have seen the Registan and the Shah-i-Zinda. I have eaten delicious plov in every city. I haven't flown abroad yet. I have always wanted to see the sea. Next year I plan to travel more.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "I have been in Turkey.",
+      "He has gone to Spain and he is back."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B1_U02_L02_MC1",
+        "q": "I have ___ to Turkey.",
+        "options": [
+          "been",
+          "went",
+          "gone",
+          "be"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "been."
+      },
+      {
+        "id": "B1_U02_L02_MC2",
+        "q": "She ___ gone to the bank.",
+        "options": [
+          "have",
+          "has",
+          "is",
+          "did"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "has."
+      },
+      {
+        "id": "B1_U02_L02_MC3",
+        "q": "Have you ever ___ to Paris?",
+        "options": [
+          "was",
+          "be",
+          "been",
+          "being"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "been."
+      },
+      {
+        "id": "B1_U02_L02_MC4",
+        "q": "He hasn't been ___ Spain.",
+        "options": [
+          "in",
+          "on",
+          "at",
+          "to"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "to."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B1_U02_L02_FB1",
+        "sentence": "I have ____ to Turkey.",
+        "answer": "been",
+        "explanation_uz": "been."
+      },
+      {
+        "id": "B1_U02_L02_FB2",
+        "sentence": "She has ____ to the airport.",
+        "answer": "gone",
+        "explanation_uz": "gone."
+      },
+      {
+        "id": "B1_U02_L02_FB3",
+        "sentence": "Have you ____ to Khiva?",
+        "answer": "been",
+        "explanation_uz": "been."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B1_U02_L02_SB1",
+        "words": [
+          "I",
+          "have",
+          "been",
+          "to",
+          "Turkey",
+          "."
+        ],
+        "answer": "I have been to Turkey.",
+        "explanation_uz": "been to"
+      },
+      {
+        "id": "B1_U02_L02_SB2",
+        "words": [
+          "She",
+          "has",
+          "gone",
+          "to",
+          "the",
+          "bank",
+          "."
+        ],
+        "answer": "She has gone to the bank.",
+        "explanation_uz": "gone to"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B1_U02_L02_TR1",
+        "direction": "en-uz",
+        "source": "We explored the old town.",
+        "answer": "Biz eski shaharni aylanib ko'rdik."
+      },
+      {
+        "id": "B1_U02_L02_TR2",
+        "direction": "uz-en",
+        "source": "U Turkiyada bo'lgan.",
+        "answer": "He has been to Turkey."
+      }
+    ],
+    "listening_task": {
+      "id": "B1_U02_L02_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B1_U02_L02_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B1_U02_L02_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "I have been to Tashkent many times."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B1_U02_L02_RP1",
+      "scenario": "Agency",
+      "ai_role": "Travel agent",
+      "learner_role": "You",
+      "goal": "Plan a trip",
+      "useful_expressions": [
+        "I have been to ...",
+        "I haven't been to ...",
+        "I would like to visit ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "gave 3 places",
+        "asked a question"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B1_U02_L02_RP2",
+      "scenario": "Friends",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Share trips",
+      "useful_expressions": [
+        "Have you ever been to ...?",
+        "I have gone to ...",
+        "It was ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 2 questions",
+        "used been/gone"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "destination",
+      "passport",
+      "sightseeing",
+      "luggage",
+      "tourist",
+      "explore",
+      "culture",
+      "souvenir",
+      "itinerary",
+      "journey",
+      "coast",
+      "landmark"
+    ],
+    "main_grammar": "Have been to vs have gone to.",
+    "useful_expressions": [
+      "I have been to Turkey.",
+      "She has gone to the bank.",
+      "Have you been to Khiva?"
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

@@ -1,0 +1,786 @@
+{
+  "lesson_id": "B2_U12_L03",
+  "level": "B2",
+  "unit_id": "B2_U12",
+  "lesson_number": 3,
+  "title_en": "We Would Play in the Garden Every Summer",
+  "title_uz": "Biz har yozda bog'da o'ynardik",
+  "duration_minutes": 12,
+  "topic": "would: past habits, willingness, hypothesis; used to vs would",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: would: past habits, willingness, hypothesis; used to vs would",
+      "uz": "Grammatikani qo'llash: would: past habits, willingness, hypothesis; used to vs would"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B2 skills",
+      "uz": "B2 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B2_U12_L02"
+  ],
+  "communication_outcome": "You can talk and write about: would: past habits, willingness, hypothesis; used to vs would.",
+  "vocabulary": [
+    {
+      "vocab_id": "B2_U12_L03_V01",
+      "en": "childhood",
+      "ipa": "/ˈtʃaɪldhʊd/",
+      "pronunciation_uz": "chayldhud",
+      "uz": "bolalik",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "would: past habits, willingness, hypothesis; used to vs would",
+      "example_en": "A happy childhood.",
+      "example_uz": "Baxtli bolalik.",
+      "collocations": "in childhood",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U12_L03_V02",
+      "en": "nostalgia",
+      "ipa": "/nɒˈstældʒə/",
+      "pronunciation_uz": "nostaldje",
+      "uz": "sog'inish",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "would: past habits, willingness, hypothesis; used to vs would",
+      "example_en": "Feel nostalgia.",
+      "example_uz": "Sog'inch his qiling.",
+      "collocations": "nostalgia for",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U12_L03_V03",
+      "en": "habit",
+      "ipa": "/ˈhæbɪt/",
+      "pronunciation_uz": "xebit",
+      "uz": "odat",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "would: past habits, willingness, hypothesis; used to vs would",
+      "example_en": "A bad habit.",
+      "example_uz": "Yomon odat.",
+      "collocations": "break a habit",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U12_L03_V04",
+      "en": "routine",
+      "ipa": "/ruːˈtiːn/",
+      "pronunciation_uz": "ruutiin",
+      "uz": "tartib",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "would: past habits, willingness, hypothesis; used to vs would",
+      "example_en": "A daily routine.",
+      "example_uz": "Kundalik tartib.",
+      "collocations": "stick to a routine",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U12_L03_V05",
+      "en": "refuse",
+      "ipa": "/rɪˈfjuːz/",
+      "pronunciation_uz": "rifyuuz",
+      "uz": "rad etmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "would: past habits, willingness, hypothesis; used to vs would",
+      "example_en": "Refuse to go.",
+      "example_uz": "Borishni rad eting.",
+      "collocations": "flatly refuse",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U12_L03_V06",
+      "en": "stubborn",
+      "ipa": "/ˈstʌbən/",
+      "pronunciation_uz": "stabən",
+      "uz": "o'jar",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "would: past habits, willingness, hypothesis; used to vs would",
+      "example_en": "A stubborn mule.",
+      "example_uz": "O'jar xachir.",
+      "collocations": "stubborn refusal",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U12_L03_V07",
+      "en": "adapt",
+      "ipa": "/əˈdæpt/",
+      "pronunciation_uz": "edapt",
+      "uz": "moslashmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "would: past habits, willingness, hypothesis; used to vs would",
+      "example_en": "Adapt to change.",
+      "example_uz": "O'zgarishga moslashing.",
+      "collocations": "adapt to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U12_L03_V08",
+      "en": "adjust",
+      "ipa": "/əˈdʒʌst/",
+      "pronunciation_uz": "edjast",
+      "uz": "moslashtirmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "would: past habits, willingness, hypothesis; used to vs would",
+      "example_en": "Adjust to life.",
+      "example_uz": "Hayotga moslashing.",
+      "collocations": "adjust to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U12_L03_V09",
+      "en": "accustomed",
+      "ipa": "/əˈkʌstəmd/",
+      "pronunciation_uz": "ekastemd",
+      "uz": "o'rganib qolgan",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "would: past habits, willingness, hypothesis; used to vs would",
+      "example_en": "Accustomed to noise.",
+      "example_uz": "Shovqinga o'rganib qolgan.",
+      "collocations": "become accustomed",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U12_L03_V10",
+      "en": "village",
+      "ipa": "/ˈvɪlɪdʒ/",
+      "pronunciation_uz": "vilij",
+      "uz": "qishloq",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "would: past habits, willingness, hypothesis; used to vs would",
+      "example_en": "A quiet village.",
+      "example_uz": "Sokin qishloq.",
+      "collocations": "village life",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U12_L03_V11",
+      "en": "orchard",
+      "ipa": "/ˈɔːtʃəd/",
+      "pronunciation_uz": "ootshed",
+      "uz": "mevazor",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "would: past habits, willingness, hypothesis; used to vs would",
+      "example_en": "An apple orchard.",
+      "example_uz": "Olma bog'i.",
+      "collocations": "fruit orchard",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U12_L03_V12",
+      "en": "harvest",
+      "ipa": "/ˈhɑːvɪst/",
+      "pronunciation_uz": "haavist",
+      "uz": "hosil",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "would: past habits, willingness, hypothesis; used to vs would",
+      "example_en": "Harvest time.",
+      "example_uz": "Hosil vaqti.",
+      "collocations": "harvest festival",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U12_L03_V13",
+      "en": "lantern",
+      "ipa": "/ˈlæntən/",
+      "pronunciation_uz": "lenten",
+      "uz": "fonus",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "would: past habits, willingness, hypothesis; used to vs would",
+      "example_en": "Light a lantern.",
+      "example_uz": "Fonus yoqing.",
+      "collocations": "paper lantern",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U12_L03_V14",
+      "en": "memory",
+      "ipa": "/ˈmeməri/",
+      "pronunciation_uz": "memeri",
+      "uz": "xotira",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "would: past habits, willingness, hypothesis; used to vs would",
+      "example_en": "Fond memories.",
+      "example_uz": "Yoqimli xotiralar.",
+      "collocations": "childhood memory",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A grandmother remembers her childhood.",
+    "context_uz": "Buvi bolaligini eslaydi.",
+    "speakers": [
+      {
+        "name": "Gran",
+        "role": "grandmother"
+      },
+      {
+        "name": "Child",
+        "role": "grandchild"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Gran",
+        "en": "When I was a girl, we used to live in a small village.",
+        "uz": "Qiz bo'lganimda, kichik qishloqda yashardik."
+      },
+      {
+        "line": 2,
+        "speaker": "Child",
+        "en": "What did you do there?",
+        "uz": "U yerda nima qilardingiz?"
+      },
+      {
+        "line": 3,
+        "speaker": "Gran",
+        "en": "Every autumn we would pick apples and we would sing as we worked.",
+        "uz": "Har kuzda olma terar va ishlayotganda qo'shiq aytardik."
+      },
+      {
+        "line": 4,
+        "speaker": "Child",
+        "en": "Was it hard?",
+        "uz": "Qiyin edimi?"
+      },
+      {
+        "line": 5,
+        "speaker": "Gran",
+        "en": "At first, but I soon got used to waking at dawn.",
+        "uz": "Avval qiyin, lekin tez orada tongda uyg'onishga o'rganib qoldim."
+      },
+      {
+        "line": 6,
+        "speaker": "Child",
+        "en": "Is that why you're still used to getting up so early?",
+        "uz": "Shuning uchun hali ham erta turishga o'rganib qolganmisiz?"
+      }
+    ],
+    "key_expressions": [
+      "We used to live in a small village.",
+      "We would pick apples every autumn.",
+      "I got used to waking at dawn."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Where did Gran live?",
+        "answer": "In a small village."
+      },
+      {
+        "q": "What did they do in autumn?",
+        "answer": "Picked apples."
+      },
+      {
+        "q": "What did she get used to?",
+        "answer": "Waking at dawn."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B2_G443",
+      "pattern": "would for repeated past actions; would for willingness/refusal; would for hypothesis; used to vs would; be used to / get used to",
+      "explanation_uz": "would = o'tgan odat (faqat harakat fe'llari): Every summer we would play in the garden. used to = odat va holat: I used to live there. We used to be friends (would emas). Istak/rad: He wouldn't listen. The car wouldn't start. Gipoteza: I would help if I could. be used to + -ing = o'rganib qolgan: I'm used to getting up early. get used to = o'rganmoq: I'm getting used to it. Farq: used to do vs be used to doing.",
+      "forms": {
+        "positive": "We would play in the garden.",
+        "negative": "The car wouldn't start.",
+        "question": "Did you use to live here?"
+      },
+      "examples": [
+        {
+          "en": "We would play in the garden every summer.",
+          "uz": "Biz har yozda bog'da o'ynardik."
+        },
+        {
+          "en": "The car wouldn't start.",
+          "uz": "Mashina o't olmadi."
+        },
+        {
+          "en": "I'm used to getting up early.",
+          "uz": "Men erta turishga o'rganib qolganman."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I would live here (state).",
+          "correct": "I used to live here.",
+          "note_uz": "holat: used to."
+        },
+        {
+          "incorrect": "I used to getting up early.",
+          "correct": "I'm used to getting up early.",
+          "note_uz": "be used to."
+        },
+        {
+          "incorrect": "He didn't would listen.",
+          "correct": "He wouldn't listen.",
+          "note_uz": "wouldn't."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "would / garden / we / play / the / in",
+          "answer": "we would play in the garden"
+        },
+        {
+          "prompt": "early / used / up / getting / I'm / to",
+          "answer": "I'm used to getting up early"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: I used to be shy. B: We would swim every day. A: The dog wouldn't move. B: I'm used to the noise now.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B2_audio_p03_c.zip",
+      "file": "B2_U12_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "A used to be?",
+        "options": [
+          "Rich",
+          "Tall",
+          "Shy",
+          "Late"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "shy."
+      },
+      {
+        "q": "They would?",
+        "options": [
+          "Fly",
+          "Sleep",
+          "Cry",
+          "Swim"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "swim."
+      },
+      {
+        "q": "B is used to?",
+        "options": [
+          "Noise",
+          "Cold",
+          "Silence",
+          "Rain"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "noise."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "We would play in the garden every summer.",
+        "uz": "Biz har yozda bog'da o'ynardik."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "When I was a girl, we used to live in a small village.",
+      "We would ...",
+      "I used to ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "Where did Gran live?",
+        "model_answer": "In a small village."
+      },
+      {
+        "q": "What did they do in autumn?",
+        "model_answer": "Picked apples."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: describe past habits and adaptation"
+  },
+  "reading": {
+    "title": "Would and Used To",
+    "text_en": "Both would and used to describe repeated past actions: 'Every summer we would play in the garden' or 'we used to play in the garden.' But only used to can describe past states: 'I used to live there' (not 'I would live there'). Would is also used for willingness and refusal: 'The car wouldn't start,' and for hypothetical situations: 'I would help if I could.' Do not confuse used to do with be used to doing, which means 'accustomed to': 'I'm used to getting up early.' Get used to describes the process of becoming accustomed.",
+    "text_uz": "Would ham, used to ham o'tmishdagi takrorlanuvchi harakatlarni tasvirlaydi: 'Har yozda bog'da o'ynardik.' Lekin faqat used to o'tmishdagi holatni tasvirlay oladi: 'U yerda yashardim' ('I would live there' emas). Would yana istak va rad etish uchun ishlatiladi: 'Mashina o't olmadi,' va gipotetik vaziyatlar uchun: 'Qo'limdan kelsa, yordam berardim.' Used to do ni be used to doing bilan adashtirmang, ikkinchisi 'o'rganib qolgan' ma'nosini bildiradi: 'Erta turishga o'rganib qolganman.' Get used to o'rganib borish jarayonini bildiradi.",
+    "key_vocabulary": [
+      "states",
+      "willingness",
+      "accustomed"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Would and used to."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What can only used to describe?",
+        "answer": "Past states."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What does be used to mean?",
+        "answer": "Accustomed to."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B2_audio_p03_c.zip",
+      "file": "B2_U12_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 6 sentences about the past and about habits using would, used to and be used to.",
+    "model_answer": "We would visit our grandparents every Sunday. I used to be afraid of dogs. The door wouldn't open. I'm used to cold weather. She's getting used to the new job. I would help if I could.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "I would live here (state).",
+      "I used to getting up early."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B2_U12_L03_MC1",
+        "q": "Every summer we ___ swim.",
+        "options": [
+          "be used",
+          "had used",
+          "would",
+          "used"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "would."
+      },
+      {
+        "id": "B2_U12_L03_MC2",
+        "q": "I ___ live in London (state).",
+        "options": [
+          "am used to",
+          "would",
+          "was used to",
+          "used to"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "state."
+      },
+      {
+        "id": "B2_U12_L03_MC3",
+        "q": "The car ___ start.",
+        "options": [
+          "wouldn't",
+          "not",
+          "didn't would",
+          "wasn't"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "refusal."
+      },
+      {
+        "id": "B2_U12_L03_MC4",
+        "q": "I'm used to ___ early.",
+        "options": [
+          "got up",
+          "getting up",
+          "get up",
+          "to get up"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "be used to -ing."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B2_U12_L03_FB1",
+        "sentence": "We ____ play every day.",
+        "answer": "would",
+        "explanation_uz": "would."
+      },
+      {
+        "id": "B2_U12_L03_FB2",
+        "sentence": "I ____ to be shy.",
+        "answer": "used",
+        "explanation_uz": "used to."
+      },
+      {
+        "id": "B2_U12_L03_FB3",
+        "sentence": "I'm used to ____ early.",
+        "answer": "waking",
+        "explanation_uz": "-ing."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B2_U12_L03_SB1",
+        "words": [
+          "We",
+          "would",
+          "play",
+          "in",
+          "the",
+          "garden",
+          "."
+        ],
+        "answer": "We would play in the garden.",
+        "explanation_uz": "would"
+      },
+      {
+        "id": "B2_U12_L03_SB2",
+        "words": [
+          "I",
+          "am",
+          "used",
+          "to",
+          "getting",
+          "up",
+          "early",
+          "."
+        ],
+        "answer": "I am used to getting up early.",
+        "explanation_uz": "used to"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B2_U12_L03_TR1",
+        "direction": "en-uz",
+        "source": "The car wouldn't start.",
+        "answer": "Mashina o't olmadi."
+      },
+      {
+        "id": "B2_U12_L03_TR2",
+        "direction": "uz-en",
+        "source": "Biz har yozda o'ynardik.",
+        "answer": "We would play every summer."
+      }
+    ],
+    "listening_task": {
+      "id": "B2_U12_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B2_U12_L03_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B2_U12_L03_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "We would visit our grandparents every Sunday."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B2_U12_L03_RP1",
+      "scenario": "Family",
+      "ai_role": "Grandparent",
+      "learner_role": "You",
+      "goal": "Tell childhood memories",
+      "useful_expressions": [
+        "We used to ...",
+        "We would ...",
+        "I got used to ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "past habits"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B2_U12_L03_RP2",
+      "scenario": "Cafe",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Talk about change",
+      "useful_expressions": [
+        "I'm used to ...",
+        "I'm getting used to ...",
+        "I used to ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "accurate"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "childhood",
+      "nostalgia",
+      "habit",
+      "routine",
+      "refuse",
+      "stubborn",
+      "adapt",
+      "adjust",
+      "accustomed",
+      "village",
+      "orchard",
+      "harvest",
+      "lantern",
+      "memory"
+    ],
+    "main_grammar": "would, used to, be/get used to.",
+    "useful_expressions": [
+      "We would ...",
+      "I used to ...",
+      "I'm used to ...ing"
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

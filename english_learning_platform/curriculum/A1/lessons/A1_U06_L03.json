@@ -1,0 +1,732 @@
+{
+  "lesson_id": "A1_U06_L03",
+  "level": "A1",
+  "unit_id": "A1_U06",
+  "lesson_number": 3,
+  "title_en": "Excuse Me, Could I...?",
+  "title_uz": "Kechirasiz, ... mumkinmi?",
+  "duration_minutes": 12,
+  "topic": "Polite requests",
+  "learning_objectives": [
+    {
+      "en": "Use Can I / Could I for requests",
+      "uz": "So'rovlar uchun Can I / Could I ishlatish"
+    },
+    {
+      "en": "Use excuse me, sorry and pardon",
+      "uz": "excuse me, sorry va pardon ishlatish"
+    },
+    {
+      "en": "Ask for help politely",
+      "uz": "Muloyim tarzda yordam so'rash"
+    }
+  ],
+  "prerequisites": [
+    "A1_U06_L02"
+  ],
+  "communication_outcome": "You can ask for things and help politely.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U06_L03_V01",
+      "en": "excuse me",
+      "ipa": "/ɪkˈskjuːs miː/",
+      "pronunciation_uz": "ikskyuus mii",
+      "uz": "kechirasiz (e'tibor jalb qilish)",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Polite requests",
+      "example_en": "Excuse me, where is the menu?",
+      "example_uz": "Kechirasiz, menyu qayerda?",
+      "collocations": "excuse me, please",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L03_V02",
+      "en": "sorry",
+      "ipa": "/ˈsɒri/",
+      "pronunciation_uz": "sori",
+      "uz": "uzr, kechirasiz",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Polite requests",
+      "example_en": "Sorry, I don't understand.",
+      "example_uz": "Uzr, tushunmadim.",
+      "collocations": "I'm sorry",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L03_V03",
+      "en": "pardon",
+      "ipa": "/ˈpɑːdn/",
+      "pronunciation_uz": "paadn",
+      "uz": "nima dedingiz?",
+      "part_of_speech": "interjection",
+      "level": "A1",
+      "topic": "Polite requests",
+      "example_en": "Pardon? Can you repeat that?",
+      "example_uz": "Nima dedingiz? Takrorlay olasizmi?",
+      "collocations": "I beg your pardon",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L03_V04",
+      "en": "could",
+      "ipa": "/kʊd/",
+      "pronunciation_uz": "kud",
+      "uz": "... mumkinmi? (muloyim)",
+      "part_of_speech": "modal verb",
+      "level": "A1",
+      "topic": "Polite requests",
+      "example_en": "Could I have some water?",
+      "example_uz": "Suv olsam mumkinmi?",
+      "collocations": "Could I ...?",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L03_V05",
+      "en": "can",
+      "ipa": "/kæn/",
+      "pronunciation_uz": "ken",
+      "uz": "... mumkinmi?",
+      "part_of_speech": "modal verb",
+      "level": "A1",
+      "topic": "Polite requests",
+      "example_en": "Can I sit here?",
+      "example_uz": "Bu yerga o'tirsam bo'ladimi?",
+      "collocations": "Can I ...?",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L03_V06",
+      "en": "help",
+      "ipa": "/help/",
+      "pronunciation_uz": "xelp",
+      "uz": "yordam bermoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Polite requests",
+      "example_en": "Can you help me, please?",
+      "example_uz": "Menga yordam bera olasizmi?",
+      "collocations": "help me",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L03_V07",
+      "en": "repeat",
+      "ipa": "/rɪˈpiːt/",
+      "pronunciation_uz": "ripiit",
+      "uz": "takrorlamoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Polite requests",
+      "example_en": "Could you repeat that?",
+      "example_uz": "Buni takrorlay olasizmi?",
+      "collocations": "repeat please",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L03_V08",
+      "en": "slowly",
+      "ipa": "/ˈsləʊli/",
+      "pronunciation_uz": "slouli",
+      "uz": "sekin",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Polite requests",
+      "example_en": "Please speak slowly.",
+      "example_uz": "Iltimos, sekin gapiring.",
+      "collocations": "speak slowly",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L03_V09",
+      "en": "menu",
+      "ipa": "/ˈmenjuː/",
+      "pronunciation_uz": "menyu",
+      "uz": "menyu",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Polite requests",
+      "example_en": "Could I see the menu?",
+      "example_uz": "Menyuni ko'rsam bo'ladimi?",
+      "collocations": "the menu",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L03_V10",
+      "en": "napkin",
+      "ipa": "/ˈnæpkɪn/",
+      "pronunciation_uz": "nepkin",
+      "uz": "salfetka",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Polite requests",
+      "example_en": "Can I have a napkin?",
+      "example_uz": "Salfetka olsam bo'ladimi?",
+      "collocations": "a paper napkin",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A guest asks a waitress for help.",
+    "context_uz": "Mehmon ofitsiantdan yordam so'ramoqda.",
+    "speakers": [
+      {
+        "name": "Guest",
+        "role": "customer"
+      },
+      {
+        "name": "Waitress",
+        "role": "waitress"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Guest",
+        "en": "Excuse me! Could I see the menu, please?",
+        "uz": "Kechirasiz! Menyuni ko'rsam bo'ladimi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Waitress",
+        "en": "Of course. Here you are.",
+        "uz": "Albatta. Marhamat."
+      },
+      {
+        "line": 3,
+        "speaker": "Guest",
+        "en": "Thank you. Can I have a glass of water too?",
+        "uz": "Rahmat. Bir stakan suv ham olsam bo'ladimi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Waitress",
+        "en": "Sure. Still or sparkling?",
+        "uz": "Albatta. Gazsizmi yoki gazlimi?"
+      },
+      {
+        "line": 5,
+        "speaker": "Guest",
+        "en": "Still, please. Sorry, could you speak slowly?",
+        "uz": "Gazsiz, iltimos. Uzr, sekinroq gapira olasizmi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Waitress",
+        "en": "Of course. Still water. I'll bring it now.",
+        "uz": "Albatta. Gazsiz suv. Hozir olib kelaman."
+      },
+      {
+        "line": 7,
+        "speaker": "Guest",
+        "en": "Thank you. And could I have a napkin?",
+        "uz": "Rahmat. Salfetka ham olsam mumkinmi?"
+      },
+      {
+        "line": 8,
+        "speaker": "Waitress",
+        "en": "Here you are.",
+        "uz": "Marhamat."
+      }
+    ],
+    "key_expressions": [
+      "Excuse me!",
+      "Could I ...?",
+      "Could you speak slowly?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What does the guest ask for first?",
+        "answer": "The menu."
+      },
+      {
+        "q": "What water does the guest want?",
+        "answer": "Still water."
+      },
+      {
+        "q": "What does the guest ask the waitress to do slowly?",
+        "answer": "Speak."
+      }
+    ],
+    "shadowing_task": "Say: Excuse me, could I have ...?"
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G043",
+      "pattern": "Can/Could I + verb? (asking permission); Can/Could you + verb? (asking for help).",
+      "explanation_uz": "Ruxsat so'rash: Can I / Could I + fe'l? (Could - muloyimroq): Could I sit here? Birovdan iltimos qilish: Can you / Could you + fe'l? Could you repeat that? Fe'l o'z asosiy shaklida keladi (to yo'q): Can I have ..., 'Can I to have' emas. Ibora boshida 'Excuse me' deb e'tiborni jalb qiling; xato qilsangiz 'Sorry' deng; eshitmasangiz 'Pardon?' deng.",
+      "forms": {
+        "positive": "You can sit here.",
+        "negative": "You can't sit here.",
+        "question": "Could I have a napkin?"
+      },
+      "examples": [
+        {
+          "en": "Could I see the menu?",
+          "uz": "Menyuni ko'rsam bo'ladimi?"
+        },
+        {
+          "en": "Could you speak slowly?",
+          "uz": "Sekinroq gapira olasizmi?"
+        },
+        {
+          "en": "Can I have some water?",
+          "uz": "Suv olsam bo'ladimi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Could I to have a napkin?",
+          "correct": "Could I have a napkin?",
+          "note_uz": "Can/Could dan keyin 'to' yo'q."
+        },
+        {
+          "incorrect": "You could repeat?",
+          "correct": "Could you repeat that?",
+          "note_uz": "Savolda tartib: Could + you."
+        },
+        {
+          "incorrect": "Excuse, where is it?",
+          "correct": "Excuse me, where is it?",
+          "note_uz": "'Excuse me' deyiladi."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Make polite: Give me the menu.",
+          "answer": "Could I see the menu, please?"
+        },
+        {
+          "prompt": "Make polite: Speak slowly.",
+          "answer": "Could you speak slowly, please?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Guest: Excuse me. Could I have a spoon? Waitress: Of course. Here you are. Guest: Thank you. Sorry, can you repeat the price? Waitress: It's five dollars. Guest: Pardon? Could you speak slowly? Waitress: Five dollars. Guest: Thank you very much.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U06_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What does the guest ask for?",
+        "options": [
+          "a knife",
+          "a spoon",
+          "a fork",
+          "a napkin"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Qoshiq."
+      },
+      {
+        "q": "What does the guest ask her to repeat?",
+        "options": [
+          "the order",
+          "the menu",
+          "the price",
+          "the name"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Narxni."
+      },
+      {
+        "q": "How much is it?",
+        "options": [
+          "six dollars",
+          "fifteen dollars",
+          "four dollars",
+          "five dollars"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Besh dollar."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "spoon",
+        "uz": "qoshiq"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Excuse me!",
+      "Could I see the menu?",
+      "Could you speak slowly?",
+      "Sorry, pardon?",
+      "Can I have a napkin?"
+    ],
+    "pronunciation_focus": "'could' - /kʊd/ 'kud', 'l' o'qilmaydi. 'excuse me' - 'iks-KYUUS mii'.",
+    "question_answer": [
+      {
+        "q": "Could I sit here?",
+        "model_answer": "Yes, of course."
+      },
+      {
+        "q": "Could you repeat that?",
+        "model_answer": "Yes, of course."
+      }
+    ],
+    "sentence_construction": [
+      "Ask 4 polite questions with Could I/you.",
+      "Practise Excuse me / Sorry / Pardon."
+    ],
+    "short_monologue": "Ask for three things in a restaurant politely (6 sentences).",
+    "ai_tutor_conversation": "The AI tutor is a waiter. Ask for things politely."
+  },
+  "reading": {
+    "title": "A Polite Guest",
+    "text_en": "Mr Brown is at a restaurant. He says Excuse me to the waiter and asks for the menu. He says Could I have some water, please? The waiter is very kind. Mr Brown doesn't understand the menu, so he says Pardon? Could you speak slowly? The waiter explains. Mr Brown says Thank you very much.",
+    "text_uz": "Janob Braun restoranda. U ofitsiantga 'Kechirasiz' deydi va menyu so'raydi. 'Suv olsam bo'ladimi?' deydi. Ofitsiant juda mehribon. Janob Braun menyuni tushunmaydi, shuning uchun 'Nima dedingiz? Sekinroq gapira olasizmi?' deydi. Ofitsiant tushuntiradi. Janob Braun 'Katta rahmat' deydi.",
+    "key_vocabulary": [
+      "explains",
+      "kind",
+      "understand"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A polite guest in a restaurant."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does Mr Brown ask for first?",
+        "answer": "The menu."
+      },
+      {
+        "q": "Why does he say Pardon?",
+        "answer": "He doesn't understand the menu."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Is the waiter kind?",
+        "answer": "Yes, he is."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U06_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Muloyim so'rovlar bilan 5 ta savol yozing (Could I / Could you).",
+    "model_answer": "Could I see the menu, please? Could I have some water? Could you speak slowly? Could you repeat that? Could I have a napkin, please?",
+    "assessment_criteria": [
+      "Uses Could I/you",
+      "Uses please"
+    ],
+    "common_mistakes": [
+      "Could I to have",
+      "You could repeat?"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U06_L03_MC1",
+        "q": "___ I have some water?",
+        "options": [
+          "Are",
+          "Could",
+          "Do",
+          "Is"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Could I have."
+      },
+      {
+        "id": "A1_U06_L03_MC2",
+        "q": "Could you ___ that?",
+        "options": [
+          "to repeat",
+          "repeating",
+          "repeat",
+          "repeats"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Could you + fe'l."
+      },
+      {
+        "id": "A1_U06_L03_MC3",
+        "q": "Excuse ___!",
+        "options": [
+          "my",
+          "I",
+          "mine",
+          "me"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Excuse me."
+      },
+      {
+        "id": "A1_U06_L03_MC4",
+        "q": "___? I don't understand.",
+        "options": [
+          "Pardon",
+          "Thanks",
+          "Welcome",
+          "Please"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Pardon?"
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U06_L03_FB1",
+        "sentence": "Could I ____ the menu?",
+        "answer": "see",
+        "explanation_uz": "Could I + fe'l."
+      },
+      {
+        "id": "A1_U06_L03_FB2",
+        "sentence": "Could you ____ slowly?",
+        "answer": "speak",
+        "explanation_uz": "Could you + fe'l."
+      },
+      {
+        "id": "A1_U06_L03_FB3",
+        "sentence": "____ me! Where is the bill?",
+        "answer": "Excuse",
+        "explanation_uz": "Excuse me."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U06_L03_SB1",
+        "words": [
+          "see",
+          "Could",
+          "I",
+          "menu",
+          "the",
+          "?"
+        ],
+        "answer": "Could I see the menu?",
+        "explanation_uz": "Could I + fe'l + ot?"
+      },
+      {
+        "id": "A1_U06_L03_SB2",
+        "words": [
+          "slowly",
+          "Could",
+          "speak",
+          "you",
+          "?"
+        ],
+        "answer": "Could you speak slowly?",
+        "explanation_uz": "Could you + fe'l + ravish?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U06_L03_TR1",
+        "direction": "en-uz",
+        "source": "Could you repeat that, please?",
+        "answer": "Buni takrorlay olasizmi?"
+      },
+      {
+        "id": "A1_U06_L03_TR2",
+        "direction": "uz-en",
+        "source": "Kechirasiz, menyuni ko'rsam bo'ladimi?",
+        "answer": "Excuse me, could I see the menu?"
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U06_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va mehmon nima so'raganini yozing."
+    },
+    "speaking_task": {
+      "id": "A1_U06_L03_ST1",
+      "instruction_uz": "Muloyim 3 ta so'rov ayting."
+    },
+    "writing_task": {
+      "id": "A1_U06_L03_WT1",
+      "instruction_uz": "Restoranda 4 ta muloyim so'rov yozing.",
+      "model_answer": "Excuse me, could I see the menu? Could I have some water? Could you speak slowly? Could I have the bill, please?"
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U06_L03_RP1",
+      "scenario": "Restaurant requests",
+      "ai_role": "Waiter",
+      "learner_role": "You",
+      "goal": "Make four polite requests",
+      "useful_expressions": [
+        "Excuse me.",
+        "Could I ...?",
+        "Could you ...?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 requests",
+        "Polite words"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U06_L03_RP2",
+      "scenario": "Not understanding",
+      "ai_role": "Waiter",
+      "learner_role": "You",
+      "goal": "Ask for repetition",
+      "useful_expressions": [
+        "Pardon?",
+        "Could you repeat?",
+        "Slowly, please."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Asks to repeat",
+        "Thanks the waiter"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "excuse me",
+      "sorry",
+      "pardon",
+      "could",
+      "can",
+      "help",
+      "repeat",
+      "slowly",
+      "menu",
+      "napkin"
+    ],
+    "main_grammar": "Can/Could I + fe'l? Can/Could you + fe'l? + please.",
+    "useful_expressions": [
+      "Excuse me!",
+      "Could I ...?",
+      "Could you repeat that?"
+    ],
+    "checklist": [
+      "I can ask permission",
+      "I can ask for help",
+      "I can ask someone to repeat"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write 8 polite requests.",
+    "Use Could I/Could you three times in daily life."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-05"
+  },
+  "content_version": "0.1.0"
+}

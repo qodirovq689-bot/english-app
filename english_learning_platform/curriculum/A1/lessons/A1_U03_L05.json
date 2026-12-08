@@ -1,0 +1,729 @@
+{
+  "lesson_id": "A1_U03_L05",
+  "level": "A1",
+  "unit_id": "A1_U03",
+  "lesson_number": 5,
+  "title_en": "My Evening: before and after",
+  "title_uz": "Mening kechqurunim: oldin va keyin",
+  "duration_minutes": 12,
+  "topic": "Evening routine",
+  "learning_objectives": [
+    {
+      "en": "Describe an evening routine",
+      "uz": "Kechki tartibni tasvirlash"
+    },
+    {
+      "en": "Use before, after and at night",
+      "uz": "before, after va at night ishlatish"
+    },
+    {
+      "en": "Mix positive and negative sentences",
+      "uz": "Ijobiy va inkor gaplarni aralashtirish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U03_L04"
+  ],
+  "communication_outcome": "You can describe your evening and say what you do before and after other things.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U03_L05_V01",
+      "en": "come home",
+      "ipa": "/ˌkʌm ˈhəʊm/",
+      "pronunciation_uz": "kam houm",
+      "uz": "uyga kelmoq",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Evening routine",
+      "example_en": "I come home at six.",
+      "example_uz": "Men oltida uyga kelaman.",
+      "collocations": "come home late",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L05_V02",
+      "en": "relax",
+      "ipa": "/rɪˈlæks/",
+      "pronunciation_uz": "rilaks",
+      "uz": "dam olmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Evening routine",
+      "example_en": "I relax after work.",
+      "example_uz": "Men ishdan keyin dam olaman.",
+      "collocations": "relax at home",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L05_V03",
+      "en": "wash",
+      "ipa": "/wɒʃ/",
+      "pronunciation_uz": "vosh",
+      "uz": "yuvmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Evening routine",
+      "example_en": "I wash the dishes.",
+      "example_uz": "Men idish yuvaman.",
+      "collocations": "wash the dishes",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L05_V04",
+      "en": "clean",
+      "ipa": "/kliːn/",
+      "pronunciation_uz": "kliin",
+      "uz": "tozalamoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Evening routine",
+      "example_en": "We clean the house.",
+      "example_uz": "Biz uyni tozalaymiz.",
+      "collocations": "clean the kitchen",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L05_V05",
+      "en": "call",
+      "ipa": "/kɔːl/",
+      "pronunciation_uz": "kol",
+      "uz": "qo'ng'iroq qilmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Evening routine",
+      "example_en": "I call my mother.",
+      "example_uz": "Men onamga qo'ng'iroq qilaman.",
+      "collocations": "call a friend",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L05_V06",
+      "en": "before",
+      "ipa": "/bɪˈfɔː/",
+      "pronunciation_uz": "bifo",
+      "uz": "oldin",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Evening routine",
+      "example_en": "I brush my teeth before bed.",
+      "example_uz": "Men yotishdan oldin tishimni yuvaman.",
+      "collocations": "before dinner",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L05_V07",
+      "en": "after",
+      "ipa": "/ˈɑːftə/",
+      "pronunciation_uz": "afte",
+      "uz": "keyin",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Evening routine",
+      "example_en": "I relax after dinner.",
+      "example_uz": "Men kechki ovqatdan keyin dam olaman.",
+      "collocations": "after work",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L05_V08",
+      "en": "homework",
+      "ipa": "/ˈhəʊmwɜːk/",
+      "pronunciation_uz": "houmvork",
+      "uz": "uy vazifasi",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Evening routine",
+      "example_en": "I do my homework.",
+      "example_uz": "Men uy vazifamni bajaraman.",
+      "collocations": "do homework",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L05_V09",
+      "en": "shower",
+      "ipa": "/ˈʃaʊə/",
+      "pronunciation_uz": "shaua",
+      "uz": "dush",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Evening routine",
+      "example_en": "I take a shower at night.",
+      "example_uz": "Men kechqurun dush qabul qilaman.",
+      "collocations": "a hot shower",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L05_V10",
+      "en": "music",
+      "ipa": "/ˈmjuːzɪk/",
+      "pronunciation_uz": "myuzik",
+      "uz": "musiqa",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Evening routine",
+      "example_en": "I listen to music.",
+      "example_uz": "Men musiqa tinglayman.",
+      "collocations": "listen to music",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two friends text about their evenings.",
+    "context_uz": "Ikki do'st kechqurunlari haqida yozishmoqda.",
+    "speakers": [
+      {
+        "name": "Rustam",
+        "role": "friend"
+      },
+      {
+        "name": "Emma",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Emma",
+        "en": "What do you do after work?",
+        "uz": "Ishdan keyin nima qilasiz?"
+      },
+      {
+        "line": 2,
+        "speaker": "Rustam",
+        "en": "I come home at six. I relax for an hour.",
+        "uz": "Oltida uyga kelaman. Bir soat dam olaman."
+      },
+      {
+        "line": 3,
+        "speaker": "Emma",
+        "en": "Do you cook?",
+        "uz": "Ovqat pishirasizmi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Rustam",
+        "en": "Yes, I do. After dinner I wash the dishes.",
+        "uz": "Ha. Kechki ovqatdan keyin idish yuvaman."
+      },
+      {
+        "line": 5,
+        "speaker": "Emma",
+        "en": "I don't wash the dishes. My brother does.",
+        "uz": "Men idish yuvmayman. Akam yuvadi."
+      },
+      {
+        "line": 6,
+        "speaker": "Rustam",
+        "en": "Lucky you! What do you do before bed?",
+        "uz": "Baxtlisiz-ku! Yotishdan oldin nima qilasiz?"
+      },
+      {
+        "line": 7,
+        "speaker": "Emma",
+        "en": "I call my mother and listen to music.",
+        "uz": "Onamga qo'ng'iroq qilaman va musiqa tinglayman."
+      },
+      {
+        "line": 8,
+        "speaker": "Rustam",
+        "en": "Nice. I read before bed.",
+        "uz": "Yaxshi. Men yotishdan oldin kitob o'qiyman."
+      }
+    ],
+    "key_expressions": [
+      "after work",
+      "before bed",
+      "I come home at ..."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What does Rustam do after dinner?",
+        "answer": "He washes the dishes."
+      },
+      {
+        "q": "Does Emma wash the dishes?",
+        "answer": "No, she doesn't."
+      },
+      {
+        "q": "What does Emma do before bed?",
+        "answer": "She calls her mother and listens to music."
+      }
+    ],
+    "shadowing_task": "Say: After work I ... Before bed I ..."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G021",
+      "pattern": "before / after + noun: after work, before bed",
+      "explanation_uz": "'before' (oldin) va 'after' (keyin) so'zlaridan keyin ot keladi: after work, after dinner, before bed, before breakfast. Gap boshida ham, oxirida ham kelishi mumkin: After work I relax. / I relax after work. Gap boshida kelsa, vergul shart emas (A1 uchun). 'at night' - tunda, 'in the evening' - kechqurun. Fe'l o'zgarmaydi: I relax, we relax.",
+      "forms": {
+        "positive": "I relax after work.",
+        "negative": "I don't cook before work.",
+        "question": "What do you do after work?"
+      },
+      "examples": [
+        {
+          "en": "I relax after work.",
+          "uz": "Men ishdan keyin dam olaman."
+        },
+        {
+          "en": "We don't watch TV before dinner.",
+          "uz": "Biz kechki ovqatdan oldin televizor ko'rmaymiz."
+        },
+        {
+          "en": "What do you do before bed?",
+          "uz": "Yotishdan oldin nima qilasiz?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I relax after to work.",
+          "correct": "I relax after work.",
+          "note_uz": "after dan keyin 'to' kerak emas."
+        },
+        {
+          "incorrect": "I read in night.",
+          "correct": "I read at night.",
+          "note_uz": "night bilan 'at' ishlatiladi."
+        },
+        {
+          "incorrect": "I go to bed after to read.",
+          "correct": "I read before I go to bed. / I go to bed after reading.",
+          "note_uz": "A1 darajasida: before bed / after dinner kabi ot ishlating."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Choose: I relax ___ dinner. (before/after)",
+          "answer": "after (ixtiyoriy ma'noga qarab)"
+        },
+        {
+          "prompt": "Complete: I brush my teeth ____ bed.",
+          "answer": "before"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Nina",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "I come home at five thirty. First I relax for half an hour. Then I cook dinner. After dinner I wash the dishes. I don't watch TV before bed. I read a book and then I go to bed at ten.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U03_L05_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What time does Nina come home?",
+        "options": [
+          "5:30",
+          "4:30",
+          "5:00",
+          "6:30"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Five thirty."
+      },
+      {
+        "q": "What does she do after dinner?",
+        "options": [
+          "Watches TV",
+          "Washes the dishes",
+          "Calls a friend",
+          "Goes to bed"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "After dinner I wash the dishes."
+      },
+      {
+        "q": "What does she do before bed?",
+        "options": [
+          "Watches TV",
+          "Cleans",
+          "Reads a book",
+          "Cooks"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "I read a book."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "half an hour",
+        "uz": "yarim soat"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "I come home at six.",
+      "After work I relax.",
+      "I wash the dishes after dinner.",
+      "I read before bed.",
+      "I don't watch TV at night."
+    ],
+    "pronunciation_focus": "'before' - 'bi-FO' (urg'u ikkinchi bo'g'inda). 'after' - 'AF-te' (urg'u birinchi bo'g'inda).",
+    "question_answer": [
+      {
+        "q": "What do you do after work?",
+        "model_answer": "After work I ..."
+      },
+      {
+        "q": "What do you do before bed?",
+        "model_answer": "Before bed I ..."
+      }
+    ],
+    "sentence_construction": [
+      "Say 2 sentences with after.",
+      "Say 2 sentences with before."
+    ],
+    "short_monologue": "Describe your evening in 5 sentences with before and after.",
+    "ai_tutor_conversation": "The AI tutor asks about your evening. Use before/after in your answers."
+  },
+  "reading": {
+    "title": "Evening at Home",
+    "text_en": "My family and I come home at six. First we relax. Then my mother cooks dinner. We have dinner at seven. After dinner I wash the dishes and my brother cleans the kitchen. We don't watch TV before dinner. After that we listen to music. Before bed I do my homework.",
+    "text_uz": "Oilam bilan men oltida uyga kelamiz. Avval dam olamiz. Keyin onam kechki ovqat pishiradi. Yettida kechki ovqat qilamiz. Kechki ovqatdan keyin men idish yuvaman, akam oshxonani tozalaydi. Kechki ovqatdan oldin televizor ko'rmaymiz. Shundan keyin musiqa tinglaymiz. Yotishdan oldin uy vazifamni bajaraman.",
+    "key_vocabulary": [
+      "come home",
+      "relax",
+      "dinner",
+      "homework"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A family's evening."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Who cooks dinner?",
+        "answer": "The mother."
+      },
+      {
+        "q": "What does the writer do before bed?",
+        "answer": "Homework."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Do they watch TV before dinner?",
+        "answer": "No, they don't."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U03_L05_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Kechki tartibingiz haqida 6 jumla yozing: before va after ishlating.",
+    "model_answer": "I come home at six. I relax after work. I cook dinner at seven. After dinner I wash the dishes. I don't watch TV before dinner. Before bed I read.",
+    "assessment_criteria": [
+      "Uses before/after",
+      "Uses don't once",
+      "Correct times"
+    ],
+    "common_mistakes": [
+      "after to work",
+      "in night"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U03_L05_MC1",
+        "q": "I relax ___ work.",
+        "options": [
+          "after",
+          "at",
+          "on",
+          "to"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "after work."
+      },
+      {
+        "id": "A1_U03_L05_MC2",
+        "q": "I read ___ night.",
+        "options": [
+          "in",
+          "at",
+          "on",
+          "to"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "at night."
+      },
+      {
+        "id": "A1_U03_L05_MC3",
+        "q": "I brush my teeth ___ bed.",
+        "options": [
+          "at",
+          "in",
+          "before",
+          "after to"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "before bed."
+      },
+      {
+        "id": "A1_U03_L05_MC4",
+        "q": "We ___ watch TV before dinner.",
+        "options": [
+          "doesn't",
+          "aren't",
+          "not",
+          "don't"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "we + don't."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U03_L05_FB1",
+        "sentence": "I wash the dishes ____ dinner. (keyin)",
+        "answer": "after",
+        "explanation_uz": "after = keyin."
+      },
+      {
+        "id": "A1_U03_L05_FB2",
+        "sentence": "I read ____ bed. (oldin)",
+        "answer": "before",
+        "explanation_uz": "before = oldin."
+      },
+      {
+        "id": "A1_U03_L05_FB3",
+        "sentence": "I listen to music ____ night.",
+        "answer": "at",
+        "explanation_uz": "at night."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U03_L05_SB1",
+        "words": [
+          "after",
+          "work",
+          "I",
+          "relax",
+          "."
+        ],
+        "answer": "After work I relax.",
+        "explanation_uz": "after + ot + ega + fe'l."
+      },
+      {
+        "id": "A1_U03_L05_SB2",
+        "words": [
+          "don't",
+          "We",
+          "TV",
+          "watch",
+          "."
+        ],
+        "answer": "We don't watch TV.",
+        "explanation_uz": "we + don't + watch."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U03_L05_TR1",
+        "direction": "en-uz",
+        "source": "I call my mother after dinner.",
+        "answer": "Men kechki ovqatdan keyin onamga qo'ng'iroq qilaman."
+      },
+      {
+        "id": "A1_U03_L05_TR2",
+        "direction": "uz-en",
+        "source": "Yotishdan oldin kitob o'qiyman.",
+        "answer": "I read before bed."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U03_L05_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va ketma-ketlikni belgilang."
+    },
+    "speaking_task": {
+      "id": "A1_U03_L05_ST1",
+      "instruction_uz": "Kechqurungizni before/after bilan ayting."
+    },
+    "writing_task": {
+      "id": "A1_U03_L05_WT1",
+      "instruction_uz": "Kechqurungiz haqida 5 jumla yozing.",
+      "model_answer": "I come home at six. I relax after work. I cook dinner. After dinner I wash the dishes. I read before bed."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U03_L05_RP1",
+      "scenario": "Evening plans with a friend",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Explain your evening order",
+      "useful_expressions": [
+        "After work I ...",
+        "Before bed I ...",
+        "I don't ... before ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Uses after",
+        "Uses before"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U03_L05_RP2",
+      "scenario": "Host family chat",
+      "ai_role": "Host mother",
+      "learner_role": "You",
+      "goal": "Say what you do at home in the evening",
+      "useful_expressions": [
+        "I help with ...",
+        "I wash the dishes.",
+        "I call my family."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 activities",
+        "Polite tone"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "come home",
+      "relax",
+      "wash",
+      "clean",
+      "call",
+      "before",
+      "after",
+      "homework",
+      "shower",
+      "music"
+    ],
+    "main_grammar": "before / after + noun; at night.",
+    "useful_expressions": [
+      "after work",
+      "before bed",
+      "at night"
+    ],
+    "checklist": [
+      "I can use before/after",
+      "I can describe my evening",
+      "I can say at night"
+    ]
+  },
+  "homework": [
+    "Review 10 words with the schedule.",
+    "Write 6 sentences about your evening.",
+    "Say your evening to a family member."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-05"
+  },
+  "content_version": "0.1.0"
+}

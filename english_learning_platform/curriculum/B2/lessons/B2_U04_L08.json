@@ -1,0 +1,791 @@
+{
+  "lesson_id": "B2_U04_L08",
+  "level": "B2",
+  "unit_id": "B2_U04",
+  "lesson_number": 8,
+  "title_en": "Review: All Kinds of If",
+  "title_uz": "Takrorlash: Har xil 'agar'",
+  "duration_minutes": 12,
+  "topic": "Review: Mixed and inverted conditionals",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: review: mixed and inverted conditionals",
+      "uz": "Grammatikani qo'llash: review: mixed and inverted conditionals"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B2 skills",
+      "uz": "B2 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B2_U04_L07"
+  ],
+  "communication_outcome": "You can talk and write about: review: mixed and inverted conditionals.",
+  "vocabulary": [
+    {
+      "vocab_id": "B2_U04_L08_V01",
+      "en": "condition",
+      "ipa": "/kənˈdɪʃn/",
+      "pronunciation_uz": "kendishn",
+      "uz": "shart",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "Review: Mixed and inverted conditionals",
+      "example_en": "Meet the condition.",
+      "example_uz": "Shartni bajaring.",
+      "collocations": "on one condition",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U04_L08_V02",
+      "en": "hypothesis",
+      "ipa": "/haɪˈpɒθəsɪs/",
+      "pronunciation_uz": "haypotesis",
+      "uz": "gipoteza",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "Review: Mixed and inverted conditionals",
+      "example_en": "Test the hypothesis.",
+      "example_uz": "Gipotezani sinab ko'ring.",
+      "collocations": "a working hypothesis",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U04_L08_V03",
+      "en": "assume",
+      "ipa": "/əˈsjuːm/",
+      "pronunciation_uz": "esyuum",
+      "uz": "faraz qilmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "Review: Mixed and inverted conditionals",
+      "example_en": "Let's assume so.",
+      "example_uz": "Shunday deb faraz qilaylik.",
+      "collocations": "assume that",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U04_L08_V04",
+      "en": "imagine",
+      "ipa": "/ɪˈmædʒɪn/",
+      "pronunciation_uz": "imadjin",
+      "uz": "tasavvur qilmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "Review: Mixed and inverted conditionals",
+      "example_en": "Imagine it's true.",
+      "example_uz": "Rost deb tasavvur qiling.",
+      "collocations": "imagine that",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U04_L08_V05",
+      "en": "alternative",
+      "ipa": "/ɔːlˈtɜːnətɪv/",
+      "pronunciation_uz": "oltenetiv",
+      "uz": "muqobil",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "Review: Mixed and inverted conditionals",
+      "example_en": "An alternative plan.",
+      "example_uz": "Muqobil reja.",
+      "collocations": "alternative options",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U04_L08_V06",
+      "en": "scenario",
+      "ipa": "/səˈnɑːriəʊ/",
+      "pronunciation_uz": "senaario",
+      "uz": "stsenariy",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "Review: Mixed and inverted conditionals",
+      "example_en": "The worst-case scenario.",
+      "example_uz": "Eng yomon stsenariy.",
+      "collocations": "a likely scenario",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U04_L08_V07",
+      "en": "anticipate",
+      "ipa": "/ænˈtɪsɪpeɪt/",
+      "pronunciation_uz": "antisipeyt",
+      "uz": "oldindan ko'ra bilmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "Review: Mixed and inverted conditionals",
+      "example_en": "We anticipated problems.",
+      "example_uz": "Muammolarni oldindan ko'rdik.",
+      "collocations": "anticipate a problem",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U04_L08_V08",
+      "en": "contingency",
+      "ipa": "/kənˈtɪndʒənsi/",
+      "pronunciation_uz": "kentindjensi",
+      "uz": "favqulodda holat",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "Review: Mixed and inverted conditionals",
+      "example_en": "A contingency plan.",
+      "example_uz": "Favqulodda reja.",
+      "collocations": "a contingency fund",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U04_L08_V09",
+      "en": "precaution",
+      "ipa": "/prɪˈkɔːʃn/",
+      "pronunciation_uz": "prikooshn",
+      "uz": "ehtiyot chorasi",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "Review: Mixed and inverted conditionals",
+      "example_en": "Take precautions.",
+      "example_uz": "Ehtiyot choralarini ko'ring.",
+      "collocations": "as a precaution",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U04_L08_V10",
+      "en": "consequence",
+      "ipa": "/ˈkɒnsɪkwəns/",
+      "pronunciation_uz": "konsikwens",
+      "uz": "oqibat",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "Review: Mixed and inverted conditionals",
+      "example_en": "Face the consequences.",
+      "example_uz": "Oqibatlarga duch keling.",
+      "collocations": "serious consequences",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U04_L08_V11",
+      "en": "regret",
+      "ipa": "/rɪˈɡret/",
+      "pronunciation_uz": "rigret",
+      "uz": "afsuslanmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "Review: Mixed and inverted conditionals",
+      "example_en": "I regret it.",
+      "example_uz": "Afsuslanaman.",
+      "collocations": "regret doing",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U04_L08_V12",
+      "en": "outcome",
+      "ipa": "/ˈaʊtkʌm/",
+      "pronunciation_uz": "autkam",
+      "uz": "natija",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "Review: Mixed and inverted conditionals",
+      "example_en": "The likely outcome.",
+      "example_uz": "Ehtimol natija.",
+      "collocations": "a positive outcome",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U04_L08_V13",
+      "en": "evaluate",
+      "ipa": "/ɪˈvæljueɪt/",
+      "pronunciation_uz": "ivalyueyt",
+      "uz": "baholamoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "Review: Mixed and inverted conditionals",
+      "example_en": "Evaluate the options.",
+      "example_uz": "Variantlarni baholang.",
+      "collocations": "evaluate risk",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U04_L08_V14",
+      "en": "decisive",
+      "ipa": "/dɪˈsaɪsɪv/",
+      "pronunciation_uz": "disaysiv",
+      "uz": "qat'iyatli",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "Review: Mixed and inverted conditionals",
+      "example_en": "Be decisive.",
+      "example_uz": "Qat'iyatli bo'ling.",
+      "collocations": "a decisive moment",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A team plans for different scenarios.",
+    "context_uz": "Jamoa turli stsenariylarni rejalashtiradi.",
+    "speakers": [
+      {
+        "name": "Lead",
+        "role": "team leader"
+      },
+      {
+        "name": "Kai",
+        "role": "analyst"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Lead",
+        "en": "Let's evaluate the scenarios. Had we anticipated the delay, we would have prepared a contingency plan.",
+        "uz": "Stsenariylarni baholaymiz. Kechikishni oldindan ko'rganimizda, favqulodda reja tayyorlagan bo'lardik."
+      },
+      {
+        "line": 2,
+        "speaker": "Kai",
+        "en": "If we had hired more staff last year, we wouldn't be so overloaded now.",
+        "uz": "O'tgan yili ko'proq xodim yollaganimizda, hozir bunchalik yuklanmagan bo'lardik."
+      },
+      {
+        "line": 3,
+        "speaker": "Lead",
+        "en": "True. Unless we act now, the situation will worsen. It's high time we made a decision.",
+        "uz": "To'g'ri. Hozir harakat qilmasak, vaziyat yomonlashadi. Qaror qabul qilish vaqti allaqachon keldi."
+      },
+      {
+        "line": 4,
+        "speaker": "Kai",
+        "en": "I'd rather we hired temporary staff than wait. Provided that the budget allows it.",
+        "uz": "Kutishdan ko'ra vaqtinchalik xodim yollashni afzal ko'raman. Byudjet ruxsat bersa."
+      },
+      {
+        "line": 5,
+        "speaker": "Lead",
+        "en": "Should the budget fall short, we could negotiate a deadline extension.",
+        "uz": "Byudjet yetmasa, muddatni uzaytirish bo'yicha muzokara qilishimiz mumkin."
+      },
+      {
+        "line": 6,
+        "speaker": "Kai",
+        "en": "Then let's proceed as if we had approval, in case it comes through.",
+        "uz": "Unda go'yo tasdiq bor kabi davom etaylik, tasdiq kelib qolsa."
+      }
+    ],
+    "key_expressions": [
+      "Had we anticipated the delay, we would have prepared a contingency plan.",
+      "It's high time we made a decision.",
+      "Should the budget fall short, we could negotiate an extension."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What would they have prepared?",
+        "answer": "A contingency plan."
+      },
+      {
+        "q": "What does Kai prefer?",
+        "answer": "Hiring temporary staff."
+      },
+      {
+        "q": "What could they negotiate?",
+        "answer": "A deadline extension."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B2_G384",
+      "pattern": "review: mixed conditionals, connectors, inversion, negotiation, unreal present",
+      "explanation_uz": "Takrorlash: aralash shart (If I had studied, I would be...; If I weren't shy, I would have...), unless / provided that / as long as / in case, inversion (Had I known..., Should you..., Were it not for...), It's time / as if / would rather, muzokara tili.",
+      "forms": {
+        "positive": "Had I known, I would be there now.",
+        "negative": "Unless you sign, we can't proceed.",
+        "question": "Would you rather we left?"
+      },
+      "examples": [
+        {
+          "en": "If I had studied, I would be a doctor now.",
+          "uz": "O'qiganimda, hozir shifokor bo'lardim."
+        },
+        {
+          "en": "Should you need help, call me.",
+          "uz": "Yordam kerak bo'lsa, menga qo'ng'iroq qiling."
+        },
+        {
+          "en": "It's time you made a decision.",
+          "uz": "Qaror qabul qilish vaqting keldi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "If I studied, I would be a doctor now.",
+          "correct": "If I had studied, I would be a doctor now.",
+          "note_uz": "had studied."
+        },
+        {
+          "incorrect": "Unless you don't sign, ...",
+          "correct": "Unless you sign, ...",
+          "note_uz": "unless."
+        },
+        {
+          "incorrect": "I'd rather you don't.",
+          "correct": "I'd rather you didn't.",
+          "note_uz": "past."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "studied / had / if / I / doctor / would / be / a / I",
+          "answer": "If I had studied I would be a doctor"
+        },
+        {
+          "prompt": "time / made / it's / you / a decision",
+          "answer": "It's time you made a decision"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: If I had taken the job, I would live abroad now. B: Had you known, would you have accepted? A: Probably. B: It's time you stopped wondering.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B2_audio_p01_c.zip",
+      "file": "B2_U04_L08_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "A would live?",
+        "options": [
+          "Nowhere",
+          "In a boat",
+          "Home",
+          "Abroad"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "abroad."
+      },
+      {
+        "q": "B asks?",
+        "options": [
+          "Would accepted?",
+          "Stay?",
+          "Sing?",
+          "Pay?"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "accepted."
+      },
+      {
+        "q": "B says?",
+        "options": [
+          "Wait",
+          "Stop wondering",
+          "Keep going",
+          "Run"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "stop."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "If I had studied, I would be a doctor now.",
+        "uz": "O'qiganimda, hozir shifokor bo'lardim."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Let's evaluate the scenarios. Had we anticipated the delay, we would have prepared a contingency plan.",
+      "If I had ..., I would be ...",
+      "Had I known, ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What would they have prepared?",
+        "model_answer": "A contingency plan."
+      },
+      {
+        "q": "What does Kai prefer?",
+        "model_answer": "Hiring temporary staff."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: review conditionals"
+  },
+  "reading": {
+    "title": "Planning for 'What If'",
+    "text_en": "Good managers think in conditionals. They ask, 'If we had known earlier, what would we have changed?' and 'Should demand double, how would we cope?' They prepare contingency plans in case something goes wrong, and they proceed only provided that the risks are acceptable. Of course, it's easy to be wise in hindsight; had we known the future, none of us would ever make a mistake. Still, the habit of imagining alternatives makes our decisions more careful. Such habits do not remove uncertainty, but they reduce the shock when circumstances change. A team that has rehearsed several scenarios is far more likely to respond calmly and make sound decisions under pressure.",
+    "text_uz": "Yaxshi menejerlar shartli gaplarda fikrlaydi. Ular 'Ertaroq bilganimizda, nimani o'zgartirgan bo'lardik?' va 'Talab ikki barobar oshsa, qanday engamiz?' deb so'raydi. Biror narsa noto'g'ri ketsa deb favqulodda rejalar tayyorlaydi va faqat xavflar maqbul bo'lsagina davom etadi. Albatta, keyin dono bo'lish oson; kelajakni bilganimizda, hech birimiz xato qilmagan bo'lardik. Shunday bo'lsa-da, muqobillarni tasavvur qilish odati qarorlarimizni ehtiyotkorroq qiladi. Bunday odatlar noaniqlikni yo'qotmaydi, lekin sharoit o'zgarganda zarbani kamaytiradi. Bir necha stsenariyni mashq qilgan jamoa bosim ostida xotirjam javob berish va to'g'ri qarorlar qabul qilishga ancha moyil bo'ladi.",
+    "key_vocabulary": [
+      "cope",
+      "acceptable",
+      "wise"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Planning for what-if."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What do good managers prepare?",
+        "answer": "Contingency plans."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "When do they proceed?",
+        "answer": "Provided that risks are acceptable."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B2_reading_v2_p03.zip",
+      "file": "B2_U04_L08_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 6 sentences using different conditionals from this unit.",
+    "model_answer": "If I had saved money, I would be on holiday now. Had I known, I would have called. Unless you hurry, we'll be late. Should you need help, ask me. I'd rather you told the truth. It's high time we decided.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "If I studied, I would be a doctor now.",
+      "Unless you don't sign, ..."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B2_U04_L08_MC1",
+        "q": "If I had studied, I ___ a doctor now.",
+        "options": [
+          "would have been",
+          "am",
+          "will be",
+          "would be"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "mixed."
+      },
+      {
+        "id": "B2_U04_L08_MC2",
+        "q": "___ you need help, call me.",
+        "options": [
+          "Should",
+          "Had",
+          "Unless",
+          "Were"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "should."
+      },
+      {
+        "id": "B2_U04_L08_MC3",
+        "q": "___ you pay, we'll cancel.",
+        "options": [
+          "Otherwise",
+          "Unless",
+          "In case",
+          "Provided"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "unless."
+      },
+      {
+        "id": "B2_U04_L08_MC4",
+        "q": "It's time you ___.",
+        "options": [
+          "leaving",
+          "leave",
+          "left",
+          "will leave"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "past."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B2_U04_L08_FB1",
+        "sentence": "If I ____ studied, I'd be a doctor.",
+        "answer": "had",
+        "explanation_uz": "had."
+      },
+      {
+        "id": "B2_U04_L08_FB2",
+        "sentence": "____ I known, I'd have called.",
+        "answer": "Had",
+        "explanation_uz": "Had."
+      },
+      {
+        "id": "B2_U04_L08_FB3",
+        "sentence": "I'd rather you ____ tell anyone.",
+        "answer": "didn't",
+        "explanation_uz": "didn't."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B2_U04_L08_SB1",
+        "words": [
+          "If",
+          "I",
+          "had",
+          "studied",
+          ",",
+          "I",
+          "would",
+          "be",
+          "a",
+          "doctor",
+          "now",
+          "."
+        ],
+        "answer": "If I had studied, I would be a doctor now.",
+        "explanation_uz": "mixed"
+      },
+      {
+        "id": "B2_U04_L08_SB2",
+        "words": [
+          "Should",
+          "you",
+          "need",
+          "help",
+          ",",
+          "call",
+          "me",
+          "."
+        ],
+        "answer": "Should you need help, call me.",
+        "explanation_uz": "inversion"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B2_U04_L08_TR1",
+        "direction": "en-uz",
+        "source": "It's high time we made a decision.",
+        "answer": "Qaror qabul qilish vaqti allaqachon keldi."
+      },
+      {
+        "id": "B2_U04_L08_TR2",
+        "direction": "uz-en",
+        "source": "Bilganimda, qo'ng'iroq qilgan bo'lardim.",
+        "answer": "Had I known, I would have called."
+      }
+    ],
+    "listening_task": {
+      "id": "B2_U04_L08_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B2_U04_L08_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B2_U04_L08_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "If I had saved money, I would be on holiday now."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B2_U04_L08_RP1",
+      "scenario": "Office",
+      "ai_role": "Team leader",
+      "learner_role": "You",
+      "goal": "Plan scenarios",
+      "useful_expressions": [
+        "Had we ...",
+        "Unless we ...",
+        "It's time we ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "6 sentences",
+        "review"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B2_U04_L08_RP2",
+      "scenario": "Class",
+      "ai_role": "Teacher",
+      "learner_role": "You",
+      "goal": "Discuss decisions",
+      "useful_expressions": [
+        "If I had ..., I would be ...",
+        "I'd rather ...",
+        "Provided that ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "review"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "condition",
+      "hypothesis",
+      "assume",
+      "imagine",
+      "alternative",
+      "scenario",
+      "anticipate",
+      "contingency",
+      "precaution",
+      "consequence",
+      "regret",
+      "outcome",
+      "evaluate",
+      "decisive"
+    ],
+    "main_grammar": "Review of all conditional forms.",
+    "useful_expressions": [
+      "If I had ..., I would be ...",
+      "Had I known, ...",
+      "It's time you ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

@@ -1,0 +1,760 @@
+{
+  "lesson_id": "C1_U09_L02",
+  "level": "C1",
+  "unit_id": "C1_U09",
+  "lesson_number": 2,
+  "title_en": "Approximators",
+  "title_uz": "Taxminiy so'zlar",
+  "duration_minutes": 12,
+  "topic": "approximators and vague language",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: approximators and vague language",
+      "uz": "Grammatikani qo'llash: approximators and vague language"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U09_L01"
+  ],
+  "communication_outcome": "You can talk and write about: approximators and vague language.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U09_L02_V01",
+      "en": "roughly",
+      "ipa": "/ˈrʌfli/",
+      "pronunciation_uz": "rafli",
+      "uz": "taxminan",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "approximators and vague language",
+      "example_en": "Roughly ten.",
+      "example_uz": "Taxminan o'n.",
+      "collocations": "roughly equal",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U09_L02_V02",
+      "en": "approximately",
+      "ipa": "/əˈprɒksɪmətli/",
+      "pronunciation_uz": "eproksimetli",
+      "uz": "taxminan",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "approximators and vague language",
+      "example_en": "Approximately forty.",
+      "example_uz": "Taxminan qirq.",
+      "collocations": "approximately equal",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U09_L02_V03",
+      "en": "approximate",
+      "ipa": "/əˈprɒksɪmət/",
+      "pronunciation_uz": "eproksimet",
+      "uz": "taxminiy",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "approximators and vague language",
+      "example_en": "An approximate figure.",
+      "example_uz": "Taxminiy raqam.",
+      "collocations": "approximate cost",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U09_L02_V04",
+      "en": "estimate",
+      "ipa": "/ˈestɪmeɪt/",
+      "pronunciation_uz": "estimeyt",
+      "uz": "baholamoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "approximators and vague language",
+      "example_en": "Estimate the cost.",
+      "example_uz": "Narxni baholang.",
+      "collocations": "rough estimate",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U09_L02_V05",
+      "en": "ballpark",
+      "ipa": "/ˈbɔːlpɑːk/",
+      "pronunciation_uz": "boolpaak",
+      "uz": "taxminiy",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "approximators and vague language",
+      "example_en": "A ballpark figure.",
+      "example_uz": "Taxminiy raqam.",
+      "collocations": "ballpark estimate",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U09_L02_V06",
+      "en": "margin",
+      "ipa": "/ˈmɑːdʒɪn/",
+      "pronunciation_uz": "maajin",
+      "uz": "chegara, farq",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "approximators and vague language",
+      "example_en": "A small margin.",
+      "example_uz": "Kichik farq.",
+      "collocations": "margin of error",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U09_L02_V07",
+      "en": "virtually",
+      "ipa": "/ˈvɜːtʃuəli/",
+      "pronunciation_uz": "veechueli",
+      "uz": "deyarli",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "approximators and vague language",
+      "example_en": "Virtually identical.",
+      "example_uz": "Deyarli bir xil.",
+      "collocations": "virtually impossible",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U09_L02_V08",
+      "en": "nearly",
+      "ipa": "/ˈnɪəli/",
+      "pronunciation_uz": "nieli",
+      "uz": "deyarli",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "approximators and vague language",
+      "example_en": "Nearly finished.",
+      "example_uz": "Deyarli tugagan.",
+      "collocations": "nearly always",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U09_L02_V09",
+      "en": "relatively",
+      "ipa": "/ˈrelətɪvli/",
+      "pronunciation_uz": "relativli",
+      "uz": "nisbatan",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "approximators and vague language",
+      "example_en": "Relatively small.",
+      "example_uz": "Nisbatan kichik.",
+      "collocations": "relatively few",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U09_L02_V10",
+      "en": "somewhat",
+      "ipa": "/ˈsʌmwɒt/",
+      "pronunciation_uz": "samwot",
+      "uz": "biroz",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "approximators and vague language",
+      "example_en": "Somewhat higher.",
+      "example_uz": "Biroz yuqori.",
+      "collocations": "somewhat surprised",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U09_L02_V11",
+      "en": "round off",
+      "ipa": "/raʊnd ɒf/",
+      "pronunciation_uz": "raund of",
+      "uz": "yaxlitlamoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "approximators and vague language",
+      "example_en": "Round off the sum.",
+      "example_uz": "Summani yaxlitlang.",
+      "collocations": "round off to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U09_L02_V12",
+      "en": "fluctuate",
+      "ipa": "/ˈflʌktʃueɪt/",
+      "pronunciation_uz": "flakchueyt",
+      "uz": "tebranmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "approximators and vague language",
+      "example_en": "Prices fluctuate.",
+      "example_uz": "Narxlar tebranadi.",
+      "collocations": "fluctuate between",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two planners estimate the cost of an event.",
+    "context_uz": "Ikki rejalashtiruvchi tadbir narxini baholaydi.",
+    "speakers": [
+      {
+        "name": "Rosa",
+        "role": "planner"
+      },
+      {
+        "name": "Ken",
+        "role": "planner"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Rosa",
+        "en": "What's your ballpark figure for the venue?",
+        "uz": "Joy uchun taxminiy raqamingiz qancha?"
+      },
+      {
+        "line": 2,
+        "speaker": "Ken",
+        "en": "Roughly four thousand, or so. It fluctuates with the season.",
+        "uz": "Taxminan to'rt ming. Mavsumga qarab tebranadi."
+      },
+      {
+        "line": 3,
+        "speaker": "Rosa",
+        "en": "And catering? I'd guess in the region of two thousand.",
+        "uz": "Ovqatlanish-chi? Men ikki ming atrofida deb o'ylayman."
+      },
+      {
+        "line": 4,
+        "speaker": "Ken",
+        "en": "That's more or less right, give or take a few hundred.",
+        "uz": "Bu ozmi-ko'pmi to'g'ri, bir necha yuz farq bilan."
+      },
+      {
+        "line": 5,
+        "speaker": "Rosa",
+        "en": "So the total is approximately six thousand?",
+        "uz": "Demak, jami taxminan olti mingmi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Ken",
+        "en": "Somewhat above that. Let's round it off to seven.",
+        "uz": "Bundan biroz yuqori. Yettigacha yaxlitlaylik."
+      }
+    ],
+    "key_expressions": [
+      "What's your ballpark figure for the venue?",
+      "And catering? I'd guess in the region of two thousand.",
+      "So the total is approximately six thousand?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is the venue cost?",
+        "answer": "About four thousand."
+      },
+      {
+        "q": "What is the catering estimate?",
+        "answer": "About two thousand."
+      },
+      {
+        "q": "What is the final figure?",
+        "answer": "Seven thousand."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G610",
+      "pattern": "approximators and vague expressions: roughly, around, or so, more or less, sort of, kind of, something like, in the region of",
+      "explanation_uz": "Roughly, around, or so, in the region of — son yoki miqdorni taxminiy qiladi. Sort of, kind of, more or less — nutqda yumshatadi, yozma rasmiy uslubda kamroq. Rasmiy: approximately, in the order of.",
+      "forms": {
+        "positive": "It cost in the region of five hundred pounds.",
+        "negative": "It wasn't exactly what we expected.",
+        "question": "Is it roughly the same size?"
+      },
+      "examples": [
+        {
+          "en": "It cost in the region of five hundred pounds.",
+          "uz": "Narxi taxminan besh yuz funt edi."
+        },
+        {
+          "en": "About twenty people came, or so.",
+          "uz": "Yigirmatacha odam keldi."
+        },
+        {
+          "en": "It's more or less finished.",
+          "uz": "U ozmi-ko'pmi tugagan."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "It cost approximately of 500.",
+          "correct": "It cost approximately 500.",
+          "note_uz": "of ortiqcha."
+        },
+        {
+          "incorrect": "About 20 or so people came.",
+          "correct": "About 20 people came.",
+          "note_uz": "about va or so birga ortiqcha."
+        },
+        {
+          "incorrect": "It is sort finished.",
+          "correct": "It is sort of finished.",
+          "note_uz": "sort of."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "in / region / the / of / cost / it / 500",
+          "answer": "it cost in the region of 500"
+        },
+        {
+          "prompt": "more / less / or / it's / finished",
+          "answer": "it's more or less finished"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Roughly four thousand, or so. It fluctuates with the season. That's more or less right, give or take a few hundred. Somewhat above that. Let's round it off to seven.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p02_c.zip",
+      "file": "C1_U09_L02_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Venue?",
+        "options": [
+          "9,000",
+          "40",
+          "400",
+          "4,000 or so"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "roughly."
+      },
+      {
+        "q": "Catering?",
+        "options": [
+          "Around 2,000",
+          "Free",
+          "200",
+          "20,000"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "region."
+      },
+      {
+        "q": "Total?",
+        "options": [
+          "None",
+          "Approx. 6,000",
+          "600",
+          "60,000"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "approximately."
+      },
+      {
+        "q": "Final?",
+        "options": [
+          "8,000",
+          "1,000",
+          "7,000",
+          "5,000"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "seven."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "It cost in the region of five hundred pounds.",
+        "uz": "Narxi taxminan besh yuz funt edi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "What's your ballpark figure for the venue?",
+      "It cost roughly ...",
+      "It is more or less ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What is the venue cost?",
+        "model_answer": "About four thousand."
+      },
+      {
+        "q": "What is the catering estimate?",
+        "model_answer": "About two thousand."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: estimate with approximators"
+  },
+  "reading": {
+    "title": "Speaking Approximately",
+    "text_en": "Approximators help speakers avoid false precision. Roughly, around and in the region of attach to numbers, while more or less and sort of soften whole statements. In formal writing, approximately and in the order of are safer than casual phrases such as or so. Careful speakers match the vagueness to the situation, because too much of it can sound evasive. In a business meeting, for example, saying that the project will cost in the region of two million sounds more professional than saying it will cost two million or so. Equally, a scientist who writes that the effect was roughly twice as large signals honesty about the limits of the data rather than a lack of knowledge.",
+    "text_uz": "Taxminiy so'zlar noto'g'ri aniqlikdan qochishga yordam beradi. Roughly, around va in the region of sonlarga, more or less va sort of esa butun gaplarga qo'shiladi. Rasmiy yozuvda approximately va in the order of or so kabi og'zaki iboralardan xavfsizroq. Ehtiyotkor so'zlovchilar noaniqlikni vaziyatga moslaydi, chunki juda ko'pi qochib ketayotgandek eshitiladi. Masalan, ish uchrashuvida loyiha taxminan ikki million atrofida turadi deyish uni ikki million yoki shunga yaqin deyishdan ko'ra kasbiyroq eshitiladi. Xuddi shunday, ta'sir taxminan ikki barobar kattaroq edi deb yozgan olim bilimning yetishmasligini emas, balki ma'lumotlar chegarasi haqida halollikni bildiradi.",
+    "key_vocabulary": [
+      "precision",
+      "formal",
+      "evasive"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Speaking approximately."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What do approximators avoid?",
+        "answer": "False precision."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Which is safer in formal writing?",
+        "answer": "Approximately."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p06.zip",
+      "file": "C1_U09_L02_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 5 sentences with approximate numbers.",
+    "model_answer": "It cost roughly five hundred pounds. About twenty people came. The venue is in the region of four thousand. It is more or less finished. The total is approximately six thousand.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "It cost approximately of 500.",
+      "About 20 or so people came."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U09_L02_MC1",
+        "q": "It cost ___ 500 pounds.",
+        "options": [
+          "roughness",
+          "roughed",
+          "rough",
+          "roughly"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "roughly."
+      },
+      {
+        "id": "C1_U09_L02_MC2",
+        "q": "It is ___ or less done.",
+        "options": [
+          "more",
+          "most",
+          "many",
+          "much"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "more or less."
+      },
+      {
+        "id": "C1_U09_L02_MC3",
+        "q": "In the ___ of 200 people.",
+        "options": [
+          "regional",
+          "region",
+          "regions",
+          "regard"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "region."
+      },
+      {
+        "id": "C1_U09_L02_MC4",
+        "q": "A ___ figure.",
+        "options": [
+          "ballpoint",
+          "ballot",
+          "ballpark",
+          "ballroom"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "ballpark."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U09_L02_FB1",
+        "sentence": "It cost ____ 500. (roughly)",
+        "answer": "roughly",
+        "explanation_uz": "roughly."
+      },
+      {
+        "id": "C1_U09_L02_FB2",
+        "sentence": "It is more ____ less done. (or)",
+        "answer": "or",
+        "explanation_uz": "or."
+      },
+      {
+        "id": "C1_U09_L02_FB3",
+        "sentence": "A ____ figure. (ballpark)",
+        "answer": "ballpark",
+        "explanation_uz": "ballpark."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U09_L02_SB1",
+        "words": [
+          "It",
+          "cost",
+          "roughly",
+          "500",
+          "."
+        ],
+        "answer": "It cost roughly 500.",
+        "explanation_uz": "roughly"
+      },
+      {
+        "id": "C1_U09_L02_SB2",
+        "words": [
+          "It",
+          "is",
+          "more",
+          "or",
+          "less",
+          "done",
+          "."
+        ],
+        "answer": "It is more or less done.",
+        "explanation_uz": "more or less"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U09_L02_TR1",
+        "direction": "en-uz",
+        "source": "It's more or less finished.",
+        "answer": "U ozmi-ko'pmi tugagan."
+      },
+      {
+        "id": "C1_U09_L02_TR2",
+        "direction": "uz-en",
+        "source": "Taxminan olti ming.",
+        "answer": "Approximately six thousand."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U09_L02_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U09_L02_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U09_L02_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "It cost roughly five hundred pounds."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U09_L02_RP1",
+      "scenario": "Budget",
+      "ai_role": "Planner",
+      "learner_role": "You",
+      "goal": "Estimate costs",
+      "useful_expressions": [
+        "roughly",
+        "in the region of",
+        "give or take"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "approximate"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U09_L02_RP2",
+      "scenario": "Budget",
+      "ai_role": "Colleague",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "that sounds right",
+        "more or less",
+        "let's round"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "agreeable"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "roughly",
+      "approximately",
+      "approximate",
+      "estimate",
+      "ballpark",
+      "margin",
+      "virtually",
+      "nearly",
+      "relatively",
+      "somewhat",
+      "round off",
+      "fluctuate"
+    ],
+    "main_grammar": "approximators and vague language.",
+    "useful_expressions": [
+      "It cost roughly ...",
+      "It is more or less ...",
+      "In the region of ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

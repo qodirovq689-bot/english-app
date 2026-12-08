@@ -1,0 +1,749 @@
+{
+  "lesson_id": "A2_U11_L04",
+  "level": "A2",
+  "unit_id": "A2_U11",
+  "lesson_number": 4,
+  "title_en": "How Did You Learn English?",
+  "title_uz": "Ingliz tilini qanday o'rgandingiz?",
+  "duration_minutes": 12,
+  "topic": "Learning English",
+  "learning_objectives": [
+    {
+      "en": "Review and use: learning english",
+      "uz": "Takrorlash va qo'llash: learning english"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your A1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "A2_U11_L03"
+  ],
+  "communication_outcome": "You can handle a real-life situation: learning english.",
+  "vocabulary": [
+    {
+      "vocab_id": "A2_U11_L04_V01",
+      "en": "learn",
+      "ipa": "/lɜːn/",
+      "pronunciation_uz": "lorn",
+      "uz": "o'rganmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Learning English",
+      "example_en": "I learned English.",
+      "example_uz": "Ingliz tilini o'rgandim.",
+      "collocations": "learn a language",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U11_L04_V02",
+      "en": "practise",
+      "ipa": "/ˈpræktɪs/",
+      "pronunciation_uz": "praktis",
+      "uz": "mashq qilmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Learning English",
+      "example_en": "I practised every day.",
+      "example_uz": "Har kuni mashq qildim.",
+      "collocations": "practise English",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U11_L04_V03",
+      "en": "vocabulary",
+      "ipa": "/vəˈkæbjələri/",
+      "pronunciation_uz": "vekabyuleri",
+      "uz": "lug'at boyligi",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Learning English",
+      "example_en": "I learned new vocabulary.",
+      "example_uz": "Yangi so'zlar o'rgandim.",
+      "collocations": "build vocabulary",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U11_L04_V04",
+      "en": "grammar",
+      "ipa": "/ˈgræmə/",
+      "pronunciation_uz": "grema",
+      "uz": "grammatika",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Learning English",
+      "example_en": "Grammar was hard.",
+      "example_uz": "Grammatika qiyin edi.",
+      "collocations": "English grammar",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U11_L04_V05",
+      "en": "pronunciation",
+      "ipa": "/prəˌnʌnsiˈeɪʃn/",
+      "pronunciation_uz": "prenansieyshn",
+      "uz": "talaffuz",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Learning English",
+      "example_en": "My pronunciation improved.",
+      "example_uz": "Talaffuzim yaxshilandi.",
+      "collocations": "good pronunciation",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U11_L04_V06",
+      "en": "improve",
+      "ipa": "/ɪmˈpruːv/",
+      "pronunciation_uz": "impruuv",
+      "uz": "yaxshilanmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Learning English",
+      "example_en": "My English improved.",
+      "example_uz": "Inglizchamni yaxshilandi.",
+      "collocations": "improve quickly",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U11_L04_V07",
+      "en": "mistake",
+      "ipa": "/mɪˈsteɪk/",
+      "pronunciation_uz": "misteyk",
+      "uz": "xato",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Learning English",
+      "example_en": "I made many mistakes.",
+      "example_uz": "Ko'p xato qildim.",
+      "collocations": "make a mistake",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U11_L04_V08",
+      "en": "dictionary",
+      "ipa": "/ˈdɪkʃənri/",
+      "pronunciation_uz": "dikshenri",
+      "uz": "lug'at",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Learning English",
+      "example_en": "I used a dictionary.",
+      "example_uz": "Lug'atdan foydalandim.",
+      "collocations": "an English dictionary",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U11_L04_V09",
+      "en": "fluent",
+      "ipa": "/ˈfluːənt/",
+      "pronunciation_uz": "fluent",
+      "uz": "ravon",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Learning English",
+      "example_en": "She speaks fluent English.",
+      "example_uz": "U ravon ingliz tilida gapiradi.",
+      "collocations": "fluent in",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U11_L04_V10",
+      "en": "speak",
+      "ipa": "/spiːk/",
+      "pronunciation_uz": "spiik",
+      "uz": "gapirmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Learning English",
+      "example_en": "I speak English.",
+      "example_uz": "Ingliz tilida gapiraman.",
+      "collocations": "speak slowly",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U11_L04_V11",
+      "en": "lesson",
+      "ipa": "/ˈlesn/",
+      "pronunciation_uz": "lesn",
+      "uz": "dars",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Learning English",
+      "example_en": "I had two lessons a week.",
+      "example_uz": "Haftada ikki dars bo'lardi.",
+      "collocations": "an English lesson",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U11_L04_V12",
+      "en": "progress",
+      "ipa": "/ˈprəʊgres/",
+      "pronunciation_uz": "prougres",
+      "uz": "taraqqiyot",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Learning English",
+      "example_en": "I made good progress.",
+      "example_uz": "Yaxshi taraqqiyot qildim.",
+      "collocations": "make progress",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A teacher asks a student how she learned English.",
+    "context_uz": "O'qituvchi talabadan ingliz tilini qanday o'rganganini so'raydi.",
+    "speakers": [
+      {
+        "name": "Teacher",
+        "role": "teacher"
+      },
+      {
+        "name": "Madina",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Teacher",
+        "en": "Your English is very good, Madina. How did you learn it?",
+        "uz": "Inglizchangiz juda yaxshi, Madina. Uni qanday o'rgandingiz?"
+      },
+      {
+        "line": 2,
+        "speaker": "Madina",
+        "en": "Mostly by watching films and listening to songs.",
+        "uz": "Ko'proq film ko'rib va qo'shiq tinglab."
+      },
+      {
+        "line": 3,
+        "speaker": "Teacher",
+        "en": "How long did you study at a language school?",
+        "uz": "Til maktabida qancha o'qidingiz?"
+      },
+      {
+        "line": 4,
+        "speaker": "Madina",
+        "en": "For two years. I had three lessons a week.",
+        "uz": "Ikki yil. Haftada uch dars bo'lardi."
+      },
+      {
+        "line": 5,
+        "speaker": "Teacher",
+        "en": "Did you make many mistakes?",
+        "uz": "Ko'p xato qildingizmi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Madina",
+        "en": "Of course! But I learned from them, and my pronunciation improved fast.",
+        "uz": "Albatta! Lekin ulardan o'rgandim, talaffuzim tez yaxshilandi."
+      }
+    ],
+    "key_expressions": [
+      "How did you learn it?",
+      "I learned by watching films.",
+      "For two years."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "How did Madina learn?",
+        "answer": "By watching films."
+      },
+      {
+        "q": "How long did she study?",
+        "answer": "Two years."
+      },
+      {
+        "q": "What improved fast?",
+        "answer": "Her pronunciation."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A2_G084",
+      "pattern": "Past Simple: how, how long, how often; used for habits in the past with time expressions; by + -ing.",
+      "explanation_uz": "Qanday o'rgandingiz? How did you learn English? I learned by watching films. How long did you study? For two years. Davomiylik: for + muddat (for two years), since emas. Usul: by + -ing (by reading, by listening). Savol: How often did you practise?",
+      "forms": {
+        "positive": "I learned by watching films.",
+        "negative": "I didn't study every day.",
+        "question": "How did you learn? How long did you study?"
+      },
+      "examples": [
+        {
+          "en": "I learned English by watching films.",
+          "uz": "Men ingliz tilini film ko'rib o'rgandim."
+        },
+        {
+          "en": "I studied for two years.",
+          "uz": "Ikki yil o'qidim."
+        },
+        {
+          "en": "How often did you practise?",
+          "uz": "Qanchalik tez-tez mashq qildingiz?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I learned for watching films.",
+          "correct": "I learned by watching films.",
+          "note_uz": "by + -ing."
+        },
+        {
+          "incorrect": "I studied since two years.",
+          "correct": "I studied for two years.",
+          "note_uz": "for + muddat."
+        },
+        {
+          "incorrect": "How long you studied?",
+          "correct": "How long did you study?",
+          "note_uz": "did + ega + fe'l."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "learned / I / by / films / watching",
+          "answer": "I learned by watching films."
+        },
+        {
+          "prompt": "did / long / how / study / you",
+          "answer": "How long did you study?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: How did you improve your vocabulary? B: I read a lot and used a dictionary. A: Did you write new words down? B: Yes, I wrote ten words every day. A: That's a great habit.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A2_audio_p03.zip",
+      "file": "A2_U11_L04_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Method?",
+        "options": [
+          "Films only",
+          "Games",
+          "Read, dictionary",
+          "Radio"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "read."
+      },
+      {
+        "q": "Words?",
+        "options": [
+          "None",
+          "Fifty",
+          "Five",
+          "Ten daily"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "ten."
+      },
+      {
+        "q": "Opinion?",
+        "options": [
+          "Great habit",
+          "Boring",
+          "Slow",
+          "Bad"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "great."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "I learned English by watching films.",
+        "uz": "Men ingliz tilini film ko'rib o'rgandim."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Your English is very good, Madina. How did you learn it?",
+      "I learned by watching films.",
+      "I studied for two years."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "How did Madina learn?",
+        "model_answer": "By watching films."
+      },
+      {
+        "q": "How long did she study?",
+        "model_answer": "Two years."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: explain how you learned something"
+  },
+  "reading": {
+    "title": "My English Journey",
+    "text_en": "I started learning English at school, but I didn't speak much. Then I travelled to London for three months. I practised every day by talking to local people. I made a lot of mistakes, but my English improved quickly. Now I speak fluently. I also watched English films and read short stories at home. My teacher said that practice is the best way to learn. Next year I want to take an exam and maybe study at a university in another country. I am very proud of my progress.",
+    "text_uz": "Ingliz tilini maktabda o'rganishni boshladim, lekin ko'p gapirmasdim. Keyin Londonga uch oyga bordim. Har kuni mahalliy odamlar bilan gaplashib mashq qildim. Ko'p xato qildim, lekin inglizcham tez yaxshilandi. Hozir ravon gapiraman. Men uyda ingliz filmlarini ham tomosha qildim va qisqa hikoyalar o'qidim. O'qituvchim o'rganishning eng yaxshi yo'li mashq qilish ekanini aytdi. Kelasi yil men imtihon topshirmoqchiman va ehtimol boshqa mamlakatdagi universitetda o'qimoqchiman. Men yutuqlarimdan juda faxrlanaman.",
+    "key_vocabulary": [
+      "local",
+      "quickly",
+      "fluently"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "My English journey."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Where did he go?",
+        "answer": "To London."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "How long?",
+        "answer": "Three months."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A2_reading_v2_p05.zip",
+      "file": "A2_U11_L04_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write how you learned a skill or language (7 sentences).",
+    "model_answer": "I started learning English two years ago. I had lessons twice a week. I learned new words every day. I practised by watching films. I made many mistakes. My English improved fast. Now I speak better.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "I learned for watching films.",
+      "I studied since two years."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A2_U11_L04_MC1",
+        "q": "I learned ___ watching films.",
+        "options": [
+          "with",
+          "for",
+          "by",
+          "in"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "by."
+      },
+      {
+        "id": "A2_U11_L04_MC2",
+        "q": "I studied ___ two years.",
+        "options": [
+          "in",
+          "since",
+          "by",
+          "for"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "for."
+      },
+      {
+        "id": "A2_U11_L04_MC3",
+        "q": "How long ___ you study?",
+        "options": [
+          "did",
+          "are",
+          "do",
+          "were"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "did."
+      },
+      {
+        "id": "A2_U11_L04_MC4",
+        "q": "My English ___ fast.",
+        "options": [
+          "improve",
+          "improved",
+          "improving",
+          "improves"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "improved."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A2_U11_L04_FB1",
+        "sentence": "I learned ____ listening.",
+        "answer": "by",
+        "explanation_uz": "by."
+      },
+      {
+        "id": "A2_U11_L04_FB2",
+        "sentence": "I studied ____ two years.",
+        "answer": "for",
+        "explanation_uz": "for."
+      },
+      {
+        "id": "A2_U11_L04_FB3",
+        "sentence": "How long ____ you study?",
+        "answer": "did",
+        "explanation_uz": "did."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A2_U11_L04_SB1",
+        "words": [
+          "I",
+          "learned",
+          "by",
+          "watching",
+          "films",
+          "."
+        ],
+        "answer": "I learned by watching films.",
+        "explanation_uz": "by + -ing"
+      },
+      {
+        "id": "A2_U11_L04_SB2",
+        "words": [
+          "How",
+          "long",
+          "did",
+          "you",
+          "study",
+          "?"
+        ],
+        "answer": "How long did you study?",
+        "explanation_uz": "How long did"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A2_U11_L04_TR1",
+        "direction": "en-uz",
+        "source": "I made many mistakes.",
+        "answer": "Ko'p xato qildim."
+      },
+      {
+        "id": "A2_U11_L04_TR2",
+        "direction": "uz-en",
+        "source": "Talaffuzim yaxshilandi.",
+        "answer": "My pronunciation improved."
+      }
+    ],
+    "listening_task": {
+      "id": "A2_U11_L04_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "A2_U11_L04_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "A2_U11_L04_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "I started learning English two years ago."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A2_U11_L04_RP1",
+      "scenario": "Interview",
+      "ai_role": "Teacher",
+      "learner_role": "You",
+      "goal": "Tell how you learned",
+      "useful_expressions": [
+        "I learned by ...",
+        "I studied for ...",
+        "My ... improved"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "gave method",
+        "gave duration"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A2_U11_L04_RP2",
+      "scenario": "Tips",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Share tips",
+      "useful_expressions": [
+        "How did you ...?",
+        "I used ...",
+        "It helped because ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked how",
+        "gave tip"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "learn",
+      "practise",
+      "vocabulary",
+      "grammar",
+      "pronunciation",
+      "improve",
+      "mistake",
+      "dictionary",
+      "fluent",
+      "speak",
+      "lesson",
+      "progress"
+    ],
+    "main_grammar": "how/how long/how often questions and by + -ing.",
+    "useful_expressions": [
+      "I learned by watching films.",
+      "I studied for two years.",
+      "How did you learn?"
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

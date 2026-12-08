@@ -1,0 +1,748 @@
+{
+  "lesson_id": "A2_U18_L07",
+  "level": "A2",
+  "unit_id": "A2_U18",
+  "lesson_number": 7,
+  "title_en": "Have You Paid the Bill Yet?",
+  "title_uz": "To'lovni to'ladingizmi?",
+  "duration_minutes": 12,
+  "topic": "Bills and online payments",
+  "learning_objectives": [
+    {
+      "en": "Review and use: bills and online payments",
+      "uz": "Takrorlash va qo'llash: bills and online payments"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your A1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "A2_U18_L06"
+  ],
+  "communication_outcome": "You can handle a real-life situation: bills and online payments.",
+  "vocabulary": [
+    {
+      "vocab_id": "A2_U18_L07_V01",
+      "en": "bill",
+      "ipa": "/bɪl/",
+      "pronunciation_uz": "bil",
+      "uz": "to'lov hisobi",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Bills and online payments",
+      "example_en": "The bill is due.",
+      "example_uz": "To'lov muddati keldi.",
+      "collocations": "pay a bill",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L07_V02",
+      "en": "electricity",
+      "ipa": "/ɪˌlekˈtrɪsəti/",
+      "pronunciation_uz": "ilektrisiti",
+      "uz": "elektr",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Bills and online payments",
+      "example_en": "The electricity bill.",
+      "example_uz": "Elektr to'lovi.",
+      "collocations": "an electricity bill",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L07_V03",
+      "en": "gas",
+      "ipa": "/gæs/",
+      "pronunciation_uz": "ges",
+      "uz": "gaz",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Bills and online payments",
+      "example_en": "The gas bill is high.",
+      "example_uz": "Gaz to'lovi baland.",
+      "collocations": "a gas bill",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L07_V04",
+      "en": "water",
+      "ipa": "/ˈwɔːtə/",
+      "pronunciation_uz": "woote",
+      "uz": "suv",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Bills and online payments",
+      "example_en": "The water bill.",
+      "example_uz": "Suv to'lovi.",
+      "collocations": "water supply",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L07_V05",
+      "en": "due",
+      "ipa": "/djuː/",
+      "pronunciation_uz": "dyu",
+      "uz": "muddati kelgan",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Bills and online payments",
+      "example_en": "It's due on the 5th.",
+      "example_uz": "U 5-sanada to'lanishi kerak.",
+      "collocations": "due date",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L07_V06",
+      "en": "deadline",
+      "ipa": "/ˈdedlaɪn/",
+      "pronunciation_uz": "dedlayn",
+      "uz": "oxirgi muddat",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Bills and online payments",
+      "example_en": "The deadline is Friday.",
+      "example_uz": "Muddat juma.",
+      "collocations": "miss the deadline",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L07_V07",
+      "en": "late fee",
+      "ipa": "/leɪt fiː/",
+      "pronunciation_uz": "leyt fii",
+      "uz": "kechikish jarimasi",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Bills and online payments",
+      "example_en": "There's a late fee.",
+      "example_uz": "Kechikish jarimasi bor.",
+      "collocations": "pay a late fee",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L07_V08",
+      "en": "online",
+      "ipa": "/ˌɒnˈlaɪn/",
+      "pronunciation_uz": "onlayn",
+      "uz": "onlayn",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Bills and online payments",
+      "example_en": "I paid online.",
+      "example_uz": "Onlayn to'ladim.",
+      "collocations": "online banking",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L07_V09",
+      "en": "transfer",
+      "ipa": "/trænsˈfɜː/",
+      "pronunciation_uz": "trens-for",
+      "uz": "o'tkazmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Bills and online payments",
+      "example_en": "I'll transfer the money.",
+      "example_uz": "Pulni o'tkazaman.",
+      "collocations": "transfer money",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L07_V10",
+      "en": "payment",
+      "ipa": "/ˈpeɪmənt/",
+      "pronunciation_uz": "peyment",
+      "uz": "to'lov",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Bills and online payments",
+      "example_en": "The payment was successful.",
+      "example_uz": "To'lov muvaffaqiyatli.",
+      "collocations": "make a payment",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L07_V11",
+      "en": "receipt",
+      "ipa": "/rɪˈsiːt/",
+      "pronunciation_uz": "risiit",
+      "uz": "chek",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Bills and online payments",
+      "example_en": "I got an e-receipt.",
+      "example_uz": "Elektron chek oldim.",
+      "collocations": "keep the receipt",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L07_V12",
+      "en": "overdue",
+      "ipa": "/ˌəʊvəˈdjuː/",
+      "pronunciation_uz": "ouvedyu",
+      "uz": "muddati o'tgan",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Bills and online payments",
+      "example_en": "The bill is overdue.",
+      "example_uz": "To'lov muddati o'tgan.",
+      "collocations": "an overdue bill",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two flatmates check which bills are paid.",
+    "context_uz": "Ikki kvartirador qaysi to'lovlar to'langanini tekshiradi.",
+    "speakers": [
+      {
+        "name": "Jo",
+        "role": "flatmate"
+      },
+      {
+        "name": "Al",
+        "role": "flatmate"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Jo",
+        "en": "Have you paid the electricity bill yet, Al?",
+        "uz": "Elektr to'lovini to'ladingmi, Al?"
+      },
+      {
+        "line": 2,
+        "speaker": "Al",
+        "en": "Yes, I've already paid it online. I've just got the e-receipt.",
+        "uz": "Ha, allaqachon onlayn to'ladim. Hozirgina elektron chek oldim."
+      },
+      {
+        "line": 3,
+        "speaker": "Jo",
+        "en": "Great. I haven't paid the internet bill yet. When is it due?",
+        "uz": "Zo'r. Men internet to'lovini hali to'lamadim. U qachon to'lanishi kerak?"
+      },
+      {
+        "line": 4,
+        "speaker": "Al",
+        "en": "On the fifth. If you pay late, there's a late fee.",
+        "uz": "Beshinchisida. Kech to'lasang, jarima bor."
+      },
+      {
+        "line": 5,
+        "speaker": "Jo",
+        "en": "Today is the fourth. I'll transfer the money now.",
+        "uz": "Bugun to'rtinchi. Hozir pulni o'tkazaman."
+      },
+      {
+        "line": 6,
+        "speaker": "Al",
+        "en": "Good. Then we've paid everything for this month.",
+        "uz": "Yaxshi. Unda shu oy uchun hamma narsani to'ladik."
+      }
+    ],
+    "key_expressions": [
+      "Have you paid yet?",
+      "I've already paid it online.",
+      "I haven't paid yet."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Who paid the electricity bill?",
+        "answer": "Al."
+      },
+      {
+        "q": "When is the internet bill due?",
+        "answer": "On the fifth."
+      },
+      {
+        "q": "What will Jo do?",
+        "answer": "Transfer the money."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A2_G143",
+      "pattern": "Present Perfect with already/yet/just for payments; paying online; due date; by the 5th.",
+      "explanation_uz": "To'lovlar: I've already paid the electricity bill. I haven't paid the internet bill yet. I've just made an online payment. The deadline is the 5th. Savol: Have you paid yet? When is it due? How do I pay online? Qo'shimcha: late fee (kechikish jarimasi).",
+      "forms": {
+        "positive": "I've already paid. I've just sent the payment.",
+        "negative": "I haven't paid the internet bill yet.",
+        "question": "Have you paid yet? When is it due?"
+      },
+      "examples": [
+        {
+          "en": "I've already paid the electricity bill.",
+          "uz": "Elektr to'lovini allaqachon to'ladim."
+        },
+        {
+          "en": "I haven't paid the internet bill yet.",
+          "uz": "Internet to'lovini hali to'lamadim."
+        },
+        {
+          "en": "When is it due?",
+          "uz": "U qachon to'lanishi kerak?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I have yet not paid.",
+          "correct": "I haven't paid yet.",
+          "note_uz": "yet oxirida."
+        },
+        {
+          "incorrect": "I paid it already yesterday.",
+          "correct": "I've already paid it.",
+          "note_uz": "already + p.p."
+        },
+        {
+          "incorrect": "When it is due?",
+          "correct": "When is it due?",
+          "note_uz": "Savol tartibi."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "paid / I've / already / it",
+          "answer": "I've already paid it."
+        },
+        {
+          "prompt": "paid / haven't / I / yet",
+          "answer": "I haven't paid yet."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Has the payment gone through? B: Not yet. It says pending. A: Have you checked your balance? B: Yes, the money has left my account.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A2_audio_p04_b.zip",
+      "file": "A2_U18_L07_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Payment?",
+        "options": [
+          "Lost",
+          "Pending",
+          "Done",
+          "Rejected"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "pending."
+      },
+      {
+        "q": "Balance?",
+        "options": [
+          "Empty",
+          "Closed",
+          "Checked",
+          "Ignored"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "checked."
+      },
+      {
+        "q": "Money?",
+        "options": [
+          "Stayed",
+          "Doubled",
+          "Lost",
+          "Left account"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "left."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "I've already paid the electricity bill.",
+        "uz": "Elektr to'lovini allaqachon to'ladim."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Have you paid the electricity bill yet, Al?",
+      "I've already paid it.",
+      "I haven't paid yet."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "Who paid the electricity bill?",
+        "model_answer": "Al."
+      },
+      {
+        "q": "When is the internet bill due?",
+        "model_answer": "On the fifth."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: talk about bills and online payments"
+  },
+  "reading": {
+    "title": "Paying Bills Online",
+    "text_en": "Paying bills online is quick and convenient. First, log in to your bank account. Then choose the bill and enter the amount. Check the due date, because late payments cost extra. When you have paid, save the e-receipt. You can also set up automatic payments. Never share your password or your bank code with anyone. If you have not received a confirmation message yet, check your account again or call the bank. Many people have already stopped using paper bills because online payments save time.",
+    "text_uz": "Hisoblarni onlayn to'lash tez va qulay. Avval bank hisobingizga kiring. Keyin hisobni tanlab, summani kiriting. Muddatni tekshiring, chunki kech to'lovlar qo'shimcha turadi. To'lagach, elektron chekni saqlang. Avtomatik to'lovlarni ham o'rnatishingiz mumkin. Parolingiz yoki bank kodingizni hech kim bilan bo'lishmang. Hali tasdiqlash xabari kelmagan bo'lsa, hisobingizni yana tekshiring yoki bankka qo'ng'iroq qiling. Ko'p odamlar qog'oz hisoblardan allaqachon voz kechishdi, chunki onlayn to'lovlar vaqtni tejaydi.",
+    "key_vocabulary": [
+      "quick",
+      "log in",
+      "automatic"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Paying bills online."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What do you do first?",
+        "answer": "Log in to your bank account."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What should you save?",
+        "answer": "The e-receipt."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A2_reading_v2_p08.zip",
+      "file": "A2_U18_L07_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write about which bills you have/haven't paid (6 sentences).",
+    "model_answer": "I've already paid the water bill. I've just paid the gas bill online. I haven't paid the internet bill yet. It's due on Friday. I'll pay it tomorrow. I don't want to pay a late fee.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "I have yet not paid.",
+      "I paid it already yesterday."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A2_U18_L07_MC1",
+        "q": "I've ___ paid the bill.",
+        "options": [
+          "ever",
+          "already",
+          "yet",
+          "never"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "already."
+      },
+      {
+        "id": "A2_U18_L07_MC2",
+        "q": "I haven't paid ___.",
+        "options": [
+          "already",
+          "ever",
+          "yet",
+          "just"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "yet."
+      },
+      {
+        "id": "A2_U18_L07_MC3",
+        "q": "When is it ___?",
+        "options": [
+          "did",
+          "done",
+          "do",
+          "due"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "due."
+      },
+      {
+        "id": "A2_U18_L07_MC4",
+        "q": "I've ___ sent the payment.",
+        "options": [
+          "just",
+          "ever",
+          "already of",
+          "yet"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "just."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A2_U18_L07_FB1",
+        "sentence": "I've ____ paid it.",
+        "answer": "already",
+        "explanation_uz": "already."
+      },
+      {
+        "id": "A2_U18_L07_FB2",
+        "sentence": "I haven't paid ____.",
+        "answer": "yet",
+        "explanation_uz": "yet."
+      },
+      {
+        "id": "A2_U18_L07_FB3",
+        "sentence": "It's ____ on the fifth.",
+        "answer": "due",
+        "explanation_uz": "due."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A2_U18_L07_SB1",
+        "words": [
+          "I've",
+          "already",
+          "paid",
+          "the",
+          "bill",
+          "."
+        ],
+        "answer": "I've already paid the bill.",
+        "explanation_uz": "already + p.p."
+      },
+      {
+        "id": "A2_U18_L07_SB2",
+        "words": [
+          "I",
+          "haven't",
+          "paid",
+          "yet",
+          "."
+        ],
+        "answer": "I haven't paid yet.",
+        "explanation_uz": "yet at the end"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A2_U18_L07_TR1",
+        "direction": "en-uz",
+        "source": "The bill is overdue.",
+        "answer": "To'lov muddati o'tgan."
+      },
+      {
+        "id": "A2_U18_L07_TR2",
+        "direction": "uz-en",
+        "source": "Hozirgina to'ladim.",
+        "answer": "I've just paid."
+      }
+    ],
+    "listening_task": {
+      "id": "A2_U18_L07_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "A2_U18_L07_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "A2_U18_L07_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "I've already paid the water bill."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A2_U18_L07_RP1",
+      "scenario": "Bills",
+      "ai_role": "Flatmate",
+      "learner_role": "You",
+      "goal": "Check bills",
+      "useful_expressions": [
+        "Have you paid ... yet?",
+        "I've already ...",
+        "It's due on ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked a question",
+        "used already/yet"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A2_U18_L07_RP2",
+      "scenario": "Online",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Explain online payment",
+      "useful_expressions": [
+        "First, log in",
+        "Then choose ...",
+        "Save the receipt"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "gave 3 steps",
+        "used sequence"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "bill",
+      "electricity",
+      "gas",
+      "water",
+      "due",
+      "deadline",
+      "late fee",
+      "online",
+      "transfer",
+      "payment",
+      "receipt",
+      "overdue"
+    ],
+    "main_grammar": "Present Perfect for bills and payments.",
+    "useful_expressions": [
+      "I've already paid it.",
+      "I haven't paid yet.",
+      "When is it due?"
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

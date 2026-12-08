@@ -1,0 +1,781 @@
+{
+  "lesson_id": "B2_U11_L08",
+  "level": "B2",
+  "unit_id": "B2_U11",
+  "lesson_number": 8,
+  "title_en": "Review: Causatives",
+  "title_uz": "Takrorlash: sababiy tuzilmalar",
+  "duration_minutes": 12,
+  "topic": "Unit 11 review: causatives and cause-effect",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: unit 11 review: causatives and cause-effect",
+      "uz": "Grammatikani qo'llash: unit 11 review: causatives and cause-effect"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B2 skills",
+      "uz": "B2 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B2_U11_L07"
+  ],
+  "communication_outcome": "You can talk and write about: unit 11 review: causatives and cause-effect.",
+  "vocabulary": [
+    {
+      "vocab_id": "B2_U11_L08_V01",
+      "en": "cause",
+      "ipa": "/kɔːz/",
+      "pronunciation_uz": "kooz",
+      "uz": "sabab bo'lmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "Unit 11 review: causatives and cause-effect",
+      "example_en": "Cause trouble.",
+      "example_uz": "Muammo keltiring.",
+      "collocations": "cause damage",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U11_L08_V02",
+      "en": "effect",
+      "ipa": "/ɪˈfekt/",
+      "pronunciation_uz": "ifekt",
+      "uz": "ta'sir",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "Unit 11 review: causatives and cause-effect",
+      "example_en": "The effect of rain.",
+      "example_uz": "Yomg'ir ta'siri.",
+      "collocations": "side effect",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U11_L08_V03",
+      "en": "allow",
+      "ipa": "/əˈlaʊ/",
+      "pronunciation_uz": "elau",
+      "uz": "ruxsat bermoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "Unit 11 review: causatives and cause-effect",
+      "example_en": "Allow time.",
+      "example_uz": "Vaqt bering.",
+      "collocations": "allow someone to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U11_L08_V04",
+      "en": "force",
+      "ipa": "/fɔːs/",
+      "pronunciation_uz": "foos",
+      "uz": "majbur qilmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "Unit 11 review: causatives and cause-effect",
+      "example_en": "Force a change.",
+      "example_uz": "O'zgarishga majburlang.",
+      "collocations": "force someone to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U11_L08_V05",
+      "en": "require",
+      "ipa": "/rɪˈkwaɪə/",
+      "pronunciation_uz": "rikwayə",
+      "uz": "talab qilmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "Unit 11 review: causatives and cause-effect",
+      "example_en": "Require a permit.",
+      "example_uz": "Ruxsatnoma talab qiling.",
+      "collocations": "legally required",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U11_L08_V06",
+      "en": "result",
+      "ipa": "/rɪˈzʌlt/",
+      "pronunciation_uz": "rizalt",
+      "uz": "natija",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "Unit 11 review: causatives and cause-effect",
+      "example_en": "The result of effort.",
+      "example_uz": "Mehnat natijasi.",
+      "collocations": "as a result",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U11_L08_V07",
+      "en": "consequence",
+      "ipa": "/ˈkɒnsɪkwəns/",
+      "pronunciation_uz": "konsikwens",
+      "uz": "oqibat",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "Unit 11 review: causatives and cause-effect",
+      "example_en": "A consequence of delay.",
+      "example_uz": "Kechikish oqibati.",
+      "collocations": "in consequence",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U11_L08_V08",
+      "en": "lead",
+      "ipa": "/liːd/",
+      "pronunciation_uz": "liid",
+      "uz": "olib bormoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "Unit 11 review: causatives and cause-effect",
+      "example_en": "Lead to success.",
+      "example_uz": "Muvaffaqiyatga olib boring.",
+      "collocations": "lead to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U11_L08_V09",
+      "en": "bring about",
+      "ipa": "/brɪŋ əˈbaʊt/",
+      "pronunciation_uz": "bring ebaut",
+      "uz": "sodir qilmoq",
+      "part_of_speech": "phrasal verb",
+      "level": "B2",
+      "topic": "Unit 11 review: causatives and cause-effect",
+      "example_en": "Bring about change.",
+      "example_uz": "O'zgarish keltiring.",
+      "collocations": "bring about reform",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U11_L08_V10",
+      "en": "owing to",
+      "ipa": "/ˈəʊɪŋ tuː/",
+      "pronunciation_uz": "ouing tuu",
+      "uz": "sababli",
+      "part_of_speech": "preposition",
+      "level": "B2",
+      "topic": "Unit 11 review: causatives and cause-effect",
+      "example_en": "Owing to rain.",
+      "example_uz": "Yomg'ir sababli.",
+      "collocations": "owing to the fact",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U11_L08_V11",
+      "en": "therefore",
+      "ipa": "/ˈðeəfɔː/",
+      "pronunciation_uz": "dhee-foo",
+      "uz": "shuning uchun",
+      "part_of_speech": "adverb",
+      "level": "B2",
+      "topic": "Unit 11 review: causatives and cause-effect",
+      "example_en": "Therefore, we left.",
+      "example_uz": "Shuning uchun ketdik.",
+      "collocations": "and therefore",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U11_L08_V12",
+      "en": "trigger",
+      "ipa": "/ˈtrɪɡə/",
+      "pronunciation_uz": "trigge",
+      "uz": "qo'zg'atmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "Unit 11 review: causatives and cause-effect",
+      "example_en": "Trigger a reaction.",
+      "example_uz": "Reaksiyani qo'zg'ating.",
+      "collocations": "trigger a response",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U11_L08_V13",
+      "en": "encourage",
+      "ipa": "/ɪnˈkʌrɪdʒ/",
+      "pronunciation_uz": "inkarij",
+      "uz": "rag'batlantirmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "Unit 11 review: causatives and cause-effect",
+      "example_en": "Encourage growth.",
+      "example_uz": "O'sishni rag'batlantiring.",
+      "collocations": "encourage to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U11_L08_V14",
+      "en": "permit",
+      "ipa": "/pəˈmɪt/",
+      "pronunciation_uz": "pemit",
+      "uz": "ruxsat bermoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "Unit 11 review: causatives and cause-effect",
+      "example_en": "Permit entry.",
+      "example_uz": "Kirishga ruxsat bering.",
+      "collocations": "permit to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Colleagues review a project problem.",
+    "context_uz": "Hamkasblar loyiha muammosini ko'rib chiqadi.",
+    "speakers": [
+      {
+        "name": "Cleo",
+        "role": "colleague"
+      },
+      {
+        "name": "Max",
+        "role": "colleague"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Cleo",
+        "en": "The shortage of staff led to delays, which resulted in a loss.",
+        "uz": "Xodimlar tanqisligi kechikishlarga olib keldi, bu zararga olib keldi."
+      },
+      {
+        "line": 2,
+        "speaker": "Max",
+        "en": "The manager made us work overtime, but she let us leave early on Friday.",
+        "uz": "Menejer bizni qo'shimcha ishlashga majbur qildi, lekin juma kuni erta ketishga ruxsat berdi."
+      },
+      {
+        "line": 3,
+        "speaker": "Cleo",
+        "en": "I got the client to extend the deadline.",
+        "uz": "Men mijozni muddatni uzaytirishga ko'ndirdim."
+      },
+      {
+        "line": 4,
+        "speaker": "Max",
+        "en": "Staff are required to log their hours, owing to a new rule.",
+        "uz": "Yangi qoida sababli xodimlardan soatlarini qayd etish talab qilinadi."
+      },
+      {
+        "line": 5,
+        "speaker": "Cleo",
+        "en": "The delay was caused by a faulty system, so we had it replaced.",
+        "uz": "Kechikishga nosoz tizim sabab bo'ldi, shuning uchun uni almashtirdik."
+      },
+      {
+        "line": 6,
+        "speaker": "Max",
+        "en": "As a result, the project is back on track.",
+        "uz": "Natijada loyiha izga tushdi."
+      }
+    ],
+    "key_expressions": [
+      "The shortage led to delays.",
+      "The manager made us work overtime.",
+      "As a result, the project is back on track."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What led to delays?",
+        "answer": "A shortage of staff."
+      },
+      {
+        "q": "Who got the extension?",
+        "answer": "Cleo."
+      },
+      {
+        "q": "How is the project now?",
+        "answer": "Back on track."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B2_G440",
+      "pattern": "review: make/let/have/get, verb + obj + to, passive causatives, lead to/result in, keep/leave + obj + -ing, connectors of reason and result",
+      "explanation_uz": "Takrorlash: made me redo; let us leave; had him check; got him to; requires firms to; is allowed to; was forced to; led to; resulted from; had us laughing; owing to; as a result; so... that. Xatolar: made me to; let to; lead to + V; because of + clause.",
+      "forms": {
+        "positive": "The boss made me redo it.",
+        "negative": "Staff aren't allowed to park.",
+        "question": "What led to the delay?"
+      },
+      "examples": [
+        {
+          "en": "She let us leave early.",
+          "uz": "U bizga erta ketishga ruxsat berdi."
+        },
+        {
+          "en": "Rain led to flooding.",
+          "uz": "Yomg'ir suv bosishiga olib keldi."
+        },
+        {
+          "en": "Don't keep me waiting.",
+          "uz": "Meni kuttirmang."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "She made me to wait.",
+          "correct": "She made me wait.",
+          "note_uz": "make + V1."
+        },
+        {
+          "incorrect": "Rain led flooding.",
+          "correct": "Rain led to flooding.",
+          "note_uz": "to."
+        },
+        {
+          "incorrect": "Because of it rained.",
+          "correct": "Because it rained.",
+          "note_uz": "gap."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "made / me / she / wait",
+          "answer": "she made me wait"
+        },
+        {
+          "prompt": "to / led / rain / flooding",
+          "answer": "rain led to flooding"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: The noise had me worried. B: The law requires drivers to stop. A: Delays resulted from the strike. B: Owing to rain, we stayed in.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B2_audio_p03_c.zip",
+      "file": "B2_U11_L08_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "The noise had A?",
+        "options": [
+          "Hungry",
+          "Sleepy",
+          "Worried",
+          "Happy"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "worried."
+      },
+      {
+        "q": "The law requires?",
+        "options": [
+          "Singing",
+          "Sleeping",
+          "Eating",
+          "Stopping"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "stopping."
+      },
+      {
+        "q": "Delays resulted from?",
+        "options": [
+          "The strike",
+          "Gifts",
+          "Music",
+          "Sun"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "strike."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "She let us leave early.",
+        "uz": "U bizga erta ketishga ruxsat berdi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "The shortage of staff led to delays, which resulted in a loss.",
+      "She made me ...",
+      "The law requires ... to ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What led to delays?",
+        "model_answer": "A shortage of staff."
+      },
+      {
+        "q": "Who got the extension?",
+        "model_answer": "Cleo."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: use causatives and cause-effect structures accurately"
+  },
+  "reading": {
+    "title": "Unit Review",
+    "text_en": "This unit has covered how English talks about making things happen and their results. We practised make, let, have, get and help; verbs with an object and to, such as require and force; passive forms such as be allowed to; verbs of cause and effect like lead to and result in; object plus -ing with keep and leave; and connectors such as owing to and as a result. Combine them to describe causes and consequences clearly and naturally. Taken together, these patterns help speakers describe authority, permission and consequence with precision. Learners are encouraged to practise them in realistic situations, since they are especially common in workplace and academic English.",
+    "text_uz": "Bu bo'lim ingliz tilida narsalarni sodir qilish va ularning natijalari haqida qanday gapirilishini qamrab oldi. Biz make, let, have, get va help; require va force kabi to'ldiruvchi + to bilan fe'llar; be allowed to kabi majhul shakllar; lead to va result in kabi sabab-oqibat fe'llari; keep va leave bilan to'ldiruvchi + -ing; owing to va as a result kabi bog'lovchilarni mashq qildik. Sabab va oqibatlarni aniq va tabiiy tasvirlash uchun ularni birlashtiring. Birgalikda bu andozalar so'zlovchilarga vakolat, ruxsat va oqibatni aniq tasvirlashga yordam beradi. O'quvchilarga ularni real vaziyatlarda mashq qilish tavsiya etiladi, chunki ular ish va akademik inglizchada ayniqsa keng tarqalgan.",
+    "key_vocabulary": [
+      "covered",
+      "consequences",
+      "combine"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Causatives and cause-effect."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What was practised?",
+        "answer": "Make, let, have, get and connectors."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What should you combine?",
+        "answer": "The structures to describe consequences."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B2_reading_v2_p05.zip",
+      "file": "B2_U11_L08_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 6 sentences using different causative and cause-effect structures from this unit.",
+    "model_answer": "The teacher made us rewrite it. They let me leave. Rain led to flooding. The law requires drivers to stop. Don't keep me waiting. Owing to illness, he left.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "She made me to wait.",
+      "Rain led flooding."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B2_U11_L08_MC1",
+        "q": "She made me ___.",
+        "options": [
+          "to wait",
+          "waiting",
+          "wait",
+          "waited"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "make + V1."
+      },
+      {
+        "id": "B2_U11_L08_MC2",
+        "q": "They forced him ___ resign.",
+        "options": [
+          "for",
+          "-",
+          "at",
+          "to"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "to."
+      },
+      {
+        "id": "B2_U11_L08_MC3",
+        "q": "Rain ___ flooding.",
+        "options": [
+          "led to",
+          "resulted",
+          "led",
+          "caused to"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "led to."
+      },
+      {
+        "id": "B2_U11_L08_MC4",
+        "q": "___ rain, we stayed in.",
+        "options": [
+          "Although",
+          "Owing to",
+          "Because",
+          "Since"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "owing to."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B2_U11_L08_FB1",
+        "sentence": "I got him ____ help.",
+        "answer": "to",
+        "explanation_uz": "get + to."
+      },
+      {
+        "id": "B2_U11_L08_FB2",
+        "sentence": "The delay ____ in a loss.",
+        "answer": "resulted",
+        "explanation_uz": "result in."
+      },
+      {
+        "id": "B2_U11_L08_FB3",
+        "sentence": "As a ____, we left.",
+        "answer": "result",
+        "explanation_uz": "as a result."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B2_U11_L08_SB1",
+        "words": [
+          "She",
+          "made",
+          "me",
+          "wait",
+          "."
+        ],
+        "answer": "She made me wait.",
+        "explanation_uz": "made"
+      },
+      {
+        "id": "B2_U11_L08_SB2",
+        "words": [
+          "Rain",
+          "led",
+          "to",
+          "flooding",
+          "."
+        ],
+        "answer": "Rain led to flooding.",
+        "explanation_uz": "led to"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B2_U11_L08_TR1",
+        "direction": "en-uz",
+        "source": "Staff are required to wear badges.",
+        "answer": "Xodimlardan nishon taqish talab qilinadi."
+      },
+      {
+        "id": "B2_U11_L08_TR2",
+        "direction": "uz-en",
+        "source": "U bizga ketishga ruxsat berdi.",
+        "answer": "She let us leave."
+      }
+    ],
+    "listening_task": {
+      "id": "B2_U11_L08_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B2_U11_L08_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B2_U11_L08_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "The teacher made us rewrite it."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B2_U11_L08_RP1",
+      "scenario": "Office",
+      "ai_role": "Colleague",
+      "learner_role": "You",
+      "goal": "Describe a problem and its causes",
+      "useful_expressions": [
+        "led to",
+        "made ... to",
+        "as a result"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "6 sentences",
+        "varied"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B2_U11_L08_RP2",
+      "scenario": "Class",
+      "ai_role": "Teacher",
+      "learner_role": "You",
+      "goal": "Summarise causative patterns",
+      "useful_expressions": [
+        "make + V1",
+        "verb + obj + to",
+        "lead to"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "cause",
+      "effect",
+      "allow",
+      "force",
+      "require",
+      "result",
+      "consequence",
+      "lead",
+      "bring about",
+      "owing to",
+      "therefore",
+      "trigger",
+      "encourage",
+      "permit"
+    ],
+    "main_grammar": "review of causatives and cause-effect.",
+    "useful_expressions": [
+      "She made me ...",
+      "The law requires ... to ...",
+      "... led to ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

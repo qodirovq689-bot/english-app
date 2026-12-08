@@ -1,0 +1,753 @@
+{
+  "lesson_id": "B1_U14_L07",
+  "level": "B1",
+  "unit_id": "B1_U14",
+  "lesson_number": 7,
+  "title_en": "A Person I Admire",
+  "title_uz": "Men hurmat qiladigan inson",
+  "duration_minutes": 12,
+  "topic": "Writing a description of a person",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: writing a description of a person",
+      "uz": "Grammatikani qo'llash: writing a description of a person"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B1_U14_L06"
+  ],
+  "communication_outcome": "You can talk and write about: writing a description of a person.",
+  "vocabulary": [
+    {
+      "vocab_id": "B1_U14_L07_V01",
+      "en": "admire",
+      "ipa": "/ədˈmaɪə/",
+      "pronunciation_uz": "admaye",
+      "uz": "hurmat qilmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Writing a description of a person",
+      "example_en": "I admire my teacher.",
+      "example_uz": "Men o'qituvchimni hurmat qilaman.",
+      "collocations": "admire someone",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U14_L07_V02",
+      "en": "inspire",
+      "ipa": "/ɪnˈspaɪə/",
+      "pronunciation_uz": "inspaye",
+      "uz": "ilhomlantirmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Writing a description of a person",
+      "example_en": "She inspires me.",
+      "example_uz": "U meni ilhomlantiradi.",
+      "collocations": "inspire others",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U14_L07_V03",
+      "en": "role model",
+      "ipa": "/rəʊl ˈmɒdl/",
+      "pronunciation_uz": "roul modl",
+      "uz": "namuna",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Writing a description of a person",
+      "example_en": "He is my role model.",
+      "example_uz": "U mening namunam.",
+      "collocations": "a good role model",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U14_L07_V04",
+      "en": "courage",
+      "ipa": "/ˈkʌrɪdʒ/",
+      "pronunciation_uz": "karidj",
+      "uz": "jasorat",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Writing a description of a person",
+      "example_en": "She showed courage.",
+      "example_uz": "U jasorat ko'rsatdi.",
+      "collocations": "show courage",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U14_L07_V05",
+      "en": "determined",
+      "ipa": "/dɪˈtɜːmɪnd/",
+      "pronunciation_uz": "ditemind",
+      "uz": "qat'iyatli",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Writing a description of a person",
+      "example_en": "He is determined to win.",
+      "example_uz": "U yutishga qat'iyatli.",
+      "collocations": "a determined person",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U14_L07_V06",
+      "en": "achieve",
+      "ipa": "/əˈtʃiːv/",
+      "pronunciation_uz": "aachiiv",
+      "uz": "erishmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Writing a description of a person",
+      "example_en": "She achieved her goal.",
+      "example_uz": "U maqsadiga erishdi.",
+      "collocations": "achieve success",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U14_L07_V07",
+      "en": "struggle",
+      "ipa": "/ˈstrʌɡl/",
+      "pronunciation_uz": "stragl",
+      "uz": "kurashmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Writing a description of a person",
+      "example_en": "He struggled with poverty.",
+      "example_uz": "U qashshoqlik bilan kurashdi.",
+      "collocations": "struggle with",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U14_L07_V08",
+      "en": "kindness",
+      "ipa": "/ˈkaɪndnəs/",
+      "pronunciation_uz": "kayndnes",
+      "uz": "mehribonlik",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Writing a description of a person",
+      "example_en": "I remember her kindness.",
+      "example_uz": "Uning mehribonligini eslayman.",
+      "collocations": "show kindness",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U14_L07_V09",
+      "en": "influence",
+      "ipa": "/ˈɪnfluəns/",
+      "pronunciation_uz": "influens",
+      "uz": "ta'sir",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Writing a description of a person",
+      "example_en": "He had a big influence on me.",
+      "example_uz": "U menga katta ta'sir qildi.",
+      "collocations": "a strong influence",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U14_L07_V10",
+      "en": "paragraph",
+      "ipa": "/ˈpærəɡrɑːf/",
+      "pronunciation_uz": "paregraaf",
+      "uz": "xatboshi",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Writing a description of a person",
+      "example_en": "Write a short paragraph.",
+      "example_uz": "Qisqa xatboshi yozing.",
+      "collocations": "a new paragraph",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U14_L07_V11",
+      "en": "example",
+      "ipa": "/ɪɡˈzɑːmpl/",
+      "pronunciation_uz": "igzaampl",
+      "uz": "misol",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Writing a description of a person",
+      "example_en": "For example, she helped me.",
+      "example_uz": "Masalan, u menga yordam berdi.",
+      "collocations": "for example",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U14_L07_V12",
+      "en": "conclusion",
+      "ipa": "/kənˈkluːʒn/",
+      "pronunciation_uz": "kenkluujn",
+      "uz": "xulosa",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Writing a description of a person",
+      "example_en": "In conclusion, she is great.",
+      "example_uz": "Xulosa qilib, u ajoyib.",
+      "collocations": "in conclusion",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A teacher helps a student plan a description essay.",
+    "context_uz": "O'qituvchi o'quvchiga tavsif inshosini rejalashtirishda yordam beradi.",
+    "speakers": [
+      {
+        "name": "Teacher",
+        "role": "teacher"
+      },
+      {
+        "name": "Student",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Teacher",
+        "en": "Who is the person you want to write about?",
+        "uz": "Kim haqida yozmoqchisiz?"
+      },
+      {
+        "line": 2,
+        "speaker": "Student",
+        "en": "My grandmother. She is a woman who raised five children alone.",
+        "uz": "Buvim haqida. U besh bolani yolg'iz katta qilgan ayol."
+      },
+      {
+        "line": 3,
+        "speaker": "Teacher",
+        "en": "Good. Describe her appearance first.",
+        "uz": "Yaxshi. Avval uning tashqi ko'rinishini tasvirlang."
+      },
+      {
+        "line": 4,
+        "speaker": "Student",
+        "en": "She is small with grey hair, and she has a smile that makes everyone happy.",
+        "uz": "U kichkina, oqargan sochli va hammani xursand qiladigan tabassumi bor."
+      },
+      {
+        "line": 5,
+        "speaker": "Teacher",
+        "en": "Now her personality. Give an example.",
+        "uz": "Endi xarakteri. Misol keltiring."
+      },
+      {
+        "line": 6,
+        "speaker": "Student",
+        "en": "She is determined. For example, she learned to read at sixty. In conclusion, she is the person I admire most.",
+        "uz": "U qat'iyatli. Masalan, oltmish yoshida o'qishni o'rgandi. Xulosa qilib, u men eng hurmat qiladigan inson."
+      }
+    ],
+    "key_expressions": [
+      "She is a woman who raised five children.",
+      "She has a smile that makes everyone happy.",
+      "She is the person I admire most."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Who is the essay about?",
+        "answer": "The grandmother."
+      },
+      {
+        "q": "What is her smile like?",
+        "answer": "It makes everyone happy."
+      },
+      {
+        "q": "What did she learn at sixty?",
+        "answer": "To read."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B1_G271",
+      "pattern": "writing a description with relative clauses and linking",
+      "explanation_uz": "Tavsif yozish tuzilishi: 1) kim va u bilan aloqa, 2) tashqi ko'rinish, 3) xarakter, 4) nima uchun hurmat qilaman. Relative clauses gaplarni bog'laydi: She is a woman who ...; She has a smile that ...; She taught me something I'll never forget. Misollar bilan asoslang: For example, ...",
+      "forms": {
+        "positive": "She is a woman who inspires me.",
+        "negative": "He isn't someone who gives up.",
+        "question": "Who is the person you admire most?"
+      },
+      "examples": [
+        {
+          "en": "She is a teacher who changed my life.",
+          "uz": "U hayotimni o'zgartirgan o'qituvchi."
+        },
+        {
+          "en": "He has a voice that everyone loves.",
+          "uz": "Uning hamma yaxshi ko'radigan ovozi bor."
+        },
+        {
+          "en": "She taught me something I will never forget.",
+          "uz": "U menga hech qachon unutmaydigan narsani o'rgatdi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "She is a woman which inspires me.",
+          "correct": "She is a woman who inspires me.",
+          "note_uz": "who."
+        },
+        {
+          "incorrect": "He has a voice what everyone loves.",
+          "correct": "He has a voice that everyone loves.",
+          "note_uz": "that."
+        },
+        {
+          "incorrect": "She is a teacher, which changed my life.",
+          "correct": "She is a teacher who changed my life.",
+          "note_uz": "who."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "who / a woman / she / is / me / inspires",
+          "answer": "She is a woman who inspires me."
+        },
+        {
+          "prompt": "loves / voice / he / a / everyone / that / has",
+          "answer": "He has a voice that everyone loves."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Who do you admire? B: My coach, who never gave up. A: What did he teach you? B: Something I will never forget: believe in yourself.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B1_audio_p03_c.zip",
+      "file": "B1_U14_L07_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Who is admired?",
+        "options": [
+          "The cook",
+          "The pilot",
+          "The coach",
+          "The doctor"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "coach."
+      },
+      {
+        "q": "He never?",
+        "options": [
+          "Ate",
+          "Slept",
+          "Lied",
+          "Gave up"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "gave up."
+      },
+      {
+        "q": "Lesson?",
+        "options": [
+          "Believe in yourself",
+          "Save money",
+          "Run fast",
+          "Eat well"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "believe."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "She is a teacher who changed my life.",
+        "uz": "U hayotimni o'zgartirgan o'qituvchi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Who is the person you want to write about?",
+      "She is a woman who inspires me.",
+      "He has a voice that everyone loves."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "Who is the essay about?",
+        "model_answer": "The grandmother."
+      },
+      {
+        "q": "What is her smile like?",
+        "model_answer": "It makes everyone happy."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: write a clear description"
+  },
+  "reading": {
+    "title": "A Model Paragraph",
+    "text_en": "The person I admire most is my aunt, who is a doctor. She is tall with short hair and a calm voice that makes patients feel safe. She is also generous. For example, she works in a village clinic where people can't pay. She has taught me something I will never forget: kindness is a form of strength. In conclusion, she is the person who inspires me to be better. Although she is very busy, she always finds time to listen to her family and her friends. When I was ill as a child, she stayed with me all night and told me funny stories. I hope that one day I can help other people in the same way.",
+    "text_uz": "Men eng hurmat qiladigan inson - shifokor bo'lgan xolam. U baland, qisqa sochli va bemorlarni xotirjam qiladigan sokin ovozli. U saxovatli ham. Masalan, u odamlar pul to'lay olmaydigan qishloq klinikasida ishlaydi. U menga hech qachon unutmaydigan narsani o'rgatdi: mehribonlik kuch shaklidir. Xulosa qilib, u meni yaxshiroq bo'lishga ilhomlantiradigan inson. U juda band bo'lsa ham, oilasi va do'stlarini tinglashga doim vaqt topadi. Bolaligimda kasal bo'lganimda, u butun tun yonimda qolib, menga kulgili hikoyalar aytib berdi. Bir kun kelib boshqalarga ham xuddi shunday yordam bera olaman, deb umid qilaman.",
+    "key_vocabulary": [
+      "clinic",
+      "calm",
+      "patients"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A Model Paragraph"
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Doctor aunt.",
+        "answer": "Calm voice."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Village clinic.",
+        "answer": "Kindness."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B1_reading_v2_p08.zip",
+      "file": "B1_U14_L07_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write a description paragraph (8 sentences) about a person you admire.",
+    "model_answer": "The person I admire is my uncle, who is an engineer. He is tall and has a beard. He is someone who never complains. For example, he worked two jobs to study. He has a laugh that I love. He taught me that hard work is important. He is the man I want to be like. In conclusion, he is my role model.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "She is a woman which inspires me.",
+      "He has a voice what everyone loves."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B1_U14_L07_MC1",
+        "q": "She is a woman ___ inspires me.",
+        "options": [
+          "which",
+          "where",
+          "who",
+          "whose"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "who."
+      },
+      {
+        "id": "B1_U14_L07_MC2",
+        "q": "He has a voice ___ everyone loves.",
+        "options": [
+          "who",
+          "where",
+          "whose",
+          "that"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "that."
+      },
+      {
+        "id": "B1_U14_L07_MC3",
+        "q": "She taught me something I ___ forget.",
+        "options": [
+          "will never",
+          "never will to",
+          "don't never",
+          "won't ever to"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "will never."
+      },
+      {
+        "id": "B1_U14_L07_MC4",
+        "q": "In ___, she is great.",
+        "options": [
+          "front",
+          "conclusion",
+          "example",
+          "beginning"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "conclusion."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B1_U14_L07_FB1",
+        "sentence": "She is a woman ____ inspires me.",
+        "answer": "who",
+        "explanation_uz": "who."
+      },
+      {
+        "id": "B1_U14_L07_FB2",
+        "sentence": "He has a smile ____ I love.",
+        "answer": "that",
+        "explanation_uz": "that."
+      },
+      {
+        "id": "B1_U14_L07_FB3",
+        "sentence": "For ____, she helped me.",
+        "answer": "example",
+        "explanation_uz": "example."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B1_U14_L07_SB1",
+        "words": [
+          "She",
+          "is",
+          "a",
+          "woman",
+          "who",
+          "inspires",
+          "me",
+          "."
+        ],
+        "answer": "She is a woman who inspires me.",
+        "explanation_uz": "who inspires"
+      },
+      {
+        "id": "B1_U14_L07_SB2",
+        "words": [
+          "He",
+          "has",
+          "a",
+          "voice",
+          "that",
+          "everyone",
+          "loves",
+          "."
+        ],
+        "answer": "He has a voice that everyone loves.",
+        "explanation_uz": "that everyone"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B1_U14_L07_TR1",
+        "direction": "en-uz",
+        "source": "He is my role model.",
+        "answer": "U mening namunam."
+      },
+      {
+        "id": "B1_U14_L07_TR2",
+        "direction": "uz-en",
+        "source": "U maqsadiga erishdi.",
+        "answer": "She achieved her goal."
+      }
+    ],
+    "listening_task": {
+      "id": "B1_U14_L07_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B1_U14_L07_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B1_U14_L07_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "The person I admire is my uncle, who is an engineer."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B1_U14_L07_RP1",
+      "scenario": "Class",
+      "ai_role": "Teacher",
+      "learner_role": "You",
+      "goal": "Plan a description essay",
+      "useful_expressions": [
+        "The person I admire is ...",
+        "She is a woman who ...",
+        "In conclusion, ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "structure"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B1_U14_L07_RP2",
+      "scenario": "Home",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Tell about a role model",
+      "useful_expressions": [
+        "He taught me ...",
+        "He has a ... that ...",
+        "For example, ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "examples"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "admire",
+      "inspire",
+      "role model",
+      "courage",
+      "determined",
+      "achieve",
+      "struggle",
+      "kindness",
+      "influence",
+      "paragraph",
+      "example",
+      "conclusion"
+    ],
+    "main_grammar": "Writing with relative clauses.",
+    "useful_expressions": [
+      "She is a woman who inspires me.",
+      "He has a voice that everyone loves.",
+      "In conclusion, she is great."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

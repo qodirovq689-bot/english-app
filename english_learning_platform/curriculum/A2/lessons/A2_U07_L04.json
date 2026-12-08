@@ -1,0 +1,747 @@
+{
+  "lesson_id": "A2_U07_L04",
+  "level": "A2",
+  "unit_id": "A2_U07",
+  "lesson_number": 4,
+  "title_en": "It Will Be Sunny",
+  "title_uz": "Havo quyoshli bo'ladi",
+  "duration_minutes": 12,
+  "topic": "will for predictions",
+  "learning_objectives": [
+    {
+      "en": "Review and use: will for predictions",
+      "uz": "Takrorlash va qo'llash: will for predictions"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your A1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "A2_U07_L03"
+  ],
+  "communication_outcome": "You can handle a real-life situation: will for predictions.",
+  "vocabulary": [
+    {
+      "vocab_id": "A2_U07_L04_V01",
+      "en": "weather",
+      "ipa": "/ˈweðə/",
+      "pronunciation_uz": "wedhe",
+      "uz": "ob-havo",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "will for predictions",
+      "example_en": "What's the weather like?",
+      "example_uz": "Ob-havo qanday?",
+      "collocations": "the weather forecast",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U07_L04_V02",
+      "en": "forecast",
+      "ipa": "/ˈfɔːkɑːst/",
+      "pronunciation_uz": "fookaast",
+      "uz": "bashorat",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "will for predictions",
+      "example_en": "The forecast says rain.",
+      "example_uz": "Bashoratga ko'ra yomg'ir.",
+      "collocations": "weather forecast",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U07_L04_V03",
+      "en": "sunny",
+      "ipa": "/ˈsʌni/",
+      "pronunciation_uz": "sani",
+      "uz": "quyoshli",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "will for predictions",
+      "example_en": "It will be sunny.",
+      "example_uz": "Quyoshli bo'ladi.",
+      "collocations": "a sunny day",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U07_L04_V04",
+      "en": "cloudy",
+      "ipa": "/ˈklaʊdi/",
+      "pronunciation_uz": "klaudi",
+      "uz": "bulutli",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "will for predictions",
+      "example_en": "It will be cloudy.",
+      "example_uz": "Bulutli bo'ladi.",
+      "collocations": "a cloudy sky",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U07_L04_V05",
+      "en": "windy",
+      "ipa": "/ˈwɪndi/",
+      "pronunciation_uz": "windi",
+      "uz": "shamolli",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "will for predictions",
+      "example_en": "It will be windy.",
+      "example_uz": "Shamolli bo'ladi.",
+      "collocations": "a windy day",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U07_L04_V06",
+      "en": "snow",
+      "ipa": "/snəʊ/",
+      "pronunciation_uz": "snou",
+      "uz": "qor",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "will for predictions",
+      "example_en": "There will be snow.",
+      "example_uz": "Qor bo'ladi.",
+      "collocations": "heavy snow",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U07_L04_V07",
+      "en": "temperature",
+      "ipa": "/ˈtemprətʃə/",
+      "pronunciation_uz": "tempriche",
+      "uz": "harorat",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "will for predictions",
+      "example_en": "The temperature will drop.",
+      "example_uz": "Harorat tushadi.",
+      "collocations": "high temperature",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U07_L04_V08",
+      "en": "degrees",
+      "ipa": "/dɪˈɡriːz/",
+      "pronunciation_uz": "digriiz",
+      "uz": "daraja",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "will for predictions",
+      "example_en": "It will be 30 degrees.",
+      "example_uz": "30 daraja bo'ladi.",
+      "collocations": "ten degrees",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U07_L04_V09",
+      "en": "probably",
+      "ipa": "/ˈprɒbəbli/",
+      "pronunciation_uz": "probebli",
+      "uz": "ehtimol",
+      "part_of_speech": "adverb",
+      "level": "A2",
+      "topic": "will for predictions",
+      "example_en": "It will probably rain.",
+      "example_uz": "Ehtimol yomg'ir yog'adi.",
+      "collocations": "probably not",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U07_L04_V10",
+      "en": "definitely",
+      "ipa": "/ˈdefɪnətli/",
+      "pronunciation_uz": "definitli",
+      "uz": "albatta",
+      "part_of_speech": "adverb",
+      "level": "A2",
+      "topic": "will for predictions",
+      "example_en": "It will definitely be hot.",
+      "example_uz": "Albatta issiq bo'ladi.",
+      "collocations": "definitely not",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U07_L04_V11",
+      "en": "storm",
+      "ipa": "/stɔːm/",
+      "pronunciation_uz": "stoom",
+      "uz": "bo'ron",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "will for predictions",
+      "example_en": "A storm is coming.",
+      "example_uz": "Bo'ron kelyapti.",
+      "collocations": "a big storm",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U07_L04_V12",
+      "en": "umbrella",
+      "ipa": "/ʌmˈbrelə/",
+      "pronunciation_uz": "ambrele",
+      "uz": "soyabon",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "will for predictions",
+      "example_en": "Take an umbrella.",
+      "example_uz": "Soyabon oling.",
+      "collocations": "an umbrella",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two friends check the weather forecast for the weekend.",
+    "context_uz": "Ikki do'st dam olish kunlari ob-havo bashoratini ko'radi.",
+    "speakers": [
+      {
+        "name": "Lena",
+        "role": "friend"
+      },
+      {
+        "name": "Omar",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Lena",
+        "en": "Let's check the forecast. What will the weather be like on Saturday?",
+        "uz": "Bashoratni ko'raylik. Shanba kuni ob-havo qanday bo'ladi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Omar",
+        "en": "It will be sunny, and the temperature will be about thirty degrees.",
+        "uz": "Quyoshli bo'ladi, harorat taxminan o'ttiz daraja."
+      },
+      {
+        "line": 3,
+        "speaker": "Lena",
+        "en": "Great! And Sunday?",
+        "uz": "Ajoyib! Yakshanba-chi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Omar",
+        "en": "It will probably be cloudy and windy. I think it will rain in the evening.",
+        "uz": "Ehtimol bulutli va shamolli bo'ladi. Menimcha kechqurun yomg'ir yog'adi."
+      },
+      {
+        "line": 5,
+        "speaker": "Lena",
+        "en": "So we won't have a picnic on Sunday.",
+        "uz": "Demak yakshanba kuni piknik qilmaymiz."
+      },
+      {
+        "line": 6,
+        "speaker": "Omar",
+        "en": "No. Let's go on Saturday. It will definitely be perfect.",
+        "uz": "Yo'q. Shanba kuni boraylik. U albatta ajoyib bo'ladi."
+      }
+    ],
+    "key_expressions": [
+      "What will the weather be like?",
+      "It will probably be cloudy.",
+      "It will definitely be perfect."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What will Saturday be like?",
+        "answer": "Sunny, about thirty degrees."
+      },
+      {
+        "q": "What about Sunday?",
+        "answer": "Cloudy, windy, rain in the evening."
+      },
+      {
+        "q": "When do they go on a picnic?",
+        "answer": "On Saturday."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A2_G052",
+      "pattern": "will / won't for predictions; I think ... will; probably; definitely",
+      "explanation_uz": "Bashorat uchun will: It will rain tomorrow. People will live longer. Inkor: It won't be cold. Fikr: I think it will be sunny. I don't think it will rain. Ehtimol: It will probably snow. It will definitely be hot. Ravishlar will dan keyin, won't dan oldin: It probably won't rain.",
+      "forms": {
+        "positive": "It will be sunny. It will probably rain.",
+        "negative": "It won't be cold. I don't think it will snow.",
+        "question": "Will it rain? What will the weather be like?"
+      },
+      "examples": [
+        {
+          "en": "It will be sunny tomorrow.",
+          "uz": "Ertaga havo quyoshli bo'ladi."
+        },
+        {
+          "en": "I don't think it will rain.",
+          "uz": "Menimcha yomg'ir yog'maydi."
+        },
+        {
+          "en": "Will it be cold at the weekend?",
+          "uz": "Dam olish kunlari sovuq bo'ladimi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "It will to rain.",
+          "correct": "It will rain.",
+          "note_uz": "will + fe'l."
+        },
+        {
+          "incorrect": "I think it won't to rain.",
+          "correct": "I don't think it will rain.",
+          "note_uz": "don't think ... will."
+        },
+        {
+          "incorrect": "It probably will not rain.",
+          "correct": "It probably won't rain.",
+          "note_uz": "probably + won't."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "tomorrow / sunny / will / it / be",
+          "answer": "It will be sunny tomorrow."
+        },
+        {
+          "prompt": "rain / won't / it / probably",
+          "answer": "It probably won't rain."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Will it rain tomorrow? B: I don't think so. It will be sunny. A: Will it be hot? B: Yes, about thirty-five degrees. A: Then I won't need my umbrella.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A2_audio_p02_a.zip",
+      "file": "A2_U07_L04_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Will it rain?",
+        "options": [
+          "Maybe",
+          "Storm",
+          "Yes",
+          "No"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "don't think so."
+      },
+      {
+        "q": "Temperature?",
+        "options": [
+          "35",
+          "25",
+          "5",
+          "15"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "thirty-five."
+      },
+      {
+        "q": "Umbrella?",
+        "options": [
+          "New",
+          "Not needed",
+          "Lost",
+          "Needed"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "won't need."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "It will be sunny tomorrow.",
+        "uz": "Ertaga havo quyoshli bo'ladi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Let's check the forecast. What will the weather be like on Saturday?",
+      "It will be sunny.",
+      "It probably won't rain."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What will Saturday be like?",
+        "model_answer": "Sunny, about thirty degrees."
+      },
+      {
+        "q": "What about Sunday?",
+        "model_answer": "Cloudy, windy, rain in the evening."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: predict the weather and plan around it"
+  },
+  "reading": {
+    "title": "The Weather Forecast",
+    "text_en": "Here is the weather forecast for the week. Monday will be sunny and warm. On Tuesday it will probably be cloudy. There will be a storm on Wednesday, so take an umbrella. It won't be cold, but it will be windy. The weekend will definitely be beautiful. On Thursday it will be cooler, and it might rain in the morning. By Friday the sun will come back and the wind will stop. Remember to wear warm clothes in the evening. It will be a good week for a walk in the park.",
+    "text_uz": "Mana haftalik ob-havo bashorati. Dushanba quyoshli va iliq bo'ladi. Seshanba kuni ehtimol bulutli bo'ladi. Chorshanba kuni bo'ron bo'ladi, shuning uchun soyabon oling. Sovuq bo'lmaydi, lekin shamolli bo'ladi. Dam olish kunlari albatta chiroyli bo'ladi. Payshanba kuni havo salqinroq bo'ladi va ertalab yomg'ir yog'ishi mumkin. Juma kuni quyosh qaytadi va shamol to'xtaydi. Kechqurun issiq kiyim kiyishni unutmang. Bu hafta bog'da sayr qilish uchun yaxshi bo'ladi.",
+    "key_vocabulary": [
+      "week",
+      "storm",
+      "beautiful"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "The weekly forecast."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What will Monday be like?",
+        "answer": "Sunny and warm."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "When will there be a storm?",
+        "answer": "On Wednesday."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A2_reading_v2_p03.zip",
+      "file": "A2_U07_L04_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write a weather forecast for tomorrow (6 sentences).",
+    "model_answer": "Tomorrow will be sunny. The temperature will be twenty degrees. It will be windy in the afternoon. It probably won't rain. In the evening it will be cloudy. I think the weekend will be nice.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "It will to rain.",
+      "I think it won't to rain."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A2_U07_L04_MC1",
+        "q": "It ___ be sunny.",
+        "options": [
+          "be",
+          "is going",
+          "does",
+          "will"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "will."
+      },
+      {
+        "id": "A2_U07_L04_MC2",
+        "q": "I ___ it will rain.",
+        "options": [
+          "don't think",
+          "not think",
+          "am not think",
+          "think not"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "don't think."
+      },
+      {
+        "id": "A2_U07_L04_MC3",
+        "q": "It ___ rain.",
+        "options": [
+          "won't probably",
+          "probably won't",
+          "doesn't",
+          "won't to"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "probably won't."
+      },
+      {
+        "id": "A2_U07_L04_MC4",
+        "q": "___ it be cold?",
+        "options": [
+          "Does",
+          "Do",
+          "Will",
+          "Is"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Will."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A2_U07_L04_FB1",
+        "sentence": "It ____ be sunny.",
+        "answer": "will",
+        "explanation_uz": "will."
+      },
+      {
+        "id": "A2_U07_L04_FB2",
+        "sentence": "It ____ be cold.",
+        "answer": "won't",
+        "explanation_uz": "won't."
+      },
+      {
+        "id": "A2_U07_L04_FB3",
+        "sentence": "It ____ be hot.",
+        "answer": "definitely",
+        "explanation_uz": "definitely."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A2_U07_L04_SB1",
+        "words": [
+          "It",
+          "will",
+          "be",
+          "sunny",
+          "tomorrow",
+          "."
+        ],
+        "answer": "It will be sunny tomorrow.",
+        "explanation_uz": "will + be"
+      },
+      {
+        "id": "A2_U07_L04_SB2",
+        "words": [
+          "It",
+          "won't",
+          "rain",
+          "."
+        ],
+        "answer": "It won't rain.",
+        "explanation_uz": "won't + verb"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A2_U07_L04_TR1",
+        "direction": "en-uz",
+        "source": "It will probably rain.",
+        "answer": "Ehtimol yomg'ir yog'adi."
+      },
+      {
+        "id": "A2_U07_L04_TR2",
+        "direction": "uz-en",
+        "source": "Ertaga quyoshli bo'ladi.",
+        "answer": "It will be sunny tomorrow."
+      }
+    ],
+    "listening_task": {
+      "id": "A2_U07_L04_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "A2_U07_L04_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "A2_U07_L04_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Tomorrow will be sunny."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A2_U07_L04_RP1",
+      "scenario": "Forecast",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Predict the weather",
+      "useful_expressions": [
+        "It will ...",
+        "It won't ...",
+        "It will probably ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "made 3 predictions",
+        "used probably"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A2_U07_L04_RP2",
+      "scenario": "Plan",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Plan around weather",
+      "useful_expressions": [
+        "Will it rain?",
+        "I think ...",
+        "Let's go on ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked a question",
+        "made a plan"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "weather",
+      "forecast",
+      "sunny",
+      "cloudy",
+      "windy",
+      "snow",
+      "temperature",
+      "degrees",
+      "probably",
+      "definitely",
+      "storm",
+      "umbrella"
+    ],
+    "main_grammar": "will / won't for predictions; probably; definitely; I think ... will.",
+    "useful_expressions": [
+      "It will be sunny.",
+      "It probably won't rain.",
+      "Will it be cold?"
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

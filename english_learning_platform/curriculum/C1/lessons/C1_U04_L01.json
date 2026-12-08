@@ -1,0 +1,798 @@
+{
+  "lesson_id": "C1_U04_L01",
+  "level": "C1",
+  "unit_id": "C1_U04",
+  "lesson_number": 1,
+  "title_en": "It-Clefts",
+  "title_uz": "It-bilan ajratilgan gaplar",
+  "duration_minutes": 12,
+  "topic": "it-clefts: focusing information",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: it-clefts: focusing information",
+      "uz": "Grammatikani qo'llash: it-clefts: focusing information"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U03_L08"
+  ],
+  "communication_outcome": "You can talk and write about: it-clefts: focusing information.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U04_L01_V01",
+      "en": "focus",
+      "ipa": "/ˈfəʊkəs/",
+      "pronunciation_uz": "foukes",
+      "uz": "e'tibor markazi",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "it-clefts: focusing information",
+      "example_en": "Shift the focus.",
+      "example_uz": "E'tiborni o'zgartiring.",
+      "collocations": "main focus",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U04_L01_V02",
+      "en": "emphasise",
+      "ipa": "/ˈemfəsaɪz/",
+      "pronunciation_uz": "emfesayz",
+      "uz": "ta'kidlamoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "it-clefts: focusing information",
+      "example_en": "Emphasise the point.",
+      "example_uz": "Fikrni ta'kidlang.",
+      "collocations": "strongly emphasise",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U04_L01_V03",
+      "en": "correct",
+      "ipa": "/kəˈrekt/",
+      "pronunciation_uz": "kerekt",
+      "uz": "tuzatmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "it-clefts: focusing information",
+      "example_en": "Correct a mistake.",
+      "example_uz": "Xatoni tuzating.",
+      "collocations": "politely correct",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U04_L01_V04",
+      "en": "contrast",
+      "ipa": "/ˈkɒntrɑːst/",
+      "pronunciation_uz": "kontraast",
+      "uz": "qarama-qarshilik",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "it-clefts: focusing information",
+      "example_en": "In sharp contrast.",
+      "example_uz": "Keskin farqda.",
+      "collocations": "stark contrast",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U04_L01_V05",
+      "en": "misconception",
+      "ipa": "/ˌmɪskənˈsepʃn/",
+      "pronunciation_uz": "miskensepshn",
+      "uz": "noto'g'ri tasavvur",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "it-clefts: focusing information",
+      "example_en": "A common misconception.",
+      "example_uz": "Keng tarqalgan xato tasavvur.",
+      "collocations": "popular misconception",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U04_L01_V06",
+      "en": "culprit",
+      "ipa": "/ˈkʌlprɪt/",
+      "pronunciation_uz": "kalprit",
+      "uz": "aybdor",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "it-clefts: focusing information",
+      "example_en": "Find the culprit.",
+      "example_uz": "Aybdorni toping.",
+      "collocations": "prime culprit",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U04_L01_V07",
+      "en": "factor",
+      "ipa": "/ˈfæktə/",
+      "pronunciation_uz": "fekte",
+      "uz": "omil",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "it-clefts: focusing information",
+      "example_en": "A key factor.",
+      "example_uz": "Asosiy omil.",
+      "collocations": "deciding factor",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U04_L01_V08",
+      "en": "reputation",
+      "ipa": "/ˌrepjuˈteɪʃn/",
+      "pronunciation_uz": "repyuteyshn",
+      "uz": "obro'",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "it-clefts: focusing information",
+      "example_en": "A strong reputation.",
+      "example_uz": "Mustahkam obro'.",
+      "collocations": "damage a reputation",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U04_L01_V09",
+      "en": "collapse",
+      "ipa": "/kəˈlæps/",
+      "pronunciation_uz": "kelaps",
+      "uz": "qulamoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "it-clefts: focusing information",
+      "example_en": "The firm collapsed.",
+      "example_uz": "Firma qulab tushdi.",
+      "collocations": "financial collapse",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U04_L01_V10",
+      "en": "blame",
+      "ipa": "/bleɪm/",
+      "pronunciation_uz": "bleym",
+      "uz": "ayblamoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "it-clefts: focusing information",
+      "example_en": "Blame the weather.",
+      "example_uz": "Ob-havoni ayblang.",
+      "collocations": "unfairly blame",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U04_L01_V11",
+      "en": "underlying",
+      "ipa": "/ˌʌndəˈlaɪɪŋ/",
+      "pronunciation_uz": "andelaying",
+      "uz": "asosiy, yashirin",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "it-clefts: focusing information",
+      "example_en": "Underlying cause.",
+      "example_uz": "Asosiy sabab.",
+      "collocations": "underlying problem",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U04_L01_V12",
+      "en": "negligence",
+      "ipa": "/ˈneɡlɪdʒəns/",
+      "pronunciation_uz": "negledjens",
+      "uz": "beparvolik",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "it-clefts: focusing information",
+      "example_en": "Gross negligence.",
+      "example_uz": "Qo'pol beparvolik.",
+      "collocations": "through negligence",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U04_L01_V13",
+      "en": "verdict",
+      "ipa": "/ˈvɜːdɪkt/",
+      "pronunciation_uz": "veedikt",
+      "uz": "hukm",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "it-clefts: focusing information",
+      "example_en": "The jury's verdict.",
+      "example_uz": "Hakamlar hukmi.",
+      "collocations": "reach a verdict",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U04_L01_V14",
+      "en": "attribute",
+      "ipa": "/əˈtrɪbjuːt/",
+      "pronunciation_uz": "etribyuut",
+      "uz": "bog'lamoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "it-clefts: focusing information",
+      "example_en": "Attribute success to luck.",
+      "example_uz": "Muvaffaqiyatni omadga bog'lang.",
+      "collocations": "attribute to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two analysts discuss why a firm failed.",
+    "context_uz": "Ikki tahlilchi firma nega qulaganini muhokama qiladi.",
+    "speakers": [
+      {
+        "name": "Isa",
+        "role": "analyst"
+      },
+      {
+        "name": "Joe",
+        "role": "analyst"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Joe",
+        "en": "Everyone blames the price for the collapse.",
+        "uz": "Hamma qulash uchun narxni ayblaydi."
+      },
+      {
+        "line": 2,
+        "speaker": "Isa",
+        "en": "Actually, it wasn't the price that caused it.",
+        "uz": "Aslida buni narx keltirib chiqarmagan."
+      },
+      {
+        "line": 3,
+        "speaker": "Joe",
+        "en": "Then who was the culprit?",
+        "uz": "Unda aybdor kim?"
+      },
+      {
+        "line": 4,
+        "speaker": "Isa",
+        "en": "It was poor management that undermined the firm.",
+        "uz": "Firmani zaiflashtirgan yomon boshqaruv edi."
+      },
+      {
+        "line": 5,
+        "speaker": "Joe",
+        "en": "And when did it start?",
+        "uz": "Va bu qachon boshlandi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Isa",
+        "en": "It was in 2019 that the first warning signs appeared.",
+        "uz": "Birinchi ogohlantiruvchi belgilar 2019-yilda paydo bo'ldi."
+      }
+    ],
+    "key_expressions": [
+      "Everyone blames the price for the collapse.",
+      "Then who was the culprit?",
+      "And when did it start?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What do people blame?",
+        "answer": "The price."
+      },
+      {
+        "q": "What really caused it?",
+        "answer": "Poor management."
+      },
+      {
+        "q": "When did warning signs appear?",
+        "answer": "2019."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G569",
+      "pattern": "it-cleft sentences: It was + focus + that/who + clause; contrastive focus and correcting information",
+      "explanation_uz": "It-cleft: It + be + ta'kidlangan element + that/who + qolgan qism. It was Maria who solved it. It was in 2019 that the firm collapsed. It is not X but Y that... Maqsad: ma'lumotni ta'kidlash, xatoni tuzatish, qarama-qarshilik.",
+      "forms": {
+        "positive": "It was Maria who solved the problem.",
+        "negative": "It wasn't the price that put customers off.",
+        "question": "Was it the cost that mattered most?"
+      },
+      "examples": [
+        {
+          "en": "It was Maria who solved the problem.",
+          "uz": "Muammoni hal qilgan Mariya edi."
+        },
+        {
+          "en": "It was in 2019 that the firm collapsed.",
+          "uz": "Firma 2019-yilda qulagan edi."
+        },
+        {
+          "en": "It isn't the salary but the culture that matters.",
+          "uz": "Muhimi maosh emas, madaniyat."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "It was Maria solved it.",
+          "correct": "It was Maria who solved it.",
+          "note_uz": "who."
+        },
+        {
+          "incorrect": "It is the price what matters.",
+          "correct": "It is the price that matters.",
+          "note_uz": "that."
+        },
+        {
+          "incorrect": "It was in 2019 the firm collapsed.",
+          "correct": "It was in 2019 that the firm collapsed.",
+          "note_uz": "that."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "was / it / who / maria / solved / it",
+          "answer": "it was maria who solved it"
+        },
+        {
+          "prompt": "2019 / was / it / in / that / collapsed / firm / the",
+          "answer": "it was in 2019 that the firm collapsed"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Actually, it wasn't the price that caused it. It was poor management that undermined the firm. It was in 2019 that the first warning signs appeared.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p01_c.zip",
+      "file": "C1_U04_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Blamed?",
+        "options": [
+          "Price",
+          "Music",
+          "Sport",
+          "Weather"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "price."
+      },
+      {
+        "q": "Real cause?",
+        "options": [
+          "Luck",
+          "Poor management",
+          "Rain",
+          "Fashion"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "management."
+      },
+      {
+        "q": "Year?",
+        "options": [
+          "2030",
+          "2001",
+          "2019",
+          "1999"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "2019."
+      },
+      {
+        "q": "Isa says?",
+        "options": [
+          "Maybe",
+          "It was the price",
+          "Nothing",
+          "It wasn't the price"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "correction."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "It was Maria who solved the problem.",
+        "uz": "Muammoni hal qilgan Mariya edi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Everyone blames the price for the collapse.",
+      "It was ... who ...",
+      "It was ... that ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What do people blame?",
+        "model_answer": "The price."
+      },
+      {
+        "q": "What really caused it?",
+        "model_answer": "Poor management."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: focus information with it-clefts"
+  },
+  "reading": {
+    "title": "Putting Information in Focus",
+    "text_en": "The it-cleft is a versatile device for foregrounding a single element. Rather than saying poor management undermined the firm, a speaker may say it was poor management that undermined the firm, thereby implying that other explanations are mistaken. Clefts are especially effective for correcting misconceptions: it wasn't the price but the quality that drove customers away. The focused element can be a person, time, place or reason, introduced by that or, for people, who. A related structure, the pseudo-cleft, performs a similar function. What the committee overlooked was the long-term cost. Both devices allow a writer to control which information receives the greatest weight, and they are therefore valuable tools for argumentation as well as for narrative.",
+    "text_uz": "It-cleft bitta elementni oldinga chiqarishning ko'p qirrali vositasi. Poor management undermined the firm deyish o'rniga, so'zlovchi it was poor management that undermined the firm deyishi mumkin, bu boshqa izohlar noto'g'ri ekanini bildiradi. Cleft ayniqsa noto'g'ri tasavvurlarni tuzatishda samarali: it wasn't the price but the quality that drove customers away. Ta'kidlangan element shaxs, vaqt, joy yoki sabab bo'lishi mumkin va that yoki, shaxs uchun, who bilan kiritiladi. Unga o'xshash qurilma, psevdo-klef, shunga o'xshash vazifani bajaradi. Qo'mita e'tibordan chetda qoldirgan narsa uzoq muddatli xarajat edi. Ikkala vosita ham yozuvchiga qaysi ma'lumot eng katta vazn olishini boshqarishga imkon beradi, shuning uchun ular dalillash uchun ham, hikoya uchun ham qimmatli vositalardir.",
+    "key_vocabulary": [
+      "versatile",
+      "misconceptions",
+      "foregrounding"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Putting information in focus."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does the it-cleft do?",
+        "answer": "Foregrounds one element."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What is it effective for?",
+        "answer": "Correcting misconceptions."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p02.zip",
+      "file": "C1_U04_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 5 it-cleft sentences correcting or emphasising information.",
+    "model_answer": "It was Maria who solved it. It wasn't the price but the quality that mattered. It was in 2019 that it began. It is trust that builds brands. It was here that we met.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "It was Maria solved it.",
+      "It is the price what matters."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U04_L01_MC1",
+        "q": "It was Maria ___ solved the problem.",
+        "options": [
+          "who",
+          "whom",
+          "which to",
+          "what"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "who."
+      },
+      {
+        "id": "C1_U04_L01_MC2",
+        "q": "It was in 2019 ___ the firm collapsed.",
+        "options": [
+          "when that",
+          "that",
+          "which",
+          "what"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "that."
+      },
+      {
+        "id": "C1_U04_L01_MC3",
+        "q": "It isn't the price ___ the quality.",
+        "options": [
+          "and",
+          "or",
+          "but",
+          "than"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "not X but Y."
+      },
+      {
+        "id": "C1_U04_L01_MC4",
+        "q": "It was trust ___ mattered.",
+        "options": [
+          "where it",
+          "how",
+          "what",
+          "that"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "that."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U04_L01_FB1",
+        "sentence": "It was Maria ____ solved it. (who)",
+        "answer": "who",
+        "explanation_uz": "who."
+      },
+      {
+        "id": "C1_U04_L01_FB2",
+        "sentence": "It was in 2019 ____ it began. (that)",
+        "answer": "that",
+        "explanation_uz": "that."
+      },
+      {
+        "id": "C1_U04_L01_FB3",
+        "sentence": "It isn't price ____ quality. (but)",
+        "answer": "but",
+        "explanation_uz": "but."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U04_L01_SB1",
+        "words": [
+          "It",
+          "was",
+          "Maria",
+          "who",
+          "solved",
+          "it",
+          "."
+        ],
+        "answer": "It was Maria who solved it.",
+        "explanation_uz": "it-cleft"
+      },
+      {
+        "id": "C1_U04_L01_SB2",
+        "words": [
+          "It",
+          "was",
+          "in",
+          "2019",
+          "that",
+          "the",
+          "firm",
+          "collapsed",
+          "."
+        ],
+        "answer": "It was in 2019 that the firm collapsed.",
+        "explanation_uz": "time focus"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U04_L01_TR1",
+        "direction": "en-uz",
+        "source": "It wasn't the price that caused it.",
+        "answer": "Buni narx keltirib chiqarmagan."
+      },
+      {
+        "id": "C1_U04_L01_TR2",
+        "direction": "uz-en",
+        "source": "Muammoni hal qilgan Mariya edi.",
+        "answer": "It was Maria who solved the problem."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U04_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U04_L01_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U04_L01_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "It was Maria who solved it."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U04_L01_RP1",
+      "scenario": "Analysis",
+      "ai_role": "Analyst",
+      "learner_role": "You",
+      "goal": "Correct a misconception",
+      "useful_expressions": [
+        "it wasn't",
+        "it was",
+        "that"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U04_L01_RP2",
+      "scenario": "Analysis",
+      "ai_role": "Colleague",
+      "learner_role": "You",
+      "goal": "Ask for details",
+      "useful_expressions": [
+        "who was it",
+        "when was it",
+        "why was it"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 questions",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "focus",
+      "emphasise",
+      "correct",
+      "contrast",
+      "misconception",
+      "culprit",
+      "factor",
+      "reputation",
+      "collapse",
+      "blame",
+      "underlying",
+      "negligence",
+      "verdict",
+      "attribute"
+    ],
+    "main_grammar": "it-clefts for focus.",
+    "useful_expressions": [
+      "It was ... who ...",
+      "It was ... that ...",
+      "It wasn't ... but ... that ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

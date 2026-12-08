@@ -1,0 +1,760 @@
+{
+  "lesson_id": "C1_U13_L02",
+  "level": "C1",
+  "unit_id": "C1_U13",
+  "lesson_number": 2,
+  "title_en": "Describing Trends",
+  "title_uz": "Tendensiyalarni tasvirlash",
+  "duration_minutes": 12,
+  "topic": "describing data and trends",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: describing data and trends",
+      "uz": "Grammatikani qo'llash: describing data and trends"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U13_L01"
+  ],
+  "communication_outcome": "You can talk and write about: describing data and trends.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U13_L02_V01",
+      "en": "trend",
+      "ipa": "/trend/",
+      "pronunciation_uz": "trend",
+      "uz": "tendensiya",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "describing data and trends",
+      "example_en": "An upward trend.",
+      "example_uz": "O'sish tendensiyasi.",
+      "collocations": "reverse a trend",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L02_V02",
+      "en": "surge",
+      "ipa": "/sɜːdʒ/",
+      "pronunciation_uz": "seej",
+      "uz": "keskin o'sish",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "describing data and trends",
+      "example_en": "A surge in demand.",
+      "example_uz": "Talabning keskin o'sishi.",
+      "collocations": "a sudden surge",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L02_V03",
+      "en": "plummet",
+      "ipa": "/ˈplʌmɪt/",
+      "pronunciation_uz": "plamit",
+      "uz": "keskin tushmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "describing data and trends",
+      "example_en": "Prices plummeted.",
+      "example_uz": "Narxlar keskin tushdi.",
+      "collocations": "plummet by",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L02_V04",
+      "en": "level off",
+      "ipa": "/ˈlevl ɒf/",
+      "pronunciation_uz": "levl of",
+      "uz": "barqarorlashmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "describing data and trends",
+      "example_en": "Growth levelled off.",
+      "example_uz": "O'sish barqarorlashdi.",
+      "collocations": "level off at",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L02_V05",
+      "en": "fluctuate",
+      "ipa": "/ˈflʌktʃueɪt/",
+      "pronunciation_uz": "flakchueyt",
+      "uz": "tebranmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "describing data and trends",
+      "example_en": "Figures fluctuate.",
+      "example_uz": "Raqamlar tebranadi.",
+      "collocations": "fluctuate wildly",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L02_V06",
+      "en": "peak",
+      "ipa": "/piːk/",
+      "pronunciation_uz": "piik",
+      "uz": "cho'qqiga chiqmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "describing data and trends",
+      "example_en": "Sales peaked in May.",
+      "example_uz": "Savdo mayda cho'qqiga chiqdi.",
+      "collocations": "peak at",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L02_V07",
+      "en": "steadily",
+      "ipa": "/ˈstedɪli/",
+      "pronunciation_uz": "stedili",
+      "uz": "barqaror",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "describing data and trends",
+      "example_en": "Grew steadily.",
+      "example_uz": "Barqaror o'sdi.",
+      "collocations": "rise steadily",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L02_V08",
+      "en": "sharply",
+      "ipa": "/ˈʃɑːpli/",
+      "pronunciation_uz": "shaapli",
+      "uz": "keskin",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "describing data and trends",
+      "example_en": "Fell sharply.",
+      "example_uz": "Keskin tushdi.",
+      "collocations": "rise sharply",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L02_V09",
+      "en": "gradual",
+      "ipa": "/ˈɡrædʒuəl/",
+      "pronunciation_uz": "gradjuel",
+      "uz": "asta-sekin",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "describing data and trends",
+      "example_en": "A gradual shift.",
+      "example_uz": "Asta-sekin o'zgarish.",
+      "collocations": "gradual increase",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L02_V10",
+      "en": "slump",
+      "ipa": "/slʌmp/",
+      "pronunciation_uz": "slamp",
+      "uz": "pasayish",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "describing data and trends",
+      "example_en": "A slump in sales.",
+      "example_uz": "Savdoning pasayishi.",
+      "collocations": "economic slump",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L02_V11",
+      "en": "rebound",
+      "ipa": "/rɪˈbaʊnd/",
+      "pronunciation_uz": "ribaund",
+      "uz": "qayta ko'tarilmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "describing data and trends",
+      "example_en": "Prices rebounded.",
+      "example_uz": "Narxlar qayta ko'tarildi.",
+      "collocations": "rebound strongly",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L02_V12",
+      "en": "plateau",
+      "ipa": "/ˈplætəʊ/",
+      "pronunciation_uz": "platou",
+      "uz": "barqaror daraja",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "describing data and trends",
+      "example_en": "Reach a plateau.",
+      "example_uz": "Barqaror darajaga yetmoq.",
+      "collocations": "hit a plateau",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two analysts describe a sales chart.",
+    "context_uz": "Ikki tahlilchi savdo grafigini tasvirlaydi.",
+    "speakers": [
+      {
+        "name": "Rina",
+        "role": "analyst"
+      },
+      {
+        "name": "Tomas",
+        "role": "analyst"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Rina",
+        "en": "Sales rose steadily until June.",
+        "uz": "Savdo iyungacha barqaror oshdi."
+      },
+      {
+        "line": 2,
+        "speaker": "Tomas",
+        "en": "Then they peaked at two million and plummeted.",
+        "uz": "So'ng ikki millionda cho'qqiga chiqdi va keskin tushdi."
+      },
+      {
+        "line": 3,
+        "speaker": "Rina",
+        "en": "After the slump, figures fluctuated for months.",
+        "uz": "Pasayishdan keyin raqamlar oylar davomida tebrandi."
+      },
+      {
+        "line": 4,
+        "speaker": "Tomas",
+        "en": "They rebounded sharply in November.",
+        "uz": "Noyabrda keskin qayta ko'tarildi."
+      },
+      {
+        "line": 5,
+        "speaker": "Rina",
+        "en": "And by year-end they levelled off at 1.5 million.",
+        "uz": "Va yil oxirida 1,5 millionda barqarorlashdi."
+      },
+      {
+        "line": 6,
+        "speaker": "Tomas",
+        "en": "So the overall trend is a gradual recovery.",
+        "uz": "Demak, umumiy tendensiya asta-sekin tiklanish."
+      }
+    ],
+    "key_expressions": [
+      "Sales rose steadily until June.",
+      "After the slump, figures fluctuated for months.",
+      "And by year-end they levelled off at 1.5 million."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "When did sales peak?",
+        "answer": "June."
+      },
+      {
+        "q": "What happened after the slump?",
+        "answer": "Fluctuation."
+      },
+      {
+        "q": "Where did they level off?",
+        "answer": "1.5 million."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G642",
+      "pattern": "describing graphs and trends: rise sharply, climb steadily, plummet, level off, fluctuate, peak at; adverbs of degree and speed",
+      "explanation_uz": "Fe'l + ravish: rose sharply, fell steadily, fluctuated wildly. Ot: a sharp rise, a gradual decline. Plateau, peak at, reach a low of, level off. Davr: between 2010 and 2020, over the period.",
+      "forms": {
+        "positive": "Sales rose sharply in 2020.",
+        "negative": "Prices did not change over the period.",
+        "question": "When did output peak?"
+      },
+      "examples": [
+        {
+          "en": "Sales rose sharply in 2020.",
+          "uz": "Savdo 2020 yilda keskin oshdi."
+        },
+        {
+          "en": "Output levelled off after June.",
+          "uz": "Ishlab chiqarish iyundan keyin barqarorlashdi."
+        },
+        {
+          "en": "There was a gradual decline in demand.",
+          "uz": "Talabda asta-sekin pasayish bo'ldi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Sales rose sharp.",
+          "correct": "Sales rose sharply.",
+          "note_uz": "ravish."
+        },
+        {
+          "incorrect": "A gradually decline.",
+          "correct": "A gradual decline.",
+          "note_uz": "sifat."
+        },
+        {
+          "incorrect": "It peaked in 5 million.",
+          "correct": "It peaked at 5 million.",
+          "note_uz": "at."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "rose / sharply / sales / in / 2020",
+          "answer": "sales rose sharply in 2020"
+        },
+        {
+          "prompt": "levelled / output / off / after / June",
+          "answer": "output levelled off after june"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Then they peaked at two million and plummeted. They rebounded sharply in November. So the overall trend is a gradual recovery.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p03_c.zip",
+      "file": "C1_U13_L02_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Until June?",
+        "options": [
+          "Fell",
+          "Vanished",
+          "Stayed",
+          "Rose steadily"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "steadily."
+      },
+      {
+        "q": "Peak?",
+        "options": [
+          "Two million",
+          "Ten",
+          "One",
+          "Zero"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "two million."
+      },
+      {
+        "q": "November?",
+        "options": [
+          "Stopped",
+          "Rebounded",
+          "Fell",
+          "Left"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "rebound."
+      },
+      {
+        "q": "Trend?",
+        "options": [
+          "Silence",
+          "Boom",
+          "Gradual recovery",
+          "Collapse"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "recovery."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Sales rose sharply in 2020.",
+        "uz": "Savdo 2020 yilda keskin oshdi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Sales rose steadily until June.",
+      "... rose sharply",
+      "... peaked at ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "When did sales peak?",
+        "model_answer": "June."
+      },
+      {
+        "q": "What happened after the slump?",
+        "model_answer": "Fluctuation."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: describe a chart"
+  },
+  "reading": {
+    "title": "Reading a Graph in Words",
+    "text_en": "Describing a trend needs a verb of movement, an adverb or adjective of degree and a time frame. Sales rose sharply in 2020 and a sharp rise in sales both express the same fact in different grammar. Verbs such as plummet, surge and level off carry degree and direction in a single word, while peak at and reach a low of locate specific points. Fluctuate describes repeated change with no clear direction. A well-written description also compares the main trends instead of listing every figure, so that the reader grasps the overall pattern at once. For example, you might note that exports recovered gradually after a brief slump, whereas imports remained fairly stable throughout the period. Choosing the right verb for each movement is what makes the difference between a flat summary and an insightful analysis.",
+    "text_uz": "Tendensiyani tasvirlash uchun harakat fe'li, daraja ravishi yoki sifati va vaqt oralig'i kerak. Sales rose sharply in 2020 va a sharp rise in sales bir xil faktni turli grammatika bilan ifodalaydi. Plummet, surge va level off kabi fe'llar yo'nalish va darajani bitta so'zda beradi, peak at va reach a low of aniq nuqtalarni ko'rsatadi. Fluctuate aniq yo'nalishsiz takroriy o'zgarishni tasvirlaydi. Yaxshi yozilgan tavsif har bir raqamni sanab o'tish o'rniga asosiy tendensiyalarni ham solishtiradi, shunda o'quvchi umumiy manzarani birdaniga tushunadi. Masalan, qisqa pasayishdan keyin eksport asta-sekin tiklandi, import esa butun davr mobaynida ancha barqaror qoldi deb ta'kidlashingiz mumkin. Har bir harakat uchun to'g'ri fe'lni tanlash quruq xulosa bilan chuqur tahlil o'rtasidagi farqni belgilaydi.",
+    "key_vocabulary": [
+      "movement",
+      "degree",
+      "direction"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Reading a graph in words."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does a trend description need?",
+        "answer": "A verb, a degree word and a time frame."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What does fluctuate describe?",
+        "answer": "Repeated change."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p08.zip",
+      "file": "C1_U13_L02_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Describe a line chart in 5 sentences.",
+    "model_answer": "Sales rose steadily until June. They peaked at two million. Then they plummeted. Figures fluctuated for months. Finally they levelled off at 1.5 million.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "Sales rose sharp.",
+      "A gradually decline."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U13_L02_MC1",
+        "q": "Sales rose ___.",
+        "options": [
+          "sharp",
+          "sharpness",
+          "sharpen",
+          "sharply"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "adverb."
+      },
+      {
+        "id": "C1_U13_L02_MC2",
+        "q": "It peaked ___ two million.",
+        "options": [
+          "at",
+          "by",
+          "on",
+          "in"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "peak at."
+      },
+      {
+        "id": "C1_U13_L02_MC3",
+        "q": "Growth ___ off in May.",
+        "options": [
+          "level",
+          "levelled",
+          "levelling to",
+          "leveled up"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "levelled off."
+      },
+      {
+        "id": "C1_U13_L02_MC4",
+        "q": "There was a ___ decline.",
+        "options": [
+          "gradually",
+          "grade",
+          "gradual",
+          "gradualness"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "adjective."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U13_L02_FB1",
+        "sentence": "Sales rose ____. (sharply)",
+        "answer": "sharply",
+        "explanation_uz": "sharply."
+      },
+      {
+        "id": "C1_U13_L02_FB2",
+        "sentence": "It peaked ____ two million. (at)",
+        "answer": "at",
+        "explanation_uz": "at."
+      },
+      {
+        "id": "C1_U13_L02_FB3",
+        "sentence": "Growth ____ off. (levelled)",
+        "answer": "levelled",
+        "explanation_uz": "levelled."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U13_L02_SB1",
+        "words": [
+          "Sales",
+          "rose",
+          "sharply",
+          "in",
+          "2020",
+          "."
+        ],
+        "answer": "Sales rose sharply in 2020.",
+        "explanation_uz": "trend"
+      },
+      {
+        "id": "C1_U13_L02_SB2",
+        "words": [
+          "It",
+          "peaked",
+          "at",
+          "two",
+          "million",
+          "."
+        ],
+        "answer": "It peaked at two million.",
+        "explanation_uz": "peak"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U13_L02_TR1",
+        "direction": "en-uz",
+        "source": "Output levelled off after June.",
+        "answer": "Ishlab chiqarish iyundan keyin barqarorlashdi."
+      },
+      {
+        "id": "C1_U13_L02_TR2",
+        "direction": "uz-en",
+        "source": "Savdo keskin oshdi.",
+        "answer": "Sales rose sharply."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U13_L02_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U13_L02_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U13_L02_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Sales rose steadily until June."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U13_L02_RP1",
+      "scenario": "Data",
+      "ai_role": "Analyst",
+      "learner_role": "You",
+      "goal": "Describe a chart",
+      "useful_expressions": [
+        "rose steadily",
+        "peaked at",
+        "levelled off"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "precise"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U13_L02_RP2",
+      "scenario": "Data",
+      "ai_role": "Colleague",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "rebounded",
+        "the overall trend",
+        "fluctuated"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "analytic"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "trend",
+      "surge",
+      "plummet",
+      "level off",
+      "fluctuate",
+      "peak",
+      "steadily",
+      "sharply",
+      "gradual",
+      "slump",
+      "rebound",
+      "plateau"
+    ],
+    "main_grammar": "describing trends.",
+    "useful_expressions": [
+      "... rose sharply",
+      "... peaked at ...",
+      "... levelled off ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

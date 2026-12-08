@@ -1,0 +1,747 @@
+{
+  "lesson_id": "A2_U04_L05",
+  "level": "A2",
+  "unit_id": "A2_U04",
+  "lesson_number": 5,
+  "title_en": "It Tastes Delicious",
+  "title_uz": "Mazasi ajoyib",
+  "duration_minutes": 12,
+  "topic": "Describing food",
+  "learning_objectives": [
+    {
+      "en": "Review and use: describing food",
+      "uz": "Takrorlash va qo'llash: describing food"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your A1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "A2_U04_L04"
+  ],
+  "communication_outcome": "You can handle a real-life situation: describing food.",
+  "vocabulary": [
+    {
+      "vocab_id": "A2_U04_L05_V01",
+      "en": "taste",
+      "ipa": "/teɪst/",
+      "pronunciation_uz": "teyst",
+      "uz": "ta'mi bor",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Describing food",
+      "example_en": "It tastes delicious.",
+      "example_uz": "Mazasi ajoyib.",
+      "collocations": "taste good",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U04_L05_V02",
+      "en": "smell",
+      "ipa": "/smel/",
+      "pronunciation_uz": "smel",
+      "uz": "hidi bor",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Describing food",
+      "example_en": "It smells wonderful.",
+      "example_uz": "Hidi ajoyib.",
+      "collocations": "smell nice",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U04_L05_V03",
+      "en": "salty",
+      "ipa": "/ˈsɔːlti/",
+      "pronunciation_uz": "soolti",
+      "uz": "sho'r",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Describing food",
+      "example_en": "The soup is salty.",
+      "example_uz": "Sho'rva sho'r.",
+      "collocations": "too salty",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U04_L05_V04",
+      "en": "sweet",
+      "ipa": "/swiːt/",
+      "pronunciation_uz": "swiit",
+      "uz": "shirin",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Describing food",
+      "example_en": "The tea is sweet.",
+      "example_uz": "Choy shirin.",
+      "collocations": "sweet tea",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U04_L05_V05",
+      "en": "spicy",
+      "ipa": "/ˈspaɪsi/",
+      "pronunciation_uz": "spaysi",
+      "uz": "achchiq",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Describing food",
+      "example_en": "I like spicy food.",
+      "example_uz": "Men achchiq ovqatni yoqtiraman.",
+      "collocations": "spicy sauce",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U04_L05_V06",
+      "en": "sour",
+      "ipa": "/ˈsaʊə/",
+      "pronunciation_uz": "saue",
+      "uz": "nordon",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Describing food",
+      "example_en": "The lemon is sour.",
+      "example_uz": "Limon nordon.",
+      "collocations": "sour milk",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U04_L05_V07",
+      "en": "fresh",
+      "ipa": "/freʃ/",
+      "pronunciation_uz": "fresh",
+      "uz": "yangi, toza",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Describing food",
+      "example_en": "The bread is fresh.",
+      "example_uz": "Non yangi.",
+      "collocations": "fresh fruit",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U04_L05_V08",
+      "en": "hot",
+      "ipa": "/hɒt/",
+      "pronunciation_uz": "xot",
+      "uz": "issiq",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Describing food",
+      "example_en": "The soup is hot.",
+      "example_uz": "Sho'rva issiq.",
+      "collocations": "hot tea",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U04_L05_V09",
+      "en": "cold",
+      "ipa": "/kəʊld/",
+      "pronunciation_uz": "kould",
+      "uz": "sovuq",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Describing food",
+      "example_en": "The juice is cold.",
+      "example_uz": "Sharbat sovuq.",
+      "collocations": "cold water",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U04_L05_V10",
+      "en": "bitter",
+      "ipa": "/ˈbɪtə/",
+      "pronunciation_uz": "bite",
+      "uz": "achchiq (taxir)",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Describing food",
+      "example_en": "Coffee is bitter.",
+      "example_uz": "Qahva taxir.",
+      "collocations": "bitter taste",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U04_L05_V11",
+      "en": "raw",
+      "ipa": "/rɔː/",
+      "pronunciation_uz": "roo",
+      "uz": "xom",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Describing food",
+      "example_en": "Don't eat raw meat.",
+      "example_uz": "Xom go'sht yemang.",
+      "collocations": "raw vegetables",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U04_L05_V12",
+      "en": "flavour",
+      "ipa": "/ˈfleɪvə/",
+      "pronunciation_uz": "fleyve",
+      "uz": "mazasi",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Describing food",
+      "example_en": "I like this flavour.",
+      "example_uz": "Bu mazani yoqtiraman.",
+      "collocations": "a strong flavour",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Friends taste a new dish at dinner.",
+    "context_uz": "Do'stlar kechki ovqatda yangi taomni tatib ko'radi.",
+    "speakers": [
+      {
+        "name": "Dana",
+        "role": "host"
+      },
+      {
+        "name": "Karl",
+        "role": "guest"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Dana",
+        "en": "Try the soup, Karl. How does it taste?",
+        "uz": "Sho'rvani tatib ko'ring, Karl. Mazasi qanday?"
+      },
+      {
+        "line": 2,
+        "speaker": "Karl",
+        "en": "It smells wonderful, but it's a bit too salty for me.",
+        "uz": "Hidi ajoyib, lekin men uchun biroz sho'r."
+      },
+      {
+        "line": 3,
+        "speaker": "Dana",
+        "en": "Oh, sorry. Is the salad better?",
+        "uz": "Voy, kechirasiz. Salat yaxshiroqmi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Karl",
+        "en": "Yes, it tastes fresh. But it isn't spicy enough.",
+        "uz": "Ha, yangi ta'mli. Lekin yetarlicha achchiq emas."
+      },
+      {
+        "line": 5,
+        "speaker": "Dana",
+        "en": "Try some sauce. It's hot and sour.",
+        "uz": "Sousdan tatib ko'ring. U achchiq va nordon."
+      },
+      {
+        "line": 6,
+        "speaker": "Karl",
+        "en": "Mmm, now it tastes delicious. Thank you!",
+        "uz": "Mmm, endi mazasi ajoyib. Rahmat!"
+      }
+    ],
+    "key_expressions": [
+      "How does it taste?",
+      "It's too salty.",
+      "It isn't spicy enough."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is wrong with the soup?",
+        "answer": "It's too salty."
+      },
+      {
+        "q": "What does Karl say about the salad?",
+        "answer": "Fresh but not spicy enough."
+      },
+      {
+        "q": "What does he think of the sauce?",
+        "answer": "It tastes delicious."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A2_G029",
+      "pattern": "taste / smell / look + adjective; too + adjective; not ... enough; adjectives for food",
+      "explanation_uz": "Ta'm va hid: It tastes delicious. It smells wonderful. It looks good. Taste/smell/look dan keyin sifat keladi (ravish emas): It tastes good (well emas). Too + sifat: too salty, too spicy. Sifat + enough: not sweet enough. Taom sifatlari: salty, sweet, spicy, sour, bitter, fresh.",
+      "forms": {
+        "positive": "It tastes delicious. The soup is too salty.",
+        "negative": "It isn't sweet enough. It doesn't taste good.",
+        "question": "How does it taste? Is it spicy?"
+      },
+      "examples": [
+        {
+          "en": "The soup tastes too salty.",
+          "uz": "Sho'rva juda sho'r."
+        },
+        {
+          "en": "It smells wonderful.",
+          "uz": "Hidi ajoyib."
+        },
+        {
+          "en": "The tea isn't sweet enough.",
+          "uz": "Choy yetarlicha shirin emas."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "It tastes well.",
+          "correct": "It tastes good.",
+          "note_uz": "taste + sifat."
+        },
+        {
+          "incorrect": "It is salty too much.",
+          "correct": "It is too salty.",
+          "note_uz": "too + sifat."
+        },
+        {
+          "incorrect": "The cake isn't enough sweet.",
+          "correct": "The cake isn't sweet enough.",
+          "note_uz": "sifat + enough."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "tastes / it / delicious",
+          "answer": "It tastes delicious."
+        },
+        {
+          "prompt": "too / is / soup / the / salty",
+          "answer": "The soup is too salty."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: How's your tea? B: It's too sweet. A: Do you want some lemon? B: Yes, please. It will taste better. A: And the cake? B: It looks good, but it isn't fresh.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A2_audio_p01.zip",
+      "file": "A2_U04_L05_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "How is the tea?",
+        "options": [
+          "Too bitter",
+          "Too sweet",
+          "Cold",
+          "Perfect"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "too sweet."
+      },
+      {
+        "q": "What does B want?",
+        "options": [
+          "Honey",
+          "Sugar",
+          "Lemon",
+          "Milk"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "lemon."
+      },
+      {
+        "q": "The cake is...",
+        "options": [
+          "Too hot",
+          "Delicious",
+          "Sour",
+          "Not fresh"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "isn't fresh."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "The soup tastes too salty.",
+        "uz": "Sho'rva juda sho'r."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Try the soup, Karl. How does it taste?",
+      "How does it taste?",
+      "It's too salty."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What is wrong with the soup?",
+        "model_answer": "It's too salty."
+      },
+      {
+        "q": "What does Karl say about the salad?",
+        "model_answer": "Fresh but not spicy enough."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: describe how food tastes and smells"
+  },
+  "reading": {
+    "title": "Street Food",
+    "text_en": "Street food in my city smells wonderful. The bread is always fresh and the kebabs taste delicious. Some sauces are too spicy for me, but my brother loves them. The tea is hot and sweet. I think it's the best food, and it isn't expensive. In the evening many people stand in line at my favourite stall. The seller is always smiling, and he gives every customer a small piece of bread for free.",
+    "text_uz": "Mening shahrimdagi ko'cha ovqati hidi ajoyib. Non doim yangi va kabob mazali. Ba'zi souslar men uchun juda achchiq, lekin akam ularni yaxshi ko'radi. Choy issiq va shirin. Menimcha bu eng yaxshi ovqat va qimmat emas. Kechqurun ko'p odamlar mening sevimli peshtaxtamda navbatda turadi. Sotuvchi doim jilmayib turadi va har bir xaridorga bir bo'lak non bepul beradi.",
+    "key_vocabulary": [
+      "street food",
+      "kebab",
+      "sauce"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Street food."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "How does the bread taste?",
+        "answer": "Fresh."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Which sauces are too spicy?",
+        "answer": "Some of them."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A2_reading_v2_p02.zip",
+      "file": "A2_U04_L05_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Describe a dish you like (6 sentences with taste/smell/look).",
+    "model_answer": "My mother's plov smells wonderful. It looks colourful. It tastes delicious. It isn't too salty. It's hot. I always eat a lot.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "It tastes well.",
+      "It is salty too much."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A2_U04_L05_MC1",
+        "q": "It ___ delicious.",
+        "options": [
+          "tastes like of",
+          "tastes",
+          "is tasting",
+          "taste to"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "tastes."
+      },
+      {
+        "id": "A2_U04_L05_MC2",
+        "q": "The soup is ___ salty.",
+        "options": [
+          "so much",
+          "enough",
+          "too",
+          "very much"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "too salty."
+      },
+      {
+        "id": "A2_U04_L05_MC3",
+        "q": "It isn't sweet ___.",
+        "options": [
+          "too",
+          "a lot",
+          "much",
+          "enough"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "sweet enough."
+      },
+      {
+        "id": "A2_U04_L05_MC4",
+        "q": "It ___ wonderful.",
+        "options": [
+          "smells",
+          "is smelling",
+          "smell",
+          "smelling"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "smells."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A2_U04_L05_FB1",
+        "sentence": "It ____ delicious.",
+        "answer": "tastes",
+        "explanation_uz": "tastes."
+      },
+      {
+        "id": "A2_U04_L05_FB2",
+        "sentence": "It is ____ salty.",
+        "answer": "too",
+        "explanation_uz": "too."
+      },
+      {
+        "id": "A2_U04_L05_FB3",
+        "sentence": "It isn't hot ____.",
+        "answer": "enough",
+        "explanation_uz": "enough."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A2_U04_L05_SB1",
+        "words": [
+          "It",
+          "tastes",
+          "delicious",
+          "."
+        ],
+        "answer": "It tastes delicious.",
+        "explanation_uz": "taste + adjective"
+      },
+      {
+        "id": "A2_U04_L05_SB2",
+        "words": [
+          "The",
+          "soup",
+          "is",
+          "too",
+          "salty",
+          "."
+        ],
+        "answer": "The soup is too salty.",
+        "explanation_uz": "too + adjective"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A2_U04_L05_TR1",
+        "direction": "en-uz",
+        "source": "It smells wonderful.",
+        "answer": "Hidi ajoyib."
+      },
+      {
+        "id": "A2_U04_L05_TR2",
+        "direction": "uz-en",
+        "source": "U juda achchiq.",
+        "answer": "It's too spicy."
+      }
+    ],
+    "listening_task": {
+      "id": "A2_U04_L05_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "A2_U04_L05_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "A2_U04_L05_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "My mother's plov smells wonderful."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A2_U04_L05_RP1",
+      "scenario": "Dinner",
+      "ai_role": "Host",
+      "learner_role": "You",
+      "goal": "Give opinions about food",
+      "useful_expressions": [
+        "It tastes ...",
+        "It's too ...",
+        "It isn't ... enough"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "used taste/smell",
+        "used too/enough"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A2_U04_L05_RP2",
+      "scenario": "Describe",
+      "ai_role": "Host",
+      "learner_role": "You",
+      "goal": "Describe a dish",
+      "useful_expressions": [
+        "It smells ...",
+        "It looks ...",
+        "I love the flavour"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "used 3 senses",
+        "used adjectives"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "taste",
+      "smell",
+      "salty",
+      "sweet",
+      "spicy",
+      "sour",
+      "fresh",
+      "hot",
+      "cold",
+      "bitter",
+      "raw",
+      "flavour"
+    ],
+    "main_grammar": "taste / smell / look + adjective; too + adjective; adjective + enough.",
+    "useful_expressions": [
+      "How does it taste?",
+      "It's too salty.",
+      "It isn't spicy enough."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

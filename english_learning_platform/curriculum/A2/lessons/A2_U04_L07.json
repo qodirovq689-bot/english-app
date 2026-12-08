@@ -1,0 +1,748 @@
+{
+  "lesson_id": "A2_U04_L07",
+  "level": "A2",
+  "unit_id": "A2_U04",
+  "lesson_number": 7,
+  "title_en": "What Do You Usually Eat?",
+  "title_uz": "Odatda nima yeysiz?",
+  "duration_minutes": 12,
+  "topic": "Talking about food habits",
+  "learning_objectives": [
+    {
+      "en": "Review and use: talking about food habits",
+      "uz": "Takrorlash va qo'llash: talking about food habits"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your A1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "A2_U04_L06"
+  ],
+  "communication_outcome": "You can handle a real-life situation: talking about food habits.",
+  "vocabulary": [
+    {
+      "vocab_id": "A2_U04_L07_V01",
+      "en": "breakfast",
+      "ipa": "/ˈbrekfəst/",
+      "pronunciation_uz": "brekfest",
+      "uz": "nonushta",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Talking about food habits",
+      "example_en": "I have eggs for breakfast.",
+      "example_uz": "Nonushtaga tuxum yeyman.",
+      "collocations": "a big breakfast",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U04_L07_V02",
+      "en": "lunch",
+      "ipa": "/lʌntʃ/",
+      "pronunciation_uz": "lanch",
+      "uz": "tushlik",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Talking about food habits",
+      "example_en": "We have lunch at one.",
+      "example_uz": "Biz birda tushlik qilamiz.",
+      "collocations": "lunch break",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U04_L07_V03",
+      "en": "dinner",
+      "ipa": "/ˈdɪnə/",
+      "pronunciation_uz": "dine",
+      "uz": "kechki ovqat",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Talking about food habits",
+      "example_en": "Dinner is at seven.",
+      "example_uz": "Kechki ovqat yettida.",
+      "collocations": "have dinner",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U04_L07_V04",
+      "en": "snack",
+      "ipa": "/snæk/",
+      "pronunciation_uz": "snek",
+      "uz": "yengil tamaddi",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Talking about food habits",
+      "example_en": "I eat a snack at four.",
+      "example_uz": "To'rtda yengil tamaddi qilaman.",
+      "collocations": "a quick snack",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U04_L07_V05",
+      "en": "vegetables",
+      "ipa": "/ˈvedʒtəblz/",
+      "pronunciation_uz": "vedjtebolz",
+      "uz": "sabzavotlar",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Talking about food habits",
+      "example_en": "I eat vegetables daily.",
+      "example_uz": "Men har kuni sabzavot yeyman.",
+      "collocations": "fresh vegetables",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U04_L07_V06",
+      "en": "fruit",
+      "ipa": "/fruːt/",
+      "pronunciation_uz": "fruut",
+      "uz": "meva",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Talking about food habits",
+      "example_en": "I eat a lot of fruit.",
+      "example_uz": "Men ko'p meva yeyman.",
+      "collocations": "dried fruit",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U04_L07_V07",
+      "en": "meat",
+      "ipa": "/miːt/",
+      "pronunciation_uz": "miit",
+      "uz": "go'sht",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Talking about food habits",
+      "example_en": "He never eats meat.",
+      "example_uz": "U hech qachon go'sht yemaydi.",
+      "collocations": "red meat",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U04_L07_V08",
+      "en": "fast food",
+      "ipa": "/fɑːst fuːd/",
+      "pronunciation_uz": "faast fuud",
+      "uz": "tez tayyor ovqat",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Talking about food habits",
+      "example_en": "I rarely eat fast food.",
+      "example_uz": "Men kamdan-kam fast food yeyman.",
+      "collocations": "eat fast food",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U04_L07_V09",
+      "en": "both",
+      "ipa": "/bəʊθ/",
+      "pronunciation_uz": "bous",
+      "uz": "ikkalasi",
+      "part_of_speech": "determiner",
+      "level": "A2",
+      "topic": "Talking about food habits",
+      "example_en": "We both like tea.",
+      "example_uz": "Ikkalamiz choyni yoqtiramiz.",
+      "collocations": "both of us",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U04_L07_V10",
+      "en": "neither",
+      "ipa": "/ˈnaɪðə/",
+      "pronunciation_uz": "nayde",
+      "uz": "hech biri",
+      "part_of_speech": "determiner",
+      "level": "A2",
+      "topic": "Talking about food habits",
+      "example_en": "Neither of us eats meat.",
+      "example_uz": "Ikkalamiz ham go'sht yemaymiz.",
+      "collocations": "neither of them",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U04_L07_V11",
+      "en": "diet",
+      "ipa": "/ˈdaɪət/",
+      "pronunciation_uz": "dayet",
+      "uz": "parhez",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Talking about food habits",
+      "example_en": "He is on a diet.",
+      "example_uz": "U parhezda.",
+      "collocations": "a healthy diet",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U04_L07_V12",
+      "en": "rarely",
+      "ipa": "/ˈreəli/",
+      "pronunciation_uz": "reeli",
+      "uz": "kamdan-kam",
+      "part_of_speech": "adverb",
+      "level": "A2",
+      "topic": "Talking about food habits",
+      "example_en": "I rarely eat sweets.",
+      "example_uz": "Men kamdan-kam shirinlik yeyman.",
+      "collocations": "rarely go",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two classmates interview each other about eating habits.",
+    "context_uz": "Ikki sinfdosh bir-biridan ovqatlanish odatlari haqida so'raydi.",
+    "speakers": [
+      {
+        "name": "Hana",
+        "role": "classmate"
+      },
+      {
+        "name": "Jack",
+        "role": "classmate"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Hana",
+        "en": "What do you usually have for breakfast, Jack?",
+        "uz": "Jack, odatda nonushtaga nima yeysiz?"
+      },
+      {
+        "line": 2,
+        "speaker": "Jack",
+        "en": "Just bread and tea. I rarely eat much in the morning.",
+        "uz": "Faqat non va choy. Ertalab kamdan-kam ko'p yeyman."
+      },
+      {
+        "line": 3,
+        "speaker": "Hana",
+        "en": "We're similar. I never eat much either. Do you eat meat?",
+        "uz": "Biz o'xshashmiz. Men ham ko'p yemayman. Go'sht yeysizmi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Jack",
+        "en": "Yes, but not much. I eat a lot of vegetables and fruit.",
+        "uz": "Ha, lekin ko'p emas. Ko'p sabzavot va meva yeyman."
+      },
+      {
+        "line": 5,
+        "speaker": "Hana",
+        "en": "We both like fruit. And fast food?",
+        "uz": "Ikkalamiz ham meva yoqtiramiz. Fast food-chi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Jack",
+        "en": "Neither of us eats it often, I think. We're healthy!",
+        "uz": "Menimcha ikkalamiz ham tez-tez yemaymiz. Biz sog'lommiz!"
+      }
+    ],
+    "key_expressions": [
+      "What do you usually have for breakfast?",
+      "We both like fruit.",
+      "Neither of us eats fast food often."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What does Jack have for breakfast?",
+        "answer": "Bread and tea."
+      },
+      {
+        "q": "What do they both like?",
+        "answer": "Fruit."
+      },
+      {
+        "q": "Do they eat fast food often?",
+        "answer": "No, neither of them does."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A2_G031",
+      "pattern": "Present Simple + frequency; countable/uncountable review; do/does questions; both/neither",
+      "explanation_uz": "Ovqat odatlari: I usually have bread for breakfast. She never eats meat. Savollar: What do you usually eat? Do you drink much tea? Both/neither: We both like tea (ikkalamiz). Neither of us likes coffee (ikkalamiz ham yoqtirmaymiz). Neither + tasdiq fe'l.",
+      "forms": {
+        "positive": "I usually eat rice. We both like fish.",
+        "negative": "I never eat meat. Neither of us likes coffee.",
+        "question": "What do you usually have for lunch? How much water do you drink?"
+      },
+      "examples": [
+        {
+          "en": "What do you usually have for lunch?",
+          "uz": "Odatda tushlikka nima yeysiz?"
+        },
+        {
+          "en": "We both like fish.",
+          "uz": "Ikkalamiz ham baliqni yoqtiramiz."
+        },
+        {
+          "en": "Neither of us likes coffee.",
+          "uz": "Ikkalamiz ham qahvani yoqtirmaymiz."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Neither of us don't like it.",
+          "correct": "Neither of us likes it.",
+          "note_uz": "neither o'zi inkor."
+        },
+        {
+          "incorrect": "We both likes fish.",
+          "correct": "We both like fish.",
+          "note_uz": "both + ko'plik fe'l."
+        },
+        {
+          "incorrect": "What you eat for lunch?",
+          "correct": "What do you eat for lunch?",
+          "note_uz": "do kerak."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "both / we / fish / like",
+          "answer": "We both like fish."
+        },
+        {
+          "prompt": "usually / what / you / do / eat",
+          "answer": "What do you usually eat?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Do you eat much meat? B: No, I eat a little. I prefer fish. A: Me too. We both like fish. B: Do you eat many sweets? A: No, neither of us eats many sweets.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A2_audio_p01.zip",
+      "file": "A2_U04_L07_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What does B prefer?",
+        "options": [
+          "Cheese",
+          "Fish",
+          "Rice",
+          "Meat"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "fish."
+      },
+      {
+        "q": "What do they both like?",
+        "options": [
+          "Meat",
+          "Sweets",
+          "Fish",
+          "Bread"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "fish."
+      },
+      {
+        "q": "Do they eat many sweets?",
+        "options": [
+          "Always",
+          "Yes",
+          "A lot",
+          "No"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "neither."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "What do you usually have for lunch?",
+        "uz": "Odatda tushlikka nima yeysiz?"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "What do you usually have for breakfast, Jack?",
+      "What do you usually eat?",
+      "We both like fruit."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What does Jack have for breakfast?",
+        "model_answer": "Bread and tea."
+      },
+      {
+        "q": "What do they both like?",
+        "model_answer": "Fruit."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: talk about your food habits and compare them"
+  },
+  "reading": {
+    "title": "My Food Diary",
+    "text_en": "I usually have bread and tea for breakfast. For lunch I eat soup and some vegetables. In the afternoon I have a small snack, often fruit. Dinner is the biggest meal of the day. I rarely eat fast food and I never drink fizzy drinks. My sister and I both like fish. On Sundays my mother cooks a big lunch for the whole family. We often eat rice with meat and a fresh salad. After lunch I always drink green tea.",
+    "text_uz": "Odatda nonushtaga non va choy yeyman. Tushlikka sho'rva va sabzavot yeyman. Tushdan keyin ko'pincha meva bilan yengil tamaddi qilaman. Kechki ovqat kunning eng katta ovqati. Men kamdan-kam fast food yeyman va hech qachon gazli ichimlik ichmayman. Singlim ikkalamiz baliqni yoqtiramiz. Yakshanba kunlari onam butun oila uchun katta tushlik tayyorlaydi. Biz ko'pincha go'shtli palov va yangi salat yeymiz. Tushlikdan keyin doim ko'k choy ichaman.",
+    "key_vocabulary": [
+      "fizzy drinks",
+      "biggest",
+      "afternoon"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A food diary."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What is for breakfast?",
+        "answer": "Bread and tea."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Which meal is the biggest?",
+        "answer": "Dinner."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A2_reading_v2_p02.zip",
+      "file": "A2_U04_L07_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write about your food habits (8 sentences).",
+    "model_answer": "I usually have eggs for breakfast. I eat rice for lunch. I rarely eat fast food. I never drink coffee. I drink a lot of water. My brother and I both like fruit. Neither of us eats many sweets. We eat dinner at seven.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "Neither of us don't like it.",
+      "We both likes fish."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A2_U04_L07_MC1",
+        "q": "We ___ like fish.",
+        "options": [
+          "each",
+          "both",
+          "all of",
+          "neither"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "both."
+      },
+      {
+        "id": "A2_U04_L07_MC2",
+        "q": "___ of us eats meat.",
+        "options": [
+          "Both",
+          "Every",
+          "Neither",
+          "Any"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Neither."
+      },
+      {
+        "id": "A2_U04_L07_MC3",
+        "q": "What ___ you usually eat?",
+        "options": [
+          "are",
+          "is",
+          "does",
+          "do"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "do you."
+      },
+      {
+        "id": "A2_U04_L07_MC4",
+        "q": "I ___ eat fast food.",
+        "options": [
+          "rarely",
+          "hardly of",
+          "are rarely",
+          "rarely am"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "rarely eat."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A2_U04_L07_FB1",
+        "sentence": "We ____ like fish.",
+        "answer": "both",
+        "explanation_uz": "both."
+      },
+      {
+        "id": "A2_U04_L07_FB2",
+        "sentence": "____ of us eats meat.",
+        "answer": "Neither",
+        "explanation_uz": "Neither."
+      },
+      {
+        "id": "A2_U04_L07_FB3",
+        "sentence": "I ____ eat fast food.",
+        "answer": "rarely",
+        "explanation_uz": "rarely."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A2_U04_L07_SB1",
+        "words": [
+          "We",
+          "both",
+          "like",
+          "fish",
+          "."
+        ],
+        "answer": "We both like fish.",
+        "explanation_uz": "both + verb"
+      },
+      {
+        "id": "A2_U04_L07_SB2",
+        "words": [
+          "What",
+          "do",
+          "you",
+          "usually",
+          "eat",
+          "?"
+        ],
+        "answer": "What do you usually eat?",
+        "explanation_uz": "What do you ...?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A2_U04_L07_TR1",
+        "direction": "en-uz",
+        "source": "Neither of us likes coffee.",
+        "answer": "Ikkalamiz ham qahvani yoqtirmaymiz."
+      },
+      {
+        "id": "A2_U04_L07_TR2",
+        "direction": "uz-en",
+        "source": "Men kamdan-kam fast food yeyman.",
+        "answer": "I rarely eat fast food."
+      }
+    ],
+    "listening_task": {
+      "id": "A2_U04_L07_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "A2_U04_L07_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "A2_U04_L07_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "I usually have eggs for breakfast."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A2_U04_L07_RP1",
+      "scenario": "Interview",
+      "ai_role": "Classmate",
+      "learner_role": "You",
+      "goal": "Ask about food habits",
+      "useful_expressions": [
+        "What do you usually ...?",
+        "Do you eat much ...?",
+        "How often ...?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 3 questions",
+        "used frequency"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A2_U04_L07_RP2",
+      "scenario": "Compare",
+      "ai_role": "Classmate",
+      "learner_role": "You",
+      "goal": "Find similarities",
+      "useful_expressions": [
+        "We both ...",
+        "Neither of us ...",
+        "I eat ... but he ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "used both",
+        "used neither"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "breakfast",
+      "lunch",
+      "dinner",
+      "snack",
+      "vegetables",
+      "fruit",
+      "meat",
+      "fast food",
+      "both",
+      "neither",
+      "diet",
+      "rarely"
+    ],
+    "main_grammar": "Food habits: frequency adverbs; both / neither; countable/uncountable.",
+    "useful_expressions": [
+      "What do you usually eat?",
+      "We both like fruit.",
+      "Neither of us eats fast food."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

@@ -1,0 +1,749 @@
+{
+  "lesson_id": "A2_U15_L02",
+  "level": "A2",
+  "unit_id": "A2_U15",
+  "lesson_number": 2,
+  "title_en": "Does the Hotel Have a Pool?",
+  "title_uz": "Mehmonxonada basseyn bormi?",
+  "duration_minutes": 12,
+  "topic": "Hotel facilities",
+  "learning_objectives": [
+    {
+      "en": "Review and use: hotel facilities",
+      "uz": "Takrorlash va qo'llash: hotel facilities"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your A1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "A2_U15_L01"
+  ],
+  "communication_outcome": "You can handle a real-life situation: hotel facilities.",
+  "vocabulary": [
+    {
+      "vocab_id": "A2_U15_L02_V01",
+      "en": "pool",
+      "ipa": "/puːl/",
+      "pronunciation_uz": "puul",
+      "uz": "basseyn",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Hotel facilities",
+      "example_en": "The pool is open.",
+      "example_uz": "Basseyn ochiq.",
+      "collocations": "a swimming pool",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U15_L02_V02",
+      "en": "gym",
+      "ipa": "/dʒɪm/",
+      "pronunciation_uz": "jim",
+      "uz": "sport zali",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Hotel facilities",
+      "example_en": "There's a gym.",
+      "example_uz": "Sport zali bor.",
+      "collocations": "a hotel gym",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U15_L02_V03",
+      "en": "restaurant",
+      "ipa": "/ˈrestrɒnt/",
+      "pronunciation_uz": "restront",
+      "uz": "restoran",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Hotel facilities",
+      "example_en": "The restaurant is downstairs.",
+      "example_uz": "Restoran pastda.",
+      "collocations": "a restaurant",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U15_L02_V04",
+      "en": "lift",
+      "ipa": "/lɪft/",
+      "pronunciation_uz": "lift",
+      "uz": "lift",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Hotel facilities",
+      "example_en": "The lift is on the left.",
+      "example_uz": "Lift chapda.",
+      "collocations": "take the lift",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U15_L02_V05",
+      "en": "parking",
+      "ipa": "/ˈpɑːkɪŋ/",
+      "pronunciation_uz": "paaking",
+      "uz": "to'xtash joyi",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Hotel facilities",
+      "example_en": "Is there parking?",
+      "example_uz": "To'xtash joyi bormi?",
+      "collocations": "free parking",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U15_L02_V06",
+      "en": "Wi-Fi",
+      "ipa": "/ˈwaɪ faɪ/",
+      "pronunciation_uz": "vay fay",
+      "uz": "Wi-Fi",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Hotel facilities",
+      "example_en": "Free Wi-Fi in all rooms.",
+      "example_uz": "Barcha xonalarda bepul Wi-Fi.",
+      "collocations": "Wi-Fi password",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U15_L02_V07",
+      "en": "air conditioning",
+      "ipa": "/eə kənˈdɪʃnɪŋ/",
+      "pronunciation_uz": "ee kendishning",
+      "uz": "konditsioner",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Hotel facilities",
+      "example_en": "The room has air conditioning.",
+      "example_uz": "Xonada konditsioner bor.",
+      "collocations": "turn on the air conditioning",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U15_L02_V08",
+      "en": "laundry",
+      "ipa": "/ˈlɔːndri/",
+      "pronunciation_uz": "loondri",
+      "uz": "kir yuvish",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Hotel facilities",
+      "example_en": "There is a laundry service.",
+      "example_uz": "Kir yuvish xizmati bor.",
+      "collocations": "laundry service",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U15_L02_V09",
+      "en": "room service",
+      "ipa": "/ruːm ˈsɜːvɪs/",
+      "pronunciation_uz": "ruum servis",
+      "uz": "xonaga xizmat",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Hotel facilities",
+      "example_en": "Room service is 24 hours.",
+      "example_uz": "Xonaga xizmat 24 soat.",
+      "collocations": "order room service",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U15_L02_V10",
+      "en": "serve",
+      "ipa": "/sɜːv/",
+      "pronunciation_uz": "sorv",
+      "uz": "taqdim etmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Hotel facilities",
+      "example_en": "Breakfast is served at seven.",
+      "example_uz": "Nonushta yettida beriladi.",
+      "collocations": "serve dinner",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U15_L02_V11",
+      "en": "open",
+      "ipa": "/ˈəʊpən/",
+      "pronunciation_uz": "oupen",
+      "uz": "ochilmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Hotel facilities",
+      "example_en": "The pool opens at eight.",
+      "example_uz": "Basseyn sakkizda ochiladi.",
+      "collocations": "open early",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U15_L02_V12",
+      "en": "close",
+      "ipa": "/kləʊz/",
+      "pronunciation_uz": "klouz",
+      "uz": "yopilmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Hotel facilities",
+      "example_en": "It closes at ten.",
+      "example_uz": "U o'nda yopiladi.",
+      "collocations": "close late",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A guest asks the receptionist about facilities.",
+    "context_uz": "Mehmon qabulxona xodimidan imkoniyatlar haqida so'raydi.",
+    "speakers": [
+      {
+        "name": "Guest",
+        "role": "guest"
+      },
+      {
+        "name": "Receptionist",
+        "role": "receptionist"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Guest",
+        "en": "Does the hotel have a swimming pool?",
+        "uz": "Mehmonxonada suzish havzasi bormi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Receptionist",
+        "en": "Yes, it does. It opens at eight and closes at ten in the evening.",
+        "uz": "Ha, bor. U sakkizda ochilib, kechqurun o'nda yopiladi."
+      },
+      {
+        "line": 3,
+        "speaker": "Guest",
+        "en": "Is there a gym?",
+        "uz": "Sport zali bormi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Receptionist",
+        "en": "Yes, on the second floor. Take the lift on your left.",
+        "uz": "Ha, ikkinchi qavatda. Chapdagi liftdan foydalaning."
+      },
+      {
+        "line": 5,
+        "speaker": "Guest",
+        "en": "What time is breakfast served?",
+        "uz": "Nonushta soat nechada beriladi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Receptionist",
+        "en": "From seven to ten, in the restaurant. And there is free Wi-Fi in all rooms.",
+        "uz": "Yettidan o'ngacha, restoranda. Barcha xonalarda bepul Wi-Fi bor."
+      }
+    ],
+    "key_expressions": [
+      "Does the hotel have a pool?",
+      "What time is breakfast served?",
+      "There is free Wi-Fi."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "When does the pool open?",
+        "answer": "At eight."
+      },
+      {
+        "q": "Where is the gym?",
+        "answer": "On the second floor."
+      },
+      {
+        "q": "When is breakfast?",
+        "answer": "From seven to ten."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A2_G114",
+      "pattern": "Does the hotel have ...? There is/are + facilities; Present Simple for services and times (breakfast is served from 7).",
+      "explanation_uz": "Mehmonxona imkoniyatlari: Does the hotel have a pool? Yes, it does. There is a gym and a restaurant. Xizmatlar: Breakfast is served from seven to ten. The pool opens at eight. Is there free Wi-Fi? Savol: What time does it close?",
+      "forms": {
+        "positive": "There is a gym. Breakfast is served at seven.",
+        "negative": "There isn't a spa. The pool doesn't open early.",
+        "question": "Does the hotel have a pool? What time does it close?"
+      },
+      "examples": [
+        {
+          "en": "Does the hotel have a pool?",
+          "uz": "Mehmonxonada basseyn bormi?"
+        },
+        {
+          "en": "Breakfast is served from seven.",
+          "uz": "Nonushta yettidan beriladi."
+        },
+        {
+          "en": "Is there free Wi-Fi?",
+          "uz": "Bepul Wi-Fi bormi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "The hotel has got a pool?",
+          "correct": "Does the hotel have a pool?",
+          "note_uz": "Savol: Does."
+        },
+        {
+          "incorrect": "What time closes the pool?",
+          "correct": "What time does the pool close?",
+          "note_uz": "does + ega."
+        },
+        {
+          "incorrect": "There are a gym.",
+          "correct": "There is a gym.",
+          "note_uz": "Birlik: is."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "have / does / pool / the / a / hotel",
+          "answer": "Does the hotel have a pool?"
+        },
+        {
+          "prompt": "close / does / time / what / it",
+          "answer": "What time does it close?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Is there parking? B: Yes, it's free for guests. A: Does the room have air conditioning? B: Yes, it does. A: Is there a laundry service? B: Yes, until six.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A2_audio_p03.zip",
+      "file": "A2_U15_L02_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Parking?",
+        "options": [
+          "Far",
+          "Paid",
+          "None",
+          "Free"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "free."
+      },
+      {
+        "q": "AC?",
+        "options": [
+          "Yes",
+          "Extra",
+          "Broken",
+          "No"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "yes."
+      },
+      {
+        "q": "Laundry?",
+        "options": [
+          "Always",
+          "Until six",
+          "None",
+          "Monday"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "until six."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Does the hotel have a pool?",
+        "uz": "Mehmonxonada basseyn bormi?"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Does the hotel have a swimming pool?",
+      "Does the hotel have a pool?",
+      "Breakfast is served from seven."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "When does the pool open?",
+        "model_answer": "At eight."
+      },
+      {
+        "q": "Where is the gym?",
+        "model_answer": "On the second floor."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: ask about and describe hotel facilities"
+  },
+  "reading": {
+    "title": "Hotel Information",
+    "text_en": "Welcome to the Sunrise Hotel. We have a swimming pool, a gym and a restaurant. The pool opens at eight, and breakfast is served from seven to ten. All rooms have air conditioning and free Wi-Fi. There is free parking for guests. Room service is available twenty-four hours. Our staff speak three languages and they are always happy to help. You can also book a taxi or a city tour at the front desk. We hope you have a wonderful stay.",
+    "text_uz": "Sunrise mehmonxonasiga xush kelibsiz. Bizda suzish havzasi, sport zali va restoran bor. Basseyn sakkizda ochiladi, nonushta yettidan o'ngacha beriladi. Barcha xonalarda konditsioner va bepul Wi-Fi bor. Mehmonlar uchun bepul to'xtash joyi bor. Xonaga xizmat sutka davomida mavjud. Xodimlarimiz uch tilda gaplashadi va doim yordam berishdan xursand. Shuningdek, qabul stolida taksi yoki shahar bo'ylab ekskursiyaga buyurtma berishingiz mumkin. Dam olishingiz zo'r o'tishini tilaymiz.",
+    "key_vocabulary": [
+      "swimming pool",
+      "guests",
+      "twenty-four"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Hotel information."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What time does the pool open?",
+        "answer": "At eight."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Is parking free?",
+        "answer": "Yes, for guests."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A2_reading_v2_p07.zip",
+      "file": "A2_U15_L02_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write a short description of a hotel (7 sentences).",
+    "model_answer": "The hotel is near the beach. It has a pool and a restaurant. There is a gym on the first floor. Breakfast is served from seven to ten. All rooms have Wi-Fi. There isn't a spa. The staff are friendly.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "The hotel has got a pool?",
+      "What time closes the pool?"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A2_U15_L02_MC1",
+        "q": "___ the hotel have a pool?",
+        "options": [
+          "Has",
+          "Do",
+          "Is",
+          "Does"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Does."
+      },
+      {
+        "id": "A2_U15_L02_MC2",
+        "q": "Breakfast ___ served at seven.",
+        "options": [
+          "is",
+          "does",
+          "are",
+          "has"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "is."
+      },
+      {
+        "id": "A2_U15_L02_MC3",
+        "q": "There ___ a gym.",
+        "options": [
+          "does",
+          "is",
+          "has",
+          "are"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "is."
+      },
+      {
+        "id": "A2_U15_L02_MC4",
+        "q": "What time ___ it close?",
+        "options": [
+          "are",
+          "is",
+          "does",
+          "do"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "does."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A2_U15_L02_FB1",
+        "sentence": "____ the hotel have a gym?",
+        "answer": "Does",
+        "explanation_uz": "Does."
+      },
+      {
+        "id": "A2_U15_L02_FB2",
+        "sentence": "There ____ free Wi-Fi.",
+        "answer": "is",
+        "explanation_uz": "is."
+      },
+      {
+        "id": "A2_U15_L02_FB3",
+        "sentence": "It ____ at eight.",
+        "answer": "opens",
+        "explanation_uz": "opens."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A2_U15_L02_SB1",
+        "words": [
+          "Does",
+          "the",
+          "hotel",
+          "have",
+          "a",
+          "pool",
+          "?"
+        ],
+        "answer": "Does the hotel have a pool?",
+        "explanation_uz": "Does + have"
+      },
+      {
+        "id": "A2_U15_L02_SB2",
+        "words": [
+          "There",
+          "is",
+          "free",
+          "Wi-Fi",
+          "."
+        ],
+        "answer": "There is free Wi-Fi.",
+        "explanation_uz": "There is + noun"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A2_U15_L02_TR1",
+        "direction": "en-uz",
+        "source": "Breakfast is served from seven.",
+        "answer": "Nonushta yettidan beriladi."
+      },
+      {
+        "id": "A2_U15_L02_TR2",
+        "direction": "uz-en",
+        "source": "Basseyn qachon yopiladi?",
+        "answer": "When does the pool close?"
+      }
+    ],
+    "listening_task": {
+      "id": "A2_U15_L02_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "A2_U15_L02_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "A2_U15_L02_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "The hotel is near the beach."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A2_U15_L02_RP1",
+      "scenario": "Desk",
+      "ai_role": "Receptionist",
+      "learner_role": "You",
+      "goal": "Ask about facilities",
+      "useful_expressions": [
+        "Does the hotel have ...?",
+        "What time ...?",
+        "Is there ...?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 3 questions",
+        "understood times"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A2_U15_L02_RP2",
+      "scenario": "Guide",
+      "ai_role": "Receptionist",
+      "learner_role": "You",
+      "goal": "Describe the hotel",
+      "useful_expressions": [
+        "There is ...",
+        "It opens at ...",
+        "All rooms have ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "described 4 things",
+        "gave times"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "pool",
+      "gym",
+      "restaurant",
+      "lift",
+      "parking",
+      "Wi-Fi",
+      "air conditioning",
+      "laundry",
+      "room service",
+      "serve",
+      "open",
+      "close"
+    ],
+    "main_grammar": "hotel facilities and Present Simple for services.",
+    "useful_expressions": [
+      "Does the hotel have a pool?",
+      "Breakfast is served from seven.",
+      "There is free Wi-Fi."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

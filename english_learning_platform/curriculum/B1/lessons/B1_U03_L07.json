@@ -1,0 +1,750 @@
+{
+  "lesson_id": "B1_U03_L07",
+  "level": "B1",
+  "unit_id": "B1_U03",
+  "lesson_number": 7,
+  "title_en": "Sorry I'm Late",
+  "title_uz": "Kechikkanim uchun uzr",
+  "duration_minutes": 12,
+  "topic": "Why are you late? Explaining recent activity",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: why are you late? explaining recent activity",
+      "uz": "Grammatikani qo'llash: why are you late? explaining recent activity"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B1_U03_L06"
+  ],
+  "communication_outcome": "You can talk and write about: why are you late? explaining recent activity.",
+  "vocabulary": [
+    {
+      "vocab_id": "B1_U03_L07_V01",
+      "en": "traffic",
+      "ipa": "/ˈtræfɪk/",
+      "pronunciation_uz": "trafik",
+      "uz": "tirbandlik",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Why are you late? Explaining recent activity",
+      "example_en": "The traffic has been terrible.",
+      "example_uz": "Tirbandlik dahshatli edi.",
+      "collocations": "heavy traffic",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L07_V02",
+      "en": "delay",
+      "ipa": "/dɪˈleɪ/",
+      "pronunciation_uz": "dileyi",
+      "uz": "kechikish",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Why are you late? Explaining recent activity",
+      "example_en": "There has been a delay.",
+      "example_uz": "Kechikish bo'ldi.",
+      "collocations": "a long delay",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L07_V03",
+      "en": "apologise",
+      "ipa": "/əˈpɒlədʒaɪz/",
+      "pronunciation_uz": "apolajayz",
+      "uz": "uzr so'ramoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Why are you late? Explaining recent activity",
+      "example_en": "I apologise for being late.",
+      "example_uz": "Kechikkanim uchun uzr so'rayman.",
+      "collocations": "apologise for",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L07_V04",
+      "en": "excuse",
+      "ipa": "/ɪkˈskjuːs/",
+      "pronunciation_uz": "ikskyuus",
+      "uz": "uzr, bahona",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Why are you late? Explaining recent activity",
+      "example_en": "That's a poor excuse.",
+      "example_uz": "Bu yomon bahona.",
+      "collocations": "make an excuse",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L07_V05",
+      "en": "miss",
+      "ipa": "/mɪs/",
+      "pronunciation_uz": "mis",
+      "uz": "o'tkazib yubormoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Why are you late? Explaining recent activity",
+      "example_en": "I have missed the bus.",
+      "example_uz": "Men avtobusni o'tkazib yubordim.",
+      "collocations": "miss a train",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L07_V06",
+      "en": "search",
+      "ipa": "/sɜːtʃ/",
+      "pronunciation_uz": "soch",
+      "uz": "qidirmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Why are you late? Explaining recent activity",
+      "example_en": "I have been searching for my keys.",
+      "example_uz": "Men kalitlarimni qidiryapman.",
+      "collocations": "search for",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L07_V07",
+      "en": "queue",
+      "ipa": "/kjuː/",
+      "pronunciation_uz": "kyuu",
+      "uz": "navbat",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Why are you late? Explaining recent activity",
+      "example_en": "I have been standing in a queue.",
+      "example_uz": "Men navbatda turibman.",
+      "collocations": "stand in a queue",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L07_V08",
+      "en": "shopping",
+      "ipa": "/ˈʃɒpɪŋ/",
+      "pronunciation_uz": "shoping",
+      "uz": "xarid",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Why are you late? Explaining recent activity",
+      "example_en": "I have been shopping.",
+      "example_uz": "Men xarid qilyapman.",
+      "collocations": "go shopping",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L07_V09",
+      "en": "worry",
+      "ipa": "/ˈwʌri/",
+      "pronunciation_uz": "wari",
+      "uz": "xavotirlanmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Why are you late? Explaining recent activity",
+      "example_en": "I have been worrying about you.",
+      "example_uz": "Men siz haqingizda xavotirlandim.",
+      "collocations": "don't worry",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L07_V10",
+      "en": "battery",
+      "ipa": "/ˈbætəri/",
+      "pronunciation_uz": "betteri",
+      "uz": "batareya",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Why are you late? Explaining recent activity",
+      "example_en": "My battery has died.",
+      "example_uz": "Batareyam o'tirib qoldi.",
+      "collocations": "a flat battery",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L07_V11",
+      "en": "lost",
+      "ipa": "/lɒst/",
+      "pronunciation_uz": "lost",
+      "uz": "adashgan",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Why are you late? Explaining recent activity",
+      "example_en": "I have been lost for an hour.",
+      "example_uz": "Men bir soatdan beri adashganman.",
+      "collocations": "get lost",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L07_V12",
+      "en": "map",
+      "ipa": "/mæp/",
+      "pronunciation_uz": "mep",
+      "uz": "xarita",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Why are you late? Explaining recent activity",
+      "example_en": "I have been checking the map.",
+      "example_uz": "Men xaritani tekshiryapman.",
+      "collocations": "read a map",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A friend arrives late for dinner and explains.",
+    "context_uz": "Do'st kechki ovqatga kechikib keladi va tushuntiradi.",
+    "speakers": [
+      {
+        "name": "Madina",
+        "role": "host"
+      },
+      {
+        "name": "Sam",
+        "role": "late guest"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Madina",
+        "en": "Sam! There you are. Where have you been? We've been waiting for an hour!",
+        "uz": "Sam! Mana siz. Qayerda yuribsiz? Bir soatdan beri kutyapmiz!"
+      },
+      {
+        "line": 2,
+        "speaker": "Sam",
+        "en": "I'm so sorry. I have been driving around in circles. I got lost.",
+        "uz": "Juda uzr. Aylanib yuribman. Adashib qoldim."
+      },
+      {
+        "line": 3,
+        "speaker": "Madina",
+        "en": "Didn't you use your phone map?",
+        "uz": "Telefon xaritasidan foydalanmadingizmi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Sam",
+        "en": "The battery died, and I haven't been carrying a charger lately.",
+        "uz": "Batareya o'tirib qoldi, oxirgi paytlarda zaryadlovchi olib yurmayapman."
+      },
+      {
+        "line": 5,
+        "speaker": "Madina",
+        "en": "Never mind. Come in. We have just started the soup.",
+        "uz": "Zarari yo'q. Kiring. Sho'rvani hozirgina boshladik."
+      },
+      {
+        "line": 6,
+        "speaker": "Sam",
+        "en": "Thank you. I have been looking forward to this all week.",
+        "uz": "Rahmat. Buni butun hafta kutgan edim."
+      }
+    ],
+    "key_expressions": [
+      "Where have you been?",
+      "I have been driving in circles.",
+      "I have been looking forward to this."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "How long have they waited?",
+        "answer": "An hour."
+      },
+      {
+        "q": "Why was Sam late?",
+        "answer": "He got lost."
+      },
+      {
+        "q": "What died?",
+        "answer": "His phone battery."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B1_G183",
+      "pattern": "PPC to explain reasons for a present situation",
+      "explanation_uz": "Uzr va tushuntirish: Sorry I'm late. I have been waiting for a bus. Present Perfect Continuous hozirgi holat sababini tushuntiradi. Savol: Where have you been? Javob: I have been shopping. Where have you been? ≠ Where were you? (Past Simple, aniq vaqt)",
+      "forms": {
+        "positive": "I have been waiting for a bus.",
+        "negative": "I haven't been feeling well.",
+        "question": "Where have you been?"
+      },
+      "examples": [
+        {
+          "en": "Sorry I'm late. I have been waiting for a bus.",
+          "uz": "Kechikkanim uchun uzr. Avtobus kutayotgan edim."
+        },
+        {
+          "en": "Where have you been?",
+          "uz": "Qayerda yuribsiz?"
+        },
+        {
+          "en": "I haven't been feeling well.",
+          "uz": "O'zimni yaxshi his qilmayapman."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Where were you been?",
+          "correct": "Where have you been?",
+          "note_uz": "have been."
+        },
+        {
+          "incorrect": "I was waiting since an hour.",
+          "correct": "I have been waiting for an hour.",
+          "note_uz": "davomiylik."
+        },
+        {
+          "incorrect": "I have been wait.",
+          "correct": "I have been waiting.",
+          "note_uz": "-ing."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "have / been / where / you",
+          "answer": "Where have you been?"
+        },
+        {
+          "prompt": "waiting / been / I've / bus / a / for",
+          "answer": "I've been waiting for a bus."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: You're late again. B: I'm sorry. I have been stuck in traffic for forty minutes. A: Why didn't you call? B: My phone has been acting strangely.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B1_audio_p01_b.zip",
+      "file": "B1_U03_L07_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Reason?",
+        "options": [
+          "Meeting",
+          "Illness",
+          "Rain",
+          "Traffic"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "traffic."
+      },
+      {
+        "q": "How long?",
+        "options": [
+          "Forty minutes",
+          "Two hours",
+          "One hour",
+          "Ten minutes"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "forty."
+      },
+      {
+        "q": "Phone?",
+        "options": [
+          "Broken glass",
+          "Acting strangely",
+          "Lost",
+          "New"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "strangely."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Sorry I'm late. I have been waiting for a bus.",
+        "uz": "Kechikkanim uchun uzr. Avtobus kutayotgan edim."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Sam! There you are. Where have you been? We've been waiting for an hour!",
+      "Where have you been?",
+      "I have been waiting for a bus."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "How long have they waited?",
+        "model_answer": "An hour."
+      },
+      {
+        "q": "Why was Sam late?",
+        "model_answer": "He got lost."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: apologise and explain with PPC"
+  },
+  "reading": {
+    "title": "Late Again",
+    "text_en": "Everyone is late sometimes, but excuses can be creative. My colleague once said that he had been chasing a runaway dog. Another said she had been helping a stranger find a lost cat. The most common excuse is traffic, and it is often true. In my case I have been trying to leave earlier, but I am still the last one to arrive. Last week I had been waiting for the bus for twenty minutes when I realised that I had left my ticket at home. My manager has been very understanding so far, but I know that he has been noticing my late arrivals. This month I have promised myself to be on time every day.",
+    "text_uz": "Hamma ba'zan kechikadi, lekin bahonalar ijodiy bo'lishi mumkin. Hamkasbim bir safar qochib ketgan itni quvgan ekan. Boshqasi notanish odamga yo'qolgan mushukni topishga yordam bergan ekan. Eng keng tarqalgan bahona - tirbandlik va u ko'pincha rost. Mening holimda esa ertaroq chiqishga urinyapman, lekin hamon oxirgi bo'lib kelaman. O'tgan hafta yigirma daqiqadan beri avtobus kutayotgan edim, chiptamni uyda qoldirganimni angladim. Menejerim hozircha juda tushunarli munosabatda bo'ldi, lekin kechikishlarimni payqab yurganini bilaman. Shu oy har kuni vaqtida kelishga o'zimga va'da berdim.",
+    "key_vocabulary": [
+      "creative",
+      "chase",
+      "runaway"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Late Again"
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "A dog.",
+        "answer": "A cat."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Traffic.",
+        "answer": "Last."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B1_reading_v2_p02.zip",
+      "file": "B1_U03_L07_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write a short dialogue or paragraph (8 sentences) where you explain why you are late. Use PPC.",
+    "model_answer": "Sorry I am late. I have been waiting for a bus for thirty minutes. The traffic has been terrible. I have been trying to call you. My phone battery has died. I have been walking fast, so I am out of breath. I haven't had time to buy a gift. I promise it won't happen again.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "Where were you been?",
+      "I was waiting since an hour."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B1_U03_L07_MC1",
+        "q": "Where ___ you been?",
+        "options": [
+          "did",
+          "are",
+          "do",
+          "have"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "have."
+      },
+      {
+        "id": "B1_U03_L07_MC2",
+        "q": "I have been ___ for a bus.",
+        "options": [
+          "waiting",
+          "waited",
+          "wait",
+          "waits"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "waiting."
+      },
+      {
+        "id": "B1_U03_L07_MC3",
+        "q": "I haven't ___ feeling well.",
+        "options": [
+          "be",
+          "been",
+          "was",
+          "being"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "been."
+      },
+      {
+        "id": "B1_U03_L07_MC4",
+        "q": "The traffic ___ terrible.",
+        "options": [
+          "is been",
+          "have been",
+          "has been",
+          "was been"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "has been."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B1_U03_L07_FB1",
+        "sentence": "Where have you ____?",
+        "answer": "been",
+        "explanation_uz": "been."
+      },
+      {
+        "id": "B1_U03_L07_FB2",
+        "sentence": "I have been ____ for you.",
+        "answer": "looking",
+        "explanation_uz": "looking."
+      },
+      {
+        "id": "B1_U03_L07_FB3",
+        "sentence": "My battery has ____.",
+        "answer": "died",
+        "explanation_uz": "died."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B1_U03_L07_SB1",
+        "words": [
+          "Where",
+          "have",
+          "you",
+          "been",
+          "?"
+        ],
+        "answer": "Where have you been?",
+        "explanation_uz": "question"
+      },
+      {
+        "id": "B1_U03_L07_SB2",
+        "words": [
+          "I",
+          "have",
+          "been",
+          "waiting",
+          "for",
+          "an",
+          "hour",
+          "."
+        ],
+        "answer": "I have been waiting for an hour.",
+        "explanation_uz": "PPC"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B1_U03_L07_TR1",
+        "direction": "en-uz",
+        "source": "I apologise for being late.",
+        "answer": "Kechikkanim uchun uzr so'rayman."
+      },
+      {
+        "id": "B1_U03_L07_TR2",
+        "direction": "uz-en",
+        "source": "Men adashib qoldim.",
+        "answer": "I got lost."
+      }
+    ],
+    "listening_task": {
+      "id": "B1_U03_L07_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B1_U03_L07_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B1_U03_L07_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Sorry I am late."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B1_U03_L07_RP1",
+      "scenario": "Dinner",
+      "ai_role": "Host",
+      "learner_role": "You",
+      "goal": "Apologise for being late",
+      "useful_expressions": [
+        "Sorry I'm late. I have been ...",
+        "The traffic ...",
+        "I haven't ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "gave reason",
+        "used PPC"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B1_U03_L07_RP2",
+      "scenario": "Work",
+      "ai_role": "Manager",
+      "learner_role": "You",
+      "goal": "Explain a delay",
+      "useful_expressions": [
+        "I have been -ing ...",
+        "There has been ...",
+        "I will ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "clear reason",
+        "polite tone"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "traffic",
+      "delay",
+      "apologise",
+      "excuse",
+      "miss",
+      "search",
+      "queue",
+      "shopping",
+      "worry",
+      "battery",
+      "lost",
+      "map"
+    ],
+    "main_grammar": "PPC to explain the reason for a present situation.",
+    "useful_expressions": [
+      "Where have you been?",
+      "I have been waiting for a bus.",
+      "I haven't been feeling well."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

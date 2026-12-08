@@ -1,0 +1,717 @@
+{
+  "lesson_id": "A1_U16_L03",
+  "level": "A1",
+  "unit_id": "A1_U16",
+  "lesson_number": 3,
+  "title_en": "What Should I Wear?",
+  "title_uz": "Nima kiyishim kerak?",
+  "duration_minutes": 12,
+  "topic": "Weather and clothes",
+  "learning_objectives": [
+    {
+      "en": "Match weather and clothes",
+      "uz": "Ob-havo va kiyimni moslashtirish"
+    },
+    {
+      "en": "Use wear + clothes",
+      "uz": "wear + kiyim ishlatish"
+    },
+    {
+      "en": "Give simple advice: Take/Wear ...",
+      "uz": "Oddiy maslahat berish: Take/Wear ..."
+    }
+  ],
+  "prerequisites": [
+    "A1_U16_L02"
+  ],
+  "communication_outcome": "You can say what to wear in different weather.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U16_L03_V01",
+      "en": "coat",
+      "ipa": "/kəʊt/",
+      "pronunciation_uz": "kout",
+      "uz": "palto",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Weather and clothes",
+      "example_en": "Wear a coat in winter.",
+      "example_uz": "Qishda palto kiying.",
+      "collocations": "a warm coat",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L03_V02",
+      "en": "umbrella",
+      "ipa": "/ʌmˈbrelə/",
+      "pronunciation_uz": "ambrele",
+      "uz": "soyabon",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Weather and clothes",
+      "example_en": "Take an umbrella.",
+      "example_uz": "Soyabon oling.",
+      "collocations": "a big umbrella",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L03_V03",
+      "en": "hat",
+      "ipa": "/hæt/",
+      "pronunciation_uz": "het",
+      "uz": "shlyapa, qalpoq",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Weather and clothes",
+      "example_en": "Wear a hat in the sun.",
+      "example_uz": "Quyoshda shlyapa kiying.",
+      "collocations": "a warm hat",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L03_V04",
+      "en": "scarf",
+      "ipa": "/skɑːf/",
+      "pronunciation_uz": "skaaf",
+      "uz": "sharf",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Weather and clothes",
+      "example_en": "I have a red scarf.",
+      "example_uz": "Mening qizil sharfim bor.",
+      "collocations": "a woollen scarf",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L03_V05",
+      "en": "gloves",
+      "ipa": "/ɡlʌvz/",
+      "pronunciation_uz": "glavz",
+      "uz": "qo'lqop",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Weather and clothes",
+      "example_en": "Wear gloves in the snow.",
+      "example_uz": "Qorda qo'lqop kiying.",
+      "collocations": "warm gloves",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L03_V06",
+      "en": "boots",
+      "ipa": "/buːts/",
+      "pronunciation_uz": "buuts",
+      "uz": "etik",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Weather and clothes",
+      "example_en": "Wear boots in the rain.",
+      "example_uz": "Yomg'irda etik kiying.",
+      "collocations": "rain boots",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L03_V07",
+      "en": "sunglasses",
+      "ipa": "/ˈsʌnɡlɑːsɪz/",
+      "pronunciation_uz": "sanglaasiz",
+      "uz": "quyosh ko'zoynagi",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Weather and clothes",
+      "example_en": "I wear sunglasses.",
+      "example_uz": "Men quyosh ko'zoynagi taqaman.",
+      "collocations": "a pair of sunglasses",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L03_V08",
+      "en": "T-shirt",
+      "ipa": "/ˈtiː ʃɜːt/",
+      "pronunciation_uz": "ti sheet",
+      "uz": "futbolka",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Weather and clothes",
+      "example_en": "I wear a T-shirt in summer.",
+      "example_uz": "Yozda futbolka kiyaman.",
+      "collocations": "a white T-shirt",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L03_V09",
+      "en": "sweater",
+      "ipa": "/ˈswetə/",
+      "pronunciation_uz": "sveter",
+      "uz": "sviter",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Weather and clothes",
+      "example_en": "Take a sweater.",
+      "example_uz": "Sviter oling.",
+      "collocations": "a warm sweater",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L03_V10",
+      "en": "need",
+      "ipa": "/niːd/",
+      "pronunciation_uz": "niid",
+      "uz": "kerak bo'lmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Weather and clothes",
+      "example_en": "You need a coat.",
+      "example_uz": "Sizga palto kerak.",
+      "collocations": "need help",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A mother tells her son what to wear.",
+    "context_uz": "Ona o'g'liga nima kiyish kerakligini aytmoqda.",
+    "speakers": [
+      {
+        "name": "Mother",
+        "role": "mother"
+      },
+      {
+        "name": "Aziz",
+        "role": "son"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Aziz",
+        "en": "Mum, what's the weather like?",
+        "uz": "Ona, ob-havo qanday?"
+      },
+      {
+        "line": 2,
+        "speaker": "Mother",
+        "en": "It's cold and rainy. Wear your coat.",
+        "uz": "Sovuq va yomg'irli. Paltongni kiy."
+      },
+      {
+        "line": 3,
+        "speaker": "Aziz",
+        "en": "Can I wear my T-shirt?",
+        "uz": "Futbolkamni kiysam bo'ladimi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Mother",
+        "en": "No, you can't. Wear a sweater and take an umbrella.",
+        "uz": "Yo'q. Sviter kiy va soyabon ol."
+      },
+      {
+        "line": 5,
+        "speaker": "Aziz",
+        "en": "What about boots?",
+        "uz": "Etik-chi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Mother",
+        "en": "Yes, wear your boots. It's very wet.",
+        "uz": "Ha, etigingni kiy. Juda nam."
+      }
+    ],
+    "key_expressions": [
+      "Wear your coat.",
+      "Take an umbrella.",
+      "It's cold and rainy."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is the weather like?",
+        "answer": "Cold and rainy."
+      },
+      {
+        "q": "Can Aziz wear a T-shirt?",
+        "answer": "No, he can't."
+      },
+      {
+        "q": "What does he take?",
+        "answer": "An umbrella."
+      }
+    ],
+    "shadowing_task": "Say: It's cold. Wear a coat and take an umbrella."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G123",
+      "pattern": "Wear/Take + clothes (imperative). You need + noun. It's + weather, so wear ...",
+      "explanation_uz": "Maslahat: Wear a coat. Take an umbrella. (buyruq mayli). 'need' - kerak: You need a coat. I need an umbrella. Sabab-natija: It's cold, so wear a coat (shuning uchun). 'wear' - kiymoq (doim), 'take' - o'zi bilan olmoq. 'a pair of' - jufti bor narsalar: a pair of gloves, a pair of boots, a pair of jeans.",
+      "forms": {
+        "positive": "Wear a coat. You need a scarf.",
+        "negative": "Don't wear a T-shirt.",
+        "question": "What should I wear? Do I need a coat?"
+      },
+      "examples": [
+        {
+          "en": "Take an umbrella.",
+          "uz": "Soyabon oling."
+        },
+        {
+          "en": "You need a hat.",
+          "uz": "Sizga shlyapa kerak."
+        },
+        {
+          "en": "Wear your boots.",
+          "uz": "Etigingizni kiying."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "You wear a coat.",
+          "correct": "Wear a coat.",
+          "note_uz": "buyruqda ega yo'q."
+        },
+        {
+          "incorrect": "A gloves",
+          "correct": "a pair of gloves",
+          "note_uz": "ko'plik / a pair of."
+        },
+        {
+          "incorrect": "I need to a coat.",
+          "correct": "I need a coat.",
+          "note_uz": "need + ot."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "wear / coat / cold",
+          "answer": "Wear a coat. It's cold."
+        },
+        {
+          "prompt": "take / umbrella / rain",
+          "answer": "Take an umbrella. It's rainy."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: It's very hot today. B: Wear a T-shirt and a hat. A: Do I need sunglasses? B: Yes, you do. The sun is strong. A: And a sweater? B: No, you don't. It's hot.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U16_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What is the weather like?",
+        "options": [
+          "Very hot",
+          "Rainy",
+          "Snowy",
+          "Cold"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "very hot."
+      },
+      {
+        "q": "What does A need?",
+        "options": [
+          "A coat",
+          "Sunglasses",
+          "Gloves",
+          "Boots"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "sunglasses."
+      },
+      {
+        "q": "Does A need a sweater?",
+        "options": [
+          "Always",
+          "Yes",
+          "No",
+          "Maybe"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "No, you don't."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "strong",
+        "uz": "kuchli"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Wear a coat.",
+      "Take an umbrella.",
+      "You need a hat.",
+      "Wear your boots.",
+      "It's cold, so wear gloves."
+    ],
+    "pronunciation_focus": "'umbrella' - am-BRE-le. 'sunglasses' - SAN-glaa-siz. 'sweater' - SVE-te.",
+    "question_answer": [
+      {
+        "q": "It's cold. What should I wear?",
+        "model_answer": "Wear a coat and a scarf."
+      },
+      {
+        "q": "It's rainy. What do I need?",
+        "model_answer": "You need an umbrella and boots."
+      }
+    ],
+    "sentence_construction": [
+      "Say what to wear in 4 kinds of weather.",
+      "Give advice to a friend."
+    ],
+    "short_monologue": "Give advice for 4 types of weather (8 sentences).",
+    "ai_tutor_conversation": "The AI tutor asks what to wear today. Give it advice."
+  },
+  "reading": {
+    "title": "Winter Clothes",
+    "text_en": "Winter is very cold in the north. People wear warm coats, hats, scarves and gloves. Children wear boots in the snow. In summer it's different. People wear T-shirts, shorts and sunglasses. In every season it's important to wear the right clothes.",
+    "text_uz": "Shimolda qish juda sovuq. Odamlar issiq palto, qalpoq, sharf va qo'lqop kiyishadi. Bolalar qorda etik kiyishadi. Yozda boshqacha. Odamlar futbolka, shortik va quyosh ko'zoynagi kiyishadi. Har faslda to'g'ri kiyim kiyish muhim.",
+    "key_vocabulary": [
+      "north",
+      "important",
+      "right"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Clothes for different weather."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What do people wear in winter?",
+        "answer": "Coats, hats, scarves and gloves."
+      },
+      {
+        "q": "What do people wear in summer?",
+        "answer": "T-shirts, shorts and sunglasses."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Why is it important to wear the right clothes?",
+        "answer": "To be comfortable in each season."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U16_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Ob-havoga qarab maslahat yozing (4 xil ob-havo, 8 gap).",
+    "model_answer": "It's cold. Wear a coat. It's rainy. Take an umbrella. It's sunny. Wear sunglasses. It's snowy. You need boots.",
+    "assessment_criteria": [
+      "Uses Wear/Take",
+      "Matches weather and clothes"
+    ],
+    "common_mistakes": [
+      "You wear a coat",
+      "A gloves"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U16_L03_MC1",
+        "q": "It's cold. ___ a coat.",
+        "options": [
+          "Wear",
+          "Wears",
+          "Wearing",
+          "To wear"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Wear."
+      },
+      {
+        "id": "A1_U16_L03_MC2",
+        "q": "___ an umbrella.",
+        "options": [
+          "Taking",
+          "Take",
+          "Takes",
+          "To take"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Take."
+      },
+      {
+        "id": "A1_U16_L03_MC3",
+        "q": "You ___ a hat.",
+        "options": [
+          "are need",
+          "needs",
+          "need",
+          "needing"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "You need."
+      },
+      {
+        "id": "A1_U16_L03_MC4",
+        "q": "a pair ___ gloves",
+        "options": [
+          "in",
+          "for",
+          "with",
+          "of"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "a pair of."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U16_L03_FB1",
+        "sentence": "It's rainy. ____ an umbrella.",
+        "answer": "Take",
+        "explanation_uz": "Take."
+      },
+      {
+        "id": "A1_U16_L03_FB2",
+        "sentence": "It's cold. ____ a coat.",
+        "answer": "Wear",
+        "explanation_uz": "Wear."
+      },
+      {
+        "id": "A1_U16_L03_FB3",
+        "sentence": "You ____ a scarf.",
+        "answer": "need",
+        "explanation_uz": "need."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U16_L03_SB1",
+        "words": [
+          "Wear",
+          "a",
+          "coat",
+          "."
+        ],
+        "answer": "Wear a coat.",
+        "explanation_uz": "Wear + ot."
+      },
+      {
+        "id": "A1_U16_L03_SB2",
+        "words": [
+          "Take",
+          "an",
+          "umbrella",
+          "."
+        ],
+        "answer": "Take an umbrella.",
+        "explanation_uz": "Take + ot."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U16_L03_TR1",
+        "direction": "en-uz",
+        "source": "Wear a coat. It's cold.",
+        "answer": "Palto kiying. Sovuq."
+      },
+      {
+        "id": "A1_U16_L03_TR2",
+        "direction": "uz-en",
+        "source": "Soyabon oling.",
+        "answer": "Take an umbrella."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U16_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va ob-havo va kiyimni moslang."
+    },
+    "speaking_task": {
+      "id": "A1_U16_L03_ST1",
+      "instruction_uz": "Maslahat bering."
+    },
+    "writing_task": {
+      "id": "A1_U16_L03_WT1",
+      "instruction_uz": "Ob-havoga qarab maslahat yozing.",
+      "model_answer": "It's cold. Wear a coat. It's sunny. Wear sunglasses."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U16_L03_RP1",
+      "scenario": "Mother",
+      "ai_role": "Mother",
+      "learner_role": "You",
+      "goal": "Ask what to wear",
+      "useful_expressions": [
+        "What's the weather like?",
+        "Can I wear ...?",
+        "Wear ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 2 questions",
+        "followed advice"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U16_L03_RP2",
+      "scenario": "Friend",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Give advice about clothes",
+      "useful_expressions": [
+        "It's ..., so wear ...",
+        "You need ...",
+        "Take ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 pieces of advice",
+        "used imperative"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "coat",
+      "umbrella",
+      "hat",
+      "scarf",
+      "gloves",
+      "boots",
+      "sunglasses",
+      "T-shirt",
+      "sweater",
+      "need"
+    ],
+    "main_grammar": "Wear/Take + clothes. You need ... a pair of ...",
+    "useful_expressions": [
+      "Wear a coat.",
+      "Take an umbrella.",
+      "You need boots."
+    ],
+    "checklist": [
+      "I can name 10 clothes items",
+      "I can give advice",
+      "I can use need"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Pack a bag for rainy weather.",
+    "Give advice to a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

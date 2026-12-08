@@ -1,0 +1,784 @@
+{
+  "lesson_id": "B2_U23_L03",
+  "level": "B2",
+  "unit_id": "B2_U23",
+  "lesson_number": 3,
+  "title_en": "Poverty and Inequality",
+  "title_uz": "Qashshoqlik va tengsizlik",
+  "duration_minutes": 12,
+  "topic": "poverty and inequality: concessive clauses with although, even though, whereas",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: poverty and inequality: concessive clauses with although, even though, whereas",
+      "uz": "Grammatikani qo'llash: poverty and inequality: concessive clauses with although, even though, whereas"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B2 skills",
+      "uz": "B2 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B2_U23_L02"
+  ],
+  "communication_outcome": "You can talk and write about: poverty and inequality: concessive clauses with although, even though, whereas.",
+  "vocabulary": [
+    {
+      "vocab_id": "B2_U23_L03_V01",
+      "en": "poverty",
+      "ipa": "/ˈpɒvəti/",
+      "pronunciation_uz": "poveti",
+      "uz": "qashshoqlik",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "poverty and inequality: concessive clauses with although, even though, whereas",
+      "example_en": "Fight poverty.",
+      "example_uz": "Qashshoqlikka qarshi kurashing.",
+      "collocations": "extreme poverty",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L03_V02",
+      "en": "inequality",
+      "ipa": "/ˌɪnɪˈkwɒləti/",
+      "pronunciation_uz": "inikvoleti",
+      "uz": "tengsizlik",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "poverty and inequality: concessive clauses with although, even though, whereas",
+      "example_en": "Reduce inequality.",
+      "example_uz": "Tengsizlikni kamaytiring.",
+      "collocations": "income inequality",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L03_V03",
+      "en": "income",
+      "ipa": "/ˈɪnkʌm/",
+      "pronunciation_uz": "inkam",
+      "uz": "daromad",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "poverty and inequality: concessive clauses with although, even though, whereas",
+      "example_en": "A low income.",
+      "example_uz": "Past daromad.",
+      "collocations": "average income",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L03_V04",
+      "en": "wealth",
+      "ipa": "/welθ/",
+      "pronunciation_uz": "welth",
+      "uz": "boylik",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "poverty and inequality: concessive clauses with although, even though, whereas",
+      "example_en": "Distribute wealth.",
+      "example_uz": "Boylikni taqsimlang.",
+      "collocations": "accumulate wealth",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L03_V05",
+      "en": "gap",
+      "ipa": "/gæp/",
+      "pronunciation_uz": "gep",
+      "uz": "tafovut",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "poverty and inequality: concessive clauses with although, even though, whereas",
+      "example_en": "The wealth gap.",
+      "example_uz": "Boylik tafovuti.",
+      "collocations": "widening gap",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L03_V06",
+      "en": "persist",
+      "ipa": "/pəˈsɪst/",
+      "pronunciation_uz": "pesist",
+      "uz": "davom etmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "poverty and inequality: concessive clauses with although, even though, whereas",
+      "example_en": "Problems persist.",
+      "example_uz": "Muammolar davom etadi.",
+      "collocations": "persist despite",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L03_V07",
+      "en": "deprived",
+      "ipa": "/dɪˈpraɪvd/",
+      "pronunciation_uz": "dipraivd",
+      "uz": "mahrum",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "poverty and inequality: concessive clauses with although, even though, whereas",
+      "example_en": "A deprived area.",
+      "example_uz": "Mahrum hudud.",
+      "collocations": "socially deprived",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L03_V08",
+      "en": "opportunity",
+      "ipa": "/ˌɒpəˈtjuːnəti/",
+      "pronunciation_uz": "opetyuuneti",
+      "uz": "imkoniyat",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "poverty and inequality: concessive clauses with although, even though, whereas",
+      "example_en": "Equal opportunity.",
+      "example_uz": "Teng imkoniyat.",
+      "collocations": "limited opportunities",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L03_V09",
+      "en": "welfare",
+      "ipa": "/ˈwelfeə/",
+      "pronunciation_uz": "welfee",
+      "uz": "farovonlik",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "poverty and inequality: concessive clauses with although, even though, whereas",
+      "example_en": "Welfare support.",
+      "example_uz": "Farovonlik yordami.",
+      "collocations": "welfare system",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L03_V10",
+      "en": "charity",
+      "ipa": "/ˈtʃærəti/",
+      "pronunciation_uz": "cherəti",
+      "uz": "xayriya",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "poverty and inequality: concessive clauses with although, even though, whereas",
+      "example_en": "Donate to charity.",
+      "example_uz": "Xayriyaga xayriya qiling.",
+      "collocations": "charity work",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L03_V11",
+      "en": "minimum wage",
+      "ipa": "/ˈmɪnɪməm weɪdʒ/",
+      "pronunciation_uz": "minimem weydj",
+      "uz": "minimal ish haqi",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "poverty and inequality: concessive clauses with although, even though, whereas",
+      "example_en": "Raise the minimum wage.",
+      "example_uz": "Minimal ish haqini oshiring.",
+      "collocations": "legal minimum wage",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L03_V12",
+      "en": "lift out of",
+      "ipa": "/lɪft aʊt əv/",
+      "pronunciation_uz": "lift aut ov",
+      "uz": "qutqarmoq",
+      "part_of_speech": "phrasal verb",
+      "level": "B2",
+      "topic": "poverty and inequality: concessive clauses with although, even though, whereas",
+      "example_en": "Lift out of poverty.",
+      "example_uz": "Qashshoqlikdan chiqaring.",
+      "collocations": "lift millions out of poverty",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L03_V13",
+      "en": "tackle",
+      "ipa": "/ˈtækl/",
+      "pronunciation_uz": "tekl",
+      "uz": "kurashmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "poverty and inequality: concessive clauses with although, even though, whereas",
+      "example_en": "Tackle inequality.",
+      "example_uz": "Tengsizlikka qarshi kurashing.",
+      "collocations": "tackle poverty",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L03_V14",
+      "en": "access",
+      "ipa": "/ˈækses/",
+      "pronunciation_uz": "ekses",
+      "uz": "kirish imkoni",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "poverty and inequality: concessive clauses with although, even though, whereas",
+      "example_en": "Access to education.",
+      "example_uz": "Ta'limga kirish imkoni.",
+      "collocations": "equal access",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two students debate how to reduce inequality.",
+    "context_uz": "Ikki talaba tengsizlikni kamaytirish haqida bahslashadi.",
+    "speakers": [
+      {
+        "name": "Ali",
+        "role": "student"
+      },
+      {
+        "name": "Eve",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Ali",
+        "en": "Although incomes have risen, inequality persists.",
+        "uz": "Daromadlar oshgan bo'lsa-da, tengsizlik saqlanib qolmoqda."
+      },
+      {
+        "line": 2,
+        "speaker": "Eve",
+        "en": "Yes. Despite working hard, many people remain poor.",
+        "uz": "Ha. Qattiq ishlashga qaramay, ko'p odamlar kambag'al qolmoqda."
+      },
+      {
+        "line": 3,
+        "speaker": "Ali",
+        "en": "The rich get richer, whereas the poor lack opportunities.",
+        "uz": "Boylar boyiydi, kambag'allarda esa imkoniyatlar yo'q."
+      },
+      {
+        "line": 4,
+        "speaker": "Eve",
+        "en": "Even so, welfare and education have lifted millions out of poverty.",
+        "uz": "Shunga qaramay, farovonlik va ta'lim millionlarni qashshoqlikdan chiqardi."
+      },
+      {
+        "line": 5,
+        "speaker": "Ali",
+        "en": "Nevertheless, the wealth gap keeps widening.",
+        "uz": "Shunga qaramay, boylik tafovuti kengayishda davom etmoqda."
+      },
+      {
+        "line": 6,
+        "speaker": "Eve",
+        "en": "No matter how hard we try, change takes time.",
+        "uz": "Qanchalik urinmaylik, o'zgarish vaqt oladi."
+      }
+    ],
+    "key_expressions": [
+      "Although incomes have risen, inequality persists.",
+      "The rich get richer, whereas the poor lack opportunities.",
+      "Nevertheless, the wealth gap keeps widening."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What persists?",
+        "answer": "Inequality."
+      },
+      {
+        "q": "What lifted millions out of poverty?",
+        "answer": "Welfare and education."
+      },
+      {
+        "q": "What keeps widening?",
+        "answer": "The wealth gap."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B2_G531",
+      "pattern": "concession and contrast: although/even though/though + clause; despite/in spite of + noun/-ing; whereas/while; however/nevertheless; no matter how/what",
+      "explanation_uz": "Konsessiv: Although/Even though/Though + gap: Although incomes have risen, inequality persists. Despite/In spite of + ot/V-ing: Despite rising incomes,... Despite the fact that + gap. Qarama-qarshilik: whereas/while: The rich grow richer, whereas the poor stay poor. Gap boshi: However,...; Nevertheless,...; Even so,... No matter how hard they work,... Ehtiyot: although + but ishlatilmaydi.",
+      "forms": {
+        "positive": "Although incomes rose, inequality persists.",
+        "negative": "Despite working hard, many remain poor.",
+        "question": "Why does inequality persist?"
+      },
+      "examples": [
+        {
+          "en": "Although incomes rose, inequality persists.",
+          "uz": "Daromadlar oshgan bo'lsa-da, tengsizlik saqlanib qolmoqda."
+        },
+        {
+          "en": "Despite working hard, many remain poor.",
+          "uz": "Qattiq ishlashga qaramay, ko'pchilik kambag'al qolmoqda."
+        },
+        {
+          "en": "The rich grow richer, whereas the poor do not.",
+          "uz": "Boylar boyiydi, kambag'allar esa yo'q."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Although rich, but unhappy.",
+          "correct": "Although rich, he is unhappy.",
+          "note_uz": "but yo'q."
+        },
+        {
+          "incorrect": "Despite he worked hard.",
+          "correct": "Despite working hard / Despite the fact that he worked hard.",
+          "note_uz": "despite."
+        },
+        {
+          "incorrect": "In spite the rain.",
+          "correct": "In spite of the rain.",
+          "note_uz": "of."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "rose / although / incomes / persists / inequality",
+          "answer": "although incomes rose inequality persists"
+        },
+        {
+          "prompt": "hard / despite / working / poor / remain / many",
+          "answer": "despite working hard many remain poor"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Yes. Despite working hard, many people remain poor. Even so, welfare and education have lifted millions out of poverty. No matter how hard we try, change takes time.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B2_audio_p06_b.zip",
+      "file": "B2_U23_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Persists?",
+        "options": [
+          "Inequality",
+          "Trade",
+          "Rain",
+          "Peace"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "inequality."
+      },
+      {
+        "q": "Lifted?",
+        "options": [
+          "Wars",
+          "Welfare and education",
+          "Floods",
+          "Noise"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "welfare."
+      },
+      {
+        "q": "Widening?",
+        "options": [
+          "River",
+          "Door",
+          "Wealth gap",
+          "Road"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "gap."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Although incomes rose, inequality persists.",
+        "uz": "Daromadlar oshgan bo'lsa-da, tengsizlik saqlanib qolmoqda."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Although incomes have risen, inequality persists.",
+      "Although ..., ...",
+      "Despite ...-ing, ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What persists?",
+        "model_answer": "Inequality."
+      },
+      {
+        "q": "What lifted millions out of poverty?",
+        "model_answer": "Welfare and education."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: express concession and contrast"
+  },
+  "reading": {
+    "title": "The Wealth Gap",
+    "text_en": "Although global incomes have risen over recent decades, inequality persists and, in many countries, is widening. Despite the fact that millions have been lifted out of extreme poverty, the richest tenth still owns most of the wealth, whereas the poorest lack access to education and healthcare. Nevertheless, policies such as a higher minimum wage and equal opportunities can narrow the gap. No matter how complex the problem, most economists agree that tackling it benefits everyone. Critics point out, however, that economic growth alone will not solve the problem unless its benefits are shared fairly. Whether societies are willing to pay the short-term cost of reform remains an open question.",
+    "text_uz": "So'nggi o'n yilliklarda global daromadlar oshgan bo'lsa-da, tengsizlik saqlanib qolmoqda va ko'p mamlakatlarda kengaymoqda. Millionlab odamlar o'ta qashshoqlikdan chiqarilganiga qaramay, eng boy o'ndan bir qismi hali ham boylikning ko'p qismiga egalik qiladi, eng kambag'allar esa ta'lim va sog'liqni saqlashga kirish imkoniga ega emas. Shunga qaramay, yuqoriroq minimal ish haqi va teng imkoniyatlar kabi siyosatlar tafovutni qisqartirishi mumkin. Muammo qanchalik murakkab bo'lmasin, ko'pchilik iqtisodchilar unga qarshi kurashish hammaga foyda keltirishiga rozi. Biroq tanqidchilar iqtisodiy o'sishning o'zi uning foydalari adolatli taqsimlanmasa, muammoni hal qilmasligini ta'kidlaydi. Jamiyatlar islohotning qisqa muddatli narxini to'lashga tayyormi yoki yo'qmi, ochiq savol bo'lib qolmoqda.",
+    "key_vocabulary": [
+      "persists",
+      "widening",
+      "narrow"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "The wealth gap."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What has risen?",
+        "answer": "Global incomes."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What can narrow the gap?",
+        "answer": "Higher minimum wage and equal opportunities."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B2_reading_v2_p10.zip",
+      "file": "B2_U23_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 5 sentences using although, despite, whereas, nevertheless and no matter how.",
+    "model_answer": "Although incomes rose, poverty persists. Despite working hard, many struggle. The rich gain, whereas the poor lose. Nevertheless, progress is possible. No matter how hard it is, we must try.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "Although rich, but unhappy.",
+      "Despite he worked hard."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B2_U23_L03_MC1",
+        "q": "___ incomes rose, inequality persists.",
+        "options": [
+          "Although",
+          "However",
+          "Whereas of",
+          "Despite"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "although."
+      },
+      {
+        "id": "B2_U23_L03_MC2",
+        "q": "___ working hard, he is poor.",
+        "options": [
+          "However",
+          "Despite",
+          "Though of",
+          "Although"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "despite."
+      },
+      {
+        "id": "B2_U23_L03_MC3",
+        "q": "Some are rich, ___ others are poor.",
+        "options": [
+          "however",
+          "despite",
+          "whereas",
+          "unless"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "whereas."
+      },
+      {
+        "id": "B2_U23_L03_MC4",
+        "q": "___, progress is possible.",
+        "options": [
+          "Although",
+          "Despite",
+          "While of",
+          "Nevertheless"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "nevertheless."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B2_U23_L03_FB1",
+        "sentence": "____ incomes rose, poverty persists.",
+        "answer": "Although",
+        "explanation_uz": "Although."
+      },
+      {
+        "id": "B2_U23_L03_FB2",
+        "sentence": "____ working hard, many remain poor.",
+        "answer": "Despite",
+        "explanation_uz": "Despite."
+      },
+      {
+        "id": "B2_U23_L03_FB3",
+        "sentence": "The rich gain, ____ the poor lose.",
+        "answer": "whereas",
+        "explanation_uz": "whereas."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B2_U23_L03_SB1",
+        "words": [
+          "Although",
+          "incomes",
+          "rose",
+          "poverty",
+          "persists",
+          "."
+        ],
+        "answer": "Although incomes rose, poverty persists.",
+        "explanation_uz": "although"
+      },
+      {
+        "id": "B2_U23_L03_SB2",
+        "words": [
+          "Despite",
+          "working",
+          "hard",
+          "many",
+          "remain",
+          "poor",
+          "."
+        ],
+        "answer": "Despite working hard, many remain poor.",
+        "explanation_uz": "despite + -ing"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B2_U23_L03_TR1",
+        "direction": "en-uz",
+        "source": "Although incomes rose, inequality persists.",
+        "answer": "Daromadlar oshgan bo'lsa-da, tengsizlik saqlanib qolmoqda."
+      },
+      {
+        "id": "B2_U23_L03_TR2",
+        "direction": "uz-en",
+        "source": "Qattiq ishlashga qaramay, u kambag'al.",
+        "answer": "Despite working hard, he is poor."
+      }
+    ],
+    "listening_task": {
+      "id": "B2_U23_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B2_U23_L03_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B2_U23_L03_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Although incomes rose, poverty persists."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B2_U23_L03_RP1",
+      "scenario": "Debate",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Discuss inequality",
+      "useful_expressions": [
+        "although",
+        "despite",
+        "whereas"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "contrastive"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B2_U23_L03_RP2",
+      "scenario": "Essay",
+      "ai_role": "Writer",
+      "learner_role": "You",
+      "goal": "Show concession",
+      "useful_expressions": [
+        "nevertheless",
+        "even so",
+        "no matter how"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "poverty",
+      "inequality",
+      "income",
+      "wealth",
+      "gap",
+      "persist",
+      "deprived",
+      "opportunity",
+      "welfare",
+      "charity",
+      "minimum wage",
+      "lift out of",
+      "tackle",
+      "access"
+    ],
+    "main_grammar": "concessive clauses on poverty and inequality.",
+    "useful_expressions": [
+      "Although ..., ...",
+      "Despite ...-ing, ...",
+      "..., whereas ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

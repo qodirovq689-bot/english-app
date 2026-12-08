@@ -1,0 +1,753 @@
+{
+  "lesson_id": "A2_U18_L05",
+  "level": "A2",
+  "unit_id": "A2_U18",
+  "lesson_number": 5,
+  "title_en": "Save or Spend?",
+  "title_uz": "Jamg'arishmi yoki sarflashmi?",
+  "duration_minutes": 12,
+  "topic": "Linking ideas with and, but, or",
+  "learning_objectives": [
+    {
+      "en": "Review and use: linking ideas with and, but, or",
+      "uz": "Takrorlash va qo'llash: linking ideas with and, but, or"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your A1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "A2_U18_L04"
+  ],
+  "communication_outcome": "You can handle a real-life situation: linking ideas with and, but, or.",
+  "vocabulary": [
+    {
+      "vocab_id": "A2_U18_L05_V01",
+      "en": "and",
+      "ipa": "/ænd/",
+      "pronunciation_uz": "end",
+      "uz": "va",
+      "part_of_speech": "conjunction",
+      "level": "A2",
+      "topic": "Linking ideas with and, but, or",
+      "example_en": "Bread and milk.",
+      "example_uz": "Non va sut.",
+      "collocations": "and also",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L05_V02",
+      "en": "but",
+      "ipa": "/bʌt/",
+      "pronunciation_uz": "bat",
+      "uz": "lekin",
+      "part_of_speech": "conjunction",
+      "level": "A2",
+      "topic": "Linking ideas with and, but, or",
+      "example_en": "It's nice, but expensive.",
+      "example_uz": "U yaxshi, lekin qimmat.",
+      "collocations": "but then",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L05_V03",
+      "en": "or",
+      "ipa": "/ɔː/",
+      "pronunciation_uz": "oo",
+      "uz": "yoki",
+      "part_of_speech": "conjunction",
+      "level": "A2",
+      "topic": "Linking ideas with and, but, or",
+      "example_en": "Cash or card?",
+      "example_uz": "Naqdmi yoki karta?",
+      "collocations": "or else",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L05_V04",
+      "en": "also",
+      "ipa": "/ˈɔːlsəʊ/",
+      "pronunciation_uz": "oolsou",
+      "uz": "ham",
+      "part_of_speech": "adverb",
+      "level": "A2",
+      "topic": "Linking ideas with and, but, or",
+      "example_en": "I also save money.",
+      "example_uz": "Men ham pul yig'aman.",
+      "collocations": "also important",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L05_V05",
+      "en": "however",
+      "ipa": "/haʊˈevə/",
+      "pronunciation_uz": "haueve",
+      "uz": "biroq",
+      "part_of_speech": "adverb",
+      "level": "A2",
+      "topic": "Linking ideas with and, but, or",
+      "example_en": "However, it was too dear.",
+      "example_uz": "Biroq u juda qimmat edi.",
+      "collocations": "however much",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L05_V06",
+      "en": "too",
+      "ipa": "/tuː/",
+      "pronunciation_uz": "tu",
+      "uz": "ham",
+      "part_of_speech": "adverb",
+      "level": "A2",
+      "topic": "Linking ideas with and, but, or",
+      "example_en": "I like it too.",
+      "example_uz": "Menga ham yoqadi.",
+      "collocations": "me too",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L05_V07",
+      "en": "income",
+      "ipa": "/ˈɪnkʌm/",
+      "pronunciation_uz": "inkam",
+      "uz": "daromad",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Linking ideas with and, but, or",
+      "example_en": "My income is low.",
+      "example_uz": "Daromadim past.",
+      "collocations": "a monthly income",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L05_V08",
+      "en": "expenses",
+      "ipa": "/ɪkˈspensɪz/",
+      "pronunciation_uz": "ikspensiz",
+      "uz": "xarajatlar",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Linking ideas with and, but, or",
+      "example_en": "I check my expenses.",
+      "example_uz": "Xarajatlarimni tekshiraman.",
+      "collocations": "monthly expenses",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L05_V09",
+      "en": "rent",
+      "ipa": "/rent/",
+      "pronunciation_uz": "rent",
+      "uz": "ijara",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Linking ideas with and, but, or",
+      "example_en": "I pay rent monthly.",
+      "example_uz": "Oyiga ijara to'layman.",
+      "collocations": "pay rent",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L05_V10",
+      "en": "bill",
+      "ipa": "/bɪl/",
+      "pronunciation_uz": "bil",
+      "uz": "hisob (to'lov)",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Linking ideas with and, but, or",
+      "example_en": "I pay the bills.",
+      "example_uz": "To'lovlarni to'layman.",
+      "collocations": "an electricity bill",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L05_V11",
+      "en": "luxury",
+      "ipa": "/ˈlʌkʃəri/",
+      "pronunciation_uz": "lakshari",
+      "uz": "hashamat",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Linking ideas with and, but, or",
+      "example_en": "A holiday is a luxury.",
+      "example_uz": "Ta'til hashamat.",
+      "collocations": "a luxury item",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L05_V12",
+      "en": "essential",
+      "ipa": "/ɪˈsenʃl/",
+      "pronunciation_uz": "isenshl",
+      "uz": "zarur",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Linking ideas with and, but, or",
+      "example_en": "Food is essential.",
+      "example_uz": "Ovqat zarur.",
+      "collocations": "essential items",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two flatmates plan their monthly budget.",
+    "context_uz": "Ikki kvartirador oylik byudjetini rejalashtiradi.",
+    "speakers": [
+      {
+        "name": "Kai",
+        "role": "flatmate"
+      },
+      {
+        "name": "Lou",
+        "role": "flatmate"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Kai",
+        "en": "Let's look at our expenses. We pay rent and bills every month.",
+        "uz": "Xarajatlarimizni ko'raylik. Har oy ijara va to'lovlarni to'laymiz."
+      },
+      {
+        "line": 2,
+        "speaker": "Lou",
+        "en": "Yes, and we spend a lot on food. Do we need all that, or can we cut something?",
+        "uz": "Ha, va ovqatga ko'p sarflaymiz. Hammasi kerakmi yoki nimadir qisqartira olamizmi?"
+      },
+      {
+        "line": 3,
+        "speaker": "Kai",
+        "en": "We can eat out less. I like restaurants, but they're expensive.",
+        "uz": "Kamroq restoranda ovqatlana olamiz. Restoranlarni yoqtiraman, lekin qimmat."
+      },
+      {
+        "line": 4,
+        "speaker": "Lou",
+        "en": "Good idea. We could also cancel that streaming service.",
+        "uz": "Yaxshi fikr. Oqimli xizmatni ham bekor qilsak bo'ladi."
+      },
+      {
+        "line": 5,
+        "speaker": "Kai",
+        "en": "However, I don't want to give up the internet. It's essential.",
+        "uz": "Biroq internetdan voz kechmoqchi emasman. U zarur."
+      },
+      {
+        "line": 6,
+        "speaker": "Lou",
+        "en": "Agreed. Rent, bills and internet stay; restaurants and streaming go.",
+        "uz": "Kelishdik. Ijara, to'lovlar va internet qoladi; restoran va oqimli xizmat ketadi."
+      }
+    ],
+    "key_expressions": [
+      "We pay rent and bills.",
+      "I like restaurants, but they're expensive.",
+      "The internet is essential."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What do they pay monthly?",
+        "answer": "Rent and bills."
+      },
+      {
+        "q": "What can they cut?",
+        "answer": "Restaurants, streaming."
+      },
+      {
+        "q": "What stays?",
+        "answer": "Rent, bills, internet."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A2_G141",
+      "pattern": "and (add), but (contrast), or (choice), also, however; I like shopping, but I try to save.",
+      "explanation_uz": "Bog'lovchilar: and = va (qo'shish): I earn money and I save some. but = lekin (qarama-qarshilik): I like shopping, but I try to save. or = yoki (tanlov): Do you pay by card or in cash? also, too, however. Ro'yxatda: I bought bread, milk and eggs.",
+      "forms": {
+        "positive": "I earn money and save some.",
+        "negative": "I like shopping, but I can't afford it.",
+        "question": "Do you pay by card or in cash?"
+      },
+      "examples": [
+        {
+          "en": "I earn money and I save some.",
+          "uz": "Pul topaman va ba'zisini yig'aman."
+        },
+        {
+          "en": "I like shopping, but I can't afford it.",
+          "uz": "Xarid qilishni yoqtiraman, lekin qurbim yetmaydi."
+        },
+        {
+          "en": "Do you pay by card or in cash?",
+          "uz": "Karta bilan to'laysizmi yoki naqdmi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I like it and I can't buy.",
+          "correct": "I like it, but I can't buy it.",
+          "note_uz": "qarama-qarshilik: but."
+        },
+        {
+          "incorrect": "Card and cash?",
+          "correct": "Card or cash?",
+          "note_uz": "tanlov: or."
+        },
+        {
+          "incorrect": "I bought bread, milk, and and eggs.",
+          "correct": "I bought bread, milk and eggs.",
+          "note_uz": "bitta and."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "shopping / like / I / but / can't / afford / I / it",
+          "answer": "I like shopping, but I can't afford it."
+        },
+        {
+          "prompt": "card / or / pay / do / cash / you / by / in",
+          "answer": "Do you pay by card or in cash?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Do you prefer to save or to spend? B: I save some, but I also spend on hobbies. A: Do you pay by card or in cash? B: Card, because it's easier.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A2_audio_p04_b.zip",
+      "file": "A2_U18_L05_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Habit?",
+        "options": [
+          "Neither",
+          "Save and spend",
+          "Only spend",
+          "Only save"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "both."
+      },
+      {
+        "q": "Payment?",
+        "options": [
+          "Cash",
+          "Cheque",
+          "Card",
+          "Phone"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "card."
+      },
+      {
+        "q": "Why?",
+        "options": [
+          "Cheaper",
+          "Safer",
+          "Faster",
+          "Easier"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "easier."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "I earn money and I save some.",
+        "uz": "Pul topaman va ba'zisini yig'aman."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Let's look at our expenses. We pay rent and bills every month.",
+      "I like shopping, but I can't afford it.",
+      "Rent and bills."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What do they pay monthly?",
+        "model_answer": "Rent and bills."
+      },
+      {
+        "q": "What can they cut?",
+        "model_answer": "Restaurants, streaming."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: link ideas about money"
+  },
+  "reading": {
+    "title": "My Monthly Budget",
+    "text_en": "My income is not very high, but I manage it carefully. I pay rent and bills first. Then I buy food and travel tickets. I also save a little every month. I like clothes, but I only buy them in the sales. A holiday is a luxury, so I plan it a year ahead. I never spend money without thinking first. My plan is to save more next year.",
+    "text_uz": "Daromadim unchalik baland emas, lekin uni ehtiyotkorlik bilan boshqaraman. Avval ijara va to'lovlarni to'layman. Keyin ovqat va yo'l chiptalarini olaman. Har oy biroz jamg'araman ham. Kiyimni yoqtiraman, lekin faqat chegirmalarda olaman. Ta'til hashamat, shuning uchun uni bir yil oldin rejalashtiraman. Men hech qachon o'ylamasdan pul sarflamayman. Rejam kelasi yil ko'proq jamg'arishdir.",
+    "key_vocabulary": [
+      "manage",
+      "sales",
+      "ahead"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "My monthly budget."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does he pay first?",
+        "answer": "Rent and bills."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "When does he buy clothes?",
+        "answer": "In the sales."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A2_reading_v2_p08.zip",
+      "file": "A2_U18_L05_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write about your income and expenses (7 sentences) using and, but, or.",
+    "model_answer": "I get pocket money every week and I save half. I like games, but they're expensive. I buy snacks and drinks. I usually pay in cash or by card. I want a new phone, so I'm saving. I also help at home and my mum gives me a little extra.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "I like it and I can't buy.",
+      "Card and cash?"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A2_U18_L05_MC1",
+        "q": "I like shopping, ___ I can't afford it.",
+        "options": [
+          "or",
+          "but",
+          "so",
+          "and"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "but."
+      },
+      {
+        "id": "A2_U18_L05_MC2",
+        "q": "Bread ___ milk.",
+        "options": [
+          "but",
+          "or",
+          "and",
+          "because"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "and."
+      },
+      {
+        "id": "A2_U18_L05_MC3",
+        "q": "Card ___ cash?",
+        "options": [
+          "but",
+          "and",
+          "so",
+          "or"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "or."
+      },
+      {
+        "id": "A2_U18_L05_MC4",
+        "q": "I ___ save money.",
+        "options": [
+          "also",
+          "too",
+          "neither",
+          "either"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "also."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A2_U18_L05_FB1",
+        "sentence": "I like it, ____ it's dear.",
+        "answer": "but",
+        "explanation_uz": "but."
+      },
+      {
+        "id": "A2_U18_L05_FB2",
+        "sentence": "Bread ____ milk.",
+        "answer": "and",
+        "explanation_uz": "and."
+      },
+      {
+        "id": "A2_U18_L05_FB3",
+        "sentence": "Card ____ cash?",
+        "answer": "or",
+        "explanation_uz": "or."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A2_U18_L05_SB1",
+        "words": [
+          "I",
+          "like",
+          "it",
+          ",",
+          "but",
+          "it's",
+          "expensive",
+          "."
+        ],
+        "answer": "I like it, but it's expensive.",
+        "explanation_uz": "but = contrast"
+      },
+      {
+        "id": "A2_U18_L05_SB2",
+        "words": [
+          "Do",
+          "you",
+          "pay",
+          "by",
+          "card",
+          "or",
+          "cash",
+          "?"
+        ],
+        "answer": "Do you pay by card or cash?",
+        "explanation_uz": "or = choice"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A2_U18_L05_TR1",
+        "direction": "en-uz",
+        "source": "Rent and bills.",
+        "answer": "Ijara va to'lovlar."
+      },
+      {
+        "id": "A2_U18_L05_TR2",
+        "direction": "uz-en",
+        "source": "Men ham pul yig'aman.",
+        "answer": "I also save money."
+      }
+    ],
+    "listening_task": {
+      "id": "A2_U18_L05_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "A2_U18_L05_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "A2_U18_L05_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "I get pocket money every week and I save half."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A2_U18_L05_RP1",
+      "scenario": "Budget",
+      "ai_role": "Flatmate",
+      "learner_role": "You",
+      "goal": "Plan a budget",
+      "useful_expressions": [
+        "We pay ... and ...",
+        "I like ..., but ...",
+        "We could ... or ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "used and, but, or",
+        "made a plan"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A2_U18_L05_RP2",
+      "scenario": "Choice",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Talk about habits",
+      "useful_expressions": [
+        "Do you ... or ...?",
+        "I also ...",
+        "However, ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked a choice",
+        "used also"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "and",
+      "but",
+      "or",
+      "also",
+      "however",
+      "too",
+      "income",
+      "expenses",
+      "rent",
+      "bill",
+      "luxury",
+      "essential"
+    ],
+    "main_grammar": "and, but, or for linking ideas about money.",
+    "useful_expressions": [
+      "I like shopping, but I can't afford it.",
+      "Rent and bills.",
+      "Card or cash?"
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

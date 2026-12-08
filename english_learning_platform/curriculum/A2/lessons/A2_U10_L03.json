@@ -1,0 +1,748 @@
+{
+  "lesson_id": "A2_U10_L03",
+  "level": "A2",
+  "unit_id": "A2_U10",
+  "lesson_number": 3,
+  "title_en": "Is There Anything in the Fridge?",
+  "title_uz": "Muzlatgichda biror narsa bormi?",
+  "duration_minutes": 12,
+  "topic": "Quantifiers: some, any, no, every, all",
+  "learning_objectives": [
+    {
+      "en": "Review and use: quantifiers: some, any, no, every, all",
+      "uz": "Takrorlash va qo'llash: quantifiers: some, any, no, every, all"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your A1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "A2_U10_L02"
+  ],
+  "communication_outcome": "You can handle a real-life situation: quantifiers: some, any, no, every, all.",
+  "vocabulary": [
+    {
+      "vocab_id": "A2_U10_L03_V01",
+      "en": "fridge",
+      "ipa": "/frɪdʒ/",
+      "pronunciation_uz": "fridj",
+      "uz": "muzlatgich",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Quantifiers: some, any, no, every, all",
+      "example_en": "The milk is in the fridge.",
+      "example_uz": "Sut muzlatgichda.",
+      "collocations": "open the fridge",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U10_L03_V02",
+      "en": "cupboard",
+      "ipa": "/ˈkʌbəd/",
+      "pronunciation_uz": "kabed",
+      "uz": "shkaf (oshxona)",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Quantifiers: some, any, no, every, all",
+      "example_en": "The plates are in the cupboard.",
+      "example_uz": "Likopchalar shkafda.",
+      "collocations": "a kitchen cupboard",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U10_L03_V03",
+      "en": "empty",
+      "ipa": "/ˈempti/",
+      "pronunciation_uz": "empti",
+      "uz": "bo'sh",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Quantifiers: some, any, no, every, all",
+      "example_en": "The fridge is empty.",
+      "example_uz": "Muzlatgich bo'sh.",
+      "collocations": "an empty box",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U10_L03_V04",
+      "en": "full",
+      "ipa": "/fʊl/",
+      "pronunciation_uz": "ful",
+      "uz": "to'la",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Quantifiers: some, any, no, every, all",
+      "example_en": "The bag is full.",
+      "example_uz": "Sumka to'la.",
+      "collocations": "full of food",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U10_L03_V05",
+      "en": "some",
+      "ipa": "/sʌm/",
+      "pronunciation_uz": "sam",
+      "uz": "bir oz, bir nechta",
+      "part_of_speech": "determiner",
+      "level": "A2",
+      "topic": "Quantifiers: some, any, no, every, all",
+      "example_en": "I have some milk.",
+      "example_uz": "Menda bir oz sut bor.",
+      "collocations": "some water",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U10_L03_V06",
+      "en": "any",
+      "ipa": "/ˈeni/",
+      "pronunciation_uz": "eni",
+      "uz": "hech (inkor), biror (savol)",
+      "part_of_speech": "determiner",
+      "level": "A2",
+      "topic": "Quantifiers: some, any, no, every, all",
+      "example_en": "Is there any bread?",
+      "example_uz": "Non bormi?",
+      "collocations": "any more",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U10_L03_V07",
+      "en": "no",
+      "ipa": "/nəʊ/",
+      "pronunciation_uz": "nou",
+      "uz": "hech qanday",
+      "part_of_speech": "determiner",
+      "level": "A2",
+      "topic": "Quantifiers: some, any, no, every, all",
+      "example_en": "There is no sugar.",
+      "example_uz": "Shakar yo'q.",
+      "collocations": "no problem",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U10_L03_V08",
+      "en": "every",
+      "ipa": "/ˈevri/",
+      "pronunciation_uz": "evri",
+      "uz": "har bir",
+      "part_of_speech": "determiner",
+      "level": "A2",
+      "topic": "Quantifiers: some, any, no, every, all",
+      "example_en": "Every room is clean.",
+      "example_uz": "Har bir xona toza.",
+      "collocations": "every day",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U10_L03_V09",
+      "en": "all",
+      "ipa": "/ɔːl/",
+      "pronunciation_uz": "ool",
+      "uz": "hamma, barcha",
+      "part_of_speech": "determiner",
+      "level": "A2",
+      "topic": "Quantifiers: some, any, no, every, all",
+      "example_en": "All the rooms are big.",
+      "example_uz": "Hamma xonalar katta.",
+      "collocations": "all day",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U10_L03_V10",
+      "en": "everything",
+      "ipa": "/ˈevriθɪŋ/",
+      "pronunciation_uz": "evrithing",
+      "uz": "hamma narsa",
+      "part_of_speech": "pronoun",
+      "level": "A2",
+      "topic": "Quantifiers: some, any, no, every, all",
+      "example_en": "Everything is ready.",
+      "example_uz": "Hamma narsa tayyor.",
+      "collocations": "everything is fine",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U10_L03_V11",
+      "en": "nothing",
+      "ipa": "/ˈnʌθɪŋ/",
+      "pronunciation_uz": "nathing",
+      "uz": "hech narsa",
+      "part_of_speech": "pronoun",
+      "level": "A2",
+      "topic": "Quantifiers: some, any, no, every, all",
+      "example_en": "There is nothing in the box.",
+      "example_uz": "Qutida hech narsa yo'q.",
+      "collocations": "nothing special",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U10_L03_V12",
+      "en": "anything",
+      "ipa": "/ˈeniθɪŋ/",
+      "pronunciation_uz": "enithing",
+      "uz": "biror narsa",
+      "part_of_speech": "pronoun",
+      "level": "A2",
+      "topic": "Quantifiers: some, any, no, every, all",
+      "example_en": "Is there anything to eat?",
+      "example_uz": "Yeydigan biror narsa bormi?",
+      "collocations": "anything else",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two flatmates check the kitchen before shopping.",
+    "context_uz": "Ikki kvartirador xarid oldidan oshxonani tekshiradi.",
+    "speakers": [
+      {
+        "name": "Sam",
+        "role": "flatmate"
+      },
+      {
+        "name": "Lena",
+        "role": "flatmate"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Sam",
+        "en": "Is there anything to eat? I'm hungry.",
+        "uz": "Yeydigan biror narsa bormi? Qornim och."
+      },
+      {
+        "line": 2,
+        "speaker": "Lena",
+        "en": "Let me see. There are some eggs, but there isn't any bread.",
+        "uz": "Ko'ray-chi. Bir nechta tuxum bor, lekin non yo'q."
+      },
+      {
+        "line": 3,
+        "speaker": "Sam",
+        "en": "Is there any milk?",
+        "uz": "Sut bormi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Lena",
+        "en": "No, there's no milk. The fridge is almost empty.",
+        "uz": "Yo'q, sut yo'q. Muzlatgich deyarli bo'sh."
+      },
+      {
+        "line": 5,
+        "speaker": "Sam",
+        "en": "And in the cupboard? Are there any biscuits?",
+        "uz": "Shkafda-chi? Pechenye bormi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Lena",
+        "en": "There are some, but we need everything for dinner. Let's go shopping!",
+        "uz": "Bir nechtasi bor, lekin kechki ovqat uchun hamma narsa kerak. Do'konga boraylik!"
+      }
+    ],
+    "key_expressions": [
+      "Is there anything to eat?",
+      "There isn't any bread.",
+      "There's no milk."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Are there any eggs?",
+        "answer": "Yes, some."
+      },
+      {
+        "q": "Is there any bread?",
+        "answer": "No."
+      },
+      {
+        "q": "Is the fridge full?",
+        "answer": "No, it's almost empty."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A2_G075",
+      "pattern": "some (positive), any (negative/question), no = not any, every + singular, all + plural",
+      "explanation_uz": "some darak gapda: There is some milk. any inkor va savolda: There isn't any bread. Is there any juice? no = not any: There is no sugar. every + birlik ot: Every room has a window. all + ko'plik: All the rooms are clean. Taklifda some ishlatiladi: Would you like some tea?",
+      "forms": {
+        "positive": "There is some milk. Every room has a window.",
+        "negative": "There isn't any bread. There is no sugar.",
+        "question": "Is there any juice? Are there any eggs?"
+      },
+      "examples": [
+        {
+          "en": "There are some apples in the bowl.",
+          "uz": "Idishda bir nechta olma bor."
+        },
+        {
+          "en": "There isn't any milk.",
+          "uz": "Sut yo'q."
+        },
+        {
+          "en": "Every room has a window.",
+          "uz": "Har bir xonada deraza bor."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I have any money.",
+          "correct": "I don't have any money.",
+          "note_uz": "any inkorda."
+        },
+        {
+          "incorrect": "There is no any milk.",
+          "correct": "There is no milk.",
+          "note_uz": "no bilan any ishlatilmaydi."
+        },
+        {
+          "incorrect": "Every rooms are clean.",
+          "correct": "Every room is clean.",
+          "note_uz": "every + birlik."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "any / there / bread / isn't",
+          "answer": "There isn't any bread."
+        },
+        {
+          "prompt": "room / every / window / has / a",
+          "answer": "Every room has a window."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Would you like some tea? B: Yes, please. A: Do you want any sugar? B: No, thanks. I don't take any. A: Is there anything else? B: Some biscuits, please. A: Sorry, there aren't any. There are some apples.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A2_audio_p02_c.zip",
+      "file": "A2_U10_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Offer?",
+        "options": [
+          "Coffee",
+          "Tea",
+          "Water",
+          "Juice"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "some tea."
+      },
+      {
+        "q": "Sugar?",
+        "options": [
+          "Lots",
+          "Yes",
+          "No",
+          "Two"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "No."
+      },
+      {
+        "q": "Biscuits?",
+        "options": [
+          "Some",
+          "Two",
+          "Many",
+          "None"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "no biscuits."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "There are some apples in the bowl.",
+        "uz": "Idishda bir nechta olma bor."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Is there anything to eat? I'm hungry.",
+      "There is some milk.",
+      "There isn't any bread."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "Are there any eggs?",
+        "model_answer": "Yes, some."
+      },
+      {
+        "q": "Is there any bread?",
+        "model_answer": "No."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: say what there is and what there isn't"
+  },
+  "reading": {
+    "title": "A Hotel Room",
+    "text_en": "Every room in the hotel has a bed, a desk and a bathroom. All the rooms are clean and quiet. There is a TV in some rooms, but there is no TV in my room. There isn't any coffee, but there is some tea. Everything else is fine. The bed is comfortable and the window looks onto a quiet garden. The hotel staff are friendly, so I will probably stay here again next year.",
+    "text_uz": "Mehmonxonadagi har bir xonada karavot, yozuv stoli va hammom bor. Hamma xonalar toza va tinch. Ba'zi xonalarda televizor bor, lekin mening xonamda yo'q. Qahva yo'q, lekin bir oz choy bor. Qolgan hamma narsa yaxshi. Karavot qulay, deraza esa sokin bog'ga qaraydi. Mehmonxona xodimlari xushmuomala, shuning uchun kelasi yil ham bu yerda qolsam kerak.",
+    "key_vocabulary": [
+      "hotel",
+      "desk",
+      "else"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A hotel room."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does every room have?",
+        "answer": "A bed, a desk and a bathroom."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Is there any coffee?",
+        "answer": "No, there isn't."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A2_reading_v2_p04.zip",
+      "file": "A2_U10_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Describe what there is and isn't in your kitchen (6 sentences).",
+    "model_answer": "There is some milk in my fridge. There isn't any bread. There are some eggs. There is no juice. Every cupboard is full. All the plates are clean.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "I have any money.",
+      "There is no any milk."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A2_U10_L03_MC1",
+        "q": "There is ___ milk.",
+        "options": [
+          "a",
+          "some",
+          "any",
+          "every"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "some milk."
+      },
+      {
+        "id": "A2_U10_L03_MC2",
+        "q": "There isn't ___ bread.",
+        "options": [
+          "some",
+          "a",
+          "any",
+          "every"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "any."
+      },
+      {
+        "id": "A2_U10_L03_MC3",
+        "q": "There is ___ sugar.",
+        "options": [
+          "any",
+          "some",
+          "every",
+          "no"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "no sugar."
+      },
+      {
+        "id": "A2_U10_L03_MC4",
+        "q": "___ room has a window.",
+        "options": [
+          "Every",
+          "Some",
+          "Any",
+          "All"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Every room."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A2_U10_L03_FB1",
+        "sentence": "There are ____ eggs.",
+        "answer": "some",
+        "explanation_uz": "some."
+      },
+      {
+        "id": "A2_U10_L03_FB2",
+        "sentence": "There isn't ____ milk.",
+        "answer": "any",
+        "explanation_uz": "any."
+      },
+      {
+        "id": "A2_U10_L03_FB3",
+        "sentence": "There is ____ sugar.",
+        "answer": "no",
+        "explanation_uz": "no."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A2_U10_L03_SB1",
+        "words": [
+          "There",
+          "isn't",
+          "any",
+          "bread",
+          "."
+        ],
+        "answer": "There isn't any bread.",
+        "explanation_uz": "not any"
+      },
+      {
+        "id": "A2_U10_L03_SB2",
+        "words": [
+          "Is",
+          "there",
+          "anything",
+          "to",
+          "eat",
+          "?"
+        ],
+        "answer": "Is there anything to eat?",
+        "explanation_uz": "anything in questions"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A2_U10_L03_TR1",
+        "direction": "en-uz",
+        "source": "There is no milk.",
+        "answer": "Sut yo'q."
+      },
+      {
+        "id": "A2_U10_L03_TR2",
+        "direction": "uz-en",
+        "source": "Hamma xonalar toza.",
+        "answer": "All the rooms are clean."
+      }
+    ],
+    "listening_task": {
+      "id": "A2_U10_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "A2_U10_L03_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "A2_U10_L03_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "There is some milk in my fridge."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A2_U10_L03_RP1",
+      "scenario": "Kitchen",
+      "ai_role": "Flatmate",
+      "learner_role": "You",
+      "goal": "Check the kitchen",
+      "useful_expressions": [
+        "Is there any ...?",
+        "There isn't any ...",
+        "There are some ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 3 questions",
+        "used some/any"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A2_U10_L03_RP2",
+      "scenario": "Offer",
+      "ai_role": "Guest",
+      "learner_role": "You",
+      "goal": "Offer food and drink",
+      "useful_expressions": [
+        "Would you like some ...?",
+        "Do you want any ...?",
+        "Sorry, there's no ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "made 2 offers",
+        "used some in offers"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "fridge",
+      "cupboard",
+      "empty",
+      "full",
+      "some",
+      "any",
+      "no",
+      "every",
+      "all",
+      "everything",
+      "nothing",
+      "anything"
+    ],
+    "main_grammar": "some, any, no, every, all, and compounds.",
+    "useful_expressions": [
+      "There is some milk.",
+      "There isn't any bread.",
+      "Every room has a window."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

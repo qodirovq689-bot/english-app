@@ -1,0 +1,784 @@
+{
+  "lesson_id": "B2_U02_L01",
+  "level": "B2",
+  "unit_id": "B2_U02",
+  "lesson_number": 1,
+  "title_en": "The Service Seems Rather Slow",
+  "title_uz": "Xizmat ancha sekin ko'rinadi",
+  "duration_minutes": 12,
+  "topic": "Hedging: seems, appears, tends to",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: hedging: seems, appears, tends to",
+      "uz": "Grammatikani qo'llash: hedging: seems, appears, tends to"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B2 skills",
+      "uz": "B2 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B2_U01_L08"
+  ],
+  "communication_outcome": "You can talk and write about: hedging: seems, appears, tends to.",
+  "vocabulary": [
+    {
+      "vocab_id": "B2_U02_L01_V01",
+      "en": "hedge",
+      "ipa": "/hedʒ/",
+      "pronunciation_uz": "hedj",
+      "uz": "yumshatmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "Hedging: seems, appears, tends to",
+      "example_en": "Hedge your claims.",
+      "example_uz": "Da'volaringizni yumshating.",
+      "collocations": "hedge a statement",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U02_L01_V02",
+      "en": "apparently",
+      "ipa": "/əˈpærəntli/",
+      "pronunciation_uz": "eparentli",
+      "uz": "ko'rinishidan",
+      "part_of_speech": "adverb",
+      "level": "B2",
+      "topic": "Hedging: seems, appears, tends to",
+      "example_en": "Apparently, it's closed.",
+      "example_uz": "Ko'rinishidan yopiq.",
+      "collocations": "apparently, ...",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U02_L01_V03",
+      "en": "tend to",
+      "ipa": "/tend tuː/",
+      "pronunciation_uz": "tend tu",
+      "uz": "moyil bo'lmoq",
+      "part_of_speech": "phrase",
+      "level": "B2",
+      "topic": "Hedging: seems, appears, tends to",
+      "example_en": "Prices tend to rise.",
+      "example_uz": "Narxlar oshishga moyil.",
+      "collocations": "tend to be",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U02_L01_V04",
+      "en": "to some extent",
+      "ipa": "/tuː sʌm ɪkˈstent/",
+      "pronunciation_uz": "tu sam ikstent",
+      "uz": "qisman",
+      "part_of_speech": "phrase",
+      "level": "B2",
+      "topic": "Hedging: seems, appears, tends to",
+      "example_en": "To some extent, it's true.",
+      "example_uz": "Qisman bu rost.",
+      "collocations": "to a large extent",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U02_L01_V05",
+      "en": "on the whole",
+      "ipa": "/ɒn ðə həʊl/",
+      "pronunciation_uz": "on de houl",
+      "uz": "umuman",
+      "part_of_speech": "phrase",
+      "level": "B2",
+      "topic": "Hedging: seems, appears, tends to",
+      "example_en": "On the whole, it's good.",
+      "example_uz": "Umuman yaxshi.",
+      "collocations": "on the whole",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U02_L01_V06",
+      "en": "generally",
+      "ipa": "/ˈdʒenrəli/",
+      "pronunciation_uz": "djenreli",
+      "uz": "odatda",
+      "part_of_speech": "adverb",
+      "level": "B2",
+      "topic": "Hedging: seems, appears, tends to",
+      "example_en": "Generally, staff are polite.",
+      "example_uz": "Odatda xodimlar xushmuomala.",
+      "collocations": "generally speaking",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U02_L01_V07",
+      "en": "arguably",
+      "ipa": "/ˈɑːɡjuəbli/",
+      "pronunciation_uz": "aagyuebli",
+      "uz": "bahsli ravishda",
+      "part_of_speech": "adverb",
+      "level": "B2",
+      "topic": "Hedging: seems, appears, tends to",
+      "example_en": "Arguably the best hotel.",
+      "example_uz": "Ehtimol eng yaxshi mehmonxona.",
+      "collocations": "arguably the best",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U02_L01_V08",
+      "en": "presumably",
+      "ipa": "/prɪˈzjuːməbli/",
+      "pronunciation_uz": "prizyuumebli",
+      "uz": "ehtimol",
+      "part_of_speech": "adverb",
+      "level": "B2",
+      "topic": "Hedging: seems, appears, tends to",
+      "example_en": "Presumably, he forgot.",
+      "example_uz": "Ehtimol, u unutgan.",
+      "collocations": "presumably, ...",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U02_L01_V09",
+      "en": "claim",
+      "ipa": "/kleɪm/",
+      "pronunciation_uz": "kleym",
+      "uz": "da'vo qilmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "Hedging: seems, appears, tends to",
+      "example_en": "They claim it's fast.",
+      "example_uz": "Ular tez deb da'vo qiladi.",
+      "collocations": "make a claim",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U02_L01_V10",
+      "en": "evidence",
+      "ipa": "/ˈevɪdəns/",
+      "pronunciation_uz": "evidens",
+      "uz": "dalil",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "Hedging: seems, appears, tends to",
+      "example_en": "There's little evidence.",
+      "example_uz": "Dalil kam.",
+      "collocations": "strong evidence",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U02_L01_V11",
+      "en": "assume",
+      "ipa": "/əˈsjuːm/",
+      "pronunciation_uz": "esyuum",
+      "uz": "faraz qilmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "Hedging: seems, appears, tends to",
+      "example_en": "I assume it's open.",
+      "example_uz": "Ochiq deb faraz qilaman.",
+      "collocations": "assume that",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U02_L01_V12",
+      "en": "impression",
+      "ipa": "/ɪmˈpreʃn/",
+      "pronunciation_uz": "impreshn",
+      "uz": "taassurot",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "Hedging: seems, appears, tends to",
+      "example_en": "My impression is good.",
+      "example_uz": "Taassurotim yaxshi.",
+      "collocations": "first impression",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U02_L01_V13",
+      "en": "reliable",
+      "ipa": "/rɪˈlaɪəbl/",
+      "pronunciation_uz": "rilayebl",
+      "uz": "ishonchli",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "Hedging: seems, appears, tends to",
+      "example_en": "A reliable service.",
+      "example_uz": "Ishonchli xizmat.",
+      "collocations": "highly reliable",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U02_L01_V14",
+      "en": "inconsistent",
+      "ipa": "/ˌɪnkənˈsɪstənt/",
+      "pronunciation_uz": "inkensistent",
+      "uz": "nomuvofiq",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "Hedging: seems, appears, tends to",
+      "example_en": "Quality is inconsistent.",
+      "example_uz": "Sifat nomuvofiq.",
+      "collocations": "inconsistent results",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two managers review customer service.",
+    "context_uz": "Ikki menejer mijozlarga xizmatni ko'rib chiqadi.",
+    "speakers": [
+      {
+        "name": "Maya",
+        "role": "manager"
+      },
+      {
+        "name": "Chris",
+        "role": "manager"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Maya",
+        "en": "How would you rate our service this quarter?",
+        "uz": "Bu chorakda xizmatimizni qanday baholaysiz?"
+      },
+      {
+        "line": 2,
+        "speaker": "Chris",
+        "en": "On the whole, it seems to be improving, although quality is rather inconsistent.",
+        "uz": "Umuman, yaxshilanayotganga o'xshaydi, garchi sifat ancha nomuvofiq bo'lsa-da."
+      },
+      {
+        "line": 3,
+        "speaker": "Maya",
+        "en": "In what way?",
+        "uz": "Qanday ma'noda?"
+      },
+      {
+        "line": 4,
+        "speaker": "Chris",
+        "en": "Staff tend to be excellent in the morning, but it appears that evening shifts are understaffed.",
+        "uz": "Xodimlar ertalab a'lo bo'ladi, lekin kechki smenalarda xodim yetishmayotganga o'xshaydi."
+      },
+      {
+        "line": 5,
+        "speaker": "Maya",
+        "en": "Is there evidence for that, or is it just an impression?",
+        "uz": "Buning dalili bormi yoki shunchaki taassurotmi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Chris",
+        "en": "Complaints have apparently doubled, so it would appear that something needs to change.",
+        "uz": "Shikoyatlar ikki baravar ko'paygan ko'rinadi, demak nimadir o'zgarishi kerak."
+      }
+    ],
+    "key_expressions": [
+      "It seems to be improving.",
+      "Staff tend to be excellent in the morning.",
+      "It would appear that something needs to change."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "When are staff excellent?",
+        "answer": "In the morning."
+      },
+      {
+        "q": "What seems understaffed?",
+        "answer": "Evening shifts."
+      },
+      {
+        "q": "What have complaints done?",
+        "answer": "Apparently doubled."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B2_G361",
+      "pattern": "hedging language: seem, appear, tend to, may, could, it would appear that",
+      "explanation_uz": "Hedging - fikrni yumshatish va aniq bo'lmagan da'volar: seem / appear + to V1 (The service seems to be slow); It seems / appears that + gap; tend to + V1 (Staff tend to be busy at noon); may / might / could (may be slow); probably, possibly, apparently, in general, on the whole, to some extent. It would appear that... - juda ehtiyotkor, rasmiy.",
+      "forms": {
+        "positive": "The service seems to be slow.",
+        "negative": "It doesn't appear to be a problem.",
+        "question": "Would you say the staff tend to be helpful?"
+      },
+      "examples": [
+        {
+          "en": "The service seems to be slow.",
+          "uz": "Xizmat sekin ko'rinadi."
+        },
+        {
+          "en": "Staff tend to be busy at lunchtime.",
+          "uz": "Xodimlar tushlik vaqtida band bo'lishga moyil."
+        },
+        {
+          "en": "It would appear that prices have risen.",
+          "uz": "Narxlar oshgan ko'rinadi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "The service seems being slow.",
+          "correct": "The service seems to be slow.",
+          "note_uz": "seem to be."
+        },
+        {
+          "incorrect": "It appears that to be slow.",
+          "correct": "It appears that it is slow.",
+          "note_uz": "that + gap."
+        },
+        {
+          "incorrect": "Staff tends be busy.",
+          "correct": "Staff tend to be busy.",
+          "note_uz": "tend to."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "seems / the / to / service / slow / be",
+          "answer": "The service seems to be slow"
+        },
+        {
+          "prompt": "tend / staff / busy / to / be",
+          "answer": "Staff tend to be busy"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Is the new system reliable? B: It seems to be, on the whole. A: Any problems? B: It may be slow at peak times, presumably because of heavy use.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B2_audio_p01_a.zip",
+      "file": "B2_U02_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "System?",
+        "options": [
+          "New hotel",
+          "Broken",
+          "Free",
+          "Seems reliable"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "seems."
+      },
+      {
+        "q": "Problem?",
+        "options": [
+          "Slow at peak",
+          "Cold",
+          "Dirty",
+          "Lost"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "slow."
+      },
+      {
+        "q": "Reason?",
+        "options": [
+          "Price",
+          "Heavy use",
+          "Weather",
+          "Staff"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "use."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "The service seems to be slow.",
+        "uz": "Xizmat sekin ko'rinadi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "How would you rate our service this quarter?",
+      "It seems to be ...",
+      "Staff tend to ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "When are staff excellent?",
+        "model_answer": "In the morning."
+      },
+      {
+        "q": "What seems understaffed?",
+        "model_answer": "Evening shifts."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: evaluate cautiously with hedging"
+  },
+  "reading": {
+    "title": "Cautious Reviews",
+    "text_en": "Good reviewers avoid sounding too certain. Instead of saying 'The hotel is terrible', they write 'The hotel seems to be rather disappointing' or 'Rooms tend to be noisy'. Words such as apparently, arguably and generally show that an opinion is based on limited evidence. This is not weakness: on the contrary, hedging makes a review more credible. To some extent, it also protects the writer if the situation has changed. This cautious style makes a review sound fair and balanced, and readers are more likely to trust it. It also leaves room for the possibility that another guest had a different experience, which is often the case.",
+    "text_uz": "Yaxshi sharhlovchilar haddan ortiq ishonchli gapirmaydi. 'Mehmonxona dahshatli' o'rniga 'Mehmonxona ancha hafsalani pir qiladigan ko'rinadi' yoki 'Xonalar shovqinli bo'lishga moyil' deb yozadi. Apparently, arguably va generally kabi so'zlar fikr cheklangan dalilga asoslanganini ko'rsatadi. Bu zaiflik emas: aksincha, yumshatish sharhni ishonchliroq qiladi. Qisman u vaziyat o'zgargan bo'lsa, muallifni himoya ham qiladi. Bunday ehtiyotkor uslub sharhni adolatli va muvozanatli qiladi va o'quvchilar unga ko'proq ishonadi. U boshqa mehmonning tajribasi boshqacha bo'lishi ehtimoliga ham o'rin qoldiradi va bu ko'pincha shunday bo'ladi.",
+    "key_vocabulary": [
+      "credible",
+      "limited",
+      "certain"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Hedging in reviews."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What do hedging words show?",
+        "answer": "An opinion is based on limited evidence."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What does hedging make a review?",
+        "answer": "More credible."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B2_reading_v2_p01.zip",
+      "file": "B2_U02_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Rewrite 6 strong statements as hedged statements.",
+    "model_answer": "The service seems to be slow. Staff tend to be busy. It appears that prices have risen. Apparently, the menu has changed. The hotel is arguably the best in town. Generally, rooms are clean.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "The service seems being slow.",
+      "It appears that to be slow."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B2_U02_L01_MC1",
+        "q": "The service ___ to be slow.",
+        "options": [
+          "is",
+          "looks of",
+          "tends",
+          "seems"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "seems."
+      },
+      {
+        "id": "B2_U02_L01_MC2",
+        "q": "Staff ___ to be busy at noon.",
+        "options": [
+          "tend",
+          "tends",
+          "tending",
+          "are tend"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "tend."
+      },
+      {
+        "id": "B2_U02_L01_MC3",
+        "q": "It ___ that prices have risen.",
+        "options": [
+          "appear",
+          "appears",
+          "appearing",
+          "is appear"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "appears that."
+      },
+      {
+        "id": "B2_U02_L01_MC4",
+        "q": "___, it's a good hotel.",
+        "options": [
+          "In whole",
+          "At whole",
+          "On the whole",
+          "By whole"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "on the whole."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B2_U02_L01_FB1",
+        "sentence": "The service ____ to be slow.",
+        "answer": "seems",
+        "explanation_uz": "seems."
+      },
+      {
+        "id": "B2_U02_L01_FB2",
+        "sentence": "Staff ____ to be busy.",
+        "answer": "tend",
+        "explanation_uz": "tend."
+      },
+      {
+        "id": "B2_U02_L01_FB3",
+        "sentence": "It ____ that prices rose.",
+        "answer": "appears",
+        "explanation_uz": "appears."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B2_U02_L01_SB1",
+        "words": [
+          "The",
+          "service",
+          "seems",
+          "to",
+          "be",
+          "slow",
+          "."
+        ],
+        "answer": "The service seems to be slow.",
+        "explanation_uz": "seem to"
+      },
+      {
+        "id": "B2_U02_L01_SB2",
+        "words": [
+          "Staff",
+          "tend",
+          "to",
+          "be",
+          "busy",
+          "."
+        ],
+        "answer": "Staff tend to be busy.",
+        "explanation_uz": "tend to"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B2_U02_L01_TR1",
+        "direction": "en-uz",
+        "source": "It would appear that prices have risen.",
+        "answer": "Narxlar oshgan ko'rinadi."
+      },
+      {
+        "id": "B2_U02_L01_TR2",
+        "direction": "uz-en",
+        "source": "Umuman, u yaxshilanayotganga o'xshaydi.",
+        "answer": "On the whole, it seems to be improving."
+      }
+    ],
+    "listening_task": {
+      "id": "B2_U02_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B2_U02_L01_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B2_U02_L01_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "The service seems to be slow."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B2_U02_L01_RP1",
+      "scenario": "Meeting",
+      "ai_role": "Colleague",
+      "learner_role": "You",
+      "goal": "Evaluate service cautiously",
+      "useful_expressions": [
+        "It seems to ...",
+        "Staff tend to ...",
+        "Apparently, ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "hedging"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B2_U02_L01_RP2",
+      "scenario": "Review",
+      "ai_role": "Writer",
+      "learner_role": "You",
+      "goal": "Write a cautious review",
+      "useful_expressions": [
+        "It would appear that ...",
+        "On the whole, ...",
+        "Arguably, ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "hedging"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "hedge",
+      "apparently",
+      "tend to",
+      "to some extent",
+      "on the whole",
+      "generally",
+      "arguably",
+      "presumably",
+      "claim",
+      "evidence",
+      "assume",
+      "impression",
+      "reliable",
+      "inconsistent"
+    ],
+    "main_grammar": "Hedging language.",
+    "useful_expressions": [
+      "It seems to be ...",
+      "Staff tend to ...",
+      "It would appear that ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

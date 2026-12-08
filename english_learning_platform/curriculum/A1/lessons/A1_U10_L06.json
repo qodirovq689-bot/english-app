@@ -1,0 +1,733 @@
+{
+  "lesson_id": "A1_U10_L06",
+  "level": "A1",
+  "unit_id": "A1_U10",
+  "lesson_number": 6,
+  "title_en": "Cash or Card?",
+  "title_uz": "Naqd pulmi yoki kartami?",
+  "duration_minutes": 12,
+  "topic": "Paying in a shop",
+  "learning_objectives": [
+    {
+      "en": "Ask how to pay",
+      "uz": "To'lov usulini so'rash"
+    },
+    {
+      "en": "Use Can I...?",
+      "uz": "Can I...? iborasini ishlatish"
+    },
+    {
+      "en": "Understand bill and receipt",
+      "uz": "Hisob va chekni tushunish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U10_L05"
+  ],
+  "communication_outcome": "You can pay for things and ask for a receipt.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U10_L06_V01",
+      "en": "cash",
+      "ipa": "/kæʃ/",
+      "pronunciation_uz": "kesh",
+      "uz": "naqd pul",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Paying in a shop",
+      "example_en": "I pay in cash.",
+      "example_uz": "Men naqd pul bilan to'layman.",
+      "collocations": "pay in cash",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L06_V02",
+      "en": "card",
+      "ipa": "/kɑːd/",
+      "pronunciation_uz": "kaad",
+      "uz": "karta",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Paying in a shop",
+      "example_en": "Can I pay by card?",
+      "example_uz": "Karta bilan to'lasam bo'ladimi?",
+      "collocations": "a bank card",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L06_V03",
+      "en": "pay",
+      "ipa": "/peɪ/",
+      "pronunciation_uz": "pey",
+      "uz": "to'lamoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Paying in a shop",
+      "example_en": "I want to pay.",
+      "example_uz": "Men to'lamoqchiman.",
+      "collocations": "pay for",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L06_V04",
+      "en": "receipt",
+      "ipa": "/rɪˈsiːt/",
+      "pronunciation_uz": "risiit",
+      "uz": "chek",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Paying in a shop",
+      "example_en": "Can I have a receipt?",
+      "example_uz": "Chek bera olasizmi?",
+      "collocations": "get a receipt",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L06_V05",
+      "en": "bill",
+      "ipa": "/bɪl/",
+      "pronunciation_uz": "bil",
+      "uz": "hisob (restoranda)",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Paying in a shop",
+      "example_en": "The bill, please.",
+      "example_uz": "Hisobni bering, iltimos.",
+      "collocations": "pay the bill",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L06_V06",
+      "en": "total",
+      "ipa": "/ˈtəʊtl/",
+      "pronunciation_uz": "toutl",
+      "uz": "jami, umumiy summa",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Paying in a shop",
+      "example_en": "The total is twelve dollars.",
+      "example_uz": "Jami o'n ikki dollar.",
+      "collocations": "the total price",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L06_V07",
+      "en": "cashier",
+      "ipa": "/kæˈʃɪə/",
+      "pronunciation_uz": "keshie",
+      "uz": "kassir",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Paying in a shop",
+      "example_en": "The cashier is friendly.",
+      "example_uz": "Kassir muloyim.",
+      "collocations": "a shop cashier",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L06_V08",
+      "en": "take",
+      "ipa": "/teɪk/",
+      "pronunciation_uz": "teyk",
+      "uz": "qabul qilmoq, olmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Paying in a shop",
+      "example_en": "Do you take cards?",
+      "example_uz": "Siz karta qabul qilasizmi?",
+      "collocations": "take cards",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L06_V09",
+      "en": "sorry",
+      "ipa": "/ˈsɒri/",
+      "pronunciation_uz": "sori",
+      "uz": "kechirasiz, afsus",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Paying in a shop",
+      "example_en": "Sorry, only cash.",
+      "example_uz": "Kechirasiz, faqat naqd.",
+      "collocations": "I'm sorry",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L06_V10",
+      "en": "machine",
+      "ipa": "/məˈʃiːn/",
+      "pronunciation_uz": "mashiin",
+      "uz": "apparat, mashina",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Paying in a shop",
+      "example_en": "The card machine is broken.",
+      "example_uz": "Karta apparati buzilgan.",
+      "collocations": "a card machine",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A man pays at the cashier's desk.",
+    "context_uz": "Erkak kassir oldida to'lamoqda.",
+    "speakers": [
+      {
+        "name": "Bekzod",
+        "role": "customer"
+      },
+      {
+        "name": "Cashier",
+        "role": "shop cashier"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Cashier",
+        "en": "The total is twenty-eight dollars.",
+        "uz": "Jami yigirma sakkiz dollar."
+      },
+      {
+        "line": 2,
+        "speaker": "Bekzod",
+        "en": "Can I pay by card?",
+        "uz": "Karta bilan to'lasam bo'ladimi?"
+      },
+      {
+        "line": 3,
+        "speaker": "Cashier",
+        "en": "Sorry, the card machine is broken. Only cash.",
+        "uz": "Kechirasiz, karta apparati buzilgan. Faqat naqd."
+      },
+      {
+        "line": 4,
+        "speaker": "Bekzod",
+        "en": "OK. Here is thirty dollars.",
+        "uz": "Xo'p. Mana o'ttiz dollar."
+      },
+      {
+        "line": 5,
+        "speaker": "Cashier",
+        "en": "Thank you. Your change is two dollars.",
+        "uz": "Rahmat. Qaytimingiz ikki dollar."
+      },
+      {
+        "line": 6,
+        "speaker": "Bekzod",
+        "en": "Can I have a receipt, please?",
+        "uz": "Chek bera olasizmi, iltimos?"
+      },
+      {
+        "line": 7,
+        "speaker": "Cashier",
+        "en": "Of course. Here you are.",
+        "uz": "Albatta. Marhamat."
+      },
+      {
+        "line": 8,
+        "speaker": "Bekzod",
+        "en": "Thank you. Goodbye!",
+        "uz": "Rahmat. Xayr!"
+      }
+    ],
+    "key_expressions": [
+      "Can I pay by card?",
+      "Only cash.",
+      "Can I have a receipt?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is the total?",
+        "answer": "Twenty-eight dollars."
+      },
+      {
+        "q": "Why can't Bekzod pay by card?",
+        "answer": "The card machine is broken."
+      },
+      {
+        "q": "What is his change?",
+        "answer": "Two dollars."
+      }
+    ],
+    "shadowing_task": "Say: Can I pay by card? Can I have a receipt?"
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G078",
+      "pattern": "Can I + verb ...? Can I pay by card? Can I have a receipt? Do you take cards?",
+      "explanation_uz": "So'rov va ruxsat so'rash uchun: Can I + fe'l (to'liq shaklsiz). Can I pay by card? Can I have a receipt? Javob: Yes, of course. / Sorry, you can't. 'by card' - karta bilan (artikl yo'q), 'in cash' - naqd pul bilan. 'Do you take cards?' - karta qabul qilasizmi? 'pay for' + narsa: I pay for the shirt. Can dan keyin 'to' ishlatilmaydi: Can I pay (to pay emas).",
+      "forms": {
+        "positive": "You can pay by card.",
+        "negative": "You can't pay by card. Sorry, only cash.",
+        "question": "Can I pay by card? Do you take cards?"
+      },
+      "examples": [
+        {
+          "en": "Can I pay in cash?",
+          "uz": "Naqd pul bilan to'lasam bo'ladimi?"
+        },
+        {
+          "en": "Can I have the bill, please?",
+          "uz": "Hisobni bera olasizmi, iltimos?"
+        },
+        {
+          "en": "Do you take cards?",
+          "uz": "Karta qabul qilasizmi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Can I to pay by card?",
+          "correct": "Can I pay by card?",
+          "note_uz": "Can dan keyin 'to' kerak emas."
+        },
+        {
+          "incorrect": "I pay with the card.",
+          "correct": "I pay by card.",
+          "note_uz": "'by card' - qotib qolgan ibora, artikl yo'q."
+        },
+        {
+          "incorrect": "Can I paying?",
+          "correct": "Can I pay?",
+          "note_uz": "Can + fe'l asosiy shakli."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "receipt",
+          "answer": "Can I have a receipt?"
+        },
+        {
+          "prompt": "card",
+          "answer": "Can I pay by card?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: The total is forty dollars. B: Can I pay by card? A: Yes, of course. B: Can I have a receipt, please? A: Here you are. B: Thank you. A: Have a nice day.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U10_L06_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What is the total?",
+        "options": [
+          "4 dollars",
+          "44 dollars",
+          "14 dollars",
+          "40 dollars"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Total is 40."
+      },
+      {
+        "q": "How does B pay?",
+        "options": [
+          "By card",
+          "In cash",
+          "By phone",
+          "B does not pay"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "by card."
+      },
+      {
+        "q": "What does B ask for?",
+        "options": [
+          "The change",
+          "A receipt",
+          "A bag",
+          "A discount"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "receipt."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Have a nice day",
+        "uz": "Kuningiz xayrli o'tsin"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Can I pay by card?",
+      "Can I pay in cash?",
+      "Can I have a receipt?",
+      "Do you take cards?",
+      "Here is the total."
+    ],
+    "pronunciation_focus": "'receipt' - ri-SIIT; 'p' o'qilmaydi! 'cashier' - ke-SHIE. 'cash' - kesh.",
+    "question_answer": [
+      {
+        "q": "Can I pay by card?",
+        "model_answer": "Yes, of course."
+      },
+      {
+        "q": "Can I have a bag?",
+        "model_answer": "Sure. It's ten cents."
+      }
+    ],
+    "sentence_construction": [
+      "Ask 3 questions with Can I...?",
+      "Say how you usually pay."
+    ],
+    "short_monologue": "Say how you pay in shops and why (5 sentences).",
+    "ai_tutor_conversation": "The AI tutor is a cashier. Ask to pay by card and ask for a receipt."
+  },
+  "reading": {
+    "title": "At the Cashier",
+    "text_en": "Bekzod buys a shirt and a pair of socks. The total is twenty-eight dollars. He wants to pay by card, but the card machine is broken. The cashier says, 'Sorry, only cash.' Bekzod has thirty dollars in his wallet. He pays in cash and gets two dollars change. He asks for a receipt and puts it in his pocket.",
+    "text_uz": "Bekzod ko'ylak va bir juft paypoq sotib oladi. Jami yigirma sakkiz dollar. U karta bilan to'lamoqchi, lekin karta apparati buzilgan. Kassir: 'Kechirasiz, faqat naqd', deydi. Bekzodning hamyonida o'ttiz dollar bor. U naqd pul bilan to'laydi va ikki dollar qaytim oladi. U chek so'raydi va uni cho'ntagiga soladi.",
+    "key_vocabulary": [
+      "socks",
+      "wallet",
+      "broken"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Bekzod pays in cash because the card machine is broken."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What is the total?",
+        "answer": "Twenty-eight dollars."
+      },
+      {
+        "q": "How much change does he get?",
+        "answer": "Two dollars."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Why does Bekzod pay in cash?",
+        "answer": "The card machine is broken."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U10_L06_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Do'konda to'lash haqida 5 gap yozing (Can I ...?).",
+    "model_answer": "I am at the shop. The total is fifteen dollars. I ask, 'Can I pay by card?' The cashier says yes. Then I ask, 'Can I have a receipt, please?' I say thank you and go home.",
+    "assessment_criteria": [
+      "Uses Can I + verb",
+      "by card / in cash correct"
+    ],
+    "common_mistakes": [
+      "Can I to pay",
+      "pay with the card"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U10_L06_MC1",
+        "q": "Can I ___ by card?",
+        "options": [
+          "paying",
+          "to pay",
+          "pays",
+          "pay"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Can + fe'l."
+      },
+      {
+        "id": "A1_U10_L06_MC2",
+        "q": "I pay ___ cash.",
+        "options": [
+          "in",
+          "at",
+          "by",
+          "on"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "in cash."
+      },
+      {
+        "id": "A1_U10_L06_MC3",
+        "q": "I pay ___ card.",
+        "options": [
+          "in",
+          "by",
+          "at",
+          "with a"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "by card."
+      },
+      {
+        "id": "A1_U10_L06_MC4",
+        "q": "___ I have a receipt?",
+        "options": [
+          "Do",
+          "Is",
+          "Can",
+          "Are"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Can I have...?"
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U10_L06_FB1",
+        "sentence": "Can I ____ by card?",
+        "answer": "pay",
+        "explanation_uz": "Can + fe'l."
+      },
+      {
+        "id": "A1_U10_L06_FB2",
+        "sentence": "Can I ____ a receipt?",
+        "answer": "have",
+        "explanation_uz": "Can I have."
+      },
+      {
+        "id": "A1_U10_L06_FB3",
+        "sentence": "Sorry, ____ cash.",
+        "answer": "only",
+        "explanation_uz": "faqat naqd."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U10_L06_SB1",
+        "words": [
+          "card",
+          "Can",
+          "by",
+          "I",
+          "pay",
+          "?"
+        ],
+        "answer": "Can I pay by card?",
+        "explanation_uz": "Can I + fe'l + by card."
+      },
+      {
+        "id": "A1_U10_L06_SB2",
+        "words": [
+          "have",
+          "a",
+          "I",
+          "Can",
+          "receipt",
+          "?"
+        ],
+        "answer": "Can I have a receipt?",
+        "explanation_uz": "Can I have + ot."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U10_L06_TR1",
+        "direction": "en-uz",
+        "source": "Can I pay in cash?",
+        "answer": "Naqd pul bilan to'lasam bo'ladimi?"
+      },
+      {
+        "id": "A1_U10_L06_TR2",
+        "direction": "uz-en",
+        "source": "Chek bera olasizmi?",
+        "answer": "Can I have a receipt?"
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U10_L06_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va to'lov usulini toping."
+    },
+    "speaking_task": {
+      "id": "A1_U10_L06_ST1",
+      "instruction_uz": "Kassir bilan gaplashing."
+    },
+    "writing_task": {
+      "id": "A1_U10_L06_WT1",
+      "instruction_uz": "Do'konda to'lash haqida qisqa dialog yozing.",
+      "model_answer": "A: The total is ten dollars. B: Can I pay by card? A: Yes. B: Can I have a receipt? A: Here you are."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U10_L06_RP1",
+      "scenario": "At the cashier",
+      "ai_role": "Cashier",
+      "learner_role": "You",
+      "goal": "Pay by card and ask for a receipt",
+      "useful_expressions": [
+        "Can I pay by card?",
+        "Can I have a receipt?",
+        "Thank you"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 2 questions",
+        "polite"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U10_L06_RP2",
+      "scenario": "Cash only",
+      "ai_role": "Cashier",
+      "learner_role": "You",
+      "goal": "Pay in cash when cards are not accepted",
+      "useful_expressions": [
+        "Sorry, only cash.",
+        "Here is ...",
+        "Keep the change"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "paid in cash",
+        "counted change"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "cash",
+      "card",
+      "pay",
+      "receipt",
+      "bill",
+      "total",
+      "cashier",
+      "take",
+      "sorry",
+      "machine"
+    ],
+    "main_grammar": "Can I + verb? by card / in cash. Do you take cards?",
+    "useful_expressions": [
+      "Can I pay by card?",
+      "Can I have a receipt?",
+      "Only cash."
+    ],
+    "checklist": [
+      "I can ask how to pay",
+      "I can use Can I...?",
+      "I can ask for a receipt"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write a 6-line dialogue at the cashier.",
+    "Say 5 questions with Can I...?"
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

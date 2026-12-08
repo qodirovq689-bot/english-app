@@ -1,0 +1,755 @@
+{
+  "lesson_id": "B1_U07_L06",
+  "level": "B1",
+  "unit_id": "B1_U07",
+  "lesson_number": 6,
+  "title_en": "If You Feel Ill...",
+  "title_uz": "Kasal bo'lsangiz ...",
+  "duration_minutes": 12,
+  "topic": "Health advice with conditionals",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: health advice with conditionals",
+      "uz": "Grammatikani qo'llash: health advice with conditionals"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B1_U07_L05"
+  ],
+  "communication_outcome": "You can talk and write about: health advice with conditionals.",
+  "vocabulary": [
+    {
+      "vocab_id": "B1_U07_L06_V01",
+      "en": "fever",
+      "ipa": "/ˈfiːvə/",
+      "pronunciation_uz": "fiive",
+      "uz": "isitma",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Health advice with conditionals",
+      "example_en": "I have a fever.",
+      "example_uz": "Isitmam bor.",
+      "collocations": "a high fever",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U07_L06_V02",
+      "en": "cough",
+      "ipa": "/kɒf/",
+      "pronunciation_uz": "kof",
+      "uz": "yo'tal",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Health advice with conditionals",
+      "example_en": "I have a bad cough.",
+      "example_uz": "Menda qattiq yo'tal bor.",
+      "collocations": "a dry cough",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U07_L06_V03",
+      "en": "sore throat",
+      "ipa": "/sɔː θrəʊt/",
+      "pronunciation_uz": "soo throut",
+      "uz": "tomoq og'rig'i",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Health advice with conditionals",
+      "example_en": "I have a sore throat.",
+      "example_uz": "Tomog'im og'riyapti.",
+      "collocations": "a sore throat",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U07_L06_V04",
+      "en": "rest",
+      "ipa": "/rest/",
+      "pronunciation_uz": "rest",
+      "uz": "dam olmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Health advice with conditionals",
+      "example_en": "You should rest.",
+      "example_uz": "Dam olishingiz kerak.",
+      "collocations": "get some rest",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U07_L06_V05",
+      "en": "medicine",
+      "ipa": "/ˈmedsn/",
+      "pronunciation_uz": "medsn",
+      "uz": "dori",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Health advice with conditionals",
+      "example_en": "Take this medicine.",
+      "example_uz": "Bu dorini iching.",
+      "collocations": "take medicine",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U07_L06_V06",
+      "en": "pharmacist",
+      "ipa": "/ˈfɑːməsɪst/",
+      "pronunciation_uz": "faamesist",
+      "uz": "dorixonachi",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Health advice with conditionals",
+      "example_en": "Ask the pharmacist.",
+      "example_uz": "Dorixonachidan so'rang.",
+      "collocations": "a helpful pharmacist",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U07_L06_V07",
+      "en": "symptom",
+      "ipa": "/ˈsɪmptəm/",
+      "pronunciation_uz": "simptem",
+      "uz": "alomat",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Health advice with conditionals",
+      "example_en": "What are your symptoms?",
+      "example_uz": "Alomatlaringiz qanday?",
+      "collocations": "a symptom",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U07_L06_V08",
+      "en": "temperature",
+      "ipa": "/ˈtemprətʃə/",
+      "pronunciation_uz": "temprecha",
+      "uz": "harorat",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Health advice with conditionals",
+      "example_en": "Check your temperature.",
+      "example_uz": "Haroratingizni o'lchang.",
+      "collocations": "a high temperature",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U07_L06_V09",
+      "en": "drink",
+      "ipa": "/drɪŋk/",
+      "pronunciation_uz": "drink",
+      "uz": "ichmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Health advice with conditionals",
+      "example_en": "Drink plenty of water.",
+      "example_uz": "Ko'p suv iching.",
+      "collocations": "drink water",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U07_L06_V10",
+      "en": "emergency",
+      "ipa": "/ɪˈmɜːdʒənsi/",
+      "pronunciation_uz": "imojensi",
+      "uz": "favqulodda holat",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Health advice with conditionals",
+      "example_en": "In an emergency, call 103.",
+      "example_uz": "Favqulodda holatda 103 ga qo'ng'iroq qiling.",
+      "collocations": "an emergency",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U07_L06_V11",
+      "en": "recover",
+      "ipa": "/rɪˈkʌvə/",
+      "pronunciation_uz": "rikave",
+      "uz": "tuzalmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Health advice with conditionals",
+      "example_en": "You'll recover soon.",
+      "example_uz": "Tez tuzalasiz.",
+      "collocations": "recover quickly",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U07_L06_V12",
+      "en": "appointment",
+      "ipa": "/əˈpɔɪntmənt/",
+      "pronunciation_uz": "apointment",
+      "uz": "qabul vaqti",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Health advice with conditionals",
+      "example_en": "Make an appointment.",
+      "example_uz": "Qabulga yoziling.",
+      "collocations": "book an appointment",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A patient gets advice from a pharmacist.",
+    "context_uz": "Bemor dorixonachidan maslahat oladi.",
+    "speakers": [
+      {
+        "name": "Pharmacist",
+        "role": "pharmacist"
+      },
+      {
+        "name": "Ali",
+        "role": "customer"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Ali",
+        "en": "Good morning. I've had a sore throat and a cough for two days.",
+        "uz": "Xayrli tong. Ikki kundan beri tomog'im og'riyapti va yo'talyapman."
+      },
+      {
+        "line": 2,
+        "speaker": "Pharmacist",
+        "en": "Do you have a temperature?",
+        "uz": "Isitmangiz bormi?"
+      },
+      {
+        "line": 3,
+        "speaker": "Ali",
+        "en": "A little. What should I do if it gets worse?",
+        "uz": "Biroz. Yomonlashsa nima qilishim kerak?"
+      },
+      {
+        "line": 4,
+        "speaker": "Pharmacist",
+        "en": "If you have a fever, drink plenty of water and rest at home.",
+        "uz": "Isitmangiz bo'lsa, ko'p suv iching va uyda dam oling."
+      },
+      {
+        "line": 5,
+        "speaker": "Ali",
+        "en": "And if it doesn't get better?",
+        "uz": "Yaxshilanmasa-chi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Pharmacist",
+        "en": "If it doesn't get better in three days, see a doctor. Take these tablets twice a day.",
+        "uz": "Uch kunda yaxshilanmasa, shifokorga boring. Bu tabletkalarni kuniga ikki marta iching."
+      }
+    ],
+    "key_expressions": [
+      "What should I do if it gets worse?",
+      "If you have a fever, drink water.",
+      "See a doctor if it doesn't get better."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What are Ali's symptoms?",
+        "answer": "Sore throat and cough."
+      },
+      {
+        "q": "How many days should he wait?",
+        "answer": "Three."
+      },
+      {
+        "q": "How often should he take tablets?",
+        "answer": "Twice a day."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B1_G214",
+      "pattern": "First Conditional with imperative: If you feel ill, stay in bed",
+      "explanation_uz": "Maslahat berish: If + Present, imperativ: If you have a headache, take an aspirin. If it doesn't get better, see a doctor. Should/ought to bilan: If you feel tired, you should rest. Xavfsizlik: If it's an emergency, call an ambulance.",
+      "forms": {
+        "positive": "If you feel ill, stay in bed.",
+        "negative": "If it doesn't get better, see a doctor.",
+        "question": "What should I do if I have a fever?"
+      },
+      "examples": [
+        {
+          "en": "If you have a headache, take an aspirin.",
+          "uz": "Boshingiz og'risa, aspirin iching."
+        },
+        {
+          "en": "If it doesn't get better, see a doctor.",
+          "uz": "Yaxshilanmasa, shifokorga boring."
+        },
+        {
+          "en": "What should I do if I have a fever?",
+          "uz": "Isitmam bo'lsa nima qilishim kerak?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "If you will feel ill, stay in bed.",
+          "correct": "If you feel ill, stay in bed.",
+          "note_uz": "Present."
+        },
+        {
+          "incorrect": "If you have a headache, you taking aspirin.",
+          "correct": "If you have a headache, take aspirin.",
+          "note_uz": "imperativ."
+        },
+        {
+          "incorrect": "If it doesn't get better, to see a doctor.",
+          "correct": "If it doesn't get better, see a doctor.",
+          "note_uz": "V1."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "ill / if / feel / you / bed / stay / in",
+          "answer": "If you feel ill, stay in bed."
+        },
+        {
+          "prompt": "better / doesn't / see / get / it / if / doctor / a",
+          "answer": "If it doesn't get better, see a doctor."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: If you feel dizzy, sit down and drink some water. B: What if I faint? A: If someone faints, call an ambulance. B: Okay, I'll remember.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B1_audio_p02_b.zip",
+      "file": "B1_U07_L06_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Dizzy?",
+        "options": [
+          "Work",
+          "Sit down",
+          "Run",
+          "Drive"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "sit."
+      },
+      {
+        "q": "Faint?",
+        "options": [
+          "Eat",
+          "Laugh",
+          "Call ambulance",
+          "Wait"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "ambulance."
+      },
+      {
+        "q": "B says?",
+        "options": [
+          "Leave",
+          "Doubt",
+          "Refuse",
+          "Remember"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "remember."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "If you have a headache, take an aspirin.",
+        "uz": "Boshingiz og'risa, aspirin iching."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Good morning. I've had a sore throat and a cough for two days.",
+      "If you feel ill, stay in bed.",
+      "If it doesn't get better, see a doctor."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What are Ali's symptoms?",
+        "model_answer": "Sore throat and cough."
+      },
+      {
+        "q": "How many days should he wait?",
+        "model_answer": "Three."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: give health advice"
+  },
+  "reading": {
+    "title": "Home Remedies",
+    "text_en": "When you have a cold, a few simple things can help. If you have a sore throat, drink warm tea with honey. If you have a fever, rest and drink plenty of water. If your cough lasts more than a week, see a doctor. And if you feel better after two days, don't rush back to work; your body still needs time to recover. It is also a good idea to sleep more than usual, because rest helps your immune system fight the virus. Fresh air, a light diet and a little vitamin C from fruit may make you feel more comfortable. Remember to wash your hands often so that you do not pass the cold to your family.",
+    "text_uz": "Shamollaganingizda bir nechta oddiy narsa yordam beradi. Tomog'ingiz og'risa, asalli issiq choy iching. Isitmangiz bo'lsa, dam oling va ko'p suv iching. Yo'talingiz bir haftadan ko'p cho'zilsa, shifokorga boring. Ikki kundan keyin o'zingizni yaxshi his qilsangiz, ishga shoshilmang; tanangizga hali tiklanish uchun vaqt kerak. Odatdagidan ko'proq uxlash ham yaxshi fikr, chunki dam olish immunitetingizga virusga qarshi kurashishga yordam beradi. Toza havo, yengil ovqatlanish va mevadan olingan ozgina S vitamini o'zingizni qulayroq his qilishingizga yordam berishi mumkin. Shamollashni oilangizga yuqtirmaslik uchun qo'llaringizni tez-tez yuvishni unutmang.",
+    "key_vocabulary": [
+      "honey",
+      "rush",
+      "remedy"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Home Remedies"
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Warm tea with honey.",
+        "answer": "Rest and water."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "A week.",
+        "answer": "Time to recover."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B1_reading_v2_p04.zip",
+      "file": "B1_U07_L06_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 8 pieces of health advice using 'If you ..., ...'.",
+    "model_answer": "If you have a headache, drink water. If you feel tired, rest. If you have a fever, stay in bed. If you cough a lot, see a doctor. If your throat hurts, drink warm tea. If you can't sleep, don't drink coffee. If you feel dizzy, sit down. If it is an emergency, call an ambulance.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "If you will feel ill, stay in bed.",
+      "If you have a headache, you taking aspirin."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B1_U07_L06_MC1",
+        "q": "If you feel ill, ___ in bed.",
+        "options": [
+          "staying",
+          "stay",
+          "will stay",
+          "you stay"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "stay."
+      },
+      {
+        "id": "B1_U07_L06_MC2",
+        "q": "If it doesn't get better, ___ a doctor.",
+        "options": [
+          "to see",
+          "sees",
+          "see",
+          "seeing"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "see."
+      },
+      {
+        "id": "B1_U07_L06_MC3",
+        "q": "What should I do if I ___ a fever?",
+        "options": [
+          "am have",
+          "will have",
+          "had",
+          "have"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "have."
+      },
+      {
+        "id": "B1_U07_L06_MC4",
+        "q": "If you cough a lot, you ___ see a doctor.",
+        "options": [
+          "should",
+          "should to",
+          "must to",
+          "are"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "should."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B1_U07_L06_FB1",
+        "sentence": "If you feel ill, ____ in bed.",
+        "answer": "stay",
+        "explanation_uz": "stay."
+      },
+      {
+        "id": "B1_U07_L06_FB2",
+        "sentence": "If it gets worse, ____ a doctor.",
+        "answer": "see",
+        "explanation_uz": "see."
+      },
+      {
+        "id": "B1_U07_L06_FB3",
+        "sentence": "If you have a fever, ____ plenty of water.",
+        "answer": "drink",
+        "explanation_uz": "drink."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B1_U07_L06_SB1",
+        "words": [
+          "If",
+          "you",
+          "feel",
+          "ill",
+          "stay",
+          "in",
+          "bed",
+          "."
+        ],
+        "answer": "If you feel ill stay in bed.",
+        "explanation_uz": "imperative"
+      },
+      {
+        "id": "B1_U07_L06_SB2",
+        "words": [
+          "What",
+          "should",
+          "I",
+          "do",
+          "if",
+          "I",
+          "have",
+          "a",
+          "fever",
+          "?"
+        ],
+        "answer": "What should I do if I have a fever?",
+        "explanation_uz": "question"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B1_U07_L06_TR1",
+        "direction": "en-uz",
+        "source": "Take this medicine twice a day.",
+        "answer": "Bu dorini kuniga ikki marta iching."
+      },
+      {
+        "id": "B1_U07_L06_TR2",
+        "direction": "uz-en",
+        "source": "Shifokorga boring.",
+        "answer": "See a doctor."
+      }
+    ],
+    "listening_task": {
+      "id": "B1_U07_L06_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B1_U07_L06_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B1_U07_L06_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "If you have a headache, drink water."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B1_U07_L06_RP1",
+      "scenario": "Pharmacy",
+      "ai_role": "Pharmacist",
+      "learner_role": "You",
+      "goal": "Give health advice",
+      "useful_expressions": [
+        "If you ..., ...",
+        "Take ...",
+        "If it doesn't get better, ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 pieces of advice",
+        "clear instructions"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B1_U07_L06_RP2",
+      "scenario": "Pharmacy",
+      "ai_role": "Customer",
+      "learner_role": "You",
+      "goal": "Describe symptoms",
+      "useful_expressions": [
+        "I've had ... for ...",
+        "What should I do if ...?",
+        "Thank you"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "symptoms",
+        "question"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "fever",
+      "cough",
+      "sore throat",
+      "rest",
+      "medicine",
+      "pharmacist",
+      "symptom",
+      "temperature",
+      "drink",
+      "emergency",
+      "recover",
+      "appointment"
+    ],
+    "main_grammar": "If + Present with imperative for advice.",
+    "useful_expressions": [
+      "If you feel ill, stay in bed.",
+      "If it doesn't get better, see a doctor.",
+      "What should I do if I have a fever?"
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

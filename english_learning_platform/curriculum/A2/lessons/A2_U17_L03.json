@@ -1,0 +1,750 @@
+{
+  "lesson_id": "A2_U17_L03",
+  "level": "A2",
+  "unit_id": "A2_U17",
+  "lesson_number": 3,
+  "title_en": "Which Bus Goes to the Airport?",
+  "title_uz": "Qaysi avtobus aeroportga boradi?",
+  "duration_minutes": 12,
+  "topic": "Public transport directions",
+  "learning_objectives": [
+    {
+      "en": "Review and use: public transport directions",
+      "uz": "Takrorlash va qo'llash: public transport directions"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your A1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "A2_U17_L02"
+  ],
+  "communication_outcome": "You can handle a real-life situation: public transport directions.",
+  "vocabulary": [
+    {
+      "vocab_id": "A2_U17_L03_V01",
+      "en": "bus stop",
+      "ipa": "/bʌs stɒp/",
+      "pronunciation_uz": "bas stop",
+      "uz": "avtobus bekati",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Public transport directions",
+      "example_en": "Where's the bus stop?",
+      "example_uz": "Avtobus bekati qayerda?",
+      "collocations": "at the bus stop",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U17_L03_V02",
+      "en": "timetable",
+      "ipa": "/ˈtaɪmteɪbl/",
+      "pronunciation_uz": "taymteybl",
+      "uz": "jadval",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Public transport directions",
+      "example_en": "Check the timetable.",
+      "example_uz": "Jadvalni tekshiring.",
+      "collocations": "a bus timetable",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U17_L03_V03",
+      "en": "route",
+      "ipa": "/ruːt/",
+      "pronunciation_uz": "ruut",
+      "uz": "yo'nalish",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Public transport directions",
+      "example_en": "What's the route?",
+      "example_uz": "Yo'nalish qanday?",
+      "collocations": "a bus route",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U17_L03_V04",
+      "en": "change",
+      "ipa": "/tʃeɪndʒ/",
+      "pronunciation_uz": "cheynj",
+      "uz": "almashmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Public transport directions",
+      "example_en": "Change at the station.",
+      "example_uz": "Bekatda almashing.",
+      "collocations": "change buses",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U17_L03_V05",
+      "en": "get off",
+      "ipa": "/get ɒf/",
+      "pronunciation_uz": "get of",
+      "uz": "tushmoq",
+      "part_of_speech": "phrasal verb",
+      "level": "A2",
+      "topic": "Public transport directions",
+      "example_en": "Get off at the next stop.",
+      "example_uz": "Keyingi bekatda tushing.",
+      "collocations": "get off the bus",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U17_L03_V06",
+      "en": "get on",
+      "ipa": "/get ɒn/",
+      "pronunciation_uz": "get on",
+      "uz": "chiqmoq (transportga)",
+      "part_of_speech": "phrasal verb",
+      "level": "A2",
+      "topic": "Public transport directions",
+      "example_en": "Get on the number 5.",
+      "example_uz": "5-raqamli avtobusga chiqing.",
+      "collocations": "get on the train",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U17_L03_V07",
+      "en": "single ticket",
+      "ipa": "/ˈsɪŋgl ˈtɪkɪt/",
+      "pronunciation_uz": "singl tikit",
+      "uz": "bir tomonlama chipta",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Public transport directions",
+      "example_en": "A single ticket, please.",
+      "example_uz": "Bir tomonlama chipta.",
+      "collocations": "a single ticket",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U17_L03_V08",
+      "en": "return ticket",
+      "ipa": "/rɪˈtɜːn ˈtɪkɪt/",
+      "pronunciation_uz": "ritorn tikit",
+      "uz": "borish-qaytish chiptasi",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Public transport directions",
+      "example_en": "A return ticket, please.",
+      "example_uz": "Borish-qaytish chiptasi.",
+      "collocations": "a return ticket",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U17_L03_V09",
+      "en": "platform",
+      "ipa": "/ˈplætfɔːm/",
+      "pronunciation_uz": "pletfoom",
+      "uz": "platforma",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Public transport directions",
+      "example_en": "Platform four.",
+      "example_uz": "To'rtinchi platforma.",
+      "collocations": "platform number",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U17_L03_V10",
+      "en": "departure",
+      "ipa": "/dɪˈpɑːtʃə/",
+      "pronunciation_uz": "dipaache",
+      "uz": "jo'nash",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Public transport directions",
+      "example_en": "The departure is at nine.",
+      "example_uz": "Jo'nash to'qqizda.",
+      "collocations": "departure time",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U17_L03_V11",
+      "en": "arrival",
+      "ipa": "/əˈraɪvl/",
+      "pronunciation_uz": "erayvl",
+      "uz": "kelish",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Public transport directions",
+      "example_en": "The arrival is at ten.",
+      "example_uz": "Kelish o'nda.",
+      "collocations": "arrival time",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U17_L03_V12",
+      "en": "every",
+      "ipa": "/ˈevri/",
+      "pronunciation_uz": "evri",
+      "uz": "har",
+      "part_of_speech": "determiner",
+      "level": "A2",
+      "topic": "Public transport directions",
+      "example_en": "Every ten minutes.",
+      "example_uz": "Har o'n daqiqada.",
+      "collocations": "every day",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A tourist asks about the bus to the airport.",
+    "context_uz": "Turist aeroportga avtobus haqida so'raydi.",
+    "speakers": [
+      {
+        "name": "Tourist",
+        "role": "tourist"
+      },
+      {
+        "name": "Clerk",
+        "role": "information clerk"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Tourist",
+        "en": "Excuse me. Which bus goes to the airport?",
+        "uz": "Kechirasiz. Qaysi avtobus aeroportga boradi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Clerk",
+        "en": "The number 12. It leaves from stop B across the street.",
+        "uz": "12-raqamli. U ko'chaning narigi tomonidagi B bekatdan jo'naydi."
+      },
+      {
+        "line": 3,
+        "speaker": "Tourist",
+        "en": "How often do the buses run?",
+        "uz": "Avtobuslar qanchalik tez-tez qatnaydi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Clerk",
+        "en": "Every fifteen minutes. The journey takes about forty minutes.",
+        "uz": "Har o'n besh daqiqada. Yo'l taxminan qirq daqiqa."
+      },
+      {
+        "line": 5,
+        "speaker": "Tourist",
+        "en": "Do I have to change?",
+        "uz": "Almashishim kerakmi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Clerk",
+        "en": "No, it's direct. Get off at the last stop. A single ticket costs three dollars.",
+        "uz": "Yo'q, to'g'ridan-to'g'ri. Oxirgi bekatda tushing. Bir tomonlama chipta uch dollar."
+      }
+    ],
+    "key_expressions": [
+      "Which bus goes to the airport?",
+      "How often do the buses run?",
+      "Get off at the last stop."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Which bus goes to the airport?",
+        "answer": "The number 12."
+      },
+      {
+        "q": "How long does the journey take?",
+        "answer": "About forty minutes."
+      },
+      {
+        "q": "How much is a ticket?",
+        "answer": "Three dollars."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A2_G131",
+      "pattern": "Asking about transport: Which bus goes to ...? Where do I change? How often do the buses run? Present Simple for timetables.",
+      "explanation_uz": "Transport: Which bus goes to the airport? Take the number 12. Change at the central station. Buses run every ten minutes. The last train leaves at midnight. Savol: How long does it take? How much is a ticket? Where do I get off?",
+      "forms": {
+        "positive": "Take the number 12. It leaves at six.",
+        "negative": "The bus doesn't stop here.",
+        "question": "Which bus goes to the airport? How often do they run?"
+      },
+      "examples": [
+        {
+          "en": "Which bus goes to the airport?",
+          "uz": "Qaysi avtobus aeroportga boradi?"
+        },
+        {
+          "en": "Change at the central station.",
+          "uz": "Markaziy bekatda almashing."
+        },
+        {
+          "en": "Buses run every ten minutes.",
+          "uz": "Avtobuslar har o'n daqiqada qatnaydi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Which bus go to the airport?",
+          "correct": "Which bus goes to the airport?",
+          "note_uz": "3-shaxs: goes."
+        },
+        {
+          "incorrect": "Change in the station.",
+          "correct": "Change at the station.",
+          "note_uz": "at the station."
+        },
+        {
+          "incorrect": "How long it takes?",
+          "correct": "How long does it take?",
+          "note_uz": "does + ega."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "bus / which / airport / goes / the / to",
+          "answer": "Which bus goes to the airport?"
+        },
+        {
+          "prompt": "take / long / how / it / does",
+          "answer": "How long does it take?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Does this train stop at Bukhara? B: No, you have to change at Navoi. A: Which platform? B: Platform three. It leaves at nine fifteen.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A2_audio_p04_a.zip",
+      "file": "A2_U17_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Stop at Bukhara?",
+        "options": [
+          "Maybe",
+          "No",
+          "Late",
+          "Yes"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "no."
+      },
+      {
+        "q": "Change?",
+        "options": [
+          "Tashkent",
+          "Bukhara",
+          "Navoi",
+          "Samarkand"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Navoi."
+      },
+      {
+        "q": "Time?",
+        "options": [
+          "8:15",
+          "9:50",
+          "10:15",
+          "9:15"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "nine fifteen."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Which bus goes to the airport?",
+        "uz": "Qaysi avtobus aeroportga boradi?"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Excuse me. Which bus goes to the airport?",
+      "Which bus goes to the airport?",
+      "How often do the buses run?"
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "Which bus goes to the airport?",
+        "model_answer": "The number 12."
+      },
+      {
+        "q": "How long does the journey take?",
+        "model_answer": "About forty minutes."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: use public transport information"
+  },
+  "reading": {
+    "title": "Using Public Transport",
+    "text_en": "Public transport is cheap and convenient. Check the timetable before you travel. Buy a ticket at the machine or from the driver. Get on at the right stop, and listen for your stop announcement. Press the button before you get off. Remember to keep your ticket. If you are not sure about the route, ask the driver or another passenger. Also, give your seat to older people, and try not to talk too loudly on your phone.",
+    "text_uz": "Jamoat transporti arzon va qulay. Safardan oldin jadvalni tekshiring. Chiptani avtomatdan yoki haydovchidan sotib oling. To'g'ri bekatda chiqib, o'z bekatingiz e'lonini tinglang. Tushishdan oldin tugmani bosing. Chiptani saqlashni unutmang. Agar yo'nalishga ishonchingiz komil bo'lmasa, haydovchidan yoki boshqa yo'lovchidan so'rang. Shuningdek, keksa odamlarga joyingizni bering va telefonda juda baland ovozda gapirmaslikka harakat qiling.",
+    "key_vocabulary": [
+      "convenient",
+      "machine",
+      "announcement"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Using public transport."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What should you check first?",
+        "answer": "The timetable."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What should you press?",
+        "answer": "The button."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A2_reading_v2_p08.zip",
+      "file": "A2_U17_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write what you would say to ask about a bus or train (6 sentences).",
+    "model_answer": "Excuse me. Which bus goes to the centre? How often do the buses run? How long does it take? Do I have to change? How much is a ticket? Where do I get off?",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "Which bus go to the airport?",
+      "Change in the station."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A2_U17_L03_MC1",
+        "q": "Which bus ___ to the airport?",
+        "options": [
+          "go",
+          "goes",
+          "going",
+          "went"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "goes."
+      },
+      {
+        "id": "A2_U17_L03_MC2",
+        "q": "How often ___ they run?",
+        "options": [
+          "is",
+          "does",
+          "do",
+          "are"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "do."
+      },
+      {
+        "id": "A2_U17_L03_MC3",
+        "q": "Change ___ the station.",
+        "options": [
+          "in",
+          "by",
+          "on",
+          "at"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "at."
+      },
+      {
+        "id": "A2_U17_L03_MC4",
+        "q": "Get ___ at the last stop.",
+        "options": [
+          "off",
+          "away",
+          "out",
+          "down"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "off."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A2_U17_L03_FB1",
+        "sentence": "Which bus ____ there?",
+        "answer": "goes",
+        "explanation_uz": "goes."
+      },
+      {
+        "id": "A2_U17_L03_FB2",
+        "sentence": "Change ____ the station.",
+        "answer": "at",
+        "explanation_uz": "at."
+      },
+      {
+        "id": "A2_U17_L03_FB3",
+        "sentence": "Get ____ at the last stop.",
+        "answer": "off",
+        "explanation_uz": "off."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A2_U17_L03_SB1",
+        "words": [
+          "Which",
+          "bus",
+          "goes",
+          "to",
+          "the",
+          "airport",
+          "?"
+        ],
+        "answer": "Which bus goes to the airport?",
+        "explanation_uz": "Which bus goes"
+      },
+      {
+        "id": "A2_U17_L03_SB2",
+        "words": [
+          "How",
+          "long",
+          "does",
+          "it",
+          "take",
+          "?"
+        ],
+        "answer": "How long does it take?",
+        "explanation_uz": "How long does it take"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A2_U17_L03_TR1",
+        "direction": "en-uz",
+        "source": "A single ticket, please.",
+        "answer": "Bir tomonlama chipta, iltimos."
+      },
+      {
+        "id": "A2_U17_L03_TR2",
+        "direction": "uz-en",
+        "source": "Har o'n daqiqada.",
+        "answer": "Every ten minutes."
+      }
+    ],
+    "listening_task": {
+      "id": "A2_U17_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "A2_U17_L03_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "A2_U17_L03_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Excuse me."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A2_U17_L03_RP1",
+      "scenario": "Station",
+      "ai_role": "Tourist",
+      "learner_role": "You",
+      "goal": "Ask about transport",
+      "useful_expressions": [
+        "Which bus goes to ...?",
+        "How often ...?",
+        "How long ...?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 3 questions",
+        "got a ticket"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A2_U17_L03_RP2",
+      "scenario": "Info",
+      "ai_role": "Clerk",
+      "learner_role": "You",
+      "goal": "Give transport info",
+      "useful_expressions": [
+        "Take the number ...",
+        "Change at ...",
+        "It takes about ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "gave route",
+        "gave time"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "bus stop",
+      "timetable",
+      "route",
+      "change",
+      "get off",
+      "get on",
+      "single ticket",
+      "return ticket",
+      "platform",
+      "departure",
+      "arrival",
+      "every"
+    ],
+    "main_grammar": "asking about and giving public transport information.",
+    "useful_expressions": [
+      "Which bus goes to the airport?",
+      "How often do the buses run?",
+      "Get off at the last stop."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

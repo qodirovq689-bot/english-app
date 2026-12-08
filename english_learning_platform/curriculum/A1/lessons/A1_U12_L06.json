@@ -1,0 +1,732 @@
+{
+  "lesson_id": "A1_U12_L06",
+  "level": "A1",
+  "unit_id": "A1_U12",
+  "lesson_number": 6,
+  "title_en": "How Often Do You Go?",
+  "title_uz": "Qanchalik tez-tez borasiz?",
+  "duration_minutes": 12,
+  "topic": "Frequency adverbs",
+  "learning_objectives": [
+    {
+      "en": "Use always, usually, often, sometimes, never",
+      "uz": "always, usually, often, sometimes, never ishlatish"
+    },
+    {
+      "en": "Ask How often ...?",
+      "uz": "How often ...? deb so'rash"
+    },
+    {
+      "en": "Put adverbs in the right place",
+      "uz": "Ravishlarni to'g'ri joyga qo'yish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U12_L05"
+  ],
+  "communication_outcome": "You can say how often you and others do things.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U12_L06_V01",
+      "en": "always",
+      "ipa": "/ˈɔːlweɪz/",
+      "pronunciation_uz": "olveyz",
+      "uz": "doim",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Frequency adverbs",
+      "example_en": "I always drink tea in the morning.",
+      "example_uz": "Men ertalab doim choy ichaman.",
+      "collocations": "always on time",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L06_V02",
+      "en": "usually",
+      "ipa": "/ˈjuːʒuəli/",
+      "pronunciation_uz": "yuzhueli",
+      "uz": "odatda",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Frequency adverbs",
+      "example_en": "She usually walks to school.",
+      "example_uz": "U odatda maktabga piyoda boradi.",
+      "collocations": "usually at home",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L06_V03",
+      "en": "often",
+      "ipa": "/ˈɒfn/",
+      "pronunciation_uz": "ofn",
+      "uz": "tez-tez",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Frequency adverbs",
+      "example_en": "We often play chess.",
+      "example_uz": "Biz tez-tez shaxmat o'ynaymiz.",
+      "collocations": "very often",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L06_V04",
+      "en": "sometimes",
+      "ipa": "/ˈsʌmtaɪmz/",
+      "pronunciation_uz": "samtaymz",
+      "uz": "ba'zan",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Frequency adverbs",
+      "example_en": "He sometimes reads at night.",
+      "example_uz": "U ba'zan kechasi o'qiydi.",
+      "collocations": "sometimes late",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L06_V05",
+      "en": "never",
+      "ipa": "/ˈnevə/",
+      "pronunciation_uz": "neve",
+      "uz": "hech qachon",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Frequency adverbs",
+      "example_en": "I never eat fish.",
+      "example_uz": "Men hech qachon baliq yemayman.",
+      "collocations": "never mind",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L06_V06",
+      "en": "how often",
+      "ipa": "/haʊ ˈɒfn/",
+      "pronunciation_uz": "xau ofn",
+      "uz": "qanchalik tez-tez",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Frequency adverbs",
+      "example_en": "How often do you swim?",
+      "example_uz": "Qanchalik tez-tez suzasiz?",
+      "collocations": "how often",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L06_V07",
+      "en": "once",
+      "ipa": "/wʌns/",
+      "pronunciation_uz": "vans",
+      "uz": "bir marta",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Frequency adverbs",
+      "example_en": "I swim once a week.",
+      "example_uz": "Men haftada bir marta suzaman.",
+      "collocations": "once a week",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L06_V08",
+      "en": "twice",
+      "ipa": "/twaɪs/",
+      "pronunciation_uz": "tvays",
+      "uz": "ikki marta",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Frequency adverbs",
+      "example_en": "He goes twice a month.",
+      "example_uz": "U oyiga ikki marta boradi.",
+      "collocations": "twice a day",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L06_V09",
+      "en": "week",
+      "ipa": "/wiːk/",
+      "pronunciation_uz": "viik",
+      "uz": "hafta",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Frequency adverbs",
+      "example_en": "I read every week.",
+      "example_uz": "Men har hafta o'qiyman.",
+      "collocations": "once a week",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L06_V10",
+      "en": "month",
+      "ipa": "/mʌnθ/",
+      "pronunciation_uz": "mans",
+      "uz": "oy",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Frequency adverbs",
+      "example_en": "We travel once a month.",
+      "example_uz": "Biz oyiga bir marta sayohat qilamiz.",
+      "collocations": "every month",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two friends ask each other about their habits.",
+    "context_uz": "Ikki do'st bir-birining odatlari haqida so'ramoqda.",
+    "speakers": [
+      {
+        "name": "Nodira",
+        "role": "friend"
+      },
+      {
+        "name": "Rustam",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Nodira",
+        "en": "How often do you go to the gym, Rustam?",
+        "uz": "Rustam, sport zaliga qanchalik tez-tez borasan?"
+      },
+      {
+        "line": 2,
+        "speaker": "Rustam",
+        "en": "I go twice a week. What about you?",
+        "uz": "Haftasiga ikki marta boraman. Sen-chi?"
+      },
+      {
+        "line": 3,
+        "speaker": "Nodira",
+        "en": "I usually go on Monday. I never go at the weekend.",
+        "uz": "Men odatda dushanba kuni boraman. Dam olish kunlari hech qachon bormayman."
+      },
+      {
+        "line": 4,
+        "speaker": "Rustam",
+        "en": "Does your sister go too?",
+        "uz": "Singling ham boradimi?"
+      },
+      {
+        "line": 5,
+        "speaker": "Nodira",
+        "en": "Sometimes. She often stays at home.",
+        "uz": "Ba'zan. U ko'pincha uyda qoladi."
+      },
+      {
+        "line": 6,
+        "speaker": "Rustam",
+        "en": "I always watch a film on Sunday.",
+        "uz": "Men yakshanba kuni doim film ko'raman."
+      },
+      {
+        "line": 7,
+        "speaker": "Nodira",
+        "en": "Me too!",
+        "uz": "Men ham!"
+      },
+      {
+        "line": 8,
+        "speaker": "Rustam",
+        "en": "Great! Let's watch one together.",
+        "uz": "Zo'r! Birga ko'raylik."
+      }
+    ],
+    "key_expressions": [
+      "How often do you go?",
+      "twice a week",
+      "I never go at the weekend."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "How often does Rustam go to the gym?",
+        "answer": "Twice a week."
+      },
+      {
+        "q": "When does Nodira usually go?",
+        "answer": "On Monday."
+      },
+      {
+        "q": "What does Rustam always do on Sunday?",
+        "answer": "He watches a film."
+      }
+    ],
+    "shadowing_task": "Say: I go to the gym twice a week."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G094",
+      "pattern": "subject + always/usually/often/sometimes/never + verb. (She often plays.)",
+      "explanation_uz": "Takrorlanish ravishlari odatda fe'ldan OLDIN turadi: I always read. She often plays. He never watches TV. 'be' fe'lidan KEYIN: She is always late. 'sometimes' gap boshida ham, oxirida ham kela oladi: Sometimes I read. Savol: How often do you ...? Javob: once a week (haftasiga bir marta), twice a month (oyiga ikki marta), three times a day. Tartib: 100% always, usually, often, sometimes, never 0%.",
+      "forms": {
+        "positive": "She often plays chess.",
+        "negative": "She never plays chess.",
+        "question": "How often does she play chess?"
+      },
+      "examples": [
+        {
+          "en": "I always drink tea.",
+          "uz": "Men doim choy ichaman."
+        },
+        {
+          "en": "He never eats fish.",
+          "uz": "U hech qachon baliq yemaydi."
+        },
+        {
+          "en": "How often do you swim?",
+          "uz": "Qanchalik tez-tez suzasiz?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I play always football.",
+          "correct": "I always play football.",
+          "note_uz": "ravish fe'ldan oldin."
+        },
+        {
+          "incorrect": "He is never late. / He never is late.",
+          "correct": "He is never late.",
+          "note_uz": "be dan keyin."
+        },
+        {
+          "incorrect": "She never doesn't read.",
+          "correct": "She never reads.",
+          "note_uz": "never o'zi inkor."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "I / often / read",
+          "answer": "I often read."
+        },
+        {
+          "prompt": "she / never / run",
+          "answer": "She never runs."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: How often do you cook? B: I cook once a week. A: Do you cook alone? B: No, I usually cook with my mother. A: What do you cook? B: We often cook plov. I never cook fish.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U12_L06_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "How often does B cook?",
+        "options": [
+          "Every day",
+          "Never",
+          "Twice a week",
+          "Once a week"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "once a week."
+      },
+      {
+        "q": "Who does B cook with?",
+        "options": [
+          "His mother",
+          "Alone",
+          "His friend",
+          "His sister"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "with my mother."
+      },
+      {
+        "q": "What does B never cook?",
+        "options": [
+          "Rice",
+          "Fish",
+          "Plov",
+          "Soup"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "never cook fish."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "plov",
+        "uz": "osh (palov)"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "How often do you go?",
+      "I always read.",
+      "She usually walks.",
+      "He never eats fish.",
+      "once a week"
+    ],
+    "pronunciation_focus": "'always' - OL-veyz. 'usually' - YU-zhu-e-li. 'twice' - tvays.",
+    "question_answer": [
+      {
+        "q": "How often do you read?",
+        "model_answer": "I read every day."
+      },
+      {
+        "q": "How often does your mother cook?",
+        "model_answer": "She cooks every day."
+      }
+    ],
+    "sentence_construction": [
+      "Say 5 sentences with frequency adverbs.",
+      "Ask a friend 3 How often questions."
+    ],
+    "short_monologue": "Describe your week with always, usually, sometimes and never (6 sentences).",
+    "ai_tutor_conversation": "The AI tutor asks How often questions. Answer with frequency expressions."
+  },
+  "reading": {
+    "title": "My Habits",
+    "text_en": "I always get up at six. I usually have tea for breakfast. I often read in the evening. I sometimes watch TV. I never go to bed late. I swim twice a week and I play football once a week.",
+    "text_uz": "Men doim soat oltida turaman. Nonushtada odatda choy ichaman. Kechqurun tez-tez kitob o'qiyman. Ba'zan televizor ko'raman. Hech qachon kech yotmayman. Haftasiga ikki marta suzaman va bir marta futbol o'ynayman.",
+    "key_vocabulary": [
+      "breakfast",
+      "evening",
+      "late"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "The writer's habits."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does the writer usually have for breakfast?",
+        "answer": "Tea."
+      },
+      {
+        "q": "How often does he swim?",
+        "answer": "Twice a week."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Does he go to bed late?",
+        "answer": "No, he never does."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U12_L06_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Odatlaringiz haqida always, usually, sometimes, never bilan 6 gap yozing.",
+    "model_answer": "I always drink tea. I usually walk to school. I often read books. I sometimes watch TV. I never eat fish. I swim once a week.",
+    "assessment_criteria": [
+      "Adverbs before the verb",
+      "6 sentences"
+    ],
+    "common_mistakes": [
+      "I play always",
+      "never doesn't"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U12_L06_MC1",
+        "q": "She ___ plays chess.",
+        "options": [
+          "is often",
+          "does often",
+          "oftens",
+          "often"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "fe'ldan oldin."
+      },
+      {
+        "id": "A1_U12_L06_MC2",
+        "q": "I ___ eat fish.",
+        "options": [
+          "never",
+          "am never",
+          "never don't",
+          "don't never"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "never inkor."
+      },
+      {
+        "id": "A1_U12_L06_MC3",
+        "q": "How ___ do you swim?",
+        "options": [
+          "much",
+          "often",
+          "many",
+          "long"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "How often."
+      },
+      {
+        "id": "A1_U12_L06_MC4",
+        "q": "He is ___ late.",
+        "options": [
+          "don't",
+          "never is",
+          "never",
+          "not never"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "be dan keyin."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U12_L06_FB1",
+        "sentence": "I ____ get up at six.",
+        "answer": "always",
+        "explanation_uz": "doim."
+      },
+      {
+        "id": "A1_U12_L06_FB2",
+        "sentence": "She ____ plays tennis. (0%)",
+        "answer": "never",
+        "explanation_uz": "hech qachon."
+      },
+      {
+        "id": "A1_U12_L06_FB3",
+        "sentence": "I swim ____ a week.",
+        "answer": "twice",
+        "explanation_uz": "ikki marta."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U12_L06_SB1",
+        "words": [
+          "She",
+          "often",
+          "plays",
+          "chess",
+          "."
+        ],
+        "answer": "She often plays chess.",
+        "explanation_uz": "ravish fe'ldan oldin."
+      },
+      {
+        "id": "A1_U12_L06_SB2",
+        "words": [
+          "How",
+          "often",
+          "do",
+          "you",
+          "swim",
+          "?"
+        ],
+        "answer": "How often do you swim?",
+        "explanation_uz": "How often do you ...?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U12_L06_TR1",
+        "direction": "en-uz",
+        "source": "I always read.",
+        "answer": "Men doim o'qiyman."
+      },
+      {
+        "id": "A1_U12_L06_TR2",
+        "direction": "uz-en",
+        "source": "U hech qachon baliq yemaydi.",
+        "answer": "He never eats fish."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U12_L06_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va necha marta ekanini toping."
+    },
+    "speaking_task": {
+      "id": "A1_U12_L06_ST1",
+      "instruction_uz": "Haftalik odatlaringizni ayting."
+    },
+    "writing_task": {
+      "id": "A1_U12_L06_WT1",
+      "instruction_uz": "Odatlaringizni yozing.",
+      "model_answer": "I always get up at six. I usually walk to school. I never go to bed late."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U12_L06_RP1",
+      "scenario": "Habit survey",
+      "ai_role": "Classmate",
+      "learner_role": "You",
+      "goal": "Ask about habits",
+      "useful_expressions": [
+        "How often do you ...?",
+        "I usually ...",
+        "I never ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 3 questions",
+        "used 3 adverbs"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U12_L06_RP2",
+      "scenario": "Weekly plan",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Describe your week",
+      "useful_expressions": [
+        "I always ...",
+        "I sometimes ...",
+        "Twice a week ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "used 4 adverbs",
+        "correct word order"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "always",
+      "usually",
+      "often",
+      "sometimes",
+      "never",
+      "how often",
+      "once",
+      "twice",
+      "week",
+      "month"
+    ],
+    "main_grammar": "always, usually, often, sometimes, never + verb. How often ...? once, twice a week.",
+    "useful_expressions": [
+      "I always read.",
+      "She never eats fish.",
+      "How often do you swim?"
+    ],
+    "checklist": [
+      "I can place adverbs correctly",
+      "I can say once/twice a week",
+      "I can ask How often"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write 8 sentences about your habits.",
+    "Ask 2 people How often questions."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

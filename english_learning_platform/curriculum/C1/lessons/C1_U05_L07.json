@@ -1,0 +1,799 @@
+{
+  "lesson_id": "C1_U05_L07",
+  "level": "C1",
+  "unit_id": "C1_U05",
+  "lesson_number": 7,
+  "title_en": "Formal Proposal",
+  "title_uz": "Rasmiy taklif",
+  "duration_minutes": 12,
+  "topic": "writing a formal proposal",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: writing a formal proposal",
+      "uz": "Grammatikani qo'llash: writing a formal proposal"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U05_L06"
+  ],
+  "communication_outcome": "You can talk and write about: writing a formal proposal.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U05_L07_V01",
+      "en": "outline",
+      "ipa": "/ˈaʊtlaɪn/",
+      "pronunciation_uz": "autlayn",
+      "uz": "bayon qilmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "writing a formal proposal",
+      "example_en": "Outline a plan.",
+      "example_uz": "Rejani bayon qiling.",
+      "collocations": "briefly outline",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L07_V02",
+      "en": "objective",
+      "ipa": "/əbˈdʒektɪv/",
+      "pronunciation_uz": "ebdjektiv",
+      "uz": "maqsad",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "writing a formal proposal",
+      "example_en": "The main objective.",
+      "example_uz": "Asosiy maqsad.",
+      "collocations": "clear objective",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L07_V03",
+      "en": "rationale",
+      "ipa": "/ˌræʃəˈnɑːl/",
+      "pronunciation_uz": "resheneyl",
+      "uz": "asos",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "writing a formal proposal",
+      "example_en": "The rationale for change.",
+      "example_uz": "O'zgarish asosi.",
+      "collocations": "sound rationale",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L07_V04",
+      "en": "allocate",
+      "ipa": "/ˈæləkeɪt/",
+      "pronunciation_uz": "elekeyt",
+      "uz": "ajratmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "writing a formal proposal",
+      "example_en": "Allocate funds.",
+      "example_uz": "Mablag' ajrating.",
+      "collocations": "allocate resources",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L07_V05",
+      "en": "budget",
+      "ipa": "/ˈbʌdʒɪt/",
+      "pronunciation_uz": "badjit",
+      "uz": "byudjet",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "writing a formal proposal",
+      "example_en": "Within budget.",
+      "example_uz": "Byudjet doirasida.",
+      "collocations": "tight budget",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L07_V06",
+      "en": "timeline",
+      "ipa": "/ˈtaɪmlaɪn/",
+      "pronunciation_uz": "taymlayn",
+      "uz": "jadval",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "writing a formal proposal",
+      "example_en": "A realistic timeline.",
+      "example_uz": "Real jadval.",
+      "collocations": "strict timeline",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L07_V07",
+      "en": "feasible",
+      "ipa": "/ˈfiːzəbl/",
+      "pronunciation_uz": "fiizebl",
+      "uz": "amalga oshadigan",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "writing a formal proposal",
+      "example_en": "A feasible plan.",
+      "example_uz": "Amalga oshadigan reja.",
+      "collocations": "entirely feasible",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L07_V08",
+      "en": "stakeholder",
+      "ipa": "/ˈsteɪkhəʊldə/",
+      "pronunciation_uz": "steykhoulde",
+      "uz": "manfaatdor tomon",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "writing a formal proposal",
+      "example_en": "Consult stakeholders.",
+      "example_uz": "Manfaatdor tomonlar bilan maslahatlashing.",
+      "collocations": "key stakeholder",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L07_V09",
+      "en": "phase",
+      "ipa": "/feɪz/",
+      "pronunciation_uz": "feyz",
+      "uz": "bosqich",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "writing a formal proposal",
+      "example_en": "The first phase.",
+      "example_uz": "Birinchi bosqich.",
+      "collocations": "in phases",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L07_V10",
+      "en": "pilot",
+      "ipa": "/ˈpaɪlət/",
+      "pronunciation_uz": "paylet",
+      "uz": "sinov",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "writing a formal proposal",
+      "example_en": "A pilot scheme.",
+      "example_uz": "Sinov loyihasi.",
+      "collocations": "pilot project",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L07_V11",
+      "en": "monitor",
+      "ipa": "/ˈmɒnɪtə/",
+      "pronunciation_uz": "monite",
+      "uz": "kuzatmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "writing a formal proposal",
+      "example_en": "Monitor progress.",
+      "example_uz": "Taraqqiyotni kuzating.",
+      "collocations": "closely monitor",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L07_V12",
+      "en": "evaluate",
+      "ipa": "/ɪˈvæljueɪt/",
+      "pronunciation_uz": "ivelyueyt",
+      "uz": "baholamoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "writing a formal proposal",
+      "example_en": "Evaluate results.",
+      "example_uz": "Natijalarni baholang.",
+      "collocations": "critically evaluate",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L07_V13",
+      "en": "endorsement",
+      "ipa": "/ɪnˈdɔːsmənt/",
+      "pronunciation_uz": "indoosment",
+      "uz": "ma'qullash",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "writing a formal proposal",
+      "example_en": "Seek endorsement.",
+      "example_uz": "Ma'qullashni so'rang.",
+      "collocations": "formal endorsement",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L07_V14",
+      "en": "anticipate",
+      "ipa": "/ænˈtɪsɪpeɪt/",
+      "pronunciation_uz": "entisipeyt",
+      "uz": "kutmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "writing a formal proposal",
+      "example_en": "Anticipate objections.",
+      "example_uz": "E'tirozlarni kuting.",
+      "collocations": "anticipate problems",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A colleague helps draft a proposal.",
+    "context_uz": "Hamkasb taklif yozishga yordam beradi.",
+    "speakers": [
+      {
+        "name": "Mel",
+        "role": "mentor"
+      },
+      {
+        "name": "Joy",
+        "role": "author"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Joy",
+        "en": "How should I begin the proposal?",
+        "uz": "Taklifni qanday boshlashim kerak?"
+      },
+      {
+        "line": 2,
+        "speaker": "Mel",
+        "en": "State the aim: the aim of this proposal is to introduce a pilot scheme.",
+        "uz": "Maqsadni ayting: the aim of this proposal is to introduce a pilot scheme."
+      },
+      {
+        "line": 3,
+        "speaker": "Joy",
+        "en": "And the recommendation?",
+        "uz": "Tavsiya-chi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Mel",
+        "en": "It is recommended that the committee approve funding for phase one.",
+        "uz": "It is recommended that the committee approve funding for phase one."
+      },
+      {
+        "line": 5,
+        "speaker": "Joy",
+        "en": "Should I include a timeline?",
+        "uz": "Jadval qo'shishim kerakmi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Mel",
+        "en": "Yes, and it is anticipated that stakeholders will request regular monitoring.",
+        "uz": "Ha, va manfaatdor tomonlar muntazam kuzatuvni so'rashi kutilmoqda."
+      }
+    ],
+    "key_expressions": [
+      "How should I begin the proposal?",
+      "And the recommendation?",
+      "Should I include a timeline?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is stated first?",
+        "answer": "The aim."
+      },
+      {
+        "q": "What does the committee approve?",
+        "answer": "Funding for phase one."
+      },
+      {
+        "q": "What do stakeholders request?",
+        "answer": "Monitoring."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G583",
+      "pattern": "structuring a formal proposal: purpose, background, recommendations, timeline; subjunctive and impersonal language",
+      "explanation_uz": "Taklif: Purpose, Background, Recommendations, Cost, Timeline, Conclusion. Til: It is proposed that..., It is recommended that the committee approve..., The aim of this report is to..., It is anticipated that... Rasmiy, shaxssiz uslub.",
+      "forms": {
+        "positive": "It is recommended that the committee approve the plan.",
+        "negative": "The proposal does not require additional funding.",
+        "question": "What is the aim of this proposal?"
+      },
+      "examples": [
+        {
+          "en": "It is recommended that the committee approve the plan.",
+          "uz": "Qo'mita rejani tasdiqlashi tavsiya etiladi."
+        },
+        {
+          "en": "The aim of this report is to outline a solution.",
+          "uz": "Ushbu hisobotning maqsadi yechimni bayon qilish."
+        },
+        {
+          "en": "It is anticipated that costs will fall.",
+          "uz": "Xarajatlar kamayishi kutilmoqda."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "It is recommended that approves.",
+          "correct": "It is recommended that the committee approve.",
+          "note_uz": "base."
+        },
+        {
+          "incorrect": "The aim this report is",
+          "correct": "The aim of this report is",
+          "note_uz": "of."
+        },
+        {
+          "incorrect": "It anticipated that",
+          "correct": "It is anticipated that",
+          "note_uz": "is."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "recommended / it / that / is / approve / committee",
+          "answer": "it is recommended that committee approve"
+        },
+        {
+          "prompt": "aim / report / of / is / the / this",
+          "answer": "the aim of this report is"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "State the aim: the aim of this proposal is to introduce a pilot scheme. It is recommended that the committee approve funding for phase one. Yes, and it is anticipated that stakeholders will request regular monitoring.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p02_a.zip",
+      "file": "C1_U05_L07_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "First?",
+        "options": [
+          "Image",
+          "Aim",
+          "Joke",
+          "Sign-off"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "aim."
+      },
+      {
+        "q": "Recommend?",
+        "options": [
+          "Reject",
+          "Delay",
+          "Approve funding",
+          "Cancel"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "approve."
+      },
+      {
+        "q": "Include?",
+        "options": [
+          "Poem",
+          "Song",
+          "Map only",
+          "Timeline"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "timeline."
+      },
+      {
+        "q": "Stakeholders?",
+        "options": [
+          "Want monitoring",
+          "Sleep",
+          "Leave",
+          "Sing"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "monitor."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "It is recommended that the committee approve the plan.",
+        "uz": "Qo'mita rejani tasdiqlashi tavsiya etiladi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "How should I begin the proposal?",
+      "The aim of this proposal is to ...",
+      "It is recommended that ... be ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What is stated first?",
+        "model_answer": "The aim."
+      },
+      {
+        "q": "What does the committee approve?",
+        "model_answer": "Funding for phase one."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: write a formal proposal"
+  },
+  "reading": {
+    "title": "Writing a Proposal",
+    "text_en": "A formal proposal persuades decision-makers to approve a course of action. It typically opens with a clear statement of purpose, followed by background, recommendations, costs and a realistic timeline. Impersonal and subjunctive constructions, such as it is recommended that the committee approve, give the document an objective tone. Anticipating objections and addressing feasibility strengthens credibility, while a concise executive summary helps busy readers grasp the essentials quickly. The tone should remain measured and objective, and every recommendation ought to be justified by evidence rather than assertion. A proposal that anticipates likely objections and addresses them honestly is far more likely to secure the approval it seeks.",
+    "text_uz": "Rasmiy taklif qaror qabul qiluvchilarni harakat yo'nalishini tasdiqlashga ishontiradi. U odatda maqsad bayoni bilan boshlanadi, so'ng fon, tavsiyalar, xarajatlar va real jadval keladi. It is recommended that the committee approve kabi shaxssiz va subjunktiv tuzilmalar hujjatga xolis ohang beradi. E'tirozlarni oldindan ko'rish va amalga oshirilish imkoniyatini yoritish ishonchni oshiradi, qisqa ijroiya xulosa esa band o'quvchilarga asosiy narsalarni tez anglashga yordam beradi. Ohang me'yorida va xolis bo'lib qolishi, har bir tavsiya esa tasdiqlash emas, dalil bilan asoslanishi kerak. Ehtimoliy e'tirozlarni oldindan ko'ra olib, ularga samimiy javob beradigan taklif izlayotgan ma'qullashni ancha ko'proq ehtimol bilan oladi.",
+    "key_vocabulary": [
+      "course of action",
+      "feasibility",
+      "executive summary"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Writing a proposal."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does a proposal do?",
+        "answer": "Persuades decision-makers."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What strengthens credibility?",
+        "answer": "Anticipating objections."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p03.zip",
+      "file": "C1_U05_L07_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write a 5-sentence proposal summary.",
+    "model_answer": "The aim of this proposal is to introduce a pilot scheme. It is recommended that the committee approve funding. It is anticipated that costs will fall. The timeline is realistic. Progress will be monitored.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "It is recommended that approves.",
+      "The aim this report is"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U05_L07_MC1",
+        "q": "The ___ of this report is to propose.",
+        "options": [
+          "aims to",
+          "aim",
+          "aiming",
+          "aimed"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "aim."
+      },
+      {
+        "id": "C1_U05_L07_MC2",
+        "q": "It is recommended that it ___ approved.",
+        "options": [
+          "was",
+          "is",
+          "be",
+          "being"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "be."
+      },
+      {
+        "id": "C1_U05_L07_MC3",
+        "q": "It is ___ that costs will fall.",
+        "options": [
+          "anticipate",
+          "anticipating",
+          "anticipation",
+          "anticipated"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "anticipated."
+      },
+      {
+        "id": "C1_U05_L07_MC4",
+        "q": "A ___ timeline is essential.",
+        "options": [
+          "realistic",
+          "realist",
+          "reality",
+          "realism"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "adj."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U05_L07_FB1",
+        "sentence": "The ____ of this report is to propose. (aim)",
+        "answer": "aim",
+        "explanation_uz": "aim."
+      },
+      {
+        "id": "C1_U05_L07_FB2",
+        "sentence": "It is recommended that it ____ approved. (be)",
+        "answer": "be",
+        "explanation_uz": "be."
+      },
+      {
+        "id": "C1_U05_L07_FB3",
+        "sentence": "It is ____ that costs will fall. (anticipate)",
+        "answer": "anticipated",
+        "explanation_uz": "anticipated."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U05_L07_SB1",
+        "words": [
+          "The",
+          "aim",
+          "of",
+          "this",
+          "report",
+          "is",
+          "to",
+          "propose",
+          "."
+        ],
+        "answer": "The aim of this report is to propose.",
+        "explanation_uz": "purpose"
+      },
+      {
+        "id": "C1_U05_L07_SB2",
+        "words": [
+          "It",
+          "is",
+          "anticipated",
+          "that",
+          "costs",
+          "will",
+          "fall",
+          "."
+        ],
+        "answer": "It is anticipated that costs will fall.",
+        "explanation_uz": "impersonal"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U05_L07_TR1",
+        "direction": "en-uz",
+        "source": "It is recommended that the committee approve the plan.",
+        "answer": "Qo'mita rejani tasdiqlashi tavsiya etiladi."
+      },
+      {
+        "id": "C1_U05_L07_TR2",
+        "direction": "uz-en",
+        "source": "Xarajatlar kamayishi kutilmoqda.",
+        "answer": "It is anticipated that costs will fall."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U05_L07_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U05_L07_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U05_L07_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "The aim of this proposal is to introduce a pilot scheme."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U05_L07_RP1",
+      "scenario": "Drafting",
+      "ai_role": "Author",
+      "learner_role": "You",
+      "goal": "Outline a proposal",
+      "useful_expressions": [
+        "the aim of",
+        "it is recommended that",
+        "it is anticipated"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U05_L07_RP2",
+      "scenario": "Drafting",
+      "ai_role": "Mentor",
+      "learner_role": "You",
+      "goal": "Give feedback",
+      "useful_expressions": [
+        "your timeline",
+        "stakeholders",
+        "more concise"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "helpful"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "outline",
+      "objective",
+      "rationale",
+      "allocate",
+      "budget",
+      "timeline",
+      "feasible",
+      "stakeholder",
+      "phase",
+      "pilot",
+      "monitor",
+      "evaluate",
+      "endorsement",
+      "anticipate"
+    ],
+    "main_grammar": "writing formal proposals.",
+    "useful_expressions": [
+      "The aim of this proposal is to ...",
+      "It is recommended that ... be ...",
+      "It is anticipated that ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

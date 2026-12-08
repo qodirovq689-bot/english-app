@@ -1,0 +1,732 @@
+{
+  "lesson_id": "A1_U03_L06",
+  "level": "A1",
+  "unit_id": "A1_U03",
+  "lesson_number": 6,
+  "title_en": "How often? always, usually, sometimes, never",
+  "title_uz": "Qanchalik tez-tez? doim, odatda, ba'zan, hech qachon",
+  "duration_minutes": 12,
+  "topic": "Frequency",
+  "learning_objectives": [
+    {
+      "en": "Use always, usually, sometimes, never",
+      "uz": "always, usually, sometimes, never ishlatish"
+    },
+    {
+      "en": "Place frequency adverbs correctly",
+      "uz": "Takrorlanish ravishlarini to'g'ri joylashtirish"
+    },
+    {
+      "en": "Ask How often...?",
+      "uz": "How often...? deb so'rash"
+    }
+  ],
+  "prerequisites": [
+    "A1_U03_L05"
+  ],
+  "communication_outcome": "You can say how often you do things.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U03_L06_V01",
+      "en": "always",
+      "ipa": "/ˈɔːlweɪz/",
+      "pronunciation_uz": "olveyz",
+      "uz": "doim",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Frequency",
+      "example_en": "I always drink tea.",
+      "example_uz": "Men doim choy ichaman.",
+      "collocations": "always happy",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L06_V02",
+      "en": "usually",
+      "ipa": "/ˈjuːʒuəli/",
+      "pronunciation_uz": "yuujuali",
+      "uz": "odatda",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Frequency",
+      "example_en": "I usually walk to work.",
+      "example_uz": "Men odatda ishga piyoda boraman.",
+      "collocations": "usually busy",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L06_V03",
+      "en": "often",
+      "ipa": "/ˈɒfn/",
+      "pronunciation_uz": "ofn",
+      "uz": "tez-tez",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Frequency",
+      "example_en": "I often cook.",
+      "example_uz": "Men tez-tez ovqat pishiraman.",
+      "collocations": "often late",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L06_V04",
+      "en": "sometimes",
+      "ipa": "/ˈsʌmtaɪmz/",
+      "pronunciation_uz": "samtaymz",
+      "uz": "ba'zan",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Frequency",
+      "example_en": "I sometimes go to the gym.",
+      "example_uz": "Men ba'zan sport zaliga boraman.",
+      "collocations": "sometimes tired",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L06_V05",
+      "en": "never",
+      "ipa": "/ˈnevə/",
+      "pronunciation_uz": "neva",
+      "uz": "hech qachon",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Frequency",
+      "example_en": "I never get up late.",
+      "example_uz": "Men hech qachon kech turmayman.",
+      "collocations": "never again",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L06_V06",
+      "en": "how often",
+      "ipa": "/ˌhaʊ ˈɒfn/",
+      "pronunciation_uz": "hau ofn",
+      "uz": "qanchalik tez-tez",
+      "part_of_speech": "question phrase",
+      "level": "A1",
+      "topic": "Frequency",
+      "example_en": "How often do you cook?",
+      "example_uz": "Qanchalik tez-tez ovqat pishirasiz?",
+      "collocations": "how often do you...",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L06_V07",
+      "en": "walk",
+      "ipa": "/wɔːk/",
+      "pronunciation_uz": "vok",
+      "uz": "piyoda yurmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Frequency",
+      "example_en": "I walk to work.",
+      "example_uz": "Men ishga piyoda boraman.",
+      "collocations": "walk to school",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L06_V08",
+      "en": "gym",
+      "ipa": "/dʒɪm/",
+      "pronunciation_uz": "jim",
+      "uz": "sport zali",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Frequency",
+      "example_en": "I go to the gym.",
+      "example_uz": "Men sport zaliga boraman.",
+      "collocations": "go to the gym",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L06_V09",
+      "en": "once a week",
+      "ipa": "/ˌwʌns ə ˈwiːk/",
+      "pronunciation_uz": "vans e viik",
+      "uz": "haftada bir marta",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Frequency",
+      "example_en": "I swim once a week.",
+      "example_uz": "Men haftada bir marta suzaman.",
+      "collocations": "twice a week",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L06_V10",
+      "en": "every week",
+      "ipa": "/ˈevri wiːk/",
+      "pronunciation_uz": "evri viik",
+      "uz": "har hafta",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Frequency",
+      "example_en": "We shop every week.",
+      "example_uz": "Biz har hafta xarid qilamiz.",
+      "collocations": "every week",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A fitness coach asks about habits.",
+    "context_uz": "Fitnes trener odatlar haqida so'raydi.",
+    "speakers": [
+      {
+        "name": "Coach",
+        "role": "trainer"
+      },
+      {
+        "name": "Jasur",
+        "role": "client"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Coach",
+        "en": "How often do you go to the gym?",
+        "uz": "Qanchalik tez-tez sport zaliga borasiz?"
+      },
+      {
+        "line": 2,
+        "speaker": "Jasur",
+        "en": "I go once a week, usually on Saturday.",
+        "uz": "Haftada bir marta, odatda shanba kuni."
+      },
+      {
+        "line": 3,
+        "speaker": "Coach",
+        "en": "Do you walk to work?",
+        "uz": "Ishga piyoda borasizmi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Jasur",
+        "en": "Sometimes. I often take the bus.",
+        "uz": "Ba'zan. Tez-tez avtobusda boraman."
+      },
+      {
+        "line": 5,
+        "speaker": "Coach",
+        "en": "Do you drink water every day?",
+        "uz": "Har kuni suv ichasizmi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Jasur",
+        "en": "Yes, I always drink water.",
+        "uz": "Ha, doim suv ichaman."
+      },
+      {
+        "line": 7,
+        "speaker": "Coach",
+        "en": "Do you eat fast food?",
+        "uz": "Fast-fud yeysizmi?"
+      },
+      {
+        "line": 8,
+        "speaker": "Jasur",
+        "en": "No, I never eat fast food.",
+        "uz": "Yo'q, hech qachon fast-fud yemayman."
+      }
+    ],
+    "key_expressions": [
+      "How often ...?",
+      "once a week",
+      "always / usually / sometimes / never"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "How often does Jasur go to the gym?",
+        "answer": "Once a week."
+      },
+      {
+        "q": "Does Jasur always walk to work?",
+        "answer": "No, only sometimes."
+      },
+      {
+        "q": "Does he eat fast food?",
+        "answer": "No, he never does."
+      }
+    ],
+    "shadowing_task": "Say: I always ... I sometimes ... I never ..."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G022",
+      "pattern": "Subject + always/usually/often/sometimes/never + verb",
+      "explanation_uz": "Takrorlanish ravishlari (always, usually, often, sometimes, never) odatda egadan keyin, asosiy fe'ldan oldin turadi: I always drink tea. Foiz bilan: always 100%, usually 80%, often 60%, sometimes 40%, never 0%. 'never' o'zi inkor, shuning uchun don't kerak emas: I never eat fast food (I don't never eat - xato). 'Sometimes' gap boshida yoki oxirida ham kelishi mumkin. Savol: How often do you ...?",
+      "forms": {
+        "positive": "I usually walk to work.",
+        "negative": "I never eat fast food. (never = inkor)",
+        "question": "How often do you go to the gym?"
+      },
+      "examples": [
+        {
+          "en": "I always drink tea.",
+          "uz": "Men doim choy ichaman."
+        },
+        {
+          "en": "I sometimes walk to work.",
+          "uz": "Men ba'zan ishga piyoda boraman."
+        },
+        {
+          "en": "How often do you cook?",
+          "uz": "Qanchalik tez-tez ovqat pishirasiz?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I drink always tea.",
+          "correct": "I always drink tea.",
+          "note_uz": "Ravish fe'ldan oldin."
+        },
+        {
+          "incorrect": "I don't never eat fast food.",
+          "correct": "I never eat fast food.",
+          "note_uz": "never o'zi inkor, ikki inkor kerak emas."
+        },
+        {
+          "incorrect": "How often you cook?",
+          "correct": "How often do you cook?",
+          "note_uz": "Savolda do kerak."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Put in order: always / tea / drink / I",
+          "answer": "I always drink tea."
+        },
+        {
+          "prompt": "Make a question: you / go to the gym (how often)",
+          "answer": "How often do you go to the gym?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Kate",
+        "accent": "American"
+      }
+    ],
+    "accent": "American English",
+    "script": "I always get up at seven. I usually have breakfast at home. I sometimes walk to work, but I often take the bus. I never eat lunch at my desk. I go to the gym once a week.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U03_L06_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What does Kate always do?",
+        "options": [
+          "Walks to work",
+          "Eats at her desk",
+          "Gets up at seven",
+          "Goes to the gym"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "I always get up at seven."
+      },
+      {
+        "q": "How does Kate often go to work?",
+        "options": [
+          "On foot",
+          "By taxi",
+          "By car",
+          "By bus"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "I often take the bus."
+      },
+      {
+        "q": "How often does she go to the gym?",
+        "options": [
+          "Once a week",
+          "Twice a week",
+          "Never",
+          "Every day"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Once a week."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "at my desk",
+        "uz": "stolimda"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "I always drink tea.",
+      "I usually walk to work.",
+      "I sometimes go to the gym.",
+      "I never eat fast food.",
+      "How often do you cook?"
+    ],
+    "pronunciation_focus": "'usually' - 'YU-zhu-a-li' ('zh' - 'j' ga o'xshash, yumshoq). 'often' - 'ofn' ('t' aytilmaydi).",
+    "question_answer": [
+      {
+        "q": "How often do you cook?",
+        "model_answer": "I cook ..."
+      },
+      {
+        "q": "Do you always get up early?",
+        "model_answer": "Yes, I do. / No, I don't."
+      }
+    ],
+    "sentence_construction": [
+      "Use all 4 frequency words.",
+      "Ask 1 How often question."
+    ],
+    "short_monologue": "Say 5 sentences about your habits with frequency words.",
+    "ai_tutor_conversation": "The AI tutor asks How often...? Answer with frequency adverbs."
+  },
+  "reading": {
+    "title": "Good and Bad Habits",
+    "text_en": "I have some good habits. I always drink water and I usually get up early. I often walk to work. I sometimes go to the gym, about once a week. I have some bad habits, too. I never cook breakfast and I often eat late at night. I want to change that.",
+    "text_uz": "Menda ba'zi yaxshi odatlar bor. Doim suv ichaman va odatda erta turaman. Tez-tez ishga piyoda boraman. Ba'zan sport zaliga boraman, taxminan haftada bir. Yomon odatlarim ham bor. Hech qachon nonushta pishirmayman va tez-tez kechasi kech ovqatlanaman. Buni o'zgartirmoqchiman.",
+    "key_vocabulary": [
+      "always",
+      "often",
+      "sometimes",
+      "never"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Good and bad habits."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does the writer always drink?",
+        "answer": "Water."
+      },
+      {
+        "q": "How often does he/she go to the gym?",
+        "answer": "About once a week."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Does the writer like the bad habits?",
+        "answer": "No, he/she wants to change them."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U03_L06_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "O'z odatlaringiz haqida 6 jumla yozing: har bir ravishni ishlating.",
+    "model_answer": "I always drink tea. I usually get up at six. I often walk to work. I sometimes go to the gym. I never eat fast food. How often do you cook?",
+    "assessment_criteria": [
+      "Uses 4 adverbs",
+      "Correct position",
+      "No double negatives"
+    ],
+    "common_mistakes": [
+      "I drink always tea",
+      "I don't never"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U03_L06_MC1",
+        "q": "I ___ drink tea. (100%)",
+        "options": [
+          "sometimes",
+          "often",
+          "always",
+          "never"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "100% = always."
+      },
+      {
+        "id": "A1_U03_L06_MC2",
+        "q": "I ___ eat fast food. (0%)",
+        "options": [
+          "always",
+          "usually",
+          "often",
+          "never"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "0% = never."
+      },
+      {
+        "id": "A1_U03_L06_MC3",
+        "q": "Where does the adverb go?",
+        "options": [
+          "I usually walk.",
+          "I walk usually.",
+          "I walk to usually.",
+          "Usually walk I."
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Ega + ravish + fe'l."
+      },
+      {
+        "id": "A1_U03_L06_MC4",
+        "q": "___ do you go to the gym?",
+        "options": [
+          "How much",
+          "How often",
+          "What time is",
+          "How many"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "How often = qanchalik tez-tez."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U03_L06_FB1",
+        "sentence": "I ____ walk to work. (usually)",
+        "answer": "usually",
+        "explanation_uz": "fe'ldan oldin."
+      },
+      {
+        "id": "A1_U03_L06_FB2",
+        "sentence": "I ____ eat fast food. (0%)",
+        "answer": "never",
+        "explanation_uz": "never = inkor."
+      },
+      {
+        "id": "A1_U03_L06_FB3",
+        "sentence": "How ____ do you cook?",
+        "answer": "often",
+        "explanation_uz": "How often."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U03_L06_SB1",
+        "words": [
+          "always",
+          "I",
+          "tea",
+          "drink",
+          "."
+        ],
+        "answer": "I always drink tea.",
+        "explanation_uz": "Ega + ravish + fe'l."
+      },
+      {
+        "id": "A1_U03_L06_SB2",
+        "words": [
+          "often",
+          "do",
+          "How",
+          "you",
+          "cook",
+          "?"
+        ],
+        "answer": "How often do you cook?",
+        "explanation_uz": "How often + do + you + fe'l."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U03_L06_TR1",
+        "direction": "en-uz",
+        "source": "I sometimes go to the gym.",
+        "answer": "Men ba'zan sport zaliga boraman."
+      },
+      {
+        "id": "A1_U03_L06_TR2",
+        "direction": "uz-en",
+        "source": "Men hech qachon kech turmayman.",
+        "answer": "I never get up late."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U03_L06_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va foizlarni moslang."
+    },
+    "speaking_task": {
+      "id": "A1_U03_L06_ST1",
+      "instruction_uz": "5 ta jumla ayting: always, usually, often, sometimes, never."
+    },
+    "writing_task": {
+      "id": "A1_U03_L06_WT1",
+      "instruction_uz": "Odatlaringiz haqida 5 jumla yozing.",
+      "model_answer": "I always drink water. I usually get up at six. I sometimes go to the gym. I never eat fast food. I often walk to work."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U03_L06_RP1",
+      "scenario": "Doctor's lifestyle questions",
+      "ai_role": "Doctor",
+      "learner_role": "You",
+      "goal": "Answer questions about habits",
+      "useful_expressions": [
+        "I always ...",
+        "I sometimes ...",
+        "I never ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 adverbs",
+        "Honest answers"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U03_L06_RP2",
+      "scenario": "Meeting a gym partner",
+      "ai_role": "Gym partner",
+      "learner_role": "You",
+      "goal": "Agree on how often to train",
+      "useful_expressions": [
+        "How often do you ...?",
+        "Once a week.",
+        "Let's go on ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Asks How often",
+        "Gives a plan"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "always",
+      "usually",
+      "often",
+      "sometimes",
+      "never",
+      "how often",
+      "walk",
+      "gym",
+      "once a week",
+      "every week"
+    ],
+    "main_grammar": "Subject + frequency adverb + verb.",
+    "useful_expressions": [
+      "always",
+      "usually / often",
+      "sometimes",
+      "never",
+      "How often ...?"
+    ],
+    "checklist": [
+      "I know 5 frequency words",
+      "I place them before the verb",
+      "I can ask How often"
+    ]
+  },
+  "homework": [
+    "Review 10 words with the schedule.",
+    "Write a habit table: 5 activities, 5 frequencies.",
+    "Ask 3 people How often...?"
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-05"
+  },
+  "content_version": "0.1.0"
+}

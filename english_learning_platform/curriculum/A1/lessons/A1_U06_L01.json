@@ -1,0 +1,733 @@
+{
+  "lesson_id": "A1_U06_L01",
+  "level": "A1",
+  "unit_id": "A1_U06",
+  "lesson_number": 1,
+  "title_en": "Welcome! What Can I Get You?",
+  "title_uz": "Xush kelibsiz! Nima olib kelay?",
+  "duration_minutes": 12,
+  "topic": "Ordering at a café",
+  "learning_objectives": [
+    {
+      "en": "Greet a café worker and order",
+      "uz": "Kafe xodimini salomlab buyurtma berish"
+    },
+    {
+      "en": "Use Can I have ...? and I'd like ...",
+      "uz": "Can I have ...? va I'd like ... ishlatish"
+    },
+    {
+      "en": "Say please and thank you",
+      "uz": "please va thank you deyish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U05_L08"
+  ],
+  "communication_outcome": "You can order a drink and a snack in a café politely.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U06_L01_V01",
+      "en": "café",
+      "ipa": "/ˈkæfeɪ/",
+      "pronunciation_uz": "kefey",
+      "uz": "kafe",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Ordering at a café",
+      "example_en": "We meet at the café.",
+      "example_uz": "Biz kafeda uchrashamiz.",
+      "collocations": "a small café",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L01_V02",
+      "en": "customer",
+      "ipa": "/ˈkʌstəmə/",
+      "pronunciation_uz": "kastume",
+      "uz": "mijoz",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Ordering at a café",
+      "example_en": "The customer orders coffee.",
+      "example_uz": "Mijoz qahva buyurtma qiladi.",
+      "collocations": "a new customer",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L01_V03",
+      "en": "coffee",
+      "ipa": "/ˈkɒfi/",
+      "pronunciation_uz": "kofi",
+      "uz": "qahva",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Ordering at a café",
+      "example_en": "I'd like a coffee, please.",
+      "example_uz": "Menga qahva bo'lsa.",
+      "collocations": "a cup of coffee",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L01_V04",
+      "en": "tea",
+      "ipa": "/tiː/",
+      "pronunciation_uz": "tii",
+      "uz": "choy",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Ordering at a café",
+      "example_en": "Can I have a tea?",
+      "example_uz": "Choy olsam bo'ladimi?",
+      "collocations": "black tea",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L01_V05",
+      "en": "cake",
+      "ipa": "/keɪk/",
+      "pronunciation_uz": "keyk",
+      "uz": "tort",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Ordering at a café",
+      "example_en": "The chocolate cake looks good.",
+      "example_uz": "Shokoladli tort yaxshi ko'rinadi.",
+      "collocations": "a slice of cake",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L01_V06",
+      "en": "biscuit",
+      "ipa": "/ˈbɪskɪt/",
+      "pronunciation_uz": "biskit",
+      "uz": "pechenye",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Ordering at a café",
+      "example_en": "I'd like a biscuit.",
+      "example_uz": "Menga pechenye bo'lsa.",
+      "collocations": "a chocolate biscuit",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L01_V07",
+      "en": "please",
+      "ipa": "/pliːz/",
+      "pronunciation_uz": "pliiz",
+      "uz": "iltimos",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Ordering at a café",
+      "example_en": "A coffee, please.",
+      "example_uz": "Qahva, iltimos.",
+      "collocations": "yes, please",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L01_V08",
+      "en": "thank you",
+      "ipa": "/ˈθæŋk juː/",
+      "pronunciation_uz": "thenk yuu",
+      "uz": "rahmat",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Ordering at a café",
+      "example_en": "Thank you very much.",
+      "example_uz": "Katta rahmat.",
+      "collocations": "thank you for ...",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L01_V09",
+      "en": "here you are",
+      "ipa": "/hɪə juː ɑː/",
+      "pronunciation_uz": "hie yuu aa",
+      "uz": "marhamat (bering)",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Ordering at a café",
+      "example_en": "Here you are. Your tea.",
+      "example_uz": "Marhamat. Choyingiz.",
+      "collocations": "here you are",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L01_V10",
+      "en": "anything else",
+      "ipa": "/ˈeniθɪŋ els/",
+      "pronunciation_uz": "enithing els",
+      "uz": "yana biror narsa",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Ordering at a café",
+      "example_en": "Anything else?",
+      "example_uz": "Yana biror narsa?",
+      "collocations": "anything else, please",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A customer orders at a café counter.",
+    "context_uz": "Mijoz kafe peshtaxtasida buyurtma bermoqda.",
+    "speakers": [
+      {
+        "name": "Barista",
+        "role": "café worker"
+      },
+      {
+        "name": "Customer",
+        "role": "customer"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Barista",
+        "en": "Good morning! What can I get you?",
+        "uz": "Xayrli tong! Nima olib kelay?"
+      },
+      {
+        "line": 2,
+        "speaker": "Customer",
+        "en": "Good morning. Can I have a coffee, please?",
+        "uz": "Xayrli tong. Qahva olsam bo'ladimi?"
+      },
+      {
+        "line": 3,
+        "speaker": "Barista",
+        "en": "Sure. Anything else?",
+        "uz": "Albatta. Yana biror narsa?"
+      },
+      {
+        "line": 4,
+        "speaker": "Customer",
+        "en": "Yes, I'd like a piece of chocolate cake.",
+        "uz": "Ha, bir bo'lak shokoladli tort bo'lsa."
+      },
+      {
+        "line": 5,
+        "speaker": "Barista",
+        "en": "Here you are. That's one coffee and one cake.",
+        "uz": "Marhamat. Bir qahva va bir tort."
+      },
+      {
+        "line": 6,
+        "speaker": "Customer",
+        "en": "Thank you very much.",
+        "uz": "Katta rahmat."
+      },
+      {
+        "line": 7,
+        "speaker": "Barista",
+        "en": "You're welcome. Have a nice day!",
+        "uz": "Arzimaydi. Kuningiz xayrli o'tsin!"
+      },
+      {
+        "line": 8,
+        "speaker": "Customer",
+        "en": "You too. Goodbye!",
+        "uz": "Sizga ham. Xayr!"
+      }
+    ],
+    "key_expressions": [
+      "What can I get you?",
+      "Can I have ..., please?",
+      "Here you are."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What does the customer order to drink?",
+        "answer": "A coffee."
+      },
+      {
+        "q": "What does the customer order to eat?",
+        "answer": "A piece of chocolate cake."
+      },
+      {
+        "q": "Does the customer say thank you?",
+        "answer": "Yes, he does."
+      }
+    ],
+    "shadowing_task": "Say: Can I have a ..., please?"
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G041",
+      "pattern": "Can I have + a/an/some + noun, please? — I'd like + noun.",
+      "explanation_uz": "Kafede buyurtma berishning ikki oddiy usuli bor: Can I have ...? (... olsam bo'ladimi?) va I'd like ... (menga ... bo'lsa). Ikkalasi ham 'I want' dan muloyimroq. Oxiriga 'please' qo'shing. Ishlatish: Can I have a coffee, please? Sanaladigan narsa oldidan a/an, sanalmaydigan narsa oldidan some yoki o'lchov: some tea, a cup of tea. Javob: Here you are / Thank you / You're welcome.",
+      "forms": {
+        "positive": "I'd like a coffee.",
+        "negative": "I don't want any cake.",
+        "question": "Can I have a tea, please?"
+      },
+      "examples": [
+        {
+          "en": "Can I have a coffee, please?",
+          "uz": "Qahva olsam bo'ladimi?"
+        },
+        {
+          "en": "I'd like a biscuit.",
+          "uz": "Menga pechenye bo'lsa."
+        },
+        {
+          "en": "Thank you very much.",
+          "uz": "Katta rahmat."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I want coffee.",
+          "correct": "Can I have a coffee, please?",
+          "note_uz": "'I want' qo'pol eshitiladi."
+        },
+        {
+          "incorrect": "Can I have coffee please?",
+          "correct": "Can I have a coffee, please?",
+          "note_uz": "a/an va vergulni unutmang."
+        },
+        {
+          "incorrect": "Thanks you.",
+          "correct": "Thank you.",
+          "note_uz": "'Thank you' yoki 'Thanks'."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Make polite: I want a tea.",
+          "answer": "Can I have a tea, please?"
+        },
+        {
+          "prompt": "Make polite: I want a cake.",
+          "answer": "I'd like a cake, please."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Barista: Good afternoon! What can I get you? Customer: A tea and a biscuit, please. Barista: Black tea or milk tea? Customer: Black tea, please. Barista: Anything else? Customer: No, thank you. Barista: That's two pounds. Here you are.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U06_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What does the customer order to drink?",
+        "options": [
+          "some juice",
+          "a tea",
+          "water",
+          "a coffee"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Choy."
+      },
+      {
+        "q": "What kind of tea?",
+        "options": [
+          "iced tea",
+          "green tea",
+          "black tea",
+          "milk tea"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Qora choy."
+      },
+      {
+        "q": "Does the customer want anything else?",
+        "options": [
+          "Yes, cake",
+          "Yes, coffee",
+          "Yes, juice",
+          "No"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Yo'q, rahmat."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "black tea",
+        "uz": "qora choy"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "What can I get you?",
+      "Can I have a coffee, please?",
+      "I'd like a biscuit.",
+      "Here you are.",
+      "Thank you very much."
+    ],
+    "pronunciation_focus": "'please' - 'pliiz' (cho'ziq ii). 'thank you' - th tovushi tilni tishlar orasiga qo'yib aytiladi.",
+    "question_answer": [
+      {
+        "q": "What can I get you?",
+        "model_answer": "Can I have a coffee, please?"
+      },
+      {
+        "q": "Anything else?",
+        "model_answer": "No, thank you."
+      }
+    ],
+    "sentence_construction": [
+      "Order two things politely.",
+      "Practise: Here you are. / Thank you. / You're welcome."
+    ],
+    "short_monologue": "Play both roles: customer and café worker (8 lines).",
+    "ai_tutor_conversation": "The AI tutor is a barista. Order a drink and a snack."
+  },
+  "reading": {
+    "title": "Morning Coffee",
+    "text_en": "Every morning Lola goes to a small café near her office. She says good morning and orders a coffee and a biscuit. The barista says Here you are and Lola says thank you. She sits at a table and reads the news. At nine o'clock she goes to work.",
+    "text_uz": "Lola har ertalab ofis yonidagi kichik kafega boradi. U salom beradi va qahva bilan pechenye buyurtma qiladi. Barista 'marhamat' deydi, Lola rahmat aytadi. U stolga o'tirib yangiliklarni o'qiydi. Soat to'qqizda ishga ketadi.",
+    "key_vocabulary": [
+      "office",
+      "sits",
+      "news"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Lola's morning café routine."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does Lola order?",
+        "answer": "A coffee and a biscuit."
+      },
+      {
+        "q": "What time does she go to work?",
+        "answer": "At nine o'clock."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Does Lola go to this café every day?",
+        "answer": "Yes, every morning."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U06_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Kafeda bo'lgan buyurtma dialogini yozing (6 qator).",
+    "model_answer": "Barista: What can I get you? Customer: Can I have a tea, please? Barista: Anything else? Customer: A biscuit, please. Barista: Here you are. Customer: Thank you.",
+    "assessment_criteria": [
+      "Uses please and thank you",
+      "Uses Can I have"
+    ],
+    "common_mistakes": [
+      "I want tea",
+      "Thanks you"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U06_L01_MC1",
+        "q": "Can I ___ a coffee, please?",
+        "options": [
+          "has",
+          "have",
+          "do",
+          "am"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Can I have."
+      },
+      {
+        "id": "A1_U06_L01_MC2",
+        "q": "I'd ___ a tea, please.",
+        "options": [
+          "am",
+          "want",
+          "like",
+          "have"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "I'd like."
+      },
+      {
+        "id": "A1_U06_L01_MC3",
+        "q": "___ you are.",
+        "options": [
+          "Now",
+          "This",
+          "There",
+          "Here"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Here you are."
+      },
+      {
+        "id": "A1_U06_L01_MC4",
+        "q": "Thank you. — You're ___.",
+        "options": [
+          "welcome",
+          "thanks",
+          "good",
+          "please"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "You're welcome."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U06_L01_FB1",
+        "sentence": "Can I ____ a tea, please?",
+        "answer": "have",
+        "explanation_uz": "Can I have."
+      },
+      {
+        "id": "A1_U06_L01_FB2",
+        "sentence": "I'd ____ a biscuit.",
+        "answer": "like",
+        "explanation_uz": "I'd like."
+      },
+      {
+        "id": "A1_U06_L01_FB3",
+        "sentence": "A coffee, ____.",
+        "answer": "please",
+        "explanation_uz": "Iltimos."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U06_L01_SB1",
+        "words": [
+          "have",
+          "Can",
+          "a",
+          "I",
+          "coffee",
+          "?"
+        ],
+        "answer": "Can I have a coffee?",
+        "explanation_uz": "Can I have + a/an + ot?"
+      },
+      {
+        "id": "A1_U06_L01_SB2",
+        "words": [
+          "I'd",
+          "tea",
+          "a",
+          "like",
+          "please",
+          "."
+        ],
+        "answer": "I'd like a tea please.",
+        "explanation_uz": "I'd like + a/an + ot."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U06_L01_TR1",
+        "direction": "en-uz",
+        "source": "What can I get you?",
+        "answer": "Nima olib kelay?"
+      },
+      {
+        "id": "A1_U06_L01_TR2",
+        "direction": "uz-en",
+        "source": "Choy olsam bo'ladimi?",
+        "answer": "Can I have a tea, please?"
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U06_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va buyurtmani yozing."
+    },
+    "speaking_task": {
+      "id": "A1_U06_L01_ST1",
+      "instruction_uz": "Kafeda buyurtma bering."
+    },
+    "writing_task": {
+      "id": "A1_U06_L01_WT1",
+      "instruction_uz": "Kafedagi buyurtmangizni yozing.",
+      "model_answer": "Can I have a coffee, please? I'd like a biscuit, please. Thank you."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U06_L01_RP1",
+      "scenario": "Café counter",
+      "ai_role": "Barista",
+      "learner_role": "You",
+      "goal": "Order one drink and one snack",
+      "useful_expressions": [
+        "Can I have ...?",
+        "I'd like ...",
+        "Thank you."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Orders 2 items",
+        "Uses please"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U06_L01_RP2",
+      "scenario": "Busy café",
+      "ai_role": "Barista",
+      "learner_role": "You",
+      "goal": "Order for a friend too",
+      "useful_expressions": [
+        "And a ... for my friend.",
+        "That's all.",
+        "Here you are."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Orders 3 items",
+        "Polite"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "café",
+      "customer",
+      "coffee",
+      "tea",
+      "cake",
+      "biscuit",
+      "please",
+      "thank you",
+      "here you are",
+      "anything else"
+    ],
+    "main_grammar": "Can I have ...? / I'd like ... + please / thank you.",
+    "useful_expressions": [
+      "What can I get you?",
+      "Can I have ..., please?",
+      "Here you are."
+    ],
+    "checklist": [
+      "I can order politely",
+      "I can say please/thank you",
+      "I can answer Anything else?"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write a café dialogue.",
+    "Order politely in English at a real café or at home."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-05"
+  },
+  "content_version": "0.1.0"
+}

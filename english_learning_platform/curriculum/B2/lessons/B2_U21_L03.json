@@ -1,0 +1,784 @@
+{
+  "lesson_id": "B2_U21_L03",
+  "level": "B2",
+  "unit_id": "B2_U21",
+  "lesson_number": 3,
+  "title_en": "Reading a Chart",
+  "title_uz": "Diagrammani o'qish",
+  "duration_minutes": 12,
+  "topic": "describing charts: comparisons, proportions and the overall picture",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: describing charts: comparisons, proportions and the overall picture",
+      "uz": "Grammatikani qo'llash: describing charts: comparisons, proportions and the overall picture"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B2 skills",
+      "uz": "B2 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B2_U21_L02"
+  ],
+  "communication_outcome": "You can talk and write about: describing charts: comparisons, proportions and the overall picture.",
+  "vocabulary": [
+    {
+      "vocab_id": "B2_U21_L03_V01",
+      "en": "chart",
+      "ipa": "/tʃɑːt/",
+      "pronunciation_uz": "chaat",
+      "uz": "diagramma",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "describing charts: comparisons, proportions and the overall picture",
+      "example_en": "A pie chart.",
+      "example_uz": "Doiraviy diagramma.",
+      "collocations": "bar chart",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U21_L03_V02",
+      "en": "illustrate",
+      "ipa": "/ˈɪləstreɪt/",
+      "pronunciation_uz": "ilestreyt",
+      "uz": "ko'rsatmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "describing charts: comparisons, proportions and the overall picture",
+      "example_en": "The graph illustrates...",
+      "example_uz": "Grafik ko'rsatadi...",
+      "collocations": "clearly illustrate",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U21_L03_V03",
+      "en": "share",
+      "ipa": "/ʃeə/",
+      "pronunciation_uz": "shee",
+      "uz": "ulush",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "describing charts: comparisons, proportions and the overall picture",
+      "example_en": "The largest share.",
+      "example_uz": "Eng katta ulush.",
+      "collocations": "market share",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U21_L03_V04",
+      "en": "sector",
+      "ipa": "/ˈsektə/",
+      "pronunciation_uz": "sekte",
+      "uz": "sektor",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "describing charts: comparisons, proportions and the overall picture",
+      "example_en": "The service sector.",
+      "example_uz": "Xizmat sektori.",
+      "collocations": "private sector",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U21_L03_V05",
+      "en": "export",
+      "ipa": "/ˈekspɔːt/",
+      "pronunciation_uz": "ekspoot",
+      "uz": "eksport",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "describing charts: comparisons, proportions and the overall picture",
+      "example_en": "Exports rose.",
+      "example_uz": "Eksport oshdi.",
+      "collocations": "export goods",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U21_L03_V06",
+      "en": "import",
+      "ipa": "/ˈɪmpɔːt/",
+      "pronunciation_uz": "impoot",
+      "uz": "import",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "describing charts: comparisons, proportions and the overall picture",
+      "example_en": "Imports fell.",
+      "example_uz": "Import tushdi.",
+      "collocations": "import tax",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U21_L03_V07",
+      "en": "dominate",
+      "ipa": "/ˈdɒmɪneɪt/",
+      "pronunciation_uz": "domineyt",
+      "uz": "hukmron bo'lmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "describing charts: comparisons, proportions and the overall picture",
+      "example_en": "Services dominate.",
+      "example_uz": "Xizmatlar hukmron.",
+      "collocations": "dominate the market",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U21_L03_V08",
+      "en": "account for",
+      "ipa": "/əˈkaʊnt fɔː/",
+      "pronunciation_uz": "ekaunt foo",
+      "uz": "tashkil etmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "describing charts: comparisons, proportions and the overall picture",
+      "example_en": "Accounts for a third.",
+      "example_uz": "Uchdan birini tashkil etadi.",
+      "collocations": "account for",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U21_L03_V09",
+      "en": "compared with",
+      "ipa": "/kəmˈpeəd wɪð/",
+      "pronunciation_uz": "kempeed wid",
+      "uz": "...ga nisbatan",
+      "part_of_speech": "preposition",
+      "level": "B2",
+      "topic": "describing charts: comparisons, proportions and the overall picture",
+      "example_en": "Compared with last year.",
+      "example_uz": "O'tgan yilga nisbatan.",
+      "collocations": "compared with",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U21_L03_V10",
+      "en": "proportion",
+      "ipa": "/prəˈpɔːʃn/",
+      "pronunciation_uz": "prepooshn",
+      "uz": "ulush",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "describing charts: comparisons, proportions and the overall picture",
+      "example_en": "A large proportion.",
+      "example_uz": "Katta ulush.",
+      "collocations": "in proportion",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U21_L03_V11",
+      "en": "striking",
+      "ipa": "/ˈstraɪkɪŋ/",
+      "pronunciation_uz": "straiking",
+      "uz": "ko'zga tashlanadigan",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "describing charts: comparisons, proportions and the overall picture",
+      "example_en": "A striking feature.",
+      "example_uz": "Ko'zga tashlanadigan xususiyat.",
+      "collocations": "striking difference",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U21_L03_V12",
+      "en": "overall",
+      "ipa": "/ˌəʊvərˈɔːl/",
+      "pronunciation_uz": "ouverool",
+      "uz": "umuman",
+      "part_of_speech": "adverb",
+      "level": "B2",
+      "topic": "describing charts: comparisons, proportions and the overall picture",
+      "example_en": "Overall, it rose.",
+      "example_uz": "Umuman, u oshdi.",
+      "collocations": "overall trend",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U21_L03_V13",
+      "en": "respectively",
+      "ipa": "/rɪˈspektɪvli/",
+      "pronunciation_uz": "rispektivli",
+      "uz": "mos ravishda",
+      "part_of_speech": "adverb",
+      "level": "B2",
+      "topic": "describing charts: comparisons, proportions and the overall picture",
+      "example_en": "30% and 20%, respectively.",
+      "example_uz": "Mos ravishda 30% va 20%.",
+      "collocations": "respectively",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U21_L03_V14",
+      "en": "minority",
+      "ipa": "/maɪˈnɒrəti/",
+      "pronunciation_uz": "maynoriti",
+      "uz": "ozchilik",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "describing charts: comparisons, proportions and the overall picture",
+      "example_en": "A small minority.",
+      "example_uz": "Kichik ozchilik.",
+      "collocations": "tiny minority",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A student presents a chart in class.",
+    "context_uz": "Talaba sinfda diagrammani taqdim etadi.",
+    "speakers": [
+      {
+        "name": "Sam",
+        "role": "student"
+      },
+      {
+        "name": "Mr Fox",
+        "role": "teacher"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Sam",
+        "en": "This pie chart shows the share of each sector in the economy.",
+        "uz": "Bu doiraviy diagramma iqtisodiyotda har bir sektor ulushini ko'rsatadi."
+      },
+      {
+        "line": 2,
+        "speaker": "Mr Fox",
+        "en": "What is the most striking feature?",
+        "uz": "Eng ko'zga tashlanadigan xususiyat nima?"
+      },
+      {
+        "line": 3,
+        "speaker": "Sam",
+        "en": "Services account for sixty per cent, the largest share.",
+        "uz": "Xizmatlar oltmish foizni, eng katta ulushni tashkil etadi."
+      },
+      {
+        "line": 4,
+        "speaker": "Mr Fox",
+        "en": "And industry?",
+        "uz": "Sanoat-chi?"
+      },
+      {
+        "line": 5,
+        "speaker": "Sam",
+        "en": "It makes up a quarter, whereas agriculture is only five per cent.",
+        "uz": "U choragini tashkil etadi, qishloq xo'jaligi esa atigi besh foiz."
+      },
+      {
+        "line": 6,
+        "speaker": "Mr Fox",
+        "en": "Good. Add an overall statement at the end.",
+        "uz": "Yaxshi. Oxirida umumiy bayonot qo'shing."
+      }
+    ],
+    "key_expressions": [
+      "This pie chart shows the share of each sector in the economy.",
+      "Services account for sixty per cent, the largest share.",
+      "It makes up a quarter, whereas agriculture is only five per cent."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What does the chart show?",
+        "answer": "Sector shares."
+      },
+      {
+        "q": "Largest share?",
+        "answer": "Services, 60 per cent."
+      },
+      {
+        "q": "Agriculture?",
+        "answer": "Five per cent."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B2_G515",
+      "pattern": "chart description: The chart shows...; the largest/smallest share; twice as high as; a third of; compared with; whereas; Overall,...",
+      "explanation_uz": "Diagramma tavsifi: Kirish: The pie chart shows/illustrates... Taqqoslash: X is twice as high as Y; three times larger than; slightly lower than; the same as. Ulush: the largest/smallest share; a third/quarter/half of; 40%; the majority. Qarama-qarshilik: whereas, while, compared with. Umumiy: Overall, ...; The most striking feature is... Tartib: Introduce - Overview - Details.",
+      "forms": {
+        "positive": "Exports are twice as high as imports.",
+        "negative": "Services do not account for a majority.",
+        "question": "Which sector has the largest share?"
+      },
+      "examples": [
+        {
+          "en": "The chart shows the share of each sector.",
+          "uz": "Diagramma har bir sektor ulushini ko'rsatadi."
+        },
+        {
+          "en": "Exports are twice as high as imports.",
+          "uz": "Eksport importdan ikki baravar yuqori."
+        },
+        {
+          "en": "Overall, services dominate the economy.",
+          "uz": "Umuman, xizmatlar iqtisodiyotda hukmron."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Twice more high than.",
+          "correct": "Twice as high as.",
+          "note_uz": "as...as."
+        },
+        {
+          "incorrect": "The most large share.",
+          "correct": "The largest share.",
+          "note_uz": "orttirma."
+        },
+        {
+          "incorrect": "Comparing to imports.",
+          "correct": "Compared with imports.",
+          "note_uz": "compared with."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "shows / chart / the / share / the",
+          "answer": "the chart shows the share"
+        },
+        {
+          "prompt": "high / twice / as / as / imports",
+          "answer": "twice as high as imports"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "What is the most striking feature? And industry? Good. Add an overall statement at the end.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B2_audio_p06_a.zip",
+      "file": "B2_U21_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Shows?",
+        "options": [
+          "Sector shares",
+          "Prices",
+          "Weather",
+          "Ages"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "shares."
+      },
+      {
+        "q": "Largest?",
+        "options": [
+          "Industry",
+          "Services",
+          "Mining",
+          "Farming"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "services."
+      },
+      {
+        "q": "Agriculture?",
+        "options": [
+          "25 per cent",
+          "95 per cent",
+          "5 per cent",
+          "60 per cent"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "5."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "The chart shows the share of each sector.",
+        "uz": "Diagramma har bir sektor ulushini ko'rsatadi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "This pie chart shows the share of each sector in the economy.",
+      "The chart shows ...",
+      "X is twice as high as Y."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What does the chart show?",
+        "model_answer": "Sector shares."
+      },
+      {
+        "q": "Largest share?",
+        "model_answer": "Services, 60 per cent."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: describe and compare data in a chart"
+  },
+  "reading": {
+    "title": "Describing a Chart",
+    "text_en": "A good chart description has three parts. First, introduce the chart: the pie chart shows the share of each sector. Second, give an overview of the main pattern, such as overall, services dominate the economy. Third, support it with selected details and comparisons: services account for sixty per cent, which is twice as high as industry, whereas agriculture makes up only five per cent. Writers avoid listing every number; they choose the most striking figures and group the rest. Finally, a short conclusion can restate the main message, although it should not introduce any new information. Careful writers also check that the verbs they use match the direction of the trend described.",
+    "text_uz": "Yaxshi diagramma tavsifi uch qismdan iborat. Birinchidan, diagrammani tanishtiring: the pie chart shows the share of each sector. Ikkinchidan, asosiy naqsh haqida umumiy ko'rinish bering, masalan overall, services dominate the economy. Uchinchidan, uni tanlangan tafsilot va taqqoslashlar bilan qo'llab-quvvatlang: services account for sixty per cent, bu sanoatdan ikki baravar yuqori, qishloq xo'jaligi esa atigi besh foizni tashkil qiladi. Yozuvchilar har bir raqamni sanamaydi; eng ko'zga tashlanadigan raqamlarni tanlab, qolganini guruhlaydi. Nihoyat, qisqa xulosa asosiy fikrni qayta bayon qilishi mumkin, biroq u yangi ma'lumot kiritmasligi kerak. Ehtiyotkor yozuvchilar ishlatgan fe'llari tasvirlangan yo'nalishga mos kelishini ham tekshiradi.",
+    "key_vocabulary": [
+      "overview",
+      "selected",
+      "group"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Describing a chart."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "How many parts?",
+        "answer": "Three parts."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What do writers avoid?",
+        "answer": "Listing every number."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B2_reading_v2_p09.zip",
+      "file": "B2_U21_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Describe a pie chart of your own choice in 5 sentences with comparisons.",
+    "model_answer": "The pie chart shows how people spend money. Housing is the largest share. It is twice as high as food. Transport accounts for ten per cent. Overall, housing dominates.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "Twice more high than.",
+      "The most large share."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B2_U21_L03_MC1",
+        "q": "The chart ___ the share.",
+        "options": [
+          "shows",
+          "showing",
+          "is showing of",
+          "show"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "shows."
+      },
+      {
+        "id": "B2_U21_L03_MC2",
+        "q": "Exports are twice ___ high as imports.",
+        "options": [
+          "so",
+          "as",
+          "than",
+          "like"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "as...as."
+      },
+      {
+        "id": "B2_U21_L03_MC3",
+        "q": "Services ___ for sixty per cent.",
+        "options": [
+          "count",
+          "make of",
+          "account",
+          "give"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "account for."
+      },
+      {
+        "id": "B2_U21_L03_MC4",
+        "q": "___ with last year, sales rose.",
+        "options": [
+          "Compare",
+          "Comparing of",
+          "Comparison",
+          "Compared"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "compared."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B2_U21_L03_FB1",
+        "sentence": "The chart ____ the share of each sector.",
+        "answer": "shows",
+        "explanation_uz": "shows."
+      },
+      {
+        "id": "B2_U21_L03_FB2",
+        "sentence": "Exports are twice as high ____ imports.",
+        "answer": "as",
+        "explanation_uz": "as."
+      },
+      {
+        "id": "B2_U21_L03_FB3",
+        "sentence": "____, services dominate.",
+        "answer": "Overall",
+        "explanation_uz": "Overall."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B2_U21_L03_SB1",
+        "words": [
+          "The",
+          "chart",
+          "shows",
+          "the",
+          "share",
+          "."
+        ],
+        "answer": "The chart shows the share.",
+        "explanation_uz": "introduce"
+      },
+      {
+        "id": "B2_U21_L03_SB2",
+        "words": [
+          "Services",
+          "account",
+          "for",
+          "sixty",
+          "per",
+          "cent",
+          "."
+        ],
+        "answer": "Services account for sixty per cent.",
+        "explanation_uz": "account for"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B2_U21_L03_TR1",
+        "direction": "en-uz",
+        "source": "Exports are twice as high as imports.",
+        "answer": "Eksport importdan ikki baravar yuqori."
+      },
+      {
+        "id": "B2_U21_L03_TR2",
+        "direction": "uz-en",
+        "source": "Umuman, xizmatlar hukmron.",
+        "answer": "Overall, services dominate."
+      }
+    ],
+    "listening_task": {
+      "id": "B2_U21_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B2_U21_L03_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B2_U21_L03_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "The pie chart shows how people spend money."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B2_U21_L03_RP1",
+      "scenario": "Class",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Present a chart",
+      "useful_expressions": [
+        "the chart shows",
+        "the largest share",
+        "overall"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "structured"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B2_U21_L03_RP2",
+      "scenario": "Report",
+      "ai_role": "Analyst",
+      "learner_role": "You",
+      "goal": "Compare data",
+      "useful_expressions": [
+        "twice as high as",
+        "whereas",
+        "account for"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "precise"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "chart",
+      "illustrate",
+      "share",
+      "sector",
+      "export",
+      "import",
+      "dominate",
+      "account for",
+      "compared with",
+      "proportion",
+      "striking",
+      "overall",
+      "respectively",
+      "minority"
+    ],
+    "main_grammar": "describing charts and comparisons.",
+    "useful_expressions": [
+      "The chart shows ...",
+      "X is twice as high as Y.",
+      "Overall, ... dominate(s) ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

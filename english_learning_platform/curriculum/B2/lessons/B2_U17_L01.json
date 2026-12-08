@@ -1,0 +1,788 @@
+{
+  "lesson_id": "B2_U17_L01",
+  "level": "B2",
+  "unit_id": "B2_U17",
+  "lesson_number": 1,
+  "title_en": "Structuring a Report",
+  "title_uz": "Hisobot tuzilmasi",
+  "duration_minutes": 12,
+  "topic": "report structure: title, introduction, findings, recommendations",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: report structure: title, introduction, findings, recommendations",
+      "uz": "Grammatikani qo'llash: report structure: title, introduction, findings, recommendations"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B2 skills",
+      "uz": "B2 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B2_U16_L08"
+  ],
+  "communication_outcome": "You can talk and write about: report structure: title, introduction, findings, recommendations.",
+  "vocabulary": [
+    {
+      "vocab_id": "B2_U17_L01_V01",
+      "en": "report",
+      "ipa": "/rɪˈpɔːt/",
+      "pronunciation_uz": "ripoot",
+      "uz": "hisobot",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "report structure: title, introduction, findings, recommendations",
+      "example_en": "Write a report.",
+      "example_uz": "Hisobot yozing.",
+      "collocations": "annual report",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U17_L01_V02",
+      "en": "purpose",
+      "ipa": "/ˈpɜːpəs/",
+      "pronunciation_uz": "perpes",
+      "uz": "maqsad",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "report structure: title, introduction, findings, recommendations",
+      "example_en": "State the purpose.",
+      "example_uz": "Maqsadni ayting.",
+      "collocations": "main purpose",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U17_L01_V03",
+      "en": "methodology",
+      "ipa": "/ˌmeθəˈdɒlədʒi/",
+      "pronunciation_uz": "methodoledji",
+      "uz": "metodologiya",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "report structure: title, introduction, findings, recommendations",
+      "example_en": "Explain the methodology.",
+      "example_uz": "Metodologiyani tushuntiring.",
+      "collocations": "research methodology",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U17_L01_V04",
+      "en": "findings",
+      "ipa": "/ˈfaɪndɪŋz/",
+      "pronunciation_uz": "faindingz",
+      "uz": "topilmalar",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "report structure: title, introduction, findings, recommendations",
+      "example_en": "Present the findings.",
+      "example_uz": "Topilmalarni taqdim eting.",
+      "collocations": "key findings",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U17_L01_V05",
+      "en": "recommendation",
+      "ipa": "/ˌrekəmenˈdeɪʃn/",
+      "pronunciation_uz": "rekemendeyshn",
+      "uz": "tavsiya",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "report structure: title, introduction, findings, recommendations",
+      "example_en": "Make a recommendation.",
+      "example_uz": "Tavsiya bering.",
+      "collocations": "clear recommendation",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U17_L01_V06",
+      "en": "executive summary",
+      "ipa": "/ɪgˈzekjətɪv ˈsʌməri/",
+      "pronunciation_uz": "igzekyutiv sameri",
+      "uz": "qisqa mazmun",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "report structure: title, introduction, findings, recommendations",
+      "example_en": "Read the executive summary.",
+      "example_uz": "Qisqa mazmunni o'qing.",
+      "collocations": "one-page summary",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U17_L01_V07",
+      "en": "appendix",
+      "ipa": "/əˈpendɪks/",
+      "pronunciation_uz": "ependiks",
+      "uz": "ilova",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "report structure: title, introduction, findings, recommendations",
+      "example_en": "See the appendix.",
+      "example_uz": "Ilovaga qarang.",
+      "collocations": "in the appendix",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U17_L01_V08",
+      "en": "section",
+      "ipa": "/ˈsekʃn/",
+      "pronunciation_uz": "sekshn",
+      "uz": "bo'lim",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "report structure: title, introduction, findings, recommendations",
+      "example_en": "The next section.",
+      "example_uz": "Keyingi bo'lim.",
+      "collocations": "numbered section",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U17_L01_V09",
+      "en": "evaluate",
+      "ipa": "/ɪˈvæljueɪt/",
+      "pronunciation_uz": "ivalyueyt",
+      "uz": "baholamoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "report structure: title, introduction, findings, recommendations",
+      "example_en": "Evaluate the results.",
+      "example_uz": "Natijalarni baholang.",
+      "collocations": "evaluate carefully",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U17_L01_V10",
+      "en": "aim",
+      "ipa": "/eɪm/",
+      "pronunciation_uz": "eym",
+      "uz": "maqsad qilmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "report structure: title, introduction, findings, recommendations",
+      "example_en": "The report aims to...",
+      "example_uz": "Hisobot ... maqsad qiladi.",
+      "collocations": "aim to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U17_L01_V11",
+      "en": "scope",
+      "ipa": "/skəʊp/",
+      "pronunciation_uz": "skoup",
+      "uz": "qamrov",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "report structure: title, introduction, findings, recommendations",
+      "example_en": "Outside the scope.",
+      "example_uz": "Qamrovdan tashqarida.",
+      "collocations": "scope of the report",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U17_L01_V12",
+      "en": "respondent",
+      "ipa": "/rɪˈspɒndənt/",
+      "pronunciation_uz": "rispondent",
+      "uz": "respondent",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "report structure: title, introduction, findings, recommendations",
+      "example_en": "Survey respondents.",
+      "example_uz": "So'rov respondentlari.",
+      "collocations": "percentage of respondents",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U17_L01_V13",
+      "en": "heading",
+      "ipa": "/ˈhedɪŋ/",
+      "pronunciation_uz": "heding",
+      "uz": "sarlavha",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "report structure: title, introduction, findings, recommendations",
+      "example_en": "Add a heading.",
+      "example_uz": "Sarlavha qo'shing.",
+      "collocations": "clear heading",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U17_L01_V14",
+      "en": "formal",
+      "ipa": "/ˈfɔːml/",
+      "pronunciation_uz": "foomel",
+      "uz": "rasmiy",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "report structure: title, introduction, findings, recommendations",
+      "example_en": "A formal tone.",
+      "example_uz": "Rasmiy ohang.",
+      "collocations": "formal style",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A manager briefs an analyst on a report.",
+    "context_uz": "Menejer tahlilchiga hisobot haqida tushuntiradi.",
+    "speakers": [
+      {
+        "name": "Ms Park",
+        "role": "manager"
+      },
+      {
+        "name": "Dev",
+        "role": "analyst"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Ms Park",
+        "en": "I need a report on our office costs by Friday.",
+        "uz": "Juma kuniga ofis xarajatlari bo'yicha hisobot kerak."
+      },
+      {
+        "line": 2,
+        "speaker": "Dev",
+        "en": "What should the structure be?",
+        "uz": "Tuzilma qanday bo'lishi kerak?"
+      },
+      {
+        "line": 3,
+        "speaker": "Ms Park",
+        "en": "Start with an introduction stating the purpose of the report.",
+        "uz": "Hisobot maqsadini bildiruvchi kirishdan boshlang."
+      },
+      {
+        "line": 4,
+        "speaker": "Dev",
+        "en": "Then the methodology, findings and recommendations?",
+        "uz": "Keyin metodologiya, topilmalar va tavsiyalar?"
+      },
+      {
+        "line": 5,
+        "speaker": "Ms Park",
+        "en": "Yes. Add an executive summary at the top.",
+        "uz": "Ha. Tepaga qisqa mazmun qo'shing."
+      },
+      {
+        "line": 6,
+        "speaker": "Dev",
+        "en": "And data tables in the appendix. Understood.",
+        "uz": "Va ma'lumot jadvallari ilovada. Tushundim."
+      }
+    ],
+    "key_expressions": [
+      "I need a report on our office costs by Friday.",
+      "Start with an introduction stating the purpose of the report.",
+      "Yes. Add an executive summary at the top."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is the report on?",
+        "answer": "Office costs."
+      },
+      {
+        "q": "What opens the report?",
+        "answer": "An introduction."
+      },
+      {
+        "q": "What goes in the appendix?",
+        "answer": "Data tables."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B2_G481",
+      "pattern": "report sections and headings: Introduction, Methodology, Findings, Conclusion, Recommendations; purpose statements",
+      "explanation_uz": "Hisobot qismlari: Title, Executive Summary, Introduction, Methodology, Findings, Conclusion, Recommendations, Appendix. Maqsad: The purpose of this report is to...; This report aims to evaluate...; It is based on... Sarlavhalar qisqa va ot bilan: Findings, Costs. Uslub: rasmiy, shaxssiz, qisqartmasiz. Qisqa abzatslar, raqamlangan bo'limlar.",
+      "forms": {
+        "positive": "The purpose of this report is to evaluate costs.",
+        "negative": "This report does not cover staffing.",
+        "question": "What is the aim of the report?"
+      },
+      "examples": [
+        {
+          "en": "The purpose of this report is to evaluate costs.",
+          "uz": "Bu hisobotning maqsadi xarajatlarni baholash."
+        },
+        {
+          "en": "It is based on a staff survey.",
+          "uz": "U xodimlar so'roviga asoslangan."
+        },
+        {
+          "en": "Section 3 presents the findings.",
+          "uz": "3-bo'lim topilmalarni taqdim etadi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "This report is for evaluate costs.",
+          "correct": "This report aims to evaluate costs.",
+          "note_uz": "aims to."
+        },
+        {
+          "incorrect": "The findings is clear.",
+          "correct": "The findings are clear.",
+          "note_uz": "are."
+        },
+        {
+          "incorrect": "Recommendations: we think.",
+          "correct": "Recommendations: It is recommended that...",
+          "note_uz": "rasmiy."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "purpose / report / this / of / is / the / evaluate / to",
+          "answer": "the purpose of this report is to evaluate"
+        },
+        {
+          "prompt": "based / it / survey / is / on / a",
+          "answer": "it is based on a survey"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "What should the structure be? Then the methodology, findings and recommendations? And data tables in the appendix. Understood.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B2_audio_p05_a.zip",
+      "file": "B2_U17_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Report on?",
+        "options": [
+          "Holidays",
+          "Maps",
+          "Office costs",
+          "Menus"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "costs."
+      },
+      {
+        "q": "Add at the top?",
+        "options": [
+          "A photo",
+          "A song",
+          "A joke",
+          "Executive summary"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "summary."
+      },
+      {
+        "q": "Appendix has?",
+        "options": [
+          "Data tables",
+          "Nothing",
+          "Titles",
+          "Names only"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "tables."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "The purpose of this report is to evaluate costs.",
+        "uz": "Bu hisobotning maqsadi xarajatlarni baholash."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "I need a report on our office costs by Friday.",
+      "The purpose of this report is to ...",
+      "This report is based on ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What is the report on?",
+        "model_answer": "Office costs."
+      },
+      {
+        "q": "What opens the report?",
+        "model_answer": "An introduction."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: plan and structure a formal report"
+  },
+  "reading": {
+    "title": "Anatomy of a Report",
+    "text_en": "A business report follows a predictable structure so that readers can find information quickly. It usually opens with an executive summary and an introduction that states the purpose and scope. A methodology section explains how the data was collected, and the findings section presents the results, often with tables and charts. The report then draws conclusions and ends with recommendations. Detailed data goes in an appendix. The language is formal and impersonal, and headings are short and clear. Writers should also consider their audience, since a report for managers needs a shorter summary than one for specialists. Consistent formatting, numbered sections and clear captions make a long document far easier to navigate.",
+    "text_uz": "Biznes hisobot o'quvchilar ma'lumotni tez topishi uchun oldindan ma'lum tuzilmaga amal qiladi. U odatda qisqa mazmun va maqsad hamda qamrovni bildiruvchi kirish bilan ochiladi. Metodologiya bo'limi ma'lumot qanday yig'ilganini tushuntiradi, topilmalar bo'limi esa natijalarni, ko'pincha jadval va diagrammalar bilan, taqdim etadi. Keyin hisobot xulosa chiqaradi va tavsiyalar bilan tugaydi. Batafsil ma'lumot ilovaga joylanadi. Til rasmiy va shaxssiz, sarlavhalar qisqa va aniq. Yozuvchilar auditoriyani ham hisobga olishi kerak, chunki rahbarlar uchun hisobotga mutaxassislarnikidan qisqaroq mazmun kerak. Izchil formatlash, raqamlangan bo'limlar va aniq izohlar uzun hujjatni ancha oson kezish imkonini beradi.",
+    "key_vocabulary": [
+      "structure",
+      "scope",
+      "impersonal"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Report structure."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What opens a report?",
+        "answer": "An executive summary."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Where does detailed data go?",
+        "answer": "In an appendix."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B2_reading_v2_p07.zip",
+      "file": "B2_U17_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write a purpose statement and a list of 5 section headings for a report.",
+    "model_answer": "The purpose of this report is to evaluate office costs. Sections: Introduction, Methodology, Findings, Conclusion, Recommendations.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "This report is for evaluate costs.",
+      "The findings is clear."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B2_U17_L01_MC1",
+        "q": "The ___ of this report is to evaluate costs.",
+        "options": [
+          "purposes to",
+          "porpoise",
+          "purpose",
+          "propose"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "purpose."
+      },
+      {
+        "id": "B2_U17_L01_MC2",
+        "q": "It is ___ on a survey.",
+        "options": [
+          "bases",
+          "base",
+          "basing",
+          "based"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "based on."
+      },
+      {
+        "id": "B2_U17_L01_MC3",
+        "q": "Section 3 ___ the findings.",
+        "options": [
+          "presents",
+          "presenting",
+          "is present",
+          "present"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "presents."
+      },
+      {
+        "id": "B2_U17_L01_MC4",
+        "q": "Detailed data goes in the ___.",
+        "options": [
+          "appending",
+          "appendix",
+          "appendices to",
+          "append"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "appendix."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B2_U17_L01_FB1",
+        "sentence": "This report ____ to evaluate costs.",
+        "answer": "aims",
+        "explanation_uz": "aims."
+      },
+      {
+        "id": "B2_U17_L01_FB2",
+        "sentence": "It is based ____ a survey.",
+        "answer": "on",
+        "explanation_uz": "on."
+      },
+      {
+        "id": "B2_U17_L01_FB3",
+        "sentence": "The ____ are in Section 3.",
+        "answer": "findings",
+        "explanation_uz": "findings."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B2_U17_L01_SB1",
+        "words": [
+          "The",
+          "purpose",
+          "of",
+          "this",
+          "report",
+          "is",
+          "to",
+          "evaluate",
+          "costs",
+          "."
+        ],
+        "answer": "The purpose of this report is to evaluate costs.",
+        "explanation_uz": "purpose of"
+      },
+      {
+        "id": "B2_U17_L01_SB2",
+        "words": [
+          "It",
+          "is",
+          "based",
+          "on",
+          "a",
+          "survey",
+          "."
+        ],
+        "answer": "It is based on a survey.",
+        "explanation_uz": "based on"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B2_U17_L01_TR1",
+        "direction": "en-uz",
+        "source": "The purpose of this report is to evaluate costs.",
+        "answer": "Bu hisobotning maqsadi xarajatlarni baholash."
+      },
+      {
+        "id": "B2_U17_L01_TR2",
+        "direction": "uz-en",
+        "source": "Topilmalar 3-bo'limda.",
+        "answer": "The findings are in Section 3."
+      }
+    ],
+    "listening_task": {
+      "id": "B2_U17_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B2_U17_L01_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B2_U17_L01_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "The purpose of this report is to evaluate office costs."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B2_U17_L01_RP1",
+      "scenario": "Office",
+      "ai_role": "Analyst",
+      "learner_role": "You",
+      "goal": "Plan a report",
+      "useful_expressions": [
+        "the purpose of",
+        "methodology",
+        "recommendations"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B2_U17_L01_RP2",
+      "scenario": "Meeting",
+      "ai_role": "Manager",
+      "learner_role": "You",
+      "goal": "Explain report structure",
+      "useful_expressions": [
+        "executive summary",
+        "findings",
+        "appendix"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "report",
+      "purpose",
+      "methodology",
+      "findings",
+      "recommendation",
+      "executive summary",
+      "appendix",
+      "section",
+      "evaluate",
+      "aim",
+      "scope",
+      "respondent",
+      "heading",
+      "formal"
+    ],
+    "main_grammar": "report structure and headings.",
+    "useful_expressions": [
+      "The purpose of this report is to ...",
+      "This report is based on ...",
+      "Section 3 presents ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

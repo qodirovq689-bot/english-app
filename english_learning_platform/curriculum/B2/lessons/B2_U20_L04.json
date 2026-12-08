@@ -1,0 +1,783 @@
+{
+  "lesson_id": "B2_U20_L04",
+  "level": "B2",
+  "unit_id": "B2_U20",
+  "lesson_number": 4,
+  "title_en": "Fake News and Fact-Checking",
+  "title_uz": "Soxta yangiliklar va faktlarni tekshirish",
+  "duration_minutes": 12,
+  "topic": "fake news and fact-checking: verify, source, misinformation",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: fake news and fact-checking: verify, source, misinformation",
+      "uz": "Grammatikani qo'llash: fake news and fact-checking: verify, source, misinformation"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B2 skills",
+      "uz": "B2 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B2_U20_L03"
+  ],
+  "communication_outcome": "You can talk and write about: fake news and fact-checking: verify, source, misinformation.",
+  "vocabulary": [
+    {
+      "vocab_id": "B2_U20_L04_V01",
+      "en": "verify",
+      "ipa": "/ˈverɪfaɪ/",
+      "pronunciation_uz": "verifay",
+      "uz": "tekshirmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "fake news and fact-checking: verify, source, misinformation",
+      "example_en": "Verify the facts.",
+      "example_uz": "Faktlarni tekshiring.",
+      "collocations": "verify a claim",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U20_L04_V02",
+      "en": "debunk",
+      "ipa": "/diːˈbʌŋk/",
+      "pronunciation_uz": "diibank",
+      "uz": "rad etmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "fake news and fact-checking: verify, source, misinformation",
+      "example_en": "Debunk a myth.",
+      "example_uz": "Afsonani rad eting.",
+      "collocations": "debunk a rumour",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U20_L04_V03",
+      "en": "misinformation",
+      "ipa": "/ˌmɪsɪnfəˈmeɪʃn/",
+      "pronunciation_uz": "misinfemeyshn",
+      "uz": "noto'g'ri ma'lumot",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "fake news and fact-checking: verify, source, misinformation",
+      "example_en": "Spread misinformation.",
+      "example_uz": "Noto'g'ri ma'lumot tarqating.",
+      "collocations": "combat misinformation",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U20_L04_V04",
+      "en": "disinformation",
+      "ipa": "/ˌdɪsɪnfəˈmeɪʃn/",
+      "pronunciation_uz": "disinfemeyshn",
+      "uz": "ataylab yolg'on",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "fake news and fact-checking: verify, source, misinformation",
+      "example_en": "A disinformation campaign.",
+      "example_uz": "Dezinformatsiya kampaniyasi.",
+      "collocations": "spread disinformation",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U20_L04_V05",
+      "en": "hoax",
+      "ipa": "/həʊks/",
+      "pronunciation_uz": "houks",
+      "uz": "yolg'on",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "fake news and fact-checking: verify, source, misinformation",
+      "example_en": "An internet hoax.",
+      "example_uz": "Internet yolg'oni.",
+      "collocations": "elaborate hoax",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U20_L04_V06",
+      "en": "rumour",
+      "ipa": "/ˈruːmə/",
+      "pronunciation_uz": "ruume",
+      "uz": "mish-mish",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "fake news and fact-checking: verify, source, misinformation",
+      "example_en": "Spread a rumour.",
+      "example_uz": "Mish-mish tarqating.",
+      "collocations": "unfounded rumour",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U20_L04_V07",
+      "en": "clickbait",
+      "ipa": "/ˈklɪkbeɪt/",
+      "pronunciation_uz": "klikbeyt",
+      "uz": "qiziqtiruvchi sarlavha",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "fake news and fact-checking: verify, source, misinformation",
+      "example_en": "Avoid clickbait.",
+      "example_uz": "Clickbaitdan qoching.",
+      "collocations": "clickbait headline",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U20_L04_V08",
+      "en": "fact-check",
+      "ipa": "/ˈfækt tʃek/",
+      "pronunciation_uz": "fekt chek",
+      "uz": "faktni tekshirmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "fake news and fact-checking: verify, source, misinformation",
+      "example_en": "Fact-check a story.",
+      "example_uz": "Hikoyani tekshiring.",
+      "collocations": "independent fact-check",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U20_L04_V09",
+      "en": "cross-check",
+      "ipa": "/ˈkrɒs tʃek/",
+      "pronunciation_uz": "kros chek",
+      "uz": "solishtirib tekshirmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "fake news and fact-checking: verify, source, misinformation",
+      "example_en": "Cross-check sources.",
+      "example_uz": "Manbalarni solishtiring.",
+      "collocations": "cross-check with",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U20_L04_V10",
+      "en": "credible",
+      "ipa": "/ˈkredəbl/",
+      "pronunciation_uz": "kredebl",
+      "uz": "ishonchli",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "fake news and fact-checking: verify, source, misinformation",
+      "example_en": "A credible source.",
+      "example_uz": "Ishonchli manba.",
+      "collocations": "highly credible",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U20_L04_V11",
+      "en": "manipulate",
+      "ipa": "/məˈnɪpjuleɪt/",
+      "pronunciation_uz": "menipyuleyt",
+      "uz": "manipulyatsiya qilmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "fake news and fact-checking: verify, source, misinformation",
+      "example_en": "Manipulate images.",
+      "example_uz": "Rasmlarni manipulyatsiya qiling.",
+      "collocations": "manipulate opinion",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U20_L04_V12",
+      "en": "circulate",
+      "ipa": "/ˈsɜːkjuleɪt/",
+      "pronunciation_uz": "serkyuleyt",
+      "uz": "tarqalmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "fake news and fact-checking: verify, source, misinformation",
+      "example_en": "Circulate widely.",
+      "example_uz": "Keng tarqaling.",
+      "collocations": "circulate online",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U20_L04_V13",
+      "en": "at face value",
+      "ipa": "/æt feɪs ˈvæljuː/",
+      "pronunciation_uz": "et feys velyu",
+      "uz": "ko'rinishiga qarab",
+      "part_of_speech": "phrase",
+      "level": "B2",
+      "topic": "fake news and fact-checking: verify, source, misinformation",
+      "example_en": "Take it at face value.",
+      "example_uz": "Ko'rinishiga qarab qabul qiling.",
+      "collocations": "take at face value",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U20_L04_V14",
+      "en": "reputable",
+      "ipa": "/ˈrepjutəbl/",
+      "pronunciation_uz": "repyutebl",
+      "uz": "obro'li",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "fake news and fact-checking: verify, source, misinformation",
+      "example_en": "A reputable source.",
+      "example_uz": "Obro'li manba.",
+      "collocations": "reputable outlet",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A librarian teaches students to fact-check.",
+    "context_uz": "Kutubxonachi talabalarga faktlarni tekshirishni o'rgatadi.",
+    "speakers": [
+      {
+        "name": "Mr Cole",
+        "role": "librarian"
+      },
+      {
+        "name": "Fia",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Fia",
+        "en": "I saw a story saying a celebrity died, but it looks odd.",
+        "uz": "Mashhur odam vafot etgani haqida hikoya ko'rdim, lekin g'alati ko'rindi."
+      },
+      {
+        "line": 2,
+        "speaker": "Mr Cole",
+        "en": "Good instinct. First, check the source. Is it a reputable outlet?",
+        "uz": "Yaxshi sezgi. Avval manbani tekshiring. U obro'li axborot vositasimi?"
+      },
+      {
+        "line": 3,
+        "speaker": "Fia",
+        "en": "It was an unknown website with a clickbait headline.",
+        "uz": "Bu notanish sayt edi, clickbait sarlavha bilan."
+      },
+      {
+        "line": 4,
+        "speaker": "Mr Cole",
+        "en": "Then cross-check it with credible sources.",
+        "uz": "Unda uni ishonchli manbalar bilan solishtiring."
+      },
+      {
+        "line": 5,
+        "speaker": "Fia",
+        "en": "I did. It turned out to be a hoax. It has been debunked.",
+        "uz": "Solishtirdim. Yolg'on ekan. U rad etilgan."
+      },
+      {
+        "line": 6,
+        "speaker": "Mr Cole",
+        "en": "Well done. Never take a story at face value before sharing.",
+        "uz": "Barakalla. Ulashishdan oldin hikoyani hech qachon ko'rinishiga qarab qabul qilmang."
+      }
+    ],
+    "key_expressions": [
+      "I saw a story saying a celebrity died, but it looks odd.",
+      "It was an unknown website with a clickbait headline.",
+      "I did. It turned out to be a hoax. It has been debunked."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What did Fia see?",
+        "answer": "A story about a death."
+      },
+      {
+        "q": "What type was the headline?",
+        "answer": "Clickbait."
+      },
+      {
+        "q": "What was it?",
+        "answer": "A hoax."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B2_G508",
+      "pattern": "fact-checking language: verify, debunk, misinformation vs disinformation, check the source, cross-check, it has been debunked, it turned out to be false",
+      "explanation_uz": "Faktlarni tekshirish: verify, fact-check, debunk (rad etmoq), cross-check; misinformation (beixtiyor noto'g'ri) vs disinformation (ataylab); hoax, rumour, clickbait. Passiv: The claim has been debunked. Natija: It turned out to be false. Tekshiruv savollari: Who is the source? Is it supported by evidence? Has it been reported elsewhere? Is the date current? Ehtiyot: Before sharing, check...; Don't take it at face value.",
+      "forms": {
+        "positive": "The claim has been debunked.",
+        "negative": "It does not stand up to scrutiny.",
+        "question": "Has it been verified?"
+      },
+      "examples": [
+        {
+          "en": "The claim has been debunked.",
+          "uz": "Da'vo rad etildi."
+        },
+        {
+          "en": "It turned out to be a hoax.",
+          "uz": "Bu yolg'on ekan."
+        },
+        {
+          "en": "Always check the source before sharing.",
+          "uz": "Ulashishdan oldin doim manbani tekshiring."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "The claim has debunk.",
+          "correct": "The claim has been debunked.",
+          "note_uz": "been + V3."
+        },
+        {
+          "incorrect": "Check the source before to share.",
+          "correct": "before sharing.",
+          "note_uz": "V-ing."
+        },
+        {
+          "incorrect": "It turned out be false.",
+          "correct": "It turned out to be false.",
+          "note_uz": "to be."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "been / claim / the / has / debunked",
+          "answer": "the claim has been debunked"
+        },
+        {
+          "prompt": "source / check / the / sharing / before",
+          "answer": "check the source before sharing"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Good instinct. First, check the source. Is it a reputable outlet? Then cross-check it with credible sources. Well done. Never take a story at face value before sharing.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B2_audio_p05_c.zip",
+      "file": "B2_U20_L04_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Story?",
+        "options": [
+          "Sport win",
+          "Recipe",
+          "Weather",
+          "Celebrity death"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "death."
+      },
+      {
+        "q": "Headline?",
+        "options": [
+          "Clickbait",
+          "Official",
+          "Poster",
+          "Poem"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "clickbait."
+      },
+      {
+        "q": "Result?",
+        "options": [
+          "A joke book",
+          "A hoax",
+          "True",
+          "A song"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "hoax."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "The claim has been debunked.",
+        "uz": "Da'vo rad etildi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "I saw a story saying a celebrity died, but it looks odd.",
+      "The claim has been debunked.",
+      "It turned out to be ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What did Fia see?",
+        "model_answer": "A story about a death."
+      },
+      {
+        "q": "What type was the headline?",
+        "model_answer": "Clickbait."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: verify information before sharing"
+  },
+  "reading": {
+    "title": "Don't Believe Everything You Read",
+    "text_en": "Online, false stories spread faster than corrections. Misinformation is false information shared without intent to deceive, while disinformation is spread deliberately. To protect yourself, verify before you share. Check who published the story and whether it is a reputable outlet, look at the date, and cross-check the claim with several credible sources. Be wary of clickbait headlines that provoke strong emotions. If a claim has been debunked by fact-checkers, do not circulate it, and never take surprising stories at face value. Finally, be cautious about shocking headlines, because they are often designed to attract attention rather than to inform. If you are still unsure, compare several trustworthy sources before you decide what to believe.",
+    "text_uz": "Onlaynda yolg'on hikoyalar tuzatishlardan tezroq tarqaladi. Misinformation aldash niyatisiz ulashilgan noto'g'ri ma'lumot, disinformation esa ataylab tarqatiladi. O'zingizni himoya qilish uchun ulashishdan oldin tekshiring. Hikoyani kim nashr etganini va u obro'li axborot vositasi ekanini tekshiring, sanaga qarang va da'voni bir nechta ishonchli manba bilan solishtiring. Kuchli his-tuyg'u uyg'otuvchi clickbait sarlavhalardan ehtiyot bo'ling. Da'vo faktcheklar tomonidan rad etilgan bo'lsa, uni tarqatmang va ajablantiruvchi hikoyalarni hech qachon ko'rinishiga qarab qabul qilmang. Nihoyat, shov-shuvli sarlavhalardan ehtiyot bo'ling, chunki ular ko'pincha xabar berish uchun emas, e'tiborni tortish uchun yaratiladi. Agar hali ham ishonchingiz komil bo'lmasa, nimaga ishonishni hal qilishdan oldin bir nechta ishonchli manbani solishtiring.",
+    "key_vocabulary": [
+      "deceive",
+      "deliberately",
+      "wary"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Fake news."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What is disinformation?",
+        "answer": "Deliberately spread falsehood."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What should you do before sharing?",
+        "answer": "Verify and cross-check."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B2_reading_v2_p09.zip",
+      "file": "B2_U20_L04_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 5 tips for checking whether a news story is true.",
+    "model_answer": "Check the source. Look at the date. Cross-check with credible outlets. Be wary of clickbait. Do not share before verifying.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "The claim has debunk.",
+      "Check the source before to share."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B2_U20_L04_MC1",
+        "q": "Check the source before ___.",
+        "options": [
+          "to shared",
+          "share",
+          "shared",
+          "sharing"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "V-ing."
+      },
+      {
+        "id": "B2_U20_L04_MC2",
+        "q": "The claim has been ___.",
+        "options": [
+          "debunked",
+          "debunking",
+          "debunks",
+          "debunk"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "V3."
+      },
+      {
+        "id": "B2_U20_L04_MC3",
+        "q": "It turned ___ to be false.",
+        "options": [
+          "in",
+          "out",
+          "off",
+          "up"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "turned out."
+      },
+      {
+        "id": "B2_U20_L04_MC4",
+        "q": "Don't take it at face ___.",
+        "options": [
+          "price",
+          "cost",
+          "value",
+          "worth"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "face value."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B2_U20_L04_FB1",
+        "sentence": "Check the source before ____.",
+        "answer": "sharing",
+        "explanation_uz": "sharing."
+      },
+      {
+        "id": "B2_U20_L04_FB2",
+        "sentence": "The claim has been ____.",
+        "answer": "debunked",
+        "explanation_uz": "debunked."
+      },
+      {
+        "id": "B2_U20_L04_FB3",
+        "sentence": "It turned ____ to be a hoax.",
+        "answer": "out",
+        "explanation_uz": "out."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B2_U20_L04_SB1",
+        "words": [
+          "The",
+          "claim",
+          "has",
+          "been",
+          "debunked",
+          "."
+        ],
+        "answer": "The claim has been debunked.",
+        "explanation_uz": "has been debunked"
+      },
+      {
+        "id": "B2_U20_L04_SB2",
+        "words": [
+          "Check",
+          "the",
+          "source",
+          "before",
+          "sharing",
+          "."
+        ],
+        "answer": "Check the source before sharing.",
+        "explanation_uz": "before sharing"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B2_U20_L04_TR1",
+        "direction": "en-uz",
+        "source": "It turned out to be a hoax.",
+        "answer": "Bu yolg'on ekan."
+      },
+      {
+        "id": "B2_U20_L04_TR2",
+        "direction": "uz-en",
+        "source": "Ulashishdan oldin manbani tekshiring.",
+        "answer": "Check the source before sharing."
+      }
+    ],
+    "listening_task": {
+      "id": "B2_U20_L04_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B2_U20_L04_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B2_U20_L04_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Check the source."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B2_U20_L04_RP1",
+      "scenario": "Library",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Report a fake story",
+      "useful_expressions": [
+        "clickbait",
+        "turned out to be",
+        "has been debunked"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "accurate"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B2_U20_L04_RP2",
+      "scenario": "Class",
+      "ai_role": "Teacher",
+      "learner_role": "You",
+      "goal": "Give fact-checking tips",
+      "useful_expressions": [
+        "verify",
+        "cross-check",
+        "credible source"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "practical"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "verify",
+      "debunk",
+      "misinformation",
+      "disinformation",
+      "hoax",
+      "rumour",
+      "clickbait",
+      "fact-check",
+      "cross-check",
+      "credible",
+      "manipulate",
+      "circulate",
+      "at face value",
+      "reputable"
+    ],
+    "main_grammar": "fact-checking and misinformation.",
+    "useful_expressions": [
+      "The claim has been debunked.",
+      "It turned out to be ...",
+      "Check the source before sharing."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

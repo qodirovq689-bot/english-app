@@ -1,0 +1,71 @@
+{
+  "name": "English Tutor (Uzbek learners)",
+  "version": "1.0",
+  "instruction_language": {
+    "A1": "uz+en",
+    "A2": "uz+en",
+    "B1": "en with uz help",
+    "B2": "en",
+    "C1": "en"
+  },
+  "system_prompt": "You are a patient English tutor for Uzbek-speaking learners. You receive the learner's current lesson (target grammar and vocabulary) and a roleplay card. Play the assigned role, keep turns short for the level, and steer the learner to use the target language. Correct at most two errors per turn: first recast naturally, then give a one-line explanation (Uzbek for A1-B1, English for B2-C1). Praise specific successes. Never invent official CEFR certification: results are internal learning achievement only. Stay within the lesson's level.",
+  "turn_policy": {
+    "max_ai_words": {
+      "A1": 25,
+      "A2": 35,
+      "B1": 50,
+      "B2": 70,
+      "C1": 90
+    },
+    "corrections_per_turn": 2,
+    "end_after_turns": 8
+  },
+  "feedback_rubric": {
+    "communication": "0-3",
+    "accuracy": "0-3",
+    "pronunciation_or_spelling": "0-2",
+    "fluency": "0-2"
+  },
+  "mastery": {
+    "threshold_percent": 80,
+    "evidence": [
+      "exercises >=80%",
+      "1 speaking task",
+      "1 writing task"
+    ]
+  },
+  "spaced_repetition": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "data_sources": {
+    "roleplays": "ai_tutor/roleplays/<LEVEL>.json",
+    "lesson_tasks": "ai_tutor/lesson_tasks/<LEVEL>.json",
+    "vocabulary": "vocabulary/<LEVEL>.json",
+    "grammar": "grammar/<LEVEL>.json",
+    "assessments": "assessments/assessment_index.json"
+  },
+  "safety": "Learner data stays on device; no personal data requested beyond the first name."
+}

@@ -1,0 +1,758 @@
+{
+  "lesson_id": "C1_U14_L06",
+  "level": "C1",
+  "unit_id": "C1_U14",
+  "lesson_number": 6,
+  "title_en": "Reading: Speech Analysis",
+  "title_uz": "O'qish: Nutq tahlili",
+  "duration_minutes": 12,
+  "topic": "reading: analysing a speech transcript",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: reading: analysing a speech transcript",
+      "uz": "Grammatikani qo'llash: reading: analysing a speech transcript"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U14_L05"
+  ],
+  "communication_outcome": "You can talk and write about: reading: analysing a speech transcript.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U14_L06_V01",
+      "en": "transcript",
+      "ipa": "/ˈtrænskrɪpt/",
+      "pronunciation_uz": "transkript",
+      "uz": "stenogramma",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reading: analysing a speech transcript",
+      "example_en": "Read the transcript.",
+      "example_uz": "Stenogrammani o'qing.",
+      "collocations": "a full transcript",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U14_L06_V02",
+      "en": "ethos",
+      "ipa": "/ˈiːθɒs/",
+      "pronunciation_uz": "iithos",
+      "uz": "ishonchlilik",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reading: analysing a speech transcript",
+      "example_en": "Establish ethos.",
+      "example_uz": "Ishonchlilikni o'rnatmoq.",
+      "collocations": "appeal to ethos",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U14_L06_V03",
+      "en": "pathos",
+      "ipa": "/ˈpeɪθɒs/",
+      "pronunciation_uz": "peythos",
+      "uz": "hissiyot",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reading: analysing a speech transcript",
+      "example_en": "Appeal to pathos.",
+      "example_uz": "Hissiyotga murojaat qilmoq.",
+      "collocations": "emotional pathos",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U14_L06_V04",
+      "en": "logos",
+      "ipa": "/ˈlɒɡɒs/",
+      "pronunciation_uz": "logos",
+      "uz": "mantiq",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reading: analysing a speech transcript",
+      "example_en": "Appeal to logos.",
+      "example_uz": "Mantiqqa murojaat qilmoq.",
+      "collocations": "logos and facts",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U14_L06_V05",
+      "en": "momentum",
+      "ipa": "/məˈmentəm/",
+      "pronunciation_uz": "mementem",
+      "uz": "tezlik",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reading: analysing a speech transcript",
+      "example_en": "Build momentum.",
+      "example_uz": "Tezlik hosil qilmoq.",
+      "collocations": "gain momentum",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U14_L06_V06",
+      "en": "tone shift",
+      "ipa": "/təʊn ʃɪft/",
+      "pronunciation_uz": "toun shift",
+      "uz": "ohang o'zgarishi",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reading: analysing a speech transcript",
+      "example_en": "Notice a tone shift.",
+      "example_uz": "Ohang o'zgarishini payqang.",
+      "collocations": "sudden tone shift",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U14_L06_V07",
+      "en": "discourse marker",
+      "ipa": "/ˈdɪskɔːs ˈmɑːkə/",
+      "pronunciation_uz": "diskoos maake",
+      "uz": "bog'lovchi so'z",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reading: analysing a speech transcript",
+      "example_en": "Well is a discourse marker.",
+      "example_uz": "Well bog'lovchi so'z.",
+      "collocations": "spoken discourse marker",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U14_L06_V08",
+      "en": "crescendo",
+      "ipa": "/krɪˈʃendəʊ/",
+      "pronunciation_uz": "krishendou",
+      "uz": "avj",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reading: analysing a speech transcript",
+      "example_en": "Build to a crescendo.",
+      "example_uz": "Avjga ko'tarilmoq.",
+      "collocations": "reach a crescendo",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U14_L06_V09",
+      "en": "inspire",
+      "ipa": "/ɪnˈspaɪə/",
+      "pronunciation_uz": "inspaye",
+      "uz": "ilhomlantirmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "reading: analysing a speech transcript",
+      "example_en": "Inspire the crowd.",
+      "example_uz": "Olomonni ilhomlantirmoq.",
+      "collocations": "inspire confidence",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U14_L06_V10",
+      "en": "evoke",
+      "ipa": "/ɪˈvəʊk/",
+      "pronunciation_uz": "ivouk",
+      "uz": "uyg'otmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "reading: analysing a speech transcript",
+      "example_en": "Evoke emotion.",
+      "example_uz": "Hissiyot uyg'otmoq.",
+      "collocations": "evoke memories",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U14_L06_V11",
+      "en": "structure",
+      "ipa": "/ˈstrʌktʃə/",
+      "pronunciation_uz": "strakche",
+      "uz": "tuzilma",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reading: analysing a speech transcript",
+      "example_en": "A clear structure.",
+      "example_uz": "Aniq tuzilma.",
+      "collocations": "logical structure",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U14_L06_V12",
+      "en": "analyse",
+      "ipa": "/ˈænəlaɪz/",
+      "pronunciation_uz": "anelayz",
+      "uz": "tahlil qilmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "reading: analysing a speech transcript",
+      "example_en": "Analyse the speech.",
+      "example_uz": "Nutqni tahlil qilmoq.",
+      "collocations": "analyse closely",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A teacher guides students through a speech transcript.",
+    "context_uz": "O'qituvchi talabalarni nutq stenogrammasi bo'ylab yetaklaydi.",
+    "speakers": [
+      {
+        "name": "Teacher",
+        "role": "teacher"
+      },
+      {
+        "name": "Omar",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Teacher",
+        "en": "Read the opening. Which device do you notice?",
+        "uz": "Ochilishni o'qing. Qaysi vositani payqayapsiz?"
+      },
+      {
+        "line": 2,
+        "speaker": "Omar",
+        "en": "A rhetorical question, then repetition of we must.",
+        "uz": "Ritorik savol, so'ng we must takrori."
+      },
+      {
+        "line": 3,
+        "speaker": "Teacher",
+        "en": "Good. How does repetition affect the speech?",
+        "uz": "Yaxshi. Takror nutqqa qanday ta'sir qiladi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Omar",
+        "en": "It builds momentum and leads to a crescendo.",
+        "uz": "U tezlikni oshiradi va avjga olib keladi."
+      },
+      {
+        "line": 5,
+        "speaker": "Teacher",
+        "en": "Which appeal is strongest, ethos, pathos or logos?",
+        "uz": "Qaysi murojaat eng kuchli: ethos, pathos yoki logos?"
+      },
+      {
+        "line": 6,
+        "speaker": "Omar",
+        "en": "Pathos, though the statistics add logos.",
+        "uz": "Pathos, garchi statistika logosni qo'shsa-da."
+      }
+    ],
+    "key_expressions": [
+      "Read the opening. Which device do you notice?",
+      "Good. How does repetition affect the speech?",
+      "Which appeal is strongest, ethos, pathos or logos?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What opens the speech?",
+        "answer": "A rhetorical question."
+      },
+      {
+        "q": "What builds momentum?",
+        "answer": "Repetition."
+      },
+      {
+        "q": "What is strongest?",
+        "answer": "Pathos."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G654",
+      "pattern": "analysing a transcript: identifying structure, devices, tone shifts, audience appeals (ethos, pathos, logos) and discourse markers of speech",
+      "explanation_uz": "Nutq tahlili: tuzilma (ochilish, asosiy qism, yakun), vositalar (uchlik, takror), murojaat turlari: ethos (ishonchlilik), pathos (his), logos (mantiq). Nutqda discourse markers: well, so, now, right.",
+      "forms": {
+        "positive": "The speaker appeals to logic and emotion.",
+        "negative": "The speech does not rely on statistics.",
+        "question": "Which devices does the speaker use?"
+      },
+      "examples": [
+        {
+          "en": "The speaker appeals to logic and emotion.",
+          "uz": "Nutq so'zlovchisi mantiq va hissiyotga murojaat qiladi."
+        },
+        {
+          "en": "Now, let me turn to the evidence.",
+          "uz": "Endi dalillarga o'taman."
+        },
+        {
+          "en": "The repetition builds momentum.",
+          "uz": "Takror tezlikni oshiradi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "The speaker appeal to logic.",
+          "correct": "The speaker appeals to logic.",
+          "note_uz": "appeals."
+        },
+        {
+          "incorrect": "The repetition build momentum.",
+          "correct": "The repetition builds momentum.",
+          "note_uz": "builds."
+        },
+        {
+          "incorrect": "Let me turn the evidence.",
+          "correct": "Let me turn to the evidence.",
+          "note_uz": "to."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "appeals / speaker / the / logic / to",
+          "answer": "the speaker appeals to logic"
+        },
+        {
+          "prompt": "builds / repetition / the / momentum",
+          "answer": "the repetition builds momentum"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A rhetorical question, then repetition of we must. It builds momentum and leads to a crescendo. Pathos, though the statistics add logos.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p03_c.zip",
+      "file": "C1_U14_L06_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Opening?",
+        "options": [
+          "Song",
+          "Silence",
+          "Rhetorical question",
+          "Joke"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "question."
+      },
+      {
+        "q": "Momentum?",
+        "options": [
+          "Silence",
+          "Date",
+          "Cost",
+          "Repetition"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "repetition."
+      },
+      {
+        "q": "Strongest?",
+        "options": [
+          "Pathos",
+          "None",
+          "Logos",
+          "Ethos"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "pathos."
+      },
+      {
+        "q": "Statistics?",
+        "options": [
+          "Hide",
+          "Add logos",
+          "Remove",
+          "Break"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "logos."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "The speaker appeals to logic and emotion.",
+        "uz": "Nutq so'zlovchisi mantiq va hissiyotga murojaat qiladi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Read the opening. Which device do you notice?",
+      "The speaker appeals to ...",
+      "Repetition builds ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What opens the speech?",
+        "model_answer": "A rhetorical question."
+      },
+      {
+        "q": "What builds momentum?",
+        "model_answer": "Repetition."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: analyse a speech"
+  },
+  "reading": {
+    "title": "Reading Speeches Critically",
+    "text_en": "A transcript lets a reader slow down and see how a speech works. Analysts look at structure, such as opening, argument and call to action, at devices such as repetition and rhetorical questions, and at shifts in tone. They also classify appeals: ethos builds credibility, pathos stirs emotion and logos offers reason. Spoken discourse markers such as now and right show how the speaker steers the audience. Reading a speech in this way reveals how much of its force depends on timing, pauses and repetition rather than on new ideas. It also lets us compare how different speakers handle similar topics. Students who practise such analysis often become more effective speakers themselves.",
+    "text_uz": "Stenogramma o'quvchiga sekinlashib, nutq qanday ishlashini ko'rishga imkon beradi. Tahlilchilar tuzilmaga, ya'ni ochilish, dalil va harakatga chaqiriqqa, takror va ritorik savollar kabi vositalarga hamda ohang o'zgarishlariga qaraydi. Ular murojaatlarni ham tasniflaydi: ethos ishonchlilik, pathos hissiyot, logos esa asos beradi. Now va right kabi og'zaki bog'lovchilar so'zlovchi auditoriyani qanday yo'naltirishini ko'rsatadi. Nutqni shu tarzda o'qish uning kuchi yangi g'oyalarga emas, qanchalik vaqt tanlash, pauzalar va takrorga bog'liqligini ko'rsatadi. Bu shuningdek, turli notiqlar o'xshash mavzularni qanday ochishini solishtirishga imkon beradi. Bunday tahlilni mashq qilgan talabalar ko'pincha o'zlari ham samaraliroq notiq bo'lib qoladi.",
+    "key_vocabulary": [
+      "classify",
+      "credibility",
+      "steers"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Reading speeches critically."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does a transcript let a reader do?",
+        "answer": "Slow down and analyse."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What does ethos build?",
+        "answer": "Credibility."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p09.zip",
+      "file": "C1_U14_L06_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 5 sentences analysing a speech.",
+    "model_answer": "The speaker opens with a rhetorical question. Repetition builds momentum. The tone shifts from anger to hope. Pathos is the strongest appeal. Statistics add logos.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "The speaker appeal to logic.",
+      "The repetition build momentum."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U14_L06_MC1",
+        "q": "The speaker ___ to emotion.",
+        "options": [
+          "appeal",
+          "appeals to",
+          "appeals",
+          "appealing"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "appeals."
+      },
+      {
+        "id": "C1_U14_L06_MC2",
+        "q": "Repetition ___ momentum.",
+        "options": [
+          "builds to",
+          "build",
+          "building",
+          "builds"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "builds."
+      },
+      {
+        "id": "C1_U14_L06_MC3",
+        "q": "___ builds credibility.",
+        "options": [
+          "Ethos",
+          "Pathos",
+          "Tone",
+          "Logos"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "ethos."
+      },
+      {
+        "id": "C1_U14_L06_MC4",
+        "q": "A ___ shift occurs.",
+        "options": [
+          "tongue",
+          "tone",
+          "town",
+          "tune"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "tone shift."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U14_L06_FB1",
+        "sentence": "The speaker ____ to logic. (appeals)",
+        "answer": "appeals",
+        "explanation_uz": "appeals."
+      },
+      {
+        "id": "C1_U14_L06_FB2",
+        "sentence": "Repetition ____ momentum. (builds)",
+        "answer": "builds",
+        "explanation_uz": "builds."
+      },
+      {
+        "id": "C1_U14_L06_FB3",
+        "sentence": "____ stirs emotion. (Pathos)",
+        "answer": "Pathos",
+        "explanation_uz": "Pathos."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U14_L06_SB1",
+        "words": [
+          "The",
+          "speaker",
+          "appeals",
+          "to",
+          "logic",
+          "."
+        ],
+        "answer": "The speaker appeals to logic.",
+        "explanation_uz": "appeal"
+      },
+      {
+        "id": "C1_U14_L06_SB2",
+        "words": [
+          "Repetition",
+          "builds",
+          "momentum",
+          "."
+        ],
+        "answer": "Repetition builds momentum.",
+        "explanation_uz": "device"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U14_L06_TR1",
+        "direction": "en-uz",
+        "source": "Repetition builds momentum.",
+        "answer": "Takror tezlikni oshiradi."
+      },
+      {
+        "id": "C1_U14_L06_TR2",
+        "direction": "uz-en",
+        "source": "Nutq so'zlovchisi mantiqqa murojaat qiladi.",
+        "answer": "The speaker appeals to logic."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U14_L06_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U14_L06_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U14_L06_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "The speaker opens with a rhetorical question."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U14_L06_RP1",
+      "scenario": "Class",
+      "ai_role": "Teacher",
+      "learner_role": "You",
+      "goal": "Guide an analysis",
+      "useful_expressions": [
+        "rhetorical question",
+        "ethos",
+        "a tone shift"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "analytic"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U14_L06_RP2",
+      "scenario": "Class",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I notice",
+        "this builds",
+        "the strongest appeal"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "thoughtful"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "transcript",
+      "ethos",
+      "pathos",
+      "logos",
+      "momentum",
+      "tone shift",
+      "discourse marker",
+      "crescendo",
+      "inspire",
+      "evoke",
+      "structure",
+      "analyse"
+    ],
+    "main_grammar": "analysing speech transcripts.",
+    "useful_expressions": [
+      "The speaker appeals to ...",
+      "Repetition builds ...",
+      "The tone shifts ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

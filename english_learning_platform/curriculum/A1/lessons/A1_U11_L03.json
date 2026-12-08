@@ -1,0 +1,732 @@
+{
+  "lesson_id": "A1_U11_L03",
+  "level": "A1",
+  "unit_id": "A1_U11",
+  "lesson_number": 3,
+  "title_en": "How Old Is She?",
+  "title_uz": "U necha yoshda?",
+  "duration_minutes": 12,
+  "topic": "Age and appearance",
+  "learning_objectives": [
+    {
+      "en": "Ask and say age",
+      "uz": "Yoshni so'rash va aytish"
+    },
+    {
+      "en": "Ask What does he look like?",
+      "uz": "What does he look like? deb so'rash"
+    },
+    {
+      "en": "Describe family members",
+      "uz": "Oila a'zolarini tasvirlash"
+    }
+  ],
+  "prerequisites": [
+    "A1_U11_L02"
+  ],
+  "communication_outcome": "You can ask about age and appearance.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U11_L03_V01",
+      "en": "age",
+      "ipa": "/eɪdʒ/",
+      "pronunciation_uz": "eyj",
+      "uz": "yosh",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Age and appearance",
+      "example_en": "What is your age?",
+      "example_uz": "Yoshingiz nechada?",
+      "collocations": "at the age of ten",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U11_L03_V02",
+      "en": "years old",
+      "ipa": "/jɪəz əʊld/",
+      "pronunciation_uz": "yiez ould",
+      "uz": "yoshda",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Age and appearance",
+      "example_en": "He is twenty years old.",
+      "example_uz": "U yigirma yoshda.",
+      "collocations": "five years old",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U11_L03_V03",
+      "en": "look like",
+      "ipa": "/lʊk laɪk/",
+      "pronunciation_uz": "luk layk",
+      "uz": "o'xshamoq, ko'rinmoq",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Age and appearance",
+      "example_en": "What does he look like?",
+      "example_uz": "U qanday ko'rinadi?",
+      "collocations": "look like my dad",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U11_L03_V04",
+      "en": "about",
+      "ipa": "/əˈbaʊt/",
+      "pronunciation_uz": "ebaut",
+      "uz": "taxminan",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Age and appearance",
+      "example_en": "He is about forty.",
+      "example_uz": "U taxminan qirq yoshda.",
+      "collocations": "about ten",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U11_L03_V05",
+      "en": "grandfather",
+      "ipa": "/ˈɡrænfɑːðə/",
+      "pronunciation_uz": "grenfaaze",
+      "uz": "bobo",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Age and appearance",
+      "example_en": "My grandfather is seventy.",
+      "example_uz": "Bobom yetmish yoshda.",
+      "collocations": "a kind grandfather",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U11_L03_V06",
+      "en": "grandmother",
+      "ipa": "/ˈɡrænmʌðə/",
+      "pronunciation_uz": "grenmaze",
+      "uz": "buvi",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Age and appearance",
+      "example_en": "My grandmother is old.",
+      "example_uz": "Buvim keksa.",
+      "collocations": "my grandmother",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U11_L03_V07",
+      "en": "baby",
+      "ipa": "/ˈbeɪbi/",
+      "pronunciation_uz": "beybi",
+      "uz": "chaqaloq",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Age and appearance",
+      "example_en": "The baby is one year old.",
+      "example_uz": "Chaqaloq bir yoshda.",
+      "collocations": "a little baby",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U11_L03_V08",
+      "en": "child",
+      "ipa": "/tʃaɪld/",
+      "pronunciation_uz": "chayld",
+      "uz": "bola",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Age and appearance",
+      "example_en": "The child is five.",
+      "example_uz": "Bola besh yoshda.",
+      "collocations": "a young child",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U11_L03_V09",
+      "en": "teenager",
+      "ipa": "/ˈtiːneɪdʒə/",
+      "pronunciation_uz": "tiineydje",
+      "uz": "o'smir",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Age and appearance",
+      "example_en": "My brother is a teenager.",
+      "example_uz": "Akam o'smir.",
+      "collocations": "a teenager",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U11_L03_V10",
+      "en": "same",
+      "ipa": "/seɪm/",
+      "pronunciation_uz": "seym",
+      "uz": "bir xil",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Age and appearance",
+      "example_en": "We are the same age.",
+      "example_uz": "Biz tengdoshmiz.",
+      "collocations": "the same age",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A boy shows a family photo to a friend.",
+    "context_uz": "Bola do'stiga oilaviy suratni ko'rsatmoqda.",
+    "speakers": [
+      {
+        "name": "Jamshid",
+        "role": "boy"
+      },
+      {
+        "name": "Friend",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Friend",
+        "en": "Is this your family?",
+        "uz": "Bu sizning oilangizmi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Jamshid",
+        "en": "Yes. This is my grandfather. He is seventy years old.",
+        "uz": "Ha. Bu mening bobom. U yetmish yoshda."
+      },
+      {
+        "line": 3,
+        "speaker": "Friend",
+        "en": "What does he look like?",
+        "uz": "U qanday ko'rinadi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Jamshid",
+        "en": "He is tall, with a long white beard.",
+        "uz": "U novcha, uzun oq soqoli bor."
+      },
+      {
+        "line": 5,
+        "speaker": "Friend",
+        "en": "And who is the girl?",
+        "uz": "Bu qiz kim?"
+      },
+      {
+        "line": 6,
+        "speaker": "Jamshid",
+        "en": "That's my sister Dilfuza. She is thirteen, a teenager.",
+        "uz": "Bu singlim Dilfuza. U o'n uch yoshda, o'smir."
+      },
+      {
+        "line": 7,
+        "speaker": "Friend",
+        "en": "How old is the baby?",
+        "uz": "Chaqaloq necha yoshda?"
+      },
+      {
+        "line": 8,
+        "speaker": "Jamshid",
+        "en": "He is one year old. He's my cousin.",
+        "uz": "U bir yoshda. U mening amakivachcham."
+      }
+    ],
+    "key_expressions": [
+      "How old is he?",
+      "What does he look like?",
+      "He is seventy years old."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "How old is the grandfather?",
+        "answer": "Seventy."
+      },
+      {
+        "q": "How old is Dilfuza?",
+        "answer": "Thirteen."
+      },
+      {
+        "q": "Who is the baby?",
+        "answer": "Jamshid's cousin."
+      }
+    ],
+    "shadowing_task": "Say: How old are you? I'm twelve years old."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G083",
+      "pattern": "How old is he/she? He/She is + number (years old). What does he/she look like?",
+      "explanation_uz": "Yosh haqida: How old are you? - I am twenty (years old). 'years old' ixtiyoriy, lekin ko'plik: one year old, five years old. 'He is five years old' - to'g'ri; 'He has five years' emas! O'zbek tilida 'yoshim 20' - ingliz tilida 'I am 20' (be fe'li). Tashqi ko'rinish: What does he look like? - He is tall. He has black hair. 'look like' - o'xshab ko'rinmoq: He looks like his father.",
+      "forms": {
+        "positive": "He is twenty years old. She is about thirty.",
+        "negative": "He isn't old. She isn't a child.",
+        "question": "How old are you? What does she look like?"
+      },
+      "examples": [
+        {
+          "en": "How old is your grandfather?",
+          "uz": "Bobongiz necha yoshda?"
+        },
+        {
+          "en": "She is thirteen years old.",
+          "uz": "U o'n uch yoshda."
+        },
+        {
+          "en": "What does your sister look like?",
+          "uz": "Singlingiz qanday ko'rinadi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I have twenty years.",
+          "correct": "I am twenty years old.",
+          "note_uz": "Ingliz tilida yosh 'be' bilan, 'have' emas."
+        },
+        {
+          "incorrect": "He is five year old.",
+          "correct": "He is five years old.",
+          "note_uz": "five - ko'plik: years."
+        },
+        {
+          "incorrect": "How old you are?",
+          "correct": "How old are you?",
+          "note_uz": "Savolda 'are' oldin."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "grandmother 68",
+          "answer": "My grandmother is sixty-eight years old."
+        },
+        {
+          "prompt": "baby 1",
+          "answer": "The baby is one year old."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: How old is your brother? B: He is sixteen. He is a teenager. A: What does he look like? B: He is tall and slim. He has short black hair. A: And your sister? B: She is eight. She is a child.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U11_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "How old is the brother?",
+        "options": [
+          "16",
+          "6",
+          "8",
+          "60"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "16."
+      },
+      {
+        "q": "What does the brother look like?",
+        "options": [
+          "Short with blond hair",
+          "Tall and slim with short black hair",
+          "Strong with a beard",
+          "Old and short"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "tall, slim."
+      },
+      {
+        "q": "How old is the sister?",
+        "options": [
+          "16",
+          "18",
+          "8",
+          "80"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "8."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "teenager",
+        "uz": "o'smir"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "How old are you?",
+      "I am twenty.",
+      "What does he look like?",
+      "He is about forty.",
+      "The baby is one."
+    ],
+    "pronunciation_focus": "'years old' - yiez ould, 's' ni aytishni unutmang. 'age' - eyj. 'teenager' - TII-ney-dje.",
+    "question_answer": [
+      {
+        "q": "How old are you?",
+        "model_answer": "I'm twenty years old."
+      },
+      {
+        "q": "What does your mother look like?",
+        "model_answer": "She is short with brown hair."
+      }
+    ],
+    "sentence_construction": [
+      "Ask and answer about 3 people's age.",
+      "Describe how a family member looks."
+    ],
+    "short_monologue": "Tell how old your family members are and what they look like.",
+    "ai_tutor_conversation": "The AI tutor asks about your family. Say ages and appearance."
+  },
+  "reading": {
+    "title": "A Family Photo",
+    "text_en": "This is Jamshid's family photo. His grandfather is seventy years old and he has a long white beard. His grandmother is sixty-eight. His sister Dilfuza is a teenager. She is thirteen. His cousin is a baby. The baby is only one year old. Jamshid is fifteen. He is not a child, but he is not an adult.",
+    "text_uz": "Bu Jamshidning oilaviy surati. Uning bobosi yetmish yoshda va uning uzun oq soqoli bor. Buvisi oltmish sakkiz yoshda. Singlisi Dilfuza o'smir. U o'n uch yoshda. Amakivachchasi chaqaloq. Chaqaloq atigi bir yoshda. Jamshid o'n besh yoshda. U bola emas, lekin kattalar ham emas.",
+    "key_vocabulary": [
+      "adult",
+      "photo",
+      "cousin"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Jamshid's family photo."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "How old is the grandmother?",
+        "answer": "Sixty-eight."
+      },
+      {
+        "q": "Who is a teenager?",
+        "answer": "Dilfuza."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Is Jamshid an adult?",
+        "answer": "No, he is not."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U11_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Oilangiz a'zolarining yoshi haqida 5 gap yozing.",
+    "model_answer": "My father is forty-five years old. My mother is forty-two. My brother is sixteen. My sister is eight. I am twelve years old. We are a big family.",
+    "assessment_criteria": [
+      "Uses be for age",
+      "years old correct"
+    ],
+    "common_mistakes": [
+      "I have twenty years",
+      "five year old"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U11_L03_MC1",
+        "q": "I ___ twelve years old.",
+        "options": [
+          "am",
+          "do",
+          "has",
+          "have"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "yosh - be."
+      },
+      {
+        "id": "A1_U11_L03_MC2",
+        "q": "How ___ is your father?",
+        "options": [
+          "age",
+          "old",
+          "big",
+          "years"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "How old."
+      },
+      {
+        "id": "A1_U11_L03_MC3",
+        "q": "He is five ___ old.",
+        "options": [
+          "year",
+          "year's",
+          "years",
+          "yeares"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "years."
+      },
+      {
+        "id": "A1_U11_L03_MC4",
+        "q": "What does she ___ like?",
+        "options": [
+          "looks",
+          "see",
+          "looking",
+          "look"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "What does she look like?"
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U11_L03_FB1",
+        "sentence": "How ____ is he?",
+        "answer": "old",
+        "explanation_uz": "How old."
+      },
+      {
+        "id": "A1_U11_L03_FB2",
+        "sentence": "She is ten ____ old.",
+        "answer": "years",
+        "explanation_uz": "years old."
+      },
+      {
+        "id": "A1_U11_L03_FB3",
+        "sentence": "What does he ____ like?",
+        "answer": "look",
+        "explanation_uz": "look like."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U11_L03_SB1",
+        "words": [
+          "old",
+          "How",
+          "you",
+          "are",
+          "?"
+        ],
+        "answer": "How old are you?",
+        "explanation_uz": "How old + are + you."
+      },
+      {
+        "id": "A1_U11_L03_SB2",
+        "words": [
+          "years",
+          "He",
+          "old",
+          "is",
+          "six",
+          "."
+        ],
+        "answer": "He is six years old.",
+        "explanation_uz": "He is + son + years old."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U11_L03_TR1",
+        "direction": "en-uz",
+        "source": "How old is your grandmother?",
+        "answer": "Buvingiz necha yoshda?"
+      },
+      {
+        "id": "A1_U11_L03_TR2",
+        "direction": "uz-en",
+        "source": "Men o'n ikki yoshdaman.",
+        "answer": "I am twelve years old."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U11_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va yoshni yozing."
+    },
+    "speaking_task": {
+      "id": "A1_U11_L03_ST1",
+      "instruction_uz": "Oila a'zolari yoshi haqida gapiring."
+    },
+    "writing_task": {
+      "id": "A1_U11_L03_WT1",
+      "instruction_uz": "Oilangiz yoshi haqida yozing.",
+      "model_answer": "My father is forty-five. My mother is forty-two. My brother is sixteen."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U11_L03_RP1",
+      "scenario": "Family",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Ask about family ages",
+      "useful_expressions": [
+        "How old is ...?",
+        "He is ...",
+        "She is about ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 2 ages",
+        "answered"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U11_L03_RP2",
+      "scenario": "Looks",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Describe a person",
+      "useful_expressions": [
+        "What does he look like?",
+        "He is ...",
+        "He has ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked looks",
+        "described"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "age",
+      "years old",
+      "look like",
+      "about",
+      "grandfather",
+      "grandmother",
+      "baby",
+      "child",
+      "teenager",
+      "same"
+    ],
+    "main_grammar": "How old is he? He is 20 years old. What does she look like?",
+    "useful_expressions": [
+      "How old are you?",
+      "I am twenty.",
+      "What does she look like?"
+    ],
+    "checklist": [
+      "I can ask and say age",
+      "I can use years old",
+      "I can ask What does he look like?"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write ages and looks of 4 family members.",
+    "Say 6 sentences about age."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

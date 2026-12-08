@@ -1,0 +1,762 @@
+{
+  "lesson_id": "C1_U17_L06",
+  "level": "C1",
+  "unit_id": "C1_U17",
+  "lesson_number": 6,
+  "title_en": "Reading: Op-Ed",
+  "title_uz": "O'qish: Fikr maqolasi",
+  "duration_minutes": 12,
+  "topic": "reading: an opinion piece",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: reading: an opinion piece",
+      "uz": "Grammatikani qo'llash: reading: an opinion piece"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U17_L05"
+  ],
+  "communication_outcome": "You can talk and write about: reading: an opinion piece.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U17_L06_V01",
+      "en": "op-ed",
+      "ipa": "/ˈɒp ed/",
+      "pronunciation_uz": "op ed",
+      "uz": "fikr maqolasi",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reading: an opinion piece",
+      "example_en": "Write an op-ed.",
+      "example_uz": "Fikr maqolasi yozing.",
+      "collocations": "op-ed column",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U17_L06_V02",
+      "en": "frame",
+      "ipa": "/freɪm/",
+      "pronunciation_uz": "freym",
+      "uz": "shakllantirmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "reading: an opinion piece",
+      "example_en": "Frame the debate.",
+      "example_uz": "Munozarani shakllantirmoq.",
+      "collocations": "frame as",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U17_L06_V03",
+      "en": "advocate",
+      "ipa": "/ˈædvəkeɪt/",
+      "pronunciation_uz": "advekeyt",
+      "uz": "himoya qilmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "reading: an opinion piece",
+      "example_en": "Advocate reform.",
+      "example_uz": "Islohotni himoya qilmoq.",
+      "collocations": "strongly advocate",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U17_L06_V04",
+      "en": "rebut",
+      "ipa": "/rɪˈbʌt/",
+      "pronunciation_uz": "ribat",
+      "uz": "rad etmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "reading: an opinion piece",
+      "example_en": "Rebut a claim.",
+      "example_uz": "Da'voni rad etmoq.",
+      "collocations": "rebut an objection",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U17_L06_V05",
+      "en": "call to action",
+      "ipa": "/kɔːl tuː ˈækʃn/",
+      "pronunciation_uz": "kool tu akshn",
+      "uz": "harakatga chaqiriq",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reading: an opinion piece",
+      "example_en": "End with a call to action.",
+      "example_uz": "Harakatga chaqiriq bilan tugating.",
+      "collocations": "clear call to action",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U17_L06_V06",
+      "en": "implicit",
+      "ipa": "/ɪmˈplɪsɪt/",
+      "pronunciation_uz": "implisit",
+      "uz": "yashirin",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "reading: an opinion piece",
+      "example_en": "An implicit value.",
+      "example_uz": "Yashirin qadriyat.",
+      "collocations": "implicit assumption",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U17_L06_V07",
+      "en": "urgent",
+      "ipa": "/ˈɜːdʒənt/",
+      "pronunciation_uz": "eejent",
+      "uz": "shoshilinch",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "reading: an opinion piece",
+      "example_en": "An urgent matter.",
+      "example_uz": "Shoshilinch masala.",
+      "collocations": "urgent need",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U17_L06_V08",
+      "en": "compelling",
+      "ipa": "/kəmˈpelɪŋ/",
+      "pronunciation_uz": "kempeling",
+      "uz": "ishontiruvchi",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "reading: an opinion piece",
+      "example_en": "A compelling case.",
+      "example_uz": "Ishontiruvchi dalil.",
+      "collocations": "compelling argument",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U17_L06_V09",
+      "en": "emotive",
+      "ipa": "/ɪˈməʊtɪv/",
+      "pronunciation_uz": "imoutiv",
+      "uz": "hissiy",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "reading: an opinion piece",
+      "example_en": "Emotive language.",
+      "example_uz": "Hissiy til.",
+      "collocations": "emotive appeal",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U17_L06_V10",
+      "en": "injustice",
+      "ipa": "/ɪnˈdʒʌstɪs/",
+      "pronunciation_uz": "indjastis",
+      "uz": "adolatsizlik",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reading: an opinion piece",
+      "example_en": "Face injustice.",
+      "example_uz": "Adolatsizlikka duch kelmoq.",
+      "collocations": "gross injustice",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U17_L06_V11",
+      "en": "overlook",
+      "ipa": "/ˌəʊvəˈlʊk/",
+      "pronunciation_uz": "ouvelook",
+      "uz": "e'tiborsiz qoldirmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "reading: an opinion piece",
+      "example_en": "Overlook the cost.",
+      "example_uz": "Xarajatni e'tiborsiz qoldirmoq.",
+      "collocations": "easily overlooked",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U17_L06_V12",
+      "en": "persuasive",
+      "ipa": "/pəˈsweɪsɪv/",
+      "pronunciation_uz": "peysweysiv",
+      "uz": "ishontiruvchi",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "reading: an opinion piece",
+      "example_en": "A persuasive essay.",
+      "example_uz": "Ishontiruvchi esse.",
+      "collocations": "highly persuasive",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A teacher and student analyse an opinion piece.",
+    "context_uz": "O'qituvchi va talaba fikr maqolasini tahlil qiladi.",
+    "speakers": [
+      {
+        "name": "Teacher",
+        "role": "teacher"
+      },
+      {
+        "name": "Ali",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Teacher",
+        "en": "What is the author's thesis?",
+        "uz": "Muallifning tezisi nima?"
+      },
+      {
+        "line": 2,
+        "speaker": "Ali",
+        "en": "That cities must cut traffic, framing it as a matter of public health.",
+        "uz": "Shaharlar tirbandlikni kamaytirishi kerak, buni sog'liq masalasi sifatida ko'rsatadi."
+      },
+      {
+        "line": 3,
+        "speaker": "Teacher",
+        "en": "Which appeals are used?",
+        "uz": "Qaysi murojaatlar ishlatilgan?"
+      },
+      {
+        "line": 4,
+        "speaker": "Ali",
+        "en": "Emotive language about children's lungs, plus some statistics.",
+        "uz": "Bolalar o'pkasi haqida hissiy til va statistika."
+      },
+      {
+        "line": 5,
+        "speaker": "Teacher",
+        "en": "Does the author consider objections?",
+        "uz": "Muallif e'tirozlarni inobatga oladimi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Ali",
+        "en": "Yes, they concede the cost, rebut the objection and end with a call to action.",
+        "uz": "Ha, xarajatni tan oladi, e'tirozni rad etadi va harakatga chaqiriq bilan tugatadi."
+      }
+    ],
+    "key_expressions": [
+      "What is the author's thesis?",
+      "Which appeals are used?",
+      "Does the author consider objections?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is the thesis?",
+        "answer": "Cut traffic."
+      },
+      {
+        "q": "How is it framed?",
+        "answer": "As public health."
+      },
+      {
+        "q": "How does it end?",
+        "answer": "A call to action."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G678",
+      "pattern": "reading op-eds: thesis, rhetorical appeals, framing, concession and rebuttal, call to action; identifying implicit values and persuasive structure",
+      "explanation_uz": "Fikr maqolasi: tezis, ritorik murojaatlar, framing (masalani qanday ko'rsatish), yon berish va rad etish, harakatga chaqiriq. Yashirin qadriyatlarni aniqlang: nima muhim deb hisoblanadi?",
+      "forms": {
+        "positive": "The author frames the issue as a matter of justice.",
+        "negative": "The piece does not consider the opposing view fairly.",
+        "question": "What does the author want readers to do?"
+      },
+      "examples": [
+        {
+          "en": "The author frames the issue as a matter of justice.",
+          "uz": "Muallif masalani adolat masalasi sifatida ko'rsatadi."
+        },
+        {
+          "en": "The piece concludes with a call to action.",
+          "uz": "Maqola harakatga chaqiriq bilan tugaydi."
+        },
+        {
+          "en": "The author concedes the cost but rebuts the objection.",
+          "uz": "Muallif xarajatni tan oladi, lekin e'tirozni rad etadi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "The author frame the issue.",
+          "correct": "The author frames the issue.",
+          "note_uz": "frames."
+        },
+        {
+          "incorrect": "The piece conclude with a call.",
+          "correct": "The piece concludes with a call.",
+          "note_uz": "concludes."
+        },
+        {
+          "incorrect": "Concede the cost but rebut.",
+          "correct": "concedes the cost but rebuts.",
+          "note_uz": "3-shaxs."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "frames / author / the / issue / the",
+          "answer": "the author frames the issue"
+        },
+        {
+          "prompt": "concludes / piece / the / call / a / with",
+          "answer": "the piece concludes with a call"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "That cities must cut traffic, framing it as a matter of public health. Emotive language about children's lungs, plus some statistics. Yes, they concede the cost, rebut the objection and end with a call to action.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p04_b.zip",
+      "file": "C1_U17_L06_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Thesis?",
+        "options": [
+          "Add cars",
+          "Build malls",
+          "Cut traffic",
+          "Lower tax"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "traffic."
+      },
+      {
+        "q": "Frame?",
+        "options": [
+          "Sport",
+          "Luck",
+          "Fashion",
+          "Health"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "health."
+      },
+      {
+        "q": "Appeal?",
+        "options": [
+          "Emotive",
+          "Silent",
+          "Cold",
+          "Funny"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "emotive."
+      },
+      {
+        "q": "End?",
+        "options": [
+          "Quote",
+          "Call to action",
+          "Silence",
+          "Joke"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "call."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "The author frames the issue as a matter of justice.",
+        "uz": "Muallif masalani adolat masalasi sifatida ko'rsatadi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "What is the author's thesis?",
+      "The author frames ... as ...",
+      "The piece concedes ... but ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What is the thesis?",
+        "model_answer": "Cut traffic."
+      },
+      {
+        "q": "How is it framed?",
+        "model_answer": "As public health."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: analyse an op-ed"
+  },
+  "reading": {
+    "title": "Reading Opinion Critically",
+    "text_en": "An opinion piece is built to persuade. The reader should find the thesis, notice how the issue is framed, for example as justice, health or freedom, and identify the appeals to logic, emotion and credibility. Strong op-eds concede the strongest objection before rebutting it, and they close with a call to action. Implicit values, such as what the author treats as obviously important, deserve attention too. It is equally useful to ask what evidence the author omits and whether alternative perspectives receive fair treatment. A column that dismisses opponents as foolish usually persuades only those who already agree. By contrast, a piece that engages seriously with disagreement tends to leave readers better informed, even when they remain unconvinced.",
+    "text_uz": "Fikr maqolasi ishontirish uchun quriladi. O'quvchi tezisni topishi, masala qanday ko'rsatilganini, masalan adolat, sog'liq yoki erkinlik sifatida, payqashi va mantiq, hissiyot hamda ishonchlilikka murojaatlarni aniqlashi kerak. Kuchli maqolalar eng kuchli e'tirozni rad etishdan oldin tan oladi va harakatga chaqiriq bilan tugaydi. Yashirin qadriyatlar, ya'ni muallif nimani ravshan muhim deb hisoblashi, ham e'tiborga loyiq. Muallif qanday dalilni tushirib qoldirgani va muqobil nuqtai nazarlarga adolatli munosabat bildirilgan-bildirilmaganini so'rash ham xuddi shunday foydali. Raqiblarni ahmoq deb rad etadigan maqola odatda faqat allaqachon rozi bo'lganlarni ishontiradi. Aksincha, kelishmovchilik bilan jiddiy shug'ullanadigan maqola o'quvchilar ishonmasa ham ularni yaxshiroq xabardor qiladi.",
+    "key_vocabulary": [
+      "framed",
+      "strongest objection",
+      "implicit"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Reading opinion critically."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What is an opinion piece built to do?",
+        "answer": "Persuade."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What do strong op-eds do before rebutting?",
+        "answer": "Concede the strongest objection."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p11.zip",
+      "file": "C1_U17_L06_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 5 sentences analysing an op-ed.",
+    "model_answer": "The author frames the issue as a matter of public health. Emotive language appeals to the reader. The piece concedes the cost but rebuts the objection. It concludes with a call to action. An implicit value is the protection of children.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "The author frame the issue.",
+      "The piece conclude with a call."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U17_L06_MC1",
+        "q": "The author ___ the issue as health.",
+        "options": [
+          "framing",
+          "frame",
+          "frames",
+          "framed to"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "frames."
+      },
+      {
+        "id": "C1_U17_L06_MC2",
+        "q": "The piece ___ with a call to action.",
+        "options": [
+          "conclude",
+          "conclusion",
+          "concluding",
+          "concludes"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "concludes."
+      },
+      {
+        "id": "C1_U17_L06_MC3",
+        "q": "Emotive ___ appeals to readers.",
+        "options": [
+          "language",
+          "word",
+          "languages to",
+          "speak"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "language."
+      },
+      {
+        "id": "C1_U17_L06_MC4",
+        "q": "An ___ value is unstated.",
+        "options": [
+          "implicate",
+          "implicit",
+          "implicitly",
+          "implied to"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "implicit."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U17_L06_FB1",
+        "sentence": "The author ____ the issue. (frames)",
+        "answer": "frames",
+        "explanation_uz": "frames."
+      },
+      {
+        "id": "C1_U17_L06_FB2",
+        "sentence": "The piece ____ with a call. (concludes)",
+        "answer": "concludes",
+        "explanation_uz": "concludes."
+      },
+      {
+        "id": "C1_U17_L06_FB3",
+        "sentence": "An ____ value is unstated. (implicit)",
+        "answer": "implicit",
+        "explanation_uz": "implicit."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U17_L06_SB1",
+        "words": [
+          "The",
+          "author",
+          "frames",
+          "the",
+          "issue",
+          "."
+        ],
+        "answer": "The author frames the issue.",
+        "explanation_uz": "frame"
+      },
+      {
+        "id": "C1_U17_L06_SB2",
+        "words": [
+          "It",
+          "ends",
+          "with",
+          "a",
+          "call",
+          "to",
+          "action",
+          "."
+        ],
+        "answer": "It ends with a call to action.",
+        "explanation_uz": "call"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U17_L06_TR1",
+        "direction": "en-uz",
+        "source": "The author frames the issue as a matter of justice.",
+        "answer": "Muallif masalani adolat masalasi sifatida ko'rsatadi."
+      },
+      {
+        "id": "C1_U17_L06_TR2",
+        "direction": "uz-en",
+        "source": "Maqola harakatga chaqiriq bilan tugaydi.",
+        "answer": "The piece concludes with a call to action."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U17_L06_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U17_L06_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U17_L06_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "The author frames the issue as a matter of public health."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U17_L06_RP1",
+      "scenario": "Class",
+      "ai_role": "Teacher",
+      "learner_role": "You",
+      "goal": "Analyse an op-ed",
+      "useful_expressions": [
+        "frames",
+        "emotive",
+        "call to action"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "analytic"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U17_L06_RP2",
+      "scenario": "Class",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "the thesis is",
+        "the author concedes",
+        "implicit"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "engaged"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "op-ed",
+      "frame",
+      "advocate",
+      "rebut",
+      "call to action",
+      "implicit",
+      "urgent",
+      "compelling",
+      "emotive",
+      "injustice",
+      "overlook",
+      "persuasive"
+    ],
+    "main_grammar": "reading opinion pieces critically.",
+    "useful_expressions": [
+      "The author frames ... as ...",
+      "The piece concedes ... but ...",
+      "It ends with a call ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

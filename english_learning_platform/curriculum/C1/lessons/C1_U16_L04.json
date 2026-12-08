@@ -1,0 +1,761 @@
+{
+  "lesson_id": "C1_U16_L04",
+  "level": "C1",
+  "unit_id": "C1_U16",
+  "lesson_number": 4,
+  "title_en": "Evaluating Arguments",
+  "title_uz": "Dalillarni baholash",
+  "duration_minutes": 12,
+  "topic": "evaluating arguments and fallacies",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: evaluating arguments and fallacies",
+      "uz": "Grammatikani qo'llash: evaluating arguments and fallacies"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U16_L03"
+  ],
+  "communication_outcome": "You can talk and write about: evaluating arguments and fallacies.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U16_L04_V01",
+      "en": "premise",
+      "ipa": "/ˈpremɪs/",
+      "pronunciation_uz": "premis",
+      "uz": "asos",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "evaluating arguments and fallacies",
+      "example_en": "A false premise.",
+      "example_uz": "Noto'g'ri asos.",
+      "collocations": "a valid premise",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L04_V02",
+      "en": "fallacy",
+      "ipa": "/ˈfæləsi/",
+      "pronunciation_uz": "falesi",
+      "uz": "mantiqiy xato",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "evaluating arguments and fallacies",
+      "example_en": "A common fallacy.",
+      "example_uz": "Keng tarqalgan xato.",
+      "collocations": "logical fallacy",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L04_V03",
+      "en": "straw man",
+      "ipa": "/strɔː mæn/",
+      "pronunciation_uz": "stroo man",
+      "uz": "qarshi fikrni buzish",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "evaluating arguments and fallacies",
+      "example_en": "A straw man argument.",
+      "example_uz": "Qarshi fikrni buzuvchi dalil.",
+      "collocations": "attack a straw man",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L04_V04",
+      "en": "ad hominem",
+      "ipa": "/ˌæd ˈhɒmɪnem/",
+      "pronunciation_uz": "ed xominem",
+      "uz": "shaxsga hujum",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "evaluating arguments and fallacies",
+      "example_en": "An ad hominem attack.",
+      "example_uz": "Shaxsga hujum.",
+      "collocations": "ad hominem argument",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L04_V05",
+      "en": "slippery slope",
+      "ipa": "/ˈslɪpəri sləʊp/",
+      "pronunciation_uz": "slipperi sloup",
+      "uz": "sirpanchiq nishab",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "evaluating arguments and fallacies",
+      "example_en": "A slippery slope argument.",
+      "example_uz": "Sirpanchiq nishab dalili.",
+      "collocations": "slippery slope fallacy",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L04_V06",
+      "en": "bias",
+      "ipa": "/ˈbaɪəs/",
+      "pronunciation_uz": "bayes",
+      "uz": "tarafkashlik",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "evaluating arguments and fallacies",
+      "example_en": "Detect bias.",
+      "example_uz": "Tarafkashlikni aniqlang.",
+      "collocations": "inherent bias",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L04_V07",
+      "en": "representative",
+      "ipa": "/ˌreprɪˈzentətɪv/",
+      "pronunciation_uz": "reprizentetiv",
+      "uz": "vakillik qiluvchi",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "evaluating arguments and fallacies",
+      "example_en": "A representative sample.",
+      "example_uz": "Vakillik qiluvchi tanlama.",
+      "collocations": "fully representative",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L04_V08",
+      "en": "anecdotal",
+      "ipa": "/ˌænɪkˈdəʊtl/",
+      "pronunciation_uz": "anikdoutl",
+      "uz": "hikoyaviy",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "evaluating arguments and fallacies",
+      "example_en": "Anecdotal evidence.",
+      "example_uz": "Hikoyaviy dalil.",
+      "collocations": "merely anecdotal",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L04_V09",
+      "en": "valid",
+      "ipa": "/ˈvælɪd/",
+      "pronunciation_uz": "velid",
+      "uz": "asosli",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "evaluating arguments and fallacies",
+      "example_en": "A valid argument.",
+      "example_uz": "Asosli dalil.",
+      "collocations": "logically valid",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L04_V10",
+      "en": "assumption",
+      "ipa": "/əˈsʌmpʃn/",
+      "pronunciation_uz": "esampshn",
+      "uz": "faraz",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "evaluating arguments and fallacies",
+      "example_en": "A hidden assumption.",
+      "example_uz": "Yashirin faraz.",
+      "collocations": "challenge an assumption",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L04_V11",
+      "en": "refute",
+      "ipa": "/rɪˈfjuːt/",
+      "pronunciation_uz": "rifyuut",
+      "uz": "rad etmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "evaluating arguments and fallacies",
+      "example_en": "Refute a claim.",
+      "example_uz": "Da'voni rad etmoq.",
+      "collocations": "easily refute",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L04_V12",
+      "en": "sound",
+      "ipa": "/saʊnd/",
+      "pronunciation_uz": "saund",
+      "uz": "mustahkam",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "evaluating arguments and fallacies",
+      "example_en": "A sound argument.",
+      "example_uz": "Mustahkam dalil.",
+      "collocations": "logically sound",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A teacher analyses a flawed argument with students.",
+    "context_uz": "O'qituvchi talabalar bilan nuqsonli dalilni tahlil qiladi.",
+    "speakers": [
+      {
+        "name": "Teacher",
+        "role": "teacher"
+      },
+      {
+        "name": "Omar",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Teacher",
+        "en": "The speaker says: If we allow phones in class, soon no one will study.",
+        "uz": "So'zlovchi: Sinfda telefonga ruxsat bersak, tez orada hech kim o'qimaydi."
+      },
+      {
+        "line": 2,
+        "speaker": "Omar",
+        "en": "That sounds like a slippery slope.",
+        "uz": "Bu sirpanchiq nishabga o'xshaydi."
+      },
+      {
+        "line": 3,
+        "speaker": "Teacher",
+        "en": "Yes. The conclusion does not follow from the premise.",
+        "uz": "Ha. Xulosa asosdan kelib chiqmaydi."
+      },
+      {
+        "line": 4,
+        "speaker": "Omar",
+        "en": "And he attacks critics instead of their points, an ad hominem.",
+        "uz": "U tanqidchilarning fikriga emas, o'ziga hujum qiladi, ad hominem."
+      },
+      {
+        "line": 5,
+        "speaker": "Teacher",
+        "en": "Also note the evidence is merely anecdotal.",
+        "uz": "Dalil faqat hikoyaviy ekanini ham qayd eting."
+      },
+      {
+        "line": 6,
+        "speaker": "Omar",
+        "en": "So the argument rests on a weak assumption.",
+        "uz": "Demak, dalil zaif farazga tayanadi."
+      }
+    ],
+    "key_expressions": [
+      "The speaker says: If we allow phones in class, soon no one will study.",
+      "Yes. The conclusion does not follow from the premise.",
+      "Also note the evidence is merely anecdotal."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What fallacy first?",
+        "answer": "Slippery slope."
+      },
+      {
+        "q": "What is ad hominem?",
+        "answer": "Attacking critics."
+      },
+      {
+        "q": "What kind of evidence?",
+        "answer": "Anecdotal."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G668",
+      "pattern": "critical evaluation of arguments: premises and conclusions, validity, bias, logical fallacies (straw man, ad hominem, slippery slope, false dilemma), evidence quality",
+      "explanation_uz": "Argument: premise + conclusion. Baholash: dalil sifati, tarafkashlik, mantiqiy xatolar: straw man (qarshi fikrni buzish), ad hominem (shaxsga hujum), slippery slope, false dilemma. Iboralar: this does not follow, the argument rests on the assumption.",
+      "forms": {
+        "positive": "The argument rests on an unproven assumption.",
+        "negative": "The conclusion does not follow from the evidence.",
+        "question": "Is the example representative?"
+      },
+      "examples": [
+        {
+          "en": "The argument rests on an unproven assumption.",
+          "uz": "Dalil isbotlanmagan farazga tayanadi."
+        },
+        {
+          "en": "The conclusion does not follow from the premises.",
+          "uz": "Xulosa dalillardan kelib chiqmaydi."
+        },
+        {
+          "en": "This is a straw man fallacy.",
+          "uz": "Bu straw man xatosi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "The argument rest on assumption.",
+          "correct": "The argument rests on an assumption.",
+          "note_uz": "rests on an."
+        },
+        {
+          "incorrect": "It not follows.",
+          "correct": "It does not follow.",
+          "note_uz": "does."
+        },
+        {
+          "incorrect": "This is a straw man fallacy.",
+          "correct": "This is a straw man fallacy.",
+          "note_uz": "to'g'ri."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "rests / argument / the / assumption / on / an",
+          "answer": "the argument rests on an assumption"
+        },
+        {
+          "prompt": "follow / not / does / conclusion / the",
+          "answer": "the conclusion does not follow"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "That sounds like a slippery slope. And he attacks critics instead of their points, an ad hominem. So the argument rests on a weak assumption.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p04_b.zip",
+      "file": "C1_U16_L04_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "First?",
+        "options": [
+          "Straw man",
+          "Fact",
+          "Slippery slope",
+          "Quote"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "slope."
+      },
+      {
+        "q": "Second?",
+        "options": [
+          "Map",
+          "Data",
+          "Proof",
+          "Ad hominem"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "ad hominem."
+      },
+      {
+        "q": "Evidence?",
+        "options": [
+          "Anecdotal",
+          "Large",
+          "Random",
+          "Strong"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "anecdotal."
+      },
+      {
+        "q": "Result?",
+        "options": [
+          "Perfect",
+          "Weak argument",
+          "Silent",
+          "Long"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "weak."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "The argument rests on an unproven assumption.",
+        "uz": "Dalil isbotlanmagan farazga tayanadi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "The speaker says: If we allow phones in class, soon no one will study.",
+      "The conclusion does not follow.",
+      "The argument rests on ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What fallacy first?",
+        "model_answer": "Slippery slope."
+      },
+      {
+        "q": "What is ad hominem?",
+        "model_answer": "Attacking critics."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: evaluate an argument"
+  },
+  "reading": {
+    "title": "Testing an Argument",
+    "text_en": "To evaluate an argument, a critic first separates premises from conclusion and asks whether the conclusion follows. The next question is the quality of evidence: is it representative, current and free of bias, or merely anecdotal? Finally the critic checks for fallacies such as the straw man, which distorts an opposing view, the ad hominem, which attacks the person, and the slippery slope, which predicts disaster without proof. Having examined the evidence and the reasoning, the critic then weighs whether the conclusion genuinely follows from the premises. A claim may be supported by accurate facts yet still rest on a flawed inference, which is why careful readers evaluate both stages separately before reaching a judgement of their own.",
+    "text_uz": "Dalilni baholash uchun tanqidchi avval asoslarni xulosadan ajratadi va xulosa kelib chiqadimi, deb so'raydi. Keyingi savol dalil sifati: u vakillik qiladimi, yangimi va tarafkashlikdan xolimi yoki shunchaki hikoyaviymi? Nihoyat, tanqidchi mantiqiy xatolarni tekshiradi: straw man qarshi fikrni buzadi, ad hominem shaxsga hujum qiladi, slippery slope esa isbotsiz falokatni bashorat qiladi. Dalillar va mulohazani ko'rib chiqqach, tanqidchi xulosa haqiqatan ham shartlardan kelib chiqadimi yoki yo'qligini tortib ko'radi. Da'vo to'g'ri faktlar bilan qo'llab-quvvatlanishi, ammo baribir xato xulosaga tayanishi mumkin, shuning uchun ehtiyotkor o'quvchilar o'z hukmiga kelishdan oldin ikkala bosqichni alohida baholaydi.",
+    "key_vocabulary": [
+      "separates",
+      "distorts",
+      "disaster"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Testing an argument."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does a critic separate first?",
+        "answer": "Premises from conclusion."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What does the straw man do?",
+        "answer": "Distorts an opposing view."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p10.zip",
+      "file": "C1_U16_L04_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 5 sentences evaluating a weak argument.",
+    "model_answer": "The conclusion does not follow from the premise. The argument rests on an unproven assumption. The evidence is merely anecdotal. This is a slippery slope fallacy. The speaker attacks critics, which is ad hominem.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "The argument rest on assumption.",
+      "It not follows."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U16_L04_MC1",
+        "q": "The conclusion does not ___.",
+        "options": [
+          "following",
+          "followed",
+          "follow",
+          "follows"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "does not follow."
+      },
+      {
+        "id": "C1_U16_L04_MC2",
+        "q": "The argument ___ on an assumption.",
+        "options": [
+          "resting",
+          "rest",
+          "rests to",
+          "rests"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "rests."
+      },
+      {
+        "id": "C1_U16_L04_MC3",
+        "q": "The evidence is ___ anecdotal.",
+        "options": [
+          "merely",
+          "merest",
+          "mere",
+          "merity"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "merely."
+      },
+      {
+        "id": "C1_U16_L04_MC4",
+        "q": "This is an ad ___ attack.",
+        "options": [
+          "homo",
+          "hominem",
+          "homing",
+          "human"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "hominem."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U16_L04_FB1",
+        "sentence": "The conclusion does not ____. (follow)",
+        "answer": "follow",
+        "explanation_uz": "follow."
+      },
+      {
+        "id": "C1_U16_L04_FB2",
+        "sentence": "The argument ____ on an assumption. (rests)",
+        "answer": "rests",
+        "explanation_uz": "rests."
+      },
+      {
+        "id": "C1_U16_L04_FB3",
+        "sentence": "The evidence is ____ anecdotal. (merely)",
+        "answer": "merely",
+        "explanation_uz": "merely."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U16_L04_SB1",
+        "words": [
+          "The",
+          "conclusion",
+          "does",
+          "not",
+          "follow",
+          "."
+        ],
+        "answer": "The conclusion does not follow.",
+        "explanation_uz": "validity"
+      },
+      {
+        "id": "C1_U16_L04_SB2",
+        "words": [
+          "The",
+          "argument",
+          "rests",
+          "on",
+          "an",
+          "assumption",
+          "."
+        ],
+        "answer": "The argument rests on an assumption.",
+        "explanation_uz": "premise"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U16_L04_TR1",
+        "direction": "en-uz",
+        "source": "The conclusion does not follow from the premises.",
+        "answer": "Xulosa dalillardan kelib chiqmaydi."
+      },
+      {
+        "id": "C1_U16_L04_TR2",
+        "direction": "uz-en",
+        "source": "Dalil isbotlanmagan farazga tayanadi.",
+        "answer": "The argument rests on an unproven assumption."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U16_L04_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U16_L04_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U16_L04_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "The conclusion does not follow from the premise."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U16_L04_RP1",
+      "scenario": "Class",
+      "ai_role": "Teacher",
+      "learner_role": "You",
+      "goal": "Analyse an argument",
+      "useful_expressions": [
+        "premise",
+        "fallacy",
+        "anecdotal"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "analytic"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U16_L04_RP2",
+      "scenario": "Class",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I notice",
+        "this does not follow",
+        "a slippery slope"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "critical"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "premise",
+      "fallacy",
+      "straw man",
+      "ad hominem",
+      "slippery slope",
+      "bias",
+      "representative",
+      "anecdotal",
+      "valid",
+      "assumption",
+      "refute",
+      "sound"
+    ],
+    "main_grammar": "evaluating arguments.",
+    "useful_expressions": [
+      "The conclusion does not follow.",
+      "The argument rests on ...",
+      "This is a ... fallacy."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

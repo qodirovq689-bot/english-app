@@ -1,0 +1,792 @@
+{
+  "lesson_id": "B2_U04_L06",
+  "level": "B2",
+  "unit_id": "B2_U04",
+  "lesson_number": 6,
+  "title_en": "What If I Had Read the Contract?",
+  "title_uz": "Shartnomani o'qiganimda-chi?",
+  "duration_minutes": 12,
+  "topic": "Reading: a lawyer's advice",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: reading: a lawyer's advice",
+      "uz": "Grammatikani qo'llash: reading: a lawyer's advice"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B2 skills",
+      "uz": "B2 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B2_U04_L05"
+  ],
+  "communication_outcome": "You can talk and write about: reading: a lawyer's advice.",
+  "vocabulary": [
+    {
+      "vocab_id": "B2_U04_L06_V01",
+      "en": "lawyer",
+      "ipa": "/ˈlɔːjə/",
+      "pronunciation_uz": "looye",
+      "uz": "huquqshunos",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "Reading: a lawyer's advice",
+      "example_en": "I consulted a lawyer.",
+      "example_uz": "Huquqshunos bilan maslahatlashdim.",
+      "collocations": "hire a lawyer",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U04_L06_V02",
+      "en": "sign",
+      "ipa": "/saɪn/",
+      "pronunciation_uz": "sayn",
+      "uz": "imzolamoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "Reading: a lawyer's advice",
+      "example_en": "Don't sign yet.",
+      "example_uz": "Hali imzolamang.",
+      "collocations": "sign a contract",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U04_L06_V03",
+      "en": "debt",
+      "ipa": "/det/",
+      "pronunciation_uz": "det",
+      "uz": "qarz",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "Reading: a lawyer's advice",
+      "example_en": "He is in debt.",
+      "example_uz": "U qarzda.",
+      "collocations": "get into debt",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U04_L06_V04",
+      "en": "interest",
+      "ipa": "/ˈɪntrəst/",
+      "pronunciation_uz": "intrest",
+      "uz": "foiz",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "Reading: a lawyer's advice",
+      "example_en": "High interest.",
+      "example_uz": "Yuqori foiz.",
+      "collocations": "interest rate",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U04_L06_V05",
+      "en": "liable",
+      "ipa": "/ˈlaɪəbl/",
+      "pronunciation_uz": "layebl",
+      "uz": "mas'ul",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "Reading: a lawyer's advice",
+      "example_en": "You are liable.",
+      "example_uz": "Siz mas'ulsiz.",
+      "collocations": "legally liable",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U04_L06_V06",
+      "en": "binding",
+      "ipa": "/ˈbaɪndɪŋ/",
+      "pronunciation_uz": "bayndig",
+      "uz": "majburiy",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "Reading: a lawyer's advice",
+      "example_en": "A binding agreement.",
+      "example_uz": "Majburiy kelishuv.",
+      "collocations": "legally binding",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U04_L06_V07",
+      "en": "dispute",
+      "ipa": "/dɪˈspjuːt/",
+      "pronunciation_uz": "dispyuut",
+      "uz": "nizo",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "Reading: a lawyer's advice",
+      "example_en": "A legal dispute.",
+      "example_uz": "Huquqiy nizo.",
+      "collocations": "settle a dispute",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U04_L06_V08",
+      "en": "small print",
+      "ipa": "/smɔːl prɪnt/",
+      "pronunciation_uz": "smool print",
+      "uz": "mayda harflar",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "Reading: a lawyer's advice",
+      "example_en": "Read the small print.",
+      "example_uz": "Mayda harflarni o'qing.",
+      "collocations": "the small print",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U04_L06_V09",
+      "en": "terminate",
+      "ipa": "/ˈtɜːmɪneɪt/",
+      "pronunciation_uz": "temineyt",
+      "uz": "tugatmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "Reading: a lawyer's advice",
+      "example_en": "Terminate the contract.",
+      "example_uz": "Shartnomani tugating.",
+      "collocations": "terminate an agreement",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U04_L06_V10",
+      "en": "fee",
+      "ipa": "/fiː/",
+      "pronunciation_uz": "fii",
+      "uz": "haq",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "Reading: a lawyer's advice",
+      "example_en": "A hidden fee.",
+      "example_uz": "Yashirin haq.",
+      "collocations": "charge a fee",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U04_L06_V11",
+      "en": "hidden",
+      "ipa": "/ˈhɪdn/",
+      "pronunciation_uz": "hidn",
+      "uz": "yashirin",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "Reading: a lawyer's advice",
+      "example_en": "Hidden costs.",
+      "example_uz": "Yashirin xarajatlar.",
+      "collocations": "hidden charges",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U04_L06_V12",
+      "en": "obligation",
+      "ipa": "/ˌɒblɪˈɡeɪʃn/",
+      "pronunciation_uz": "obligeyshn",
+      "uz": "majburiyat",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "Reading: a lawyer's advice",
+      "example_en": "A legal obligation.",
+      "example_uz": "Huquqiy majburiyat.",
+      "collocations": "be under an obligation",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U04_L06_V13",
+      "en": "consult",
+      "ipa": "/kənˈsʌlt/",
+      "pronunciation_uz": "kensalt",
+      "uz": "maslahatlashmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "Reading: a lawyer's advice",
+      "example_en": "Consult a lawyer.",
+      "example_uz": "Huquqshunos bilan maslahatlashing.",
+      "collocations": "consult an expert",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U04_L06_V14",
+      "en": "thoroughly",
+      "ipa": "/ˈθʌrəli/",
+      "pronunciation_uz": "tharəli",
+      "uz": "sinchiklab",
+      "part_of_speech": "adverb",
+      "level": "B2",
+      "topic": "Reading: a lawyer's advice",
+      "example_en": "Read it thoroughly.",
+      "example_uz": "Uni sinchiklab o'qing.",
+      "collocations": "check thoroughly",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A client consults a lawyer.",
+    "context_uz": "Mijoz huquqshunos bilan maslahatlashadi.",
+    "speakers": [
+      {
+        "name": "Client",
+        "role": "client"
+      },
+      {
+        "name": "Lawyer",
+        "role": "lawyer"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Client",
+        "en": "I signed a loan contract last year. Had I read it properly, I wouldn't be paying such high fees now.",
+        "uz": "O'tgan yili qarz shartnomasini imzoladim. Yaxshilab o'qiganimda, hozir bunchalik yuqori haq to'lamasdim."
+      },
+      {
+        "line": 2,
+        "speaker": "Lawyer",
+        "en": "It's a common problem. Unless you read the small print, you may agree to hidden charges.",
+        "uz": "Bu keng tarqalgan muammo. Mayda harflarni o'qimasangiz, yashirin to'lovlarga rozi bo'lishingiz mumkin."
+      },
+      {
+        "line": 3,
+        "speaker": "Client",
+        "en": "Can I terminate it now?",
+        "uz": "Uni hozir tugata olamanmi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Lawyer",
+        "en": "Possibly, provided that there's a termination clause. Should you wish, I can check it thoroughly.",
+        "uz": "Ehtimol, tugatish bandi bo'lsa. Xohlasangiz, uni sinchiklab tekshirib chiqaman."
+      },
+      {
+        "line": 5,
+        "speaker": "Client",
+        "en": "If I had consulted you earlier, I would be in a better position today.",
+        "uz": "Sizga ertaroq murojaat qilganimda, bugun yaxshiroq ahvolda bo'lardim."
+      },
+      {
+        "line": 6,
+        "speaker": "Lawyer",
+        "en": "Perhaps. But as long as you act now, we can limit the damage.",
+        "uz": "Balki. Lekin hozir harakat qilsangiz, zararni cheklashimiz mumkin."
+      }
+    ],
+    "key_expressions": [
+      "Had I read it properly, I wouldn't be paying such high fees.",
+      "Unless you read the small print, you may agree to hidden charges.",
+      "As long as you act now, we can limit the damage."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What did the client sign?",
+        "answer": "A loan contract."
+      },
+      {
+        "q": "What are hidden?",
+        "answer": "Charges."
+      },
+      {
+        "q": "What can the lawyer check?",
+        "answer": "The termination clause."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B2_G382",
+      "pattern": "reading: mixed and inverted conditionals in legal and advisory text",
+      "explanation_uz": "Takrorlash: mixed conditionals, unless / provided that / as long as, inversion (Had I..., Should you...), second/third conditional in advice. Matn: maslahatchi huquqshunosning ogohlantirishi.",
+      "forms": {
+        "positive": "Had I read it, I wouldn't be in debt now.",
+        "negative": "Unless you read it, you may be liable.",
+        "question": "Should you need advice, whom would you ask?"
+      },
+      "examples": [
+        {
+          "en": "Had I read it, I wouldn't be in debt now.",
+          "uz": "O'qiganimda, hozir qarzda bo'lmasdim."
+        },
+        {
+          "en": "Provided that you read it, you're protected.",
+          "uz": "O'qisangiz, himoyalangansiz."
+        },
+        {
+          "en": "Should a dispute arise, keep records.",
+          "uz": "Nizo chiqsa, yozuvlarni saqlang."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Had I read it, I wouldn't have been in debt now.",
+          "correct": "Had I read it, I wouldn't be in debt now.",
+          "note_uz": "mixed."
+        },
+        {
+          "incorrect": "Unless you don't read, ...",
+          "correct": "Unless you read, ...",
+          "note_uz": "unless + ijobiy."
+        },
+        {
+          "incorrect": "Should a dispute will arise, ...",
+          "correct": "Should a dispute arise, ...",
+          "note_uz": "V1."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "read / had / I / it",
+          "answer": "Had I read it"
+        },
+        {
+          "prompt": "arise / should / dispute / a",
+          "answer": "Should a dispute arise"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Had I read the contract, I wouldn't be in debt. B: Should you need help, call a lawyer. A: Unless I act now, it will get worse. B: As long as you start today, it's manageable.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B2_audio_p01_c.zip",
+      "file": "B2_U04_L06_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "A is?",
+        "options": [
+          "In debt",
+          "Rich",
+          "Lost",
+          "Ill"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "debt."
+      },
+      {
+        "q": "B suggests?",
+        "options": [
+          "Wait",
+          "Call a lawyer",
+          "Run",
+          "Ignore"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "lawyer."
+      },
+      {
+        "q": "When?",
+        "options": [
+          "Never",
+          "Next year",
+          "Today",
+          "Later"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "today."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Had I read it, I wouldn't be in debt now.",
+        "uz": "O'qiganimda, hozir qarzda bo'lmasdim."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "I signed a loan contract last year. Had I read it properly, I wouldn't be paying such high fees now.",
+      "Had I read it, ...",
+      "Unless you read ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What did the client sign?",
+        "model_answer": "A loan contract."
+      },
+      {
+        "q": "What are hidden?",
+        "model_answer": "Charges."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: read and discuss legal advice"
+  },
+  "reading": {
+    "title": "Read Before You Sign",
+    "text_en": "Every year thousands of people sign contracts they have not read. Had they read the small print, many would not be paying hidden fees today. Lawyers advise that you should never sign unless you understand every clause. Provided that you ask questions and take your time, you are far less likely to face disputes. Should a problem arise, keep all documents and consult an expert at once. A little caution beforehand is cheaper than a long legal battle. It is also worth remembering that a verbal promise rarely carries the same weight as a written one. Had the customers insisted on getting every agreement in writing, far fewer disputes would have reached the courts.",
+    "text_uz": "Har yili minglab odamlar o'qimagan shartnomalarni imzolaydi. Mayda harflarni o'qiganlarida, ko'pchiligi bugun yashirin haqlar to'lamasdi. Huquqshunoslar har bir bandni tushunmaguningizcha hech qachon imzolamaslikni maslahat beradi. Savol berib, shoshilmasangiz, nizolarga duch kelish ehtimoli ancha kam. Muammo chiqsa, barcha hujjatlarni saqlang va zudlik bilan mutaxassis bilan maslahatlashing. Oldindan ozgina ehtiyotkorlik uzoq sud kurashidan arzonroq. Shuni ham unutmaslik kerakki, og'zaki va'da kamdan-kam hollarda yozma va'dadek og'irlikka ega bo'ladi. Mijozlar har bir kelishuvni yozma shaklda olishni talab qilganida, sudga ancha kam nizo yetib borardi.",
+    "key_vocabulary": [
+      "clause",
+      "caution",
+      "battle"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Contracts."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What should you not do unless you understand?",
+        "answer": "Sign."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What should you keep if a problem arises?",
+        "answer": "All documents."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B2_reading_v2_p03.zip",
+      "file": "B2_U04_L06_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write a six-sentence warning about contracts using inversion and unless/provided that.",
+    "model_answer": "Had I read the contract, I would not be paying extra now. Unless you read it, you may be liable. Provided that you ask questions, you will be safe. Should a problem arise, consult a lawyer. Were I you, I would never sign in a hurry. A little caution saves money.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "Had I read it, I wouldn't have been in debt now.",
+      "Unless you don't read, ..."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B2_U04_L06_MC1",
+        "q": "___ I read it, I wouldn't be in debt now.",
+        "options": [
+          "Had",
+          "Were",
+          "If had",
+          "Should"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "had."
+      },
+      {
+        "id": "B2_U04_L06_MC2",
+        "q": "___ you read it, you may be liable.",
+        "options": [
+          "Case",
+          "Unless",
+          "If not",
+          "Provided"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "unless."
+      },
+      {
+        "id": "B2_U04_L06_MC3",
+        "q": "Should a dispute ___, call a lawyer.",
+        "options": [
+          "arising",
+          "arose",
+          "arise",
+          "arises"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "arise."
+      },
+      {
+        "id": "B2_U04_L06_MC4",
+        "q": "As long as you act now, we ___ limit the damage.",
+        "options": [
+          "would have",
+          "did",
+          "could have",
+          "can"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "can."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B2_U04_L06_FB1",
+        "sentence": "____ I read it, I'd not be in debt.",
+        "answer": "Had",
+        "explanation_uz": "Had."
+      },
+      {
+        "id": "B2_U04_L06_FB2",
+        "sentence": "____ you read it, you may be liable.",
+        "answer": "Unless",
+        "explanation_uz": "Unless."
+      },
+      {
+        "id": "B2_U04_L06_FB3",
+        "sentence": "Should a dispute ____, call me.",
+        "answer": "arise",
+        "explanation_uz": "arise."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B2_U04_L06_SB1",
+        "words": [
+          "Had",
+          "I",
+          "read",
+          "it",
+          ",",
+          "I",
+          "wouldn't",
+          "be",
+          "in",
+          "debt",
+          "."
+        ],
+        "answer": "Had I read it, I wouldn't be in debt.",
+        "explanation_uz": "inversion"
+      },
+      {
+        "id": "B2_U04_L06_SB2",
+        "words": [
+          "Unless",
+          "you",
+          "read",
+          "it",
+          ",",
+          "you",
+          "may",
+          "be",
+          "liable",
+          "."
+        ],
+        "answer": "Unless you read it, you may be liable.",
+        "explanation_uz": "unless"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B2_U04_L06_TR1",
+        "direction": "en-uz",
+        "source": "Read the small print.",
+        "answer": "Mayda harflarni o'qing."
+      },
+      {
+        "id": "B2_U04_L06_TR2",
+        "direction": "uz-en",
+        "source": "Nizo chiqsa, huquqshunos bilan maslahatlashing.",
+        "answer": "Should a dispute arise, consult a lawyer."
+      }
+    ],
+    "listening_task": {
+      "id": "B2_U04_L06_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B2_U04_L06_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B2_U04_L06_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Had I read the contract, I would not be paying extra now."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B2_U04_L06_RP1",
+      "scenario": "Law firm",
+      "ai_role": "Lawyer",
+      "learner_role": "You",
+      "goal": "Advise a client",
+      "useful_expressions": [
+        "Had you ...",
+        "Unless you ...",
+        "Should ... arise"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "legal advice"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B2_U04_L06_RP2",
+      "scenario": "Office",
+      "ai_role": "Colleague",
+      "learner_role": "You",
+      "goal": "Warn about contracts",
+      "useful_expressions": [
+        "provided that ...",
+        "as long as ...",
+        "If I were you, ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "warning"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "lawyer",
+      "sign",
+      "debt",
+      "interest",
+      "liable",
+      "binding",
+      "dispute",
+      "small print",
+      "terminate",
+      "fee",
+      "hidden",
+      "obligation",
+      "consult",
+      "thoroughly"
+    ],
+    "main_grammar": "Reading about contracts and conditionals.",
+    "useful_expressions": [
+      "Had I read it, ...",
+      "Unless you read ...",
+      "Should a dispute arise, ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

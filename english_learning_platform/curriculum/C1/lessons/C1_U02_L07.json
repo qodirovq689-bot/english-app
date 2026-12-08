@@ -1,0 +1,791 @@
+{
+  "lesson_id": "C1_U02_L07",
+  "level": "C1",
+  "unit_id": "C1_U02",
+  "lesson_number": 7,
+  "title_en": "Irony and Tone",
+  "title_uz": "Ironiya va ohang",
+  "duration_minutes": 12,
+  "topic": "irony, understatement and tone",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: irony, understatement and tone",
+      "uz": "Grammatikani qo'llash: irony, understatement and tone"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U02_L06"
+  ],
+  "communication_outcome": "You can talk and write about: irony, understatement and tone.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U02_L07_V01",
+      "en": "irony",
+      "ipa": "/ˈaɪrəni/",
+      "pronunciation_uz": "ayreni",
+      "uz": "ironiya",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "irony, understatement and tone",
+      "example_en": "Dramatic irony.",
+      "example_uz": "Dramatik ironiya.",
+      "collocations": "bitter irony",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U02_L07_V02",
+      "en": "sarcasm",
+      "ipa": "/ˈsɑːkæzəm/",
+      "pronunciation_uz": "saakezm",
+      "uz": "kinoya",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "irony, understatement and tone",
+      "example_en": "Heavy sarcasm.",
+      "example_uz": "Kuchli kinoya.",
+      "collocations": "biting sarcasm",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U02_L07_V03",
+      "en": "hyperbole",
+      "ipa": "/haɪˈpɜːbəli/",
+      "pronunciation_uz": "haypeebeli",
+      "uz": "bo'rttirish",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "irony, understatement and tone",
+      "example_en": "Pure hyperbole.",
+      "example_uz": "Sof bo'rttirish.",
+      "collocations": "sheer hyperbole",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U02_L07_V04",
+      "en": "litotes",
+      "ipa": "/laɪˈtəʊtiːz/",
+      "pronunciation_uz": "laytouttiz",
+      "uz": "litota",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "irony, understatement and tone",
+      "example_en": "'Not bad' is litotes.",
+      "example_uz": "'Not bad' — litota.",
+      "collocations": "use litotes",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U02_L07_V05",
+      "en": "deadpan",
+      "ipa": "/ˈdedpæn/",
+      "pronunciation_uz": "dedpen",
+      "uz": "befarq ohangda",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "irony, understatement and tone",
+      "example_en": "Deadpan humour.",
+      "example_uz": "Befarq hazil.",
+      "collocations": "deadpan delivery",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U02_L07_V06",
+      "en": "tongue-in-cheek",
+      "ipa": "/ˌtʌŋ ɪn ˈtʃiːk/",
+      "pronunciation_uz": "tang in chiik",
+      "uz": "hazil aralash",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "irony, understatement and tone",
+      "example_en": "A tongue-in-cheek remark.",
+      "example_uz": "Hazil aralash gap.",
+      "collocations": "entirely tongue-in-cheek",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U02_L07_V07",
+      "en": "wry",
+      "ipa": "/raɪ/",
+      "pronunciation_uz": "ray",
+      "uz": "kinoyali",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "irony, understatement and tone",
+      "example_en": "A wry smile.",
+      "example_uz": "Kinoyali tabassum.",
+      "collocations": "wry humour",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U02_L07_V08",
+      "en": "scathing",
+      "ipa": "/ˈskeɪðɪŋ/",
+      "pronunciation_uz": "skeydhing",
+      "uz": "qattiq tanqid",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "irony, understatement and tone",
+      "example_en": "A scathing review.",
+      "example_uz": "Qattiq tanqidiy taqriz.",
+      "collocations": "scathing criticism",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U02_L07_V09",
+      "en": "dry",
+      "ipa": "/draɪ/",
+      "pronunciation_uz": "dray",
+      "uz": "quruq (hazil)",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "irony, understatement and tone",
+      "example_en": "Dry wit.",
+      "example_uz": "Quruq zakovat.",
+      "collocations": "dry sense of humour",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U02_L07_V10",
+      "en": "sincere",
+      "ipa": "/sɪnˈsɪə/",
+      "pronunciation_uz": "sinsiye",
+      "uz": "samimiy",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "irony, understatement and tone",
+      "example_en": "A sincere apology.",
+      "example_uz": "Samimiy uzr.",
+      "collocations": "genuinely sincere",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U02_L07_V11",
+      "en": "mock",
+      "ipa": "/mɒk/",
+      "pronunciation_uz": "mok",
+      "uz": "mazaq qilmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "irony, understatement and tone",
+      "example_en": "Mock their efforts.",
+      "example_uz": "Ularning harakatini mazaq qiling.",
+      "collocations": "mock openly",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U02_L07_V12",
+      "en": "convey",
+      "ipa": "/kənˈveɪ/",
+      "pronunciation_uz": "kenvey",
+      "uz": "yetkazmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "irony, understatement and tone",
+      "example_en": "Convey attitude.",
+      "example_uz": "Munosabatni yetkazing.",
+      "collocations": "convey meaning",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U02_L07_V13",
+      "en": "attitude",
+      "ipa": "/ˈætɪtjuːd/",
+      "pronunciation_uz": "etityuud",
+      "uz": "munosabat",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "irony, understatement and tone",
+      "example_en": "The speaker's attitude.",
+      "example_uz": "Gapiruvchining munosabati.",
+      "collocations": "negative attitude",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U02_L07_V14",
+      "en": "literal",
+      "ipa": "/ˈlɪtərəl/",
+      "pronunciation_uz": "literel",
+      "uz": "so'zma-so'z",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "irony, understatement and tone",
+      "example_en": "A literal reading.",
+      "example_uz": "So'zma-so'z o'qish.",
+      "collocations": "literal meaning",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Friends joke after a disastrous event.",
+    "context_uz": "Do'stlar falokatli tadbirdan so'ng hazillashadi.",
+    "speakers": [
+      {
+        "name": "Beth",
+        "role": "friend"
+      },
+      {
+        "name": "Cal",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Beth",
+        "en": "Well, that went brilliantly, didn't it?",
+        "uz": "Ha, bu a'lo ketdi, shunday emasmi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Cal",
+        "en": "Don't be sarcastic. Although it was a bit of a problem that the stage collapsed.",
+        "uz": "Kinoya qilmang. Garchi sahna qulagani ozgina muammo bo'lsa-da."
+      },
+      {
+        "line": 3,
+        "speaker": "Beth",
+        "en": "A bit of a problem? We lost the whole stage!",
+        "uz": "Ozgina muammo? Butun sahnani yo'qotdik!"
+      },
+      {
+        "line": 4,
+        "speaker": "Cal",
+        "en": "Understatement is how I cope.",
+        "uz": "Kamsitib aytish — men shunday kurashaman."
+      },
+      {
+        "line": 5,
+        "speaker": "Beth",
+        "en": "I've told you a million times to check the supports.",
+        "uz": "Tayanchlarni tekshiring deb sizga million marta aytdim."
+      },
+      {
+        "line": 6,
+        "speaker": "Cal",
+        "en": "Hyperbole, surely. But I'm not exactly thrilled with myself.",
+        "uz": "Albatta bo'rttirish. Lekin o'zimdan unchalik mamnun emasman."
+      }
+    ],
+    "key_expressions": [
+      "Well, that went brilliantly, didn't it?",
+      "A bit of a problem? We lost the whole stage!",
+      "I've told you a million times to check the supports."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is Beth's first remark?",
+        "answer": "Sarcasm."
+      },
+      {
+        "q": "What did Cal understate?",
+        "answer": "A collapsed stage."
+      },
+      {
+        "q": "What is 'a million times'?",
+        "answer": "Hyperbole."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G559",
+      "pattern": "irony, sarcasm, understatement, hyperbole and litotes; recognising speaker attitude",
+      "explanation_uz": "Ironiya: aytilgan narsa aksini bildiradi (What a lovely day! — yomg'irda). Sarcasm: achchiq kinoya. Understatement: kamsitish (a bit of a problem = katta muammo). Hyperbole: bo'rttirish (I've told you a million times). Litotes: not bad = juda yaxshi.",
+      "forms": {
+        "positive": "It was not a bad performance.",
+        "negative": "I am not exactly thrilled.",
+        "question": "Is she being ironic?"
+      },
+      "examples": [
+        {
+          "en": "It wasn't a bad performance at all.",
+          "uz": "Bu umuman yomon chiqish emas edi."
+        },
+        {
+          "en": "Well, that went brilliantly, didn't it?",
+          "uz": "Ha, bu a'lo ketdi, shunday emasmi?"
+        },
+        {
+          "en": "We have a slight problem; the roof has collapsed.",
+          "uz": "Bizda ozgina muammo bor; tom qulagan."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "It's not a bad, so it's terrible.",
+          "correct": "'Not bad' often means quite good.",
+          "note_uz": "litotes."
+        },
+        {
+          "incorrect": "I'm exact thrilled.",
+          "correct": "I'm not exactly thrilled.",
+          "note_uz": "not exactly."
+        },
+        {
+          "incorrect": "He is ironic person.",
+          "correct": "He is being ironic.",
+          "note_uz": "being."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "exactly / thrilled / not / i'm",
+          "answer": "i'm not exactly thrilled"
+        },
+        {
+          "prompt": "brilliantly / that / went",
+          "answer": "that went brilliantly"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Don't be sarcastic. Although it was a bit of a problem that the stage collapsed. Understatement is how I cope. Hyperbole, surely. But I'm not exactly thrilled with myself.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p01_b.zip",
+      "file": "C1_U02_L07_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Beth's tone?",
+        "options": [
+          "Sincere",
+          "Sarcastic",
+          "Shy",
+          "Formal"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "sarcasm."
+      },
+      {
+        "q": "Cal's phrase?",
+        "options": [
+          "Song",
+          "Joke",
+          "A bit of a problem",
+          "Disaster"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "understatement."
+      },
+      {
+        "q": "A million times?",
+        "options": [
+          "Fact",
+          "Litotes",
+          "Rhyme",
+          "Hyperbole"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "hyperbole."
+      },
+      {
+        "q": "Cal feels?",
+        "options": [
+          "Not thrilled",
+          "Angry",
+          "Delighted",
+          "Proud"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "not thrilled."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "It wasn't a bad performance at all.",
+        "uz": "Bu umuman yomon chiqish emas edi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Well, that went brilliantly, didn't it?",
+      "That went brilliantly.",
+      "a bit of a problem"
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What is Beth's first remark?",
+        "model_answer": "Sarcasm."
+      },
+      {
+        "q": "What did Cal understate?",
+        "model_answer": "A collapsed stage."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: read and use tone"
+  },
+  "reading": {
+    "title": "Reading Tone",
+    "text_en": "Understanding what a speaker means often requires looking beyond literal words. Irony says one thing and intends the opposite, whereas sarcasm adds a bitter edge to that opposition. Understatement and litotes minimise, so that not bad may in fact signal approval, while hyperbole exaggerates for effect. In writing, tone is conveyed through context and word choice; in speech, intonation and deadpan delivery help. Misjudging tone can make communication founder, particularly across cultures. Context, intonation and shared knowledge therefore matter as much as vocabulary, and a listener who ignores them risks misreading the speaker's real attitude entirely. Attentive readers learn to notice such signals, even in writing, where tone must be inferred from word choice alone.",
+    "text_uz": "Gapiruvchi nimani nazarda tutayotganini tushunish ko'pincha so'zma-so'z ma'nodan tashqariga qarashni talab qiladi. Ironiya bir narsani aytib, aksini nazarda tutadi, sarkazm esa bu qarama-qarshilikka achchiq tus beradi. Understatement va litotes kamsitadi, shuning uchun not bad aslida maqtovni bildirishi mumkin, giperbola esa ta'sir uchun bo'rttiradi. Yozuvda ohang kontekst va so'z tanlovi orqali, nutqda esa intonatsiya va befarq ifoda orqali yetkaziladi. Ohangni noto'g'ri baholash, ayniqsa madaniyatlar aro, muloqotni izdan chiqarishi mumkin. Shuning uchun kontekst, intonatsiya va umumiy bilim lug'at kabi muhim va ularni e'tiborsiz qoldirgan tinglovchi so'zlovchining haqiqiy munosabatini butunlay noto'g'ri tushunish xavfiga duch keladi. Diqqatli o'quvchilar bunday signallarni hatto yozuvda ham, ohang faqat so'z tanlovidan anglashilishi kerak bo'lganda ham, payqashni o'rganadi.",
+    "key_vocabulary": [
+      "literal",
+      "bitter edge",
+      "founder"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Reading tone."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does irony do?",
+        "answer": "Says one thing, means the opposite."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What can 'not bad' signal?",
+        "answer": "Approval."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p02.zip",
+      "file": "C1_U02_L07_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 5 sentences, each using a different figure (irony, sarcasm, understatement, hyperbole, litotes).",
+    "model_answer": "What a lovely day, I said in the storm. Oh, brilliant, another delay. We have a slight problem; the building is on fire. I've told you a million times. It wasn't a bad meal.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "It's not a bad, so it's terrible.",
+      "I'm exact thrilled."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U02_L07_MC1",
+        "q": "'Not bad' is an example of ___.",
+        "options": [
+          "simile",
+          "litotes",
+          "hyperbole",
+          "metaphor"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "litotes."
+      },
+      {
+        "id": "C1_U02_L07_MC2",
+        "q": "'A million times' is ___.",
+        "options": [
+          "understatement",
+          "litotes",
+          "hyperbole",
+          "irony only"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "hyperbole."
+      },
+      {
+        "id": "C1_U02_L07_MC3",
+        "q": "'Lovely weather!' in a storm is ___.",
+        "options": [
+          "plain",
+          "literal",
+          "sincere",
+          "ironic"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "ironic."
+      },
+      {
+        "id": "C1_U02_L07_MC4",
+        "q": "'A slight problem' for a disaster is ___.",
+        "options": [
+          "understatement",
+          "a rhyme",
+          "exaggeration",
+          "literal"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "understatement."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U02_L07_FB1",
+        "sentence": "'Not bad' is an example of ____. (litotes)",
+        "answer": "litotes",
+        "explanation_uz": "litotes."
+      },
+      {
+        "id": "C1_U02_L07_FB2",
+        "sentence": "'A million times' is ____. (hyperbole)",
+        "answer": "hyperbole",
+        "explanation_uz": "hyperbole."
+      },
+      {
+        "id": "C1_U02_L07_FB3",
+        "sentence": "Heavy ____ can hurt feelings. (sarcasm)",
+        "answer": "sarcasm",
+        "explanation_uz": "sarcasm."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U02_L07_SB1",
+        "words": [
+          "That",
+          "went",
+          "brilliantly",
+          "."
+        ],
+        "answer": "That went brilliantly.",
+        "explanation_uz": "irony"
+      },
+      {
+        "id": "C1_U02_L07_SB2",
+        "words": [
+          "I'm",
+          "not",
+          "exactly",
+          "thrilled",
+          "."
+        ],
+        "answer": "I'm not exactly thrilled.",
+        "explanation_uz": "understatement"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U02_L07_TR1",
+        "direction": "en-uz",
+        "source": "Understatement is how I cope.",
+        "answer": "Kamsitib aytish — men shunday kurashaman."
+      },
+      {
+        "id": "C1_U02_L07_TR2",
+        "direction": "uz-en",
+        "source": "Bu yomon taom emas edi.",
+        "answer": "It wasn't a bad meal."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U02_L07_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U02_L07_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U02_L07_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "What a lovely day, I said in the storm."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U02_L07_RP1",
+      "scenario": "Chat",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Joke with irony",
+      "useful_expressions": [
+        "brilliantly",
+        "a bit of a problem",
+        "not exactly"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "witty"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U02_L07_RP2",
+      "scenario": "Chat",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Clarify tone",
+      "useful_expressions": [
+        "were you being",
+        "I meant",
+        "literally"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "friendly"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "irony",
+      "sarcasm",
+      "hyperbole",
+      "litotes",
+      "deadpan",
+      "tongue-in-cheek",
+      "wry",
+      "scathing",
+      "dry",
+      "sincere",
+      "mock",
+      "convey",
+      "attitude",
+      "literal"
+    ],
+    "main_grammar": "irony, sarcasm and understatement.",
+    "useful_expressions": [
+      "That went brilliantly.",
+      "a bit of a problem",
+      "I'm not exactly thrilled."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

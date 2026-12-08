@@ -1,0 +1,749 @@
+{
+  "lesson_id": "A2_U12_L04",
+  "level": "A2",
+  "unit_id": "A2_U12",
+  "lesson_number": 4,
+  "title_en": "We're Looking for a Receptionist",
+  "title_uz": "Biz qabulxona xodimi qidiryapmiz",
+  "duration_minutes": 12,
+  "topic": "Job advertisements",
+  "learning_objectives": [
+    {
+      "en": "Review and use: job advertisements",
+      "uz": "Takrorlash va qo'llash: job advertisements"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your A1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "A2_U12_L03"
+  ],
+  "communication_outcome": "You can handle a real-life situation: job advertisements.",
+  "vocabulary": [
+    {
+      "vocab_id": "A2_U12_L04_V01",
+      "en": "vacancy",
+      "ipa": "/ˈveɪkənsi/",
+      "pronunciation_uz": "veykensi",
+      "uz": "bo'sh ish o'rni",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Job advertisements",
+      "example_en": "We have a vacancy.",
+      "example_uz": "Bo'sh ish o'rnimiz bor.",
+      "collocations": "a job vacancy",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U12_L04_V02",
+      "en": "advertisement",
+      "ipa": "/ədˈvɜːtɪsmənt/",
+      "pronunciation_uz": "edvortisment",
+      "uz": "e'lon",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Job advertisements",
+      "example_en": "I saw an advertisement.",
+      "example_uz": "E'lon ko'rdim.",
+      "collocations": "a job advertisement",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U12_L04_V03",
+      "en": "candidate",
+      "ipa": "/ˈkændɪdət/",
+      "pronunciation_uz": "kendidet",
+      "uz": "nomzod",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Job advertisements",
+      "example_en": "We need a candidate.",
+      "example_uz": "Bizga nomzod kerak.",
+      "collocations": "a good candidate",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U12_L04_V04",
+      "en": "apply",
+      "ipa": "/əˈplaɪ/",
+      "pronunciation_uz": "eplay",
+      "uz": "ariza bermoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Job advertisements",
+      "example_en": "I applied for the job.",
+      "example_uz": "Ishga ariza berdim.",
+      "collocations": "apply for a job",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U12_L04_V05",
+      "en": "CV",
+      "ipa": "/ˌsiː ˈviː/",
+      "pronunciation_uz": "sii vii",
+      "uz": "rezyume",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Job advertisements",
+      "example_en": "Send your CV.",
+      "example_uz": "Rezyumeingizni yuboring.",
+      "collocations": "write a CV",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U12_L04_V06",
+      "en": "salary",
+      "ipa": "/ˈsæləri/",
+      "pronunciation_uz": "seleri",
+      "uz": "maosh",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Job advertisements",
+      "example_en": "The salary is good.",
+      "example_uz": "Maosh yaxshi.",
+      "collocations": "a monthly salary",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U12_L04_V07",
+      "en": "full-time",
+      "ipa": "/ˌfʊl ˈtaɪm/",
+      "pronunciation_uz": "ful taym",
+      "uz": "to'liq vaqt",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Job advertisements",
+      "example_en": "It's a full-time job.",
+      "example_uz": "Bu to'liq vaqtli ish.",
+      "collocations": "full-time work",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U12_L04_V08",
+      "en": "part-time",
+      "ipa": "/ˌpɑːt ˈtaɪm/",
+      "pronunciation_uz": "paat taym",
+      "uz": "yarim vaqt",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Job advertisements",
+      "example_en": "I have a part-time job.",
+      "example_uz": "Yarim vaqtli ishim bor.",
+      "collocations": "part-time work",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U12_L04_V09",
+      "en": "experience",
+      "ipa": "/ɪkˈspɪəriəns/",
+      "pronunciation_uz": "ikspierieans",
+      "uz": "tajriba",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Job advertisements",
+      "example_en": "You need experience.",
+      "example_uz": "Sizga tajriba kerak.",
+      "collocations": "work experience",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U12_L04_V10",
+      "en": "qualification",
+      "ipa": "/ˌkwɒlɪfɪˈkeɪʃn/",
+      "pronunciation_uz": "kwolifikeyshn",
+      "uz": "malaka",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Job advertisements",
+      "example_en": "You need a qualification.",
+      "example_uz": "Malaka kerak.",
+      "collocations": "a degree qualification",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U12_L04_V11",
+      "en": "deadline",
+      "ipa": "/ˈdedlaɪn/",
+      "pronunciation_uz": "dedlayn",
+      "uz": "oxirgi muddat",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Job advertisements",
+      "example_en": "The deadline is Friday.",
+      "example_uz": "Muddat juma.",
+      "collocations": "meet a deadline",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U12_L04_V12",
+      "en": "benefits",
+      "ipa": "/ˈbenɪfɪts/",
+      "pronunciation_uz": "benifits",
+      "uz": "imtiyozlar",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Job advertisements",
+      "example_en": "There are good benefits.",
+      "example_uz": "Yaxshi imtiyozlar bor.",
+      "collocations": "job benefits",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A friend reads a job advertisement with another friend.",
+    "context_uz": "Do'st boshqa do'stiga ish e'lonini o'qib beradi.",
+    "speakers": [
+      {
+        "name": "Eli",
+        "role": "friend"
+      },
+      {
+        "name": "Max",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Eli",
+        "en": "Look at this advertisement. They're looking for a receptionist.",
+        "uz": "Mana bu e'longa qara. Ular qabulxona xodimini qidirishyapti."
+      },
+      {
+        "line": 2,
+        "speaker": "Max",
+        "en": "What do they ask for?",
+        "uz": "Nimalar so'rashayapti?"
+      },
+      {
+        "line": 3,
+        "speaker": "Eli",
+        "en": "You must speak good English and you need to use a computer.",
+        "uz": "Yaxshi inglizcha gapirishing va kompyuterdan foydalanishing kerak."
+      },
+      {
+        "line": 4,
+        "speaker": "Max",
+        "en": "Do I need experience?",
+        "uz": "Tajriba kerakmi?"
+      },
+      {
+        "line": 5,
+        "speaker": "Eli",
+        "en": "No, you don't need to have experience. It's a part-time job with a good salary.",
+        "uz": "Yo'q, tajriba shart emas. Bu yaxshi maoshli yarim kunlik ish."
+      },
+      {
+        "line": 6,
+        "speaker": "Max",
+        "en": "Great. You should apply! Send your CV before Friday.",
+        "uz": "Zo'r. Sen ariza berishing kerak! CV'ni juma kungacha yubor."
+      }
+    ],
+    "key_expressions": [
+      "They're looking for a receptionist.",
+      "You must speak English.",
+      "You don't need to have experience."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is the job?",
+        "answer": "Receptionist."
+      },
+      {
+        "q": "Is experience necessary?",
+        "answer": "No."
+      },
+      {
+        "q": "When is the deadline?",
+        "answer": "Friday."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A2_G092",
+      "pattern": "must / need to / should for requirements; Present Simple in job ads; salary and hours.",
+      "explanation_uz": "Ish e'lonlari: We are looking for ... You must have experience. You need to speak English. Candidates should send a CV. Ish vaqti: full-time (to'liq), part-time (yarim kun). Maosh: salary, per hour. Savol: What are the working hours? Is experience necessary?",
+      "forms": {
+        "positive": "You must speak English.",
+        "negative": "You don't need to have experience.",
+        "question": "What are the hours? Do I need to send a CV?"
+      },
+      "examples": [
+        {
+          "en": "You must speak English.",
+          "uz": "Inglizcha gapira bilishingiz shart."
+        },
+        {
+          "en": "You don't need to have experience.",
+          "uz": "Tajriba bo'lishi shart emas."
+        },
+        {
+          "en": "Candidates should send a CV.",
+          "uz": "Nomzodlar CV yuborishlari kerak."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "You must to speak.",
+          "correct": "You must speak.",
+          "note_uz": "must + to yo'q."
+        },
+        {
+          "incorrect": "You don't must have.",
+          "correct": "You mustn't / You don't need to have.",
+          "note_uz": "must inkori boshqa ma'no."
+        },
+        {
+          "incorrect": "I need send a CV.",
+          "correct": "I need to send a CV.",
+          "note_uz": "need to + fe'l."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "must / speak / you / English",
+          "answer": "You must speak English."
+        },
+        {
+          "prompt": "to / need / I / send / CV / a",
+          "answer": "I need to send a CV."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Is the job full-time? B: No, it's part-time, twenty hours a week. A: What's the salary? B: Ten dollars an hour. A: And the benefits? B: Free lunch and training.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A2_audio_p03.zip",
+      "file": "A2_U12_L04_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Hours?",
+        "options": [
+          "10",
+          "60",
+          "20 a week",
+          "40"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "twenty."
+      },
+      {
+        "q": "Pay?",
+        "options": [
+          "$5",
+          "$100",
+          "$20",
+          "$10/hour"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "ten dollars."
+      },
+      {
+        "q": "Benefits?",
+        "options": [
+          "Lunch, training",
+          "Car",
+          "Holiday",
+          "House"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "lunch and training."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "You must speak English.",
+        "uz": "Inglizcha gapira bilishingiz shart."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Look at this advertisement. They're looking for a receptionist.",
+      "You must speak English.",
+      "You don't need experience."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What is the job?",
+        "model_answer": "Receptionist."
+      },
+      {
+        "q": "Is experience necessary?",
+        "model_answer": "No."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: understand and write job advertisements"
+  },
+  "reading": {
+    "title": "Job Advertisement",
+    "text_en": "We are looking for a friendly receptionist for our busy hotel. You must speak English and Russian. You need to use a computer. Experience is not necessary, but you should be polite and organised. The job is full-time with a good salary. Send your CV before 1 May. The hotel is in the city centre, near the station. The receptionist will welcome guests, answer the phone and help with their bags. We offer training in the first week. If you are interested, please call us and ask for the manager.",
+    "text_uz": "Band mehmonxonamiz uchun xushmuomala qabulxona xodimini qidiryapmiz. Ingliz va rus tillarida gapirishingiz shart. Kompyuterdan foydalanishingiz kerak. Tajriba shart emas, lekin xushmuomala va tartibli bo'lishingiz kerak. Ish to'liq vaqtli, maoshi yaxshi. CV'ni 1-maygacha yuboring. Mehmonxona shahar markazida, bekat yaqinida joylashgan. Resepshn xodimi mehmonlarni kutib oladi, telefonga javob beradi va sumkalarini ko'tarishga yordam beradi. Biz birinchi haftada o'qitishni taklif qilamiz. Qiziqsangiz, bizga qo'ng'iroq qiling va menejerni so'rang.",
+    "key_vocabulary": [
+      "polite",
+      "organised",
+      "hotel"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Job advertisement."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Who are they looking for?",
+        "answer": "A receptionist."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Is experience necessary?",
+        "answer": "No."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A2_reading_v2_p05.zip",
+      "file": "A2_U12_L04_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write a short job advertisement (6 sentences) with must/need to/should.",
+    "model_answer": "We are looking for a waiter. You must speak English. You need to work on weekends. You should be friendly. You don't need experience. Send your CV to us by Monday.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "You must to speak.",
+      "You don't must have."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A2_U12_L04_MC1",
+        "q": "You ___ speak English.",
+        "options": [
+          "are must",
+          "must to",
+          "must",
+          "musts"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "must."
+      },
+      {
+        "id": "A2_U12_L04_MC2",
+        "q": "You ___ to have experience.",
+        "options": [
+          "needn't",
+          "no need",
+          "not need",
+          "don't need"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "don't need."
+      },
+      {
+        "id": "A2_U12_L04_MC3",
+        "q": "Candidates ___ send a CV.",
+        "options": [
+          "should",
+          "shoulds",
+          "should to",
+          "are should"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "should."
+      },
+      {
+        "id": "A2_U12_L04_MC4",
+        "q": "I'm looking ___ a job.",
+        "options": [
+          "at",
+          "for",
+          "to",
+          "on"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "looking for."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A2_U12_L04_FB1",
+        "sentence": "You ____ speak English.",
+        "answer": "must",
+        "explanation_uz": "must."
+      },
+      {
+        "id": "A2_U12_L04_FB2",
+        "sentence": "You don't ____ to apply.",
+        "answer": "need",
+        "explanation_uz": "need."
+      },
+      {
+        "id": "A2_U12_L04_FB3",
+        "sentence": "You ____ send a CV.",
+        "answer": "should",
+        "explanation_uz": "should."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A2_U12_L04_SB1",
+        "words": [
+          "You",
+          "must",
+          "speak",
+          "English",
+          "."
+        ],
+        "answer": "You must speak English.",
+        "explanation_uz": "must + verb"
+      },
+      {
+        "id": "A2_U12_L04_SB2",
+        "words": [
+          "You",
+          "don't",
+          "need",
+          "to",
+          "have",
+          "experience",
+          "."
+        ],
+        "answer": "You don't need to have experience.",
+        "explanation_uz": "don't need to"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A2_U12_L04_TR1",
+        "direction": "en-uz",
+        "source": "We are looking for a receptionist.",
+        "answer": "Qabulxona xodimini qidiryapmiz."
+      },
+      {
+        "id": "A2_U12_L04_TR2",
+        "direction": "uz-en",
+        "source": "Tajriba shart emas.",
+        "answer": "Experience isn't necessary."
+      }
+    ],
+    "listening_task": {
+      "id": "A2_U12_L04_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "A2_U12_L04_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "A2_U12_L04_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "We are looking for a waiter."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A2_U12_L04_RP1",
+      "scenario": "Job search",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Read an advertisement",
+      "useful_expressions": [
+        "They're looking for ...",
+        "You must ...",
+        "You don't need to ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "gave 3 requirements",
+        "used must/need"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A2_U12_L04_RP2",
+      "scenario": "Ask",
+      "ai_role": "Employer",
+      "learner_role": "You",
+      "goal": "Ask about the job",
+      "useful_expressions": [
+        "Is it full-time?",
+        "What's the salary?",
+        "Do I need ...?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 3 questions",
+        "got answers"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "vacancy",
+      "advertisement",
+      "candidate",
+      "apply",
+      "CV",
+      "salary",
+      "full-time",
+      "part-time",
+      "experience",
+      "qualification",
+      "deadline",
+      "benefits"
+    ],
+    "main_grammar": "must/need to/should for job requirements.",
+    "useful_expressions": [
+      "You must speak English.",
+      "You don't need experience.",
+      "Send your CV."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

@@ -1,0 +1,747 @@
+{
+  "lesson_id": "B1_U19_L01",
+  "level": "B1",
+  "unit_id": "B1_U19",
+  "lesson_number": 1,
+  "title_en": "I'm Going to Study Medicine",
+  "title_uz": "Men tibbiyotni o'qimoqchiman",
+  "duration_minutes": 12,
+  "topic": "Will vs going to",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: will vs going to",
+      "uz": "Grammatikani qo'llash: will vs going to"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B1_U18_L08"
+  ],
+  "communication_outcome": "You can talk and write about: will vs going to.",
+  "vocabulary": [
+    {
+      "vocab_id": "B1_U19_L01_V01",
+      "en": "plan",
+      "ipa": "/plæn/",
+      "pronunciation_uz": "plen",
+      "uz": "reja",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Will vs going to",
+      "example_en": "I have a plan.",
+      "example_uz": "Mening rejam bor.",
+      "collocations": "make a plan",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U19_L01_V02",
+      "en": "intend",
+      "ipa": "/ɪnˈtend/",
+      "pronunciation_uz": "intend",
+      "uz": "niyat qilmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Will vs going to",
+      "example_en": "I intend to leave.",
+      "example_uz": "Ketmoqchiman.",
+      "collocations": "intend to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U19_L01_V03",
+      "en": "prediction",
+      "ipa": "/prɪˈdɪkʃn/",
+      "pronunciation_uz": "pridikshn",
+      "uz": "bashorat",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Will vs going to",
+      "example_en": "It's a prediction.",
+      "example_uz": "Bu bashorat.",
+      "collocations": "make a prediction",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U19_L01_V04",
+      "en": "forecast",
+      "ipa": "/ˈfɔːkɑːst/",
+      "pronunciation_uz": "fookaast",
+      "uz": "prognoz",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Will vs going to",
+      "example_en": "The weather forecast.",
+      "example_uz": "Ob-havo prognozi.",
+      "collocations": "a weather forecast",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U19_L01_V05",
+      "en": "probably",
+      "ipa": "/ˈprɒbəbli/",
+      "pronunciation_uz": "probebli",
+      "uz": "ehtimol",
+      "part_of_speech": "adverb",
+      "level": "B1",
+      "topic": "Will vs going to",
+      "example_en": "It will probably rain.",
+      "example_uz": "Ehtimol yomg'ir yog'adi.",
+      "collocations": "very probably",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U19_L01_V06",
+      "en": "definitely",
+      "ipa": "/ˈdefɪnətli/",
+      "pronunciation_uz": "definitli",
+      "uz": "albatta",
+      "part_of_speech": "adverb",
+      "level": "B1",
+      "topic": "Will vs going to",
+      "example_en": "I'll definitely come.",
+      "example_uz": "Albatta kelaman.",
+      "collocations": "definitely not",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U19_L01_V07",
+      "en": "decide",
+      "ipa": "/dɪˈsaɪd/",
+      "pronunciation_uz": "disayd",
+      "uz": "qaror qilmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Will vs going to",
+      "example_en": "I've decided to go.",
+      "example_uz": "Borishga qaror qildim.",
+      "collocations": "decide to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U19_L01_V08",
+      "en": "offer",
+      "ipa": "/ˈɒfə/",
+      "pronunciation_uz": "ofe",
+      "uz": "taklif qilmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Will vs going to",
+      "example_en": "I'll offer help.",
+      "example_uz": "Yordam taklif qilaman.",
+      "collocations": "make an offer",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U19_L01_V09",
+      "en": "promise",
+      "ipa": "/ˈprɒmɪs/",
+      "pronunciation_uz": "promis",
+      "uz": "va'da bermoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Will vs going to",
+      "example_en": "I promise I'll call.",
+      "example_uz": "Qo'ng'iroq qilishga va'da beraman.",
+      "collocations": "keep a promise",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U19_L01_V10",
+      "en": "career",
+      "ipa": "/kəˈrɪə/",
+      "pronunciation_uz": "keriye",
+      "uz": "kasb yo'li",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Will vs going to",
+      "example_en": "I want a career in law.",
+      "example_uz": "Huquqda kasb yo'li xohlayman.",
+      "collocations": "a career change",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U19_L01_V11",
+      "en": "graduate",
+      "ipa": "/ˈɡrædʒueɪt/",
+      "pronunciation_uz": "gradjueyt",
+      "uz": "bitirmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Will vs going to",
+      "example_en": "I'll graduate in June.",
+      "example_uz": "Iyunda bitiraman.",
+      "collocations": "graduate from",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U19_L01_V12",
+      "en": "soon",
+      "ipa": "/suːn/",
+      "pronunciation_uz": "suun",
+      "uz": "tez orada",
+      "part_of_speech": "adverb",
+      "level": "B1",
+      "topic": "Will vs going to",
+      "example_en": "I'll see you soon.",
+      "example_uz": "Tez orada ko'rishamiz.",
+      "collocations": "as soon as",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two friends talk about their plans.",
+    "context_uz": "Ikki do'st rejalari haqida gaplashadi.",
+    "speakers": [
+      {
+        "name": "Ali",
+        "role": "student"
+      },
+      {
+        "name": "Dina",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Dina",
+        "en": "What are you going to do after school, Ali?",
+        "uz": "Maktabdan keyin nima qilmoqchisan, Ali?"
+      },
+      {
+        "line": 2,
+        "speaker": "Ali",
+        "en": "I'm going to study medicine. I've already applied to three universities.",
+        "uz": "Tibbiyotni o'qimoqchiman. Uchta universitetga allaqachon hujjat topshirganman."
+      },
+      {
+        "line": 3,
+        "speaker": "Dina",
+        "en": "That's great. I think you'll be a wonderful doctor.",
+        "uz": "Ajoyib. Menimcha, a'lo shifokor bo'lasan."
+      },
+      {
+        "line": 4,
+        "speaker": "Ali",
+        "en": "Thanks. Hold on, your phone is ringing. I'll get it for you.",
+        "uz": "Rahmat. Kuting, telefoningiz jiringlayapti. Men olib beraman."
+      },
+      {
+        "line": 5,
+        "speaker": "Dina",
+        "en": "Thanks! Look at the sky. It's going to rain, so I'll take an umbrella.",
+        "uz": "Rahmat! Osmonga qarang. Yomg'ir yog'adi, shuning uchun soyabon olaman."
+      },
+      {
+        "line": 6,
+        "speaker": "Ali",
+        "en": "Good idea. I probably won't go out tonight.",
+        "uz": "Yaxshi fikr. Bu kecha chiqmasam kerak."
+      }
+    ],
+    "key_expressions": [
+      "I'm going to study medicine.",
+      "I'll get it for you.",
+      "It's going to rain."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What will Ali study?",
+        "answer": "Medicine."
+      },
+      {
+        "q": "What will Ali do for the phone?",
+        "answer": "Get it."
+      },
+      {
+        "q": "Why take an umbrella?",
+        "answer": "It's going to rain."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B1_G305",
+      "pattern": "will vs be going to: decisions, plans, predictions",
+      "explanation_uz": "Going to: oldindan rejalashtirilgan niyat yoki hozirgi dalilga asoslangan bashorat: I'm going to study medicine. Look at the clouds, it's going to rain. Will: shu paytda qabul qilingan qaror, va'da, taklif, fikrga asoslangan bashorat: I'll help you. I think it will be sunny. Inkor: won't / isn't going to.",
+      "forms": {
+        "positive": "I'm going to study medicine.",
+        "negative": "It won't rain tomorrow.",
+        "question": "What are you going to do?"
+      },
+      "examples": [
+        {
+          "en": "I'm going to study medicine.",
+          "uz": "Men tibbiyotni o'qimoqchiman."
+        },
+        {
+          "en": "I'll help you with that bag.",
+          "uz": "Men sizga sumkada yordam beraman."
+        },
+        {
+          "en": "Look at those clouds! It's going to rain.",
+          "uz": "Anavi bulutlarga qarang! Yomg'ir yog'adi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I will to study medicine.",
+          "correct": "I'm going to study medicine.",
+          "note_uz": "going to."
+        },
+        {
+          "incorrect": "It's going rain.",
+          "correct": "It's going to rain.",
+          "note_uz": "to."
+        },
+        {
+          "incorrect": "I think it going to be nice.",
+          "correct": "I think it will be nice.",
+          "note_uz": "will."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "study / going / I'm / medicine / to",
+          "answer": "I'm going to study medicine."
+        },
+        {
+          "prompt": "help / I'll / you",
+          "answer": "I'll help you."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: I'm going to learn the guitar. B: I'll lend you mine. A: Thanks! I'll definitely practise. B: I think you'll be great.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B1_audio_p04_c.zip",
+      "file": "B1_U19_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "A will learn?",
+        "options": [
+          "Drums",
+          "Piano",
+          "Guitar",
+          "Violin"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "guitar."
+      },
+      {
+        "q": "B will?",
+        "options": [
+          "Break one",
+          "Sell one",
+          "Buy one",
+          "Lend one"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "lend."
+      },
+      {
+        "q": "B thinks?",
+        "options": [
+          "Great",
+          "Loud",
+          "Bad",
+          "Slow"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "great."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "I'm going to study medicine.",
+        "uz": "Men tibbiyotni o'qimoqchiman."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "What are you going to do after school, Ali?",
+      "I'm going to study medicine.",
+      "I'll help you."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What will Ali study?",
+        "model_answer": "Medicine."
+      },
+      {
+        "q": "What will Ali do for the phone?",
+        "model_answer": "Get it."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: choose the correct future form"
+  },
+  "reading": {
+    "title": "Plans and Predictions",
+    "text_en": "Next year I'm going to move to a new city. I've already found a flat, and I'm going to start a course. I think it will be difficult at first, but I'm sure I'll make friends. Experts say that many jobs will change in the next ten years. What do you think will happen? I'm also going to call my parents every weekend, because I know I will miss them a lot. My friend thinks that I will find a part-time job quickly, but I'm not so sure. Whatever happens, I believe this change will be a great opportunity for me to grow and to learn new things.",
+    "text_uz": "Kelasi yil yangi shaharga ko'chmoqchiman. Kvartira allaqachon topganman va kursni boshlamoqchiman. Menimcha, avvaliga qiyin bo'ladi, lekin do'st orttirishimga ishonaman. Mutaxassislarning aytishicha, keyingi o'n yilda ko'p kasblar o'zgaradi. Sizningcha, nima bo'ladi? Shuningdek, har dam olish kuni ota-onamga qo'ng'iroq qilmoqchiman, chunki ularni juda sog'inishimni bilaman. Do'stim yarim kunlik ish tez topaman deb o'ylaydi, lekin men unchalik ishonchli emasman. Nima bo'lishidan qat'i nazar, bu o'zgarish o'sish va yangi narsalar o'rganish uchun ajoyib imkoniyat bo'ladi, deb ishonaman.",
+    "key_vocabulary": [
+      "experts",
+      "course",
+      "flat"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Plans and Predictions"
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "New city.",
+        "answer": "Course."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Difficult at first.",
+        "answer": "Jobs will change."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B1_reading_v2_p10.zip",
+      "file": "B1_U19_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 6 sentences about your plans and predictions using will and going to.",
+    "model_answer": "I'm going to visit my grandparents next week. I'll call you tonight. I think it will be hot tomorrow. We're going to buy a car. I won't forget your birthday. Look, he's going to fall!",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "I will to study medicine.",
+      "It's going rain."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B1_U19_L01_MC1",
+        "q": "I ___ study medicine. It's my plan.",
+        "options": [
+          "go to",
+          "will to",
+          "am going to",
+          "going"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "am going to."
+      },
+      {
+        "id": "B1_U19_L01_MC2",
+        "q": "Hold on. I ___ help you.",
+        "options": [
+          "going to",
+          "will to",
+          "am going",
+          "'ll"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "'ll."
+      },
+      {
+        "id": "B1_U19_L01_MC3",
+        "q": "Look at the clouds! It ___ rain.",
+        "options": [
+          "is going to",
+          "going",
+          "will to",
+          "goes to"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "is going to."
+      },
+      {
+        "id": "B1_U19_L01_MC4",
+        "q": "I think it ___ be sunny.",
+        "options": [
+          "does",
+          "will",
+          "going to",
+          "is going"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "will."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B1_U19_L01_FB1",
+        "sentence": "I'm ____ to study medicine.",
+        "answer": "going",
+        "explanation_uz": "going."
+      },
+      {
+        "id": "B1_U19_L01_FB2",
+        "sentence": "I ____ help you.",
+        "answer": "'ll",
+        "explanation_uz": "'ll."
+      },
+      {
+        "id": "B1_U19_L01_FB3",
+        "sentence": "It's going ____ rain.",
+        "answer": "to",
+        "explanation_uz": "to."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B1_U19_L01_SB1",
+        "words": [
+          "I'm",
+          "going",
+          "to",
+          "study",
+          "medicine",
+          "."
+        ],
+        "answer": "I'm going to study medicine.",
+        "explanation_uz": "going to"
+      },
+      {
+        "id": "B1_U19_L01_SB2",
+        "words": [
+          "I'll",
+          "help",
+          "you",
+          "."
+        ],
+        "answer": "I'll help you.",
+        "explanation_uz": "will"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B1_U19_L01_TR1",
+        "direction": "en-uz",
+        "source": "I intend to leave.",
+        "answer": "Ketmoqchiman."
+      },
+      {
+        "id": "B1_U19_L01_TR2",
+        "direction": "uz-en",
+        "source": "Yomg'ir yog'adi.",
+        "answer": "It's going to rain."
+      }
+    ],
+    "listening_task": {
+      "id": "B1_U19_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B1_U19_L01_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B1_U19_L01_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "I'm going to visit my grandparents next week."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B1_U19_L01_RP1",
+      "scenario": "Chat",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Talk about plans",
+      "useful_expressions": [
+        "I'm going to ...",
+        "I'll ...",
+        "I think it will ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "future forms"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B1_U19_L01_RP2",
+      "scenario": "School",
+      "ai_role": "Teacher",
+      "learner_role": "You",
+      "goal": "Make predictions",
+      "useful_expressions": [
+        "It's going to ...",
+        "I think ... will ...",
+        "I won't ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 sentences",
+        "predictions"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "plan",
+      "intend",
+      "prediction",
+      "forecast",
+      "probably",
+      "definitely",
+      "decide",
+      "offer",
+      "promise",
+      "career",
+      "graduate",
+      "soon"
+    ],
+    "main_grammar": "will vs going to.",
+    "useful_expressions": [
+      "I'm going to study medicine.",
+      "I'll help you.",
+      "It's going to rain."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

@@ -1,0 +1,759 @@
+{
+  "lesson_id": "C1_U16_L01",
+  "level": "C1",
+  "unit_id": "C1_U16",
+  "lesson_number": 1,
+  "title_en": "Evaluative Language",
+  "title_uz": "Baholash tili",
+  "duration_minutes": 12,
+  "topic": "evaluative language",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: evaluative language",
+      "uz": "Grammatikani qo'llash: evaluative language"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U15_L08"
+  ],
+  "communication_outcome": "You can talk and write about: evaluative language.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U16_L01_V01",
+      "en": "compelling",
+      "ipa": "/kəmˈpelɪŋ/",
+      "pronunciation_uz": "kempeling",
+      "uz": "qiziqarli, ishontiruvchi",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "evaluative language",
+      "example_en": "A compelling story.",
+      "example_uz": "Qiziqarli hikoya.",
+      "collocations": "highly compelling",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L01_V02",
+      "en": "insightful",
+      "ipa": "/ˈɪnsaɪtfl/",
+      "pronunciation_uz": "insaytfl",
+      "uz": "teran",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "evaluative language",
+      "example_en": "An insightful review.",
+      "example_uz": "Teran sharh.",
+      "collocations": "deeply insightful",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L01_V03",
+      "en": "thought-provoking",
+      "ipa": "/ˈθɔːt prəvəʊkɪŋ/",
+      "pronunciation_uz": "thoot prevoukiing",
+      "uz": "o'ylantiruvchi",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "evaluative language",
+      "example_en": "A thought-provoking essay.",
+      "example_uz": "O'ylantiruvchi esse.",
+      "collocations": "truly thought-provoking",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L01_V04",
+      "en": "superficial",
+      "ipa": "/ˌsuːpəˈfɪʃl/",
+      "pronunciation_uz": "suupefishl",
+      "uz": "yuzaki",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "evaluative language",
+      "example_en": "A superficial analysis.",
+      "example_uz": "Yuzaki tahlil.",
+      "collocations": "rather superficial",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L01_V05",
+      "en": "derivative",
+      "ipa": "/dɪˈrɪvətɪv/",
+      "pronunciation_uz": "derivetiv",
+      "uz": "taqlidiy",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "evaluative language",
+      "example_en": "A derivative plot.",
+      "example_uz": "Taqlidiy syujet.",
+      "collocations": "largely derivative",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L01_V06",
+      "en": "flawed",
+      "ipa": "/flɔːd/",
+      "pronunciation_uz": "flood",
+      "uz": "nuqsonli",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "evaluative language",
+      "example_en": "A flawed argument.",
+      "example_uz": "Nuqsonli dalil.",
+      "collocations": "deeply flawed",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L01_V07",
+      "en": "polished",
+      "ipa": "/ˈpɒlɪʃt/",
+      "pronunciation_uz": "polisht",
+      "uz": "sayqallangan",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "evaluative language",
+      "example_en": "A polished performance.",
+      "example_uz": "Sayqallangan ijro.",
+      "collocations": "highly polished",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L01_V08",
+      "en": "striking",
+      "ipa": "/ˈstraɪkɪŋ/",
+      "pronunciation_uz": "strayking",
+      "uz": "ajoyib",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "evaluative language",
+      "example_en": "A striking image.",
+      "example_uz": "Ajoyib tasvir.",
+      "collocations": "strikingly original",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L01_V09",
+      "en": "tedious",
+      "ipa": "/ˈtiːdiəs/",
+      "pronunciation_uz": "tiidies",
+      "uz": "zerikarli",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "evaluative language",
+      "example_en": "A tedious scene.",
+      "example_uz": "Zerikarli sahna.",
+      "collocations": "utterly tedious",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L01_V10",
+      "en": "nuanced",
+      "ipa": "/ˈnjuːɑːnst/",
+      "pronunciation_uz": "nyuuaanst",
+      "uz": "nozik",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "evaluative language",
+      "example_en": "A nuanced portrayal.",
+      "example_uz": "Nozik tasvir.",
+      "collocations": "richly nuanced",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L01_V11",
+      "en": "overrated",
+      "ipa": "/ˌəʊvəˈreɪtɪd/",
+      "pronunciation_uz": "ouverreytid",
+      "uz": "ortiqcha baholangan",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "evaluative language",
+      "example_en": "An overrated film.",
+      "example_uz": "Ortiqcha baholangan film.",
+      "collocations": "vastly overrated",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L01_V12",
+      "en": "evaluate",
+      "ipa": "/ɪˈvæljueɪt/",
+      "pronunciation_uz": "ivalyueyt",
+      "uz": "baholamoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "evaluative language",
+      "example_en": "Evaluate the evidence.",
+      "example_uz": "Dalilni baholamoq.",
+      "collocations": "evaluate critically",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two friends discuss a film they saw.",
+    "context_uz": "Ikki do'st ko'rgan filmini muhokama qiladi.",
+    "speakers": [
+      {
+        "name": "Lia",
+        "role": "friend"
+      },
+      {
+        "name": "Ben",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Lia",
+        "en": "I found the film remarkably moving and visually striking.",
+        "uz": "Film menga favqulodda ta'sirchan va ko'rinish jihatidan ajoyib tuyuldi."
+      },
+      {
+        "line": 2,
+        "speaker": "Ben",
+        "en": "I agree it was polished, but the plot was somewhat predictable.",
+        "uz": "Rozi, sayqallangan edi, lekin syujet biroz oldindan ma'lum edi."
+      },
+      {
+        "line": 3,
+        "speaker": "Lia",
+        "en": "Predictable? The ending was thought-provoking.",
+        "uz": "Oldindan ma'lummi? Yakun o'ylantiruvchi edi."
+      },
+      {
+        "line": 4,
+        "speaker": "Ben",
+        "en": "Arguably, yet parts felt derivative and the middle was tedious.",
+        "uz": "Ehtimol, lekin ba'zi qismlar taqlidiy tuyuldi, o'rtasi zerikarli edi."
+      },
+      {
+        "line": 5,
+        "speaker": "Lia",
+        "en": "So you think it is overrated?",
+        "uz": "Demak, uni ortiqcha baholangan deb o'ylaysizmi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Ben",
+        "en": "Slightly, but the acting was nuanced.",
+        "uz": "Biroz, lekin aktyorlik nozik edi."
+      }
+    ],
+    "key_expressions": [
+      "I found the film remarkably moving and visually striking.",
+      "Predictable? The ending was thought-provoking.",
+      "So you think it is overrated?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "How does Lia find the film?",
+        "answer": "Moving."
+      },
+      {
+        "q": "What is predictable?",
+        "answer": "The plot."
+      },
+      {
+        "q": "What was nuanced?",
+        "answer": "The acting."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G665",
+      "pattern": "evaluative adjectives, adverbs and verbs with degrees of strength: compelling, thought-provoking, superficial, derivative, flawed; intensifiers and mitigators",
+      "explanation_uz": "Ijobiy: compelling, insightful, polished. Salbiy: superficial, derivative, flawed. Kuchaytirish: strikingly, remarkably. Yumshatish: somewhat, slightly, arguably. Baho dalil bilan qo'llab-quvvatlanadi.",
+      "forms": {
+        "positive": "The film is a remarkably moving portrait.",
+        "negative": "The plot is somewhat predictable.",
+        "question": "Is the argument convincing?"
+      },
+      "examples": [
+        {
+          "en": "The film is a remarkably moving portrait.",
+          "uz": "Film favqulodda ta'sirchan portret."
+        },
+        {
+          "en": "The plot is somewhat predictable.",
+          "uz": "Syujet biroz oldindan ma'lum."
+        },
+        {
+          "en": "The book offers an insightful analysis.",
+          "uz": "Kitob teran tahlil taklif qiladi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "A remarkable moving film.",
+          "correct": "A remarkably moving film.",
+          "note_uz": "ravish."
+        },
+        {
+          "incorrect": "It is somewhat predictably.",
+          "correct": "It is somewhat predictable.",
+          "note_uz": "sifat."
+        },
+        {
+          "incorrect": "An insight analysis.",
+          "correct": "An insightful analysis.",
+          "note_uz": "insightful."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "moving / remarkably / film / a",
+          "answer": "a remarkably moving film"
+        },
+        {
+          "prompt": "somewhat / is / plot / predictable / the",
+          "answer": "the plot is somewhat predictable"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "I agree it was polished, but the plot was somewhat predictable. Arguably, yet parts felt derivative and the middle was tedious. Slightly, but the acting was nuanced.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p04_a.zip",
+      "file": "C1_U16_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Lia?",
+        "options": [
+          "Cheap",
+          "Moving",
+          "Dull",
+          "Short"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "moving."
+      },
+      {
+        "q": "Plot?",
+        "options": [
+          "Absent",
+          "Fresh",
+          "Predictable",
+          "Loud"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "predictable."
+      },
+      {
+        "q": "Middle?",
+        "options": [
+          "Short",
+          "Brilliant",
+          "Funny",
+          "Tedious"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "tedious."
+      },
+      {
+        "q": "Acting?",
+        "options": [
+          "Nuanced",
+          "Silent",
+          "Loud",
+          "Weak"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "nuanced."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "The film is a remarkably moving portrait.",
+        "uz": "Film favqulodda ta'sirchan portret."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "I found the film remarkably moving and visually striking.",
+      "It is remarkably ...",
+      "The plot is somewhat ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "How does Lia find the film?",
+        "model_answer": "Moving."
+      },
+      {
+        "q": "What is predictable?",
+        "model_answer": "The plot."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: evaluate a work"
+  },
+  "reading": {
+    "title": "Judging with Precision",
+    "text_en": "Evaluation depends on word choice. Adjectives such as compelling and insightful praise, while superficial, derivative and flawed criticise. Adverbs adjust the force of a judgement: remarkably and strikingly intensify, whereas somewhat, slightly and arguably mitigate. A strong critic matches the strength of the word to the evidence and always explains why a judgement is deserved. A reviewer who relies only on strong adjectives may sound dogmatic, whereas one who qualifies judgements with care appears fair-minded and credible. To develop this sensitivity, compare two reviews of the same work and notice how the choice of a single word can transform praise into polite reservation, or criticism into outright dismissal, without any change in the facts.",
+    "text_uz": "Baholash so'z tanloviga bog'liq. Compelling va insightful kabi sifatlar maqtaydi, superficial, derivative va flawed esa tanqid qiladi. Ravishlar hukm kuchini sozlaydi: remarkably va strikingly kuchaytiradi, somewhat, slightly va arguably yumshatadi. Kuchli tanqidchi so'z kuchini dalilga moslaydi va hukm nega munosibligini doim tushuntiradi. Faqat kuchli sifatlarga tayanadigan tanqidchi dogmatik eshitilishi mumkin, hukmlarni ehtiyotkorlik bilan cheklaydigan tanqidchi esa xolis va ishonchli ko'rinadi. Bu nozik sezgini rivojlantirish uchun bir asarning ikkita sharhini solishtiring va faktlar o'zgarmasdan turib, bitta so'z tanlovi maqtovni muloyim shubhaga yoki tanqidni ochiq rad etishga qanday aylantirishini kuzating.",
+    "key_vocabulary": [
+      "praise",
+      "intensify",
+      "deserved"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Judging with precision."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does evaluation depend on?",
+        "answer": "Word choice."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What do somewhat and slightly do?",
+        "answer": "Mitigate."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p10.zip",
+      "file": "C1_U16_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 5 evaluative sentences about a film or book.",
+    "model_answer": "The film is a remarkably moving portrait. The plot is somewhat predictable. The acting is nuanced. The middle section is tedious. Overall, it is a polished work.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "A remarkable moving film.",
+      "It is somewhat predictably."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U16_L01_MC1",
+        "q": "A ___ moving film.",
+        "options": [
+          "remarkable",
+          "remarkably",
+          "remarking",
+          "remark"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "adverb."
+      },
+      {
+        "id": "C1_U16_L01_MC2",
+        "q": "The plot is ___ predictable.",
+        "options": [
+          "somewhere",
+          "somehow",
+          "somewhat",
+          "some"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "somewhat."
+      },
+      {
+        "id": "C1_U16_L01_MC3",
+        "q": "An ___ analysis.",
+        "options": [
+          "insights",
+          "insightfully",
+          "insight",
+          "insightful"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "insightful."
+      },
+      {
+        "id": "C1_U16_L01_MC4",
+        "q": "It is ___ original.",
+        "options": [
+          "strikingly",
+          "strike",
+          "struck",
+          "striking"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "strikingly."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U16_L01_FB1",
+        "sentence": "A ____ moving film. (remarkably)",
+        "answer": "remarkably",
+        "explanation_uz": "remarkably."
+      },
+      {
+        "id": "C1_U16_L01_FB2",
+        "sentence": "The plot is ____ predictable. (somewhat)",
+        "answer": "somewhat",
+        "explanation_uz": "somewhat."
+      },
+      {
+        "id": "C1_U16_L01_FB3",
+        "sentence": "An ____ analysis. (insightful)",
+        "answer": "insightful",
+        "explanation_uz": "insightful."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U16_L01_SB1",
+        "words": [
+          "The",
+          "plot",
+          "is",
+          "somewhat",
+          "predictable",
+          "."
+        ],
+        "answer": "The plot is somewhat predictable.",
+        "explanation_uz": "mitigate"
+      },
+      {
+        "id": "C1_U16_L01_SB2",
+        "words": [
+          "A",
+          "remarkably",
+          "moving",
+          "film",
+          "."
+        ],
+        "answer": "A remarkably moving film.",
+        "explanation_uz": "intensify"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U16_L01_TR1",
+        "direction": "en-uz",
+        "source": "The plot is somewhat predictable.",
+        "answer": "Syujet biroz oldindan ma'lum."
+      },
+      {
+        "id": "C1_U16_L01_TR2",
+        "direction": "uz-en",
+        "source": "Kitob teran tahlil taklif qiladi.",
+        "answer": "The book offers an insightful analysis."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U16_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U16_L01_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U16_L01_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "The film is a remarkably moving portrait."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U16_L01_RP1",
+      "scenario": "Film",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Evaluate a film",
+      "useful_expressions": [
+        "remarkably",
+        "somewhat",
+        "arguably"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "balanced"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U16_L01_RP2",
+      "scenario": "Film",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I agree",
+        "however",
+        "overrated"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "friendly"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "compelling",
+      "insightful",
+      "thought-provoking",
+      "superficial",
+      "derivative",
+      "flawed",
+      "polished",
+      "striking",
+      "tedious",
+      "nuanced",
+      "overrated",
+      "evaluate"
+    ],
+    "main_grammar": "evaluative adjectives and adverbs.",
+    "useful_expressions": [
+      "It is remarkably ...",
+      "The plot is somewhat ...",
+      "Arguably, ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

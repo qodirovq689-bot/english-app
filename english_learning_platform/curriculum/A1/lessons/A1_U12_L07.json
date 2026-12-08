@@ -1,0 +1,732 @@
+{
+  "lesson_id": "A1_U12_L07",
+  "level": "A1",
+  "unit_id": "A1_U12",
+  "lesson_number": 7,
+  "title_en": "What Does She Do at the Weekend?",
+  "title_uz": "U dam olish kunlari nima qiladi?",
+  "duration_minutes": 12,
+  "topic": "Weekend activities",
+  "learning_objectives": [
+    {
+      "en": "Describe a typical weekend",
+      "uz": "Odatiy dam olish kunlarini tasvirlash"
+    },
+    {
+      "en": "Use time words: in the morning, at night",
+      "uz": "Vaqt so'zlarini ishlatish: in the morning, at night"
+    },
+    {
+      "en": "Link sentences with and, then, after that",
+      "uz": "Gaplarni and, then, after that bilan bog'lash"
+    }
+  ],
+  "prerequisites": [
+    "A1_U12_L06"
+  ],
+  "communication_outcome": "You can describe a person's weekend in a short text.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U12_L07_V01",
+      "en": "weekend",
+      "ipa": "/ˌwiːkˈend/",
+      "pronunciation_uz": "viikend",
+      "uz": "dam olish kunlari",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Weekend activities",
+      "example_en": "I rest at the weekend.",
+      "example_uz": "Men dam olish kunlari dam olaman.",
+      "collocations": "at the weekend",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L07_V02",
+      "en": "visit",
+      "ipa": "/ˈvɪzɪt/",
+      "pronunciation_uz": "vizit",
+      "uz": "ko'rgani bormoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Weekend activities",
+      "example_en": "She visits her grandmother.",
+      "example_uz": "U buvisinikiga boradi.",
+      "collocations": "visit friends",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L07_V03",
+      "en": "shopping",
+      "ipa": "/ˈʃɒpɪŋ/",
+      "pronunciation_uz": "shoping",
+      "uz": "xarid",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Weekend activities",
+      "example_en": "We go shopping on Saturday.",
+      "example_uz": "Biz shanba kuni xarid qilgani boramiz.",
+      "collocations": "go shopping",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L07_V04",
+      "en": "relax",
+      "ipa": "/rɪˈlæks/",
+      "pronunciation_uz": "rilaks",
+      "uz": "dam olmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Weekend activities",
+      "example_en": "He relaxes at home.",
+      "example_uz": "U uyda dam oladi.",
+      "collocations": "relax at home",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L07_V05",
+      "en": "sleep",
+      "ipa": "/sliːp/",
+      "pronunciation_uz": "sliip",
+      "uz": "uxlamoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Weekend activities",
+      "example_en": "I sleep late on Sunday.",
+      "example_uz": "Men yakshanba kuni kech uxlayman.",
+      "collocations": "sleep late",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L07_V06",
+      "en": "clean",
+      "ipa": "/kliːn/",
+      "pronunciation_uz": "kliin",
+      "uz": "tozalamoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Weekend activities",
+      "example_en": "She cleans her room.",
+      "example_uz": "U xonasini tozalaydi.",
+      "collocations": "clean the house",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L07_V07",
+      "en": "then",
+      "ipa": "/ðen/",
+      "pronunciation_uz": "dhen",
+      "uz": "keyin",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Weekend activities",
+      "example_en": "I eat, then I read.",
+      "example_uz": "Men ovqatlanaman, keyin o'qiyman.",
+      "collocations": "and then",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L07_V08",
+      "en": "after that",
+      "ipa": "/ˈɑːftə ðæt/",
+      "pronunciation_uz": "aafte dhet",
+      "uz": "shundan keyin",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Weekend activities",
+      "example_en": "After that, we watch TV.",
+      "example_uz": "Shundan keyin televizor ko'ramiz.",
+      "collocations": "after that",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L07_V09",
+      "en": "in the morning",
+      "ipa": "/ɪn ðə ˈmɔːnɪŋ/",
+      "pronunciation_uz": "in dhe moning",
+      "uz": "ertalab",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Weekend activities",
+      "example_en": "I run in the morning.",
+      "example_uz": "Men ertalab yuguraman.",
+      "collocations": "every morning",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L07_V10",
+      "en": "at night",
+      "ipa": "/æt naɪt/",
+      "pronunciation_uz": "et nayt",
+      "uz": "kechasi",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Weekend activities",
+      "example_en": "He reads at night.",
+      "example_uz": "U kechasi o'qiydi.",
+      "collocations": "late at night",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A girl tells her friend about her aunt's weekend.",
+    "context_uz": "Qiz do'stiga xolasining dam olish kunlari haqida aytmoqda.",
+    "speakers": [
+      {
+        "name": "Zebo",
+        "role": "girl"
+      },
+      {
+        "name": "Madina",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Madina",
+        "en": "What does your aunt do at the weekend?",
+        "uz": "Xolang dam olish kunlari nima qiladi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Zebo",
+        "en": "On Saturday she cleans the house in the morning.",
+        "uz": "Shanba kuni ertalab u uyni tozalaydi."
+      },
+      {
+        "line": 3,
+        "speaker": "Madina",
+        "en": "And then?",
+        "uz": "Keyin-chi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Zebo",
+        "en": "Then she goes shopping with my mother.",
+        "uz": "Keyin onam bilan xarid qilgani boradi."
+      },
+      {
+        "line": 5,
+        "speaker": "Madina",
+        "en": "What does she do on Sunday?",
+        "uz": "Yakshanba kuni nima qiladi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Zebo",
+        "en": "She sleeps late. After that she visits her friends.",
+        "uz": "U kech uxlaydi. Shundan keyin do'stlarinikiga boradi."
+      },
+      {
+        "line": 7,
+        "speaker": "Madina",
+        "en": "Does she work at the weekend?",
+        "uz": "U dam olish kunlari ishlaydimi?"
+      },
+      {
+        "line": 8,
+        "speaker": "Zebo",
+        "en": "No, she doesn't. She relaxes at home at night.",
+        "uz": "Yo'q. Kechasi uyda dam oladi."
+      }
+    ],
+    "key_expressions": [
+      "What does she do at the weekend?",
+      "And then?",
+      "After that she visits friends."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What does the aunt do on Saturday morning?",
+        "answer": "She cleans the house."
+      },
+      {
+        "q": "Who does she go shopping with?",
+        "answer": "With Zebo's mother."
+      },
+      {
+        "q": "Does she work at the weekend?",
+        "answer": "No, she doesn't."
+      }
+    ],
+    "shadowing_task": "Say: On Saturday she cleans the house. Then she goes shopping."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G095",
+      "pattern": "Linkers: and, then, after that. Time: in the morning, at night, on Saturday.",
+      "explanation_uz": "Voqealarni tartib bilan aytish uchun bog'lovchilar: first (avval), then (keyin), after that (shundan keyin), and (va). Vaqt: in the morning / in the afternoon / in the evening, ammo at night. Kunlar bilan on: on Saturday, on Sunday. 'at the weekend' (Britaniya) = 'on the weekend' (Amerika). Fe'l he/she/it bilan -s oladi: She cleans, then she goes, after that she visits.",
+      "forms": {
+        "positive": "She cleans the house, then she goes shopping.",
+        "negative": "She doesn't work at the weekend.",
+        "question": "What does she do at the weekend?"
+      },
+      "examples": [
+        {
+          "en": "In the morning she cleans.",
+          "uz": "Ertalab u tozalaydi."
+        },
+        {
+          "en": "Then he goes shopping.",
+          "uz": "Keyin u xarid qilgani boradi."
+        },
+        {
+          "en": "He reads at night.",
+          "uz": "U kechasi o'qiydi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "in the night",
+          "correct": "at night",
+          "note_uz": "'night' bilan at."
+        },
+        {
+          "incorrect": "at Saturday",
+          "correct": "on Saturday",
+          "note_uz": "kunlar bilan on."
+        },
+        {
+          "incorrect": "She goes then shopping.",
+          "correct": "Then she goes shopping.",
+          "note_uz": "then gap boshida yoki fe'ldan oldin."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "she / clean / house / morning",
+          "answer": "In the morning she cleans the house."
+        },
+        {
+          "prompt": "then / he / go / shopping",
+          "answer": "Then he goes shopping."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: What do you do at the weekend? B: On Saturday I get up late. Then I clean my room. After that I go shopping with my friends. A: And on Sunday? B: I visit my grandmother and we have lunch together.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U12_L07_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What does B do first on Saturday?",
+        "options": [
+          "Visits grandmother",
+          "Gets up late",
+          "Cleans the room",
+          "Goes shopping"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "gets up late."
+      },
+      {
+        "q": "Who does B go shopping with?",
+        "options": [
+          "Sister",
+          "Mother",
+          "Friends",
+          "Alone"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "with friends."
+      },
+      {
+        "q": "What does B do on Sunday?",
+        "options": [
+          "Goes shopping",
+          "Cleans",
+          "Works",
+          "Visits grandmother"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "visits his grandmother."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "have lunch",
+        "uz": "tushlik qilmoq"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "What do you do at the weekend?",
+      "Then I clean my room.",
+      "After that I go shopping.",
+      "I visit my grandmother.",
+      "I sleep late."
+    ],
+    "pronunciation_focus": "'weekend' - VIIK-end. 'visit' - VI-zit. 'relax' - ri-LAKS.",
+    "question_answer": [
+      {
+        "q": "What do you do on Saturday?",
+        "model_answer": "I clean my room and go shopping."
+      },
+      {
+        "q": "What does your mother do on Sunday?",
+        "model_answer": "She cooks and visits friends."
+      }
+    ],
+    "sentence_construction": [
+      "Describe your Saturday with then and after that.",
+      "Tell a friend what your aunt does at the weekend."
+    ],
+    "short_monologue": "Describe a weekend day with 6 sentences and linkers.",
+    "ai_tutor_conversation": "The AI tutor asks about your weekend. Use then and after that."
+  },
+  "reading": {
+    "title": "Aunt Zulfiya's Weekend",
+    "text_en": "On Saturday morning my aunt Zulfiya cleans the house. Then she goes shopping with my mother. In the evening she cooks a big dinner. On Sunday she sleeps late. After that she visits her friends. At night she relaxes at home and reads a book.",
+    "text_uz": "Xolam Zulfiya shanba kuni ertalab uyni tozalaydi. Keyin onam bilan xarid qilgani boradi. Kechqurun katta kechki ovqat pishiradi. Yakshanba kuni kech uxlaydi. Shundan keyin do'stlarinikiga boradi. Kechasi uyda dam oladi va kitob o'qiydi.",
+    "key_vocabulary": [
+      "dinner",
+      "friends",
+      "relaxes"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Aunt Zulfiya's weekend."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does she do on Saturday morning?",
+        "answer": "She cleans the house."
+      },
+      {
+        "q": "What does she do on Sunday after she sleeps?",
+        "answer": "She visits her friends."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Does she like reading?",
+        "answer": "Yes, she reads a book at night."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U12_L07_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Dam olish kuningiz haqida then va after that bilan 6 gap yozing.",
+    "model_answer": "On Saturday I get up late. Then I clean my room. After that I go shopping. In the evening I watch a film. On Sunday I visit my grandmother. At night I read a book.",
+    "assessment_criteria": [
+      "Uses then/after that",
+      "Time words correct"
+    ],
+    "common_mistakes": [
+      "at Saturday",
+      "in the night"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U12_L07_MC1",
+        "q": "I get up late ___ Sunday.",
+        "options": [
+          "in",
+          "on",
+          "at",
+          "to"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "on + kun."
+      },
+      {
+        "id": "A1_U12_L07_MC2",
+        "q": "He reads ___ night.",
+        "options": [
+          "in",
+          "on",
+          "at",
+          "by"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "at night."
+      },
+      {
+        "id": "A1_U12_L07_MC3",
+        "q": "She cleans, ___ she goes shopping.",
+        "options": [
+          "and then she",
+          "them",
+          "than",
+          "then"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "then."
+      },
+      {
+        "id": "A1_U12_L07_MC4",
+        "q": "She cleans ___ the morning.",
+        "options": [
+          "in",
+          "at",
+          "on",
+          "to"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "in the morning."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U12_L07_FB1",
+        "sentence": "She cleans the house ____ the morning.",
+        "answer": "in",
+        "explanation_uz": "in the morning."
+      },
+      {
+        "id": "A1_U12_L07_FB2",
+        "sentence": "He reads ____ night.",
+        "answer": "at",
+        "explanation_uz": "at night."
+      },
+      {
+        "id": "A1_U12_L07_FB3",
+        "sentence": "____ that, we eat lunch.",
+        "answer": "After",
+        "explanation_uz": "after that."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U12_L07_SB1",
+        "words": [
+          "Then",
+          "she",
+          "goes",
+          "shopping",
+          "."
+        ],
+        "answer": "Then she goes shopping.",
+        "explanation_uz": "Then + gap."
+      },
+      {
+        "id": "A1_U12_L07_SB2",
+        "words": [
+          "He",
+          "sleeps",
+          "late",
+          "on",
+          "Sunday",
+          "."
+        ],
+        "answer": "He sleeps late on Sunday.",
+        "explanation_uz": "on Sunday."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U12_L07_TR1",
+        "direction": "en-uz",
+        "source": "Then he goes shopping.",
+        "answer": "Keyin u xarid qilgani boradi."
+      },
+      {
+        "id": "A1_U12_L07_TR2",
+        "direction": "uz-en",
+        "source": "Shundan keyin u do'stlarinikiga boradi.",
+        "answer": "After that she visits her friends."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U12_L07_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va kunning tartibini toping."
+    },
+    "speaking_task": {
+      "id": "A1_U12_L07_ST1",
+      "instruction_uz": "Dam olish kuningiz haqida ayting."
+    },
+    "writing_task": {
+      "id": "A1_U12_L07_WT1",
+      "instruction_uz": "Dam olish kuningizni tasvirlang.",
+      "model_answer": "On Saturday I get up late. Then I clean my room. After that I visit my friends."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U12_L07_RP1",
+      "scenario": "Weekend chat",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Tell about the weekend",
+      "useful_expressions": [
+        "What do you do at the weekend?",
+        "Then I ...",
+        "After that I ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "said 4 steps",
+        "used then/after that"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U12_L07_RP2",
+      "scenario": "Family report",
+      "ai_role": "Teacher",
+      "learner_role": "You",
+      "goal": "Describe a family member's weekend",
+      "useful_expressions": [
+        "On Saturday she ...",
+        "Then she ...",
+        "At night she ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "correct -s"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "weekend",
+      "visit",
+      "shopping",
+      "relax",
+      "sleep",
+      "clean",
+      "then",
+      "after that",
+      "in the morning",
+      "at night"
+    ],
+    "main_grammar": "then, after that, and. in the morning, at night, on Saturday.",
+    "useful_expressions": [
+      "Then she goes shopping.",
+      "After that he visits friends.",
+      "He reads at night."
+    ],
+    "checklist": [
+      "I can order events",
+      "I use in/at/on correctly",
+      "I can describe a weekend"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write a text about your Sunday.",
+    "Use then and after that at least twice."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

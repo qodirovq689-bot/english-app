@@ -1,0 +1,751 @@
+{
+  "lesson_id": "B1_U11_L03",
+  "level": "B1",
+  "unit_id": "B1_U11",
+  "lesson_number": 3,
+  "title_en": "Who Was It Written By?",
+  "title_uz": "Uni kim yozgan?",
+  "duration_minutes": 12,
+  "topic": "Passive questions and by + agent",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: passive questions and by + agent",
+      "uz": "Grammatikani qo'llash: passive questions and by + agent"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B1_U11_L02"
+  ],
+  "communication_outcome": "You can talk and write about: passive questions and by + agent.",
+  "vocabulary": [
+    {
+      "vocab_id": "B1_U11_L03_V01",
+      "en": "author",
+      "ipa": "/ˈɔːθə/",
+      "pronunciation_uz": "oothe",
+      "uz": "muallif",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Passive questions and by + agent",
+      "example_en": "The author is famous.",
+      "example_uz": "Muallif mashhur.",
+      "collocations": "a best-selling author",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U11_L03_V02",
+      "en": "director",
+      "ipa": "/dəˈrektə/",
+      "pronunciation_uz": "direkte",
+      "uz": "rejissyor",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Passive questions and by + agent",
+      "example_en": "The director won a prize.",
+      "example_uz": "Rejissyor mukofot oldi.",
+      "collocations": "a film director",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U11_L03_V03",
+      "en": "composer",
+      "ipa": "/kəmˈpəʊzə/",
+      "pronunciation_uz": "kempouze",
+      "uz": "bastakor",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Passive questions and by + agent",
+      "example_en": "Mozart was a composer.",
+      "example_uz": "Motsart bastakor edi.",
+      "collocations": "a famous composer",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U11_L03_V04",
+      "en": "novel",
+      "ipa": "/ˈnɒvl/",
+      "pronunciation_uz": "novl",
+      "uz": "roman",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Passive questions and by + agent",
+      "example_en": "This novel was published in 1990.",
+      "example_uz": "Bu roman 1990-yilda nashr etilgan.",
+      "collocations": "write a novel",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U11_L03_V05",
+      "en": "publish",
+      "ipa": "/ˈpʌblɪʃ/",
+      "pronunciation_uz": "pablish",
+      "uz": "nashr etmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Passive questions and by + agent",
+      "example_en": "The book was published here.",
+      "example_uz": "Kitob bu yerda nashr etilgan.",
+      "collocations": "publish a book",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U11_L03_V06",
+      "en": "direct",
+      "ipa": "/dəˈrekt/",
+      "pronunciation_uz": "direkt",
+      "uz": "rejissyorlik qilmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Passive questions and by + agent",
+      "example_en": "Who directed it?",
+      "example_uz": "Uni kim rejissyorlik qilgan?",
+      "collocations": "direct a film",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U11_L03_V07",
+      "en": "perform",
+      "ipa": "/pəˈfɔːm/",
+      "pronunciation_uz": "pefom",
+      "uz": "ijro etmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Passive questions and by + agent",
+      "example_en": "The song was performed live.",
+      "example_uz": "Qo'shiq jonli ijro etilgan.",
+      "collocations": "perform on stage",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U11_L03_V08",
+      "en": "record",
+      "ipa": "/rɪˈkɔːd/",
+      "pronunciation_uz": "rikod",
+      "uz": "yozib olmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Passive questions and by + agent",
+      "example_en": "The album was recorded in London.",
+      "example_uz": "Albom Londonda yozilgan.",
+      "collocations": "record a song",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U11_L03_V09",
+      "en": "translate",
+      "ipa": "/trænsˈleɪt/",
+      "pronunciation_uz": "transleyt",
+      "uz": "tarjima qilmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Passive questions and by + agent",
+      "example_en": "It was translated into Uzbek.",
+      "example_uz": "U o'zbek tiliga tarjima qilingan.",
+      "collocations": "translate into",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U11_L03_V10",
+      "en": "award",
+      "ipa": "/əˈwɔːd/",
+      "pronunciation_uz": "eword",
+      "uz": "mukofot",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Passive questions and by + agent",
+      "example_en": "The film won an award.",
+      "example_uz": "Film mukofot oldi.",
+      "collocations": "win an award",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U11_L03_V11",
+      "en": "poem",
+      "ipa": "/ˈpəʊɪm/",
+      "pronunciation_uz": "pouim",
+      "uz": "she'r",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Passive questions and by + agent",
+      "example_en": "The poem was written in 1820.",
+      "example_uz": "She'r 1820-yilda yozilgan.",
+      "collocations": "a love poem",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U11_L03_V12",
+      "en": "masterpiece",
+      "ipa": "/ˈmɑːstəpiːs/",
+      "pronunciation_uz": "maastepiis",
+      "uz": "durdona",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Passive questions and by + agent",
+      "example_en": "It is a masterpiece.",
+      "example_uz": "Bu durdona.",
+      "collocations": "a true masterpiece",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two friends do a quiz about books, films and music.",
+    "context_uz": "Ikki do'st kitoblar, filmlar va musiqa bo'yicha viktorina o'ynaydi.",
+    "speakers": [
+      {
+        "name": "Nina",
+        "role": "friend"
+      },
+      {
+        "name": "Paul",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Nina",
+        "en": "Question one: Who was Hamlet written by?",
+        "uz": "Birinchi savol: Hamletni kim yozgan?"
+      },
+      {
+        "line": 2,
+        "speaker": "Paul",
+        "en": "It was written by Shakespeare. Easy!",
+        "uz": "Uni Shekspir yozgan. Oson!"
+      },
+      {
+        "line": 3,
+        "speaker": "Nina",
+        "en": "Question two: Was the film Titanic directed by James Cameron?",
+        "uz": "Ikkinchi savol: Titanik filmini Jeyms Kemeron rejissyorlik qilganmi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Paul",
+        "en": "Yes, it was. And it was watched by millions of people.",
+        "uz": "Ha. Uni millionlab odamlar tomosha qilgan."
+      },
+      {
+        "line": 5,
+        "speaker": "Nina",
+        "en": "Question three: Where was the Beatles' first album recorded?",
+        "uz": "Uchinchi savol: Beatles'ning birinchi albomi qayerda yozilgan?"
+      },
+      {
+        "line": 6,
+        "speaker": "Paul",
+        "en": "I think it was recorded in London.",
+        "uz": "Menimcha Londonda yozilgan."
+      }
+    ],
+    "key_expressions": [
+      "Hamlet was written by Shakespeare.",
+      "Was it directed by James Cameron?",
+      "It was recorded in London."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Who wrote Hamlet?",
+        "answer": "Shakespeare."
+      },
+      {
+        "q": "Who directed Titanic?",
+        "answer": "James Cameron."
+      },
+      {
+        "q": "Where was the album recorded?",
+        "answer": "London."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B1_G243",
+      "pattern": "passive questions and by + agent",
+      "explanation_uz": "Passiv savol: Was/Were + ega + V3? Is/Are + ega + V3? Wh-savol: Where was it made? Who was it painted by? Agent: by + shaxs. by faqat kerak bo'lganda: Hamlet was written by Shakespeare (muhim), My car was stolen (kim noma'lum).",
+      "forms": {
+        "positive": "It was written by Shakespeare.",
+        "negative": "It wasn't written by him.",
+        "question": "Who was it painted by?"
+      },
+      "examples": [
+        {
+          "en": "Who was this song written by?",
+          "uz": "Bu qo'shiqni kim yozgan?"
+        },
+        {
+          "en": "The film was directed by a woman.",
+          "uz": "Film ayol tomonidan rejissyorlik qilingan."
+        },
+        {
+          "en": "Was the room cleaned by the maid?",
+          "uz": "Xonani xizmatchi tozalaganmi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Who did it written by?",
+          "correct": "Who was it written by?",
+          "note_uz": "was + V3."
+        },
+        {
+          "incorrect": "It was wrote by him.",
+          "correct": "It was written by him.",
+          "note_uz": "V3."
+        },
+        {
+          "incorrect": "Was built the house?",
+          "correct": "Was the house built?",
+          "note_uz": "tartib."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "was / by / it / written / who",
+          "answer": "Who was it written by?"
+        },
+        {
+          "prompt": "directed / was / the / by / film / a woman",
+          "answer": "The film was directed by a woman."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: This poem is beautiful. Who was it written by? B: It was written by Alisher Navoiy. A: Was it translated into English? B: Yes, it was translated many times.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B1_audio_p03_a.zip",
+      "file": "B1_U11_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What is beautiful?",
+        "options": [
+          "A park",
+          "A song",
+          "A film",
+          "A poem"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "poem."
+      },
+      {
+        "q": "Writer?",
+        "options": [
+          "Navoiy",
+          "Tolstoy",
+          "Dickens",
+          "Shakespeare"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Navoiy."
+      },
+      {
+        "q": "Translated?",
+        "options": [
+          "No",
+          "Yes",
+          "Never",
+          "Once"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "many times."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Who was this song written by?",
+        "uz": "Bu qo'shiqni kim yozgan?"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Question one: Who was Hamlet written by?",
+      "Who was it written by?",
+      "It was directed by a woman."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "Who wrote Hamlet?",
+        "model_answer": "Shakespeare."
+      },
+      {
+        "q": "Who directed Titanic?",
+        "model_answer": "James Cameron."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: ask and answer passive questions"
+  },
+  "reading": {
+    "title": "Famous Works",
+    "text_en": "Many works of art are known all over the world. The novel War and Peace was written by Leo Tolstoy and has been translated into many languages. The film Parasite was directed by Bong Joon-ho and was given four Oscars. The opera The Magic Flute was composed by Mozart, and it is still performed in theatres today. Many other works are loved around the world too, and some of them were created hundreds of years ago. They are still studied in schools and discussed by readers and viewers today, which shows how powerful good art can be.",
+    "text_uz": "Ko'p san'at asarlari butun dunyoda mashhur. Urush va tinchlik romanini Lev Tolstoy yozgan va u ko'p tillarga tarjima qilingan. Parazit filmini Bong Jun-xo rejissyorlik qilgan va unga to'rtta Oskar berilgan. Sehrli fleyta operasini Motsart bastalagan va u bugun ham teatrlarda ijro etiladi. Dunyoning boshqa ko'plab asarlari ham sevib o'qiladi va ularning ba'zilari yuzlab yillar oldin yaratilgan. Ular bugun ham maktablarda o'rganiladi, kitobxonlar va tomoshabinlar tomonidan muhokama qilinadi, bu esa yaxshi san'at naqadar kuchli ekanini ko'rsatadi.",
+    "key_vocabulary": [
+      "opera",
+      "Oscar",
+      "theatre"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Famous Works"
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Tolstoy.",
+        "answer": "Four Oscars."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Mozart.",
+        "answer": "Theatres."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B1_reading_v2_p06.zip",
+      "file": "B1_U11_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write a quiz of 6 passive questions about books, films and music.",
+    "model_answer": "Who was Hamlet written by? Who was the Mona Lisa painted by? When was the first phone invented? Where was the 2008 Olympic Games held? Was Harry Potter written by a man or a woman? Who was The Magic Flute composed by?",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "Who did it written by?",
+      "It was wrote by him."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B1_U11_L03_MC1",
+        "q": "Who ___ it written by?",
+        "options": [
+          "is be",
+          "has",
+          "did",
+          "was"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "was."
+      },
+      {
+        "id": "B1_U11_L03_MC2",
+        "q": "The film ___ directed by a woman.",
+        "options": [
+          "was",
+          "is be",
+          "has",
+          "did"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "was."
+      },
+      {
+        "id": "B1_U11_L03_MC3",
+        "q": "___ the room cleaned yesterday?",
+        "options": [
+          "Did",
+          "Was",
+          "Has",
+          "Is"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Was."
+      },
+      {
+        "id": "B1_U11_L03_MC4",
+        "q": "Where ___ it made?",
+        "options": [
+          "did",
+          "were",
+          "was",
+          "has been"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "was."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B1_U11_L03_FB1",
+        "sentence": "Hamlet ____ written by Shakespeare.",
+        "answer": "was",
+        "explanation_uz": "was."
+      },
+      {
+        "id": "B1_U11_L03_FB2",
+        "sentence": "Who ____ the song sung by?",
+        "answer": "was",
+        "explanation_uz": "was."
+      },
+      {
+        "id": "B1_U11_L03_FB3",
+        "sentence": "The pictures ____ painted by a child.",
+        "answer": "were",
+        "explanation_uz": "were."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B1_U11_L03_SB1",
+        "words": [
+          "Who",
+          "was",
+          "it",
+          "written",
+          "by",
+          "?"
+        ],
+        "answer": "Who was it written by?",
+        "explanation_uz": "was written"
+      },
+      {
+        "id": "B1_U11_L03_SB2",
+        "words": [
+          "The",
+          "film",
+          "was",
+          "directed",
+          "by",
+          "a",
+          "woman",
+          "."
+        ],
+        "answer": "The film was directed by a woman.",
+        "explanation_uz": "by + agent"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B1_U11_L03_TR1",
+        "direction": "en-uz",
+        "source": "It was translated into Uzbek.",
+        "answer": "U o'zbek tiliga tarjima qilingan."
+      },
+      {
+        "id": "B1_U11_L03_TR2",
+        "direction": "uz-en",
+        "source": "Uni kim yozgan?",
+        "answer": "Who was it written by?"
+      }
+    ],
+    "listening_task": {
+      "id": "B1_U11_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B1_U11_L03_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B1_U11_L03_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Who was Hamlet written by? Who was the Mona Lisa painted by? When was the first phone invented? Where was the 2008 Olympic Games held? Was Harry Potter written by a man or a woman? Who was The Magic Flute composed by?."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B1_U11_L03_RP1",
+      "scenario": "Quiz",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Ask quiz questions",
+      "useful_expressions": [
+        "Who was ... by?",
+        "Was it ...?",
+        "When was it ...?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 questions",
+        "answers"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B1_U11_L03_RP2",
+      "scenario": "Class",
+      "ai_role": "Teacher",
+      "learner_role": "You",
+      "goal": "Talk about a favourite book",
+      "useful_expressions": [
+        "It was written by ...",
+        "It was published ...",
+        "It was translated ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 passive sentences",
+        "opinion"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "author",
+      "director",
+      "composer",
+      "novel",
+      "publish",
+      "direct",
+      "perform",
+      "record",
+      "translate",
+      "award",
+      "poem",
+      "masterpiece"
+    ],
+    "main_grammar": "Passive questions and by + agent.",
+    "useful_expressions": [
+      "Who was it written by?",
+      "It was directed by a woman.",
+      "Was it cleaned?"
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

@@ -1,0 +1,718 @@
+{
+  "lesson_id": "A1_U15_L04",
+  "level": "A1",
+  "unit_id": "A1_U15",
+  "lesson_number": 4,
+  "title_en": "I Drive to Work",
+  "title_uz": "Men ishga mashinada boraman",
+  "duration_minutes": 12,
+  "topic": "Travelling by car",
+  "learning_objectives": [
+    {
+      "en": "Talk about driving and cars",
+      "uz": "Mashina haydash va mashinalar haqida gapirish"
+    },
+    {
+      "en": "Use Do you drive? / I don't drive",
+      "uz": "Do you drive? / I don't drive ishlatish"
+    },
+    {
+      "en": "Describe a car journey",
+      "uz": "Mashinada sayohatni tasvirlash"
+    }
+  ],
+  "prerequisites": [
+    "A1_U15_L03"
+  ],
+  "communication_outcome": "You can talk about driving and car journeys.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U15_L04_V01",
+      "en": "drive",
+      "ipa": "/draɪv/",
+      "pronunciation_uz": "drayv",
+      "uz": "mashina haydamoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Travelling by car",
+      "example_en": "My father drives to work.",
+      "example_uz": "Dadam ishga mashinada boradi.",
+      "collocations": "drive a car",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U15_L04_V02",
+      "en": "driver",
+      "ipa": "/ˈdraɪvə/",
+      "pronunciation_uz": "drayve",
+      "uz": "haydovchi",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travelling by car",
+      "example_en": "He is a good driver.",
+      "example_uz": "U yaxshi haydovchi.",
+      "collocations": "a taxi driver",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U15_L04_V03",
+      "en": "licence",
+      "ipa": "/ˈlaɪsns/",
+      "pronunciation_uz": "laysns",
+      "uz": "guvohnoma",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travelling by car",
+      "example_en": "I have a driving licence.",
+      "example_uz": "Mening haydovchilik guvohnomam bor.",
+      "collocations": "driving licence",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U15_L04_V04",
+      "en": "petrol",
+      "ipa": "/ˈpetrəl/",
+      "pronunciation_uz": "petrel",
+      "uz": "benzin",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travelling by car",
+      "example_en": "Petrol is expensive.",
+      "example_uz": "Benzin qimmat.",
+      "collocations": "a petrol station",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U15_L04_V05",
+      "en": "traffic",
+      "ipa": "/ˈtræfɪk/",
+      "pronunciation_uz": "trefik",
+      "uz": "tirbandlik, harakat",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travelling by car",
+      "example_en": "The traffic is bad.",
+      "example_uz": "Tirbandlik yomon.",
+      "collocations": "heavy traffic",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U15_L04_V06",
+      "en": "road",
+      "ipa": "/rəʊd/",
+      "pronunciation_uz": "roud",
+      "uz": "yo'l",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travelling by car",
+      "example_en": "The road is busy.",
+      "example_uz": "Yo'l gavjum.",
+      "collocations": "a long road",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U15_L04_V07",
+      "en": "park",
+      "ipa": "/pɑːk/",
+      "pronunciation_uz": "paak",
+      "uz": "to'xtatmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Travelling by car",
+      "example_en": "I park near the office.",
+      "example_uz": "Men mashinani ofis yaqinida qo'yaman.",
+      "collocations": "park the car",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U15_L04_V08",
+      "en": "passenger",
+      "ipa": "/ˈpæsɪndʒə/",
+      "pronunciation_uz": "pesinje",
+      "uz": "yo'lovchi",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travelling by car",
+      "example_en": "I have one passenger.",
+      "example_uz": "Mening bitta yo'lovchim bor.",
+      "collocations": "a bus passenger",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U15_L04_V09",
+      "en": "seat belt",
+      "ipa": "/ˈsiːt belt/",
+      "pronunciation_uz": "siit belt",
+      "uz": "xavfsizlik kamari",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Travelling by car",
+      "example_en": "Wear your seat belt.",
+      "example_uz": "Xavfsizlik kamarini taqing.",
+      "collocations": "a seat belt",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U15_L04_V10",
+      "en": "slowly",
+      "ipa": "/ˈsləʊli/",
+      "pronunciation_uz": "slouli",
+      "uz": "sekin",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Travelling by car",
+      "example_en": "Drive slowly, please.",
+      "example_uz": "Iltimos, sekin haydang.",
+      "collocations": "drive slowly",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two colleagues talk about their journey to work.",
+    "context_uz": "Ikki hamkasb ishga qatnov haqida gaplashmoqda.",
+    "speakers": [
+      {
+        "name": "Bobur",
+        "role": "colleague"
+      },
+      {
+        "name": "Shahlo",
+        "role": "colleague"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Bobur",
+        "en": "Do you drive to work, Shahlo?",
+        "uz": "Shahlo, ishga mashinada borasanmi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Shahlo",
+        "en": "No, I don't. I don't have a licence. I go by bus.",
+        "uz": "Yo'q. Mening guvohnomam yo'q. Avtobusda boraman."
+      },
+      {
+        "line": 3,
+        "speaker": "Bobur",
+        "en": "I drive. But the traffic is bad in the morning.",
+        "uz": "Men mashinada boraman. Lekin ertalab tirbandlik yomon."
+      },
+      {
+        "line": 4,
+        "speaker": "Shahlo",
+        "en": "How long does it take?",
+        "uz": "Qancha vaqt oladi?"
+      },
+      {
+        "line": 5,
+        "speaker": "Bobur",
+        "en": "About forty minutes. And parking is expensive.",
+        "uz": "Taxminan qirq daqiqa. Va mashina qo'yish qimmat."
+      },
+      {
+        "line": 6,
+        "speaker": "Shahlo",
+        "en": "So the bus is better!",
+        "uz": "Demak avtobus yaxshiroq!"
+      }
+    ],
+    "key_expressions": [
+      "Do you drive to work?",
+      "I don't have a licence.",
+      "The traffic is bad."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Does Shahlo drive?",
+        "answer": "No, she doesn't."
+      },
+      {
+        "q": "Why not?",
+        "answer": "She doesn't have a licence."
+      },
+      {
+        "q": "Why is Bobur's journey long?",
+        "answer": "The traffic is bad."
+      }
+    ],
+    "shadowing_task": "Say: I drive to work, but the traffic is bad."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G116",
+      "pattern": "Do you drive? I drive / I don't drive. He drives. Does she drive? have/don't have a licence",
+      "explanation_uz": "Mashina haydashga oid: Do you drive? Yes, I do. / No, I don't. He drives (he/she bilan -s). Guvohnoma: I have a licence. I don't have a licence. Xuddi shu rejada: Does she drive? She doesn't drive. 'by car' - umumiy, 'drive' - haydab bormoq: I drive to work = I go to work by car. Sifatlar: bad traffic, heavy traffic, busy road.",
+      "forms": {
+        "positive": "I drive to work. He drives slowly.",
+        "negative": "I don't drive. She doesn't have a licence.",
+        "question": "Do you drive? Does he have a licence?"
+      },
+      "examples": [
+        {
+          "en": "I don't drive.",
+          "uz": "Men mashina haydamayman."
+        },
+        {
+          "en": "She has a licence.",
+          "uz": "Uning guvohnomasi bor."
+        },
+        {
+          "en": "Does he drive to work?",
+          "uz": "U ishga mashinada boradimi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "He drive to work.",
+          "correct": "He drives to work.",
+          "note_uz": "he - drives."
+        },
+        {
+          "incorrect": "Does she drives?",
+          "correct": "Does she drive?",
+          "note_uz": "Does + asosiy fe'l."
+        },
+        {
+          "incorrect": "I don't have licence.",
+          "correct": "I don't have a licence.",
+          "note_uz": "a licence."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "he / drive / work",
+          "answer": "He drives to work."
+        },
+        {
+          "prompt": "she / not / drive",
+          "answer": "She doesn't drive."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Do you drive? B: Yes, I do. I drive to work every day. A: Is the traffic bad? B: Yes, it is in the morning. A: Do you park near the office? B: No, I park far away. It's cheaper.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U15_L04_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Does B drive?",
+        "options": [
+          "Never",
+          "No",
+          "Sometimes",
+          "Yes"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Yes, I do."
+      },
+      {
+        "q": "When is the traffic bad?",
+        "options": [
+          "In the morning",
+          "At night",
+          "At weekends",
+          "At noon"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "in the morning."
+      },
+      {
+        "q": "Where does B park?",
+        "options": [
+          "Behind a shop",
+          "Far away",
+          "Near the office",
+          "At home"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "far away."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "far away",
+        "uz": "uzoqda"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Do you drive?",
+      "I don't have a licence.",
+      "The traffic is bad.",
+      "I park near the office.",
+      "Drive slowly."
+    ],
+    "pronunciation_focus": "'licence' - LAY-sns. 'petrol' - PE-trel. 'traffic' - TRE-fik.",
+    "question_answer": [
+      {
+        "q": "Do you drive?",
+        "model_answer": "No, I don't."
+      },
+      {
+        "q": "Does your father drive?",
+        "model_answer": "Yes, he does. He drives to work."
+      }
+    ],
+    "sentence_construction": [
+      "Ask 3 people Do you drive?",
+      "Describe a car journey."
+    ],
+    "short_monologue": "Describe a car journey to a friend (6 sentences).",
+    "ai_tutor_conversation": "The AI tutor asks about driving. Answer and ask it questions."
+  },
+  "reading": {
+    "title": "Rush Hour",
+    "text_en": "My uncle drives to work every day. He leaves home at seven because the traffic is bad at eight. The road to the centre is busy. He parks far from the office because parking near it is expensive. He drives slowly and he always wears a seat belt.",
+    "text_uz": "Amakim har kuni ishga mashinada boradi. U uydan soat yettida chiqadi, chunki soat sakkizda tirbandlik yomon. Markazga yo'l gavjum. U mashinani ofisdan uzoqqa qo'yadi, chunki yaqinida to'xtatish qimmat. U sekin haydaydi va doim xavfsizlik kamarini taqadi.",
+    "key_vocabulary": [
+      "rush hour",
+      "always",
+      "office"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "The uncle's daily drive."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What time does he leave?",
+        "answer": "At seven."
+      },
+      {
+        "q": "Why does he park far away?",
+        "answer": "Parking near the office is expensive."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Is he a safe driver?",
+        "answer": "Yes, he drives slowly and wears a seat belt."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U15_L04_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Mashinada sayohatingiz haqida 6 gap yozing (yoki kimdir haqida).",
+    "model_answer": "My father drives to work. He leaves at seven. The road is busy. The traffic is bad. He parks near the office. He wears a seat belt.",
+    "assessment_criteria": [
+      "Uses drive/drives",
+      "6 sentences"
+    ],
+    "common_mistakes": [
+      "He drive",
+      "Does she drives"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U15_L04_MC1",
+        "q": "He ___ to work.",
+        "options": [
+          "driving",
+          "drive",
+          "is drive",
+          "drives"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "he drives."
+      },
+      {
+        "id": "A1_U15_L04_MC2",
+        "q": "___ you drive?",
+        "options": [
+          "Do",
+          "Does",
+          "Are",
+          "Is"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Do you drive?"
+      },
+      {
+        "id": "A1_U15_L04_MC3",
+        "q": "She doesn't ___.",
+        "options": [
+          "drives",
+          "drive",
+          "driven",
+          "driving"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "doesn't + asosiy fe'l."
+      },
+      {
+        "id": "A1_U15_L04_MC4",
+        "q": "I have ___ licence.",
+        "options": [
+          "the",
+          "some",
+          "a",
+          "an"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "a licence."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U15_L04_FB1",
+        "sentence": "My father ____ to work.",
+        "answer": "drives",
+        "explanation_uz": "he drives."
+      },
+      {
+        "id": "A1_U15_L04_FB2",
+        "sentence": "____ you drive?",
+        "answer": "Do",
+        "explanation_uz": "Do."
+      },
+      {
+        "id": "A1_U15_L04_FB3",
+        "sentence": "She doesn't ____.",
+        "answer": "drive",
+        "explanation_uz": "doesn't + drive."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U15_L04_SB1",
+        "words": [
+          "He",
+          "drives",
+          "to",
+          "work",
+          "."
+        ],
+        "answer": "He drives to work.",
+        "explanation_uz": "he drives."
+      },
+      {
+        "id": "A1_U15_L04_SB2",
+        "words": [
+          "Do",
+          "you",
+          "drive",
+          "?"
+        ],
+        "answer": "Do you drive?",
+        "explanation_uz": "Do you drive?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U15_L04_TR1",
+        "direction": "en-uz",
+        "source": "I don't have a licence.",
+        "answer": "Mening guvohnomam yo'q."
+      },
+      {
+        "id": "A1_U15_L04_TR2",
+        "direction": "uz-en",
+        "source": "U ishga mashinada boradi.",
+        "answer": "He drives to work."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U15_L04_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va haydash haqidagi ma'lumotni toping."
+    },
+    "speaking_task": {
+      "id": "A1_U15_L04_ST1",
+      "instruction_uz": "Haydash haqida ayting."
+    },
+    "writing_task": {
+      "id": "A1_U15_L04_WT1",
+      "instruction_uz": "Mashinada sayohat haqida yozing.",
+      "model_answer": "My father drives to work. The traffic is bad. He parks near the office."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U15_L04_RP1",
+      "scenario": "Commute",
+      "ai_role": "Colleague",
+      "learner_role": "You",
+      "goal": "Talk about driving",
+      "useful_expressions": [
+        "Do you drive?",
+        "How long does it take?",
+        "The traffic is ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 2 questions",
+        "answered 2"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U15_L04_RP2",
+      "scenario": "Family",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Describe your father/mother's car journey",
+      "useful_expressions": [
+        "He/She drives ...",
+        "The traffic is ...",
+        "He/She parks ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "correct -s"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "drive",
+      "driver",
+      "licence",
+      "petrol",
+      "traffic",
+      "road",
+      "park",
+      "passenger",
+      "seat belt",
+      "slowly"
+    ],
+    "main_grammar": "Do you drive? I drive / He drives. I don't have a licence. traffic, park, petrol.",
+    "useful_expressions": [
+      "Do you drive?",
+      "He drives to work.",
+      "The traffic is bad."
+    ],
+    "checklist": [
+      "I can talk about driving",
+      "I use drive/drives correctly",
+      "I can describe a car journey"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Ask 3 people Do you drive?",
+    "Write about a car journey."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

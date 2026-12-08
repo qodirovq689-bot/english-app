@@ -1,0 +1,729 @@
+{
+  "lesson_id": "A1_U04_L07",
+  "level": "A1",
+  "unit_id": "A1_U04",
+  "lesson_number": 7,
+  "title_en": "Putting It Together: Time and Plans",
+  "title_uz": "Hammasini birlashtiramiz: vaqt va rejalar",
+  "duration_minutes": 15,
+  "topic": "Review: Time and days",
+  "learning_objectives": [
+    {
+      "en": "Combine days, times and dates",
+      "uz": "Kun, vaqt va sanalarni birlashtirish"
+    },
+    {
+      "en": "Use at/on/in correctly",
+      "uz": "at/on/in ni to'g'ri ishlatish"
+    },
+    {
+      "en": "Make simple appointments",
+      "uz": "Oddiy uchrashuv belgilash"
+    }
+  ],
+  "prerequisites": [
+    "A1_U04_L06"
+  ],
+  "communication_outcome": "You can make a plan with a day, a time and a date.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U04_L07_V01",
+      "en": "appointment",
+      "ipa": "/əˈpɔɪntmənt/",
+      "pronunciation_uz": "apoyntment",
+      "uz": "uchrashuv (belgilangan)",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Review: Time and days",
+      "example_en": "I have an appointment at ten.",
+      "example_uz": "Menda soat o'nda uchrashuv bor.",
+      "collocations": "make an appointment",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L07_V02",
+      "en": "meeting",
+      "ipa": "/ˈmiːtɪŋ/",
+      "pronunciation_uz": "miiting",
+      "uz": "yig'ilish",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Review: Time and days",
+      "example_en": "The meeting is on Monday.",
+      "example_uz": "Yig'ilish dushanba kuni.",
+      "collocations": "a meeting at nine",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L07_V03",
+      "en": "free",
+      "ipa": "/friː/",
+      "pronunciation_uz": "frii",
+      "uz": "bo'sh (vaqt)",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Review: Time and days",
+      "example_en": "Are you free on Friday?",
+      "example_uz": "Juma kuni bandmisiz?",
+      "collocations": "free time",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L07_V04",
+      "en": "busy",
+      "ipa": "/ˈbɪzi/",
+      "pronunciation_uz": "bizi",
+      "uz": "band",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Review: Time and days",
+      "example_en": "I'm busy on Tuesday.",
+      "example_uz": "Seshanba kuni bandman.",
+      "collocations": "very busy",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L07_V05",
+      "en": "next week",
+      "ipa": "/nekst ˈwiːk/",
+      "pronunciation_uz": "nekst viik",
+      "uz": "keyingi hafta",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Review: Time and days",
+      "example_en": "See you next week.",
+      "example_uz": "Keyingi hafta ko'rishamiz.",
+      "collocations": "next week",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L07_V06",
+      "en": "this week",
+      "ipa": "/ðɪs ˈwiːk/",
+      "pronunciation_uz": "dhis viik",
+      "uz": "shu hafta",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Review: Time and days",
+      "example_en": "I'm busy this week.",
+      "example_uz": "Shu hafta bandman.",
+      "collocations": "this week",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L07_V07",
+      "en": "calendar",
+      "ipa": "/ˈkælɪndə/",
+      "pronunciation_uz": "kalinde",
+      "uz": "taqvim",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Review: Time and days",
+      "example_en": "Look at the calendar.",
+      "example_uz": "Taqvimga qarang.",
+      "collocations": "a wall calendar",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L07_V08",
+      "en": "remember",
+      "ipa": "/rɪˈmembə/",
+      "pronunciation_uz": "rimembe",
+      "uz": "eslamoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Review: Time and days",
+      "example_en": "Remember the date.",
+      "example_uz": "Sanani eslab qoling.",
+      "collocations": "remember to call",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L07_V09",
+      "en": "on time",
+      "ipa": "/ɒn ˈtaɪm/",
+      "pronunciation_uz": "on taym",
+      "uz": "o'z vaqtida",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Review: Time and days",
+      "example_en": "Be on time!",
+      "example_uz": "O'z vaqtida keling!",
+      "collocations": "arrive on time",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L07_V10",
+      "en": "see you",
+      "ipa": "/ˈsiː juː/",
+      "pronunciation_uz": "sii yu",
+      "uz": "ko'rishguncha",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Review: Time and days",
+      "example_en": "See you on Monday.",
+      "example_uz": "Dushanba kuni ko'rishamiz.",
+      "collocations": "see you soon",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two friends find a time to meet.",
+    "context_uz": "Ikki do'st uchrashish uchun vaqt topmoqda.",
+    "speakers": [
+      {
+        "name": "Kamola",
+        "role": "friend"
+      },
+      {
+        "name": "Dan",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Dan",
+        "en": "Are you free next week, Kamola?",
+        "uz": "Kamola, keyingi hafta bo'shmisiz?"
+      },
+      {
+        "line": 2,
+        "speaker": "Kamola",
+        "en": "Let me check my calendar. I'm busy on Monday and Tuesday.",
+        "uz": "Taqvimga qarayman. Dushanba va seshanba bandman."
+      },
+      {
+        "line": 3,
+        "speaker": "Dan",
+        "en": "What about Wednesday?",
+        "uz": "Chorshanba-chi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Kamola",
+        "en": "Wednesday is OK. I finish work at five.",
+        "uz": "Chorshanba bo'ladi. Ishni beshda tugataman."
+      },
+      {
+        "line": 5,
+        "speaker": "Dan",
+        "en": "Let's meet at half past five at the café.",
+        "uz": "Besh yarimda kafeda uchrashaylik."
+      },
+      {
+        "line": 6,
+        "speaker": "Kamola",
+        "en": "Great. That's the twelfth of March, right?",
+        "uz": "Zo'r. Bu o'n ikkinchi mart, to'g'rimi?"
+      },
+      {
+        "line": 7,
+        "speaker": "Dan",
+        "en": "Yes, the twelfth. Please be on time!",
+        "uz": "Ha, o'n ikkinchi. Iltimos, o'z vaqtida keling!"
+      },
+      {
+        "line": 8,
+        "speaker": "Kamola",
+        "en": "Of course. See you on Wednesday!",
+        "uz": "Albatta. Chorshanba kuni ko'rishamiz!"
+      }
+    ],
+    "key_expressions": [
+      "Are you free on ...?",
+      "I'm busy on ...",
+      "See you on Wednesday."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Which days is Kamola busy?",
+        "answer": "Monday and Tuesday."
+      },
+      {
+        "q": "What time do they meet?",
+        "answer": "At half past five."
+      },
+      {
+        "q": "What is the date?",
+        "answer": "The twelfth of March."
+      }
+    ],
+    "shadowing_task": "Say: Are you free on ...? Let's meet at ..."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G031",
+      "pattern": "Are you free on + day? Let's meet at + time.",
+      "explanation_uz": "Uchrashuv belgilash uchun: Are you free on Friday? - bo'shmisiz? I'm busy on ... - bandman. Let's meet at ... - ...da uchrashaylik. What about + kun/vaqt? - ...-chi? Barcha o'rgangan predloglarni birlashtiramiz: on Wednesday, at half past five, in March, on the twelfth of March. 'next week/this week' oldidan predlog kerak emas: I'm busy next week.",
+      "forms": {
+        "positive": "I'm free on Friday.",
+        "negative": "I'm not free on Monday.",
+        "question": "Are you free on Friday?"
+      },
+      "examples": [
+        {
+          "en": "Are you free on Saturday?",
+          "uz": "Shanba kuni bo'shmisiz?"
+        },
+        {
+          "en": "Let's meet at six o'clock.",
+          "uz": "Soat oltida uchrashaylik."
+        },
+        {
+          "en": "I'm busy next week.",
+          "uz": "Keyingi hafta bandman."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I'm busy in Monday.",
+          "correct": "I'm busy on Monday.",
+          "note_uz": "Kun bilan 'on'."
+        },
+        {
+          "incorrect": "See you in Friday.",
+          "correct": "See you on Friday.",
+          "note_uz": "Kun bilan 'on'."
+        },
+        {
+          "incorrect": "I'm busy on next week.",
+          "correct": "I'm busy next week.",
+          "note_uz": "next/this/last dan oldin predlog ishlatilmaydi."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Complete: Let's meet ___ Friday ___ six.",
+          "answer": "on / at"
+        },
+        {
+          "prompt": "Is this correct? I'm busy on next week.",
+          "answer": "No. I'm busy next week."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Voicemail",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Hello, this is Dr Wood's office. Your appointment is on Thursday the fourth of April at quarter past ten in the morning. Please arrive ten minutes early. If you can't come, call us before Wednesday at five o'clock. The office is closed on Sunday. Thank you.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U04_L07_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What day is the appointment?",
+        "options": [
+          "Thursday",
+          "Sunday",
+          "Wednesday",
+          "Monday"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "On Thursday."
+      },
+      {
+        "q": "What time is it?",
+        "options": [
+          "11:15",
+          "10:15",
+          "9:15",
+          "10:45"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Quarter past ten."
+      },
+      {
+        "q": "When is the office closed?",
+        "options": [
+          "Saturday",
+          "Thursday",
+          "Sunday",
+          "Wednesday"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "On Sunday."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "arrive",
+        "uz": "kelmoq"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Are you free on Friday?",
+      "I'm busy on Monday.",
+      "Let's meet at six.",
+      "What about Wednesday?",
+      "See you on time!"
+    ],
+    "pronunciation_focus": "'Wednesday' - 'VENZ-dey'. 'busy' - 'BI-zi' (u aytilmaydi). 'calendar' - 'KA-lin-de'.",
+    "question_answer": [
+      {
+        "q": "Are you free on Saturday?",
+        "model_answer": "Yes, I am. / No, I'm busy."
+      },
+      {
+        "q": "What time shall we meet?",
+        "model_answer": "Let's meet at ..."
+      }
+    ],
+    "sentence_construction": [
+      "Make a plan with a day and a time.",
+      "Say a date and a time."
+    ],
+    "short_monologue": "Describe your plan for next week in 6 sentences.",
+    "ai_tutor_conversation": "The AI tutor suggests days and times. Find a time you both like."
+  },
+  "reading": {
+    "title": "A Busy Week",
+    "text_en": "Tom has a busy week. On Monday he has a meeting at nine. On Tuesday he has an appointment at the dentist at half past two. On Wednesday he is free in the evening. On Thursday he works until six. On Friday he meets his friend Sam at quarter past seven. At the weekend he relaxes. Next week is the fourth of May, and his sister's birthday is on the sixth.",
+    "text_uz": "Tomning haftasi band. Dushanba kuni soat to'qqizda yig'ilishi bor. Seshanba kuni ikki yarimda tish shifokorida uchrashuvi bor. Chorshanba kuni kechqurun bo'sh. Payshanba kuni oltigacha ishlaydi. Juma kuni do'sti Sem bilan 7:15 da uchrashadi. Dam olish kunlari dam oladi. Keyingi hafta to'rtinchi may, opasining tug'ilgan kuni oltinchisida.",
+    "key_vocabulary": [
+      "meeting",
+      "dentist",
+      "free",
+      "until"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Tom's busy week."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "When is Tom's meeting?",
+        "answer": "On Monday at nine."
+      },
+      {
+        "q": "When is his sister's birthday?",
+        "answer": "On the sixth of May."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Is Tom free on Tuesday afternoon?",
+        "answer": "No, he has a dentist appointment."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U04_L07_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Do'stingizga xabar yozing: uchrashuv uchun kun, vaqt va joy taklif qiling.",
+    "model_answer": "Hi Anna! Are you free on Saturday? Let's meet at the café at half past ten. On Sunday I'm busy. See you on Saturday!",
+    "assessment_criteria": [
+      "Suggests day/time",
+      "Uses on/at correctly",
+      "Greeting and closing"
+    ],
+    "common_mistakes": [
+      "in Saturday"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U04_L07_MC1",
+        "q": "Are you free ___ Friday?",
+        "options": [
+          "on",
+          "at",
+          "in",
+          "to"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "on Friday."
+      },
+      {
+        "id": "A1_U04_L07_MC2",
+        "q": "Let's meet ___ half past six.",
+        "options": [
+          "in",
+          "at",
+          "to",
+          "on"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "at + soat."
+      },
+      {
+        "id": "A1_U04_L07_MC3",
+        "q": "I'm busy ___ week.",
+        "options": [
+          "at this",
+          "on this",
+          "this",
+          "in this"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "this week - predlogsiz."
+      },
+      {
+        "id": "A1_U04_L07_MC4",
+        "q": "Which is correct?",
+        "options": [
+          "See you Monday on.",
+          "See you at Monday.",
+          "See you in Monday.",
+          "See you on Monday."
+        ],
+        "correct_index": 3,
+        "explanation_uz": "on + kun."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U04_L07_FB1",
+        "sentence": "My appointment is ____ Thursday.",
+        "answer": "on",
+        "explanation_uz": "on + kun."
+      },
+      {
+        "id": "A1_U04_L07_FB2",
+        "sentence": "The meeting is ____ ten o'clock.",
+        "answer": "at",
+        "explanation_uz": "at + soat."
+      },
+      {
+        "id": "A1_U04_L07_FB3",
+        "sentence": "Her birthday is ____ December.",
+        "answer": "in",
+        "explanation_uz": "in + oy."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U04_L07_SB1",
+        "words": [
+          "Are",
+          "free",
+          "you",
+          "Friday",
+          "on",
+          "?"
+        ],
+        "answer": "Are you free on Friday?",
+        "explanation_uz": "Are you free on + kun?"
+      },
+      {
+        "id": "A1_U04_L07_SB2",
+        "words": [
+          "at",
+          "Let's",
+          "six",
+          "meet",
+          "."
+        ],
+        "answer": "Let's meet at six.",
+        "explanation_uz": "Let's meet at + vaqt."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U04_L07_TR1",
+        "direction": "en-uz",
+        "source": "I'm busy on Tuesday, but I'm free on Wednesday.",
+        "answer": "Seshanba kuni bandman, lekin chorshanba kuni bo'shman."
+      },
+      {
+        "id": "A1_U04_L07_TR2",
+        "direction": "uz-en",
+        "source": "Juma kuni soat beshda uchrashamiz.",
+        "answer": "Let's meet on Friday at five."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U04_L07_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va shifokor qabulining kun, sana va vaqtini yozing."
+    },
+    "speaking_task": {
+      "id": "A1_U04_L07_ST1",
+      "instruction_uz": "Hamkasbingiz bilan uchrashuv belgilang."
+    },
+    "writing_task": {
+      "id": "A1_U04_L07_WT1",
+      "instruction_uz": "Uchrashuv taklifi haqida 4 jumla yozing.",
+      "model_answer": "Hi Sam! Are you free on Thursday? Let's meet at six o'clock. I'm busy on Friday. See you on Thursday!"
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U04_L07_RP1",
+      "scenario": "Making a doctor's appointment",
+      "ai_role": "Receptionist",
+      "learner_role": "You",
+      "goal": "Choose a day and time",
+      "useful_expressions": [
+        "I'd like an appointment.",
+        "Are you free on ...?",
+        "Is ... OK?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Says day and time",
+        "Confirms the appointment"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U04_L07_RP2",
+      "scenario": "Planning a weekend meeting",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Find a free day and time",
+      "useful_expressions": [
+        "Are you free on ...?",
+        "I'm busy on ...",
+        "Let's meet at ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Offers 2 options",
+        "Agrees on one"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "appointment",
+      "meeting",
+      "free",
+      "busy",
+      "next week",
+      "this week",
+      "calendar",
+      "remember",
+      "on time",
+      "see you"
+    ],
+    "main_grammar": "at + time, on + day/date, in + month; Are you free on ...? I'm busy on ...",
+    "useful_expressions": [
+      "Are you free on ...?",
+      "Let's meet at ...",
+      "See you on ..."
+    ],
+    "checklist": [
+      "I can make an appointment",
+      "I can say I'm busy/free",
+      "I can use at/on/in"
+    ]
+  },
+  "homework": [
+    "Review 20 words from this unit.",
+    "Write a message to a friend with a plan.",
+    "Make your calendar for next week in English."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-05"
+  },
+  "content_version": "0.1.0"
+}

@@ -1,0 +1,729 @@
+{
+  "lesson_id": "A1_U13_L01",
+  "level": "A1",
+  "unit_id": "A1_U13",
+  "lesson_number": 1,
+  "title_en": "What Can You Do?",
+  "title_uz": "Siz nima qila olasiz?",
+  "duration_minutes": 12,
+  "topic": "Can for ability",
+  "learning_objectives": [
+    {
+      "en": "Say what you can do",
+      "uz": "Nima qila olishingizni aytish"
+    },
+    {
+      "en": "Say what you can't do",
+      "uz": "Nima qila olmasligingizni aytish"
+    },
+    {
+      "en": "Use can + base verb",
+      "uz": "can + asosiy fe'l ishlatish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U12_L08"
+  ],
+  "communication_outcome": "You can talk about simple abilities with can and can't.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U13_L01_V01",
+      "en": "can",
+      "ipa": "/kæn/",
+      "pronunciation_uz": "ken",
+      "uz": "qila olmoq",
+      "part_of_speech": "modal",
+      "level": "A1",
+      "topic": "Can for ability",
+      "example_en": "I can swim.",
+      "example_uz": "Men suza olaman.",
+      "collocations": "I can help",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L01_V02",
+      "en": "can't",
+      "ipa": "/kɑːnt/",
+      "pronunciation_uz": "kaant",
+      "uz": "qila olmaydi",
+      "part_of_speech": "modal",
+      "level": "A1",
+      "topic": "Can for ability",
+      "example_en": "She can't drive.",
+      "example_uz": "U mashina hayday olmaydi.",
+      "collocations": "can't wait",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L01_V03",
+      "en": "drive",
+      "ipa": "/draɪv/",
+      "pronunciation_uz": "drayv",
+      "uz": "mashina haydamoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Can for ability",
+      "example_en": "My father can drive.",
+      "example_uz": "Dadam mashina hayday oladi.",
+      "collocations": "drive a car",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L01_V04",
+      "en": "ride",
+      "ipa": "/raɪd/",
+      "pronunciation_uz": "rayd",
+      "uz": "minmoq (velosiped, ot)",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Can for ability",
+      "example_en": "He can ride a bike.",
+      "example_uz": "U velosiped mina oladi.",
+      "collocations": "ride a horse",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L01_V05",
+      "en": "speak",
+      "ipa": "/spiːk/",
+      "pronunciation_uz": "spiik",
+      "uz": "gapirmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Can for ability",
+      "example_en": "I can speak Uzbek.",
+      "example_uz": "Men o'zbekcha gapira olaman.",
+      "collocations": "speak English",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L01_V06",
+      "en": "write",
+      "ipa": "/raɪt/",
+      "pronunciation_uz": "rayt",
+      "uz": "yozmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Can for ability",
+      "example_en": "She can write well.",
+      "example_uz": "U yaxshi yoza oladi.",
+      "collocations": "write a letter",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L01_V07",
+      "en": "sing",
+      "ipa": "/sɪŋ/",
+      "pronunciation_uz": "sing",
+      "uz": "qo'shiq aytmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Can for ability",
+      "example_en": "He can sing well.",
+      "example_uz": "U yaxshi qo'shiq ayta oladi.",
+      "collocations": "sing a song",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L01_V08",
+      "en": "jump",
+      "ipa": "/dʒʌmp/",
+      "pronunciation_uz": "jamp",
+      "uz": "sakramoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Can for ability",
+      "example_en": "The cat can jump high.",
+      "example_uz": "Mushuk baland sakray oladi.",
+      "collocations": "jump high",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L01_V09",
+      "en": "well",
+      "ipa": "/wel/",
+      "pronunciation_uz": "vel",
+      "uz": "yaxshi",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Can for ability",
+      "example_en": "She can swim well.",
+      "example_uz": "U yaxshi suza oladi.",
+      "collocations": "very well",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L01_V10",
+      "en": "bike",
+      "ipa": "/baɪk/",
+      "pronunciation_uz": "bayk",
+      "uz": "velosiped",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Can for ability",
+      "example_en": "I have a new bike.",
+      "example_uz": "Mening yangi velosipedim bor.",
+      "collocations": "ride a bike",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A teacher asks new students what they can do.",
+    "context_uz": "O'qituvchi yangi o'quvchilardan nima qila olishini so'ramoqda.",
+    "speakers": [
+      {
+        "name": "Teacher",
+        "role": "teacher"
+      },
+      {
+        "name": "Sanjar",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Teacher",
+        "en": "Sanjar, what can you do?",
+        "uz": "Sanjar, nima qila olasan?"
+      },
+      {
+        "line": 2,
+        "speaker": "Sanjar",
+        "en": "I can swim and I can ride a bike.",
+        "uz": "Men suza olaman va velosiped mina olaman."
+      },
+      {
+        "line": 3,
+        "speaker": "Teacher",
+        "en": "Can you speak English?",
+        "uz": "Inglizcha gapira olasanmi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Sanjar",
+        "en": "I can speak a little English.",
+        "uz": "Ozgina inglizcha gapira olaman."
+      },
+      {
+        "line": 5,
+        "speaker": "Teacher",
+        "en": "Can you sing?",
+        "uz": "Qo'shiq ayta olasanmi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Sanjar",
+        "en": "No, I can't. But I can play the guitar.",
+        "uz": "Yo'q. Lekin gitara chala olaman."
+      },
+      {
+        "line": 7,
+        "speaker": "Teacher",
+        "en": "Can you drive a car?",
+        "uz": "Mashina hayday olasanmi?"
+      },
+      {
+        "line": 8,
+        "speaker": "Sanjar",
+        "en": "No, I can't. I'm too young!",
+        "uz": "Yo'q. Men hali yoshman!"
+      }
+    ],
+    "key_expressions": [
+      "What can you do?",
+      "I can swim.",
+      "I can't sing."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Can Sanjar swim?",
+        "answer": "Yes, he can."
+      },
+      {
+        "q": "Can he sing?",
+        "answer": "No, he can't."
+      },
+      {
+        "q": "Can he drive a car?",
+        "answer": "No, he can't."
+      }
+    ],
+    "shadowing_task": "Say: I can swim and I can ride a bike."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G097",
+      "pattern": "subject + can/can't + base verb. Can + subject + verb?",
+      "explanation_uz": "can - 'qila olmoq'. Hamma shaxslarda bir xil: I can, he can, they can (he cans emas). can dan keyin fe'l asosiy shaklda: She can swim (swims emas). Inkor: can't (cannot). Savol: Can you swim? Qisqa javob: Yes, I can. / No, I can't. 'to' kerak emas: I can to swim - xato. Ravish 'well' fe'ldan keyin: She can sing well.",
+      "forms": {
+        "positive": "I can swim.",
+        "negative": "I can't swim.",
+        "question": "Can you swim? Yes, I can. / No, I can't."
+      },
+      "examples": [
+        {
+          "en": "She can ride a horse.",
+          "uz": "U ot mina oladi."
+        },
+        {
+          "en": "I can't drive.",
+          "uz": "Men mashina hayday olmayman."
+        },
+        {
+          "en": "Can he speak English?",
+          "uz": "U inglizcha gapira oladimi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "He cans swim.",
+          "correct": "He can swim.",
+          "note_uz": "can ga -s qo'shilmaydi."
+        },
+        {
+          "incorrect": "I can to swim.",
+          "correct": "I can swim.",
+          "note_uz": "can dan keyin to yo'q."
+        },
+        {
+          "incorrect": "She can swims.",
+          "correct": "She can swim.",
+          "note_uz": "can + asosiy fe'l."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "I / can / swim",
+          "answer": "I can swim."
+        },
+        {
+          "prompt": "he / can't / drive",
+          "answer": "He can't drive."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Can you ride a horse? B: No, I can't, but I can ride a bike. A: Can you swim? B: Yes, I can. I can swim very well. A: Can your brother swim? B: No, he can't.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U13_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Can B ride a horse?",
+        "options": [
+          "No",
+          "A little",
+          "Very well",
+          "Yes"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "No, I can't."
+      },
+      {
+        "q": "Can B swim?",
+        "options": [
+          "Never",
+          "Yes, very well",
+          "A little",
+          "No"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "swim very well."
+      },
+      {
+        "q": "Can B's brother swim?",
+        "options": [
+          "Well",
+          "Yes",
+          "No",
+          "Sometimes"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "No, he can't."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "very well",
+        "uz": "juda yaxshi"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "I can swim.",
+      "I can't sing.",
+      "Can you drive?",
+      "Yes, I can.",
+      "No, she can't."
+    ],
+    "pronunciation_focus": "'can' - kan (kuchsiz), 'can't' - kaant (cho'ziq a). 'ride' - rayd.",
+    "question_answer": [
+      {
+        "q": "Can you swim?",
+        "model_answer": "Yes, I can."
+      },
+      {
+        "q": "Can your mother drive?",
+        "model_answer": "Yes, she can."
+      }
+    ],
+    "sentence_construction": [
+      "Say 5 things you can do.",
+      "Say 3 things you can't do."
+    ],
+    "short_monologue": "Tell what you can and can't do (6 sentences).",
+    "ai_tutor_conversation": "The AI tutor asks Can you ...? questions. Answer with short answers."
+  },
+  "reading": {
+    "title": "What Can They Do?",
+    "text_en": "Sevara can sing very well. She can play the piano too. She can't dance. Her brother Farhod can't sing, but he can draw. He can ride a bike and swim. They can both speak English and Uzbek. Sevara can play the guitar too. Farhod can't play it, but he can cook very well.",
+    "text_uz": "Sevara juda yaxshi qo'shiq ayta oladi. U pianino ham chala oladi. Raqsga tusha olmaydi. Uning ukasi Farhod qo'shiq ayta olmaydi, lekin rasm chiza oladi. U velosiped mina oladi va suza oladi. Ikkalasi ham inglizcha va o'zbekcha gapira oladi. Sevara gitara ham chala oladi. Farhod chala olmaydi, lekin juda yaxshi ovqat pishira oladi.",
+    "key_vocabulary": [
+      "piano",
+      "both",
+      "dance"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "What Sevara and Farhod can do."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What can Sevara play?",
+        "answer": "The piano."
+      },
+      {
+        "q": "What can Farhod draw?",
+        "answer": "He can draw."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Can Sevara dance?",
+        "answer": "No, she can't."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_reading_v2_p01.zip",
+      "file": "A1_U13_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Nima qila olishingiz va olmasligingiz haqida 6 gap yozing.",
+    "model_answer": "I can swim. I can ride a bike. I can speak Uzbek and English. I can't drive a car. I can't sing. I can't ride a horse.",
+    "assessment_criteria": [
+      "Uses can/can't + base verb",
+      "6 sentences"
+    ],
+    "common_mistakes": [
+      "He cans",
+      "I can to"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U13_L01_MC1",
+        "q": "She ___ swim.",
+        "options": [
+          "can",
+          "can to",
+          "cans",
+          "is can"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "can + fe'l."
+      },
+      {
+        "id": "A1_U13_L01_MC2",
+        "q": "I ___ drive a car.",
+        "options": [
+          "can not to",
+          "can't",
+          "not can",
+          "don't can"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "can't."
+      },
+      {
+        "id": "A1_U13_L01_MC3",
+        "q": "___ you speak English?",
+        "options": [
+          "Are",
+          "Does",
+          "Can",
+          "Do"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Can you ...?"
+      },
+      {
+        "id": "A1_U13_L01_MC4",
+        "q": "He can ___ well.",
+        "options": [
+          "sings",
+          "singing",
+          "to sing",
+          "sing"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "can + asosiy fe'l."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U13_L01_FB1",
+        "sentence": "I ____ swim.",
+        "answer": "can",
+        "explanation_uz": "can."
+      },
+      {
+        "id": "A1_U13_L01_FB2",
+        "sentence": "She ____ drive. (no)",
+        "answer": "can't",
+        "explanation_uz": "can't."
+      },
+      {
+        "id": "A1_U13_L01_FB3",
+        "sentence": "____ he ride a bike?",
+        "answer": "Can",
+        "explanation_uz": "Can he ...?"
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U13_L01_SB1",
+        "words": [
+          "I",
+          "can",
+          "swim",
+          "."
+        ],
+        "answer": "I can swim.",
+        "explanation_uz": "I can + swim."
+      },
+      {
+        "id": "A1_U13_L01_SB2",
+        "words": [
+          "Can",
+          "you",
+          "drive",
+          "?"
+        ],
+        "answer": "Can you drive?",
+        "explanation_uz": "Can you ...?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U13_L01_TR1",
+        "direction": "en-uz",
+        "source": "I can swim.",
+        "answer": "Men suza olaman."
+      },
+      {
+        "id": "A1_U13_L01_TR2",
+        "direction": "uz-en",
+        "source": "U inglizcha gapira oladi.",
+        "answer": "He can speak English."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U13_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va kim nima qila olishini toping."
+    },
+    "speaking_task": {
+      "id": "A1_U13_L01_ST1",
+      "instruction_uz": "Nima qila olishingizni ayting."
+    },
+    "writing_task": {
+      "id": "A1_U13_L01_WT1",
+      "instruction_uz": "Nima qila olishingizni yozing.",
+      "model_answer": "I can swim and I can ride a bike. I can't drive a car."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U13_L01_RP1",
+      "scenario": "Class survey",
+      "ai_role": "Classmate",
+      "learner_role": "You",
+      "goal": "Ask what people can do",
+      "useful_expressions": [
+        "Can you ...?",
+        "Yes, I can.",
+        "No, I can't."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 3 questions",
+        "answered with can/can't"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U13_L01_RP2",
+      "scenario": "New club",
+      "ai_role": "Club teacher",
+      "learner_role": "You",
+      "goal": "Say your abilities",
+      "useful_expressions": [
+        "I can ...",
+        "I can't ...",
+        "I can speak ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "said 4 abilities",
+        "used can correctly"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "can",
+      "can't",
+      "drive",
+      "ride",
+      "speak",
+      "write",
+      "sing",
+      "jump",
+      "well",
+      "bike"
+    ],
+    "main_grammar": "can/can't + base verb. Can you ...? Yes, I can. / No, I can't.",
+    "useful_expressions": [
+      "I can swim.",
+      "She can't drive.",
+      "Can you sing?"
+    ],
+    "checklist": [
+      "I can say what I can do",
+      "I can say what I can't do",
+      "I can ask Can you ...?"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write 6 sentences with can/can't.",
+    "Ask 3 people Can you ...?"
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

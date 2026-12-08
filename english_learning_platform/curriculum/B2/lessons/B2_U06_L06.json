@@ -1,0 +1,782 @@
+{
+  "lesson_id": "B2_U06_L06",
+  "level": "B2",
+  "unit_id": "B2_U06",
+  "lesson_number": 6,
+  "title_en": "Reading: The Ocean Project",
+  "title_uz": "O'qish: Okean loyihasi",
+  "duration_minutes": 12,
+  "topic": "reading: a science news article using passives",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: reading: a science news article using passives",
+      "uz": "Grammatikani qo'llash: reading: a science news article using passives"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B2 skills",
+      "uz": "B2 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B2_U06_L05"
+  ],
+  "communication_outcome": "You can talk and write about: reading: a science news article using passives.",
+  "vocabulary": [
+    {
+      "vocab_id": "B2_U06_L06_V01",
+      "en": "ocean",
+      "ipa": "/ˈəʊʃn/",
+      "pronunciation_uz": "oushn",
+      "uz": "okean",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: a science news article using passives",
+      "example_en": "The ocean is vast.",
+      "example_uz": "Okean keng.",
+      "collocations": "ocean floor",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U06_L06_V02",
+      "en": "plastic",
+      "ipa": "/ˈplæstɪk/",
+      "pronunciation_uz": "plastik",
+      "uz": "plastik",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: a science news article using passives",
+      "example_en": "Plastic waste.",
+      "example_uz": "Plastik chiqindi.",
+      "collocations": "single-use plastic",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U06_L06_V03",
+      "en": "estimate",
+      "ipa": "/ˈestɪmeɪt/",
+      "pronunciation_uz": "estimeyt",
+      "uz": "baholamoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "reading: a science news article using passives",
+      "example_en": "It is estimated that.",
+      "example_uz": "Taxmin qilinishicha.",
+      "collocations": "roughly estimate",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U06_L06_V04",
+      "en": "tonne",
+      "ipa": "/tʌn/",
+      "pronunciation_uz": "tan",
+      "uz": "tonna",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: a science news article using passives",
+      "example_en": "Eight million tonnes.",
+      "example_uz": "Sakkiz million tonna.",
+      "collocations": "a tonne of",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U06_L06_V05",
+      "en": "marine",
+      "ipa": "/məˈriːn/",
+      "pronunciation_uz": "meriin",
+      "uz": "dengiz",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "reading: a science news article using passives",
+      "example_en": "Marine life.",
+      "example_uz": "Dengiz hayoti.",
+      "collocations": "marine biologist",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U06_L06_V06",
+      "en": "species",
+      "ipa": "/ˈspiːʃiːz/",
+      "pronunciation_uz": "spiishiiz",
+      "uz": "tur",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: a science news article using passives",
+      "example_en": "A rare species.",
+      "example_uz": "Noyob tur.",
+      "collocations": "endangered species",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U06_L06_V07",
+      "en": "fund",
+      "ipa": "/fʌnd/",
+      "pronunciation_uz": "fand",
+      "uz": "moliyalashtirmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "reading: a science news article using passives",
+      "example_en": "The project is funded.",
+      "example_uz": "Loyiha moliyalashtirilgan.",
+      "collocations": "fund research",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U06_L06_V08",
+      "en": "remove",
+      "ipa": "/rɪˈmuːv/",
+      "pronunciation_uz": "rimuuv",
+      "uz": "olib tashlamoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "reading: a science news article using passives",
+      "example_en": "Remove debris.",
+      "example_uz": "Axlatni olib tashlang.",
+      "collocations": "remove waste",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U06_L06_V09",
+      "en": "debris",
+      "ipa": "/ˈdebriː/",
+      "pronunciation_uz": "debrii",
+      "uz": "axlat",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: a science news article using passives",
+      "example_en": "Floating debris.",
+      "example_uz": "Suzib yurgan axlat.",
+      "collocations": "marine debris",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U06_L06_V10",
+      "en": "vessel",
+      "ipa": "/ˈvesl/",
+      "pronunciation_uz": "vesl",
+      "uz": "kema",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: a science news article using passives",
+      "example_en": "A research vessel.",
+      "example_uz": "Tadqiqot kemasi.",
+      "collocations": "a cargo vessel",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U06_L06_V11",
+      "en": "sensor",
+      "ipa": "/ˈsensə/",
+      "pronunciation_uz": "senso",
+      "uz": "datchik",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: a science news article using passives",
+      "example_en": "Sensors were installed.",
+      "example_uz": "Datchiklar o'rnatildi.",
+      "collocations": "install sensors",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U06_L06_V12",
+      "en": "pollution",
+      "ipa": "/pəˈluːʃn/",
+      "pronunciation_uz": "pelushn",
+      "uz": "ifloslanish",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: a science news article using passives",
+      "example_en": "Water pollution.",
+      "example_uz": "Suv ifloslanishi.",
+      "collocations": "reduce pollution",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U06_L06_V13",
+      "en": "breakthrough",
+      "ipa": "/ˈbreɪkθruː/",
+      "pronunciation_uz": "breykthruu",
+      "uz": "yutuq",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: a science news article using passives",
+      "example_en": "A major breakthrough.",
+      "example_uz": "Katta yutuq.",
+      "collocations": "scientific breakthrough",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U06_L06_V14",
+      "en": "urgent",
+      "ipa": "/ˈɜːdʒənt/",
+      "pronunciation_uz": "erdjent",
+      "uz": "shoshilinch",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "reading: a science news article using passives",
+      "example_en": "Urgent action.",
+      "example_uz": "Shoshilinch harakat.",
+      "collocations": "urgent need",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two students discuss a science article.",
+    "context_uz": "Ikki talaba ilmiy maqolani muhokama qiladi.",
+    "speakers": [
+      {
+        "name": "Jo",
+        "role": "student"
+      },
+      {
+        "name": "Raj",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Jo",
+        "en": "Have you read the ocean article? Eight million tonnes of plastic are estimated to enter the sea every year.",
+        "uz": "Okean haqidagi maqolani o'qidingmi? Har yili dengizga sakkiz million tonna plastik tushishi taxmin qilinadi."
+      },
+      {
+        "line": 2,
+        "speaker": "Raj",
+        "en": "Yes. Sensors have been installed on a research vessel.",
+        "uz": "Ha. Tadqiqot kemasiga datchiklar o'rnatilgan."
+      },
+      {
+        "line": 3,
+        "speaker": "Jo",
+        "en": "The project is being funded by three governments.",
+        "uz": "Loyihani uchta hukumat moliyalashtirmoqda."
+      },
+      {
+        "line": 4,
+        "speaker": "Raj",
+        "en": "Marine species are known to be harmed by debris.",
+        "uz": "Dengiz turlariga axlat zarar yetkazishi ma'lum."
+      },
+      {
+        "line": 5,
+        "speaker": "Jo",
+        "en": "A new filter has been developed. It can be fitted to ships.",
+        "uz": "Yangi filtr ishlab chiqilgan. Uni kemalarga o'rnatish mumkin."
+      },
+      {
+        "line": 6,
+        "speaker": "Raj",
+        "en": "Hopefully it will be used worldwide.",
+        "uz": "Umid qilamanki, u butun dunyoda ishlatiladi."
+      }
+    ],
+    "key_expressions": [
+      "Eight million tonnes are estimated to enter the sea.",
+      "The project is being funded by three governments.",
+      "A new filter has been developed."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "How much plastic enters the sea?",
+        "answer": "Eight million tonnes a year."
+      },
+      {
+        "q": "What was installed on the vessel?",
+        "answer": "Sensors."
+      },
+      {
+        "q": "What can be fitted to ships?",
+        "answer": "A new filter."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B2_G398",
+      "pattern": "passive in news reporting: reporting verbs, agentless passive, passive modals",
+      "explanation_uz": "Matnda toping: It is estimated that..., X is believed to have..., samples were collected, plastic can be recycled, the project is being funded, it has been shown that. Majhul nisbat xabar tilini xolis qiladi. Davomli passiv: is being studied, was being built. Perfect passiv: has been found, had been lost.",
+      "forms": {
+        "positive": "Plastic is being studied in the ocean.",
+        "negative": "The cause has not been identified.",
+        "question": "How was the data collected?"
+      },
+      "examples": [
+        {
+          "en": "It is estimated that eight million tonnes enter the ocean.",
+          "uz": "Okeanga sakkiz million tonna kirishi taxmin qilinadi."
+        },
+        {
+          "en": "The area is being studied.",
+          "uz": "Hudud o'rganilmoqda."
+        },
+        {
+          "en": "A new method has been developed.",
+          "uz": "Yangi usul ishlab chiqildi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "It is estimate that.",
+          "correct": "It is estimated that.",
+          "note_uz": "V3."
+        },
+        {
+          "incorrect": "The area is studied now.",
+          "correct": "The area is being studied.",
+          "note_uz": "being + V3."
+        },
+        {
+          "incorrect": "A method has developed.",
+          "correct": "A method has been developed.",
+          "note_uz": "has been."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "is / area / being / studied / the",
+          "answer": "the area is being studied"
+        },
+        {
+          "prompt": "has / developed / been / method / a",
+          "answer": "a method has been developed"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: The beach was cleaned yesterday. B: It is being monitored now. A: Over a tonne of rubbish was removed. B: More volunteers are needed.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B2_audio_p02_b.zip",
+      "file": "B2_U06_L06_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "The beach was?",
+        "options": [
+          "Cleaned",
+          "Closed",
+          "Painted",
+          "Sold"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "cleaned."
+      },
+      {
+        "q": "It is now being?",
+        "options": [
+          "Closed",
+          "Monitored",
+          "Built",
+          "Sold"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "monitored."
+      },
+      {
+        "q": "What is needed?",
+        "options": [
+          "Boats",
+          "Nothing",
+          "Volunteers",
+          "Money only"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "volunteers."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "It is estimated that eight million tonnes enter the ocean.",
+        "uz": "Okeanga sakkiz million tonna kirishi taxmin qilinadi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Have you read the ocean article? Eight million tonnes of plastic are estimated to enter the sea every year.",
+      "It is estimated that ...",
+      "is being ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "How much plastic enters the sea?",
+        "model_answer": "Eight million tonnes a year."
+      },
+      {
+        "q": "What was installed on the vessel?",
+        "model_answer": "Sensors."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: read and write passive-rich science news"
+  },
+  "reading": {
+    "title": "The Ocean Project",
+    "text_en": "Every year, an estimated eight million tonnes of plastic enter the world's oceans. A new international project has been launched to tackle the problem. Research vessels have been equipped with sensors, and water samples are being collected at hundreds of sites. The data will be analysed by teams in four countries. Early results suggest that marine species are being harmed far more than was previously thought. At the same time, a filter has been developed that can be fitted to ships and may reduce pollution significantly. The project is being funded by three governments, and a full report is expected to be published next spring. Scientists stress that urgent action is needed; it is believed that damage already done can be reversed only slowly.",
+    "text_uz": "Har yili dunyo okeanlariga taxminan sakkiz million tonna plastik tushadi. Muammoni hal qilish uchun yangi xalqaro loyiha boshlandi. Tadqiqot kemalari datchiklar bilan jihozlandi va yuzlab nuqtalarda suv namunalari yig'ilmoqda. Ma'lumotlar to'rt mamlakatdagi guruhlar tomonidan tahlil qilinadi. Dastlabki natijalar dengiz turlariga avval o'ylanganidan ancha ko'proq zarar yetayotganini ko'rsatadi. Shu bilan birga, kemalarga o'rnatish mumkin va ifloslanishni sezilarli kamaytirishi mumkin bo'lgan filtr ishlab chiqildi. Loyihani uchta hukumat moliyalashtirmoqda va to'liq hisobot kelasi bahorda nashr etilishi kutilmoqda. Olimlar shoshilinch harakat kerakligini ta'kidlaydi; allaqachon yetkazilgan zararni faqat sekin tiklash mumkin deb hisoblanadi.",
+    "key_vocabulary": [
+      "estimated",
+      "equipped",
+      "reversed"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A project on ocean plastic."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "How much plastic enters the ocean?",
+        "answer": "Eight million tonnes a year."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What have scientists found early on?",
+        "answer": "Marine species are harmed more than thought."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B2_audio_p02_b.zip",
+      "file": "B2_U06_L06_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write a short paragraph (6 sentences) about an environmental issue using passive structures.",
+    "model_answer": "Plastic is thrown away every day. It is estimated that millions of tonnes end up in rivers. Beaches are being cleaned by volunteers. A new law has been introduced. Single-use bags can be replaced. More must be done.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "It is estimate that.",
+      "The area is studied now."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B2_U06_L06_MC1",
+        "q": "Samples ___ being collected.",
+        "options": [
+          "are",
+          "were been",
+          "have",
+          "is"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "are being."
+      },
+      {
+        "id": "B2_U06_L06_MC2",
+        "q": "A filter has ___ developed.",
+        "options": [
+          "be",
+          "been",
+          "was",
+          "being"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "has been."
+      },
+      {
+        "id": "B2_U06_L06_MC3",
+        "q": "It is estimated ___ eight million tonnes.",
+        "options": [
+          "to",
+          "of",
+          "that",
+          "for"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "It is estimated that."
+      },
+      {
+        "id": "B2_U06_L06_MC4",
+        "q": "Data will ___ analysed.",
+        "options": [
+          "being",
+          "is",
+          "been",
+          "be"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "will be."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B2_U06_L06_FB1",
+        "sentence": "A new method has ____ developed.",
+        "answer": "been",
+        "explanation_uz": "has been."
+      },
+      {
+        "id": "B2_U06_L06_FB2",
+        "sentence": "Samples are being ____.",
+        "answer": "collected",
+        "explanation_uz": "V3."
+      },
+      {
+        "id": "B2_U06_L06_FB3",
+        "sentence": "It is ____ that damage is high.",
+        "answer": "believed",
+        "explanation_uz": "reporting."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B2_U06_L06_SB1",
+        "words": [
+          "A",
+          "filter",
+          "has",
+          "been",
+          "developed",
+          "."
+        ],
+        "answer": "A filter has been developed.",
+        "explanation_uz": "has been"
+      },
+      {
+        "id": "B2_U06_L06_SB2",
+        "words": [
+          "Samples",
+          "are",
+          "being",
+          "collected",
+          "."
+        ],
+        "answer": "Samples are being collected.",
+        "explanation_uz": "being"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B2_U06_L06_TR1",
+        "direction": "en-uz",
+        "source": "The project is being funded by three governments.",
+        "answer": "Loyihani uchta hukumat moliyalashtirmoqda."
+      },
+      {
+        "id": "B2_U06_L06_TR2",
+        "direction": "uz-en",
+        "source": "Yangi filtr ishlab chiqildi.",
+        "answer": "A new filter has been developed."
+      }
+    ],
+    "listening_task": {
+      "id": "B2_U06_L06_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B2_U06_L06_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B2_U06_L06_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Plastic is thrown away every day."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B2_U06_L06_RP1",
+      "scenario": "Lab",
+      "ai_role": "Colleague",
+      "learner_role": "You",
+      "goal": "Summarise an article with passives",
+      "useful_expressions": [
+        "It is estimated that ...",
+        "has been developed",
+        "is being funded"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "varied passives"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B2_U06_L06_RP2",
+      "scenario": "Class",
+      "ai_role": "Teacher",
+      "learner_role": "You",
+      "goal": "Explain a process in the passive",
+      "useful_expressions": [
+        "Samples are collected",
+        "Data will be analysed",
+        "Results can be shared"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "correct tense"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "ocean",
+      "plastic",
+      "estimate",
+      "tonne",
+      "marine",
+      "species",
+      "fund",
+      "remove",
+      "debris",
+      "vessel",
+      "sensor",
+      "pollution",
+      "breakthrough",
+      "urgent"
+    ],
+    "main_grammar": "passive in news and science reading.",
+    "useful_expressions": [
+      "It is estimated that ...",
+      "is being ...",
+      "has been ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

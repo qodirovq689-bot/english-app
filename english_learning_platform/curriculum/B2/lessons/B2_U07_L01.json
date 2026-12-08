@@ -1,0 +1,783 @@
+{
+  "lesson_id": "B2_U07_L01",
+  "level": "B2",
+  "unit_id": "B2_U07",
+  "lesson_number": 1,
+  "title_en": "She Admitted Making a Mistake",
+  "title_uz": "U xato qilganini tan oldi",
+  "duration_minutes": 12,
+  "topic": "reporting verbs and their patterns",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: reporting verbs and their patterns",
+      "uz": "Grammatikani qo'llash: reporting verbs and their patterns"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B2 skills",
+      "uz": "B2 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B2_U06_L08"
+  ],
+  "communication_outcome": "You can talk and write about: reporting verbs and their patterns.",
+  "vocabulary": [
+    {
+      "vocab_id": "B2_U07_L01_V01",
+      "en": "admit",
+      "ipa": "/ədˈmɪt/",
+      "pronunciation_uz": "edmit",
+      "uz": "tan olmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "reporting verbs and their patterns",
+      "example_en": "He admitted his error.",
+      "example_uz": "U xatosini tan oldi.",
+      "collocations": "admit to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U07_L01_V02",
+      "en": "deny",
+      "ipa": "/dɪˈnaɪ/",
+      "pronunciation_uz": "dinay",
+      "uz": "rad etmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "reporting verbs and their patterns",
+      "example_en": "She denied it.",
+      "example_uz": "U buni rad etdi.",
+      "collocations": "deny a claim",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U07_L01_V03",
+      "en": "insist",
+      "ipa": "/ɪnˈsɪst/",
+      "pronunciation_uz": "insist",
+      "uz": "turib olmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "reporting verbs and their patterns",
+      "example_en": "He insisted on paying.",
+      "example_uz": "U to'lashga turib oldi.",
+      "collocations": "insist on",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U07_L01_V04",
+      "en": "suggest",
+      "ipa": "/səˈdʒest/",
+      "pronunciation_uz": "sedjest",
+      "uz": "taklif qilmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "reporting verbs and their patterns",
+      "example_en": "I suggest leaving.",
+      "example_uz": "Ketishni taklif qilaman.",
+      "collocations": "suggest an idea",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U07_L01_V05",
+      "en": "refuse",
+      "ipa": "/rɪˈfjuːz/",
+      "pronunciation_uz": "rifyuuz",
+      "uz": "rad etmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "reporting verbs and their patterns",
+      "example_en": "She refused to go.",
+      "example_uz": "U borishni rad etdi.",
+      "collocations": "flatly refuse",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U07_L01_V06",
+      "en": "threaten",
+      "ipa": "/ˈθretn/",
+      "pronunciation_uz": "thretn",
+      "uz": "tahdid qilmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "reporting verbs and their patterns",
+      "example_en": "He threatened to quit.",
+      "example_uz": "U ketish bilan tahdid qildi.",
+      "collocations": "threaten legal action",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U07_L01_V07",
+      "en": "accuse",
+      "ipa": "/əˈkjuːz/",
+      "pronunciation_uz": "ekyuuz",
+      "uz": "ayblamoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "reporting verbs and their patterns",
+      "example_en": "They accused him of theft.",
+      "example_uz": "Ular uni o'g'rilikda aybladi.",
+      "collocations": "accuse of",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U07_L01_V08",
+      "en": "apologise",
+      "ipa": "/əˈpɒlədʒaɪz/",
+      "pronunciation_uz": "epolejayz",
+      "uz": "uzr so'ramoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "reporting verbs and their patterns",
+      "example_en": "I apologise for being late.",
+      "example_uz": "Kechikkanim uchun uzr.",
+      "collocations": "apologise for",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U07_L01_V09",
+      "en": "remind",
+      "ipa": "/rɪˈmaɪnd/",
+      "pronunciation_uz": "rimaynd",
+      "uz": "eslatmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "reporting verbs and their patterns",
+      "example_en": "She reminded me to call.",
+      "example_uz": "U qo'ng'iroq qilishni eslatdi.",
+      "collocations": "remind someone to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U07_L01_V10",
+      "en": "encourage",
+      "ipa": "/ɪnˈkʌrɪdʒ/",
+      "pronunciation_uz": "inkarij",
+      "uz": "rag'batlantirmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "reporting verbs and their patterns",
+      "example_en": "Encourage him to apply.",
+      "example_uz": "Uni ariza berishga undang.",
+      "collocations": "encourage someone to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U07_L01_V11",
+      "en": "complain",
+      "ipa": "/kəmˈpleɪn/",
+      "pronunciation_uz": "kempleyn",
+      "uz": "shikoyat qilmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "reporting verbs and their patterns",
+      "example_en": "He complained about noise.",
+      "example_uz": "U shovqindan shikoyat qildi.",
+      "collocations": "complain about",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U07_L01_V12",
+      "en": "assure",
+      "ipa": "/əˈʃʊə/",
+      "pronunciation_uz": "eshuə",
+      "uz": "ishontirmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "reporting verbs and their patterns",
+      "example_en": "I assure you it's safe.",
+      "example_uz": "Xavfsizligiga ishontiraman.",
+      "collocations": "assure someone that",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U07_L01_V13",
+      "en": "urge",
+      "ipa": "/ɜːdʒ/",
+      "pronunciation_uz": "erj",
+      "uz": "qattiq undamoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "reporting verbs and their patterns",
+      "example_en": "They urged us to act.",
+      "example_uz": "Ular harakat qilishga undadi.",
+      "collocations": "urge action",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U07_L01_V14",
+      "en": "persuade",
+      "ipa": "/pəˈsweɪd/",
+      "pronunciation_uz": "peysveyd",
+      "uz": "ko'ndirmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "reporting verbs and their patterns",
+      "example_en": "She persuaded him to stay.",
+      "example_uz": "U uni qolishga ko'ndirdi.",
+      "collocations": "persuade someone to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A manager reports what happened at a meeting.",
+    "context_uz": "Menejer yig'ilishda nima bo'lganini aytib beradi.",
+    "speakers": [
+      {
+        "name": "Beth",
+        "role": "manager"
+      },
+      {
+        "name": "Carl",
+        "role": "colleague"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Beth",
+        "en": "The client admitted changing the brief. He apologised for not telling us.",
+        "uz": "Mijoz topshiriqni o'zgartirganini tan oldi. U bizga aytmagani uchun uzr so'radi."
+      },
+      {
+        "line": 2,
+        "speaker": "Carl",
+        "en": "Did he agree to pay extra?",
+        "uz": "U qo'shimcha to'lashga rozi bo'ldimi?"
+      },
+      {
+        "line": 3,
+        "speaker": "Beth",
+        "en": "He refused to pay, but he promised to review the budget.",
+        "uz": "U to'lashdan bosh tortdi, lekin byudjetni ko'rib chiqishga va'da berdi."
+      },
+      {
+        "line": 4,
+        "speaker": "Carl",
+        "en": "Did anyone suggest postponing the launch?",
+        "uz": "Kimdir ishga tushirishni kechiktirishni taklif qildimi?"
+      },
+      {
+        "line": 5,
+        "speaker": "Beth",
+        "en": "Yes, Dan advised us to wait, but I insisted on keeping the date.",
+        "uz": "Ha, Den kutishni maslahat berdi, lekin men sanani saqlashga turib oldim."
+      },
+      {
+        "line": 6,
+        "speaker": "Carl",
+        "en": "Good. Let me remind everyone to send their updates.",
+        "uz": "Yaxshi. Hammaga yangiliklarni yuborishni eslatib qo'yay."
+      }
+    ],
+    "key_expressions": [
+      "The client admitted changing the brief.",
+      "He refused to pay extra.",
+      "Dan advised us to wait."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What did the client admit?",
+        "answer": "Changing the brief."
+      },
+      {
+        "q": "What did he promise?",
+        "answer": "To review the budget."
+      },
+      {
+        "q": "What did Beth insist on?",
+        "answer": "Keeping the date."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B2_G401",
+      "pattern": "reporting verb + -ing / to-infinitive / that-clause / object + to-infinitive",
+      "explanation_uz": "Qoliplar: admit/deny/suggest/recommend + -ing: He admitted taking the money. agree/refuse/promise/offer/threaten + to V: She refused to help. advise/warn/remind/invite/encourage + obj + to V: He advised me to wait. insist/claim/explain/suggest + that: She insisted that she was right. accuse/blame/apologise for -ing: He accused her of lying. Fe'lga qarab qolip tanlanadi.",
+      "forms": {
+        "positive": "She admitted making a mistake.",
+        "negative": "He denied taking the money.",
+        "question": "Did she apologise for being late?"
+      },
+      "examples": [
+        {
+          "en": "She admitted making a mistake.",
+          "uz": "U xato qilganini tan oldi."
+        },
+        {
+          "en": "He refused to help us.",
+          "uz": "U bizga yordam berishdan bosh tortdi."
+        },
+        {
+          "en": "They warned me not to go.",
+          "uz": "Ular meni bormaslikka ogohlantirdi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "He suggested to go.",
+          "correct": "He suggested going.",
+          "note_uz": "suggest + -ing."
+        },
+        {
+          "incorrect": "She refused helping.",
+          "correct": "She refused to help.",
+          "note_uz": "refuse + to."
+        },
+        {
+          "incorrect": "He advised me waiting.",
+          "correct": "He advised me to wait.",
+          "note_uz": "advise + obj + to."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "denied / he / taking / it",
+          "answer": "he denied taking it"
+        },
+        {
+          "prompt": "me / advised / she / wait / to",
+          "answer": "she advised me to wait"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: He denied stealing the bike. B: They accused him of lying. A: The coach encouraged him to try again. B: He promised to play fairly.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B2_audio_p02_b.zip",
+      "file": "B2_U07_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "He denied?",
+        "options": [
+          "Winning",
+          "Selling",
+          "Buying",
+          "Stealing"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "stealing."
+      },
+      {
+        "q": "The coach?",
+        "options": [
+          "Encouraged him",
+          "Paid him",
+          "Fired him",
+          "Hid him"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "encouraged."
+      },
+      {
+        "q": "He promised?",
+        "options": [
+          "To pay",
+          "To play fairly",
+          "To run",
+          "To leave"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "fairly."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "She admitted making a mistake.",
+        "uz": "U xato qilganini tan oldi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "The client admitted changing the brief. He apologised for not telling us.",
+      "He admitted -ing",
+      "She refused to ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What did the client admit?",
+        "model_answer": "Changing the brief."
+      },
+      {
+        "q": "What did he promise?",
+        "model_answer": "To review the budget."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: report speech with the right verb patterns"
+  },
+  "reading": {
+    "title": "Choosing the Right Verb",
+    "text_en": "Good reporting depends on the verb we choose. 'Said' is neutral, but verbs like admit, deny, insist or warn show the speaker's attitude. Each verb has a pattern: admit and deny take an -ing form, refuse and promise take to plus the infinitive, and advise and remind need an object before to. Using the right pattern makes your speech and writing more precise, and the choice of verb itself tells the listener how the original words sounded. For example, he admitted making a mistake sounds honest, whereas he insisted that nothing was wrong suggests stubbornness. Journalists and novelists pay close attention to such choices, because a single verb can change how readers judge a person. It is worth practising these patterns until they feel natural.",
+    "text_uz": "Yaxshi xabar berish tanlagan fe'limizga bog'liq. 'Said' neytral, lekin admit, deny, insist yoki warn kabi fe'llar so'zlovchining munosabatini ko'rsatadi. Har bir fe'lning o'z qolipi bor: admit va deny dan keyin -ing, refuse va promise dan keyin to + infinitiv, advise va remind dan keyin to dan oldin to'ldiruvchi keladi. To'g'ri qolipni ishlatish nutq va yozuvni aniqroq qiladi, fe'lning o'zi esa asl so'zlar qanday eshitilganini tinglovchiga aytadi. Masalan, he admitted making a mistake samimiy eshitiladi, he insisted that nothing was wrong esa o'jarlikni anglatadi. Jurnalistlar va yozuvchilar bunday tanlovlarga alohida e'tibor beradi, chunki bitta fe'l o'quvchilarning odamga bergan bahosini o'zgartirishi mumkin. Bu qoliplarni tabiiy tuyulguncha mashq qilish arziydi.",
+    "key_vocabulary": [
+      "neutral",
+      "attitude",
+      "precise"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Reporting verbs and patterns."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Which verbs take -ing?",
+        "answer": "Admit and deny."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Which verbs need an object?",
+        "answer": "Advise and remind."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B2_reading_v2_p03.zip",
+      "file": "B2_U07_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 6 sentences reporting what someone said, using six different reporting verbs.",
+    "model_answer": "He admitted breaking the vase. She refused to apologise. They advised me to stay. He promised to call. She denied taking the money. He insisted on paying.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "He suggested to go.",
+      "She refused helping."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B2_U07_L01_MC1",
+        "q": "He admitted ___ the money.",
+        "options": [
+          "take",
+          "took",
+          "to take",
+          "taking"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "admit + -ing."
+      },
+      {
+        "id": "B2_U07_L01_MC2",
+        "q": "She refused ___ us.",
+        "options": [
+          "to help",
+          "helping",
+          "helped",
+          "help"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "refuse + to."
+      },
+      {
+        "id": "B2_U07_L01_MC3",
+        "q": "He advised me ___ early.",
+        "options": [
+          "leaving",
+          "to leave",
+          "leave",
+          "left"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "advise obj + to."
+      },
+      {
+        "id": "B2_U07_L01_MC4",
+        "q": "They accused him ___ lying.",
+        "options": [
+          "to",
+          "for",
+          "of",
+          "about"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "accuse of."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B2_U07_L01_FB1",
+        "sentence": "He denied ____ the window.",
+        "answer": "breaking",
+        "explanation_uz": "deny -ing."
+      },
+      {
+        "id": "B2_U07_L01_FB2",
+        "sentence": "She promised ____ call me.",
+        "answer": "to",
+        "explanation_uz": "promise to."
+      },
+      {
+        "id": "B2_U07_L01_FB3",
+        "sentence": "He apologised ____ being late.",
+        "answer": "for",
+        "explanation_uz": "apologise for."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B2_U07_L01_SB1",
+        "words": [
+          "He",
+          "admitted",
+          "taking",
+          "the",
+          "money",
+          "."
+        ],
+        "answer": "He admitted taking the money.",
+        "explanation_uz": "admit"
+      },
+      {
+        "id": "B2_U07_L01_SB2",
+        "words": [
+          "She",
+          "advised",
+          "me",
+          "to",
+          "wait",
+          "."
+        ],
+        "answer": "She advised me to wait.",
+        "explanation_uz": "advise"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B2_U07_L01_TR1",
+        "direction": "en-uz",
+        "source": "He refused to pay extra.",
+        "answer": "U qo'shimcha to'lashdan bosh tortdi."
+      },
+      {
+        "id": "B2_U07_L01_TR2",
+        "direction": "uz-en",
+        "source": "U xato qilganini tan oldi.",
+        "answer": "She admitted making a mistake."
+      }
+    ],
+    "listening_task": {
+      "id": "B2_U07_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B2_U07_L01_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B2_U07_L01_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "He admitted breaking the vase."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B2_U07_L01_RP1",
+      "scenario": "Office",
+      "ai_role": "Colleague",
+      "learner_role": "You",
+      "goal": "Report what a client said",
+      "useful_expressions": [
+        "admitted -ing",
+        "refused to",
+        "advised me to"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "correct patterns"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B2_U07_L01_RP2",
+      "scenario": "Home",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Retell an argument",
+      "useful_expressions": [
+        "accused ... of",
+        "apologised for",
+        "promised to"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "varied verbs"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "admit",
+      "deny",
+      "insist",
+      "suggest",
+      "refuse",
+      "threaten",
+      "accuse",
+      "apologise",
+      "remind",
+      "encourage",
+      "complain",
+      "assure",
+      "urge",
+      "persuade"
+    ],
+    "main_grammar": "reporting verbs: -ing, to, that, object + to.",
+    "useful_expressions": [
+      "He admitted -ing",
+      "She refused to ...",
+      "They advised me to ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

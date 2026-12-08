@@ -1,0 +1,751 @@
+{
+  "lesson_id": "B1_U07_L01",
+  "level": "B1",
+  "unit_id": "B1_U07",
+  "lesson_number": 1,
+  "title_en": "If It Rains, We'll Stay Home",
+  "title_uz": "Yomg'ir yog'sa, uyda qolamiz",
+  "duration_minutes": 12,
+  "topic": "Real possibilities: if + present, will",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: real possibilities: if + present, will",
+      "uz": "Grammatikani qo'llash: real possibilities: if + present, will"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B1_U06_L08"
+  ],
+  "communication_outcome": "You can talk and write about: real possibilities: if + present, will.",
+  "vocabulary": [
+    {
+      "vocab_id": "B1_U07_L01_V01",
+      "en": "weather",
+      "ipa": "/ˈweðə/",
+      "pronunciation_uz": "vede",
+      "uz": "ob-havo",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Real possibilities: if + present, will",
+      "example_en": "The weather is nice.",
+      "example_uz": "Ob-havo yaxshi.",
+      "collocations": "bad weather",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U07_L01_V02",
+      "en": "forecast",
+      "ipa": "/ˈfɔːkɑːst/",
+      "pronunciation_uz": "fookaast",
+      "uz": "bashorat",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Real possibilities: if + present, will",
+      "example_en": "The forecast says rain.",
+      "example_uz": "Bashorat yomg'ir deydi.",
+      "collocations": "a weather forecast",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U07_L01_V03",
+      "en": "picnic",
+      "ipa": "/ˈpɪknɪk/",
+      "pronunciation_uz": "piknik",
+      "uz": "piknik",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Real possibilities: if + present, will",
+      "example_en": "We'll have a picnic.",
+      "example_uz": "Biz piknik qilamiz.",
+      "collocations": "go on a picnic",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U07_L01_V04",
+      "en": "cancel",
+      "ipa": "/ˈkænsl/",
+      "pronunciation_uz": "kensl",
+      "uz": "bekor qilmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Real possibilities: if + present, will",
+      "example_en": "They'll cancel the match.",
+      "example_uz": "Ular o'yinni bekor qilishadi.",
+      "collocations": "cancel a trip",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U07_L01_V05",
+      "en": "umbrella",
+      "ipa": "/ʌmˈbrelə/",
+      "pronunciation_uz": "ambrela",
+      "uz": "soyabon",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Real possibilities: if + present, will",
+      "example_en": "Take an umbrella.",
+      "example_uz": "Soyabon oling.",
+      "collocations": "open an umbrella",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U07_L01_V06",
+      "en": "probably",
+      "ipa": "/ˈprɒbəbli/",
+      "pronunciation_uz": "probebli",
+      "uz": "ehtimol",
+      "part_of_speech": "adverb",
+      "level": "B1",
+      "topic": "Real possibilities: if + present, will",
+      "example_en": "It will probably rain.",
+      "example_uz": "Ehtimol yomg'ir yog'adi.",
+      "collocations": "probably not",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U07_L01_V07",
+      "en": "plan",
+      "ipa": "/plæn/",
+      "pronunciation_uz": "plen",
+      "uz": "reja",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Real possibilities: if + present, will",
+      "example_en": "What's your plan?",
+      "example_uz": "Rejangiz nima?",
+      "collocations": "make a plan",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U07_L01_V08",
+      "en": "stay in",
+      "ipa": "/steɪ ɪn/",
+      "pronunciation_uz": "stey in",
+      "uz": "uyda qolmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Real possibilities: if + present, will",
+      "example_en": "We'll stay in tonight.",
+      "example_uz": "Bugun kechqurun uyda qolamiz.",
+      "collocations": "stay in bed",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U07_L01_V09",
+      "en": "hurry",
+      "ipa": "/ˈhʌri/",
+      "pronunciation_uz": "hari",
+      "uz": "shoshilmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Real possibilities: if + present, will",
+      "example_en": "Hurry up!",
+      "example_uz": "Shoshiling!",
+      "collocations": "hurry up",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U07_L01_V10",
+      "en": "miss",
+      "ipa": "/mɪs/",
+      "pronunciation_uz": "mis",
+      "uz": "o'tkazib yubormoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Real possibilities: if + present, will",
+      "example_en": "You'll miss the train.",
+      "example_uz": "Poyezddan qolasiz.",
+      "collocations": "miss a chance",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U07_L01_V11",
+      "en": "invite",
+      "ipa": "/ɪnˈvaɪt/",
+      "pronunciation_uz": "invayt",
+      "uz": "taklif qilmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Real possibilities: if + present, will",
+      "example_en": "I'll invite my friends.",
+      "example_uz": "Do'stlarimni taklif qilaman.",
+      "collocations": "invite guests",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U07_L01_V12",
+      "en": "decide",
+      "ipa": "/dɪˈsaɪd/",
+      "pronunciation_uz": "disayd",
+      "uz": "qaror qilmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Real possibilities: if + present, will",
+      "example_en": "We'll decide tomorrow.",
+      "example_uz": "Ertaga qaror qilamiz.",
+      "collocations": "decide quickly",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two friends plan a weekend depending on the weather.",
+    "context_uz": "Ikki do'st dam olish kunini ob-havoga qarab rejalashtiradi.",
+    "speakers": [
+      {
+        "name": "Rano",
+        "role": "friend"
+      },
+      {
+        "name": "Chris",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Rano",
+        "en": "What shall we do on Saturday, Chris?",
+        "uz": "Shanba kuni nima qilamiz, Chris?"
+      },
+      {
+        "line": 2,
+        "speaker": "Chris",
+        "en": "If the weather is good, we'll go on a picnic by the lake.",
+        "uz": "Ob-havo yaxshi bo'lsa, ko'l bo'yida piknik qilamiz."
+      },
+      {
+        "line": 3,
+        "speaker": "Rano",
+        "en": "And what if it rains?",
+        "uz": "Yomg'ir yog'sa-chi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Chris",
+        "en": "If it rains, we'll stay in and watch a film.",
+        "uz": "Yomg'ir yog'sa, uyda qolib film ko'ramiz."
+      },
+      {
+        "line": 5,
+        "speaker": "Rano",
+        "en": "Good plan. I'll check the forecast tonight.",
+        "uz": "Yaxshi reja. Bugun kechqurun bashoratni tekshiraman."
+      },
+      {
+        "line": 6,
+        "speaker": "Chris",
+        "en": "If it's sunny, I'll invite Tom and Anna too.",
+        "uz": "Quyoshli bo'lsa, Tom va Annani ham taklif qilaman."
+      }
+    ],
+    "key_expressions": [
+      "If the weather is good, we'll go on a picnic.",
+      "If it rains, we'll stay in.",
+      "I'll check the forecast."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Where will they picnic?",
+        "answer": "By the lake."
+      },
+      {
+        "q": "What if it rains?",
+        "answer": "Watch a film."
+      },
+      {
+        "q": "Who will Chris invite?",
+        "answer": "Tom and Anna."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B1_G209",
+      "pattern": "First Conditional: If + Present Simple, will + V1",
+      "explanation_uz": "Kelajakdagi real imkoniyat: If it rains, we will stay at home. If bo'lagida Present Simple, asosiy gapda will + V1. Will qisqartmasi 'll. Inkor: won't. Savol: What will you do if it rains? If bo'lagi boshida bo'lsa vergul: If I see him, I'll tell him. Oxirida bo'lsa vergul yo'q.",
+      "forms": {
+        "positive": "If it rains, we'll stay at home.",
+        "negative": "If you don't hurry, you'll miss the bus.",
+        "question": "What will you do if it rains?"
+      },
+      "examples": [
+        {
+          "en": "If it rains, we'll stay at home.",
+          "uz": "Yomg'ir yog'sa, uyda qolamiz."
+        },
+        {
+          "en": "If you don't hurry, you'll miss the bus.",
+          "uz": "Shoshilmasangiz, avtobusdan qolasiz."
+        },
+        {
+          "en": "What will you do if it rains?",
+          "uz": "Yomg'ir yog'sa, nima qilasiz?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "If it will rain, we stay home.",
+          "correct": "If it rains, we'll stay home.",
+          "note_uz": "if bo'lagida will yo'q."
+        },
+        {
+          "incorrect": "If you will hurry, you catch it.",
+          "correct": "If you hurry, you'll catch it.",
+          "note_uz": "Present + will."
+        },
+        {
+          "incorrect": "If I will see him, I tell him.",
+          "correct": "If I see him, I'll tell him.",
+          "note_uz": "tartib."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "rains / if / it / stay / we'll / home",
+          "answer": "If it rains, we'll stay home."
+        },
+        {
+          "prompt": "miss / hurry / don't / you'll / you / if / bus / the",
+          "answer": "If you don't hurry, you'll miss the bus."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: If you study hard, you'll pass the exam. B: What if I don't study? A: If you don't study, you won't pass. B: Then I'll start tonight.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B1_audio_p02_a.zip",
+      "file": "B1_U07_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Study hard?",
+        "options": [
+          "Quit",
+          "Sleep",
+          "Pass the exam",
+          "Fail"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "pass."
+      },
+      {
+        "q": "Not study?",
+        "options": [
+          "Get a prize",
+          "Be happy",
+          "Pass",
+          "Won't pass"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "won't."
+      },
+      {
+        "q": "B decides?",
+        "options": [
+          "Start tonight",
+          "Wait",
+          "Give up",
+          "Ask"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "tonight."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "If it rains, we'll stay at home.",
+        "uz": "Yomg'ir yog'sa, uyda qolamiz."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "What shall we do on Saturday, Chris?",
+      "If it rains, we'll stay home.",
+      "If you hurry, you'll catch it."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "Where will they picnic?",
+        "model_answer": "By the lake."
+      },
+      {
+        "q": "What if it rains?",
+        "model_answer": "Watch a film."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: talk about future possibilities"
+  },
+  "reading": {
+    "title": "Weekend Plans",
+    "text_en": "Our plans for the weekend depend on the weather. If it is sunny on Saturday, we will drive to the mountains and have a picnic. If it rains, we will visit a museum instead. On Sunday, if we have enough energy, we will cook a big lunch for the whole family. The forecast isn't clear yet, so we will decide on Friday evening. If my cousins come to visit, we will probably play board games at home. My father says that he will make his famous soup if the weather turns cold. Whatever happens, I am sure we will spend a pleasant weekend together.",
+    "text_uz": "Dam olish kunlari rejalarimiz ob-havoga bog'liq. Shanba kuni quyoshli bo'lsa, tog'ga borib piknik qilamiz. Yomg'ir yog'sa, o'rniga muzeyga boramiz. Yakshanba kuni, kuchimiz yetsa, butun oila uchun katta tushlik pishiramiz. Bashorat hali aniq emas, shuning uchun juma kechqurun qaror qilamiz. Amakivachchalarim mehmonga kelsa, ehtimol uyda stol o'yinlari o'ynaymiz. Otamning aytishicha, ob-havo sovib ketsa, mashhur sho'rvasini pishiradi. Nima bo'lishidan qat'i nazar, birga yoqimli dam olish kunlarini o'tkazamiz, deb ishonaman.",
+    "key_vocabulary": [
+      "depend on",
+      "instead",
+      "energy"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Weekend Plans"
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Sunny.",
+        "answer": "Museum."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Lunch.",
+        "answer": "Friday."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B1_reading_v2_p04.zip",
+      "file": "B1_U07_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 8 first-conditional sentences about your plans for next weekend.",
+    "model_answer": "If the weather is nice, I'll go for a walk. If it rains, I'll read a book. If I have time, I'll visit my grandparents. If my friend calls, I'll meet him. If I'm tired, I won't go out. If we go shopping, I'll buy a gift. If the film is good, I'll tell you. If I finish early, I'll cook dinner.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "If it will rain, we stay home.",
+      "If you will hurry, you catch it."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B1_U07_L01_MC1",
+        "q": "If it ___, we'll stay home.",
+        "options": [
+          "will rain",
+          "rain",
+          "rains",
+          "rained"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "rains."
+      },
+      {
+        "id": "B1_U07_L01_MC2",
+        "q": "If you hurry, you ___ catch it.",
+        "options": [
+          "would",
+          "do",
+          "are",
+          "'ll"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "'ll."
+      },
+      {
+        "id": "B1_U07_L01_MC3",
+        "q": "If I ___ him, I'll tell him.",
+        "options": [
+          "see",
+          "seeing",
+          "saw",
+          "will see"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "see."
+      },
+      {
+        "id": "B1_U07_L01_MC4",
+        "q": "If you don't study, you ___ pass.",
+        "options": [
+          "aren't",
+          "won't",
+          "don't",
+          "wouldn't"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "won't."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B1_U07_L01_FB1",
+        "sentence": "If it ____, we'll stay home.",
+        "answer": "rains",
+        "explanation_uz": "rains."
+      },
+      {
+        "id": "B1_U07_L01_FB2",
+        "sentence": "If you hurry, you ____ catch it.",
+        "answer": "will",
+        "explanation_uz": "will."
+      },
+      {
+        "id": "B1_U07_L01_FB3",
+        "sentence": "If I ____ him, I'll call.",
+        "answer": "see",
+        "explanation_uz": "see."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B1_U07_L01_SB1",
+        "words": [
+          "If",
+          "it",
+          "rains",
+          "we'll",
+          "stay",
+          "home",
+          "."
+        ],
+        "answer": "If it rains we'll stay home.",
+        "explanation_uz": "first conditional"
+      },
+      {
+        "id": "B1_U07_L01_SB2",
+        "words": [
+          "If",
+          "you",
+          "hurry",
+          "you'll",
+          "catch",
+          "it",
+          "."
+        ],
+        "answer": "If you hurry you'll catch it.",
+        "explanation_uz": "result"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B1_U07_L01_TR1",
+        "direction": "en-uz",
+        "source": "If it rains, we'll stay in.",
+        "answer": "Yomg'ir yog'sa, uyda qolamiz."
+      },
+      {
+        "id": "B1_U07_L01_TR2",
+        "direction": "uz-en",
+        "source": "Shoshilmasangiz, kechikasiz.",
+        "answer": "If you don't hurry, you'll be late."
+      }
+    ],
+    "listening_task": {
+      "id": "B1_U07_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B1_U07_L01_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B1_U07_L01_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "If the weather is nice, I'll go for a walk."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B1_U07_L01_RP1",
+      "scenario": "Phone",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Plan the weekend",
+      "useful_expressions": [
+        "If the weather is good, ...",
+        "If it rains, ...",
+        "I'll check ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "2 conditionals",
+        "clear plan"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B1_U07_L01_RP2",
+      "scenario": "Home",
+      "ai_role": "Family",
+      "learner_role": "You",
+      "goal": "Decide plans",
+      "useful_expressions": [
+        "If we have time, ...",
+        "If not, ...",
+        "Let's decide on ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "2 conditionals",
+        "decision"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "weather",
+      "forecast",
+      "picnic",
+      "cancel",
+      "umbrella",
+      "probably",
+      "plan",
+      "stay in",
+      "hurry",
+      "miss",
+      "invite",
+      "decide"
+    ],
+    "main_grammar": "First Conditional for real future possibilities.",
+    "useful_expressions": [
+      "If it rains, we'll stay home.",
+      "If you hurry, you'll catch it.",
+      "What will you do if it rains?"
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

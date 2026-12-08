@@ -1,0 +1,781 @@
+{
+  "lesson_id": "B2_U05_L04",
+  "level": "B2",
+  "unit_id": "B2_U05",
+  "lesson_number": 4,
+  "title_en": "I'd Rather Stay In",
+  "title_uz": "Uyda qolganim afzal",
+  "duration_minutes": 12,
+  "topic": "would rather, would prefer, had better",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: would rather, would prefer, had better",
+      "uz": "Grammatikani qo'llash: would rather, would prefer, had better"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B2 skills",
+      "uz": "B2 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B2_U05_L03"
+  ],
+  "communication_outcome": "You can talk and write about: would rather, would prefer, had better.",
+  "vocabulary": [
+    {
+      "vocab_id": "B2_U05_L04_V01",
+      "en": "prefer",
+      "ipa": "/prɪˈfɜː/",
+      "pronunciation_uz": "prifer",
+      "uz": "afzal ko'rmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "would rather, would prefer, had better",
+      "example_en": "I prefer tea.",
+      "example_uz": "Choyni afzal ko'raman.",
+      "collocations": "prefer to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U05_L04_V02",
+      "en": "preference",
+      "ipa": "/ˈprefrəns/",
+      "pronunciation_uz": "prefrens",
+      "uz": "afzallik",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "would rather, would prefer, had better",
+      "example_en": "State your preference.",
+      "example_uz": "Afzalligingizni ayting.",
+      "collocations": "a personal preference",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U05_L04_V03",
+      "en": "rather",
+      "ipa": "/ˈrɑːðə/",
+      "pronunciation_uz": "raade",
+      "uz": "afzal",
+      "part_of_speech": "adverb",
+      "level": "B2",
+      "topic": "would rather, would prefer, had better",
+      "example_en": "I'd rather walk.",
+      "example_uz": "Piyoda yurganim afzal.",
+      "collocations": "would rather",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U05_L04_V04",
+      "en": "alternative",
+      "ipa": "/ɔːlˈtɜːnətɪv/",
+      "pronunciation_uz": "oltenetiv",
+      "uz": "muqobil",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "would rather, would prefer, had better",
+      "example_en": "An alternative option.",
+      "example_uz": "Muqobil variant.",
+      "collocations": "an alternative to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U05_L04_V05",
+      "en": "suit",
+      "ipa": "/suːt/",
+      "pronunciation_uz": "suut",
+      "uz": "mos kelmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "would rather, would prefer, had better",
+      "example_en": "Which suits you best?",
+      "example_uz": "Qaysi biri sizga ko'proq mos?",
+      "collocations": "suit someone",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U05_L04_V06",
+      "en": "convenient",
+      "ipa": "/kənˈviːniənt/",
+      "pronunciation_uz": "kenviiniənt",
+      "uz": "qulay",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "would rather, would prefer, had better",
+      "example_en": "Is it convenient?",
+      "example_uz": "Qulaymi?",
+      "collocations": "convenient time",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U05_L04_V07",
+      "en": "reluctant",
+      "ipa": "/rɪˈlʌktənt/",
+      "pronunciation_uz": "rilaktent",
+      "uz": "istamaydigan",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "would rather, would prefer, had better",
+      "example_en": "I'm reluctant to go.",
+      "example_uz": "Borishni istamayman.",
+      "collocations": "reluctant to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U05_L04_V08",
+      "en": "insist",
+      "ipa": "/ɪnˈsɪst/",
+      "pronunciation_uz": "insist",
+      "uz": "talab qilmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "would rather, would prefer, had better",
+      "example_en": "I insist on paying.",
+      "example_uz": "To'lashni talab qilaman.",
+      "collocations": "insist on",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U05_L04_V09",
+      "en": "prompt",
+      "ipa": "/prɒmpt/",
+      "pronunciation_uz": "prompt",
+      "uz": "o'z vaqtida",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "would rather, would prefer, had better",
+      "example_en": "Be prompt.",
+      "example_uz": "Vaqtida bo'ling.",
+      "collocations": "a prompt reply",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U05_L04_V10",
+      "en": "punctual",
+      "ipa": "/ˈpʌŋktʃuəl/",
+      "pronunciation_uz": "panktshuel",
+      "uz": "vaqtida keladigan",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "would rather, would prefer, had better",
+      "example_en": "She's always punctual.",
+      "example_uz": "U doim vaqtida.",
+      "collocations": "be punctual",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U05_L04_V11",
+      "en": "appointment",
+      "ipa": "/əˈpɔɪntmənt/",
+      "pronunciation_uz": "epointment",
+      "uz": "uchrashuv",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "would rather, would prefer, had better",
+      "example_en": "An appointment at ten.",
+      "example_uz": "Soat o'nda uchrashuv.",
+      "collocations": "make an appointment",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U05_L04_V12",
+      "en": "postpone",
+      "ipa": "/pəˈspəʊn/",
+      "pronunciation_uz": "pespoun",
+      "uz": "kechiktirmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "would rather, would prefer, had better",
+      "example_en": "Postpone the meeting.",
+      "example_uz": "Yig'ilishni kechiktiring.",
+      "collocations": "postpone until",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U05_L04_V13",
+      "en": "remote",
+      "ipa": "/rɪˈməʊt/",
+      "pronunciation_uz": "rimout",
+      "uz": "masofaviy",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "would rather, would prefer, had better",
+      "example_en": "Remote work.",
+      "example_uz": "Masofaviy ish.",
+      "collocations": "work remotely",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U05_L04_V14",
+      "en": "in-person",
+      "ipa": "/ˌɪn ˈpɜːsn/",
+      "pronunciation_uz": "in persn",
+      "uz": "shaxsan",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "would rather, would prefer, had better",
+      "example_en": "An in-person meeting.",
+      "example_uz": "Shaxsan yig'ilish.",
+      "collocations": "in-person meeting",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two colleagues discuss a meeting format.",
+    "context_uz": "Ikki hamkasb yig'ilish formatini muhokama qiladi.",
+    "speakers": [
+      {
+        "name": "Gus",
+        "role": "colleague"
+      },
+      {
+        "name": "Lin",
+        "role": "colleague"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Gus",
+        "en": "Would you rather meet in person or online?",
+        "uz": "Shaxsan uchrashganingiz afzalmi yoki onlaynmi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Lin",
+        "en": "I'd rather meet online. I'd prefer not to travel for an hour.",
+        "uz": "Onlayn uchrashganim afzal. Bir soat yo'l yurishni xohlamayman."
+      },
+      {
+        "line": 3,
+        "speaker": "Gus",
+        "en": "I'd prefer you to come to the office, actually. The client would rather we met face to face.",
+        "uz": "Aslida ofisga kelganingiz ma'qul. Mijoz yuzma-yuz uchrashishimizni afzal ko'radi."
+      },
+      {
+        "line": 4,
+        "speaker": "Lin",
+        "en": "In that case, I'd rather you gave me notice. I'd better rearrange my day.",
+        "uz": "Unday bo'lsa, menga oldindan xabar bersangiz yaxshi. Kunimni qayta rejalashtirganim ma'qul."
+      },
+      {
+        "line": 5,
+        "speaker": "Gus",
+        "en": "You'd better be there by nine. The client is very punctual.",
+        "uz": "Soat to'qqizgacha u yerda bo'lganingiz ma'qul. Mijoz juda vaqtida keladi."
+      },
+      {
+        "line": 6,
+        "speaker": "Lin",
+        "en": "Understood. I'd rather arrive early than risk being late.",
+        "uz": "Tushundim. Kech qolish xavfidan ko'ra erta kelganim afzal."
+      }
+    ],
+    "key_expressions": [
+      "Would you rather meet in person or online?",
+      "I'd prefer you to come to the office.",
+      "I'd rather arrive early than risk being late."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What does Lin prefer at first?",
+        "answer": "Meeting online."
+      },
+      {
+        "q": "What does the client prefer?",
+        "answer": "Meeting face to face."
+      },
+      {
+        "q": "By when should Lin arrive?",
+        "answer": "By nine."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B2_G388",
+      "pattern": "preferences: would rather + V1 / + past (other person); would prefer to / for sb to; had better",
+      "explanation_uz": "Afzal ko'rish: would rather + V1 (o'zi): I'd rather stay. would rather + sub'ekt + past: I'd rather you stayed. would rather ... than ...: I'd rather walk than drive. would prefer to + V1: I'd prefer to walk. would prefer sb to + V1: I'd prefer you to come. had better + V1 (kuchli maslahat/ogohlantirish): You'd better hurry. Inkor: had better not.",
+      "forms": {
+        "positive": "I'd rather stay in tonight.",
+        "negative": "You'd better not be late.",
+        "question": "Would you rather go out or stay in?"
+      },
+      "examples": [
+        {
+          "en": "I'd rather walk than take the bus.",
+          "uz": "Avtobusdan ko'ra piyoda yurganim afzal."
+        },
+        {
+          "en": "I'd prefer you to call first.",
+          "uz": "Avval qo'ng'iroq qilganingiz ma'qul."
+        },
+        {
+          "en": "You'd better hurry.",
+          "uz": "Shoshilganingiz ma'qul."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I'd rather to stay.",
+          "correct": "I'd rather stay.",
+          "note_uz": "rather + V1."
+        },
+        {
+          "incorrect": "I'd rather you stay now.",
+          "correct": "I'd rather you stayed.",
+          "note_uz": "past."
+        },
+        {
+          "incorrect": "You'd better to hurry.",
+          "correct": "You'd better hurry.",
+          "note_uz": "better + V1."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "rather / stay / I'd / in",
+          "answer": "I'd rather stay in"
+        },
+        {
+          "prompt": "hurry / better / you'd",
+          "answer": "You'd better hurry"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Would you rather have tea or coffee? B: I'd rather have water. A: I'd prefer you to try the new blend. B: Fine, but I'd better not have too much.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B2_audio_p02_a.zip",
+      "file": "B2_U05_L04_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "A offers?",
+        "options": [
+          "Tea or coffee",
+          "Juice",
+          "Soup",
+          "Cake"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "tea."
+      },
+      {
+        "q": "B first?",
+        "options": [
+          "Milk",
+          "Water",
+          "Wine",
+          "Coffee"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "water."
+      },
+      {
+        "q": "Better not?",
+        "options": [
+          "Any",
+          "Water",
+          "Too much",
+          "Tea"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "much."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "I'd rather walk than take the bus.",
+        "uz": "Avtobusdan ko'ra piyoda yurganim afzal."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Would you rather meet in person or online?",
+      "I'd rather ...",
+      "I'd prefer you to ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What does Lin prefer at first?",
+        "model_answer": "Meeting online."
+      },
+      {
+        "q": "What does the client prefer?",
+        "model_answer": "Meeting face to face."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: express preferences"
+  },
+  "reading": {
+    "title": "Preferences in the Workplace",
+    "text_en": "Surveys show that many employees would rather work remotely at least two days a week. Employers, however, often prefer staff to come to the office, since they believe teamwork is stronger. Some managers say, 'I'd rather you were here on Mondays,' whereas others insist that results matter more than location. Each side had better listen carefully to the other; otherwise conflicts may arise. A flexible compromise usually suits both. A growing number of companies are therefore experimenting with hybrid schedules, in which staff gather in the office on set days and work from home on others. Early evidence suggests that this compromise may satisfy both sides, provided that expectations are made clear from the beginning. Much depends, however, on the nature of the work and on trust between managers and their teams.",
+    "text_uz": "So'rovlar ko'p xodimlar haftada kamida ikki kun masofaviy ishlashni afzal ko'rishini ko'rsatadi. Ish beruvchilar esa ko'pincha xodimlar ofisga kelganini afzal ko'radi, chunki jamoaviy ish kuchliroq deb hisoblaydi. Ba'zi menejerlar 'Dushanba kunlari bu yerda bo'lsangiz yaxshi' deydi, boshqalari esa natija joydan muhimroq deb turib oladi. Har ikki tomon bir-birini diqqat bilan tinglagani ma'qul; aks holda ziddiyatlar paydo bo'lishi mumkin. Moslashuvchan murosa odatda ikkalasiga mos keladi. Shu sababli ko'plab kompaniyalar gibrid jadvallarni sinab ko'rmoqda, unda xodimlar belgilangan kunlari ofisda yig'iladi, boshqa kunlari uydan ishlaydi. Dastlabki ma'lumotlarga ko'ra, bu murosa har ikki tomonni qoniqtirishi mumkin, agar kutishlar boshidan aniq belgilansa. Biroq ko'p narsa ish turiga va rahbarlar bilan jamoalar o'rtasidagi ishonchga bog'liq.",
+    "key_vocabulary": [
+      "surveys",
+      "conflicts",
+      "compromise"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Workplace preferences."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What do many employees prefer?",
+        "answer": "Working remotely."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What do employers prefer?",
+        "answer": "Staff in the office."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B2_reading_v2_p03.zip",
+      "file": "B2_U05_L04_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 6 sentences about your preferences using would rather, would prefer and had better.",
+    "model_answer": "I'd rather study in the morning. I'd prefer to work from home. I'd rather you called before visiting. We'd better leave now. You'd better not forget the tickets. I'd rather walk than take a taxi.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "I'd rather to stay.",
+      "I'd rather you stay now."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B2_U05_L04_MC1",
+        "q": "I'd rather ___ in tonight.",
+        "options": [
+          "stay",
+          "staying",
+          "stayed",
+          "to stay"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "rather + V1."
+      },
+      {
+        "id": "B2_U05_L04_MC2",
+        "q": "I'd rather you ___ earlier.",
+        "options": [
+          "come",
+          "came",
+          "coming",
+          "will come"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "past."
+      },
+      {
+        "id": "B2_U05_L04_MC3",
+        "q": "You'd better ___.",
+        "options": [
+          "hurrying",
+          "to hurry",
+          "hurry",
+          "hurried"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "better + V1."
+      },
+      {
+        "id": "B2_U05_L04_MC4",
+        "q": "I'd ___ to walk.",
+        "options": [
+          "like to prefer",
+          "better",
+          "rather",
+          "prefer"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "would prefer to."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B2_U05_L04_FB1",
+        "sentence": "I'd rather ____ in tonight.",
+        "answer": "stay",
+        "explanation_uz": "stay."
+      },
+      {
+        "id": "B2_U05_L04_FB2",
+        "sentence": "I'd rather you ____ earlier.",
+        "answer": "came",
+        "explanation_uz": "came."
+      },
+      {
+        "id": "B2_U05_L04_FB3",
+        "sentence": "You'd ____ hurry.",
+        "answer": "better",
+        "explanation_uz": "better."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B2_U05_L04_SB1",
+        "words": [
+          "I'd",
+          "rather",
+          "walk",
+          "than",
+          "drive",
+          "."
+        ],
+        "answer": "I'd rather walk than drive.",
+        "explanation_uz": "rather than"
+      },
+      {
+        "id": "B2_U05_L04_SB2",
+        "words": [
+          "You'd",
+          "better",
+          "hurry",
+          "."
+        ],
+        "answer": "You'd better hurry.",
+        "explanation_uz": "had better"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B2_U05_L04_TR1",
+        "direction": "en-uz",
+        "source": "I'd prefer you to call first.",
+        "answer": "Avval qo'ng'iroq qilganingiz ma'qul."
+      },
+      {
+        "id": "B2_U05_L04_TR2",
+        "direction": "uz-en",
+        "source": "Kech qolishdan ko'ra erta kelganim afzal.",
+        "answer": "I'd rather arrive early than be late."
+      }
+    ],
+    "listening_task": {
+      "id": "B2_U05_L04_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B2_U05_L04_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B2_U05_L04_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "I'd rather study in the morning."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B2_U05_L04_RP1",
+      "scenario": "Office",
+      "ai_role": "Colleague",
+      "learner_role": "You",
+      "goal": "Discuss meeting preferences",
+      "useful_expressions": [
+        "I'd rather ...",
+        "I'd prefer you to ...",
+        "You'd better ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "preferences"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B2_U05_L04_RP2",
+      "scenario": "Cafe",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Choose a plan",
+      "useful_expressions": [
+        "Would you rather ...?",
+        "I'd rather ... than ...",
+        "I'd prefer to ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "preferences"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "prefer",
+      "preference",
+      "rather",
+      "alternative",
+      "suit",
+      "convenient",
+      "reluctant",
+      "insist",
+      "prompt",
+      "punctual",
+      "appointment",
+      "postpone",
+      "remote",
+      "in-person"
+    ],
+    "main_grammar": "Preferences with would rather and had better.",
+    "useful_expressions": [
+      "I'd rather ...",
+      "I'd prefer you to ...",
+      "You'd better ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

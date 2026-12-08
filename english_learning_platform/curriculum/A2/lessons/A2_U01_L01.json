@@ -1,0 +1,748 @@
+{
+  "lesson_id": "A2_U01_L01",
+  "level": "A2",
+  "unit_id": "A2_U01",
+  "lesson_number": 1,
+  "title_en": "Where I'm From and What I Do",
+  "title_uz": "Men qayerdanman va nima ish qilaman",
+  "duration_minutes": 12,
+  "topic": "Present Simple facts and routines",
+  "learning_objectives": [
+    {
+      "en": "Review and use: present simple facts and routines",
+      "uz": "Takrorlash va qo'llash: present simple facts and routines"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your A1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U20_L08"
+  ],
+  "communication_outcome": "You can handle a real-life situation: present simple facts and routines.",
+  "vocabulary": [
+    {
+      "vocab_id": "A2_U01_L01_V01",
+      "en": "job",
+      "ipa": "/dʒɒb/",
+      "pronunciation_uz": "djob",
+      "uz": "ish, kasb",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Present Simple facts and routines",
+      "example_en": "I have a good job.",
+      "example_uz": "Mening yaxshi ishim bor.",
+      "collocations": "a full-time job",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U01_L01_V02",
+      "en": "company",
+      "ipa": "/ˈkʌmpəni/",
+      "pronunciation_uz": "kampeni",
+      "uz": "kompaniya",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Present Simple facts and routines",
+      "example_en": "She works for a big company.",
+      "example_uz": "U katta kompaniyada ishlaydi.",
+      "collocations": "work for a company",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U01_L01_V03",
+      "en": "office",
+      "ipa": "/ˈɒfɪs/",
+      "pronunciation_uz": "ofis",
+      "uz": "ofis",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Present Simple facts and routines",
+      "example_en": "My office is in the centre.",
+      "example_uz": "Mening ofisim markazda.",
+      "collocations": "an office worker",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U01_L01_V04",
+      "en": "manager",
+      "ipa": "/ˈmænɪdʒə/",
+      "pronunciation_uz": "menije",
+      "uz": "menejer",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Present Simple facts and routines",
+      "example_en": "My manager is friendly.",
+      "example_uz": "Menejerim xushmuomala.",
+      "collocations": "a sales manager",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U01_L01_V05",
+      "en": "colleague",
+      "ipa": "/ˈkɒliːɡ/",
+      "pronunciation_uz": "kolig",
+      "uz": "hamkasb",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Present Simple facts and routines",
+      "example_en": "I like my colleagues.",
+      "example_uz": "Men hamkasblarimni yaxshi ko'raman.",
+      "collocations": "a good colleague",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U01_L01_V06",
+      "en": "hometown",
+      "ipa": "/ˈhəʊmtaʊn/",
+      "pronunciation_uz": "houmtaun",
+      "uz": "tug'ilgan shahar",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Present Simple facts and routines",
+      "example_en": "My hometown is Khiva.",
+      "example_uz": "Tug'ilgan shahrim Xiva.",
+      "collocations": "visit my hometown",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U01_L01_V07",
+      "en": "move",
+      "ipa": "/muːv/",
+      "pronunciation_uz": "muuv",
+      "uz": "ko'chib o'tmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Present Simple facts and routines",
+      "example_en": "We move to a new flat.",
+      "example_uz": "Biz yangi kvartiraga ko'chamiz.",
+      "collocations": "move house",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U01_L01_V08",
+      "en": "work",
+      "ipa": "/wɜːk/",
+      "pronunciation_uz": "week",
+      "uz": "ishlamoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Present Simple facts and routines",
+      "example_en": "I work from nine to five.",
+      "example_uz": "Men to'qqizdan beshgacha ishlayman.",
+      "collocations": "work hard",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U01_L01_V09",
+      "en": "study",
+      "ipa": "/ˈstʌdi/",
+      "pronunciation_uz": "stadi",
+      "uz": "o'qimoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Present Simple facts and routines",
+      "example_en": "She studies medicine.",
+      "example_uz": "U tibbiyotni o'qiydi.",
+      "collocations": "study law",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U01_L01_V10",
+      "en": "describe",
+      "ipa": "/dɪˈskraɪb/",
+      "pronunciation_uz": "diskrayb",
+      "uz": "tasvirlamoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Present Simple facts and routines",
+      "example_en": "Describe your job.",
+      "example_uz": "Ishingizni tasvirlang.",
+      "collocations": "describe a person",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U01_L01_V11",
+      "en": "part-time",
+      "ipa": "/pɑːt taɪm/",
+      "pronunciation_uz": "paat taym",
+      "uz": "yarim kunlik",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Present Simple facts and routines",
+      "example_en": "He has a part-time job.",
+      "example_uz": "Uning yarim kunlik ishi bor.",
+      "collocations": "a part-time job",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U01_L01_V12",
+      "en": "every day",
+      "ipa": "/ˈevri deɪ/",
+      "pronunciation_uz": "evri dey",
+      "uz": "har kuni",
+      "part_of_speech": "phrase",
+      "level": "A2",
+      "topic": "Present Simple facts and routines",
+      "example_en": "I study every day.",
+      "example_uz": "Men har kuni o'qiyman.",
+      "collocations": "work every day",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two people meet at a language course and talk about themselves.",
+    "context_uz": "Ikki kishi til kursida uchrashib, o'zlari haqida gaplashadi.",
+    "speakers": [
+      {
+        "name": "Nodira",
+        "role": "student"
+      },
+      {
+        "name": "Mark",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Mark",
+        "en": "Hi, I'm Mark. Where do you come from?",
+        "uz": "Salom, men Markman. Siz qayerdansiz?"
+      },
+      {
+        "line": 2,
+        "speaker": "Nodira",
+        "en": "I'm Nodira. I come from Bukhara, but I live in Tashkent now.",
+        "uz": "Men Nodiraman. Buxorodanman, lekin hozir Toshkentda yashayman."
+      },
+      {
+        "line": 3,
+        "speaker": "Mark",
+        "en": "What do you do?",
+        "uz": "Siz nima ish qilasiz?"
+      },
+      {
+        "line": 4,
+        "speaker": "Nodira",
+        "en": "I work for a software company. My colleagues are very friendly.",
+        "uz": "Men dasturiy ta'minot kompaniyasida ishlayman. Hamkasblarim juda xushmuomala."
+      },
+      {
+        "line": 5,
+        "speaker": "Mark",
+        "en": "Does your company have an office downtown?",
+        "uz": "Kompaniyangizning shahar markazida ofisi bormi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Nodira",
+        "en": "Yes, it does. And you? Do you work or study?",
+        "uz": "Ha, bor. Siz-chi? Ishlaysizmi yoki o'qiysizmi?"
+      }
+    ],
+    "key_expressions": [
+      "Where do you come from?",
+      "What do you do?",
+      "I work for a company."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Where does Nodira live now?",
+        "answer": "In Tashkent."
+      },
+      {
+        "q": "Who does she work for?",
+        "answer": "A software company."
+      },
+      {
+        "q": "What does Nodira ask at the end?",
+        "answer": "If Mark works or studies."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A2_G001",
+      "pattern": "I/You/We/They + verb; He/She/It + verb-s; do/does for questions",
+      "explanation_uz": "Present Simple doimiy faktlar va odatlarni bildiradi: I work in a bank. She lives in Bukhara. Inkor: don't/doesn't + asosiy fe'l. Savol: Do you ...? Does he ...? he/she/it bilan fe'lga -s/-es: works, watches, studies.",
+      "forms": {
+        "positive": "I work in a bank. She lives in Bukhara.",
+        "negative": "I don't work on Sundays. He doesn't live here.",
+        "question": "Where do you work? Does she speak English?"
+      },
+      "examples": [
+        {
+          "en": "He works in a hospital.",
+          "uz": "U kasalxonada ishlaydi."
+        },
+        {
+          "en": "She studies at university.",
+          "uz": "U universitetda o'qiydi."
+        },
+        {
+          "en": "Where do you live?",
+          "uz": "Siz qayerda yashaysiz?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "He work in a bank.",
+          "correct": "He works in a bank.",
+          "note_uz": "he/she/it bilan -s."
+        },
+        {
+          "incorrect": "She doesn't works.",
+          "correct": "She doesn't work.",
+          "note_uz": "doesn't dan keyin -s yo'q."
+        },
+        {
+          "incorrect": "Where you live?",
+          "correct": "Where do you live?",
+          "note_uz": "Savolda do kerak."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "works / he / bank / in / a",
+          "answer": "He works in a bank."
+        },
+        {
+          "prompt": "does / where / live / she",
+          "answer": "Where does she live?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Where does your brother work? B: He works in a hospital. He's a nurse. A: Does he like his job? B: Yes, he does, but he doesn't like night shifts. A: Where does he live? B: He lives near the hospital.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A2_audio_p01.zip",
+      "file": "A2_U01_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What is his job?",
+        "options": [
+          "Nurse",
+          "Teacher",
+          "Manager",
+          "Doctor"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "He's a nurse."
+      },
+      {
+        "q": "Does he like night shifts?",
+        "options": [
+          "Always",
+          "No",
+          "Sometimes",
+          "Yes"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "he doesn't like night shifts."
+      },
+      {
+        "q": "Where does he live?",
+        "options": [
+          "In Bukhara",
+          "Far away",
+          "Near the hospital",
+          "In the centre"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "near the hospital."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "He works in a hospital.",
+        "uz": "U kasalxonada ishlaydi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Hi, I'm Mark. Where do you come from?",
+      "Where do you come from?",
+      "What do you do?"
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "Where does Nodira live now?",
+        "model_answer": "In Tashkent."
+      },
+      {
+        "q": "Who does she work for?",
+        "model_answer": "A software company."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: talk about where you live and what you do"
+  },
+  "reading": {
+    "title": "Meet Nodira",
+    "text_en": "Nodira comes from Bukhara, but she lives in Tashkent now. She works for a software company and she has a lot of friendly colleagues. Her office is downtown. She studies English in the evening because she wants a better job. She doesn't have much free time. On Saturday she meets her friends in a small cafe near her office. She often talks about her work and her English lessons. She hopes that one day she will have more free time and a better job.",
+    "text_uz": "Nodira Buxorodan, lekin hozir Toshkentda yashaydi. U dasturiy ta'minot kompaniyasida ishlaydi va ko'p xushmuomala hamkasblari bor. Uning ofisi shahar markazida. U kechqurun ingliz tilini o'qiydi, chunki yaxshiroq ish xohlaydi. Uning bo'sh vaqti ko'p emas. Shanba kuni u ofisi yaqinidagi kichik kafeda do'stlari bilan uchrashadi. U ko'pincha ishi va ingliz tili darslari haqida gapiradi. Bir kun kelib bo'sh vaqti ko'proq va ishi yaxshiroq bo'ladi, deb umid qiladi.",
+    "key_vocabulary": [
+      "colleague",
+      "downtown",
+      "free time"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Nodira's life."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Where does she work?",
+        "answer": "For a software company."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "When does she study English?",
+        "answer": "In the evening."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A2_reading_v2_p01.zip",
+      "file": "A2_U01_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write about yourself or a friend: where you live and what you do (6 sentences).",
+    "model_answer": "I live in Samarkand. I work in a shop. My manager is nice. I don't work on Sundays. I study English in the evening. I like my job.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "He work in a bank.",
+      "She doesn't works."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A2_U01_L01_MC1",
+        "q": "She ___ in a bank.",
+        "options": [
+          "works",
+          "working",
+          "work",
+          "is work"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "She works."
+      },
+      {
+        "id": "A2_U01_L01_MC2",
+        "q": "___ you live here?",
+        "options": [
+          "Are",
+          "Do",
+          "Does",
+          "Is"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Do you."
+      },
+      {
+        "id": "A2_U01_L01_MC3",
+        "q": "He ___ like coffee.",
+        "options": [
+          "not",
+          "don't",
+          "doesn't",
+          "isn't"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "doesn't."
+      },
+      {
+        "id": "A2_U01_L01_MC4",
+        "q": "Where ___ she come from?",
+        "options": [
+          "are",
+          "do",
+          "is",
+          "does"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "does she."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A2_U01_L01_FB1",
+        "sentence": "She ____ in Tashkent.",
+        "answer": "lives",
+        "explanation_uz": "She lives."
+      },
+      {
+        "id": "A2_U01_L01_FB2",
+        "sentence": "I ____ work on Sundays.",
+        "answer": "don't",
+        "explanation_uz": "don't."
+      },
+      {
+        "id": "A2_U01_L01_FB3",
+        "sentence": "____ he speak English?",
+        "answer": "Does",
+        "explanation_uz": "Does he."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A2_U01_L01_SB1",
+        "words": [
+          "He",
+          "works",
+          "in",
+          "a",
+          "bank",
+          "."
+        ],
+        "answer": "He works in a bank.",
+        "explanation_uz": "He works ..."
+      },
+      {
+        "id": "A2_U01_L01_SB2",
+        "words": [
+          "Where",
+          "does",
+          "she",
+          "live",
+          "?"
+        ],
+        "answer": "Where does she live?",
+        "explanation_uz": "Where does ...?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A2_U01_L01_TR1",
+        "direction": "en-uz",
+        "source": "I work for a big company.",
+        "answer": "Men katta kompaniyada ishlayman."
+      },
+      {
+        "id": "A2_U01_L01_TR2",
+        "direction": "uz-en",
+        "source": "U Buxorodan keladi.",
+        "answer": "She comes from Bukhara."
+      }
+    ],
+    "listening_task": {
+      "id": "A2_U01_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "A2_U01_L01_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "A2_U01_L01_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "I live in Samarkand."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A2_U01_L01_RP1",
+      "scenario": "Meeting",
+      "ai_role": "Classmate",
+      "learner_role": "You",
+      "goal": "Talk about yourself",
+      "useful_expressions": [
+        "I come from ...",
+        "I work in ...",
+        "I live in ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "gave 3 facts",
+        "used correct verb forms"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A2_U01_L01_RP2",
+      "scenario": "Questions",
+      "ai_role": "Classmate",
+      "learner_role": "You",
+      "goal": "Ask about a person",
+      "useful_expressions": [
+        "Where does he ...?",
+        "Does she ...?",
+        "What do you do?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 2 questions",
+        "used do/does"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "job",
+      "company",
+      "office",
+      "manager",
+      "colleague",
+      "hometown",
+      "move",
+      "work",
+      "study",
+      "describe",
+      "part-time",
+      "every day"
+    ],
+    "main_grammar": "Present Simple: I work / She works / I don't / Does he ...?",
+    "useful_expressions": [
+      "Where do you come from?",
+      "What do you do?",
+      "She works in a bank."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

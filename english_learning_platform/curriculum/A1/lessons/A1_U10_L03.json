@@ -1,0 +1,730 @@
+{
+  "lesson_id": "A1_U10_L03",
+  "level": "A1",
+  "unit_id": "A1_U10",
+  "lesson_number": 3,
+  "title_en": "Dollars, Cents and Change",
+  "title_uz": "Dollar, sent va qaytim",
+  "duration_minutes": 12,
+  "topic": "Money words and coins",
+  "learning_objectives": [
+    {
+      "en": "Name money words",
+      "uz": "Pul so'zlarini nomlash"
+    },
+    {
+      "en": "Count change",
+      "uz": "Qaytimni sanash"
+    },
+    {
+      "en": "Understand notes and coins",
+      "uz": "Qog'oz va tanga pullarni tushunish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U10_L02"
+  ],
+  "communication_outcome": "You can name money and understand change.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U10_L03_V01",
+      "en": "money",
+      "ipa": "/ˈmʌni/",
+      "pronunciation_uz": "mani",
+      "uz": "pul",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Money words and coins",
+      "example_en": "I have some money.",
+      "example_uz": "Menda ozgina pul bor.",
+      "collocations": "save money",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L03_V02",
+      "en": "dollar",
+      "ipa": "/ˈdɒlə/",
+      "pronunciation_uz": "doler",
+      "uz": "dollar",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Money words and coins",
+      "example_en": "It's ten dollars.",
+      "example_uz": "U o'n dollar.",
+      "collocations": "five dollars",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L03_V03",
+      "en": "cent",
+      "ipa": "/sent/",
+      "pronunciation_uz": "sent",
+      "uz": "sent",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Money words and coins",
+      "example_en": "It's fifty cents.",
+      "example_uz": "U ellik sent.",
+      "collocations": "ten cents",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L03_V04",
+      "en": "note",
+      "ipa": "/nəʊt/",
+      "pronunciation_uz": "nout",
+      "uz": "qog'oz pul",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Money words and coins",
+      "example_en": "I have a ten-dollar note.",
+      "example_uz": "Menda o'n dollarlik pul bor.",
+      "collocations": "a five-dollar note",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L03_V05",
+      "en": "coin",
+      "ipa": "/kɔɪn/",
+      "pronunciation_uz": "koyn",
+      "uz": "tanga",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Money words and coins",
+      "example_en": "I have two coins.",
+      "example_uz": "Menda ikkita tanga bor.",
+      "collocations": "a small coin",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L03_V06",
+      "en": "wallet",
+      "ipa": "/ˈwɒlɪt/",
+      "pronunciation_uz": "volit",
+      "uz": "hamyon",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Money words and coins",
+      "example_en": "My wallet is in my bag.",
+      "example_uz": "Hamyonim sumkamda.",
+      "collocations": "a leather wallet",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L03_V07",
+      "en": "change",
+      "ipa": "/tʃeɪndʒ/",
+      "pronunciation_uz": "cheynj",
+      "uz": "qaytim",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Money words and coins",
+      "example_en": "Here is your change.",
+      "example_uz": "Mana qaytimingiz.",
+      "collocations": "small change",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L03_V08",
+      "en": "pocket",
+      "ipa": "/ˈpɒkɪt/",
+      "pronunciation_uz": "pokit",
+      "uz": "cho'ntak",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Money words and coins",
+      "example_en": "The coins are in my pocket.",
+      "example_uz": "Tangalar cho'ntagimda.",
+      "collocations": "in my pocket",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L03_V09",
+      "en": "enough",
+      "ipa": "/ɪˈnʌf/",
+      "pronunciation_uz": "inaf",
+      "uz": "yetarli",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Money words and coins",
+      "example_en": "Is this enough?",
+      "example_uz": "Bu yetarlimi?",
+      "collocations": "enough money",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L03_V10",
+      "en": "borrow",
+      "ipa": "/ˈbɒrəʊ/",
+      "pronunciation_uz": "borou",
+      "uz": "qarz olmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Money words and coins",
+      "example_en": "Can I borrow ten dollars?",
+      "example_uz": "O'n dollar qarz olsam bo'ladimi?",
+      "collocations": "borrow money",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A girl pays for a snack and counts her change.",
+    "context_uz": "Qiz yengil taom uchun to'lab, qaytimini sanamoqda.",
+    "speakers": [
+      {
+        "name": "Nina",
+        "role": "customer"
+      },
+      {
+        "name": "Seller",
+        "role": "shop assistant"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Seller",
+        "en": "That's three dollars and fifty cents.",
+        "uz": "Bu uch dollar ellik sent."
+      },
+      {
+        "line": 2,
+        "speaker": "Nina",
+        "en": "Here is a five-dollar note.",
+        "uz": "Mana besh dollarlik pul."
+      },
+      {
+        "line": 3,
+        "speaker": "Seller",
+        "en": "Thank you. Your change is one dollar fifty.",
+        "uz": "Rahmat. Qaytimingiz bir dollar ellik sent."
+      },
+      {
+        "line": 4,
+        "speaker": "Nina",
+        "en": "Is that one note and two coins?",
+        "uz": "Bu bitta qog'oz pul va ikkita tangami?"
+      },
+      {
+        "line": 5,
+        "speaker": "Seller",
+        "en": "No, it's three coins. A dollar and two fifty-cent coins.",
+        "uz": "Yo'q, uchta tanga. Bir dollar va ikkita ellik sentlik."
+      },
+      {
+        "line": 6,
+        "speaker": "Nina",
+        "en": "Oh, I see. Thank you.",
+        "uz": "Ha, tushundim. Rahmat."
+      },
+      {
+        "line": 7,
+        "speaker": "Seller",
+        "en": "Is that enough for the bus?",
+        "uz": "Avtobus uchun yetarlimi?"
+      },
+      {
+        "line": 8,
+        "speaker": "Nina",
+        "en": "Yes, it's enough. Goodbye!",
+        "uz": "Ha, yetarli. Xayr!"
+      }
+    ],
+    "key_expressions": [
+      "Here's your change.",
+      "Is that enough?",
+      "Here is a five-dollar note."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "How much is the snack?",
+        "answer": "Three dollars fifty."
+      },
+      {
+        "q": "What does Nina pay with?",
+        "answer": "A five-dollar note."
+      },
+      {
+        "q": "What is her change?",
+        "answer": "One dollar fifty."
+      }
+    ],
+    "shadowing_task": "Say: Here is your change. That's enough."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G075",
+      "pattern": "Countable money: a dollar / two dollars; a cent / fifty cents. Is that enough? There is / There are some money? (money - uncountable: some money).",
+      "explanation_uz": "'dollar' va 'cent' - sanaladigan: one dollar, two dollars, one cent, fifty cents. 'money' - sanalmaydigan: some money (a money emas!). 'change' - qaytim yoki mayda pul (sanalmaydigan). Narx aytish: $3.50 = three dollars fifty (cents). Savol: Is that enough? Do you have change? Qarz: Can I borrow ...? Can you lend me ...?",
+      "forms": {
+        "positive": "I have some money. It's enough.",
+        "negative": "I don't have enough money. I have no change.",
+        "question": "Do you have change? Is that enough?"
+      },
+      "examples": [
+        {
+          "en": "I have two dollars.",
+          "uz": "Menda ikki dollar bor."
+        },
+        {
+          "en": "I don't have any change.",
+          "uz": "Menda mayda pul yo'q."
+        },
+        {
+          "en": "Is ten dollars enough?",
+          "uz": "O'n dollar yetarlimi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I have a money.",
+          "correct": "I have some money.",
+          "note_uz": "money - sanalmaydi."
+        },
+        {
+          "incorrect": "two dollar",
+          "correct": "two dollars",
+          "note_uz": "Ko'plik -s."
+        },
+        {
+          "incorrect": "It is enough money? ",
+          "correct": "Is it enough?",
+          "note_uz": "Savolda tartib: Is + it..."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "$3.50",
+          "answer": "three dollars fifty"
+        },
+        {
+          "prompt": "50 cents",
+          "answer": "fifty cents"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Seller: That's four dollars and twenty cents. Customer: Here is a ten-dollar note. Seller: Your change is five dollars and eighty cents. Customer: Thank you. Is this enough for a taxi? Seller: A taxi is about seven dollars. No, it's not enough.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U10_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "How much is the total?",
+        "options": [
+          "$4.20",
+          "$7",
+          "$5.80",
+          "$10"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "4.20."
+      },
+      {
+        "q": "What is the change?",
+        "options": [
+          "$4.20",
+          "$5.80",
+          "$10",
+          "$7"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "5.80."
+      },
+      {
+        "q": "Is the change enough for a taxi?",
+        "options": [
+          "Don't know",
+          "Maybe",
+          "No",
+          "Yes"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Taxi ~$7 > $5.80."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Is this enough?",
+        "uz": "Bu yetarlimi?"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Here is your change.",
+      "Is that enough?",
+      "I have some coins.",
+      "Five dollars fifty.",
+      "Do you have change?"
+    ],
+    "pronunciation_focus": "'wallet' - VO-lit. 'enough' - i-NAF. 'cents' - sents.",
+    "question_answer": [
+      {
+        "q": "What is in your wallet?",
+        "model_answer": "Some notes and coins."
+      },
+      {
+        "q": "Do you have change?",
+        "model_answer": "Yes, I do."
+      }
+    ],
+    "sentence_construction": [
+      "Say 3 amounts with dollars and cents.",
+      "Ask for change."
+    ],
+    "short_monologue": "Describe what is in your wallet (5 sentences).",
+    "ai_tutor_conversation": "The AI tutor is a seller. Pay with a note and check your change."
+  },
+  "reading": {
+    "title": "My Wallet",
+    "text_en": "Nina has a small brown wallet. In it there are two five-dollar notes and some coins. Today she buys a snack for three dollars and fifty cents. She gives the seller a five-dollar note. Her change is one dollar fifty. She puts the coins in her pocket and goes to the bus.",
+    "text_uz": "Ninaning kichik jigarrang hamyoni bor. Unda ikkita besh dollarlik pul va bir necha tanga bor. Bugun u uch dollar ellik sentga yengil taom sotib oladi. U sotuvchiga besh dollarlik pul beradi. Uning qaytimi bir dollar ellik sent. U tangalarni cho'ntagiga solib, avtobusga boradi.",
+    "key_vocabulary": [
+      "small",
+      "bus",
+      "goes"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Nina's wallet and change."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What colour is the wallet?",
+        "answer": "Brown."
+      },
+      {
+        "q": "What is her change?",
+        "answer": "One dollar fifty."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Where does she put the coins?",
+        "answer": "In her pocket."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U10_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Hamyoningizdagi pul haqida 4 gap yozing.",
+    "model_answer": "In my wallet there are two ten-dollar notes and some coins. I have thirty dollars. I buy a coffee for three dollars. My change is two dollars.",
+    "assessment_criteria": [
+      "Uses some money",
+      "Dollars/cents correct"
+    ],
+    "common_mistakes": [
+      "a money",
+      "two dollar"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U10_L03_MC1",
+        "q": "I have ___ money.",
+        "options": [
+          "some",
+          "a",
+          "an",
+          "many"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "money - some."
+      },
+      {
+        "id": "A1_U10_L03_MC2",
+        "q": "It's two ___.",
+        "options": [
+          "a dollars",
+          "dollars",
+          "dollar",
+          "dollar's"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "two dollars."
+      },
+      {
+        "id": "A1_U10_L03_MC3",
+        "q": "Is this ___?",
+        "options": [
+          "too",
+          "enough money?",
+          "enough",
+          "lot"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Is this enough?"
+      },
+      {
+        "id": "A1_U10_L03_MC4",
+        "q": "Here is your ___.",
+        "options": [
+          "changes",
+          "changing",
+          "a change",
+          "change"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "change - sanalmaydi."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U10_L03_FB1",
+        "sentence": "I have ____ money.",
+        "answer": "some",
+        "explanation_uz": "some money."
+      },
+      {
+        "id": "A1_U10_L03_FB2",
+        "sentence": "It is fifty ____.",
+        "answer": "cents",
+        "explanation_uz": "ko'plik."
+      },
+      {
+        "id": "A1_U10_L03_FB3",
+        "sentence": "Here is your ____.",
+        "answer": "change",
+        "explanation_uz": "qaytim."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U10_L03_SB1",
+        "words": [
+          "is",
+          "your",
+          "Here",
+          "change",
+          "."
+        ],
+        "answer": "Here is your change.",
+        "explanation_uz": "Here is + ot."
+      },
+      {
+        "id": "A1_U10_L03_SB2",
+        "words": [
+          "enough",
+          "Is",
+          "?",
+          "this"
+        ],
+        "answer": "Is this enough?",
+        "explanation_uz": "Savol tartibi."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U10_L03_TR1",
+        "direction": "en-uz",
+        "source": "I don't have any change.",
+        "answer": "Menda mayda pul yo'q."
+      },
+      {
+        "id": "A1_U10_L03_TR2",
+        "direction": "uz-en",
+        "source": "Bu yetarli.",
+        "answer": "It's enough."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U10_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va qaytimni hisoblang."
+    },
+    "speaking_task": {
+      "id": "A1_U10_L03_ST1",
+      "instruction_uz": "Pul va qaytim haqida gapiring."
+    },
+    "writing_task": {
+      "id": "A1_U10_L03_WT1",
+      "instruction_uz": "Qaytim haqida dialog yozing.",
+      "model_answer": "A: That's six dollars. B: Here is ten. A: Your change is four dollars."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U10_L03_RP1",
+      "scenario": "Snack bar",
+      "ai_role": "Seller",
+      "learner_role": "You",
+      "goal": "Pay and count change",
+      "useful_expressions": [
+        "Here's a ...",
+        "Is that enough?",
+        "Thank you"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "paid",
+        "counted change"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U10_L03_RP2",
+      "scenario": "Borrowing",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Borrow 5 dollars",
+      "useful_expressions": [
+        "Can I borrow ...?",
+        "I don't have enough",
+        "Thanks"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "polite",
+        "amount clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "money",
+      "dollar",
+      "cent",
+      "note",
+      "coin",
+      "wallet",
+      "change",
+      "pocket",
+      "enough",
+      "borrow"
+    ],
+    "main_grammar": "dollar(s), cent(s), some money, change, enough.",
+    "useful_expressions": [
+      "Here is your change.",
+      "Is that enough?",
+      "I don't have change."
+    ],
+    "checklist": [
+      "I can name money",
+      "I can count change",
+      "I can use some money"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write a 6-line dialogue about change.",
+    "Say 5 amounts with dollars and cents."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

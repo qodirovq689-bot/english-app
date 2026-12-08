@@ -1,0 +1,794 @@
+{
+  "lesson_id": "C1_U01_L04",
+  "level": "C1",
+  "unit_id": "C1_U01",
+  "lesson_number": 4,
+  "title_en": "Trade and Globalisation",
+  "title_uz": "Savdo va globallashuv",
+  "duration_minutes": 12,
+  "topic": "trade, tariffs and globalisation: argumentation",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: trade, tariffs and globalisation: argumentation",
+      "uz": "Grammatikani qo'llash: trade, tariffs and globalisation: argumentation"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U01_L03"
+  ],
+  "communication_outcome": "You can talk and write about: trade, tariffs and globalisation: argumentation.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U01_L04_V01",
+      "en": "tariff",
+      "ipa": "/ˈtærɪf/",
+      "pronunciation_uz": "terif",
+      "uz": "bojxona tarifi",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "trade, tariffs and globalisation: argumentation",
+      "example_en": "Impose a tariff.",
+      "example_uz": "Tarif joriy qiling.",
+      "collocations": "import tariff",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U01_L04_V02",
+      "en": "protectionism",
+      "ipa": "/prəˈtekʃənɪzəm/",
+      "pronunciation_uz": "pretekshenizm",
+      "uz": "protektsionizm",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "trade, tariffs and globalisation: argumentation",
+      "example_en": "Protectionism harms trade.",
+      "example_uz": "Protektsionizm savdoga zarar.",
+      "collocations": "economic protectionism",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U01_L04_V03",
+      "en": "liberalise",
+      "ipa": "/ˈlɪbrəlaɪz/",
+      "pronunciation_uz": "liberelayz",
+      "uz": "erkinlashtirmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "trade, tariffs and globalisation: argumentation",
+      "example_en": "Liberalise trade.",
+      "example_uz": "Savdoni erkinlashtiring.",
+      "collocations": "liberalise markets",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U01_L04_V04",
+      "en": "outsource",
+      "ipa": "/ˈaʊtsɔːs/",
+      "pronunciation_uz": "autsoos",
+      "uz": "tashqariga topshirmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "trade, tariffs and globalisation: argumentation",
+      "example_en": "Outsource production.",
+      "example_uz": "Ishlab chiqarishni topshiring.",
+      "collocations": "outsource services",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U01_L04_V05",
+      "en": "comparative advantage",
+      "ipa": "/kəmˈpærətɪv ədˈvɑːntɪdʒ/",
+      "pronunciation_uz": "kemperetiv edvaantidj",
+      "uz": "qiyosiy ustunlik",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "trade, tariffs and globalisation: argumentation",
+      "example_en": "Exploit comparative advantage.",
+      "example_uz": "Qiyosiy ustunlikdan foydalaning.",
+      "collocations": "a clear comparative advantage",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U01_L04_V06",
+      "en": "subsidise",
+      "ipa": "/ˈsʌbsɪdaɪz/",
+      "pronunciation_uz": "sabsidayz",
+      "uz": "subsidiyalamoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "trade, tariffs and globalisation: argumentation",
+      "example_en": "Subsidise farmers.",
+      "example_uz": "Fermerlarni subsidiyalang.",
+      "collocations": "heavily subsidise",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U01_L04_V07",
+      "en": "embargo",
+      "ipa": "/ɪmˈbɑːɡəʊ/",
+      "pronunciation_uz": "imbaagou",
+      "uz": "embargo",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "trade, tariffs and globalisation: argumentation",
+      "example_en": "Lift an embargo.",
+      "example_uz": "Embargoni olib tashlang.",
+      "collocations": "trade embargo",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U01_L04_V08",
+      "en": "inequitable",
+      "ipa": "/ɪnˈekwɪtəbl/",
+      "pronunciation_uz": "inekwitebl",
+      "uz": "adolatsiz",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "trade, tariffs and globalisation: argumentation",
+      "example_en": "Inequitable terms.",
+      "example_uz": "Adolatsiz shartlar.",
+      "collocations": "deeply inequitable",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U01_L04_V09",
+      "en": "interdependent",
+      "ipa": "/ˌɪntədɪˈpendənt/",
+      "pronunciation_uz": "intedipendent",
+      "uz": "o'zaro bog'liq",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "trade, tariffs and globalisation: argumentation",
+      "example_en": "Interdependent economies.",
+      "example_uz": "O'zaro bog'liq iqtisodlar.",
+      "collocations": "increasingly interdependent",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U01_L04_V10",
+      "en": "contend",
+      "ipa": "/kənˈtend/",
+      "pronunciation_uz": "kentend",
+      "uz": "da'vo qilmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "trade, tariffs and globalisation: argumentation",
+      "example_en": "Critics contend that...",
+      "example_uz": "Tanqidchilar ... deb da'vo qiladi.",
+      "collocations": "contend that",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U01_L04_V11",
+      "en": "undermine",
+      "ipa": "/ˌʌndəˈmaɪn/",
+      "pronunciation_uz": "andemayn",
+      "uz": "zaiflashtirmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "trade, tariffs and globalisation: argumentation",
+      "example_en": "Undermine local farmers.",
+      "example_uz": "Mahalliy fermerlarni zaiflashtiring.",
+      "collocations": "seriously undermine",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U01_L04_V12",
+      "en": "benefit from",
+      "ipa": "/ˈbenɪfɪt frɒm/",
+      "pronunciation_uz": "benifit from",
+      "uz": "foyda ko'rmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "trade, tariffs and globalisation: argumentation",
+      "example_en": "Benefit from trade.",
+      "example_uz": "Savdodan foyda ko'ring.",
+      "collocations": "benefit enormously",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U01_L04_V13",
+      "en": "deregulation",
+      "ipa": "/ˌdiːreɡjuˈleɪʃn/",
+      "pronunciation_uz": "diiregyuleyshn",
+      "uz": "tartibsizlantirish",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "trade, tariffs and globalisation: argumentation",
+      "example_en": "Financial deregulation.",
+      "example_uz": "Moliyaviy deregulyatsiya.",
+      "collocations": "rapid deregulation",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U01_L04_V14",
+      "en": "sovereignty",
+      "ipa": "/ˈsɒvrənti/",
+      "pronunciation_uz": "sovrenti",
+      "uz": "suverenitet",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "trade, tariffs and globalisation: argumentation",
+      "example_en": "National sovereignty.",
+      "example_uz": "Milliy suverenitet.",
+      "collocations": "food sovereignty",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A debate on free trade.",
+    "context_uz": "Erkin savdo bo'yicha munozara.",
+    "speakers": [
+      {
+        "name": "Chair",
+        "role": "moderator"
+      },
+      {
+        "name": "Lena",
+        "role": "economist"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Chair",
+        "en": "Does free trade benefit everyone?",
+        "uz": "Erkin savdo hammaga foyda keltiradimi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Lena",
+        "en": "Trade has grown, albeit unevenly, and many economies now benefit from it.",
+        "uz": "Savdo notekis bo'lsa-da o'sdi va ko'p iqtisodlar undan foyda ko'rmoqda."
+      },
+      {
+        "line": 3,
+        "speaker": "Chair",
+        "en": "Critics contend that it undermines local farmers.",
+        "uz": "Tanqidchilar u mahalliy fermerlarni zaiflashtiradi, deb da'vo qiladi."
+      },
+      {
+        "line": 4,
+        "speaker": "Lena",
+        "en": "Granted that some suffer, tariffs often raise prices for everyone.",
+        "uz": "Ba'zilar zarar ko'rishi to'g'ri, ammo tariflar ko'pincha hamma uchun narxni oshiradi."
+      },
+      {
+        "line": 5,
+        "speaker": "Chair",
+        "en": "Be that as it may, food sovereignty matters to many nations.",
+        "uz": "Shunday bo'lsa-da, oziq-ovqat suvereniteti ko'p davlatlar uchun muhim."
+      },
+      {
+        "line": 6,
+        "speaker": "Lena",
+        "en": "Notwithstanding that concern, interdependent economies are more resilient.",
+        "uz": "Bu xavotirga qaramay, o'zaro bog'liq iqtisodlar chidamliroq."
+      }
+    ],
+    "key_expressions": [
+      "Does free trade benefit everyone?",
+      "Critics contend that it undermines local farmers.",
+      "Be that as it may, food sovereignty matters to many nations."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "How has trade grown?",
+        "answer": "Unevenly."
+      },
+      {
+        "q": "What do critics say?",
+        "answer": "It undermines farmers."
+      },
+      {
+        "q": "What matters to nations?",
+        "answer": "Food sovereignty."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G548",
+      "pattern": "concessive and contrastive argumentation: albeit, notwithstanding, whilst, granted that, be that as it may",
+      "explanation_uz": "Qarama-qarshilik: albeit (garchi), notwithstanding (...ga qaramay), whilst, granted that, be that as it may. Dalil tuzilmasi: da'vo, dalil, e'tiroz, rad. Rasmiy: it could be argued that, one might contend that.",
+      "forms": {
+        "positive": "Trade has grown, albeit unevenly.",
+        "negative": "Notwithstanding the benefits, risks remain.",
+        "question": "Is protectionism ever justified?"
+      },
+      "examples": [
+        {
+          "en": "Trade has grown, albeit unevenly.",
+          "uz": "Savdo notekis bo'lsa-da, o'sdi."
+        },
+        {
+          "en": "Notwithstanding the benefits, risks remain.",
+          "uz": "Foydalarga qaramay, xavflar qolmoqda."
+        },
+        {
+          "en": "Granted that tariffs protect jobs, they raise prices.",
+          "uz": "Tariflar ish o'rinlarini himoya qilishi to'g'ri, ammo narxlarni oshiradi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Notwithstanding of the benefits...",
+          "correct": "Notwithstanding the benefits...",
+          "note_uz": "of yo'q."
+        },
+        {
+          "incorrect": "Albeit it is small, ...",
+          "correct": "Albeit small, ...",
+          "note_uz": "qisqartirish."
+        },
+        {
+          "incorrect": "Whilst benefits exist but risks",
+          "correct": "Whilst benefits exist, risks",
+          "note_uz": "but yo'q."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "albeit / grown / trade / has / unevenly",
+          "answer": "trade has grown albeit unevenly"
+        },
+        {
+          "prompt": "notwithstanding / benefits / the / risks / remain",
+          "answer": "notwithstanding the benefits risks remain"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Trade has grown, albeit unevenly, and many economies now benefit from it. Granted that some suffer, tariffs often raise prices for everyone. Notwithstanding that concern, interdependent economies are more resilient.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p01_a.zip",
+      "file": "C1_U01_L04_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Trade grew?",
+        "options": [
+          "Evenly",
+          "Backwards",
+          "Never",
+          "Unevenly"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "albeit unevenly."
+      },
+      {
+        "q": "Critics say?",
+        "options": [
+          "Undermines farmers",
+          "Is free",
+          "Is art",
+          "Helps all"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "undermines."
+      },
+      {
+        "q": "Tariffs?",
+        "options": [
+          "Lower prices to zero",
+          "Raise prices",
+          "Fly",
+          "Sing"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "raise."
+      },
+      {
+        "q": "Interdependent economies?",
+        "options": [
+          "Illegal",
+          "Weaker",
+          "More resilient",
+          "Absent"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "resilient."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Trade has grown, albeit unevenly.",
+        "uz": "Savdo notekis bo'lsa-da, o'sdi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Does free trade benefit everyone?",
+      "..., albeit ...",
+      "Granted that ..., ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "How has trade grown?",
+        "model_answer": "Unevenly."
+      },
+      {
+        "q": "What do critics say?",
+        "model_answer": "It undermines farmers."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: argue with concessions"
+  },
+  "reading": {
+    "title": "The Free Trade Debate",
+    "text_en": "Few topics divide economists as sharply as free trade. Proponents argue that comparative advantage allows countries to specialise, thereby lowering prices. Opponents contend that liberalisation undermines vulnerable industries and sovereignty. Granted that tariffs may protect jobs in the short term, they often raise costs for consumers. Notwithstanding these tensions, trade has expanded, albeit unevenly, leaving economies increasingly interdependent, whilst the question of fairness remains unresolved. Critics further contend that the benefits of liberalisation accrue disproportionately to large corporations, whereas smaller producers struggle to compete. Whether any durable consensus can emerge will probably depend on how credibly governments cushion those who bear the adjustment costs.",
+    "text_uz": "Iqtisodchilarni erkin savdo kabi keskin ajratadigan mavzular kam. Tarafdorlar qiyosiy ustunlik mamlakatlarga ixtisoslashish imkonini berib, narxlarni pasaytiradi, deb hisoblaydi. Muxoliflar erkinlashtirish zaif tarmoqlar va suverenitetni zaiflashtiradi, deb da'vo qiladi. Tariflar qisqa muddatda ish o'rinlarini himoya qilishi mumkinligi to'g'ri, ammo ular iste'molchilar uchun xarajatni oshiradi. Bu keskinliklarga qaramay, savdo notekis bo'lsa-da kengaydi va iqtisodlarni o'zaro bog'liq qildi, adolat masalasi esa hal bo'lmay qolmoqda. Tanqidchilar, shuningdek, liberallashtirish foydasi nomutanosib ravishda yirik korporatsiyalarga to'g'ri keladi, kichik ishlab chiqaruvchilar esa raqobatlashishga qiynaladi deb hisoblaydi. Biron-bir barqaror kelishuv paydo bo'lishi, ehtimol, hukumatlar moslashuv xarajatlarini ko'taradiganlarni qanchalik ishonchli himoya qilishiga bog'liq bo'ladi.",
+    "key_vocabulary": [
+      "comparative advantage",
+      "specialise",
+      "unresolved"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Free trade debate."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What do proponents argue?",
+        "answer": "Comparative advantage lowers prices."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What remains unresolved?",
+        "answer": "Fairness."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p01.zip",
+      "file": "C1_U01_L04_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 5 sentences arguing a position on trade using concessions.",
+    "model_answer": "Trade has grown, albeit unevenly. Granted that tariffs protect jobs, they raise prices. Notwithstanding the risks, trade is beneficial. Whilst some lose, many gain. Be that as it may, fairness matters.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "Notwithstanding of the benefits...",
+      "Albeit it is small, ..."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U01_L04_MC1",
+        "q": "Trade grew, ___ unevenly.",
+        "options": [
+          "despite",
+          "although of",
+          "but",
+          "albeit"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "albeit."
+      },
+      {
+        "id": "C1_U01_L04_MC2",
+        "q": "___ the risks, trade expanded.",
+        "options": [
+          "Notwithstanding",
+          "Whereas",
+          "Although",
+          "Because"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "notwithstanding."
+      },
+      {
+        "id": "C1_U01_L04_MC3",
+        "q": "___ that tariffs help, they raise prices.",
+        "options": [
+          "Granting to",
+          "Granted",
+          "Grant",
+          "Grants"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "granted."
+      },
+      {
+        "id": "C1_U01_L04_MC4",
+        "q": "___ some lose, many gain.",
+        "options": [
+          "Despite",
+          "Unless",
+          "Whilst",
+          "In spite"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "whilst."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U01_L04_FB1",
+        "sentence": "Trade grew, ____ unevenly. (albeit)",
+        "answer": "albeit",
+        "explanation_uz": "albeit."
+      },
+      {
+        "id": "C1_U01_L04_FB2",
+        "sentence": "____ the risks, trade grew. (notwithstanding)",
+        "answer": "Notwithstanding",
+        "explanation_uz": "Notwithstanding."
+      },
+      {
+        "id": "C1_U01_L04_FB3",
+        "sentence": "____ that it helps, it costs. (granted)",
+        "answer": "Granted",
+        "explanation_uz": "Granted."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U01_L04_SB1",
+        "words": [
+          "Trade",
+          "has",
+          "grown",
+          "albeit",
+          "unevenly",
+          "."
+        ],
+        "answer": "Trade has grown, albeit unevenly.",
+        "explanation_uz": "albeit"
+      },
+      {
+        "id": "C1_U01_L04_SB2",
+        "words": [
+          "Notwithstanding",
+          "the",
+          "risks",
+          "trade",
+          "expanded",
+          "."
+        ],
+        "answer": "Notwithstanding the risks, trade expanded.",
+        "explanation_uz": "concession"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U01_L04_TR1",
+        "direction": "en-uz",
+        "source": "Trade has grown, albeit unevenly.",
+        "answer": "Savdo notekis bo'lsa-da o'sdi."
+      },
+      {
+        "id": "C1_U01_L04_TR2",
+        "direction": "uz-en",
+        "source": "Xavflarga qaramay, savdo kengaydi.",
+        "answer": "Notwithstanding the risks, trade expanded."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U01_L04_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U01_L04_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U01_L04_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Trade has grown, albeit unevenly."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U01_L04_RP1",
+      "scenario": "Debate",
+      "ai_role": "Economist",
+      "learner_role": "You",
+      "goal": "Argue for free trade",
+      "useful_expressions": [
+        "albeit",
+        "granted that",
+        "notwithstanding"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "concessive"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U01_L04_RP2",
+      "scenario": "Debate",
+      "ai_role": "Critic",
+      "learner_role": "You",
+      "goal": "Argue against",
+      "useful_expressions": [
+        "contend that",
+        "undermine",
+        "be that as it may"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "persuasive"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "tariff",
+      "protectionism",
+      "liberalise",
+      "outsource",
+      "comparative advantage",
+      "subsidise",
+      "embargo",
+      "inequitable",
+      "interdependent",
+      "contend",
+      "undermine",
+      "benefit from",
+      "deregulation",
+      "sovereignty"
+    ],
+    "main_grammar": "concessive argumentation.",
+    "useful_expressions": [
+      "..., albeit ...",
+      "Granted that ..., ...",
+      "Notwithstanding ..., ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

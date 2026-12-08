@@ -1,0 +1,781 @@
+{
+  "lesson_id": "B2_U18_L03",
+  "level": "B2",
+  "unit_id": "B2_U18",
+  "lesson_number": 3,
+  "title_en": "Taking Turns in a Discussion",
+  "title_uz": "Muhokamada navbat",
+  "duration_minutes": 12,
+  "topic": "managing a discussion: interrupting, turn-taking and clarifying",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: managing a discussion: interrupting, turn-taking and clarifying",
+      "uz": "Grammatikani qo'llash: managing a discussion: interrupting, turn-taking and clarifying"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B2 skills",
+      "uz": "B2 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B2_U18_L02"
+  ],
+  "communication_outcome": "You can talk and write about: managing a discussion: interrupting, turn-taking and clarifying.",
+  "vocabulary": [
+    {
+      "vocab_id": "B2_U18_L03_V01",
+      "en": "interrupt",
+      "ipa": "/ˌɪntəˈrʌpt/",
+      "pronunciation_uz": "interapt",
+      "uz": "gapni bo'lmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "managing a discussion: interrupting, turn-taking and clarifying",
+      "example_en": "Sorry to interrupt.",
+      "example_uz": "Gapni bo'lganim uchun uzr.",
+      "collocations": "politely interrupt",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U18_L03_V02",
+      "en": "clarify",
+      "ipa": "/ˈklærɪfaɪ/",
+      "pronunciation_uz": "klerifay",
+      "uz": "aniqlashtirmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "managing a discussion: interrupting, turn-taking and clarifying",
+      "example_en": "Clarify the point.",
+      "example_uz": "Fikrni aniqlashtiring.",
+      "collocations": "clarify a point",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U18_L03_V03",
+      "en": "moderator",
+      "ipa": "/ˈmɒdəreɪtə/",
+      "pronunciation_uz": "moderayte",
+      "uz": "moderator",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "managing a discussion: interrupting, turn-taking and clarifying",
+      "example_en": "The moderator speaks.",
+      "example_uz": "Moderator gapiradi.",
+      "collocations": "debate moderator",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U18_L03_V04",
+      "en": "turn",
+      "ipa": "/tɜːn/",
+      "pronunciation_uz": "tern",
+      "uz": "navbat",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "managing a discussion: interrupting, turn-taking and clarifying",
+      "example_en": "Wait your turn.",
+      "example_uz": "Navbatingizni kuting.",
+      "collocations": "take turns",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U18_L03_V05",
+      "en": "floor",
+      "ipa": "/flɔː/",
+      "pronunciation_uz": "floo",
+      "uz": "so'z",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "managing a discussion: interrupting, turn-taking and clarifying",
+      "example_en": "Hold the floor.",
+      "example_uz": "So'zni oling.",
+      "collocations": "give the floor",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U18_L03_V06",
+      "en": "finish",
+      "ipa": "/ˈfɪnɪʃ/",
+      "pronunciation_uz": "finish",
+      "uz": "tugatmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "managing a discussion: interrupting, turn-taking and clarifying",
+      "example_en": "Let me finish.",
+      "example_uz": "Tugatay.",
+      "collocations": "finish speaking",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U18_L03_V07",
+      "en": "elaborate",
+      "ipa": "/ɪˈlæbəreɪt/",
+      "pronunciation_uz": "ilebereyt",
+      "uz": "batafsil aytmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "managing a discussion: interrupting, turn-taking and clarifying",
+      "example_en": "Elaborate on that.",
+      "example_uz": "Buni batafsil ayting.",
+      "collocations": "elaborate on",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U18_L03_V08",
+      "en": "summarise",
+      "ipa": "/ˈsʌməraɪz/",
+      "pronunciation_uz": "sameray",
+      "uz": "umumlashtirmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "managing a discussion: interrupting, turn-taking and clarifying",
+      "example_en": "Summarise your view.",
+      "example_uz": "Fikringizni umumlashtiring.",
+      "collocations": "briefly summarise",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U18_L03_V09",
+      "en": "agree to disagree",
+      "ipa": "/əˈgriː tə ˌdɪsəˈgriː/",
+      "pronunciation_uz": "egrii te disegrii",
+      "uz": "kelisha olmaslikka rozi bo'lmoq",
+      "part_of_speech": "phrase",
+      "level": "B2",
+      "topic": "managing a discussion: interrupting, turn-taking and clarifying",
+      "example_en": "Let's agree to disagree.",
+      "example_uz": "Kelisha olmaslikka rozi bo'laylik.",
+      "collocations": "agree to disagree",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U18_L03_V10",
+      "en": "relevant",
+      "ipa": "/ˈreləvənt/",
+      "pronunciation_uz": "relevent",
+      "uz": "tegishli",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "managing a discussion: interrupting, turn-taking and clarifying",
+      "example_en": "A relevant point.",
+      "example_uz": "Tegishli fikr.",
+      "collocations": "highly relevant",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U18_L03_V11",
+      "en": "tangent",
+      "ipa": "/ˈtændʒənt/",
+      "pronunciation_uz": "tendjent",
+      "uz": "chetga chiqish",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "managing a discussion: interrupting, turn-taking and clarifying",
+      "example_en": "Go off on a tangent.",
+      "example_uz": "Mavzudan chetga chiqing.",
+      "collocations": "off on a tangent",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U18_L03_V12",
+      "en": "rephrase",
+      "ipa": "/ˌriːˈfreɪz/",
+      "pronunciation_uz": "riifreyz",
+      "uz": "boshqacha ifodalamoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "managing a discussion: interrupting, turn-taking and clarifying",
+      "example_en": "Could you rephrase that?",
+      "example_uz": "Buni boshqacha ayta olasizmi?",
+      "collocations": "rephrase the question",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U18_L03_V13",
+      "en": "respond",
+      "ipa": "/rɪˈspɒnd/",
+      "pronunciation_uz": "rispond",
+      "uz": "javob bermoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "managing a discussion: interrupting, turn-taking and clarifying",
+      "example_en": "Respond to a point.",
+      "example_uz": "Fikrga javob bering.",
+      "collocations": "respond to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U18_L03_V14",
+      "en": "address",
+      "ipa": "/əˈdres/",
+      "pronunciation_uz": "edres",
+      "uz": "murojaat qilmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "managing a discussion: interrupting, turn-taking and clarifying",
+      "example_en": "Address the issue.",
+      "example_uz": "Masalaga murojaat qiling.",
+      "collocations": "address a concern",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A moderator manages a panel discussion.",
+    "context_uz": "Moderator panel muhokamasini boshqaradi.",
+    "speakers": [
+      {
+        "name": "Host",
+        "role": "moderator"
+      },
+      {
+        "name": "Mia",
+        "role": "panellist"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Host",
+        "en": "Mia, could you summarise your view in one minute?",
+        "uz": "Mia, fikringizni bir daqiqada umumlashtira olasizmi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Mia",
+        "en": "Certainly. I believe cities need fewer cars. What I mean is, public transport must improve.",
+        "uz": "Albatta. Shaharlarga kamroq mashina kerak deb o'ylayman. Ya'ni jamoat transporti yaxshilanishi kerak."
+      },
+      {
+        "line": 3,
+        "speaker": "Host",
+        "en": "Sorry to interrupt. Could you clarify what you mean by improve?",
+        "uz": "Gapni bo'lganim uchun uzr. 'Improve' deganda nimani nazarda tutganingizni aniqlashtira olasizmi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Mia",
+        "en": "Of course. More frequent and cheaper services.",
+        "uz": "Albatta. Tez-tez qatnaydigan va arzonroq xizmatlar."
+      },
+      {
+        "line": 5,
+        "speaker": "Host",
+        "en": "Thank you. May I bring in Sam here?",
+        "uz": "Rahmat. Bu yerda Samni qo'shsam maylimi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Mia",
+        "en": "Please. And let me come back to costs afterwards.",
+        "uz": "Marhamat. Keyin xarajatlarga qaytaman."
+      }
+    ],
+    "key_expressions": [
+      "Mia, could you summarise your view in one minute?",
+      "Sorry to interrupt. Could you clarify what you mean by improve?",
+      "Thank you. May I bring in Sam here?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What does Mia want?",
+        "answer": "Fewer cars."
+      },
+      {
+        "q": "What does the host ask?",
+        "answer": "To clarify improve."
+      },
+      {
+        "q": "What will Mia return to?",
+        "answer": "Costs."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B2_G491",
+      "pattern": "discussion management: May I add something?, If I could just finish, Sorry to interrupt, Could you clarify?, What I mean is..., Let me come back to that",
+      "explanation_uz": "Navbat: May I add something? / Could I come in here? / If I could just finish... Gapni bo'lish: Sorry to interrupt, but... Aniqlash: Could you clarify what you mean by...? / Are you saying that...? / What I mean is... Qaytish: Let me come back to that. / To return to my earlier point... Yakunlash: Let's agree to disagree. Moderator: Let's hear from...",
+      "forms": {
+        "positive": "May I add something?",
+        "negative": "I haven't finished yet.",
+        "question": "Could you clarify what you mean?"
+      },
+      "examples": [
+        {
+          "en": "Sorry to interrupt, but may I add something?",
+          "uz": "Gapni bo'lganim uchun uzr, qo'shsam maylimi?"
+        },
+        {
+          "en": "Could you clarify what you mean?",
+          "uz": "Nimani nazarda tutayotganingizni aniqlashtira olasizmi?"
+        },
+        {
+          "en": "Let me come back to that.",
+          "uz": "Keyinroq bunga qaytaman."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Stop, I speak now.",
+          "correct": "May I come in here?",
+          "note_uz": "xushmuomala."
+        },
+        {
+          "incorrect": "What you mean?",
+          "correct": "What do you mean?",
+          "note_uz": "do."
+        },
+        {
+          "incorrect": "I come back to.",
+          "correct": "Let me come back to that.",
+          "note_uz": "let me."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "add / may / something / i",
+          "answer": "may i add something"
+        },
+        {
+          "prompt": "clarify / could / you / that",
+          "answer": "could you clarify that"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Certainly. I believe cities need fewer cars. What I mean is, public transport must improve. Of course. More frequent and cheaper services. Please. And let me come back to costs afterwards.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B2_audio_p05_a.zip",
+      "file": "B2_U18_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Mia wants?",
+        "options": [
+          "More fuel",
+          "No buses",
+          "More roads",
+          "Fewer cars"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "fewer."
+      },
+      {
+        "q": "Host asks?",
+        "options": [
+          "To clarify",
+          "To sing",
+          "To pay",
+          "To leave"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "clarify."
+      },
+      {
+        "q": "Mia returns to?",
+        "options": [
+          "Weather",
+          "Costs",
+          "Sport",
+          "Maps"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "costs."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Sorry to interrupt, but may I add something?",
+        "uz": "Gapni bo'lganim uchun uzr, qo'shsam maylimi?"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Mia, could you summarise your view in one minute?",
+      "May I add something?",
+      "Could you clarify ...?"
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What does Mia want?",
+        "model_answer": "Fewer cars."
+      },
+      {
+        "q": "What does the host ask?",
+        "model_answer": "To clarify improve."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: take turns and clarify politely"
+  },
+  "reading": {
+    "title": "Managing Discussion",
+    "text_en": "Good discussions need rules of etiquette. A moderator gives each speaker a turn and keeps the group on topic. If you want to speak, signal politely with May I add something? or Could I come in here? If you need to stop someone, say Sorry to interrupt, but... When you do not understand, ask Could you clarify what you mean by...? or Are you saying that...? Speakers can promise to return to a point with Let me come back to that. If agreement is impossible, Let's agree to disagree closes the topic gracefully.",
+    "text_uz": "Yaxshi muhokamalar odob qoidalarini talab qiladi. Moderator har bir so'zlovchiga navbat beradi va guruhni mavzuda ushlab turadi. Gapirmoqchi bo'lsangiz, May I add something? yoki Could I come in here? bilan xushmuomala ishora bering. Kimnidir to'xtatish kerak bo'lsa, Sorry to interrupt, but... deng. Tushunmasangiz, Could you clarify what you mean by...? yoki Are you saying that...? deb so'rang. So'zlovchilar Let me come back to that bilan fikrga qaytishni va'da qilishi mumkin. Kelishuv imkonsiz bo'lsa, Let's agree to disagree mavzuni chiroyli yopadi.",
+    "key_vocabulary": [
+      "etiquette",
+      "moderator",
+      "gracefully"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Managing discussion."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Who gives turns?",
+        "answer": "The moderator."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "How to close without agreement?",
+        "answer": "Let's agree to disagree."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B2_audio_p05_b.zip",
+      "file": "B2_U18_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write a 6-line mini-dialogue where one speaker interrupts and clarifies.",
+    "model_answer": "A: I believe prices will fall. B: Sorry to interrupt. Could you clarify? A: I mean food prices. B: Thank you. May I add something? A: Please. B: Let's agree to disagree on that.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "Stop, I speak now.",
+      "What you mean?"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B2_U18_L03_MC1",
+        "q": "Sorry to ___, but...",
+        "options": [
+          "interrupts",
+          "interruption",
+          "interrupting",
+          "interrupt"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "interrupt."
+      },
+      {
+        "id": "B2_U18_L03_MC2",
+        "q": "Could you ___ that?",
+        "options": [
+          "clarify",
+          "clarity",
+          "clarified",
+          "clear"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "clarify."
+      },
+      {
+        "id": "B2_U18_L03_MC3",
+        "q": "May I ___ something?",
+        "options": [
+          "adding",
+          "add",
+          "to add",
+          "added"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "add."
+      },
+      {
+        "id": "B2_U18_L03_MC4",
+        "q": "Let me come ___ to that.",
+        "options": [
+          "off",
+          "over",
+          "back",
+          "in"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "come back."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B2_U18_L03_FB1",
+        "sentence": "Sorry to ____, but may I add something?",
+        "answer": "interrupt",
+        "explanation_uz": "interrupt."
+      },
+      {
+        "id": "B2_U18_L03_FB2",
+        "sentence": "Could you ____ what you mean?",
+        "answer": "clarify",
+        "explanation_uz": "clarify."
+      },
+      {
+        "id": "B2_U18_L03_FB3",
+        "sentence": "Let's agree to ____.",
+        "answer": "disagree",
+        "explanation_uz": "disagree."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B2_U18_L03_SB1",
+        "words": [
+          "May",
+          "I",
+          "add",
+          "something",
+          "?"
+        ],
+        "answer": "May I add something?",
+        "explanation_uz": "may I add"
+      },
+      {
+        "id": "B2_U18_L03_SB2",
+        "words": [
+          "Could",
+          "you",
+          "clarify",
+          "that",
+          "?"
+        ],
+        "answer": "Could you clarify that?",
+        "explanation_uz": "clarify"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B2_U18_L03_TR1",
+        "direction": "en-uz",
+        "source": "Sorry to interrupt, but may I add something?",
+        "answer": "Gapni bo'lganim uchun uzr, qo'shsam maylimi?"
+      },
+      {
+        "id": "B2_U18_L03_TR2",
+        "direction": "uz-en",
+        "source": "Keyinroq bunga qaytaman.",
+        "answer": "Let me come back to that."
+      }
+    ],
+    "listening_task": {
+      "id": "B2_U18_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B2_U18_L03_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B2_U18_L03_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "A: I believe prices will fall."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B2_U18_L03_RP1",
+      "scenario": "Panel",
+      "ai_role": "Moderator",
+      "learner_role": "You",
+      "goal": "Manage a discussion",
+      "useful_expressions": [
+        "could you clarify",
+        "may I bring in",
+        "sorry to interrupt"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "courteous"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B2_U18_L03_RP2",
+      "scenario": "Panel",
+      "ai_role": "Speaker",
+      "learner_role": "You",
+      "goal": "Take a turn",
+      "useful_expressions": [
+        "may I add something",
+        "let me come back",
+        "agree to disagree"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "polite"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "interrupt",
+      "clarify",
+      "moderator",
+      "turn",
+      "floor",
+      "finish",
+      "elaborate",
+      "summarise",
+      "agree to disagree",
+      "relevant",
+      "tangent",
+      "rephrase",
+      "respond",
+      "address"
+    ],
+    "main_grammar": "managing discussion turns.",
+    "useful_expressions": [
+      "May I add something?",
+      "Could you clarify ...?",
+      "Let me come back to that."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

@@ -1,0 +1,762 @@
+{
+  "lesson_id": "C1_U15_L07",
+  "level": "C1",
+  "unit_id": "C1_U15",
+  "lesson_number": 7,
+  "title_en": "Writing: Minutes and Actions",
+  "title_uz": "Yozish: Yig'ilish bayoni",
+  "duration_minutes": 12,
+  "topic": "writing: meeting minutes and action emails",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: writing: meeting minutes and action emails",
+      "uz": "Grammatikani qo'llash: writing: meeting minutes and action emails"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U15_L06"
+  ],
+  "communication_outcome": "You can talk and write about: writing: meeting minutes and action emails.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U15_L07_V01",
+      "en": "minutes",
+      "ipa": "/ˈmɪnɪts/",
+      "pronunciation_uz": "minits",
+      "uz": "yig'ilish bayoni",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "writing: meeting minutes and action emails",
+      "example_en": "Take the minutes.",
+      "example_uz": "Bayonnoma yuriting.",
+      "collocations": "circulate the minutes",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U15_L07_V02",
+      "en": "attendee",
+      "ipa": "/ˌætenˈdiː/",
+      "pronunciation_uz": "atendii",
+      "uz": "qatnashchi",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "writing: meeting minutes and action emails",
+      "example_en": "List attendees.",
+      "example_uz": "Qatnashchilarni sanang.",
+      "collocations": "meeting attendee",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U15_L07_V03",
+      "en": "apologies",
+      "ipa": "/əˈpɒlədʒiz/",
+      "pronunciation_uz": "epolejiz",
+      "uz": "uzr bildirganlar",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "writing: meeting minutes and action emails",
+      "example_en": "Apologies for absence.",
+      "example_uz": "Yo'qlik uchun uzrlar.",
+      "collocations": "send apologies",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U15_L07_V04",
+      "en": "agenda item",
+      "ipa": "/əˈdʒendə ˈaɪtəm/",
+      "pronunciation_uz": "ejende aytem",
+      "uz": "kun tartibi bandi",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "writing: meeting minutes and action emails",
+      "example_en": "The first agenda item.",
+      "example_uz": "Birinchi band.",
+      "collocations": "main agenda item",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U15_L07_V05",
+      "en": "resolve",
+      "ipa": "/rɪˈzɒlv/",
+      "pronunciation_uz": "rizolv",
+      "uz": "qaror qilmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "writing: meeting minutes and action emails",
+      "example_en": "The board resolved to.",
+      "example_uz": "Kengash qaror qildi.",
+      "collocations": "resolve to act",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U15_L07_V06",
+      "en": "action point",
+      "ipa": "/ˈækʃn pɔɪnt/",
+      "pronunciation_uz": "akshn point",
+      "uz": "vazifa",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "writing: meeting minutes and action emails",
+      "example_en": "Assign an action point.",
+      "example_uz": "Vazifa bering.",
+      "collocations": "agreed action points",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U15_L07_V07",
+      "en": "circulate",
+      "ipa": "/ˈsɜːkjuleɪt/",
+      "pronunciation_uz": "seekyuleyt",
+      "uz": "tarqatmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "writing: meeting minutes and action emails",
+      "example_en": "Circulate the notes.",
+      "example_uz": "Qaydlarni tarqatmoq.",
+      "collocations": "circulate widely",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U15_L07_V08",
+      "en": "defer",
+      "ipa": "/dɪˈfɜː/",
+      "pronunciation_uz": "difee",
+      "uz": "kechiktirmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "writing: meeting minutes and action emails",
+      "example_en": "Defer the item.",
+      "example_uz": "Bandni kechiktirmoq.",
+      "collocations": "defer until",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U15_L07_V09",
+      "en": "endorse",
+      "ipa": "/ɪnˈdɔːs/",
+      "pronunciation_uz": "indoos",
+      "uz": "ma'qullamoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "writing: meeting minutes and action emails",
+      "example_en": "Endorse a proposal.",
+      "example_uz": "Taklifni ma'qullamoq.",
+      "collocations": "fully endorse",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U15_L07_V10",
+      "en": "allocate",
+      "ipa": "/ˈæləkeɪt/",
+      "pronunciation_uz": "aleykeyt",
+      "uz": "ajratmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "writing: meeting minutes and action emails",
+      "example_en": "Allocate funds.",
+      "example_uz": "Mablag' ajratmoq.",
+      "collocations": "allocate resources",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U15_L07_V11",
+      "en": "review",
+      "ipa": "/rɪˈvjuː/",
+      "pronunciation_uz": "rivyuu",
+      "uz": "ko'rib chiqmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "writing: meeting minutes and action emails",
+      "example_en": "Review the plan.",
+      "example_uz": "Rejani ko'rib chiqmoq.",
+      "collocations": "review progress",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U15_L07_V12",
+      "en": "adjourn",
+      "ipa": "/əˈdʒɜːn/",
+      "pronunciation_uz": "edjeen",
+      "uz": "tanaffus e'lon qilmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "writing: meeting minutes and action emails",
+      "example_en": "Adjourn the meeting.",
+      "example_uz": "Yig'ilishni tugatmoq.",
+      "collocations": "adjourn until",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A team lead dictates minutes to an assistant.",
+    "context_uz": "Jamoa rahbari yordamchiga bayonnoma yozdiradi.",
+    "speakers": [
+      {
+        "name": "Lead",
+        "role": "team lead"
+      },
+      {
+        "name": "Asel",
+        "role": "assistant"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Lead",
+        "en": "Start with attendees and apologies.",
+        "uz": "Qatnashchilar va uzrlar bilan boshlang."
+      },
+      {
+        "line": 2,
+        "speaker": "Asel",
+        "en": "Then the decisions. It was agreed that the launch be postponed?",
+        "uz": "Keyin qarorlar. It was agreed that the launch be postponed?"
+      },
+      {
+        "line": 3,
+        "speaker": "Lead",
+        "en": "Yes, and that no decision was reached on the budget.",
+        "uz": "Ha, va byudjet bo'yicha qaror qabul qilinmaganini."
+      },
+      {
+        "line": 4,
+        "speaker": "Asel",
+        "en": "Action points: Maya will send the report by Friday.",
+        "uz": "Vazifalar: Maya will send the report by Friday."
+      },
+      {
+        "line": 5,
+        "speaker": "Lead",
+        "en": "Good. Keep it neutral and circulate within a day.",
+        "uz": "Yaxshi. Neytral saqlang va bir kun ichida tarqating."
+      },
+      {
+        "line": 6,
+        "speaker": "Asel",
+        "en": "The next meeting is on the ninth, and I'll adjourn the notes there.",
+        "uz": "Keyingi yig'ilish to'qqizinchida, qaydlarni o'sha yerda tugataman."
+      }
+    ],
+    "key_expressions": [
+      "Start with attendees and apologies.",
+      "Yes, and that no decision was reached on the budget.",
+      "Good. Keep it neutral and circulate within a day."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What was agreed?",
+        "answer": "The launch is postponed."
+      },
+      {
+        "q": "What was not reached?",
+        "answer": "A budget decision."
+      },
+      {
+        "q": "Who sends the report?",
+        "answer": "Maya."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G663",
+      "pattern": "writing minutes and summary emails: attendance, decisions (it was agreed that), actions (X will + deadline), reported speech and passive for decisions",
+      "explanation_uz": "Bayonnoma: qatnashchilar, qarorlar (It was agreed that..., The committee decided to...), vazifalar (Maya will send the report by Friday), keyingi yig'ilish. Passiv va hisobot nutqi; qisqa, neytral.",
+      "forms": {
+        "positive": "It was agreed that the launch would be postponed.",
+        "negative": "No decision was reached on the budget.",
+        "question": "Who will circulate the minutes?"
+      },
+      "examples": [
+        {
+          "en": "It was agreed that the launch would be postponed.",
+          "uz": "Ishga tushirish kechiktirilishi kelishildi."
+        },
+        {
+          "en": "Maya will send the report by Friday.",
+          "uz": "Maya hisobotni juma kunigacha yuboradi."
+        },
+        {
+          "en": "No decision was reached on the budget.",
+          "uz": "Byudjet bo'yicha qaror qabul qilinmadi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "It agreed that.",
+          "correct": "It was agreed that.",
+          "note_uz": "was agreed."
+        },
+        {
+          "incorrect": "Maya send the report.",
+          "correct": "Maya will send the report.",
+          "note_uz": "will."
+        },
+        {
+          "incorrect": "No decision reached.",
+          "correct": "No decision was reached.",
+          "note_uz": "was."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "agreed / was / it / that / postponed",
+          "answer": "it was agreed that it was postponed"
+        },
+        {
+          "prompt": "send / will / report / Maya / the",
+          "answer": "maya will send the report"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Then the decisions. It was agreed that the launch be postponed? Action points: Maya will send the report by Friday. The next meeting is on the ninth, and I'll adjourn the notes there.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p04_a.zip",
+      "file": "C1_U15_L07_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Agreed?",
+        "options": [
+          "Postpone launch",
+          "Cancel",
+          "Sell",
+          "Hire"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "postpone."
+      },
+      {
+        "q": "Budget?",
+        "options": [
+          "Cut",
+          "No decision",
+          "Approved",
+          "Doubled"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "no decision."
+      },
+      {
+        "q": "Maya?",
+        "options": [
+          "Leaves",
+          "Pays",
+          "Sends report",
+          "Sleeps"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "report."
+      },
+      {
+        "q": "Tone?",
+        "options": [
+          "Rude",
+          "Funny",
+          "Angry",
+          "Neutral"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "neutral."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "It was agreed that the launch would be postponed.",
+        "uz": "Ishga tushirish kechiktirilishi kelishildi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Start with attendees and apologies.",
+      "It was agreed that ...",
+      "X will ... by ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What was agreed?",
+        "model_answer": "The launch is postponed."
+      },
+      {
+        "q": "What was not reached?",
+        "model_answer": "A budget decision."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: write meeting minutes"
+  },
+  "reading": {
+    "title": "Recording Decisions",
+    "text_en": "Minutes are a neutral record of what was discussed, decided and assigned. They list attendees and apologies, report decisions in the passive, as in it was agreed that, and attach each action to a named person and a deadline. The language is concise and impersonal, and minutes are circulated quickly while memories are fresh. Their value lies in clarity, since later disputes are settled by what they say. Draft minutes are normally circulated soon after the meeting so that any inaccuracies can be corrected while memories are fresh. Once approved, they serve as an official reference, and they protect everyone involved from later disagreement about what was actually agreed.",
+    "text_uz": "Bayonnoma nima muhokama qilingani, qaror qilingani va topshirilganining neytral yozuvi. U qatnashchilar va uzrlarni sanaydi, qarorlarni it was agreed that kabi passivda bayon qiladi va har bir vazifani ismli shaxs va muddatga bog'laydi. Til ixcham va shaxssiz, bayonnomalar xotira yangiligida tez tarqatiladi. Ularning qiymati aniqlikda, chunki keyingi nizolar ularda yozilgan narsa bilan hal qilinadi. Protokol qoralamasi odatda majlisdan ko'p o'tmay tarqatiladi, shunda xotira yangiligida har qanday noaniqlik tuzatilishi mumkin. Tasdiqlangach, u rasmiy manba bo'lib xizmat qiladi va qatnashgan hammani aslida nima kelishilgani haqidagi keyingi kelishmovchilikdan himoya qiladi.",
+    "key_vocabulary": [
+      "neutral",
+      "assigned",
+      "disputes"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Recording decisions."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What are minutes?",
+        "answer": "A neutral record."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "How are decisions reported?",
+        "answer": "In the passive."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p09.zip",
+      "file": "C1_U15_L07_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 5 lines of meeting minutes.",
+    "model_answer": "Attendees: Lee, Maya and Asel. It was agreed that the launch would be postponed. No decision was reached on the budget. Maya will send the report by Friday. The meeting was adjourned at noon.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "It agreed that.",
+      "Maya send the report."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U15_L07_MC1",
+        "q": "It ___ agreed that it be delayed.",
+        "options": [
+          "was",
+          "were",
+          "is",
+          "has"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "was agreed."
+      },
+      {
+        "id": "C1_U15_L07_MC2",
+        "q": "Maya ___ send the report.",
+        "options": [
+          "is",
+          "will",
+          "would to",
+          "does"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "will."
+      },
+      {
+        "id": "C1_U15_L07_MC3",
+        "q": "No decision ___ reached.",
+        "options": [
+          "were",
+          "had",
+          "was",
+          "is to"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "was reached."
+      },
+      {
+        "id": "C1_U15_L07_MC4",
+        "q": "The meeting was ___.",
+        "options": [
+          "adjourns",
+          "adjourn to",
+          "adjourning",
+          "adjourned"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "adjourned."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U15_L07_FB1",
+        "sentence": "It ____ agreed that. (was)",
+        "answer": "was",
+        "explanation_uz": "was."
+      },
+      {
+        "id": "C1_U15_L07_FB2",
+        "sentence": "Maya ____ send it. (will)",
+        "answer": "will",
+        "explanation_uz": "will."
+      },
+      {
+        "id": "C1_U15_L07_FB3",
+        "sentence": "The meeting was ____. (adjourned)",
+        "answer": "adjourned",
+        "explanation_uz": "adjourned."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U15_L07_SB1",
+        "words": [
+          "It",
+          "was",
+          "agreed",
+          "that",
+          "it",
+          "be",
+          "delayed",
+          "."
+        ],
+        "answer": "It was agreed that it be delayed.",
+        "explanation_uz": "decision"
+      },
+      {
+        "id": "C1_U15_L07_SB2",
+        "words": [
+          "Maya",
+          "will",
+          "send",
+          "the",
+          "report",
+          "."
+        ],
+        "answer": "Maya will send the report.",
+        "explanation_uz": "action"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U15_L07_TR1",
+        "direction": "en-uz",
+        "source": "It was agreed that the launch would be postponed.",
+        "answer": "Ishga tushirish kechiktirilishi kelishildi."
+      },
+      {
+        "id": "C1_U15_L07_TR2",
+        "direction": "uz-en",
+        "source": "Byudjet bo'yicha qaror qabul qilinmadi.",
+        "answer": "No decision was reached on the budget."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U15_L07_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U15_L07_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U15_L07_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Attendees: Lee, Maya and Asel."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U15_L07_RP1",
+      "scenario": "Meeting",
+      "ai_role": "Lead",
+      "learner_role": "You",
+      "goal": "Dictate minutes",
+      "useful_expressions": [
+        "it was agreed",
+        "will send",
+        "adjourned"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "neutral"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U15_L07_RP2",
+      "scenario": "Meeting",
+      "ai_role": "Assistant",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I will circulate",
+        "action points",
+        "next meeting"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "efficient"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "minutes",
+      "attendee",
+      "apologies",
+      "agenda item",
+      "resolve",
+      "action point",
+      "circulate",
+      "defer",
+      "endorse",
+      "allocate",
+      "review",
+      "adjourn"
+    ],
+    "main_grammar": "minutes and action language.",
+    "useful_expressions": [
+      "It was agreed that ...",
+      "X will ... by ...",
+      "No decision was reached ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

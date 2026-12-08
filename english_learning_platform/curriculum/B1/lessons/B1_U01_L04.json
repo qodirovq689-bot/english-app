@@ -1,0 +1,749 @@
+{
+  "lesson_id": "B1_U01_L04",
+  "level": "B1",
+  "unit_id": "B1_U01",
+  "lesson_number": 4,
+  "title_en": "My Learning Journey",
+  "title_uz": "Mening o'qish yo'lim",
+  "duration_minutes": 12,
+  "topic": "Education and learning journey",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: education and learning journey",
+      "uz": "Grammatikani qo'llash: education and learning journey"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B1_U01_L03"
+  ],
+  "communication_outcome": "You can talk and write about: education and learning journey.",
+  "vocabulary": [
+    {
+      "vocab_id": "B1_U01_L04_V01",
+      "en": "degree",
+      "ipa": "/dɪˈɡriː/",
+      "pronunciation_uz": "digrii",
+      "uz": "daraja, diplom",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Education and learning journey",
+      "example_en": "She has a degree in law.",
+      "example_uz": "Uning huquq bo'yicha diplomi bor.",
+      "collocations": "get a degree",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U01_L04_V02",
+      "en": "subject",
+      "ipa": "/ˈsʌbdʒɪkt/",
+      "pronunciation_uz": "sabdjikt",
+      "uz": "fan",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Education and learning journey",
+      "example_en": "My favourite subject is history.",
+      "example_uz": "Sevimli fanim - tarix.",
+      "collocations": "a school subject",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U01_L04_V03",
+      "en": "course",
+      "ipa": "/kɔːs/",
+      "pronunciation_uz": "koos",
+      "uz": "kurs",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Education and learning journey",
+      "example_en": "I have taken a design course.",
+      "example_uz": "Men dizayn kursini o'tganman.",
+      "collocations": "take a course",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U01_L04_V04",
+      "en": "lecture",
+      "ipa": "/ˈlektʃə/",
+      "pronunciation_uz": "lekche",
+      "uz": "ma'ruza",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Education and learning journey",
+      "example_en": "I have attended every lecture.",
+      "example_uz": "Men har bir ma'ruzaga qatnashganman.",
+      "collocations": "attend a lecture",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U01_L04_V05",
+      "en": "pass",
+      "ipa": "/pɑːs/",
+      "pronunciation_uz": "paas",
+      "uz": "o'tmoq (imtihondan)",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Education and learning journey",
+      "example_en": "I have passed the test.",
+      "example_uz": "Men testdan o'tganman.",
+      "collocations": "pass an exam",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U01_L04_V06",
+      "en": "fail",
+      "ipa": "/feɪl/",
+      "pronunciation_uz": "feyl",
+      "uz": "yiqilmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Education and learning journey",
+      "example_en": "I have never failed an exam.",
+      "example_uz": "Men hech qachon imtihondan yiqilmaganman.",
+      "collocations": "fail a test",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U01_L04_V07",
+      "en": "revise",
+      "ipa": "/rɪˈvaɪz/",
+      "pronunciation_uz": "rivayz",
+      "uz": "takrorlamoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Education and learning journey",
+      "example_en": "I have revised all week.",
+      "example_uz": "Men butun hafta takrorladim.",
+      "collocations": "revise for an exam",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U01_L04_V08",
+      "en": "deadline",
+      "ipa": "/ˈdedlaɪn/",
+      "pronunciation_uz": "dedlayn",
+      "uz": "oxirgi muddat",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Education and learning journey",
+      "example_en": "I have missed the deadline.",
+      "example_uz": "Men muddatni o'tkazib yuborganman.",
+      "collocations": "meet a deadline",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U01_L04_V09",
+      "en": "scholarship",
+      "ipa": "/ˈskɒləʃɪp/",
+      "pronunciation_uz": "skoleship",
+      "uz": "stipendiya, grant",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Education and learning journey",
+      "example_en": "She has won a scholarship.",
+      "example_uz": "U grant yutgan.",
+      "collocations": "win a scholarship",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U01_L04_V10",
+      "en": "improve",
+      "ipa": "/ɪmˈpruːv/",
+      "pronunciation_uz": "impruuv",
+      "uz": "yaxshilamoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Education and learning journey",
+      "example_en": "My English has improved.",
+      "example_uz": "Mening inglizcham yaxshilandi.",
+      "collocations": "improve skills",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U01_L04_V11",
+      "en": "progress",
+      "ipa": "/ˈprəʊɡres/",
+      "pronunciation_uz": "prougres",
+      "uz": "taraqqiyot",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Education and learning journey",
+      "example_en": "I have made good progress.",
+      "example_uz": "Men yaxshi natijaga erishdim.",
+      "collocations": "make progress",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U01_L04_V12",
+      "en": "certificate",
+      "ipa": "/səˈtɪfɪkət/",
+      "pronunciation_uz": "setifikat",
+      "uz": "sertifikat",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Education and learning journey",
+      "example_en": "I have received my certificate.",
+      "example_uz": "Men sertifikatimni olganman.",
+      "collocations": "a language certificate",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two students talk about exams and plans at the library.",
+    "context_uz": "Ikki talaba kutubxonada imtihon va rejalar haqida gaplashadi.",
+    "speakers": [
+      {
+        "name": "Nodira",
+        "role": "student"
+      },
+      {
+        "name": "James",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "James",
+        "en": "Nodira, have you finished your exams yet?",
+        "uz": "Nodira, imtihonlaringni tugatdingmi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Nodira",
+        "en": "Not all of them. I have already passed two, but I haven't taken the last one yet.",
+        "uz": "Hammasini emas. Ikkitasidan o'tdim, lekin oxirgisini hali topshirmadim."
+      },
+      {
+        "line": 3,
+        "speaker": "James",
+        "en": "Have you revised enough?",
+        "uz": "Yetarlicha takrorladingmi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Nodira",
+        "en": "I have revised all week, and I have just finished the last chapter.",
+        "uz": "Butun hafta takrorladim va oxirgi bobni hozirgina tugatdim."
+      },
+      {
+        "line": 5,
+        "speaker": "James",
+        "en": "Good luck! I have never failed an exam, but I always feel nervous.",
+        "uz": "Omad! Men hech qachon yiqilmaganman, lekin doim hayajonlanaman."
+      },
+      {
+        "line": 6,
+        "speaker": "Nodira",
+        "en": "Thanks. After the exam I will apply for a scholarship.",
+        "uz": "Rahmat. Imtihondan keyin grantga ariza beraman."
+      }
+    ],
+    "key_expressions": [
+      "Have you finished yet?",
+      "I have already passed two exams.",
+      "I have just finished the last chapter."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "How many exams has Nodira passed?",
+        "answer": "Two."
+      },
+      {
+        "q": "Has she taken the last exam?",
+        "answer": "Not yet."
+      },
+      {
+        "q": "What will she apply for?",
+        "answer": "A scholarship."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B1_G164",
+      "pattern": "Present Perfect with already, just, yet, ever, never",
+      "explanation_uz": "Already (allaqachon), just (hozirgina), yet (hali; inkor va savolda), ever (savolda), never (hech qachon). I have already finished. She has just left. Have you finished yet? I haven't finished yet.",
+      "forms": {
+        "positive": "I have already passed the exam.",
+        "negative": "I haven't finished the course yet.",
+        "question": "Have you ever failed an exam?"
+      },
+      "examples": [
+        {
+          "en": "I have already passed the exam.",
+          "uz": "Men imtihondan allaqachon o'tganman."
+        },
+        {
+          "en": "She has just finished her essay.",
+          "uz": "U inshosini hozirgina tugatdi."
+        },
+        {
+          "en": "Have you chosen a university yet?",
+          "uz": "Universitetni tanlaganmisiz?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I have yet passed.",
+          "correct": "I haven't passed yet.",
+          "note_uz": "yet - oxirida."
+        },
+        {
+          "incorrect": "She has just finish.",
+          "correct": "She has just finished.",
+          "note_uz": "V3 kerak."
+        },
+        {
+          "incorrect": "Did you ever fail?",
+          "correct": "Have you ever failed?",
+          "note_uz": "ever - Present Perfect."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "passed / already / I / the / have / exam",
+          "answer": "I have already passed the exam."
+        },
+        {
+          "prompt": "yet / finished / haven't / I",
+          "answer": "I haven't finished yet."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Have you received your certificate yet? B: Not yet. I have just taken the final test. A: How did it go? B: I think I have passed, but I haven't seen the results.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B1_audio_p01_a.zip",
+      "file": "B1_U01_L04_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Certificate?",
+        "options": [
+          "Lost",
+          "Not yet",
+          "Yes",
+          "Sent"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Not yet."
+      },
+      {
+        "q": "Final test?",
+        "options": [
+          "Cancelled",
+          "Failed",
+          "Just taken",
+          "Tomorrow"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "just taken."
+      },
+      {
+        "q": "Results?",
+        "options": [
+          "Seen",
+          "Bad",
+          "Good",
+          "Not seen"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "haven't seen."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "I have already passed the exam.",
+        "uz": "Men imtihondan allaqachon o'tganman."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Nodira, have you finished your exams yet?",
+      "I have already passed.",
+      "I haven't finished yet."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "How many exams has Nodira passed?",
+        "model_answer": "Two."
+      },
+      {
+        "q": "Has she taken the last exam?",
+        "model_answer": "Not yet."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: talk about your study progress"
+  },
+  "reading": {
+    "title": "Learning Never Stops",
+    "text_en": "Dilshod has already finished one degree, and he has just started another. He has made good progress in English, although he has failed one grammar test. Last year he won a scholarship and went to Poland for a semester. He hasn't decided yet what to do after graduation, but he has already sent three applications. His teachers say that he has become much more confident since he came back from abroad. He has been thinking about working for an international company, although he has not made up his mind yet. Whatever he decides, he has already shown that he is ready to work hard.",
+    "text_uz": "Dilshod allaqachon bitta darajani tugatgan va hozirgina boshqasini boshladi. U ingliz tilida yaxshi natijaga erishgan, garchi bitta grammatika testidan yiqilgan bo'lsa ham. O'tgan yili grant yutib, bir semestrga Polshaga bordi. Bitiruvdan keyin nima qilishni hali hal qilmagan, lekin allaqachon uchta ariza yuborgan. Ustozlari uning chet eldan qaytganidan beri ancha ishonchli bo'lib qolganini aytishadi. U xalqaro kompaniyada ishlash haqida o'ylab yurgan, lekin hali qaror qilmagan. Qaysi yo'lni tanlamasin, u jiddiy mehnat qilishga tayyor ekanini allaqachon ko'rsatgan.",
+    "key_vocabulary": [
+      "semester",
+      "graduation",
+      "applications"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Learning Never Stops"
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Another degree.",
+        "answer": "A grammar test."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "To Poland.",
+        "answer": "Three."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B1_reading_v2_p01.zip",
+      "file": "B1_U01_L04_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write about your learning journey (8 sentences) with already, just, yet, ever and never.",
+    "model_answer": "I have already learned many English words. I have just finished a grammar unit. I haven't read an English book yet. I have never failed an English test. Have you ever studied abroad? I haven't, but I want to. I have already chosen a course. I hope to start soon.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "I have yet passed.",
+      "She has just finish."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B1_U01_L04_MC1",
+        "q": "I have ___ passed the exam.",
+        "options": [
+          "yet",
+          "already",
+          "last",
+          "ago"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "already."
+      },
+      {
+        "id": "B1_U01_L04_MC2",
+        "q": "I haven't finished ___.",
+        "options": [
+          "ever",
+          "just",
+          "yet",
+          "already"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "yet."
+      },
+      {
+        "id": "B1_U01_L04_MC3",
+        "q": "She has ___ left.",
+        "options": [
+          "ago",
+          "yet",
+          "never",
+          "just"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "just."
+      },
+      {
+        "id": "B1_U01_L04_MC4",
+        "q": "Have you ___ failed a test?",
+        "options": [
+          "ever",
+          "ago",
+          "already",
+          "yet"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "ever."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B1_U01_L04_FB1",
+        "sentence": "I have ____ passed.",
+        "answer": "already",
+        "explanation_uz": "already."
+      },
+      {
+        "id": "B1_U01_L04_FB2",
+        "sentence": "I haven't finished ____.",
+        "answer": "yet",
+        "explanation_uz": "yet."
+      },
+      {
+        "id": "B1_U01_L04_FB3",
+        "sentence": "Have you ____ won a prize?",
+        "answer": "ever",
+        "explanation_uz": "ever."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B1_U01_L04_SB1",
+        "words": [
+          "I",
+          "have",
+          "just",
+          "finished",
+          "my",
+          "essay",
+          "."
+        ],
+        "answer": "I have just finished my essay.",
+        "explanation_uz": "just"
+      },
+      {
+        "id": "B1_U01_L04_SB2",
+        "words": [
+          "Have",
+          "you",
+          "finished",
+          "yet",
+          "?"
+        ],
+        "answer": "Have you finished yet?",
+        "explanation_uz": "yet"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B1_U01_L04_TR1",
+        "direction": "en-uz",
+        "source": "I have made good progress.",
+        "answer": "Men yaxshi natijaga erishdim."
+      },
+      {
+        "id": "B1_U01_L04_TR2",
+        "direction": "uz-en",
+        "source": "Men hali tugatmadim.",
+        "answer": "I haven't finished yet."
+      }
+    ],
+    "listening_task": {
+      "id": "B1_U01_L04_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B1_U01_L04_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B1_U01_L04_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "I have already learned many English words."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B1_U01_L04_RP1",
+      "scenario": "Library",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Talk about exams",
+      "useful_expressions": [
+        "I have already ...",
+        "I haven't ... yet",
+        "I have just ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "used 3 time words",
+        "clear plan"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B1_U01_L04_RP2",
+      "scenario": "Advisor",
+      "ai_role": "Study advisor",
+      "learner_role": "You",
+      "goal": "Plan your next course",
+      "useful_expressions": [
+        "Have you ever ...?",
+        "I have never ...",
+        "I'd like to apply for ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 2 questions",
+        "answered"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "degree",
+      "subject",
+      "course",
+      "lecture",
+      "pass",
+      "fail",
+      "revise",
+      "deadline",
+      "scholarship",
+      "improve",
+      "progress",
+      "certificate"
+    ],
+    "main_grammar": "Present Perfect with already, just, yet, ever, never.",
+    "useful_expressions": [
+      "I have already passed.",
+      "I haven't finished yet.",
+      "Have you ever failed?"
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

@@ -1,0 +1,732 @@
+{
+  "lesson_id": "A1_U06_L06",
+  "level": "A1",
+  "unit_id": "A1_U06",
+  "lesson_number": 6,
+  "title_en": "Can I Have the Bill, Please?",
+  "title_uz": "Hisobni olsam bo'ladimi?",
+  "duration_minutes": 12,
+  "topic": "Paying the bill",
+  "learning_objectives": [
+    {
+      "en": "Ask for the bill",
+      "uz": "Hisobni so'rash"
+    },
+    {
+      "en": "Ask how to pay",
+      "uz": "To'lov usulini so'rash"
+    },
+    {
+      "en": "Understand totals and change",
+      "uz": "Jami summa va qaytimni tushunish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U06_L05"
+  ],
+  "communication_outcome": "You can ask for the bill and pay in a café.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U06_L06_V01",
+      "en": "bill",
+      "ipa": "/bɪl/",
+      "pronunciation_uz": "bil",
+      "uz": "hisob (restoranda)",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Paying the bill",
+      "example_en": "Can I have the bill, please?",
+      "example_uz": "Hisobni olsam bo'ladimi?",
+      "collocations": "pay the bill",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L06_V02",
+      "en": "pay",
+      "ipa": "/peɪ/",
+      "pronunciation_uz": "pey",
+      "uz": "to'lamoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Paying the bill",
+      "example_en": "I'd like to pay.",
+      "example_uz": "Men to'lamoqchiman.",
+      "collocations": "pay for",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L06_V03",
+      "en": "cash",
+      "ipa": "/kæʃ/",
+      "pronunciation_uz": "kesh",
+      "uz": "naqd pul",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Paying the bill",
+      "example_en": "Can I pay by cash?",
+      "example_uz": "Naqd to'lasam bo'ladimi?",
+      "collocations": "pay by cash",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L06_V04",
+      "en": "card",
+      "ipa": "/kɑːd/",
+      "pronunciation_uz": "kaad",
+      "uz": "karta",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Paying the bill",
+      "example_en": "Can I pay by card?",
+      "example_uz": "Karta bilan to'lasam bo'ladimi?",
+      "collocations": "by card",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L06_V05",
+      "en": "total",
+      "ipa": "/ˈtəʊtl/",
+      "pronunciation_uz": "toutl",
+      "uz": "jami",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Paying the bill",
+      "example_en": "The total is ten dollars.",
+      "example_uz": "Jami o'n dollar.",
+      "collocations": "in total",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L06_V06",
+      "en": "change",
+      "ipa": "/tʃeɪndʒ/",
+      "pronunciation_uz": "cheynj",
+      "uz": "qaytim",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Paying the bill",
+      "example_en": "Here is your change.",
+      "example_uz": "Mana qaytimingiz.",
+      "collocations": "keep the change",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L06_V07",
+      "en": "receipt",
+      "ipa": "/rɪˈsiːt/",
+      "pronunciation_uz": "risiit",
+      "uz": "chek",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Paying the bill",
+      "example_en": "Can I have a receipt?",
+      "example_uz": "Chek olsam bo'ladimi?",
+      "collocations": "a receipt",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L06_V08",
+      "en": "tip",
+      "ipa": "/tɪp/",
+      "pronunciation_uz": "tip",
+      "uz": "choychaqa",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Paying the bill",
+      "example_en": "I leave a small tip.",
+      "example_uz": "Men oz choychaqa qoldiraman.",
+      "collocations": "leave a tip",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L06_V09",
+      "en": "service",
+      "ipa": "/ˈsɜːvɪs/",
+      "pronunciation_uz": "servis",
+      "uz": "xizmat",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Paying the bill",
+      "example_en": "The service is good.",
+      "example_uz": "Xizmat yaxshi.",
+      "collocations": "good service",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L06_V10",
+      "en": "together",
+      "ipa": "/təˈɡeðə/",
+      "pronunciation_uz": "tugedhe",
+      "uz": "birga",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Paying the bill",
+      "example_en": "We pay together.",
+      "example_uz": "Biz birga to'laymiz.",
+      "collocations": "pay together",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two friends pay at a café.",
+    "context_uz": "Ikki do'st kafeda to'lamoqda.",
+    "speakers": [
+      {
+        "name": "Waiter",
+        "role": "waiter"
+      },
+      {
+        "name": "Ella",
+        "role": "customer"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Ella",
+        "en": "Excuse me. Can I have the bill, please?",
+        "uz": "Kechirasiz. Hisobni olsam bo'ladimi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Waiter",
+        "en": "Of course. The total is fourteen dollars.",
+        "uz": "Albatta. Jami o'n to'rt dollar."
+      },
+      {
+        "line": 3,
+        "speaker": "Ella",
+        "en": "Can I pay by card?",
+        "uz": "Karta bilan to'lasam bo'ladimi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Waiter",
+        "en": "Sorry, only cash today.",
+        "uz": "Uzr, bugun faqat naqd."
+      },
+      {
+        "line": 5,
+        "speaker": "Ella",
+        "en": "That's fine. Here is twenty dollars.",
+        "uz": "Mayli. Mana yigirma dollar."
+      },
+      {
+        "line": 6,
+        "speaker": "Waiter",
+        "en": "Thank you. Here is your change: six dollars.",
+        "uz": "Rahmat. Mana qaytimingiz: olti dollar."
+      },
+      {
+        "line": 7,
+        "speaker": "Ella",
+        "en": "Could I have a receipt, please?",
+        "uz": "Chek olsam bo'ladimi?"
+      },
+      {
+        "line": 8,
+        "speaker": "Waiter",
+        "en": "Here you are. Have a nice day!",
+        "uz": "Marhamat. Kuningiz xayrli o'tsin!"
+      }
+    ],
+    "key_expressions": [
+      "Can I have the bill?",
+      "Can I pay by card?",
+      "Here is your change."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is the total?",
+        "answer": "Fourteen dollars."
+      },
+      {
+        "q": "Can Ella pay by card?",
+        "answer": "No, only cash."
+      },
+      {
+        "q": "How much change does she get?",
+        "answer": "Six dollars."
+      }
+    ],
+    "shadowing_task": "Say: Can I have the bill, please? Can I pay by card?"
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G046",
+      "pattern": "Can I + verb ...? Here is / Here are + noun.",
+      "explanation_uz": "To'lov paytida: Can I pay by card? (Can I + fe'l). To'lov usuli: by cash, by card ('by' + ot, artiklsiz). Berayotganda: Here you are. / Here is your change. 'Here is' birlik uchun, 'Here are' ko'plik uchun: Here are your drinks. Hisob so'rash: Can I have the bill, please? Amerikada 'check' ham deyiladi.",
+      "forms": {
+        "positive": "You can pay by card.",
+        "negative": "You can't pay by card.",
+        "question": "Can I pay by card?"
+      },
+      "examples": [
+        {
+          "en": "Can I pay by card?",
+          "uz": "Karta bilan to'lasam bo'ladimi?"
+        },
+        {
+          "en": "Here is your change.",
+          "uz": "Mana qaytimingiz."
+        },
+        {
+          "en": "The total is ten dollars.",
+          "uz": "Jami o'n dollar."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Can I pay with the card?",
+          "correct": "Can I pay by card?",
+          "note_uz": "To'lov usuli: by card."
+        },
+        {
+          "incorrect": "Here are your change.",
+          "correct": "Here is your change.",
+          "note_uz": "change - birlik."
+        },
+        {
+          "incorrect": "I can to pay.",
+          "correct": "I can pay.",
+          "note_uz": "can dan keyin to yo'q."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Ask for the bill.",
+          "answer": "Can I have the bill, please?"
+        },
+        {
+          "prompt": "Say how you pay.",
+          "answer": "I'd like to pay by cash."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Waiter: The total is nine dollars. Customer: Can I pay by card? Waiter: Yes, of course. Customer: Here you are. Waiter: Thank you. Do you want a receipt? Customer: Yes, please. Waiter: Here is your receipt. Have a nice day.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U06_L06_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What is the total?",
+        "options": [
+          "six dollars",
+          "five dollars",
+          "nine dollars",
+          "ten dollars"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "To'qqiz dollar."
+      },
+      {
+        "q": "How does the customer pay?",
+        "options": [
+          "by check",
+          "by phone",
+          "by cash",
+          "by card"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Karta bilan."
+      },
+      {
+        "q": "Does the customer want a receipt?",
+        "options": [
+          "Yes",
+          "No",
+          "Maybe",
+          "Later"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Ha, chek kerak."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Have a nice day",
+        "uz": "kuningiz xayrli o'tsin"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Can I have the bill?",
+      "Can I pay by card?",
+      "Here is your change.",
+      "The total is ten dollars.",
+      "Can I have a receipt?"
+    ],
+    "pronunciation_focus": "'receipt' - /rɪˈsiːt/, 'p' o'qilmaydi: ri-SIIT. 'change' - 'cheynj'.",
+    "question_answer": [
+      {
+        "q": "Can I pay by card?",
+        "model_answer": "Yes, of course."
+      },
+      {
+        "q": "Can I have a receipt?",
+        "model_answer": "Here you are."
+      }
+    ],
+    "sentence_construction": [
+      "Ask for the bill 3 ways.",
+      "Say the total and change."
+    ],
+    "short_monologue": "Write and say a dialogue paying at a café (6 sentences).",
+    "ai_tutor_conversation": "The AI tutor is a waiter. Ask for the bill and pay."
+  },
+  "reading": {
+    "title": "Lunch with Tom",
+    "text_en": "Tom and Sara have lunch at a small café. After lunch, Tom asks for the bill. The total is twenty dollars. Sara says, Let's pay together. They pay by card. The waiter gives them a receipt. They leave a small tip because the service is good.",
+    "text_uz": "Tom va Sara kichik kafeda tushlik qiladi. Tushlikdan keyin Tom hisob so'raydi. Jami yigirma dollar. Sara: 'Birga to'laylik', deydi. Ular karta bilan to'laydi. Ofitsiant chek beradi. Xizmat yaxshi bo'lgani uchun oz choychaqa qoldiradi.",
+    "key_vocabulary": [
+      "lunch",
+      "leave",
+      "small"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Tom and Sara pay for lunch."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "How much is the total?",
+        "answer": "Twenty dollars."
+      },
+      {
+        "q": "How do they pay?",
+        "answer": "By card."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Is the service good?",
+        "answer": "Yes, it is."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U06_L06_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Kafeda to'lov haqida 5 ta gap yozing.",
+    "model_answer": "Can I have the bill, please? The total is ten dollars. Can I pay by card? Here is your change. Can I have a receipt, please?",
+    "assessment_criteria": [
+      "Uses Can I",
+      "Uses here is"
+    ],
+    "common_mistakes": [
+      "Here are change",
+      "I can to pay"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U06_L06_MC1",
+        "q": "Can I ___ by card?",
+        "options": [
+          "pays",
+          "paying",
+          "pay",
+          "to pay"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Can I + fe'l."
+      },
+      {
+        "id": "A1_U06_L06_MC2",
+        "q": "Here ___ your change.",
+        "options": [
+          "are",
+          "am",
+          "be",
+          "is"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "change - birlik."
+      },
+      {
+        "id": "A1_U06_L06_MC3",
+        "q": "I'd like to pay ___ cash.",
+        "options": [
+          "by",
+          "on",
+          "in a",
+          "with a"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "by cash."
+      },
+      {
+        "id": "A1_U06_L06_MC4",
+        "q": "Can I have the ___?",
+        "options": [
+          "bell",
+          "bill",
+          "bell's",
+          "build"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "bill - hisob."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U06_L06_FB1",
+        "sentence": "Can I ____ the bill?",
+        "answer": "have",
+        "explanation_uz": "Can I have."
+      },
+      {
+        "id": "A1_U06_L06_FB2",
+        "sentence": "The ____ is ten dollars.",
+        "answer": "total",
+        "explanation_uz": "jami = total."
+      },
+      {
+        "id": "A1_U06_L06_FB3",
+        "sentence": "Here is your ____.",
+        "answer": "change",
+        "explanation_uz": "qaytim = change."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U06_L06_SB1",
+        "words": [
+          "the",
+          "Can",
+          "bill",
+          "I",
+          "have",
+          "?"
+        ],
+        "answer": "Can I have the bill?",
+        "explanation_uz": "Can I have + the + ot?"
+      },
+      {
+        "id": "A1_U06_L06_SB2",
+        "words": [
+          "your",
+          "Here",
+          "change",
+          "is",
+          "."
+        ],
+        "answer": "Here is your change.",
+        "explanation_uz": "Here is + your + ot."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U06_L06_TR1",
+        "direction": "en-uz",
+        "source": "Can I pay by card?",
+        "answer": "Karta bilan to'lasam bo'ladimi?"
+      },
+      {
+        "id": "A1_U06_L06_TR2",
+        "direction": "uz-en",
+        "source": "Mana qaytimingiz.",
+        "answer": "Here is your change."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U06_L06_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va jami summani yozing."
+    },
+    "speaking_task": {
+      "id": "A1_U06_L06_ST1",
+      "instruction_uz": "Hisobni so'rang va to'lang."
+    },
+    "writing_task": {
+      "id": "A1_U06_L06_WT1",
+      "instruction_uz": "To'lov dialogini yozing.",
+      "model_answer": "Can I have the bill, please? The total is nine dollars. Can I pay by card? Yes, of course."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U06_L06_RP1",
+      "scenario": "Paying the bill",
+      "ai_role": "Waiter",
+      "learner_role": "You",
+      "goal": "Ask for the bill and pay by card",
+      "useful_expressions": [
+        "Can I have the bill?",
+        "Can I pay by card?",
+        "Here you are."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Asks for the bill",
+        "Pays"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U06_L06_RP2",
+      "scenario": "Cash only",
+      "ai_role": "Waiter",
+      "learner_role": "You",
+      "goal": "Pay with cash and ask for the receipt",
+      "useful_expressions": [
+        "Only cash? That's fine.",
+        "Here is ... dollars.",
+        "Can I have a receipt?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Pays by cash",
+        "Asks for the receipt"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "bill",
+      "pay",
+      "cash",
+      "card",
+      "total",
+      "change",
+      "receipt",
+      "tip",
+      "service",
+      "together"
+    ],
+    "main_grammar": "Can I + fe'l? Here is / Here are + ot.",
+    "useful_expressions": [
+      "Can I have the bill?",
+      "Can I pay by card?",
+      "Here is your change."
+    ],
+    "checklist": [
+      "I can ask for the bill",
+      "I can choose how to pay",
+      "I can understand change"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write a payment dialogue.",
+    "Practise saying totals up to 20 dollars."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-05"
+  },
+  "content_version": "0.1.0"
+}

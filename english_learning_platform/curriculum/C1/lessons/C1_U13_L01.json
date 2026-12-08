@@ -1,0 +1,763 @@
+{
+  "lesson_id": "C1_U13_L01",
+  "level": "C1",
+  "unit_id": "C1_U13",
+  "lesson_number": 1,
+  "title_en": "Summarising Main Ideas",
+  "title_uz": "Asosiy g'oyalarni xulosa qilish",
+  "duration_minutes": 12,
+  "topic": "summarising main ideas",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: summarising main ideas",
+      "uz": "Grammatikani qo'llash: summarising main ideas"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U12_L08"
+  ],
+  "communication_outcome": "You can talk and write about: summarising main ideas.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U13_L01_V01",
+      "en": "summarise",
+      "ipa": "/ˈsʌməraɪz/",
+      "pronunciation_uz": "samerayz",
+      "uz": "xulosa qilmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "summarising main ideas",
+      "example_en": "Summarise the text.",
+      "example_uz": "Matnni xulosa qiling.",
+      "collocations": "briefly summarise",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L01_V02",
+      "en": "main idea",
+      "ipa": "/meɪn aɪˈdɪə/",
+      "pronunciation_uz": "meyn aydie",
+      "uz": "asosiy g'oya",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "summarising main ideas",
+      "example_en": "Find the main idea.",
+      "example_uz": "Asosiy g'oyani toping.",
+      "collocations": "central main idea",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L01_V03",
+      "en": "detail",
+      "ipa": "/ˈdiːteɪl/",
+      "pronunciation_uz": "diiteyl",
+      "uz": "tafsilot",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "summarising main ideas",
+      "example_en": "Omit minor detail.",
+      "example_uz": "Kichik tafsilotni tushiring.",
+      "collocations": "in detail",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L01_V04",
+      "en": "essence",
+      "ipa": "/ˈesns/",
+      "pronunciation_uz": "esns",
+      "uz": "mohiyat",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "summarising main ideas",
+      "example_en": "The essence of it.",
+      "example_uz": "Uning mohiyati.",
+      "collocations": "in essence",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L01_V05",
+      "en": "gist",
+      "ipa": "/dʒɪst/",
+      "pronunciation_uz": "jist",
+      "uz": "umumiy ma'no",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "summarising main ideas",
+      "example_en": "Get the gist.",
+      "example_uz": "Umumiy ma'noni anglang.",
+      "collocations": "the gist of",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L01_V06",
+      "en": "condense",
+      "ipa": "/kənˈdens/",
+      "pronunciation_uz": "kendens",
+      "uz": "siqmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "summarising main ideas",
+      "example_en": "Condense the text.",
+      "example_uz": "Matnni siqmoq.",
+      "collocations": "condense into",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L01_V07",
+      "en": "overall",
+      "ipa": "/ˌəʊvərˈɔːl/",
+      "pronunciation_uz": "ouveroool",
+      "uz": "umuman",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "summarising main ideas",
+      "example_en": "Overall, it works.",
+      "example_uz": "Umuman, ishlaydi.",
+      "collocations": "overall conclusion",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L01_V08",
+      "en": "key point",
+      "ipa": "/kiː pɔɪnt/",
+      "pronunciation_uz": "kii point",
+      "uz": "asosiy fikr",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "summarising main ideas",
+      "example_en": "List key points.",
+      "example_uz": "Asosiy fikrlarni sanang.",
+      "collocations": "main key point",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L01_V09",
+      "en": "distinguish",
+      "ipa": "/dɪˈstɪŋɡwɪʃ/",
+      "pronunciation_uz": "distinggwish",
+      "uz": "ajratmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "summarising main ideas",
+      "example_en": "Distinguish main from minor.",
+      "example_uz": "Asosiyni ikkinchi darajalidan ajrating.",
+      "collocations": "distinguish between",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L01_V10",
+      "en": "objective",
+      "ipa": "/əbˈdʒektɪv/",
+      "pronunciation_uz": "ebjektiv",
+      "uz": "xolis",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "summarising main ideas",
+      "example_en": "Stay objective.",
+      "example_uz": "Xolis bo'ling.",
+      "collocations": "objective summary",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L01_V11",
+      "en": "omit",
+      "ipa": "/əˈmɪt/",
+      "pronunciation_uz": "emit",
+      "uz": "tushirmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "summarising main ideas",
+      "example_en": "Omit examples.",
+      "example_uz": "Misollarni tushiring.",
+      "collocations": "omit details",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L01_V12",
+      "en": "restate",
+      "ipa": "/ˌriːˈsteɪt/",
+      "pronunciation_uz": "riisteyt",
+      "uz": "qayta bayon qilmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "summarising main ideas",
+      "example_en": "Restate the claim.",
+      "example_uz": "Da'voni qayta bayon qiling.",
+      "collocations": "restate in own words",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A tutor teaches a student to summarise.",
+    "context_uz": "Repetitor talabaga xulosa qilishni o'rgatadi.",
+    "speakers": [
+      {
+        "name": "Tutor",
+        "role": "tutor"
+      },
+      {
+        "name": "Zoya",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Tutor",
+        "en": "Start with the main idea. What does the article argue?",
+        "uz": "Asosiy g'oyadan boshlang. Maqola nimani da'vo qiladi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Zoya",
+        "en": "That sleep improves learning, with several examples.",
+        "uz": "Uyqu o'rganishni yaxshilaydi, bir necha misollar bilan."
+      },
+      {
+        "line": 3,
+        "speaker": "Tutor",
+        "en": "Omit the examples. Keep the essence.",
+        "uz": "Misollarni tushiring. Mohiyatni saqlang."
+      },
+      {
+        "line": 4,
+        "speaker": "Zoya",
+        "en": "The author goes on to discuss memory and attention.",
+        "uz": "Muallif xotira va diqqat haqida so'zlashda davom etadi."
+      },
+      {
+        "line": 5,
+        "speaker": "Tutor",
+        "en": "Good. Restate it in your own words, and stay objective.",
+        "uz": "Yaxshi. O'z so'zlaringiz bilan qayta aytib, xolis qoling."
+      },
+      {
+        "line": 6,
+        "speaker": "Zoya",
+        "en": "So overall, the text suggests a clear benefit.",
+        "uz": "Demak, umuman matn aniq foydani ko'rsatadi."
+      }
+    ],
+    "key_expressions": [
+      "Start with the main idea. What does the article argue?",
+      "Omit the examples. Keep the essence.",
+      "Good. Restate it in your own words, and stay objective."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is the main idea?",
+        "answer": "Sleep improves learning."
+      },
+      {
+        "q": "What is omitted?",
+        "answer": "Examples."
+      },
+      {
+        "q": "What is the stance?",
+        "answer": "Objective."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G641",
+      "pattern": "summarising: identifying the main idea, omitting detail, using own words, summary frames (The article argues that..., The author goes on to...)",
+      "explanation_uz": "Xulosa: asosiy g'oya, kerakli dalil, o'z so'zlaringiz. Frame: The article argues that..., The author goes on to claim..., Overall, the text suggests... Misol va tafsilotlarni tushiring. Fikringizni qo'shmang.",
+      "forms": {
+        "positive": "The article argues that sleep improves learning.",
+        "negative": "The author does not mention costs.",
+        "question": "What is the main idea of the passage?"
+      },
+      "examples": [
+        {
+          "en": "The article argues that sleep improves learning.",
+          "uz": "Maqola uyqu o'rganishni yaxshilaydi deb bahslashadi."
+        },
+        {
+          "en": "The author goes on to discuss memory.",
+          "uz": "Muallif xotira haqida so'zlashda davom etadi."
+        },
+        {
+          "en": "Overall, the text suggests a clear benefit.",
+          "uz": "Umuman, matn aniq foydani ko'rsatadi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "The article argue that.",
+          "correct": "The article argues that.",
+          "note_uz": "argues."
+        },
+        {
+          "incorrect": "The author goes to discuss.",
+          "correct": "The author goes on to discuss.",
+          "note_uz": "on."
+        },
+        {
+          "incorrect": "Overall the text suggest.",
+          "correct": "Overall, the text suggests.",
+          "note_uz": "suggests."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "article / argues / the / sleep / that / helps",
+          "answer": "the article argues that sleep helps"
+        },
+        {
+          "prompt": "on / goes / author / the / discuss / to / memory",
+          "answer": "the author goes on to discuss memory"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "That sleep improves learning, with several examples. The author goes on to discuss memory and attention. So overall, the text suggests a clear benefit.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p03_b.zip",
+      "file": "C1_U13_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Main idea?",
+        "options": [
+          "Age",
+          "Sleep helps",
+          "Noise",
+          "Cost"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "sleep."
+      },
+      {
+        "q": "Omit?",
+        "options": [
+          "Title",
+          "Verb",
+          "Examples",
+          "Idea"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "examples."
+      },
+      {
+        "q": "Stay?",
+        "options": [
+          "Funny",
+          "Angry",
+          "Silent",
+          "Objective"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "objective."
+      },
+      {
+        "q": "Frame?",
+        "options": [
+          "Overall",
+          "Odd",
+          "Lost",
+          "Never"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "overall."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "The article argues that sleep improves learning.",
+        "uz": "Maqola uyqu o'rganishni yaxshilaydi deb bahslashadi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Start with the main idea. What does the article argue?",
+      "The article argues that ...",
+      "The author goes on to ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What is the main idea?",
+        "model_answer": "Sleep improves learning."
+      },
+      {
+        "q": "What is omitted?",
+        "model_answer": "Examples."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: summarise an article"
+  },
+  "reading": {
+    "title": "How to Summarise",
+    "text_en": "A good summary captures the main idea in far fewer words than the original. The writer first distinguishes the central argument from supporting detail, then omits examples and repetition and restates the rest in their own words. Summary frames such as the article argues that or the author goes on to claim keep the voice neutral, and the writer never adds personal opinion. It is equally important to keep the proportions of the original, so that a minor point does not seem more significant in the summary than it was in the source. Once a draft is complete, comparing it with the original helps confirm that nothing essential has been distorted and that the length is genuinely shorter.",
+    "text_uz": "Yaxshi xulosa asosiy g'oyani asl matndan ancha kam so'z bilan oladi. Yozuvchi avval markaziy dalilni qo'llab-quvvatlovchi tafsilotdan ajratadi, so'ng misollar va takrorni tushiradi, qolganini o'z so'zlari bilan qayta aytadi. The article argues that yoki the author goes on to claim kabi frame'lar ovozni neytral saqlaydi va yozuvchi hech qachon shaxsiy fikr qo'shmaydi. Asl matnning nisbatlarini saqlash ham xuddi shunday muhim, shunda kichik fikr xulosada manbadagidan muhimroq ko'rinmaydi. Qoralama tayyor bo'lgach, uni asl nusxa bilan solishtirish muhim narsa buzilmaganini va hajm haqiqatan qisqarganini tasdiqlashga yordam beradi.",
+    "key_vocabulary": [
+      "central",
+      "neutral",
+      "opinion"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "How to summarise."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does a good summary capture?",
+        "answer": "The main idea."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What does the writer omit?",
+        "answer": "Examples and repetition."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p08.zip",
+      "file": "C1_U13_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Summarise a short text in 3 sentences.",
+    "model_answer": "The article argues that sleep improves learning. The author goes on to discuss memory. Overall, the text suggests a clear benefit.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "The article argue that.",
+      "The author goes to discuss."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U13_L01_MC1",
+        "q": "The article ___ that sleep helps.",
+        "options": [
+          "arguing",
+          "argues",
+          "argue",
+          "argues to"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "argues."
+      },
+      {
+        "id": "C1_U13_L01_MC2",
+        "q": "The author goes ___ to discuss it.",
+        "options": [
+          "off",
+          "up",
+          "on",
+          "in"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "goes on to."
+      },
+      {
+        "id": "C1_U13_L01_MC3",
+        "q": "___, the text suggests a benefit.",
+        "options": [
+          "Overlap",
+          "Over",
+          "Overly",
+          "Overall"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "overall."
+      },
+      {
+        "id": "C1_U13_L01_MC4",
+        "q": "Omit minor ___.",
+        "options": [
+          "detail",
+          "details to",
+          "detailing",
+          "detailed"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "detail."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U13_L01_FB1",
+        "sentence": "The article ____ that sleep helps. (argues)",
+        "answer": "argues",
+        "explanation_uz": "argues."
+      },
+      {
+        "id": "C1_U13_L01_FB2",
+        "sentence": "The author goes ____ to discuss. (on)",
+        "answer": "on",
+        "explanation_uz": "on."
+      },
+      {
+        "id": "C1_U13_L01_FB3",
+        "sentence": "____, it suggests a benefit. (Overall)",
+        "answer": "Overall",
+        "explanation_uz": "Overall."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U13_L01_SB1",
+        "words": [
+          "The",
+          "article",
+          "argues",
+          "that",
+          "sleep",
+          "helps",
+          "."
+        ],
+        "answer": "The article argues that sleep helps.",
+        "explanation_uz": "frame"
+      },
+      {
+        "id": "C1_U13_L01_SB2",
+        "words": [
+          "The",
+          "author",
+          "goes",
+          "on",
+          "to",
+          "discuss",
+          "memory",
+          "."
+        ],
+        "answer": "The author goes on to discuss memory.",
+        "explanation_uz": "frame"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U13_L01_TR1",
+        "direction": "en-uz",
+        "source": "The article argues that sleep improves learning.",
+        "answer": "Maqola uyqu o'rganishni yaxshilaydi deb bahslashadi."
+      },
+      {
+        "id": "C1_U13_L01_TR2",
+        "direction": "uz-en",
+        "source": "Umuman, matn aniq foydani ko'rsatadi.",
+        "answer": "Overall, the text suggests a clear benefit."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U13_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U13_L01_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U13_L01_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "The article argues that sleep improves learning."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U13_L01_RP1",
+      "scenario": "Tutorial",
+      "ai_role": "Tutor",
+      "learner_role": "You",
+      "goal": "Teach summarising",
+      "useful_expressions": [
+        "main idea",
+        "omit",
+        "own words"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U13_L01_RP2",
+      "scenario": "Tutorial",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "the article argues",
+        "goes on to",
+        "overall"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "attentive"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "summarise",
+      "main idea",
+      "detail",
+      "essence",
+      "gist",
+      "condense",
+      "overall",
+      "key point",
+      "distinguish",
+      "objective",
+      "omit",
+      "restate"
+    ],
+    "main_grammar": "summary frames and techniques.",
+    "useful_expressions": [
+      "The article argues that ...",
+      "The author goes on to ...",
+      "Overall, ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

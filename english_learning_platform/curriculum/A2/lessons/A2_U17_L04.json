@@ -1,0 +1,751 @@
+{
+  "lesson_id": "A2_U17_L04",
+  "level": "A2",
+  "unit_id": "A2_U17",
+  "lesson_number": 4,
+  "title_en": "Where Are We on the Map?",
+  "title_uz": "Xaritada biz qayerdamiz?",
+  "duration_minutes": 12,
+  "topic": "Using a map",
+  "learning_objectives": [
+    {
+      "en": "Review and use: using a map",
+      "uz": "Takrorlash va qo'llash: using a map"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your A1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "A2_U17_L03"
+  ],
+  "communication_outcome": "You can handle a real-life situation: using a map.",
+  "vocabulary": [
+    {
+      "vocab_id": "A2_U17_L04_V01",
+      "en": "map",
+      "ipa": "/mæp/",
+      "pronunciation_uz": "mep",
+      "uz": "xarita",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Using a map",
+      "example_en": "Look at the map.",
+      "example_uz": "Xaritaga qarang.",
+      "collocations": "a city map",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U17_L04_V02",
+      "en": "north",
+      "ipa": "/nɔːθ/",
+      "pronunciation_uz": "nooth",
+      "uz": "shimol",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Using a map",
+      "example_en": "The lake is in the north.",
+      "example_uz": "Ko'l shimolda.",
+      "collocations": "north of",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U17_L04_V03",
+      "en": "south",
+      "ipa": "/saʊθ/",
+      "pronunciation_uz": "sauth",
+      "uz": "janub",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Using a map",
+      "example_en": "The beach is in the south.",
+      "example_uz": "Plyaj janubda.",
+      "collocations": "south of",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U17_L04_V04",
+      "en": "east",
+      "ipa": "/iːst/",
+      "pronunciation_uz": "iist",
+      "uz": "sharq",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Using a map",
+      "example_en": "The sun rises in the east.",
+      "example_uz": "Quyosh sharqdan chiqadi.",
+      "collocations": "in the east",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U17_L04_V05",
+      "en": "west",
+      "ipa": "/west/",
+      "pronunciation_uz": "vest",
+      "uz": "g'arb",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Using a map",
+      "example_en": "The park is in the west.",
+      "example_uz": "Park g'arbda.",
+      "collocations": "west of",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U17_L04_V06",
+      "en": "sign",
+      "ipa": "/saɪn/",
+      "pronunciation_uz": "sayn",
+      "uz": "belgi",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Using a map",
+      "example_en": "Follow the signs.",
+      "example_uz": "Belgilarga ergashing.",
+      "collocations": "a road sign",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U17_L04_V07",
+      "en": "landmark",
+      "ipa": "/ˈlændmɑːk/",
+      "pronunciation_uz": "lendmaak",
+      "uz": "diqqatga sazovor joy",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Using a map",
+      "example_en": "The tower is a landmark.",
+      "example_uz": "Minora - mo'ljal.",
+      "collocations": "a famous landmark",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U17_L04_V08",
+      "en": "scale",
+      "ipa": "/skeɪl/",
+      "pronunciation_uz": "skeyl",
+      "uz": "masshtab",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Using a map",
+      "example_en": "Check the scale.",
+      "example_uz": "Masshtabni tekshiring.",
+      "collocations": "a map scale",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U17_L04_V09",
+      "en": "distance",
+      "ipa": "/ˈdɪstəns/",
+      "pronunciation_uz": "distens",
+      "uz": "masofa",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Using a map",
+      "example_en": "What's the distance?",
+      "example_uz": "Masofa qancha?",
+      "collocations": "a short distance",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U17_L04_V10",
+      "en": "kilometre",
+      "ipa": "/ˈkɪləmiːtə/",
+      "pronunciation_uz": "kilomiite",
+      "uz": "kilometr",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Using a map",
+      "example_en": "It's two kilometres.",
+      "example_uz": "U ikki kilometr.",
+      "collocations": "a few kilometres",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U17_L04_V11",
+      "en": "direction",
+      "ipa": "/dəˈrekʃn/",
+      "pronunciation_uz": "derekshn",
+      "uz": "yo'nalish",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Using a map",
+      "example_en": "Which direction?",
+      "example_uz": "Qaysi yo'nalish?",
+      "collocations": "the wrong direction",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U17_L04_V12",
+      "en": "compass",
+      "ipa": "/ˈkʌmpəs/",
+      "pronunciation_uz": "kampes",
+      "uz": "kompas",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Using a map",
+      "example_en": "I have a compass.",
+      "example_uz": "Menda kompas bor.",
+      "collocations": "use a compass",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two hikers check a map.",
+    "context_uz": "Ikki sayyoh xaritani tekshiradi.",
+    "speakers": [
+      {
+        "name": "Zed",
+        "role": "hiker"
+      },
+      {
+        "name": "Liv",
+        "role": "hiker"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Zed",
+        "en": "Where are we on the map, Liv?",
+        "uz": "Xaritada qayerdamiz, Liv?"
+      },
+      {
+        "line": 2,
+        "speaker": "Liv",
+        "en": "We're here, in the south of the forest, next to the river.",
+        "uz": "Biz mana shu yerda, o'rmonning janubida, daryo yonida."
+      },
+      {
+        "line": 3,
+        "speaker": "Zed",
+        "en": "And where's the village?",
+        "uz": "Qishloq qayerda?"
+      },
+      {
+        "line": 4,
+        "speaker": "Liv",
+        "en": "It's in the north. About six kilometres from here.",
+        "uz": "U shimolda. Bu yerdan taxminan olti kilometr."
+      },
+      {
+        "line": 5,
+        "speaker": "Zed",
+        "en": "Which way is north? Do you have a compass?",
+        "uz": "Shimol qaysi tomon? Kompasing bormi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Liv",
+        "en": "Yes. Follow the signs and keep the river on your left.",
+        "uz": "Ha. Belgilarga ergash va daryoni chap tomoningda tut."
+      }
+    ],
+    "key_expressions": [
+      "Where are we on the map?",
+      "It's in the north.",
+      "Follow the signs."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Where are they?",
+        "answer": "South of the forest."
+      },
+      {
+        "q": "How far is the village?",
+        "answer": "Six kilometres."
+      },
+      {
+        "q": "What does Liv have?",
+        "answer": "A compass."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A2_G132",
+      "pattern": "Map language: north, south, east, west; in the north of; on the map; scale; follow the signs.",
+      "explanation_uz": "Xarita: The hotel is in the north. The station is to the south of the park. The river is on the east side. Look at the map. Follow the signs. We are here. Savol: Where are we on the map? Which way is north? Joy: at the top, at the bottom, on the left, on the right.",
+      "forms": {
+        "positive": "The hotel is in the north. Follow the signs.",
+        "negative": "It isn't on the map.",
+        "question": "Where are we on the map? Which way is north?"
+      },
+      "examples": [
+        {
+          "en": "The hotel is in the north of the city.",
+          "uz": "Mehmonxona shahar shimolida."
+        },
+        {
+          "en": "We are here on the map.",
+          "uz": "Biz xaritada shu yerdamiz."
+        },
+        {
+          "en": "Follow the signs to the beach.",
+          "uz": "Plyajga belgilarga ergashing."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "The hotel is at north.",
+          "correct": "The hotel is in the north.",
+          "note_uz": "in the north."
+        },
+        {
+          "incorrect": "We are in the map.",
+          "correct": "We are on the map.",
+          "note_uz": "on the map."
+        },
+        {
+          "incorrect": "Follow the sign to.",
+          "correct": "Follow the signs to ...",
+          "note_uz": "signs."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "north / in / hotel / the / is / the",
+          "answer": "The hotel is in the north."
+        },
+        {
+          "prompt": "map / on / are / we / the / here",
+          "answer": "We are here on the map."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Where is the hotel? B: It's in the east of the town, near the lake. A: Is it far from the station? B: About three kilometres. A: Then I'll take a taxi.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A2_audio_p04_a.zip",
+      "file": "A2_U17_L04_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Hotel?",
+        "options": [
+          "North",
+          "West",
+          "East",
+          "South"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "east."
+      },
+      {
+        "q": "Near?",
+        "options": [
+          "Park",
+          "Bank",
+          "School",
+          "Lake"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "lake."
+      },
+      {
+        "q": "Distance?",
+        "options": [
+          "3 km",
+          "30 km",
+          "13 km",
+          "300 m"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "three."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "The hotel is in the north of the city.",
+        "uz": "Mehmonxona shahar shimolida."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Where are we on the map, Liv?",
+      "Where are we on the map?",
+      "It's in the north."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "Where are they?",
+        "model_answer": "South of the forest."
+      },
+      {
+        "q": "How far is the village?",
+        "model_answer": "Six kilometres."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: read maps and describe locations"
+  },
+  "reading": {
+    "title": "Reading a Map",
+    "text_en": "To read a map, first find where you are. Then find north on the map. Look at the scale to see the distance. Maps use symbols for hospitals, stations and parks. Always take a map or a phone, and follow the signs on the road. If you are lost, do not worry and stop in a safe place. Look at the map again and ask a friendly person for help. Walk slowly and check the map often. A good map can make your trip easy and fun.",
+    "text_uz": "Xaritani o'qish uchun avval qayerdaligingizni toping. Keyin xaritada shimolni toping. Masofani ko'rish uchun masshtabga qarang. Xaritalarda kasalxona, vokzal va parklar uchun belgilar ishlatiladi. Doim xarita yoki telefon olib yuring va yo'ldagi belgilarga ergashing. Agar yo'lni adashsangiz, xavotir olmang va xavfsiz joyda to'xtang. Xaritaga yana qarang va mehribon odamdan yordam so'rang. Sekin yuring va xaritani tez-tez tekshiring. Yaxshi xarita sayohatingizni oson va qiziqarli qilishi mumkin.",
+    "key_vocabulary": [
+      "symbols",
+      "hospitals",
+      "scale"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Reading a map."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What should you find first?",
+        "answer": "Where you are."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What shows distance?",
+        "answer": "The scale."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A2_reading_v2_p08.zip",
+      "file": "A2_U17_L04_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Describe the position of 5 places in your town using north, south, east, west.",
+    "model_answer": "The station is in the north. The park is in the south. The market is in the east. The school is in the west. My house is in the centre, near the library. The river is on the east side.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "The hotel is at north.",
+      "We are in the map."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A2_U17_L04_MC1",
+        "q": "The hotel is ___ the north.",
+        "options": [
+          "to",
+          "at",
+          "in",
+          "on"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "in."
+      },
+      {
+        "id": "A2_U17_L04_MC2",
+        "q": "We are ___ the map.",
+        "options": [
+          "by",
+          "at",
+          "in",
+          "on"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "on."
+      },
+      {
+        "id": "A2_U17_L04_MC3",
+        "q": "Follow the ___.",
+        "options": [
+          "signs",
+          "sign",
+          "signing",
+          "signed"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "signs."
+      },
+      {
+        "id": "A2_U17_L04_MC4",
+        "q": "It's two ___ away.",
+        "options": [
+          "kilometering",
+          "kilometres",
+          "kilometre",
+          "kilometer's"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "kilometres."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A2_U17_L04_FB1",
+        "sentence": "It's ____ the north.",
+        "answer": "in",
+        "explanation_uz": "in."
+      },
+      {
+        "id": "A2_U17_L04_FB2",
+        "sentence": "Look ____ the map.",
+        "answer": "at",
+        "explanation_uz": "at."
+      },
+      {
+        "id": "A2_U17_L04_FB3",
+        "sentence": "Follow the ____.",
+        "answer": "signs",
+        "explanation_uz": "signs."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A2_U17_L04_SB1",
+        "words": [
+          "The",
+          "hotel",
+          "is",
+          "in",
+          "the",
+          "north",
+          "."
+        ],
+        "answer": "The hotel is in the north.",
+        "explanation_uz": "in the north"
+      },
+      {
+        "id": "A2_U17_L04_SB2",
+        "words": [
+          "Where",
+          "are",
+          "we",
+          "on",
+          "the",
+          "map",
+          "?"
+        ],
+        "answer": "Where are we on the map?",
+        "explanation_uz": "on the map"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A2_U17_L04_TR1",
+        "direction": "en-uz",
+        "source": "Which way is north?",
+        "answer": "Shimol qaysi tomon?"
+      },
+      {
+        "id": "A2_U17_L04_TR2",
+        "direction": "uz-en",
+        "source": "Belgilarga ergashing.",
+        "answer": "Follow the signs."
+      }
+    ],
+    "listening_task": {
+      "id": "A2_U17_L04_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "A2_U17_L04_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "A2_U17_L04_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "The station is in the north."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A2_U17_L04_RP1",
+      "scenario": "Hike",
+      "ai_role": "Hiker",
+      "learner_role": "You",
+      "goal": "Read a map",
+      "useful_expressions": [
+        "We're here",
+        "It's in the ...",
+        "Which way is ...?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "located 3 places",
+        "used compass words"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A2_U17_L04_RP2",
+      "scenario": "Plan",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Plan a route",
+      "useful_expressions": [
+        "Follow the signs",
+        "Keep the river on ...",
+        "It's ... km away"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "gave route",
+        "gave distance"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "map",
+      "north",
+      "south",
+      "east",
+      "west",
+      "sign",
+      "landmark",
+      "scale",
+      "distance",
+      "kilometre",
+      "direction",
+      "compass"
+    ],
+    "main_grammar": "map reading language.",
+    "useful_expressions": [
+      "Where are we on the map?",
+      "It's in the north.",
+      "Follow the signs."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

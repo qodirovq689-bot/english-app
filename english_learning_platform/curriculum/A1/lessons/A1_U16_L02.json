@@ -1,0 +1,721 @@
+{
+  "lesson_id": "A1_U16_L02",
+  "level": "A1",
+  "unit_id": "A1_U16",
+  "lesson_number": 2,
+  "title_en": "My Favourite Season",
+  "title_uz": "Mening sevimli faslim",
+  "duration_minutes": 12,
+  "topic": "Seasons",
+  "learning_objectives": [
+    {
+      "en": "Name the four seasons",
+      "uz": "To'rt faslni nomlash"
+    },
+    {
+      "en": "Say what the weather is like in each season",
+      "uz": "Har faslda ob-havo qanday ekanini aytish"
+    },
+    {
+      "en": "Say your favourite season and why",
+      "uz": "Sevimli faslingiz va sababini aytish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U16_L01"
+  ],
+  "communication_outcome": "You can talk about seasons and say which one you like.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U16_L02_V01",
+      "en": "spring",
+      "ipa": "/sprɪŋ/",
+      "pronunciation_uz": "spring",
+      "uz": "bahor",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Seasons",
+      "example_en": "Flowers grow in spring.",
+      "example_uz": "Bahorda gullar o'sadi.",
+      "collocations": "in spring",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L02_V02",
+      "en": "summer",
+      "ipa": "/ˈsʌmə/",
+      "pronunciation_uz": "same",
+      "uz": "yoz",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Seasons",
+      "example_en": "It's hot in summer.",
+      "example_uz": "Yozda issiq.",
+      "collocations": "in summer",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L02_V03",
+      "en": "autumn",
+      "ipa": "/ˈɔːtəm/",
+      "pronunciation_uz": "ootem",
+      "uz": "kuz",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Seasons",
+      "example_en": "Leaves fall in autumn.",
+      "example_uz": "Kuzda barglar to'kiladi.",
+      "collocations": "in autumn",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L02_V04",
+      "en": "winter",
+      "ipa": "/ˈwɪntə/",
+      "pronunciation_uz": "vinte",
+      "uz": "qish",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Seasons",
+      "example_en": "It snows in winter.",
+      "example_uz": "Qishda qor yog'adi.",
+      "collocations": "in winter",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L02_V05",
+      "en": "season",
+      "ipa": "/ˈsiːzn/",
+      "pronunciation_uz": "siizn",
+      "uz": "fasl",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Seasons",
+      "example_en": "Which season do you like?",
+      "example_uz": "Qaysi faslni yoqtirasiz?",
+      "collocations": "four seasons",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L02_V06",
+      "en": "favourite",
+      "ipa": "/ˈfeɪvərɪt/",
+      "pronunciation_uz": "feyverit",
+      "uz": "sevimli",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Seasons",
+      "example_en": "Summer is my favourite season.",
+      "example_uz": "Yoz mening sevimli faslim.",
+      "collocations": "favourite colour",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L02_V07",
+      "en": "flower",
+      "ipa": "/ˈflaʊə/",
+      "pronunciation_uz": "flaue",
+      "uz": "gul",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Seasons",
+      "example_en": "The flowers are beautiful.",
+      "example_uz": "Gullar chiroyli.",
+      "collocations": "a red flower",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L02_V08",
+      "en": "leaf",
+      "ipa": "/liːf/",
+      "pronunciation_uz": "liif",
+      "uz": "barg",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Seasons",
+      "example_en": "The leaf is yellow.",
+      "example_uz": "Barg sariq.",
+      "collocations": "fall leaves",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L02_V09",
+      "en": "rain",
+      "ipa": "/reɪn/",
+      "pronunciation_uz": "reyn",
+      "uz": "yomg'ir",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Seasons",
+      "example_en": "I like the rain.",
+      "example_uz": "Menga yomg'ir yoqadi.",
+      "collocations": "heavy rain",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L02_V10",
+      "en": "holiday",
+      "ipa": "/ˈhɒlədeɪ/",
+      "pronunciation_uz": "holidey",
+      "uz": "ta'til",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Seasons",
+      "example_en": "We have a holiday in summer.",
+      "example_uz": "Yozda ta'tilimiz bor.",
+      "collocations": "on holiday",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A teacher asks students about their favourite seasons.",
+    "context_uz": "O'qituvchi o'quvchilardan sevimli fasllarini so'ramoqda.",
+    "speakers": [
+      {
+        "name": "Teacher",
+        "role": "teacher"
+      },
+      {
+        "name": "Hilola",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Teacher",
+        "en": "Hilola, what's your favourite season?",
+        "uz": "Hilola, sevimli faslingiz qaysi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Hilola",
+        "en": "My favourite season is spring.",
+        "uz": "Mening sevimli faslim - bahor."
+      },
+      {
+        "line": 3,
+        "speaker": "Teacher",
+        "en": "Why do you like it?",
+        "uz": "Nega uni yoqtirasan?"
+      },
+      {
+        "line": 4,
+        "speaker": "Hilola",
+        "en": "Because it's warm and the flowers are beautiful.",
+        "uz": "Chunki iliq va gullar chiroyli."
+      },
+      {
+        "line": 5,
+        "speaker": "Teacher",
+        "en": "Do you like winter?",
+        "uz": "Qishni yoqtirasanmi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Hilola",
+        "en": "No, I don't. It's too cold for me.",
+        "uz": "Yo'q. Men uchun juda sovuq."
+      }
+    ],
+    "key_expressions": [
+      "What's your favourite season?",
+      "Why do you like it?",
+      "It's too cold."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is Hilola's favourite season?",
+        "answer": "Spring."
+      },
+      {
+        "q": "Why does she like it?",
+        "answer": "It's warm and the flowers are beautiful."
+      },
+      {
+        "q": "Does she like winter?",
+        "answer": "No, she doesn't."
+      }
+    ],
+    "shadowing_task": "Say: My favourite season is spring."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G122",
+      "pattern": "in + season (in spring). My favourite season is ... because it's ...",
+      "explanation_uz": "Fasllar bilan 'in': in spring, in summer, in autumn, in winter. Savol: What's your favourite season? Javob: My favourite season is spring. Sabab: because it's warm. Ob-havo: It's hot in summer. It's cold in winter. Fasl nomlari kichik harf bilan yoziladi: spring, summer, autumn, winter. 'too + sifat' - juda ko'p: too cold (juda sovuq).",
+      "forms": {
+        "positive": "I like spring because it's warm.",
+        "negative": "I don't like winter. It's too cold.",
+        "question": "What's your favourite season? Why do you like it?"
+      },
+      "examples": [
+        {
+          "en": "It's hot in summer.",
+          "uz": "Yozda issiq."
+        },
+        {
+          "en": "I like autumn.",
+          "uz": "Menga kuz yoqadi."
+        },
+        {
+          "en": "It's too cold in winter.",
+          "uz": "Qishda juda sovuq."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "on summer",
+          "correct": "in summer",
+          "note_uz": "fasl bilan in."
+        },
+        {
+          "incorrect": "My favourite season are spring.",
+          "correct": "My favourite season is spring.",
+          "note_uz": "season - is."
+        },
+        {
+          "incorrect": "It is too much cold.",
+          "correct": "It is too cold.",
+          "note_uz": "too + sifat."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "it / hot / in / summer",
+          "answer": "It's hot in summer."
+        },
+        {
+          "prompt": "my / favourite / season / spring",
+          "answer": "My favourite season is spring."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Which season do you like? B: I like autumn. A: Why? B: Because it's cool and the leaves are yellow. A: I don't like autumn. It's rainy. B: I love the rain.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U16_L02_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What season does B like?",
+        "options": [
+          "Winter",
+          "Summer",
+          "Autumn",
+          "Spring"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "autumn."
+      },
+      {
+        "q": "Why does B like it?",
+        "options": [
+          "It's hot",
+          "It's snowy",
+          "It's sunny",
+          "It's cool and leaves are yellow"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "cool, yellow leaves."
+      },
+      {
+        "q": "Why doesn't A like autumn?",
+        "options": [
+          "It's rainy",
+          "It's cold",
+          "It's short",
+          "It's hot"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "It's rainy."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "cool",
+        "uz": "salqin"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "What's your favourite season?",
+      "I like summer.",
+      "It's hot in summer.",
+      "The flowers are beautiful.",
+      "It's too cold."
+    ],
+    "pronunciation_focus": "'autumn' - OO-tem, n o'qilmaydi. 'winter' - VIN-te. 'season' - SII-zn.",
+    "question_answer": [
+      {
+        "q": "What's your favourite season?",
+        "model_answer": "Summer."
+      },
+      {
+        "q": "Why?",
+        "model_answer": "Because it's hot and sunny."
+      }
+    ],
+    "sentence_construction": [
+      "Say the weather in all 4 seasons.",
+      "Say your favourite season and why."
+    ],
+    "short_monologue": "Describe your favourite season (6 sentences).",
+    "ai_tutor_conversation": "The AI tutor asks about seasons. Say which you like and why."
+  },
+  "reading": {
+    "title": "Four Seasons",
+    "text_en": "There are four seasons in Uzbekistan. Spring is warm and the flowers come out. Summer is very hot and sunny. Autumn is cool and the leaves are yellow. Winter is cold and sometimes it is snowy. My favourite season is spring because the weather is perfect.",
+    "text_uz": "O'zbekistonda to'rt fasl bor. Bahor iliq va gullar ochiladi. Yoz juda issiq va quyoshli. Kuz salqin va barglar sariq. Qish sovuq va ba'zan qorli. Mening sevimli faslim - bahor, chunki ob-havo mukammal.",
+    "key_vocabulary": [
+      "Uzbekistan",
+      "perfect",
+      "come out"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Four seasons in Uzbekistan."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What is summer like?",
+        "answer": "Very hot and sunny."
+      },
+      {
+        "q": "What colour are the leaves in autumn?",
+        "answer": "Yellow."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Why is spring the writer's favourite?",
+        "answer": "The weather is perfect."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U16_L02_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Sevimli faslingiz haqida 6 gap yozing.",
+    "model_answer": "My favourite season is summer. It's hot and sunny. I swim in the river. I go on holiday. I don't like winter because it's too cold. I like warm weather.",
+    "assessment_criteria": [
+      "Uses in + season",
+      "Gives a reason"
+    ],
+    "common_mistakes": [
+      "on summer",
+      "are spring"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U16_L02_MC1",
+        "q": "It's hot ___ summer.",
+        "options": [
+          "on",
+          "by",
+          "in",
+          "at"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "in summer."
+      },
+      {
+        "id": "A1_U16_L02_MC2",
+        "q": "My favourite season ___ spring.",
+        "options": [
+          "be",
+          "am",
+          "are",
+          "is"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "is."
+      },
+      {
+        "id": "A1_U16_L02_MC3",
+        "q": "I like it ___ it's warm.",
+        "options": [
+          "because",
+          "but",
+          "so",
+          "then"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "because."
+      },
+      {
+        "id": "A1_U16_L02_MC4",
+        "q": "It's ___ cold for me.",
+        "options": [
+          "very much",
+          "too",
+          "enough",
+          "many"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "too cold."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U16_L02_FB1",
+        "sentence": "It's cold ____ winter.",
+        "answer": "in",
+        "explanation_uz": "in winter."
+      },
+      {
+        "id": "A1_U16_L02_FB2",
+        "sentence": "My favourite ____ is spring.",
+        "answer": "season",
+        "explanation_uz": "season."
+      },
+      {
+        "id": "A1_U16_L02_FB3",
+        "sentence": "It's ____ cold. (haddan tashqari)",
+        "answer": "too",
+        "explanation_uz": "too."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U16_L02_SB1",
+        "words": [
+          "It",
+          "is",
+          "hot",
+          "in",
+          "summer",
+          "."
+        ],
+        "answer": "It is hot in summer.",
+        "explanation_uz": "in summer."
+      },
+      {
+        "id": "A1_U16_L02_SB2",
+        "words": [
+          "My",
+          "favourite",
+          "season",
+          "is",
+          "spring",
+          "."
+        ],
+        "answer": "My favourite season is spring.",
+        "explanation_uz": "My favourite season is ..."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U16_L02_TR1",
+        "direction": "en-uz",
+        "source": "I like spring.",
+        "answer": "Menga bahor yoqadi."
+      },
+      {
+        "id": "A1_U16_L02_TR2",
+        "direction": "uz-en",
+        "source": "Qishda sovuq.",
+        "answer": "It's cold in winter."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U16_L02_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va fasl va ob-havoni toping."
+    },
+    "speaking_task": {
+      "id": "A1_U16_L02_ST1",
+      "instruction_uz": "Sevimli faslingiz haqida ayting."
+    },
+    "writing_task": {
+      "id": "A1_U16_L02_WT1",
+      "instruction_uz": "Sevimli faslingiz haqida yozing.",
+      "model_answer": "My favourite season is spring. It's warm. The flowers are beautiful."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U16_L02_RP1",
+      "scenario": "Class",
+      "ai_role": "Teacher",
+      "learner_role": "You",
+      "goal": "Say your favourite season",
+      "useful_expressions": [
+        "My favourite season is ...",
+        "I like it because ...",
+        "It's ... in ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "said season",
+        "gave reason"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U16_L02_RP2",
+      "scenario": "Friend",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Compare seasons",
+      "useful_expressions": [
+        "I like ... but you like ...",
+        "It's ... in ...",
+        "Why?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "compared 2",
+        "used because"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter",
+      "season",
+      "favourite",
+      "flower",
+      "leaf",
+      "rain",
+      "holiday"
+    ],
+    "main_grammar": "in + season. My favourite season is ... because ...",
+    "useful_expressions": [
+      "I like spring.",
+      "It's hot in summer.",
+      "My favourite season is autumn."
+    ],
+    "checklist": [
+      "I can name 4 seasons",
+      "I use in + season",
+      "I can give a reason"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write about each season.",
+    "Ask 3 friends their favourite season."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

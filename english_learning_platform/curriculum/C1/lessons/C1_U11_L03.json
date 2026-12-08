@@ -1,0 +1,760 @@
+{
+  "lesson_id": "C1_U11_L03",
+  "level": "C1",
+  "unit_id": "C1_U11",
+  "lesson_number": 3,
+  "title_en": "Ellipsis in Clauses",
+  "title_uz": "Gap ichida ellipsis",
+  "duration_minutes": 12,
+  "topic": "ellipsis in comparisons and infinitive clauses",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: ellipsis in comparisons and infinitive clauses",
+      "uz": "Grammatikani qo'llash: ellipsis in comparisons and infinitive clauses"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U11_L02"
+  ],
+  "communication_outcome": "You can talk and write about: ellipsis in comparisons and infinitive clauses.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U11_L03_V01",
+      "en": "comparison",
+      "ipa": "/kəmˈpærɪsn/",
+      "pronunciation_uz": "kemparisn",
+      "uz": "taqqoslash",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "ellipsis in comparisons and infinitive clauses",
+      "example_en": "Make a comparison.",
+      "example_uz": "Taqqoslash qilmoq.",
+      "collocations": "in comparison",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L03_V02",
+      "en": "than",
+      "ipa": "/ðæn/",
+      "pronunciation_uz": "den",
+      "uz": "dan ko'ra",
+      "part_of_speech": "conjunction",
+      "level": "C1",
+      "topic": "ellipsis in comparisons and infinitive clauses",
+      "example_en": "Taller than me.",
+      "example_uz": "Mendan balandroq.",
+      "collocations": "more than",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L03_V03",
+      "en": "infinitive",
+      "ipa": "/ɪnˈfɪnətɪv/",
+      "pronunciation_uz": "infinitiv",
+      "uz": "infinitiv",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "ellipsis in comparisons and infinitive clauses",
+      "example_en": "The to-infinitive.",
+      "example_uz": "To-infinitiv.",
+      "collocations": "bare infinitive",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L03_V04",
+      "en": "reluctant",
+      "ipa": "/rɪˈlʌktənt/",
+      "pronunciation_uz": "rilaktent",
+      "uz": "istamaydigan",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "ellipsis in comparisons and infinitive clauses",
+      "example_en": "Reluctant to help.",
+      "example_uz": "Yordam berishni istamaydigan.",
+      "collocations": "reluctant to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L03_V05",
+      "en": "willing",
+      "ipa": "/ˈwɪlɪŋ/",
+      "pronunciation_uz": "viling",
+      "uz": "tayyor",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "ellipsis in comparisons and infinitive clauses",
+      "example_en": "Willing to try.",
+      "example_uz": "Urinishga tayyor.",
+      "collocations": "willing to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L03_V06",
+      "en": "obliged",
+      "ipa": "/əˈblaɪdʒd/",
+      "pronunciation_uz": "eblaydjd",
+      "uz": "majbur",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "ellipsis in comparisons and infinitive clauses",
+      "example_en": "Obliged to go.",
+      "example_uz": "Borishga majbur.",
+      "collocations": "feel obliged",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L03_V07",
+      "en": "decline",
+      "ipa": "/dɪˈklaɪn/",
+      "pronunciation_uz": "diklayn",
+      "uz": "rad etmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "ellipsis in comparisons and infinitive clauses",
+      "example_en": "Decline an offer.",
+      "example_uz": "Taklifni rad etmoq.",
+      "collocations": "politely decline",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L03_V08",
+      "en": "manage",
+      "ipa": "/ˈmænɪdʒ/",
+      "pronunciation_uz": "menij",
+      "uz": "eplamoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "ellipsis in comparisons and infinitive clauses",
+      "example_en": "Manage to finish.",
+      "example_uz": "Tugatishga ulgurmoq.",
+      "collocations": "manage to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L03_V09",
+      "en": "intend",
+      "ipa": "/ɪnˈtend/",
+      "pronunciation_uz": "intend",
+      "uz": "niyat qilmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "ellipsis in comparisons and infinitive clauses",
+      "example_en": "Intend to go.",
+      "example_uz": "Borishni niyat qilmoq.",
+      "collocations": "fully intend",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L03_V10",
+      "en": "urge",
+      "ipa": "/ɜːdʒ/",
+      "pronunciation_uz": "eej",
+      "uz": "undamoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "ellipsis in comparisons and infinitive clauses",
+      "example_en": "Urge him to act.",
+      "example_uz": "Uni harakat qilishga undamoq.",
+      "collocations": "urge caution",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L03_V11",
+      "en": "expectation",
+      "ipa": "/ˌekspekˈteɪʃn/",
+      "pronunciation_uz": "ekspekteyshn",
+      "uz": "kutish",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "ellipsis in comparisons and infinitive clauses",
+      "example_en": "Meet expectations.",
+      "example_uz": "Kutishlarni oqlamoq.",
+      "collocations": "high expectation",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L03_V12",
+      "en": "opportunity",
+      "ipa": "/ˌɒpəˈtjuːnəti/",
+      "pronunciation_uz": "opetyuuniti",
+      "uz": "imkoniyat",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "ellipsis in comparisons and infinitive clauses",
+      "example_en": "A rare opportunity.",
+      "example_uz": "Kamdan-kam imkoniyat.",
+      "collocations": "miss the opportunity",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two friends discuss an invitation they cannot accept.",
+    "context_uz": "Ikki do'st qabul qila olmaydigan taklifni muhokama qiladi.",
+    "speakers": [
+      {
+        "name": "Gina",
+        "role": "friend"
+      },
+      {
+        "name": "Tom",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Gina",
+        "en": "Are you going to the conference?",
+        "uz": "Konferensiyaga borasanmi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Tom",
+        "en": "I'd love to, but I can't. My boss asked me to, and I declined.",
+        "uz": "Borishni istardim, lekin bora olmayman. Boshlig'im so'radi, men rad etdim."
+      },
+      {
+        "line": 3,
+        "speaker": "Gina",
+        "en": "Did you want to?",
+        "uz": "Xohlading-mi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Tom",
+        "en": "I did, but I didn't have the time. You're far more organised than I am.",
+        "uz": "Xohlagandim, lekin vaqtim bo'lmadi. Sen mendan ancha tartiblisan."
+      },
+      {
+        "line": 5,
+        "speaker": "Gina",
+        "en": "Hardly. I just manage to, somehow.",
+        "uz": "Unchalik emas. Men qandaydir eplab ulgurib turaman."
+      },
+      {
+        "line": 6,
+        "speaker": "Tom",
+        "en": "Next time I intend to, I promise.",
+        "uz": "Keyingi safar borishni niyat qilaman, va'da beraman."
+      }
+    ],
+    "key_expressions": [
+      "Are you going to the conference?",
+      "Did you want to?",
+      "Hardly. I just manage to, somehow."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Why can't Tom go?",
+        "answer": "No time."
+      },
+      {
+        "q": "Who is more organised?",
+        "answer": "Gina."
+      },
+      {
+        "q": "What does Tom promise?",
+        "answer": "To go next time."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G627",
+      "pattern": "ellipsis in comparisons (taller than I am / than me), and with to-infinitives (I'd love to [come], She asked me to [help] but I didn't want to)",
+      "explanation_uz": "He is taller than I [am]. To-infinitive: I'd love to. She asked me to, but I didn't want to. Taqqoslashda than I am (rasmiy), than me (norasmiy). Tushirishda to saqlanadi.",
+      "forms": {
+        "positive": "She runs faster than I do.",
+        "negative": "I didn't want to, but I had to.",
+        "question": "Would you like to?"
+      },
+      "examples": [
+        {
+          "en": "She runs faster than I do.",
+          "uz": "U mendan tezroq yuguradi."
+        },
+        {
+          "en": "I'd love to come, but I can't.",
+          "uz": "Kelishni istardim, lekin kela olmayman."
+        },
+        {
+          "en": "He didn't want to leave, but he had to.",
+          "uz": "U ketishni xohlamadi, lekin ketishga majbur edi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I'd love to come to.",
+          "correct": "I'd love to.",
+          "note_uz": "takror."
+        },
+        {
+          "incorrect": "He is taller than I am tall.",
+          "correct": "He is taller than I am.",
+          "note_uz": "tall."
+        },
+        {
+          "incorrect": "I didn't want, but I had.",
+          "correct": "I didn't want to, but I had to.",
+          "note_uz": "to."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "love / I'd / to",
+          "answer": "i'd love to"
+        },
+        {
+          "prompt": "than / she / faster / runs / do / I",
+          "answer": "she runs faster than i do"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "I'd love to, but I can't. My boss asked me to, and I declined. I did, but I didn't have the time. You're far more organised than I am. Next time I intend to, I promise.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p03_a.zip",
+      "file": "C1_U11_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Tom can't?",
+        "options": [
+          "Read",
+          "Go",
+          "Eat",
+          "Sleep"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "go."
+      },
+      {
+        "q": "Reason?",
+        "options": [
+          "Boss",
+          "No money",
+          "No time",
+          "Illness"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "time."
+      },
+      {
+        "q": "More organised?",
+        "options": [
+          "Boss",
+          "Tom",
+          "None",
+          "Gina"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Gina."
+      },
+      {
+        "q": "Promise?",
+        "options": [
+          "Next time",
+          "Soon",
+          "Never",
+          "Today"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "next time."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "She runs faster than I do.",
+        "uz": "U mendan tezroq yuguradi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Are you going to the conference?",
+      "I'd love to.",
+      "I didn't want to, but ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "Why can't Tom go?",
+        "model_answer": "No time."
+      },
+      {
+        "q": "Who is more organised?",
+        "model_answer": "Gina."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: decline with ellipsis"
+  },
+  "reading": {
+    "title": "Trimming Clauses",
+    "text_en": "English often leaves out whole predicates after to, as in I'd love to or she asked me to, but I didn't want to. The word to remains as a marker that the infinitive phrase has been dropped. In comparisons, the clause after than or as can be reduced to a subject and an auxiliary, as in she runs faster than I do. Formal English prefers than I am, while informal speech often uses than me. Likewise, in a sentence like he finished the report before she did, the final verb is understood without being repeated. Such economy keeps speech natural and avoids heavy repetition. Learners should nevertheless make sure that the omitted material is always recoverable from the context, or the listener may be left confused.",
+    "text_uz": "Ingliz tili ko'pincha to dan keyin butun predikatni tushiradi: I'd love to yoki she asked me to, but I didn't want to. To so'zi infinitiv iborasi tushirilganini bildiruvchi belgi sifatida qoladi. Taqqoslashda than yoki as dan keyingi gap ega va yordamchi fe'lgacha qisqarishi mumkin: she runs faster than I do. Rasmiy ingliz tili than I am ni afzal ko'radi, norasmiy nutq esa ko'pincha than me ni. Xuddi shunday, he finished the report before she did kabi gapda oxirgi fe'l takrorlanmasdan tushuniladi. Bunday tejamkorlik nutqni tabiiy saqlaydi va og'ir takrorlarning oldini oladi. Biroq o'rganuvchilar tushirilgan qism doim kontekstdan tiklanishiga ishonch hosil qilishi kerak, aks holda tinglovchi sarosimada qolishi mumkin.",
+    "key_vocabulary": [
+      "predicate",
+      "marker",
+      "reduced"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Trimming clauses."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What remains after dropping an infinitive?",
+        "answer": "The word to."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What does formal English prefer?",
+        "answer": "Than I am."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p07.zip",
+      "file": "C1_U11_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 5 sentences using ellipsis after to and in comparisons.",
+    "model_answer": "I'd love to. She asked me to, but I refused. He is taller than I am. She runs faster than I do. I didn't want to, but I had to.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "I'd love to come to.",
+      "He is taller than I am tall."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U11_L03_MC1",
+        "q": "I'd love ___.",
+        "options": [
+          "going",
+          "to",
+          "to go to",
+          "it"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "to."
+      },
+      {
+        "id": "C1_U11_L03_MC2",
+        "q": "He is taller than I ___.",
+        "options": [
+          "is",
+          "do tall",
+          "am",
+          "am tall"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "than I am."
+      },
+      {
+        "id": "C1_U11_L03_MC3",
+        "q": "She runs faster than I ___.",
+        "options": [
+          "did run",
+          "does to",
+          "am run",
+          "do"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "do."
+      },
+      {
+        "id": "C1_U11_L03_MC4",
+        "q": "I had ___, so I went.",
+        "options": [
+          "to",
+          "going",
+          "to go it",
+          "go"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "had to."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U11_L03_FB1",
+        "sentence": "I'd love ____. (to)",
+        "answer": "to",
+        "explanation_uz": "to."
+      },
+      {
+        "id": "C1_U11_L03_FB2",
+        "sentence": "He is taller than I ____. (am)",
+        "answer": "am",
+        "explanation_uz": "am."
+      },
+      {
+        "id": "C1_U11_L03_FB3",
+        "sentence": "She runs faster than I ____. (do)",
+        "answer": "do",
+        "explanation_uz": "do."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U11_L03_SB1",
+        "words": [
+          "I",
+          "would",
+          "love",
+          "to",
+          "."
+        ],
+        "answer": "I would love to.",
+        "explanation_uz": "to-ellipsis"
+      },
+      {
+        "id": "C1_U11_L03_SB2",
+        "words": [
+          "He",
+          "is",
+          "taller",
+          "than",
+          "I",
+          "am",
+          "."
+        ],
+        "answer": "He is taller than I am.",
+        "explanation_uz": "comparison"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U11_L03_TR1",
+        "direction": "en-uz",
+        "source": "I'd love to come, but I can't.",
+        "answer": "Kelishni istardim, lekin kela olmayman."
+      },
+      {
+        "id": "C1_U11_L03_TR2",
+        "direction": "uz-en",
+        "source": "U mendan tezroq yuguradi.",
+        "answer": "She runs faster than I do."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U11_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U11_L03_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U11_L03_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "I'd love to."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U11_L03_RP1",
+      "scenario": "Invitation",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Decline an invitation",
+      "useful_expressions": [
+        "I'd love to",
+        "I'm afraid I can't",
+        "I didn't want to"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "friendly"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U11_L03_RP2",
+      "scenario": "Invitation",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "next time",
+        "I understand",
+        "more than I do"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "warm"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "comparison",
+      "than",
+      "infinitive",
+      "reluctant",
+      "willing",
+      "obliged",
+      "decline",
+      "manage",
+      "intend",
+      "urge",
+      "expectation",
+      "opportunity"
+    ],
+    "main_grammar": "ellipsis with to and in comparisons.",
+    "useful_expressions": [
+      "I'd love to.",
+      "I didn't want to, but ...",
+      "taller than I am"
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

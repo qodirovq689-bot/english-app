@@ -1,0 +1,748 @@
+{
+  "lesson_id": "A2_U10_L06",
+  "level": "A2",
+  "unit_id": "A2_U10",
+  "lesson_number": 6,
+  "title_en": "Who Does the Housework?",
+  "title_uz": "Uy ishlarini kim qiladi?",
+  "duration_minutes": 12,
+  "topic": "Household chores",
+  "learning_objectives": [
+    {
+      "en": "Review and use: household chores",
+      "uz": "Takrorlash va qo'llash: household chores"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your A1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "A2_U10_L05"
+  ],
+  "communication_outcome": "You can handle a real-life situation: household chores.",
+  "vocabulary": [
+    {
+      "vocab_id": "A2_U10_L06_V01",
+      "en": "housework",
+      "ipa": "/ˈhaʊswɜːk/",
+      "pronunciation_uz": "haus-vork",
+      "uz": "uy ishlari",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Household chores",
+      "example_en": "I hate housework.",
+      "example_uz": "Uy ishlaridan nafratlanaman.",
+      "collocations": "do the housework",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U10_L06_V02",
+      "en": "washing-up",
+      "ipa": "/ˌwɒʃɪŋ ˈʌp/",
+      "pronunciation_uz": "woshing ap",
+      "uz": "idish yuvish",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Household chores",
+      "example_en": "I do the washing-up.",
+      "example_uz": "Idish yuvaman.",
+      "collocations": "do the washing-up",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U10_L06_V03",
+      "en": "laundry",
+      "ipa": "/ˈlɔːndri/",
+      "pronunciation_uz": "loondri",
+      "uz": "kir yuvish",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Household chores",
+      "example_en": "She does the laundry.",
+      "example_uz": "U kir yuvadi.",
+      "collocations": "do the laundry",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U10_L06_V04",
+      "en": "rubbish",
+      "ipa": "/ˈrʌbɪʃ/",
+      "pronunciation_uz": "rabish",
+      "uz": "axlat",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Household chores",
+      "example_en": "Take out the rubbish.",
+      "example_uz": "Axlatni chiqaring.",
+      "collocations": "take out the rubbish",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U10_L06_V05",
+      "en": "vacuum",
+      "ipa": "/ˈvækjuːm/",
+      "pronunciation_uz": "vekyum",
+      "uz": "changyutgich bilan tozalamoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Household chores",
+      "example_en": "I vacuum the carpet.",
+      "example_uz": "Gilamni changyutgich bilan tozalayman.",
+      "collocations": "vacuum the floor",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U10_L06_V06",
+      "en": "dust",
+      "ipa": "/dʌst/",
+      "pronunciation_uz": "dast",
+      "uz": "chang artmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Household chores",
+      "example_en": "I dust the shelves.",
+      "example_uz": "Javonlarning changini artaman.",
+      "collocations": "dust the furniture",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U10_L06_V07",
+      "en": "iron",
+      "ipa": "/ˈaɪən/",
+      "pronunciation_uz": "ayen",
+      "uz": "dazmollamoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Household chores",
+      "example_en": "He irons his shirts.",
+      "example_uz": "U ko'ylaklarini dazmollaydi.",
+      "collocations": "iron clothes",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U10_L06_V08",
+      "en": "sweep",
+      "ipa": "/swiːp/",
+      "pronunciation_uz": "swiip",
+      "uz": "supurmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Household chores",
+      "example_en": "I sweep the floor.",
+      "example_uz": "Polni supuraman.",
+      "collocations": "sweep the floor",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U10_L06_V09",
+      "en": "tidy",
+      "ipa": "/ˈtaɪdi/",
+      "pronunciation_uz": "taydi",
+      "uz": "tartibga keltirmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Household chores",
+      "example_en": "Tidy your room.",
+      "example_uz": "Xonangni tartibga keltir.",
+      "collocations": "tidy up",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U10_L06_V10",
+      "en": "make the bed",
+      "ipa": "/meɪk ðə bed/",
+      "pronunciation_uz": "meyk dhe bed",
+      "uz": "karavot yig'ishtirmoq",
+      "part_of_speech": "phrase",
+      "level": "A2",
+      "topic": "Household chores",
+      "example_en": "I make the bed every day.",
+      "example_uz": "Har kuni karavot yig'ishtiraman.",
+      "collocations": "make the bed",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U10_L06_V11",
+      "en": "share",
+      "ipa": "/ʃeə/",
+      "pronunciation_uz": "shee",
+      "uz": "bo'lishmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Household chores",
+      "example_en": "We share the housework.",
+      "example_uz": "Biz uy ishlarini bo'lishamiz.",
+      "collocations": "share the work",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U10_L06_V12",
+      "en": "chore",
+      "ipa": "/tʃɔː/",
+      "pronunciation_uz": "choo",
+      "uz": "uy vazifasi",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Household chores",
+      "example_en": "Washing-up is my chore.",
+      "example_uz": "Idish yuvish mening vazifam.",
+      "collocations": "a daily chore",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A family divides the weekly chores.",
+    "context_uz": "Oila haftalik uy ishlarini taqsimlaydi.",
+    "speakers": [
+      {
+        "name": "Mum",
+        "role": "mother"
+      },
+      {
+        "name": "Ben",
+        "role": "son"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Mum",
+        "en": "Let's share the housework. Ben, you have to take out the rubbish.",
+        "uz": "Uy ishlarini bo'lishaylik. Ben, sen axlatni chiqarishing kerak."
+      },
+      {
+        "line": 2,
+        "speaker": "Ben",
+        "en": "Again? I always take out the rubbish!",
+        "uz": "Yana-ku? Men doim axlatni chiqaraman!"
+      },
+      {
+        "line": 3,
+        "speaker": "Mum",
+        "en": "OK. Then Dad takes it out, and you do the washing-up.",
+        "uz": "Yaxshi. Unda dadang chiqaradi, sen idish yuvasan."
+      },
+      {
+        "line": 4,
+        "speaker": "Ben",
+        "en": "I don't mind washing up. Do I have to vacuum, too?",
+        "uz": "Idish yuvishga qarshi emasman. Changyutgich ham tortishim kerakmi?"
+      },
+      {
+        "line": 5,
+        "speaker": "Mum",
+        "en": "No, you don't have to. I usually vacuum on Saturdays.",
+        "uz": "Yo'q, shart emas. Men odatda shanba kunlari tozalayman."
+      },
+      {
+        "line": 6,
+        "speaker": "Ben",
+        "en": "Great. And I'll tidy my room, I promise.",
+        "uz": "Zo'r. Xonamni ham tartibga keltiraman, va'da beraman."
+      }
+    ],
+    "key_expressions": [
+      "You have to take out the rubbish.",
+      "I always take it out.",
+      "You don't have to vacuum."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What does Ben do?",
+        "answer": "The washing-up."
+      },
+      {
+        "q": "Who vacuums?",
+        "answer": "Mum, on Saturdays."
+      },
+      {
+        "q": "Does Ben have to vacuum?",
+        "answer": "No."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A2_G078",
+      "pattern": "have to / need to for chores; do the washing-up; take out the rubbish; frequency adverbs (always, usually, never).",
+      "explanation_uz": "Uy ishlari: I usually do the washing-up. He always takes out the rubbish. Majburiyat: We have to clean the flat. You don't have to help. Do bilan: do the dishes, do the laundry, do the shopping. Make bilan: make the bed, make dinner.",
+      "forms": {
+        "positive": "I do the washing-up. I have to clean my room.",
+        "negative": "He never makes his bed. You don't have to help.",
+        "question": "Who does the shopping? Do you have to cook?"
+      },
+      "examples": [
+        {
+          "en": "I always make my bed.",
+          "uz": "Men doim karavotimni yig'ishtiraman."
+        },
+        {
+          "en": "Who takes out the rubbish?",
+          "uz": "Axlatni kim chiqaradi?"
+        },
+        {
+          "en": "We have to clean the flat.",
+          "uz": "Biz kvartirani tozalashimiz kerak."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I make the washing-up.",
+          "correct": "I do the washing-up.",
+          "note_uz": "do + washing-up."
+        },
+        {
+          "incorrect": "He do the laundry.",
+          "correct": "He does the laundry.",
+          "note_uz": "3-shaxs: does."
+        },
+        {
+          "incorrect": "I have to to clean.",
+          "correct": "I have to clean.",
+          "note_uz": "have to + fe'l."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "the / washing-up / do / I",
+          "answer": "I do the washing-up."
+        },
+        {
+          "prompt": "out / rubbish / the / he / takes",
+          "answer": "He takes out the rubbish."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Do you help at home? B: Yes. I do the dishes and I make my bed. A: Do you cook? B: Sometimes. My sister does the laundry, and we share the shopping.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A2_audio_p02_c.zip",
+      "file": "A2_U10_L06_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Ben's chores?",
+        "options": [
+          "Cooking",
+          "Ironing",
+          "Dishes, bed",
+          "Driving"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "dishes and bed."
+      },
+      {
+        "q": "Sister?",
+        "options": [
+          "Shopping",
+          "Rubbish",
+          "Dishes",
+          "Laundry"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "laundry."
+      },
+      {
+        "q": "Shopping?",
+        "options": [
+          "Share",
+          "Alone",
+          "Dad",
+          "Never"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "share."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "I always make my bed.",
+        "uz": "Men doim karavotimni yig'ishtiraman."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Let's share the housework. Ben, you have to take out the rubbish.",
+      "I do the washing-up.",
+      "He takes out the rubbish."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What does Ben do?",
+        "model_answer": "The washing-up."
+      },
+      {
+        "q": "Who vacuums?",
+        "model_answer": "Mum, on Saturdays."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: talk about household chores"
+  },
+  "reading": {
+    "title": "Our Weekly Chores",
+    "text_en": "In our house everyone has chores. My dad takes out the rubbish and my mum cooks. I do the washing-up and tidy my room. My sister does the laundry on Sundays. We never leave the housework for the weekend, so the house is always clean. On Saturdays we all clean the kitchen together and it only takes twenty minutes. After that my mum often makes tea and we sit and talk. I like our system, because nobody has too much work to do.",
+    "text_uz": "Bizning uyda hamma uy ishlarini qiladi. Dadam axlatni chiqaradi, onam ovqat pishiradi. Men idish yuvaman va xonamni yig'ishtiraman. Singlim yakshanba kuni kir yuvadi. Uy ishlarini dam olish kuniga qoldirmaymiz, shuning uchun uy doim toza. Shanba kunlari hammamiz birga oshxonani tozalaymiz va bu atigi yigirma daqiqa oladi. Shundan keyin onam ko'pincha choy damlaydi va biz o'tirib gaplashamiz. Bizning tartibimiz menga yoqadi, chunki hech kimning ishi haddan ko'p emas.",
+    "key_vocabulary": [
+      "everyone",
+      "leave",
+      "weekend"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Our chores."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Who cooks?",
+        "answer": "Mum."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "When does my sister do the laundry?",
+        "answer": "On Sundays."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A2_reading_v2_p05.zip",
+      "file": "A2_U10_L06_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write about the chores in your home (7 sentences).",
+    "model_answer": "My mum cooks dinner. My dad does the shopping. I do the washing-up. My brother takes out the rubbish. We all tidy our rooms. I never iron. We share the housework.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "I make the washing-up.",
+      "He do the laundry."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A2_U10_L06_MC1",
+        "q": "I ___ the washing-up.",
+        "options": [
+          "have",
+          "take",
+          "do",
+          "make"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "do."
+      },
+      {
+        "id": "A2_U10_L06_MC2",
+        "q": "He ___ the bed.",
+        "options": [
+          "takes",
+          "does",
+          "has",
+          "makes"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "makes."
+      },
+      {
+        "id": "A2_U10_L06_MC3",
+        "q": "You ___ to help.",
+        "options": [
+          "don't have",
+          "doesn't have",
+          "haven't",
+          "not have"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "don't have."
+      },
+      {
+        "id": "A2_U10_L06_MC4",
+        "q": "She ___ out the rubbish.",
+        "options": [
+          "does",
+          "takes",
+          "puts",
+          "makes"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "takes."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A2_U10_L06_FB1",
+        "sentence": "I ____ the laundry.",
+        "answer": "do",
+        "explanation_uz": "do."
+      },
+      {
+        "id": "A2_U10_L06_FB2",
+        "sentence": "She ____ the bed.",
+        "answer": "makes",
+        "explanation_uz": "makes."
+      },
+      {
+        "id": "A2_U10_L06_FB3",
+        "sentence": "We ____ to clean.",
+        "answer": "have",
+        "explanation_uz": "have."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A2_U10_L06_SB1",
+        "words": [
+          "I",
+          "do",
+          "the",
+          "washing-up",
+          "."
+        ],
+        "answer": "I do the washing-up.",
+        "explanation_uz": "do + chore"
+      },
+      {
+        "id": "A2_U10_L06_SB2",
+        "words": [
+          "Who",
+          "takes",
+          "out",
+          "the",
+          "rubbish",
+          "?"
+        ],
+        "answer": "Who takes out the rubbish?",
+        "explanation_uz": "Who + verb-s"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A2_U10_L06_TR1",
+        "direction": "en-uz",
+        "source": "I make my bed every day.",
+        "answer": "Har kuni karavotimni yig'ishtiraman."
+      },
+      {
+        "id": "A2_U10_L06_TR2",
+        "direction": "uz-en",
+        "source": "Kim kir yuvadi?",
+        "answer": "Who does the laundry?"
+      }
+    ],
+    "listening_task": {
+      "id": "A2_U10_L06_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "A2_U10_L06_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "A2_U10_L06_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "My mum cooks dinner."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A2_U10_L06_RP1",
+      "scenario": "Family",
+      "ai_role": "Parent",
+      "learner_role": "You",
+      "goal": "Share the chores",
+      "useful_expressions": [
+        "You have to ...",
+        "I always ...",
+        "You don't have to ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "shared 3 chores",
+        "used have to"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A2_U10_L06_RP2",
+      "scenario": "Home",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Talk about chores",
+      "useful_expressions": [
+        "I usually ...",
+        "Who does ...?",
+        "I never ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "used frequency",
+        "asked a question"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "housework",
+      "washing-up",
+      "laundry",
+      "rubbish",
+      "vacuum",
+      "dust",
+      "iron",
+      "sweep",
+      "tidy",
+      "make the bed",
+      "share",
+      "chore"
+    ],
+    "main_grammar": "chores, do/make, have to and frequency adverbs.",
+    "useful_expressions": [
+      "I do the washing-up.",
+      "He takes out the rubbish.",
+      "We share the housework."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

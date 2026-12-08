@@ -1,0 +1,785 @@
+{
+  "lesson_id": "B2_U16_L08",
+  "level": "B2",
+  "unit_id": "B2_U16",
+  "lesson_number": 8,
+  "title_en": "Review: Argumentative Essays",
+  "title_uz": "Takrorlash: argumentativ esselar",
+  "duration_minutes": 12,
+  "topic": "Unit 16 review: argumentative essay skills",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: unit 16 review: argumentative essay skills",
+      "uz": "Grammatikani qo'llash: unit 16 review: argumentative essay skills"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B2 skills",
+      "uz": "B2 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B2_U16_L07"
+  ],
+  "communication_outcome": "You can talk and write about: unit 16 review: argumentative essay skills.",
+  "vocabulary": [
+    {
+      "vocab_id": "B2_U16_L08_V01",
+      "en": "thesis",
+      "ipa": "/ˈθiːsɪs/",
+      "pronunciation_uz": "thiisis",
+      "uz": "tezis",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "Unit 16 review: argumentative essay skills",
+      "example_en": "State your thesis.",
+      "example_uz": "Tezisingizni ayting.",
+      "collocations": "thesis statement",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U16_L08_V02",
+      "en": "topic sentence",
+      "ipa": "/ˈtɒpɪk ˈsentəns/",
+      "pronunciation_uz": "topik sentens",
+      "uz": "mavzu gapi",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "Unit 16 review: argumentative essay skills",
+      "example_en": "Write a topic sentence.",
+      "example_uz": "Mavzu gapini yozing.",
+      "collocations": "clear topic sentence",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U16_L08_V03",
+      "en": "moreover",
+      "ipa": "/mɔːrˈəʊvə/",
+      "pronunciation_uz": "moorouve",
+      "uz": "bundan tashqari",
+      "part_of_speech": "adverb",
+      "level": "B2",
+      "topic": "Unit 16 review: argumentative essay skills",
+      "example_en": "Moreover, it saves time.",
+      "example_uz": "Bundan tashqari, vaqtni tejaydi.",
+      "collocations": "and moreover",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U16_L08_V04",
+      "en": "consequently",
+      "ipa": "/ˈkɒnsɪkwəntli/",
+      "pronunciation_uz": "konsikventli",
+      "uz": "natijada",
+      "part_of_speech": "adverb",
+      "level": "B2",
+      "topic": "Unit 16 review: argumentative essay skills",
+      "example_en": "Consequently, costs fell.",
+      "example_uz": "Natijada xarajat tushdi.",
+      "collocations": "and consequently",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U16_L08_V05",
+      "en": "counterargument",
+      "ipa": "/ˈkaʊntərɑːgjumənt/",
+      "pronunciation_uz": "kaunteraagyument",
+      "uz": "qarshi dalil",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "Unit 16 review: argumentative essay skills",
+      "example_en": "Address a counterargument.",
+      "example_uz": "Qarshi dalilga javob bering.",
+      "collocations": "strong counterargument",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U16_L08_V06",
+      "en": "refute",
+      "ipa": "/rɪˈfjuːt/",
+      "pronunciation_uz": "rifyuut",
+      "uz": "rad etmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "Unit 16 review: argumentative essay skills",
+      "example_en": "Refute a claim.",
+      "example_uz": "Da'voni rad eting.",
+      "collocations": "refute an argument",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U16_L08_V07",
+      "en": "evidence",
+      "ipa": "/ˈevɪdəns/",
+      "pronunciation_uz": "evidens",
+      "uz": "dalil",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "Unit 16 review: argumentative essay skills",
+      "example_en": "Provide evidence.",
+      "example_uz": "Dalil keltiring.",
+      "collocations": "strong evidence",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U16_L08_V08",
+      "en": "statistics",
+      "ipa": "/stəˈtɪstɪks/",
+      "pronunciation_uz": "stetistiks",
+      "uz": "statistika",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "Unit 16 review: argumentative essay skills",
+      "example_en": "Statistics show...",
+      "example_uz": "Statistika ko'rsatadi...",
+      "collocations": "official statistics",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U16_L08_V09",
+      "en": "credible",
+      "ipa": "/ˈkredəbl/",
+      "pronunciation_uz": "kredebl",
+      "uz": "ishonchli",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "Unit 16 review: argumentative essay skills",
+      "example_en": "A credible source.",
+      "example_uz": "Ishonchli manba.",
+      "collocations": "highly credible",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U16_L08_V10",
+      "en": "persuasive",
+      "ipa": "/pəˈsweɪsɪv/",
+      "pronunciation_uz": "peysueysiv",
+      "uz": "ishontiruvchi",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "Unit 16 review: argumentative essay skills",
+      "example_en": "A persuasive essay.",
+      "example_uz": "Ishontiruvchi esse.",
+      "collocations": "highly persuasive",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U16_L08_V11",
+      "en": "restate",
+      "ipa": "/ˌriːˈsteɪt/",
+      "pronunciation_uz": "riisteyt",
+      "uz": "qayta bayon qilmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "Unit 16 review: argumentative essay skills",
+      "example_en": "Restate the thesis.",
+      "example_uz": "Tezisni qayta ayting.",
+      "collocations": "restate clearly",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U16_L08_V12",
+      "en": "rhetorical",
+      "ipa": "/rɪˈtɒrɪkl/",
+      "pronunciation_uz": "ritorikl",
+      "uz": "ritorik",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "Unit 16 review: argumentative essay skills",
+      "example_en": "A rhetorical question.",
+      "example_uz": "Ritorik savol.",
+      "collocations": "rhetorical device",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U16_L08_V13",
+      "en": "concede",
+      "ipa": "/kənˈsiːd/",
+      "pronunciation_uz": "kensiid",
+      "uz": "tan olmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "Unit 16 review: argumentative essay skills",
+      "example_en": "Concede a point.",
+      "example_uz": "Fikrni tan oling.",
+      "collocations": "concede that",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U16_L08_V14",
+      "en": "coherent",
+      "ipa": "/kəʊˈhɪərənt/",
+      "pronunciation_uz": "kouhierent",
+      "uz": "izchil",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "Unit 16 review: argumentative essay skills",
+      "example_en": "A coherent essay.",
+      "example_uz": "Izchil esse.",
+      "collocations": "logically coherent",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Students peer-review each other's essays.",
+    "context_uz": "Talabalar bir-birining esselarini ko'rib chiqadi.",
+    "speakers": [
+      {
+        "name": "Ola",
+        "role": "student"
+      },
+      {
+        "name": "Ben",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Ola",
+        "en": "Your thesis is clear: This essay argues that homework should be limited.",
+        "uz": "Tezisingiz aniq: Bu esse uy vazifasi cheklanishi kerakligini ta'kidlaydi."
+      },
+      {
+        "line": 2,
+        "speaker": "Ben",
+        "en": "Thanks. Is my first paragraph focused?",
+        "uz": "Rahmat. Birinchi abzatsim e'tiborlimi?"
+      },
+      {
+        "line": 3,
+        "speaker": "Ola",
+        "en": "Yes, the topic sentence is good. Add evidence, though.",
+        "uz": "Ha, mavzu gapi yaxshi. Lekin dalil qo'shing."
+      },
+      {
+        "line": 4,
+        "speaker": "Ben",
+        "en": "According to a study, students sleep less when they have homework.",
+        "uz": "Tadqiqotga ko'ra, uy vazifasi bor talabalar kamroq uxlaydi."
+      },
+      {
+        "line": 5,
+        "speaker": "Ola",
+        "en": "Also address the counterargument. Although homework builds discipline, it...",
+        "uz": "Qarshi dalilga ham javob bering. Although homework builds discipline, it..."
+      },
+      {
+        "line": 6,
+        "speaker": "Ben",
+        "en": "Got it. And I'll end with a rhetorical question.",
+        "uz": "Tushundim. Va ritorik savol bilan tugataman."
+      }
+    ],
+    "key_expressions": [
+      "Your thesis is clear: This essay argues that homework should be limited.",
+      "Yes, the topic sentence is good. Add evidence, though.",
+      "Also address the counterargument. Although homework builds discipline, it..."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is the thesis?",
+        "answer": "Homework should be limited."
+      },
+      {
+        "q": "What to add?",
+        "answer": "Evidence."
+      },
+      {
+        "q": "How will Ben end?",
+        "answer": "With a rhetorical question."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B2_G480",
+      "pattern": "review: thesis, topic sentences, linking words, counterarguments, evidence, conclusions",
+      "explanation_uz": "Takrorlash: This essay argues that...; One major benefit is...; Firstly, Moreover, Consequently; Although..., ...; Critics argue that..., However...; According to..., Research suggests that...; In conclusion,... Xatolar: Although..., but...; Studies prove...; yangi dalil xulosada.",
+      "forms": {
+        "positive": "This essay argues that homework should be limited.",
+        "negative": "This view does not consider the evidence.",
+        "question": "What does the evidence suggest?"
+      },
+      "examples": [
+        {
+          "en": "This essay argues that homework should be limited.",
+          "uz": "Bu esse uy vazifasi cheklanishi kerakligini ta'kidlaydi."
+        },
+        {
+          "en": "Moreover, studies suggest it harms sleep.",
+          "uz": "Bundan tashqari, tadqiqotlar u uyquga zarar qilishini ko'rsatadi."
+        },
+        {
+          "en": "In conclusion, the benefits outweigh the costs.",
+          "uz": "Xulosa qilib aytganda, foyda xarajatdan ustun."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Although it is costly, but it works.",
+          "correct": "Although it is costly, it works.",
+          "note_uz": "but yo'q."
+        },
+        {
+          "incorrect": "Studies prove it.",
+          "correct": "Studies suggest it.",
+          "note_uz": "hedging."
+        },
+        {
+          "incorrect": "In conclusion, another reason is...",
+          "correct": "In conclusion, the main points are...",
+          "note_uz": "yangi dalil yo'q."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "argues / essay / this / that / homework / harms",
+          "answer": "this essay argues that homework harms"
+        },
+        {
+          "prompt": "suggest / studies / sleep / that / helps",
+          "answer": "studies suggest that sleep helps"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Thanks. Is my first paragraph focused? According to a study, students sleep less when they have homework. Got it. And I'll end with a rhetorical question.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B2_audio_p04_c.zip",
+      "file": "B2_U16_L08_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Thesis?",
+        "options": [
+          "Add exams",
+          "Close school",
+          "Limit homework",
+          "Ban sleep"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "limit."
+      },
+      {
+        "q": "Add?",
+        "options": [
+          "Jokes",
+          "Maps",
+          "Songs",
+          "Evidence"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "evidence."
+      },
+      {
+        "q": "End with?",
+        "options": [
+          "A rhetorical question",
+          "A list of names",
+          "A date",
+          "A recipe"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "question."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "This essay argues that homework should be limited.",
+        "uz": "Bu esse uy vazifasi cheklanishi kerakligini ta'kidlaydi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Your thesis is clear: This essay argues that homework should be limited.",
+      "This essay argues that ...",
+      "Moreover, ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What is the thesis?",
+        "model_answer": "Homework should be limited."
+      },
+      {
+        "q": "What to add?",
+        "model_answer": "Evidence."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: write a complete argumentative essay"
+  },
+  "reading": {
+    "title": "Unit Review",
+    "text_en": "In this unit you learned how to build a persuasive essay step by step. You wrote clear thesis statements, developed one idea in each paragraph with topic sentences, and connected your points with linking words. You addressed opposing views with concession and refutation, supported your claims with credible evidence and ended with a concise, memorable conclusion. With practice, these skills allow you to argue any position fairly and convincingly. Remember that revision is as important as the first draft, because a persuasive essay becomes stronger when you read it critically and remove weaker points. Ask a classmate to read your essay and tell you which argument convinced them most. This feedback will help you decide where to add evidence and where to cut, so that your final version feels focused and confident.",
+    "text_uz": "Bu bo'limda ishontiruvchi esseni bosqichma-bosqich qurishni o'rgandingiz. Aniq tezis bayonotlarini yozdingiz, mavzu gaplari bilan har abzatsda bitta g'oyani rivojlantirdingiz va fikrlaringizni bog'lovchi so'zlar bilan ulaysiz. Qarama-qarshi fikrlarga tan olish va rad etish bilan javob berdingiz, da'volaringizni ishonchli dalillar bilan qo'llab-quvvatladingiz va ixcham, esda qoladigan xulosa bilan tugatdingiz. Mashq bilan bu ko'nikmalar istalgan pozitsiyani adolatli va ishonarli himoya qilishga imkon beradi. Esda tuting, qayta ko'rib chiqish birinchi qoralama kabi muhim, chunki ishontiruvchi esse uni tanqidiy o'qib, zaifroq fikrlarni olib tashlaganingizda kuchliroq bo'ladi. Sinfdoshingizdan esseni o'qib, qaysi dalil uni eng ko'p ishontirganini aytishni so'rang. Bu fikr-mulohaza qayerga dalil qo'shish va qayerni qisqartirish kerakligini hal qilishga yordam beradi, shunda yakuniy variantingiz yig'ilgan va ishonchli ko'rinadi.",
+    "key_vocabulary": [
+      "persuasive",
+      "concession",
+      "convincingly"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Argumentative essays."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What did you write?",
+        "answer": "Clear thesis statements."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What do these skills allow?",
+        "answer": "Arguing any position."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B2_reading_v2_p07.zip",
+      "file": "B2_U16_L08_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write a mini-essay of 6 sentences: thesis, two supports, counterargument, evidence, conclusion.",
+    "model_answer": "This essay argues that homework should be limited. Firstly, it harms sleep. Moreover, it reduces free time. Although it builds discipline, it causes stress. According to a study, students sleep less. In conclusion, homework should be limited.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "Although it is costly, but it works.",
+      "Studies prove it."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B2_U16_L08_MC1",
+        "q": "This essay ___ that homework is harmful.",
+        "options": [
+          "says about",
+          "speaks",
+          "argues",
+          "tells"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "argues."
+      },
+      {
+        "id": "B2_U16_L08_MC2",
+        "q": "___, it saves money.",
+        "options": [
+          "Unless",
+          "Because",
+          "Though of",
+          "Moreover"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "moreover."
+      },
+      {
+        "id": "B2_U16_L08_MC3",
+        "q": "___ it is costly, it works.",
+        "options": [
+          "Although",
+          "Despite",
+          "However",
+          "Due"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "although."
+      },
+      {
+        "id": "B2_U16_L08_MC4",
+        "q": "Research ___ that it works.",
+        "options": [
+          "proofs",
+          "suggests",
+          "speaks",
+          "shows to"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "suggests."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B2_U16_L08_FB1",
+        "sentence": "This essay ____ that homework is harmful.",
+        "answer": "argues",
+        "explanation_uz": "argues."
+      },
+      {
+        "id": "B2_U16_L08_FB2",
+        "sentence": "____, it protects nature.",
+        "answer": "Moreover",
+        "explanation_uz": "Moreover."
+      },
+      {
+        "id": "B2_U16_L08_FB3",
+        "sentence": "In ____, the benefits outweigh the costs.",
+        "answer": "conclusion",
+        "explanation_uz": "conclusion."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B2_U16_L08_SB1",
+        "words": [
+          "This",
+          "essay",
+          "argues",
+          "that",
+          "homework",
+          "is",
+          "harmful",
+          "."
+        ],
+        "answer": "This essay argues that homework is harmful.",
+        "explanation_uz": "argues that"
+      },
+      {
+        "id": "B2_U16_L08_SB2",
+        "words": [
+          "Research",
+          "suggests",
+          "that",
+          "sleep",
+          "helps",
+          "."
+        ],
+        "answer": "Research suggests that sleep helps.",
+        "explanation_uz": "suggests"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B2_U16_L08_TR1",
+        "direction": "en-uz",
+        "source": "Moreover, studies suggest it harms sleep.",
+        "answer": "Bundan tashqari, tadqiqotlar u uyquga zarar qilishini ko'rsatadi."
+      },
+      {
+        "id": "B2_U16_L08_TR2",
+        "direction": "uz-en",
+        "source": "Xulosa qilib aytganda, foyda ustun.",
+        "answer": "In conclusion, the benefits outweigh the costs."
+      }
+    ],
+    "listening_task": {
+      "id": "B2_U16_L08_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B2_U16_L08_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B2_U16_L08_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "This essay argues that homework should be limited."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B2_U16_L08_RP1",
+      "scenario": "Peer review",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Review an essay",
+      "useful_expressions": [
+        "your thesis is",
+        "add evidence",
+        "counterargument"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "6 sentences",
+        "constructive"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B2_U16_L08_RP2",
+      "scenario": "Class",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Present an argument",
+      "useful_expressions": [
+        "firstly",
+        "although",
+        "in conclusion"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "logical"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "thesis",
+      "topic sentence",
+      "moreover",
+      "consequently",
+      "counterargument",
+      "refute",
+      "evidence",
+      "statistics",
+      "credible",
+      "persuasive",
+      "restate",
+      "rhetorical",
+      "concede",
+      "coherent"
+    ],
+    "main_grammar": "review of argumentative essay skills.",
+    "useful_expressions": [
+      "This essay argues that ...",
+      "Moreover, ...",
+      "In conclusion, ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

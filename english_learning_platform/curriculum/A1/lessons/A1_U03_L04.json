@@ -1,0 +1,733 @@
+{
+  "lesson_id": "A1_U03_L04",
+  "level": "A1",
+  "unit_id": "A1_U03",
+  "lesson_number": 4,
+  "title_en": "Do you get up early? Yes, I do.",
+  "title_uz": "Siz erta turasizmi? Ha, turaman.",
+  "duration_minutes": 12,
+  "topic": "Questions",
+  "learning_objectives": [
+    {
+      "en": "Ask Do you...? questions",
+      "uz": "Do you...? savollarini berish"
+    },
+    {
+      "en": "Give short answers Yes, I do / No, I don't",
+      "uz": "Qisqa javob berish: Yes, I do / No, I don't"
+    },
+    {
+      "en": "Ask about daily habits with What time...?",
+      "uz": "What time...? bilan kundalik odatlar haqida so'rash"
+    }
+  ],
+  "prerequisites": [
+    "A1_U03_L03"
+  ],
+  "communication_outcome": "You can ask and answer simple questions about daily routines.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U03_L04_V01",
+      "en": "sleep",
+      "ipa": "/sliːp/",
+      "pronunciation_uz": "sliip",
+      "uz": "uxlamoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Questions",
+      "example_en": "I sleep eight hours.",
+      "example_uz": "Men sakkiz soat uxlayman.",
+      "collocations": "sleep well",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L04_V02",
+      "en": "go to bed",
+      "ipa": "/ɡəʊ tə ˈbed/",
+      "pronunciation_uz": "gou te bed",
+      "uz": "yotmoq",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Questions",
+      "example_en": "I go to bed at eleven.",
+      "example_uz": "Men o'n birda yotaman.",
+      "collocations": "go to bed late",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L04_V03",
+      "en": "dinner",
+      "ipa": "/ˈdɪnə/",
+      "pronunciation_uz": "dina",
+      "uz": "kechki ovqat",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Questions",
+      "example_en": "We have dinner at seven.",
+      "example_uz": "Biz yettida kechki ovqat qilamiz.",
+      "collocations": "have dinner",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L04_V04",
+      "en": "cook",
+      "ipa": "/kʊk/",
+      "pronunciation_uz": "kuk",
+      "uz": "ovqat pishirmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Questions",
+      "example_en": "I cook dinner.",
+      "example_uz": "Men kechki ovqat pishiraman.",
+      "collocations": "cook dinner",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L04_V05",
+      "en": "always",
+      "ipa": "/ˈɔːlweɪz/",
+      "pronunciation_uz": "olveyz",
+      "uz": "doim",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Questions",
+      "example_en": "I always have breakfast.",
+      "example_uz": "Men doim nonushta qilaman.",
+      "collocations": "always late",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L04_V06",
+      "en": "sometimes",
+      "ipa": "/ˈsʌmtaɪmz/",
+      "pronunciation_uz": "samtaymz",
+      "uz": "ba'zan",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Questions",
+      "example_en": "I sometimes cook.",
+      "example_uz": "Men ba'zan ovqat pishiraman.",
+      "collocations": "sometimes tired",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L04_V07",
+      "en": "evening",
+      "ipa": "/ˈiːvnɪŋ/",
+      "pronunciation_uz": "iivning",
+      "uz": "kechqurun",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Questions",
+      "example_en": "I read in the evening.",
+      "example_uz": "Men kechqurun kitob o'qiyman.",
+      "collocations": "in the evening",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L04_V08",
+      "en": "read",
+      "ipa": "/riːd/",
+      "pronunciation_uz": "riid",
+      "uz": "o'qimoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Questions",
+      "example_en": "I read a book.",
+      "example_uz": "Men kitob o'qiyman.",
+      "collocations": "read a book",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L04_V09",
+      "en": "What time",
+      "ipa": "/wɒt ˈtaɪm/",
+      "pronunciation_uz": "vot taym",
+      "uz": "soat nechada",
+      "part_of_speech": "question phrase",
+      "level": "A1",
+      "topic": "Questions",
+      "example_en": "What time do you get up?",
+      "example_uz": "Soat nechada turasiz?",
+      "collocations": "What time is it?",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L04_V10",
+      "en": "night",
+      "ipa": "/naɪt/",
+      "pronunciation_uz": "nayt",
+      "uz": "tun",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Questions",
+      "example_en": "I sleep at night.",
+      "example_uz": "Men tunda uxlayman.",
+      "collocations": "at night",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A journalist asks a student about daily habits.",
+    "context_uz": "Jurnalist talabadan kundalik odatlar haqida so'raydi.",
+    "speakers": [
+      {
+        "name": "Reporter",
+        "role": "journalist"
+      },
+      {
+        "name": "Azamat",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Reporter",
+        "en": "Do you get up early?",
+        "uz": "Siz erta turasizmi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Azamat",
+        "en": "Yes, I do. I get up at six.",
+        "uz": "Ha, turaman. Oltida turaman."
+      },
+      {
+        "line": 3,
+        "speaker": "Reporter",
+        "en": "What time do you have breakfast?",
+        "uz": "Soat nechada nonushta qilasiz?"
+      },
+      {
+        "line": 4,
+        "speaker": "Azamat",
+        "en": "I have breakfast at seven.",
+        "uz": "Yettida nonushta qilaman."
+      },
+      {
+        "line": 5,
+        "speaker": "Reporter",
+        "en": "Do you cook dinner?",
+        "uz": "Kechki ovqat pishirasizmi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Azamat",
+        "en": "No, I don't. My mother cooks.",
+        "uz": "Yo'q, pishirmayman. Onam pishiradi."
+      },
+      {
+        "line": 7,
+        "speaker": "Reporter",
+        "en": "What do you do in the evening?",
+        "uz": "Kechqurun nima qilasiz?"
+      },
+      {
+        "line": 8,
+        "speaker": "Azamat",
+        "en": "I read and then I go to bed at eleven.",
+        "uz": "Kitob o'qiyman, keyin o'n birda yotaman."
+      }
+    ],
+    "key_expressions": [
+      "Do you ...?",
+      "Yes, I do. / No, I don't.",
+      "What time do you ...?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Does Azamat get up early?",
+        "answer": "Yes, he does."
+      },
+      {
+        "q": "Does he cook dinner?",
+        "answer": "No, he doesn't."
+      },
+      {
+        "q": "What time does he go to bed?",
+        "answer": "At eleven."
+      }
+    ],
+    "shadowing_task": "Ask 3 questions: Do you ...? What time do you ...?"
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G020",
+      "pattern": "Do + I/you/we/they + verb? Yes, I do. / No, I don't.",
+      "explanation_uz": "Savol: Do + ega + oddiy fe'l: Do you get up early? Qisqa javob: Yes, I do. / No, I don't. 'What time' bilan savol: What time + do + ega + fe'l? - What time do you get up? Savolda 'do' yordamchi fe'l, asosiy fe'l o'zgarmaydi: Do you gets? - xato. Savol oxirida ovoz ko'tariladi.",
+      "forms": {
+        "positive": "I get up early.",
+        "negative": "I don't get up early.",
+        "question": "Do you get up early? What time do you get up?"
+      },
+      "examples": [
+        {
+          "en": "Do you get up early?",
+          "uz": "Siz erta turasizmi?"
+        },
+        {
+          "en": "Yes, I do.",
+          "uz": "Ha, turaman."
+        },
+        {
+          "en": "What time do you go to bed?",
+          "uz": "Soat nechada yotasiz?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "You get up early?",
+          "correct": "Do you get up early?",
+          "note_uz": "Savol uchun Do kerak."
+        },
+        {
+          "incorrect": "Do you gets up?",
+          "correct": "Do you get up?",
+          "note_uz": "Do dan keyin oddiy fe'l."
+        },
+        {
+          "incorrect": "Yes, I get.",
+          "correct": "Yes, I do.",
+          "note_uz": "Qisqa javobda do ishlatiladi."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Make a question: You cook dinner.",
+          "answer": "Do you cook dinner?"
+        },
+        {
+          "prompt": "Short answer: Do you read? (no)",
+          "answer": "No, I don't."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Ella",
+        "accent": "American"
+      },
+      {
+        "name": "Max",
+        "accent": "American"
+      }
+    ],
+    "accent": "American English",
+    "script": "Ella: Max, do you cook dinner? Max: Yes, I do. I cook at six. Ella: What time do you go to bed? Max: I go to bed at eleven. Ella: Do you read in the evening? Max: No, I don't. I watch TV.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U03_L04_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Does Max cook dinner?",
+        "options": [
+          "Only at weekends.",
+          "No, he doesn't.",
+          "Yes, he does.",
+          "We don't know."
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Yes, I do."
+      },
+      {
+        "q": "What time does Max go to bed?",
+        "options": [
+          "At twelve",
+          "At nine",
+          "At ten",
+          "At eleven"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "At eleven."
+      },
+      {
+        "q": "What does Max do in the evening?",
+        "options": [
+          "Watches TV",
+          "Studies",
+          "Cooks",
+          "Reads"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "I watch TV."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "go to bed",
+        "uz": "yotmoq"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Do you get up early?",
+      "Yes, I do.",
+      "No, I don't.",
+      "What time do you have dinner?",
+      "Do you read in the evening?"
+    ],
+    "pronunciation_focus": "Savolda 'do you' tez aytiladi: 'dyu'. Ovoz oxirida ko'tariladi (Do you get up early? ↗).",
+    "question_answer": [
+      {
+        "q": "Do you cook dinner?",
+        "model_answer": "Yes, I do. / No, I don't."
+      },
+      {
+        "q": "What time do you go to bed?",
+        "model_answer": "I go to bed at ..."
+      }
+    ],
+    "sentence_construction": [
+      "Ask 2 Do you questions.",
+      "Ask 1 What time question."
+    ],
+    "short_monologue": "Ask your partner 4 questions about the day and answer them.",
+    "ai_tutor_conversation": "The AI tutor asks you Do you...? questions. Give short answers, then add one detail."
+  },
+  "reading": {
+    "title": "An Interview About Habits",
+    "text_en": "Anna is a student. She gets up at seven. She doesn't have breakfast at home. She has coffee at the university. She studies from nine to three. In the evening she cooks dinner with her friend. They always eat together. She goes to bed at eleven. She sometimes reads before she sleeps.",
+    "text_uz": "Anna talaba. U yettida turadi. Uyda nonushta qilmaydi. Universitetda qahva ichadi. To'qqizdan uchgacha o'qiydi. Kechqurun do'sti bilan kechki ovqat pishiradi. Ular doim birga ovqatlanadi. O'n birda yotadi. Ba'zan uxlashdan oldin kitob o'qiydi.",
+    "key_vocabulary": [
+      "sometimes",
+      "always",
+      "dinner",
+      "sleep"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Anna's day."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What time does Anna get up?",
+        "answer": "At seven."
+      },
+      {
+        "q": "When does she read?",
+        "answer": "Sometimes before she sleeps."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Does Anna eat dinner alone?",
+        "answer": "No, she doesn't. She eats with her friend."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U03_L04_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Do'stingizga 5 ta savol yozing va o'zingiz javob bering.",
+    "model_answer": "Do you get up early? Yes, I do. What time do you have dinner? I have dinner at seven.",
+    "assessment_criteria": [
+      "Uses Do you",
+      "Short answers",
+      "Uses What time"
+    ],
+    "common_mistakes": [
+      "You get up early?",
+      "Yes, I get"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U03_L04_MC1",
+        "q": "___ you get up early?",
+        "options": [
+          "Is",
+          "Are",
+          "Do",
+          "Does"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "you + do."
+      },
+      {
+        "id": "A1_U03_L04_MC2",
+        "q": "Do you cook dinner? - No, ___.",
+        "options": [
+          "I not",
+          "I no",
+          "I doesn't",
+          "I don't"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "No, I don't."
+      },
+      {
+        "id": "A1_U03_L04_MC3",
+        "q": "What time ___ you go to bed?",
+        "options": [
+          "do",
+          "are",
+          "is",
+          "does"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "What time + do + you."
+      },
+      {
+        "id": "A1_U03_L04_MC4",
+        "q": "Which question is correct?",
+        "options": [
+          "Are you read in the evening?",
+          "Do you read in the evening?",
+          "You read in the evening?",
+          "Do you reads in the evening?"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Do + you + base verb."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U03_L04_FB1",
+        "sentence": "____ you have breakfast? (do)",
+        "answer": "Do",
+        "explanation_uz": "Savol: Do + you."
+      },
+      {
+        "id": "A1_U03_L04_FB2",
+        "sentence": "Yes, I ____.",
+        "answer": "do",
+        "explanation_uz": "Qisqa javob: Yes, I do."
+      },
+      {
+        "id": "A1_U03_L04_FB3",
+        "sentence": "What time ____ you get up?",
+        "answer": "do",
+        "explanation_uz": "What time + do + you."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U03_L04_SB1",
+        "words": [
+          "you",
+          "Do",
+          "early",
+          "get",
+          "up",
+          "?"
+        ],
+        "answer": "Do you get up early?",
+        "explanation_uz": "Do + you + verb."
+      },
+      {
+        "id": "A1_U03_L04_SB2",
+        "words": [
+          "I",
+          "No",
+          "don't",
+          "."
+        ],
+        "answer": "No I don't.",
+        "explanation_uz": "Qisqa javob."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U03_L04_TR1",
+        "direction": "en-uz",
+        "source": "Do you cook dinner?",
+        "answer": "Siz kechki ovqat pishirasizmi?"
+      },
+      {
+        "id": "A1_U03_L04_TR2",
+        "direction": "uz-en",
+        "source": "Soat nechada yotasiz?",
+        "answer": "What time do you go to bed?"
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U03_L04_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va savollarga javob bering."
+    },
+    "speaking_task": {
+      "id": "A1_U03_L04_ST1",
+      "instruction_uz": "Sherigingizga 4 ta Do you savol bering."
+    },
+    "writing_task": {
+      "id": "A1_U03_L04_WT1",
+      "instruction_uz": "Do'stingizga 4 ta savol yozing.",
+      "model_answer": "Do you get up early? What time do you have dinner? Do you read in the evening? What time do you go to bed?"
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U03_L04_RP1",
+      "scenario": "Interview about daily routine",
+      "ai_role": "Interviewer",
+      "learner_role": "You",
+      "goal": "Answer questions about your day",
+      "useful_expressions": [
+        "Yes, I do.",
+        "No, I don't.",
+        "I ... at ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Answers 4 questions",
+        "Uses short answers"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U03_L04_RP2",
+      "scenario": "New roommate questions",
+      "ai_role": "Roommate",
+      "learner_role": "You",
+      "goal": "Ask about habits",
+      "useful_expressions": [
+        "Do you ...?",
+        "What time do you ...?",
+        "Me too."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Asks 3 questions",
+        "Uses do correctly"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "sleep",
+      "go to bed",
+      "dinner",
+      "cook",
+      "always",
+      "sometimes",
+      "evening",
+      "read",
+      "What time",
+      "night"
+    ],
+    "main_grammar": "Do + I/you/we/they + verb? Yes, I do. No, I don't.",
+    "useful_expressions": [
+      "Do you ...?",
+      "What time do you ...?",
+      "Yes, I do."
+    ],
+    "checklist": [
+      "I can ask Do you questions",
+      "I can give short answers",
+      "I can ask What time"
+    ]
+  },
+  "homework": [
+    "Review 10 words with the schedule.",
+    "Write 5 questions about daily routine.",
+    "Interview a family member and write the answers."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-05"
+  },
+  "content_version": "0.1.0"
+}

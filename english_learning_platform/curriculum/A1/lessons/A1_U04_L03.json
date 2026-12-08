@@ -1,0 +1,732 @@
+{
+  "lesson_id": "A1_U04_L03",
+  "level": "A1",
+  "unit_id": "A1_U04",
+  "lesson_number": 3,
+  "title_en": "Quarter Past, Quarter To and Minutes",
+  "title_uz": "Chorak o'tib, chorak qolib va daqiqalar",
+  "duration_minutes": 12,
+  "topic": "Telling time: quarter and minutes",
+  "learning_objectives": [
+    {
+      "en": "Say quarter past and quarter to",
+      "uz": "Quarter past va quarter to aytish"
+    },
+    {
+      "en": "Say minutes past and to",
+      "uz": "Daqiqalarni past va to bilan aytish"
+    },
+    {
+      "en": "Say digital times",
+      "uz": "Raqamli vaqtni aytish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U04_L02"
+  ],
+  "communication_outcome": "You can tell almost any time using past and to.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U04_L03_V01",
+      "en": "quarter",
+      "ipa": "/ˈkwɔːtə/",
+      "pronunciation_uz": "kvote",
+      "uz": "chorak (15 daqiqa)",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Telling time: quarter and minutes",
+      "example_en": "It's quarter past ten.",
+      "example_uz": "Soat o'nu o'n besh daqiqa.",
+      "collocations": "a quarter of an hour",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L03_V02",
+      "en": "past",
+      "ipa": "/pɑːst/",
+      "pronunciation_uz": "paast",
+      "uz": "o'tib",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Telling time: quarter and minutes",
+      "example_en": "It's ten past two.",
+      "example_uz": "Soat ikkidan o'n daqiqa o'tdi.",
+      "collocations": "half past",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L03_V03",
+      "en": "to",
+      "ipa": "/tuː/",
+      "pronunciation_uz": "tu",
+      "uz": "qolib (… ga)",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Telling time: quarter and minutes",
+      "example_en": "It's ten to three.",
+      "example_uz": "Soat uchga o'n daqiqa bor.",
+      "collocations": "quarter to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L03_V04",
+      "en": "minute",
+      "ipa": "/ˈmɪnɪt/",
+      "pronunciation_uz": "minit",
+      "uz": "daqiqa",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Telling time: quarter and minutes",
+      "example_en": "Wait one minute.",
+      "example_uz": "Bir daqiqa kuting.",
+      "collocations": "in five minutes",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L03_V05",
+      "en": "second",
+      "ipa": "/ˈsekənd/",
+      "pronunciation_uz": "sekend",
+      "uz": "soniya",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Telling time: quarter and minutes",
+      "example_en": "Wait a second.",
+      "example_uz": "Bir soniya kuting.",
+      "collocations": "just a second",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L03_V06",
+      "en": "morning",
+      "ipa": "/ˈmɔːnɪŋ/",
+      "pronunciation_uz": "moning",
+      "uz": "ertalab",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Telling time: quarter and minutes",
+      "example_en": "I run in the morning.",
+      "example_uz": "Men ertalab yuguraman.",
+      "collocations": "in the morning",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L03_V07",
+      "en": "afternoon",
+      "ipa": "/ˌɑːftəˈnuːn/",
+      "pronunciation_uz": "aaftenuun",
+      "uz": "tushdan keyin",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Telling time: quarter and minutes",
+      "example_en": "I study in the afternoon.",
+      "example_uz": "Men tushdan keyin o'qiyman.",
+      "collocations": "in the afternoon",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L03_V08",
+      "en": "evening",
+      "ipa": "/ˈiːvnɪŋ/",
+      "pronunciation_uz": "iivning",
+      "uz": "kechqurun",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Telling time: quarter and minutes",
+      "example_en": "We eat in the evening.",
+      "example_uz": "Biz kechqurun ovqatlanamiz.",
+      "collocations": "in the evening",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L03_V09",
+      "en": "night",
+      "ipa": "/naɪt/",
+      "pronunciation_uz": "nayt",
+      "uz": "tun",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Telling time: quarter and minutes",
+      "example_en": "I sleep at night.",
+      "example_uz": "Men tunda uxlayman.",
+      "collocations": "at night",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L03_V10",
+      "en": "a.m. / p.m.",
+      "ipa": "/ˌeɪ ˈem/ /ˌpiː ˈem/",
+      "pronunciation_uz": "ey em / pii em",
+      "uz": "kunduzgacha / kunduzdan keyin",
+      "part_of_speech": "abbreviation",
+      "level": "A1",
+      "topic": "Telling time: quarter and minutes",
+      "example_en": "The class is at 9 a.m.",
+      "example_uz": "Dars ertalab 9 da.",
+      "collocations": "8 p.m.",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two colleagues check the time before a meeting.",
+    "context_uz": "Ikki hamkasb yig'ilishdan oldin vaqtni tekshirmoqda.",
+    "speakers": [
+      {
+        "name": "Laura",
+        "role": "colleague"
+      },
+      {
+        "name": "Bobur",
+        "role": "colleague"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Laura",
+        "en": "Bobur, what time is it?",
+        "uz": "Bobur, soat necha?"
+      },
+      {
+        "line": 2,
+        "speaker": "Bobur",
+        "en": "It's quarter to ten.",
+        "uz": "Soat o'nga chorak qoldi."
+      },
+      {
+        "line": 3,
+        "speaker": "Laura",
+        "en": "Oh no! The meeting is at ten o'clock.",
+        "uz": "Voy! Yig'ilish o'nda."
+      },
+      {
+        "line": 4,
+        "speaker": "Bobur",
+        "en": "Don't worry. We have fifteen minutes.",
+        "uz": "Xavotir olmang. O'n besh daqiqamiz bor."
+      },
+      {
+        "line": 5,
+        "speaker": "Laura",
+        "en": "Is the room ready?",
+        "uz": "Xona tayyormi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Bobur",
+        "en": "Yes. I opened it at ten past nine.",
+        "uz": "Ha. Uni to'qqizdan o'n daqiqa o'tganda ochdim."
+      },
+      {
+        "line": 7,
+        "speaker": "Laura",
+        "en": "Great. Let's go.",
+        "uz": "Yaxshi. Ketdik."
+      },
+      {
+        "line": 8,
+        "speaker": "Bobur",
+        "en": "After the meeting we have lunch at quarter past twelve.",
+        "uz": "Yig'ilishdan keyin 12:15 da tushlik qilamiz."
+      }
+    ],
+    "key_expressions": [
+      "quarter to",
+      "quarter past",
+      "ten past nine"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What time is it?",
+        "answer": "Quarter to ten."
+      },
+      {
+        "q": "When is the meeting?",
+        "answer": "At ten o'clock."
+      },
+      {
+        "q": "When is lunch?",
+        "answer": "At quarter past twelve."
+      }
+    ],
+    "shadowing_task": "Say: It's quarter past ... It's ten to ..."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G027",
+      "pattern": "minutes + past/to + hour",
+      "explanation_uz": "Soatning birinchi yarmida (1-30 daqiqa) 'past' ishlatiladi: ten past two (2:10), quarter past two (2:15), twenty past two (2:20). Ikkinchi yarmida (31-59) 'to' ishlatiladi va keyingi soat aytiladi: twenty to three (2:40), quarter to three (2:45), five to three (2:55). Raqamli aytish ham mumkin: 2:10 = two ten, 2:45 = two forty-five. Ertalab - in the morning, tushdan keyin - in the afternoon, kechqurun - in the evening, lekin at night!",
+      "forms": {
+        "positive": "It's ten past two.",
+        "negative": "It isn't quarter to three.",
+        "question": "What time does the class start?"
+      },
+      "examples": [
+        {
+          "en": "It's quarter past ten.",
+          "uz": "Soat o'nu o'n besh."
+        },
+        {
+          "en": "It's twenty to nine.",
+          "uz": "Soat to'qqizga yigirma daqiqa bor."
+        },
+        {
+          "en": "The train is at 6:45 p.m.",
+          "uz": "Poyezd kechki 6:45 da."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "It's ten to two. (2:10)",
+          "correct": "It's ten past two.",
+          "note_uz": "2:10 = ten past two, 1:50 = ten to two."
+        },
+        {
+          "incorrect": "I study at the morning.",
+          "correct": "I study in the morning.",
+          "note_uz": "in the morning/afternoon/evening, lekin at night."
+        },
+        {
+          "incorrect": "It's quarter to two. (2:15)",
+          "correct": "It's quarter past two.",
+          "note_uz": "2:15 = quarter past; 1:45 = quarter to two."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Say 6:15.",
+          "answer": "It's quarter past six."
+        },
+        {
+          "prompt": "Say 6:45.",
+          "answer": "It's quarter to seven."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Station voice",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Attention please. The train to Samarkand leaves at quarter past eight. The train to Bukhara leaves at twenty to nine. The train to Tashkent leaves at five to ten. Please be at the platform ten minutes early.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U04_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "When does the train to Samarkand leave?",
+        "options": [
+          "9:55",
+          "8:15",
+          "8:45",
+          "8:40"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Quarter past eight = 8:15."
+      },
+      {
+        "q": "When does the Bukhara train leave?",
+        "options": [
+          "9:20",
+          "8:20",
+          "8:40",
+          "8:15"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Twenty to nine = 8:40."
+      },
+      {
+        "q": "When does the Tashkent train leave?",
+        "options": [
+          "10:05",
+          "10:55",
+          "9:05",
+          "9:55"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Five to ten = 9:55."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "platform",
+        "uz": "platforma"
+      },
+      {
+        "en": "leaves",
+        "uz": "jo'naydi"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "It's quarter past three.",
+      "It's quarter to four.",
+      "It's ten past five.",
+      "It's twenty to seven.",
+      "The train is at five to nine."
+    ],
+    "pronunciation_focus": "'quarter' - 'KVO-te'. 'twenty' - 'TVEN-ti'. 'fifteen' va 'fifty' ni farqlang: fif-TIIN / FIF-ti.",
+    "question_answer": [
+      {
+        "q": "What time is it now?",
+        "model_answer": "It's ..."
+      },
+      {
+        "q": "What time is the lesson?",
+        "model_answer": "It's at ..."
+      }
+    ],
+    "sentence_construction": [
+      "Say 4 times with past.",
+      "Say 4 times with to."
+    ],
+    "short_monologue": "Say your timetable for tomorrow in 6 sentences.",
+    "ai_tutor_conversation": "The AI tutor says a time in numbers. You say it in words."
+  },
+  "reading": {
+    "title": "The Timetable",
+    "text_en": "This is Mina's school timetable. Maths is at ten past nine. English is at quarter to eleven. Break is at twenty past twelve. Lunch is at quarter to one. In the afternoon she has art at ten past two. School finishes at five to four. Mina goes home and does her homework in the evening.",
+    "text_uz": "Bu Minaning maktab jadvali. Matematika 9:10 da. Ingliz tili 10:45 da. Tanaffus 12:20 da. Tushlik 12:45 da. Tushdan keyin 2:10 da rasm darsi bor. Maktab 3:55 da tugaydi. Mina uyga boradi va kechqurun uy vazifasini bajaradi.",
+    "key_vocabulary": [
+      "timetable",
+      "maths",
+      "break",
+      "finishes"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Mina's school day."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "When is English?",
+        "answer": "At quarter to eleven."
+      },
+      {
+        "q": "When does school finish?",
+        "answer": "At five to four."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Does Mina have art in the morning?",
+        "answer": "No, she has art in the afternoon."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U04_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Ertangi kun jadvalingizni yozing (5 ta vaqt, past/to bilan).",
+    "model_answer": "I get up at quarter past six. I leave home at twenty to eight. My class is at ten past nine. I have lunch at quarter to one. I go home at five to six.",
+    "assessment_criteria": [
+      "Uses past",
+      "Uses to",
+      "Correct hours"
+    ],
+    "common_mistakes": [
+      "past/to adashtirish"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U04_L03_MC1",
+        "q": "2:15 is ___.",
+        "options": [
+          "quarter to two",
+          "quarter past two",
+          "half past two",
+          "quarter past three"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "2:15 = quarter past two."
+      },
+      {
+        "id": "A1_U04_L03_MC2",
+        "q": "2:45 is ___.",
+        "options": [
+          "quarter past two",
+          "half past two",
+          "quarter to three",
+          "quarter to two"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "2:45 = quarter to three."
+      },
+      {
+        "id": "A1_U04_L03_MC3",
+        "q": "I study ___ the afternoon.",
+        "options": [
+          "at",
+          "on",
+          "to",
+          "in"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "in the afternoon."
+      },
+      {
+        "id": "A1_U04_L03_MC4",
+        "q": "I sleep ___ night.",
+        "options": [
+          "at",
+          "in",
+          "to",
+          "on"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "at night."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U04_L03_FB1",
+        "sentence": "It's ten ____ four. (4:10)",
+        "answer": "past",
+        "explanation_uz": "4:10 = ten past four."
+      },
+      {
+        "id": "A1_U04_L03_FB2",
+        "sentence": "It's twenty ____ five. (4:40)",
+        "answer": "to",
+        "explanation_uz": "4:40 = twenty to five."
+      },
+      {
+        "id": "A1_U04_L03_FB3",
+        "sentence": "I have lunch ____ the afternoon.",
+        "answer": "in",
+        "explanation_uz": "in the afternoon."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U04_L03_SB1",
+        "words": [
+          "quarter",
+          "It's",
+          "past",
+          "six",
+          "."
+        ],
+        "answer": "It's quarter past six.",
+        "explanation_uz": "It's quarter past + soat."
+      },
+      {
+        "id": "A1_U04_L03_SB2",
+        "words": [
+          "to",
+          "ten",
+          "It's",
+          "eight",
+          "."
+        ],
+        "answer": "It's ten to eight.",
+        "explanation_uz": "It's ten to + keyingi soat."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U04_L03_TR1",
+        "direction": "en-uz",
+        "source": "The train is at twenty to ten.",
+        "answer": "Poyezd 9:40 da."
+      },
+      {
+        "id": "A1_U04_L03_TR2",
+        "direction": "uz-en",
+        "source": "Soat uchga chorak qoldi.",
+        "answer": "It's quarter to three."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U04_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va poyezd vaqtlarini yozing."
+    },
+    "speaking_task": {
+      "id": "A1_U04_L03_ST1",
+      "instruction_uz": "Rasmdagi 6 ta vaqtni ayting."
+    },
+    "writing_task": {
+      "id": "A1_U04_L03_WT1",
+      "instruction_uz": "Maktab yoki ish jadvalingizni yozing.",
+      "model_answer": "My class is at quarter past nine. Break is at twenty to eleven. Lunch is at quarter to one. I go home at five to five."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U04_L03_RP1",
+      "scenario": "Train station",
+      "ai_role": "Ticket seller",
+      "learner_role": "You",
+      "goal": "Buy a ticket and check the departure time",
+      "useful_expressions": [
+        "What time is the train to ...?",
+        "It leaves at ...",
+        "One ticket, please."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Asks time",
+        "Understands past/to"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U04_L03_RP2",
+      "scenario": "Calling a doctor's office",
+      "ai_role": "Receptionist",
+      "learner_role": "You",
+      "goal": "Make an appointment time",
+      "useful_expressions": [
+        "I'd like an appointment.",
+        "Is quarter past ten OK?",
+        "Yes, that's fine."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Suggests a time",
+        "Confirms the time"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "quarter",
+      "past",
+      "to",
+      "minute",
+      "second",
+      "morning",
+      "afternoon",
+      "evening",
+      "night",
+      "a.m. / p.m."
+    ],
+    "main_grammar": "past (1-30), to (31-59), quarter past/to; in the morning/afternoon/evening, at night.",
+    "useful_expressions": [
+      "quarter past",
+      "quarter to",
+      "ten to"
+    ],
+    "checklist": [
+      "I can say quarter past/to",
+      "I can say minutes past/to",
+      "I can use in the morning/at night"
+    ]
+  },
+  "homework": [
+    "Review 10 words with the schedule.",
+    "Write 6 times with past and to.",
+    "Say the time every hour tomorrow."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-05"
+  },
+  "content_version": "0.1.0"
+}

@@ -1,0 +1,797 @@
+{
+  "lesson_id": "C1_U06_L01",
+  "level": "C1",
+  "unit_id": "C1_U06",
+  "lesson_number": 1,
+  "title_en": "Advanced Relatives",
+  "title_uz": "Murakkab nisbiy gaplar",
+  "duration_minutes": 12,
+  "topic": "relative clauses with prepositions and quantifiers",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: relative clauses with prepositions and quantifiers",
+      "uz": "Grammatikani qo'llash: relative clauses with prepositions and quantifiers"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U05_L08"
+  ],
+  "communication_outcome": "You can talk and write about: relative clauses with prepositions and quantifiers.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U06_L01_V01",
+      "en": "extent",
+      "ipa": "/ɪkˈstent/",
+      "pronunciation_uz": "ikstent",
+      "uz": "daraja",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "relative clauses with prepositions and quantifiers",
+      "example_en": "To some extent.",
+      "example_uz": "Ma'lum darajada.",
+      "collocations": "to what extent",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L01_V02",
+      "en": "whereby",
+      "ipa": "/weəˈbaɪ/",
+      "pronunciation_uz": "weebay",
+      "uz": "buning natijasida",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "relative clauses with prepositions and quantifiers",
+      "example_en": "A system whereby...",
+      "example_uz": "...bo'ladigan tizim.",
+      "collocations": "a process whereby",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L01_V03",
+      "en": "whereas",
+      "ipa": "/weərˈæz/",
+      "pronunciation_uz": "weerez",
+      "uz": "holbuki",
+      "part_of_speech": "conjunction",
+      "level": "C1",
+      "topic": "relative clauses with prepositions and quantifiers",
+      "example_en": "He is shy, whereas she is bold.",
+      "example_uz": "U uyatchan, u esa dadil.",
+      "collocations": "whereas others",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L01_V04",
+      "en": "hence",
+      "ipa": "/hens/",
+      "pronunciation_uz": "hens",
+      "uz": "shuning uchun",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "relative clauses with prepositions and quantifiers",
+      "example_en": "Hence the delay.",
+      "example_uz": "Shu sababli kechikish.",
+      "collocations": "and hence",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L01_V05",
+      "en": "thereby",
+      "ipa": "/ˌðeəˈbaɪ/",
+      "pronunciation_uz": "dheebay",
+      "uz": "shu orqali",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "relative clauses with prepositions and quantifiers",
+      "example_en": "Thereby reducing costs.",
+      "example_uz": "Shu bilan xarajatni kamaytirib.",
+      "collocations": "thereby ensuring",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L01_V06",
+      "en": "incentive",
+      "ipa": "/ɪnˈsentɪv/",
+      "pronunciation_uz": "insentiv",
+      "uz": "rag'bat",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "relative clauses with prepositions and quantifiers",
+      "example_en": "A financial incentive.",
+      "example_uz": "Moliyaviy rag'bat.",
+      "collocations": "provide an incentive",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L01_V07",
+      "en": "consultant",
+      "ipa": "/kənˈsʌltənt/",
+      "pronunciation_uz": "kensaltent",
+      "uz": "maslahatchi",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "relative clauses with prepositions and quantifiers",
+      "example_en": "Hire a consultant.",
+      "example_uz": "Maslahatchi yollang.",
+      "collocations": "senior consultant",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L01_V08",
+      "en": "allocate",
+      "ipa": "/ˈæləkeɪt/",
+      "pronunciation_uz": "elekeyt",
+      "uz": "ajratmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "relative clauses with prepositions and quantifiers",
+      "example_en": "Allocate resources.",
+      "example_uz": "Resurslarni ajrating.",
+      "collocations": "allocate funds",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L01_V09",
+      "en": "subsidiary",
+      "ipa": "/səbˈsɪdiəri/",
+      "pronunciation_uz": "sebsidiəri",
+      "uz": "filial",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "relative clauses with prepositions and quantifiers",
+      "example_en": "A foreign subsidiary.",
+      "example_uz": "Xorijiy filial.",
+      "collocations": "wholly-owned subsidiary",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L01_V10",
+      "en": "pioneering",
+      "ipa": "/ˌpaɪəˈnɪərɪŋ/",
+      "pronunciation_uz": "payeniering",
+      "uz": "kashfiyotchi",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "relative clauses with prepositions and quantifiers",
+      "example_en": "Pioneering work.",
+      "example_uz": "Kashfiyotchi ish.",
+      "collocations": "pioneering research",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L01_V11",
+      "en": "grant",
+      "ipa": "/ɡrɑːnt/",
+      "pronunciation_uz": "graant",
+      "uz": "grant",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "relative clauses with prepositions and quantifiers",
+      "example_en": "A research grant.",
+      "example_uz": "Tadqiqot granti.",
+      "collocations": "secure a grant",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L01_V12",
+      "en": "undertake",
+      "ipa": "/ˌʌndəˈteɪk/",
+      "pronunciation_uz": "andeteyk",
+      "uz": "o'z zimmasiga olmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "relative clauses with prepositions and quantifiers",
+      "example_en": "Undertake research.",
+      "example_uz": "Tadqiqotni zimmaga oling.",
+      "collocations": "undertake a study",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L01_V13",
+      "en": "collaborator",
+      "ipa": "/kəˈlæbəreɪtə/",
+      "pronunciation_uz": "kelabereyte",
+      "uz": "hamkor",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "relative clauses with prepositions and quantifiers",
+      "example_en": "A long-time collaborator.",
+      "example_uz": "Uzoq yillik hamkor.",
+      "collocations": "close collaborator",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L01_V14",
+      "en": "outcome",
+      "ipa": "/ˈaʊtkʌm/",
+      "pronunciation_uz": "autkam",
+      "uz": "natija",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "relative clauses with prepositions and quantifiers",
+      "example_en": "The outcome of the study.",
+      "example_uz": "Tadqiqot natijasi.",
+      "collocations": "positive outcome",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A professor introduces a research team.",
+    "context_uz": "Professor tadqiqot jamoasini tanishtiradi.",
+    "speakers": [
+      {
+        "name": "Prof",
+        "role": "professor"
+      },
+      {
+        "name": "Guest",
+        "role": "visitor"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Prof",
+        "en": "This is Dr Kim, with whom I have collaborated for years.",
+        "uz": "Bu Dr Kim, u bilan yillar davomida hamkorlik qilganman."
+      },
+      {
+        "line": 2,
+        "speaker": "Guest",
+        "en": "And the team?",
+        "uz": "Jamoa-chi?"
+      },
+      {
+        "line": 3,
+        "speaker": "Prof",
+        "en": "Twelve researchers, several of whom are visiting from abroad.",
+        "uz": "O'n ikki tadqiqotchi, ularning bir nechtasi chet eldan keladi."
+      },
+      {
+        "line": 4,
+        "speaker": "Guest",
+        "en": "How was the study funded?",
+        "uz": "Tadqiqot qanday moliyalashtirildi?"
+      },
+      {
+        "line": 5,
+        "speaker": "Prof",
+        "en": "Through a grant, the size of which surprised us.",
+        "uz": "Grant orqali, uning hajmi bizni hayratga soldi."
+      },
+      {
+        "line": 6,
+        "speaker": "Guest",
+        "en": "To what extent did it change the outcome?",
+        "uz": "Bu natijani qay darajada o'zgartirdi?"
+      }
+    ],
+    "key_expressions": [
+      "This is Dr Kim, with whom I have collaborated for years.",
+      "Twelve researchers, several of whom are visiting from abroad.",
+      "Through a grant, the size of which surprised us."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "With whom has the professor collaborated?",
+        "answer": "Dr Kim."
+      },
+      {
+        "q": "How many researchers?",
+        "answer": "Twelve."
+      },
+      {
+        "q": "What surprised them?",
+        "answer": "The grant size."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G585",
+      "pattern": "preposition + whom/which (the person to whom, the extent to which); quantifier + of which/whom (many of whom); sentential which",
+      "explanation_uz": "Prepozitsiya + whom/which: the colleague with whom I work; the extent to which...; Miqdor + of whom/which: several of whom were experts. Sentential which: He resigned, which surprised us. Whose: a firm whose profits fell.",
+      "forms": {
+        "positive": "The colleague with whom I work is brilliant.",
+        "negative": "The firm, whose profits fell, did not cut staff.",
+        "question": "To what extent is this true?"
+      },
+      "examples": [
+        {
+          "en": "The colleague with whom I work is brilliant.",
+          "uz": "Men bilan ishlaydigan hamkasb a'lo."
+        },
+        {
+          "en": "She hired ten experts, several of whom were foreign.",
+          "uz": "U o'nta mutaxassis yolladi, ularning bir nechtasi chet ellik edi."
+        },
+        {
+          "en": "He resigned, which surprised everyone.",
+          "uz": "U iste'foga chiqdi, bu hammani hayratga soldi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "The colleague who I work with whom",
+          "correct": "The colleague with whom I work",
+          "note_uz": "whom."
+        },
+        {
+          "incorrect": "Several of them were foreign, who",
+          "correct": "several of whom were foreign",
+          "note_uz": "of whom."
+        },
+        {
+          "incorrect": "He resigned, what surprised us.",
+          "correct": "He resigned, which surprised us.",
+          "note_uz": "which."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "whom / with / colleague / the / i / work",
+          "answer": "the colleague with whom i work"
+        },
+        {
+          "prompt": "surprised / which / resigned / he / us",
+          "answer": "he resigned which surprised us"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "And the team? How was the study funded? To what extent did it change the outcome?",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p02_a.zip",
+      "file": "C1_U06_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Collaborator?",
+        "options": [
+          "Dr Kim",
+          "Nobody",
+          "Dr Fox",
+          "Dr Lee"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Kim."
+      },
+      {
+        "q": "Researchers?",
+        "options": [
+          "Ninety",
+          "Twelve",
+          "None",
+          "Two"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "twelve."
+      },
+      {
+        "q": "Visiting?",
+        "options": [
+          "All",
+          "None",
+          "Several",
+          "One"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "several."
+      },
+      {
+        "q": "Grant?",
+        "options": [
+          "Tiny",
+          "Lost",
+          "Free",
+          "Surprising size"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "size."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "The colleague with whom I work is brilliant.",
+        "uz": "Men bilan ishlaydigan hamkasb a'lo."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "This is Dr Kim, with whom I have collaborated for years.",
+      "... with whom ...",
+      "..., several of whom ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "With whom has the professor collaborated?",
+        "model_answer": "Dr Kim."
+      },
+      {
+        "q": "How many researchers?",
+        "model_answer": "Twelve."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: compress ideas with relatives"
+  },
+  "reading": {
+    "title": "Packing Information into Relative Clauses",
+    "text_en": "Advanced writers use relative clauses to compress several ideas into one sentence. Prepositions can precede the relative pronoun in formal style: the colleague with whom I work, the extent to which results vary. Quantifiers combine with of whom or of which: ten studies, most of which were small. A sentential which comments on an entire clause, as in the grant was cut, which delayed the project. Overloading a sentence, however, can reduce clarity. Used with restraint, such clauses lend a text density and elegance, but when they are stacked too deeply, the reader may lose track of the main point. A sound habit is to read a long sentence aloud and divide it wherever the sense becomes difficult to follow.",
+    "text_uz": "Ilg'or yozuvchilar bir nechta g'oyani bitta gapga siqish uchun nisbiy gaplardan foydalanadi. Rasmiy uslubda predlog nisbiy olmoshdan oldin kelishi mumkin: the colleague with whom I work, the extent to which results vary. Miqdor so'zlari of whom yoki of which bilan qo'shiladi: ten studies, most of which were small. Sentential which butun gapga izoh beradi: the grant was cut, which delayed the project. Biroq gapni haddan tashqari to'ldirish aniqlikni kamaytirishi mumkin. Me'yorida qo'llanganda, bunday gaplar matnga zichlik va nafislik beradi, lekin juda chuqur taxlansa, o'quvchi asosiy fikrni yo'qotib qo'yishi mumkin. Yaxshi odat uzun gapni ovoz chiqarib o'qish va mazmunni kuzatish qiyinlashgan joyda uni bo'lishdir.",
+    "key_vocabulary": [
+      "compress",
+      "quantifiers",
+      "overloading"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Packing information."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What do relative clauses do?",
+        "answer": "Compress ideas."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What can precede the pronoun?",
+        "answer": "A preposition."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p04.zip",
+      "file": "C1_U06_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 5 sentences with advanced relative clauses.",
+    "model_answer": "The colleague with whom I work is brilliant. She hired ten experts, several of whom were foreign. He resigned, which surprised us. The extent to which it matters is unclear. The firm, whose profits fell, closed.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "The colleague who I work with whom",
+      "Several of them were foreign, who"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U06_L01_MC1",
+        "q": "The colleague with ___ I work is kind.",
+        "options": [
+          "whom",
+          "who",
+          "which",
+          "what"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "whom."
+      },
+      {
+        "id": "C1_U06_L01_MC2",
+        "q": "Ten experts, several of ___ were foreign.",
+        "options": [
+          "who",
+          "whom",
+          "them",
+          "which"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "of whom."
+      },
+      {
+        "id": "C1_U06_L01_MC3",
+        "q": "He resigned, ___ surprised us.",
+        "options": [
+          "who",
+          "that",
+          "which",
+          "what"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "which."
+      },
+      {
+        "id": "C1_U06_L01_MC4",
+        "q": "A firm ___ profits fell.",
+        "options": [
+          "which",
+          "that",
+          "who",
+          "whose"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "whose."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U06_L01_FB1",
+        "sentence": "The colleague with ____ I work. (whom)",
+        "answer": "whom",
+        "explanation_uz": "whom."
+      },
+      {
+        "id": "C1_U06_L01_FB2",
+        "sentence": "Ten experts, several of ____ were foreign. (whom)",
+        "answer": "whom",
+        "explanation_uz": "whom."
+      },
+      {
+        "id": "C1_U06_L01_FB3",
+        "sentence": "He resigned, ____ surprised us. (which)",
+        "answer": "which",
+        "explanation_uz": "which."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U06_L01_SB1",
+        "words": [
+          "The",
+          "colleague",
+          "with",
+          "whom",
+          "I",
+          "work",
+          "is",
+          "brilliant",
+          "."
+        ],
+        "answer": "The colleague with whom I work is brilliant.",
+        "explanation_uz": "preposition + whom"
+      },
+      {
+        "id": "C1_U06_L01_SB2",
+        "words": [
+          "He",
+          "resigned",
+          "which",
+          "surprised",
+          "us",
+          "."
+        ],
+        "answer": "He resigned, which surprised us.",
+        "explanation_uz": "sentential which"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U06_L01_TR1",
+        "direction": "en-uz",
+        "source": "She hired ten experts, several of whom were foreign.",
+        "answer": "U o'nta mutaxassis yolladi, ularning bir nechtasi chet ellik edi."
+      },
+      {
+        "id": "C1_U06_L01_TR2",
+        "direction": "uz-en",
+        "source": "U iste'foga chiqdi, bu bizni hayratga soldi.",
+        "answer": "He resigned, which surprised us."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U06_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U06_L01_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U06_L01_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "The colleague with whom I work is brilliant."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U06_L01_RP1",
+      "scenario": "Introduction",
+      "ai_role": "Professor",
+      "learner_role": "You",
+      "goal": "Introduce the team",
+      "useful_expressions": [
+        "with whom",
+        "several of whom",
+        "the extent to which"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U06_L01_RP2",
+      "scenario": "Introduction",
+      "ai_role": "Guest",
+      "learner_role": "You",
+      "goal": "Ask questions",
+      "useful_expressions": [
+        "to what extent",
+        "which",
+        "whose"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 questions",
+        "polite"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "extent",
+      "whereby",
+      "whereas",
+      "hence",
+      "thereby",
+      "incentive",
+      "consultant",
+      "allocate",
+      "subsidiary",
+      "pioneering",
+      "grant",
+      "undertake",
+      "collaborator",
+      "outcome"
+    ],
+    "main_grammar": "advanced relative clauses.",
+    "useful_expressions": [
+      "... with whom ...",
+      "..., several of whom ...",
+      "..., which ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

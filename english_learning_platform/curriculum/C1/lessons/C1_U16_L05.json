@@ -1,0 +1,759 @@
+{
+  "lesson_id": "C1_U16_L05",
+  "level": "C1",
+  "unit_id": "C1_U16",
+  "lesson_number": 5,
+  "title_en": "Recommending and Rating",
+  "title_uz": "Tavsiya va baholash",
+  "duration_minutes": 12,
+  "topic": "recommending and rating",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: recommending and rating",
+      "uz": "Grammatikani qo'llash: recommending and rating"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U16_L04"
+  ],
+  "communication_outcome": "You can talk and write about: recommending and rating.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U16_L05_V01",
+      "en": "recommend",
+      "ipa": "/ˌrekəˈmend/",
+      "pronunciation_uz": "rekemend",
+      "uz": "tavsiya qilmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "recommending and rating",
+      "example_en": "Recommend a book.",
+      "example_uz": "Kitob tavsiya qilmoq.",
+      "collocations": "highly recommend",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L05_V02",
+      "en": "must-see",
+      "ipa": "/ˈmʌst siː/",
+      "pronunciation_uz": "mast sii",
+      "uz": "albatta ko'rish kerak",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "recommending and rating",
+      "example_en": "A must-see film.",
+      "example_uz": "Albatta ko'rish kerak film.",
+      "collocations": "an absolute must-see",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L05_V03",
+      "en": "steer clear",
+      "ipa": "/stɪə klɪə/",
+      "pronunciation_uz": "stie klie",
+      "uz": "uzoq turmoq",
+      "part_of_speech": "phrase",
+      "level": "C1",
+      "topic": "recommending and rating",
+      "example_en": "Steer clear of it.",
+      "example_uz": "Undan uzoq turing.",
+      "collocations": "steer clear of",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L05_V04",
+      "en": "rating",
+      "ipa": "/ˈreɪtɪŋ/",
+      "pronunciation_uz": "reyting",
+      "uz": "reyting",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "recommending and rating",
+      "example_en": "A high rating.",
+      "example_uz": "Yuqori reyting.",
+      "collocations": "star rating",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L05_V05",
+      "en": "target audience",
+      "ipa": "/ˈtɑːɡɪt ˈɔːdiəns/",
+      "pronunciation_uz": "taagit oodiens",
+      "uz": "maqsadli auditoriya",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "recommending and rating",
+      "example_en": "The target audience.",
+      "example_uz": "Maqsadli auditoriya.",
+      "collocations": "aimed at the audience",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L05_V06",
+      "en": "niche",
+      "ipa": "/niːʃ/",
+      "pronunciation_uz": "niish",
+      "uz": "tor soha",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "recommending and rating",
+      "example_en": "A niche appeal.",
+      "example_uz": "Tor soha jozibasi.",
+      "collocations": "niche market",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L05_V07",
+      "en": "accessible",
+      "ipa": "/əkˈsesəbl/",
+      "pronunciation_uz": "eksesebl",
+      "uz": "tushunarli",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "recommending and rating",
+      "example_en": "An accessible book.",
+      "example_uz": "Tushunarli kitob.",
+      "collocations": "highly accessible",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L05_V08",
+      "en": "appeal",
+      "ipa": "/əˈpiːl/",
+      "pronunciation_uz": "epiil",
+      "uz": "jozibasi",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "recommending and rating",
+      "example_en": "Wide appeal.",
+      "example_uz": "Keng jozibasi.",
+      "collocations": "broad appeal",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L05_V09",
+      "en": "provided that",
+      "ipa": "/prəˈvaɪdɪd ðæt/",
+      "pronunciation_uz": "prevaydid dhat",
+      "uz": "agar",
+      "part_of_speech": "conjunction",
+      "level": "C1",
+      "topic": "recommending and rating",
+      "example_en": "Provided that you like it.",
+      "example_uz": "Agar yoqsa.",
+      "collocations": "provided that",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L05_V10",
+      "en": "worthwhile",
+      "ipa": "/ˌwɜːθˈwaɪl/",
+      "pronunciation_uz": "weethwayl",
+      "uz": "arziydigan",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "recommending and rating",
+      "example_en": "A worthwhile read.",
+      "example_uz": "Arziydigan o'qish.",
+      "collocations": "well worthwhile",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L05_V11",
+      "en": "overall",
+      "ipa": "/ˌəʊvərˈɔːl/",
+      "pronunciation_uz": "ouveroool",
+      "uz": "umuman",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "recommending and rating",
+      "example_en": "Overall, a good film.",
+      "example_uz": "Umuman, yaxshi film.",
+      "collocations": "overall verdict",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U16_L05_V12",
+      "en": "mixed",
+      "ipa": "/mɪkst/",
+      "pronunciation_uz": "mikst",
+      "uz": "aralash",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "recommending and rating",
+      "example_en": "Mixed reviews.",
+      "example_uz": "Aralash taqrizlar.",
+      "collocations": "mixed feelings",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A bookseller recommends a novel to a customer.",
+    "context_uz": "Kitobchi xaridorga roman tavsiya qiladi.",
+    "speakers": [
+      {
+        "name": "Seller",
+        "role": "bookseller"
+      },
+      {
+        "name": "Dara",
+        "role": "customer"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Dara",
+        "en": "I want something gripping, but not too violent.",
+        "uz": "Qiziqarli, lekin juda zo'ravon bo'lmagan narsa xohlayman."
+      },
+      {
+        "line": 2,
+        "speaker": "Seller",
+        "en": "I would highly recommend this novel. It is a must-read for mystery fans.",
+        "uz": "Bu romanni qattiq tavsiya qilaman. Sirli janr muxlislari uchun albatta o'qish kerak."
+      },
+      {
+        "line": 3,
+        "speaker": "Dara",
+        "en": "Is it accessible?",
+        "uz": "U tushunarlimi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Seller",
+        "en": "Very. Provided that you enjoy slow starts, you will love it.",
+        "uz": "Juda. Sekin boshlanishni yoqtirsangiz, sevib qolasiz."
+      },
+      {
+        "line": 5,
+        "speaker": "Dara",
+        "en": "What about the reviews?",
+        "uz": "Taqrizlar-chi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Seller",
+        "en": "Four out of five overall, though steer clear if you dislike open endings.",
+        "uz": "Umuman beshdan to'rt, lekin ochiq yakunni yoqtirmasangiz, uzoq turing."
+      }
+    ],
+    "key_expressions": [
+      "I want something gripping, but not too violent.",
+      "Is it accessible?",
+      "What about the reviews?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What does Dara want?",
+        "answer": "A gripping novel."
+      },
+      {
+        "q": "What is the rating?",
+        "answer": "Four out of five."
+      },
+      {
+        "q": "Who should steer clear?",
+        "answer": "Those who dislike open endings."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G669",
+      "pattern": "recommendation language: I would recommend, well worth, is a must-see, steer clear of, ratings (four out of five), target audience; conditional recommendations",
+      "explanation_uz": "Tavsiya: I would highly recommend it to..., It is well worth..., A must-read for..., Steer clear of it if... Shartli: Provided that you enjoy slow films, you will... Baho: 4/5, a solid four stars.",
+      "forms": {
+        "positive": "I would highly recommend it to history lovers.",
+        "negative": "I would steer clear of it if you dislike violence.",
+        "question": "Who would enjoy this the most?"
+      },
+      "examples": [
+        {
+          "en": "I would highly recommend it to history lovers.",
+          "uz": "Uni tarix ixlosmandlariga qattiq tavsiya qilaman."
+        },
+        {
+          "en": "It is a must-see for fans of the genre.",
+          "uz": "Bu janr muxlislari uchun albatta ko'rish kerak."
+        },
+        {
+          "en": "Steer clear of it if you dislike violence.",
+          "uz": "Zo'ravonlikni yoqtirmasangiz, undan uzoq turing."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I would recommend it for history lovers.",
+          "correct": "I would recommend it to history lovers.",
+          "note_uz": "to."
+        },
+        {
+          "incorrect": "It is must-see.",
+          "correct": "It is a must-see.",
+          "note_uz": "a."
+        },
+        {
+          "incorrect": "Steer clear it.",
+          "correct": "Steer clear of it.",
+          "note_uz": "of."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "recommend / would / I / highly / it",
+          "answer": "i would highly recommend it"
+        },
+        {
+          "prompt": "clear / steer / of / it",
+          "answer": "steer clear of it"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "I would highly recommend this novel. It is a must-read for mystery fans. Very. Provided that you enjoy slow starts, you will love it. Four out of five overall, though steer clear if you dislike open endings.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p04_b.zip",
+      "file": "C1_U16_L05_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Wants?",
+        "options": [
+          "Gripping",
+          "Cheap",
+          "Short",
+          "Funny"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "gripping."
+      },
+      {
+        "q": "Rating?",
+        "options": [
+          "0/5",
+          "4/5",
+          "2/5",
+          "1/5"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "four."
+      },
+      {
+        "q": "Must-read for?",
+        "options": [
+          "Kids",
+          "Pilots",
+          "Mystery fans",
+          "Chefs"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "mystery."
+      },
+      {
+        "q": "Avoid if?",
+        "options": [
+          "Slow starts",
+          "Mystery",
+          "Length",
+          "Open endings"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "open endings."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "I would highly recommend it to history lovers.",
+        "uz": "Uni tarix ixlosmandlariga qattiq tavsiya qilaman."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "I want something gripping, but not too violent.",
+      "I would highly recommend ...",
+      "Provided that ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What does Dara want?",
+        "model_answer": "A gripping novel."
+      },
+      {
+        "q": "What is the rating?",
+        "model_answer": "Four out of five."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: recommend a work"
+  },
+  "reading": {
+    "title": "Making a Recommendation",
+    "text_en": "A recommendation matches a work to a reader. Strong phrases such as I would highly recommend and a must-read signal enthusiasm, while steer clear of warns readers off. Conditional clauses with provided that make the advice precise, since a work rarely suits everyone. Numerical ratings give a quick summary, but the target audience and the reasons behind the score are what make the advice useful. A brief description of the plot should avoid revealing too much, since spoilers diminish the pleasure of discovery. Ultimately, an honest recommendation names both the strengths and the limits of a work, and so earns the trust of readers who may later return for more.",
+    "text_uz": "Tavsiya asarni o'quvchiga moslaydi. I would highly recommend va a must-read kabi kuchli iboralar ishtiyoqni bildiradi, steer clear of esa o'quvchilarni ogohlantiradi. Provided that bilan shartli gaplar maslahatni aniq qiladi, chunki asar kamdan-kam hammaga mos keladi. Raqamli baholar tezkor xulosa beradi, lekin maqsadli auditoriya va ball ortidagi sabablar maslahatni foydali qiladi. Syujetning qisqa bayoni juda ko'p narsani ochib bermasligi kerak, chunki oldindan aytib qo'yish kashf qilish zavqini kamaytiradi. Oxir-oqibat, samimiy tavsiya asarning kuchli tomonlarini ham, cheklovlarini ham nomlaydi va shu tariqa keyinroq yana qaytishi mumkin bo'lgan o'quvchilarning ishonchini qozonadi.",
+    "key_vocabulary": [
+      "enthusiasm",
+      "warns",
+      "precise"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Making a recommendation."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does a must-read signal?",
+        "answer": "Enthusiasm."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What do conditional clauses do?",
+        "answer": "Make the advice precise."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p10.zip",
+      "file": "C1_U16_L05_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 5 sentences recommending a book or film.",
+    "model_answer": "I would highly recommend it to mystery fans. It is a must-read. Provided that you enjoy slow starts, you will love it. Steer clear of it if you dislike open endings. Overall, it deserves four stars out of five.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "I would recommend it for history lovers.",
+      "It is must-see."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U16_L05_MC1",
+        "q": "I would highly ___ it.",
+        "options": [
+          "recommend",
+          "recommends",
+          "recommending",
+          "recommended to"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "recommend."
+      },
+      {
+        "id": "C1_U16_L05_MC2",
+        "q": "It is a ___ for fans.",
+        "options": [
+          "must-reading",
+          "must-read",
+          "musts",
+          "must read"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "must-read."
+      },
+      {
+        "id": "C1_U16_L05_MC3",
+        "q": "___ that you like it, buy it.",
+        "options": [
+          "Provide",
+          "Providing to",
+          "Provided",
+          "Provides"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "provided that."
+      },
+      {
+        "id": "C1_U16_L05_MC4",
+        "q": "Steer ___ of it.",
+        "options": [
+          "cleared",
+          "clearly",
+          "clean",
+          "clear"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "steer clear."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U16_L05_FB1",
+        "sentence": "I would highly ____ it. (recommend)",
+        "answer": "recommend",
+        "explanation_uz": "recommend."
+      },
+      {
+        "id": "C1_U16_L05_FB2",
+        "sentence": "It is a ____ for fans. (must-read)",
+        "answer": "must-read",
+        "explanation_uz": "must-read."
+      },
+      {
+        "id": "C1_U16_L05_FB3",
+        "sentence": "____ that you like it. (Provided)",
+        "answer": "Provided",
+        "explanation_uz": "Provided."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U16_L05_SB1",
+        "words": [
+          "I",
+          "would",
+          "highly",
+          "recommend",
+          "it",
+          "."
+        ],
+        "answer": "I would highly recommend it.",
+        "explanation_uz": "recommend"
+      },
+      {
+        "id": "C1_U16_L05_SB2",
+        "words": [
+          "Steer",
+          "clear",
+          "of",
+          "it",
+          "."
+        ],
+        "answer": "Steer clear of it.",
+        "explanation_uz": "warn"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U16_L05_TR1",
+        "direction": "en-uz",
+        "source": "I would highly recommend it to history lovers.",
+        "answer": "Uni tarix ixlosmandlariga qattiq tavsiya qilaman."
+      },
+      {
+        "id": "C1_U16_L05_TR2",
+        "direction": "uz-en",
+        "source": "Bu janr muxlislari uchun albatta ko'rish kerak.",
+        "answer": "It is a must-see for fans of the genre."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U16_L05_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U16_L05_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U16_L05_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "I would highly recommend it to mystery fans."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U16_L05_RP1",
+      "scenario": "Shop",
+      "ai_role": "Seller",
+      "learner_role": "You",
+      "goal": "Recommend a book",
+      "useful_expressions": [
+        "highly recommend",
+        "provided that",
+        "steer clear"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "persuasive"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U16_L05_RP2",
+      "scenario": "Shop",
+      "ai_role": "Customer",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I'm looking for",
+        "is it accessible",
+        "reviews"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "curious"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "recommend",
+      "must-see",
+      "steer clear",
+      "rating",
+      "target audience",
+      "niche",
+      "accessible",
+      "appeal",
+      "provided that",
+      "worthwhile",
+      "overall",
+      "mixed"
+    ],
+    "main_grammar": "recommendation language.",
+    "useful_expressions": [
+      "I would highly recommend ...",
+      "Provided that ...",
+      "Steer clear of ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

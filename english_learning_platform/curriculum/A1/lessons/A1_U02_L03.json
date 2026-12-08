@@ -1,0 +1,745 @@
+{
+  "lesson_id": "A1_U02_L03",
+  "level": "A1",
+  "unit_id": "A1_U02",
+  "lesson_number": 3,
+  "title_en": "Our and Their",
+  "title_uz": "Bizning va ularning",
+  "duration_minutes": 12,
+  "topic": "Family",
+  "learning_objectives": [
+    {
+      "en": "Use our and their",
+      "uz": "our va their dan foydalanish"
+    },
+    {
+      "en": "Use we are and they are",
+      "uz": "We are va they are dan foydalanish"
+    },
+    {
+      "en": "Talk about family groups",
+      "uz": "Oilaviy guruhlar haqida gapirish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U02_L02"
+  ],
+  "communication_outcome": "You can talk about 'we' and 'they' and use our and their.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U02_L03_V01",
+      "en": "we",
+      "ipa": "/wiː/",
+      "pronunciation_uz": "vi",
+      "uz": "biz",
+      "part_of_speech": "pronoun",
+      "level": "A1",
+      "topic": "Family",
+      "example_en": "We are a family.",
+      "example_uz": "Biz oilamiz.",
+      "collocations": "we are",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U02_L03_V02",
+      "en": "they",
+      "ipa": "/ðeɪ/",
+      "pronunciation_uz": "dhey",
+      "uz": "ular",
+      "part_of_speech": "pronoun",
+      "level": "A1",
+      "topic": "Family",
+      "example_en": "They are my parents.",
+      "example_uz": "Ular mening ota-onam.",
+      "collocations": "they are",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U02_L03_V03",
+      "en": "our",
+      "ipa": "/ˈaʊə/",
+      "pronunciation_uz": "aua",
+      "uz": "bizning",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "Family",
+      "example_en": "Our house is big.",
+      "example_uz": "Bizning uyimiz katta.",
+      "collocations": "our home",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U02_L03_V04",
+      "en": "their",
+      "ipa": "/ðeər/",
+      "pronunciation_uz": "dher",
+      "uz": "ularning",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "Family",
+      "example_en": "Their son is a student.",
+      "example_uz": "Ularning o'g'li talaba.",
+      "collocations": "their house",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U02_L03_V05",
+      "en": "children",
+      "ipa": "/ˈtʃɪldrən/",
+      "pronunciation_uz": "childrn",
+      "uz": "bolalar",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Family",
+      "example_en": "They have two children.",
+      "example_uz": "Ularning ikki farzandi bor.",
+      "collocations": "two children",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U02_L03_V06",
+      "en": "baby",
+      "ipa": "/ˈbeɪbi/",
+      "pronunciation_uz": "beybi",
+      "uz": "chaqaloq",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Family",
+      "example_en": "Their baby is one year old.",
+      "example_uz": "Ularning chaqalog'i bir yoshda.",
+      "collocations": "a new baby",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U02_L03_V07",
+      "en": "boy",
+      "ipa": "/bɔɪ/",
+      "pronunciation_uz": "boy",
+      "uz": "o'g'il bola",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Family",
+      "example_en": "The boy is my cousin.",
+      "example_uz": "O'g'il bola mening amakivachcham.",
+      "collocations": "a little boy",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U02_L03_V08",
+      "en": "girl",
+      "ipa": "/ɡɜːl/",
+      "pronunciation_uz": "gerl",
+      "uz": "qiz bola",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Family",
+      "example_en": "The girl is their daughter.",
+      "example_uz": "Qiz bola ularning qizi.",
+      "collocations": "a young girl",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U02_L03_V09",
+      "en": "big",
+      "ipa": "/bɪɡ/",
+      "pronunciation_uz": "big",
+      "uz": "katta",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Family",
+      "example_en": "We have a big family.",
+      "example_uz": "Bizning oilamiz katta.",
+      "collocations": "a big family",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U02_L03_V10",
+      "en": "small",
+      "ipa": "/smɔːl/",
+      "pronunciation_uz": "smol",
+      "uz": "kichik",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Family",
+      "example_en": "Their house is small.",
+      "example_uz": "Ularning uyi kichik.",
+      "collocations": "a small family",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U02_L03_V11",
+      "en": "with",
+      "ipa": "/wɪð/",
+      "pronunciation_uz": "vidh",
+      "uz": "bilan",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Family",
+      "example_en": "I live with my parents.",
+      "example_uz": "Men ota-onam bilan yashayman.",
+      "collocations": "live with",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two neighbours talk about their families.",
+    "context_uz": "Ikki qo'shni oilalari haqida gaplashmoqda.",
+    "speakers": [
+      {
+        "name": "Rustam",
+        "role": "neighbour"
+      },
+      {
+        "name": "Mark",
+        "role": "neighbour"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Mark",
+        "en": "Hello, Rustam! Is this your family?",
+        "uz": "Salom, Rustam! Bu sizning oilangizmi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Rustam",
+        "en": "Yes. We are five. This is my wife and these are our children.",
+        "uz": "Ha. Biz beshmiz. Bu mening xotinim, bular esa bizning farzandlarimiz."
+      },
+      {
+        "line": 3,
+        "speaker": "Mark",
+        "en": "Are they at school?",
+        "uz": "Ular maktabdami?"
+      },
+      {
+        "line": 4,
+        "speaker": "Rustam",
+        "en": "Yes, they are. Our son is ten and our daughter is eight.",
+        "uz": "Ha. O'g'limiz o'n yoshda, qizimiz sakkiz yoshda."
+      },
+      {
+        "line": 5,
+        "speaker": "Mark",
+        "en": "Is that your house?",
+        "uz": "Anavi sizning uyingizmi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Rustam",
+        "en": "No, it is their house. They are our new neighbours.",
+        "uz": "Yo'q, bu ularning uyi. Ular bizning yangi qo'shnilarimiz."
+      },
+      {
+        "line": 7,
+        "speaker": "Mark",
+        "en": "Nice! We are new here too.",
+        "uz": "Zo'r! Biz ham bu yerda yangimiz."
+      }
+    ],
+    "key_expressions": [
+      "We are ...",
+      "They are ...",
+      "Our son/daughter",
+      "Their house"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "How many people are in Rustam's family?",
+        "answer": "Five."
+      },
+      {
+        "q": "How old is Rustam's son?",
+        "answer": "He is ten."
+      },
+      {
+        "q": "Whose house is it?",
+        "answer": "It is their (new neighbours') house."
+      }
+    ],
+    "shadowing_task": "Say 'We are ... Our ... is ...' about your family."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G011",
+      "pattern": "we/they are; our/their + noun",
+      "explanation_uz": "Ko'plik olmoshlari: we - biz, they - ular. To'liq shakl: we are, they are; qisqa shakl: we're, they're. Egalik: our - bizning, their - ularning. Masalan: We are a family. Our house is big. They are my parents. Their house is small. Our/their dan keyin ot keladi va a/an ishlatilmaydi.",
+      "forms": {
+        "positive": "We are friends. They are my parents.",
+        "negative": "We aren't at home. They aren't teachers.",
+        "question": "Are they your children? Are we late?"
+      },
+      "examples": [
+        {
+          "en": "We are a big family.",
+          "uz": "Biz katta oilamiz."
+        },
+        {
+          "en": "Their children are at school.",
+          "uz": "Ularning bolalari maktabda."
+        },
+        {
+          "en": "Our house is small.",
+          "uz": "Bizning uyimiz kichik."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "We is a family.",
+          "correct": "We are a family.",
+          "note_uz": "We bilan are ishlatiladi."
+        },
+        {
+          "incorrect": "They house is big.",
+          "correct": "Their house is big.",
+          "note_uz": "Ot oldidan their keladi, they emas."
+        },
+        {
+          "incorrect": "Us house is small.",
+          "correct": "Our house is small.",
+          "note_uz": "'Bizning' = our."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Complete: ___ house is big. (bizning)",
+          "answer": "Our"
+        },
+        {
+          "prompt": "Complete: ___ are my parents. (ular)",
+          "answer": "They"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Emma",
+        "accent": "British"
+      },
+      {
+        "name": "Jack",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Jack: Is this your family, Emma? Emma: Yes, we are four. These are my parents. Their names are Sue and Paul. Jack: Are they teachers? Emma: Yes, they are. And this is my brother. Our house is small, but our family is happy.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U02_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "How many people are in Emma's family?",
+        "options": [
+          "Six",
+          "Four",
+          "Three",
+          "Five"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "We are four."
+      },
+      {
+        "q": "What are Sue and Paul?",
+        "options": [
+          "Drivers",
+          "Doctors",
+          "Teachers",
+          "Students"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "They are teachers."
+      },
+      {
+        "q": "What is small?",
+        "options": [
+          "Their car",
+          "Their family",
+          "Their school",
+          "Their house"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Our house is small."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "We are four.",
+        "uz": "Biz to'rtmiz."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "We are a big family.",
+      "They are my parents.",
+      "Our house is small.",
+      "Their children are at school.",
+      "Are they your cousins?"
+    ],
+    "pronunciation_focus": "'th' /ð/ they, their - tilni tishlar orasiga qo'ying; our /ˈaʊə/ - 'aua' deb aytiladi.",
+    "question_answer": [
+      {
+        "q": "Are you a big family?",
+        "model_answer": "Yes, we are. / No, we aren't."
+      },
+      {
+        "q": "Where are your parents?",
+        "model_answer": "They are at home."
+      }
+    ],
+    "sentence_construction": [
+      "Make a sentence with 'our house'.",
+      "Make a sentence with 'their children'."
+    ],
+    "short_monologue": "Say three sentences: We are ... Our ... is ... They are ...",
+    "ai_tutor_conversation": "The AI tutor asks about your family. Answer with we, they, our and their."
+  },
+  "reading": {
+    "title": "Our New Neighbours",
+    "text_en": "We have new neighbours. Their names are Mark and Anna. They are from England. They have two children. Their son is a boy of six and their daughter is a baby. Our houses are near. We are friends now. Mark and Anna are very kind. We often say hello to them.",
+    "text_uz": "Bizning yangi qo'shnilarimiz bor. Ularning ismlari Mark va Anna. Ular Angliyadan. Ularning ikki farzandi bor. Ularning o'g'li olti yoshli bola, qizi esa chaqaloq. Uylarimiz yaqin. Endi biz do'stmiz. Mark va Anna juda mehribon. Biz ular bilan tez-tez salomlashamiz.",
+    "key_vocabulary": [
+      "neighbours",
+      "children",
+      "baby",
+      "near"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "The new neighbours."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Where are Mark and Anna from?",
+        "answer": "England."
+      },
+      {
+        "q": "How many children do they have?",
+        "answer": "Two."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Are the families friends?",
+        "answer": "Yes, they are."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_reading_v2_p01.zip",
+      "file": "A1_U02_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Oilangiz va qo'shnilaringiz haqida 4 jumla yozing: We are ... Our ... They are ... Their ...",
+    "model_answer": "We are a big family. Our house is small. Our neighbours are friendly. Their children are nice.",
+    "assessment_criteria": [
+      "Uses we/they + are",
+      "Uses our/their correctly",
+      "Capital letters"
+    ],
+    "common_mistakes": [
+      "We is",
+      "They house"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U02_L03_MC1",
+        "q": "We ___ a big family.",
+        "options": [
+          "is",
+          "are",
+          "be",
+          "am"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "We + are."
+      },
+      {
+        "id": "A1_U02_L03_MC2",
+        "q": "___ house is small. (bizning)",
+        "options": [
+          "We",
+          "Their",
+          "Our",
+          "Us"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "our + ot."
+      },
+      {
+        "id": "A1_U02_L03_MC3",
+        "q": "The children are at school. ___ are happy.",
+        "options": [
+          "He",
+          "Our",
+          "Their",
+          "They"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "They - ular."
+      },
+      {
+        "id": "A1_U02_L03_MC4",
+        "q": "Which sentence is correct?",
+        "options": [
+          "Their house is big.",
+          "They house is big.",
+          "Them house is big.",
+          "They's house is big."
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Their house is big."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U02_L03_FB1",
+        "sentence": "We ____ friends.",
+        "answer": "are",
+        "explanation_uz": "We + are."
+      },
+      {
+        "id": "A1_U02_L03_FB2",
+        "sentence": "____ children are at school. (ularning)",
+        "answer": "Their",
+        "explanation_uz": "their + ot."
+      },
+      {
+        "id": "A1_U02_L03_FB3",
+        "sentence": "They ____ my parents.",
+        "answer": "are",
+        "explanation_uz": "They + are."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U02_L03_SB1",
+        "words": [
+          "are",
+          "We",
+          "a",
+          "family"
+        ],
+        "answer": "We are a family",
+        "explanation_uz": "Tartib: We are a + ot."
+      },
+      {
+        "id": "A1_U02_L03_SB2",
+        "words": [
+          "their",
+          "is",
+          "Where",
+          "house",
+          "?"
+        ],
+        "answer": "Where is their house?",
+        "explanation_uz": "Savol: Where is + ot?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U02_L03_TR1",
+        "direction": "en-uz",
+        "source": "Our house is big.",
+        "answer": "Bizning uyimiz katta."
+      },
+      {
+        "id": "A1_U02_L03_TR2",
+        "direction": "uz-en",
+        "source": "Ular mening ota-onam.",
+        "answer": "They are my parents."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U02_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va oilada necha kishi borligini yozing."
+    },
+    "speaking_task": {
+      "id": "A1_U02_L03_ST1",
+      "instruction_uz": "Oilangiz haqida we/our bilan gapiring."
+    },
+    "writing_task": {
+      "id": "A1_U02_L03_WT1",
+      "instruction_uz": "Oilangiz haqida 4 jumla yozing.",
+      "model_answer": "We are four. Our house is big. My parents are at home. Their names are Ali and Zara."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U02_L03_RP1",
+      "scenario": "Meeting a neighbour",
+      "ai_role": "Neighbour",
+      "learner_role": "You",
+      "goal": "Talk about your family and house",
+      "useful_expressions": [
+        "We are ...",
+        "Our house is ...",
+        "They are ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Uses we/our",
+        "Uses they/their"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U02_L03_RP2",
+      "scenario": "Class survey about families",
+      "ai_role": "Classmate",
+      "learner_role": "You",
+      "goal": "Ask and answer about family size",
+      "useful_expressions": [
+        "How many people are in your family?",
+        "We are ...",
+        "Their names are ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Asks 2 questions",
+        "Answers 2 questions"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "we",
+      "they",
+      "our",
+      "their",
+      "children",
+      "baby",
+      "boy",
+      "girl",
+      "big",
+      "small",
+      "with"
+    ],
+    "main_grammar": "we/they are; our/their + noun",
+    "useful_expressions": [
+      "We are ...",
+      "They are ...",
+      "Our ... is ...",
+      "Their ... is ..."
+    ],
+    "checklist": [
+      "I can use we and they",
+      "I can use our and their",
+      "I can talk about my family group"
+    ]
+  },
+  "homework": [
+    "Review 11 words with the schedule.",
+    "Write 4 sentences about your family and neighbours.",
+    "Say 'We are ... Our ...' aloud three times."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-05"
+  },
+  "content_version": "0.1.0"
+}

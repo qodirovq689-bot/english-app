@@ -1,0 +1,756 @@
+{
+  "lesson_id": "C1_U10_L06",
+  "level": "C1",
+  "unit_id": "C1_U10",
+  "lesson_number": 6,
+  "title_en": "Reading: Three Registers",
+  "title_uz": "O'qish: Uch uslub",
+  "duration_minutes": 12,
+  "topic": "reading: one message, three registers",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: reading: one message, three registers",
+      "uz": "Grammatikani qo'llash: reading: one message, three registers"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U10_L05"
+  ],
+  "communication_outcome": "You can talk and write about: reading: one message, three registers.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U10_L06_V01",
+      "en": "salutation",
+      "ipa": "/ˌsæljuˈteɪʃn/",
+      "pronunciation_uz": "selyuteyshn",
+      "uz": "murojaat",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reading: one message, three registers",
+      "example_en": "A formal salutation.",
+      "example_uz": "Rasmiy murojaat.",
+      "collocations": "opening salutation",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U10_L06_V02",
+      "en": "sign-off",
+      "ipa": "/ˈsaɪn ɒf/",
+      "pronunciation_uz": "sayn of",
+      "uz": "yakuniy ibora",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reading: one message, three registers",
+      "example_en": "A warm sign-off.",
+      "example_uz": "Iliq yakun.",
+      "collocations": "email sign-off",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U10_L06_V03",
+      "en": "faithfully",
+      "ipa": "/ˈfeɪθfəli/",
+      "pronunciation_uz": "feysfeli",
+      "uz": "sadoqat bilan",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "reading: one message, three registers",
+      "example_en": "Yours faithfully.",
+      "example_uz": "Hurmat bilan.",
+      "collocations": "yours faithfully",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U10_L06_V04",
+      "en": "sincerely",
+      "ipa": "/sɪnˈsɪəli/",
+      "pronunciation_uz": "sinsieli",
+      "uz": "samimiy",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "reading: one message, three registers",
+      "example_en": "Yours sincerely.",
+      "example_uz": "Samimiy hurmat bilan.",
+      "collocations": "yours sincerely",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U10_L06_V05",
+      "en": "enquire",
+      "ipa": "/ɪnˈkwaɪə/",
+      "pronunciation_uz": "inkwaye",
+      "uz": "so'ramoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "reading: one message, three registers",
+      "example_en": "Enquire about jobs.",
+      "example_uz": "Ish haqida so'ramoq.",
+      "collocations": "enquire about",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U10_L06_V06",
+      "en": "vacancy",
+      "ipa": "/ˈveɪkənsi/",
+      "pronunciation_uz": "veykensi",
+      "uz": "bo'sh ish o'rni",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reading: one message, three registers",
+      "example_en": "A vacancy exists.",
+      "example_uz": "Bo'sh o'rin bor.",
+      "collocations": "fill a vacancy",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U10_L06_V07",
+      "en": "regret",
+      "ipa": "/rɪˈɡret/",
+      "pronunciation_uz": "rigret",
+      "uz": "afsuslanmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "reading: one message, three registers",
+      "example_en": "I regret to say.",
+      "example_uz": "Afsuski aytishim kerak.",
+      "collocations": "regret to inform",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U10_L06_V08",
+      "en": "forward",
+      "ipa": "/ˈfɔːwəd/",
+      "pronunciation_uz": "foowed",
+      "uz": "yo'llamoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "reading: one message, three registers",
+      "example_en": "Forward the file.",
+      "example_uz": "Faylni yo'llamoq.",
+      "collocations": "forward an email",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U10_L06_V09",
+      "en": "neutral",
+      "ipa": "/ˈnjuːtrəl/",
+      "pronunciation_uz": "nyuutrel",
+      "uz": "neytral",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "reading: one message, three registers",
+      "example_en": "A neutral tone.",
+      "example_uz": "Neytral ohang.",
+      "collocations": "remain neutral",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U10_L06_V10",
+      "en": "abrupt",
+      "ipa": "/əˈbrʌpt/",
+      "pronunciation_uz": "ebrapt",
+      "uz": "keskin",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "reading: one message, three registers",
+      "example_en": "An abrupt tone.",
+      "example_uz": "Keskin ohang.",
+      "collocations": "sound abrupt",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U10_L06_V11",
+      "en": "conventions",
+      "ipa": "/kənˈvenʃnz/",
+      "pronunciation_uz": "kenvenshnz",
+      "uz": "qoidalar",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reading: one message, three registers",
+      "example_en": "Follow conventions.",
+      "example_uz": "Qoidalarga amal qiling.",
+      "collocations": "writing conventions",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U10_L06_V12",
+      "en": "recipient",
+      "ipa": "/rɪˈsɪpiənt/",
+      "pronunciation_uz": "risipient",
+      "uz": "qabul qiluvchi",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reading: one message, three registers",
+      "example_en": "The recipient.",
+      "example_uz": "Qabul qiluvchi.",
+      "collocations": "intended recipient",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A trainer shows trainees three versions of one email.",
+    "context_uz": "Murabbiy bitta xatning uch versiyasini ko'rsatadi.",
+    "speakers": [
+      {
+        "name": "Trainer",
+        "role": "trainer"
+      },
+      {
+        "name": "Dina",
+        "role": "trainee"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Trainer",
+        "en": "Version one: Hi Sam, can you send that over? Cheers.",
+        "uz": "Birinchi versiya: Salom Sam, uni yubora olasanmi? Rahmat."
+      },
+      {
+        "line": 2,
+        "speaker": "Dina",
+        "en": "That's informal. Contractions and a casual sign-off.",
+        "uz": "Bu norasmiy. Qisqartmalar va oddiy yakun."
+      },
+      {
+        "line": 3,
+        "speaker": "Trainer",
+        "en": "Version two: Dear Mr Lee, could you please send it? Kind regards.",
+        "uz": "Ikkinchi versiya: Hurmatli janob Li, yuborsangiz bo'ladimi? Hurmat bilan."
+      },
+      {
+        "line": 4,
+        "speaker": "Dina",
+        "en": "Neutral. Polite, but not stiff.",
+        "uz": "Neytral. Xushmuomala, lekin qotib qolmagan."
+      },
+      {
+        "line": 5,
+        "speaker": "Trainer",
+        "en": "Version three: Dear Sir, I should be grateful if you would forward it. Yours faithfully.",
+        "uz": "Uchinchi versiya: Hurmatli janob, uni yo'llasangiz minnatdor bo'lardim. Hurmat bilan."
+      },
+      {
+        "line": 6,
+        "speaker": "Dina",
+        "en": "Formal, with a traditional sign-off.",
+        "uz": "Rasmiy, an'anaviy yakun bilan."
+      }
+    ],
+    "key_expressions": [
+      "Version one: Hi Sam, can you send that over? Cheers.",
+      "Version two: Dear Mr Lee, could you please send it? Kind regards.",
+      "Version three: Dear Sir, I should be grateful if you would forward it. Yours faithfully."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Which is informal?",
+        "answer": "Version one."
+      },
+      {
+        "q": "Which is neutral?",
+        "answer": "Version two."
+      },
+      {
+        "q": "Which is formal?",
+        "answer": "Version three."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G622",
+      "pattern": "recognising register markers in a text: lexical choice, contractions, sentence structure, punctuation, openings and closings",
+      "explanation_uz": "Uslub belgilari: so'z tanlash (get/obtain), qisqartmalar, gap uzunligi, undov belgisi, murojaat (Hi / Dear Sir or Madam), yakun (Cheers / Yours faithfully). Bir xabar uch uslubda yozilishi mumkin: norasmiy, neytral, rasmiy.",
+      "forms": {
+        "positive": "Dear Sir or Madam, I am writing to enquire about vacancies.",
+        "negative": "I regret to inform you that the post has been filled.",
+        "question": "Could you tell me when the interviews will take place?"
+      },
+      "examples": [
+        {
+          "en": "Hi Sam, can you send it over?",
+          "uz": "Salom Sam, uni yubora olasanmi?"
+        },
+        {
+          "en": "Dear Mr Lee, could you please send it?",
+          "uz": "Hurmatli janob Li, iltimos yuborsangiz?"
+        },
+        {
+          "en": "Dear Mr Lee, I should be grateful if you would forward it.",
+          "uz": "Hurmatli janob Li, uni yuborsangiz minnatdor bo'lardim."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Dear Sir, cheers.",
+          "correct": "Dear Sir, Yours faithfully.",
+          "note_uz": "yakun mos emas."
+        },
+        {
+          "incorrect": "Hi Sir or Madam, I regret.",
+          "correct": "Dear Sir or Madam, I regret.",
+          "note_uz": "murojaat."
+        },
+        {
+          "incorrect": "Yours faithfully, Mr Lee.",
+          "correct": "Dear Mr Lee, Yours sincerely.",
+          "note_uz": "ism bilan sincerely."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Dear / Sir / or / Madam",
+          "answer": "dear sir or madam"
+        },
+        {
+          "prompt": "faithfully / yours",
+          "answer": "yours faithfully"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "That's informal. Contractions and a casual sign-off. Neutral. Polite, but not stiff. Formal, with a traditional sign-off.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p03_a.zip",
+      "file": "C1_U10_L06_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Informal?",
+        "options": [
+          "Two",
+          "Three",
+          "One",
+          "None"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "first."
+      },
+      {
+        "q": "Neutral?",
+        "options": [
+          "None",
+          "Three",
+          "One",
+          "Two"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "second."
+      },
+      {
+        "q": "Formal sign-off?",
+        "options": [
+          "Yours faithfully",
+          "Bye",
+          "Cheers",
+          "See ya"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "faithfully."
+      },
+      {
+        "q": "Neutral sign-off?",
+        "options": [
+          "Yo",
+          "Kind regards",
+          "Later",
+          "Cheers"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "kind regards."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Hi Sam, can you send it over?",
+        "uz": "Salom Sam, uni yubora olasanmi?"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Version one: Hi Sam, can you send that over? Cheers.",
+      "Dear Sir or Madam ...",
+      "Yours faithfully"
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "Which is informal?",
+        "model_answer": "Version one."
+      },
+      {
+        "q": "Which is neutral?",
+        "model_answer": "Version two."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: identify register in emails"
+  },
+  "reading": {
+    "title": "Reading Register Clues",
+    "text_en": "The same request can be written in several registers, and readers decode the level from small clues. Greetings and sign-offs are the most visible, from Hi and Cheers to Dear Sir and Yours faithfully. Inside the message, contractions, phrasal verbs and short sentences point to informality, while longer, nominalised sentences and conditional phrases like I should be grateful if signal a formal tone. Neutral email sits between the two. Choosing the wrong register can carry a social cost, since an overly casual note may seem disrespectful, while an excessively stiff one may sound cold. Skilled writers therefore consider the relationship, the purpose and the likely expectations of the recipient before they begin. With experience, this judgement becomes almost instinctive.",
+    "text_uz": "Bir xil so'rov bir necha uslubda yozilishi mumkin va o'quvchilar darajani mayda belgilardan anglaydi. Murojaat va yakun eng ko'zga ko'rinadigani: Hi va Cheers dan Dear Sir va Yours faithfully gacha. Xat ichida qisqartmalar, phrasal fe'llar va qisqa gaplar norasmiylikni, uzunroq nominalizatsiyalangan gaplar va I should be grateful if kabi shartli iboralar esa rasmiy ohangni bildiradi. Neytral xat ikkalasi o'rtasida turadi. Noto'g'ri registrni tanlash ijtimoiy narx keltirishi mumkin, chunki haddan tashqari norasmiy xat hurmatsizlik bo'lib tuyulishi, haddan tashqari qotib qolgan xat esa sovuq eshitilishi mumkin. Shu sababli malakali yozuvchilar boshlashdan oldin munosabatni, maqsadni va oluvchining ehtimoliy kutganini hisobga oladi. Tajriba bilan bu baho deyarli instinktga aylanadi.",
+    "key_vocabulary": [
+      "decode",
+      "visible",
+      "stiff"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Reading register clues."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What is most visible?",
+        "answer": "Greetings and sign-offs."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What signals formality inside the message?",
+        "answer": "Nominalised sentences and conditionals."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p06.zip",
+      "file": "C1_U10_L06_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 3 versions of the same request: informal, neutral and formal.",
+    "model_answer": "Hi, can you send it over? Could you please send it? I should be grateful if you would forward it.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "Dear Sir, cheers.",
+      "Hi Sir or Madam, I regret."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U10_L06_MC1",
+        "q": "Hi Sam, can you send it ___?",
+        "options": [
+          "for",
+          "to",
+          "over",
+          "by"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "phrasal."
+      },
+      {
+        "id": "C1_U10_L06_MC2",
+        "q": "Dear Mr Lee, Yours ___.",
+        "options": [
+          "lovely",
+          "faithfully",
+          "truly yours",
+          "sincerely"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "named."
+      },
+      {
+        "id": "C1_U10_L06_MC3",
+        "q": "Dear Sir, Yours ___.",
+        "options": [
+          "faithfully",
+          "soon",
+          "sincerely",
+          "cheers"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "unnamed."
+      },
+      {
+        "id": "C1_U10_L06_MC4",
+        "q": "Informal sign-off:",
+        "options": [
+          "Yours faithfully",
+          "Cheers",
+          "Respectfully",
+          "Regards"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "cheers."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U10_L06_FB1",
+        "sentence": "Dear Mr Lee, Yours ____. (sincerely)",
+        "answer": "sincerely",
+        "explanation_uz": "sincerely."
+      },
+      {
+        "id": "C1_U10_L06_FB2",
+        "sentence": "Dear Sir, Yours ____. (faithfully)",
+        "answer": "faithfully",
+        "explanation_uz": "faithfully."
+      },
+      {
+        "id": "C1_U10_L06_FB3",
+        "sentence": "I should be ____ if you could. (grateful)",
+        "answer": "grateful",
+        "explanation_uz": "grateful."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U10_L06_SB1",
+        "words": [
+          "Dear",
+          "Sir",
+          "or",
+          "Madam",
+          "."
+        ],
+        "answer": "Dear Sir or Madam.",
+        "explanation_uz": "salutation"
+      },
+      {
+        "id": "C1_U10_L06_SB2",
+        "words": [
+          "Yours",
+          "faithfully",
+          "."
+        ],
+        "answer": "Yours faithfully.",
+        "explanation_uz": "sign-off"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U10_L06_TR1",
+        "direction": "en-uz",
+        "source": "I should be grateful if you would forward it.",
+        "answer": "Uni yo'llasangiz minnatdor bo'lardim."
+      },
+      {
+        "id": "C1_U10_L06_TR2",
+        "direction": "uz-en",
+        "source": "Hurmatli janob Li, iltimos yuborsangiz.",
+        "answer": "Dear Mr Lee, could you please send it?"
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U10_L06_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U10_L06_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U10_L06_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Hi, can you send it over? Could you please send it? I should be grateful if you would forward it.."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U10_L06_RP1",
+      "scenario": "Training",
+      "ai_role": "Trainer",
+      "learner_role": "You",
+      "goal": "Analyse emails",
+      "useful_expressions": [
+        "informal",
+        "neutral",
+        "formal"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "analytic"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U10_L06_RP2",
+      "scenario": "Training",
+      "ai_role": "Trainee",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I notice",
+        "this sign-off",
+        "that marks"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "observant"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "salutation",
+      "sign-off",
+      "faithfully",
+      "sincerely",
+      "enquire",
+      "vacancy",
+      "regret",
+      "forward",
+      "neutral",
+      "abrupt",
+      "conventions",
+      "recipient"
+    ],
+    "main_grammar": "register clues in emails.",
+    "useful_expressions": [
+      "Dear Sir or Madam ...",
+      "Yours faithfully",
+      "Kind regards"
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

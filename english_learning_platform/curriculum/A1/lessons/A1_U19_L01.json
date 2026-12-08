@@ -1,0 +1,722 @@
+{
+  "lesson_id": "A1_U19_L01",
+  "level": "A1",
+  "unit_id": "A1_U19",
+  "lesson_number": 1,
+  "title_en": "What Are You Going to Do?",
+  "title_uz": "Nima qilmoqchisiz?",
+  "duration_minutes": 12,
+  "topic": "Plans with going to",
+  "learning_objectives": [
+    {
+      "en": "Talk about plans with going to",
+      "uz": "going to bilan rejalar haqida gapirish"
+    },
+    {
+      "en": "Ask What are you going to do?",
+      "uz": "What are you going to do? deb so'rash"
+    },
+    {
+      "en": "Use time expressions: tomorrow, this weekend",
+      "uz": "Vaqt iboralarini ishlatish: tomorrow, this weekend"
+    }
+  ],
+  "prerequisites": [
+    "A1_U18_L08"
+  ],
+  "communication_outcome": "You can say what you are going to do at the weekend.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U19_L01_V01",
+      "en": "going to",
+      "ipa": "/ˈɡəʊɪŋ tuː/",
+      "pronunciation_uz": "going tu",
+      "uz": "-moqchi, -adi (reja)",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Plans with going to",
+      "example_en": "I'm going to visit my aunt.",
+      "example_uz": "Men xolamnikiga bormoqchiman.",
+      "collocations": "going to do",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U19_L01_V02",
+      "en": "plan",
+      "ipa": "/plæn/",
+      "pronunciation_uz": "plen",
+      "uz": "reja",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Plans with going to",
+      "example_en": "I have a plan.",
+      "example_uz": "Menda reja bor.",
+      "collocations": "make a plan",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U19_L01_V03",
+      "en": "weekend",
+      "ipa": "/ˌwiːkˈend/",
+      "pronunciation_uz": "viikend",
+      "uz": "dam olish kunlari",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Plans with going to",
+      "example_en": "This weekend I rest.",
+      "example_uz": "Shu dam olish kunlari dam olaman.",
+      "collocations": "this weekend",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U19_L01_V04",
+      "en": "tomorrow",
+      "ipa": "/təˈmɒrəʊ/",
+      "pronunciation_uz": "tumorou",
+      "uz": "ertaga",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Plans with going to",
+      "example_en": "Tomorrow I'm going to swim.",
+      "example_uz": "Ertaga suzmoqchiman.",
+      "collocations": "tomorrow morning",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U19_L01_V05",
+      "en": "visit",
+      "ipa": "/ˈvɪzɪt/",
+      "pronunciation_uz": "vizit",
+      "uz": "mehmon bo'lmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Plans with going to",
+      "example_en": "We visit our grandmother.",
+      "example_uz": "Biz buvimizning oldiga boramiz.",
+      "collocations": "visit friends",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U19_L01_V06",
+      "en": "relax",
+      "ipa": "/rɪˈlæks/",
+      "pronunciation_uz": "rilaks",
+      "uz": "dam olmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Plans with going to",
+      "example_en": "I relax at home.",
+      "example_uz": "Men uyda dam olaman.",
+      "collocations": "relax and rest",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U19_L01_V07",
+      "en": "go out",
+      "ipa": "/ɡəʊ aʊt/",
+      "pronunciation_uz": "gou aut",
+      "uz": "tashqariga chiqmoq",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Plans with going to",
+      "example_en": "We go out in the evening.",
+      "example_uz": "Biz kechqurun tashqariga chiqamiz.",
+      "collocations": "go out with friends",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U19_L01_V08",
+      "en": "stay at home",
+      "ipa": "/steɪ ət həʊm/",
+      "pronunciation_uz": "stey et houm",
+      "uz": "uyda qolmoq",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Plans with going to",
+      "example_en": "I stay at home on Sunday.",
+      "example_uz": "Men yakshanba kuni uyda qolaman.",
+      "collocations": "stay at home",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U19_L01_V09",
+      "en": "next",
+      "ipa": "/nekst/",
+      "pronunciation_uz": "nekst",
+      "uz": "keyingi",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Plans with going to",
+      "example_en": "Next week I start a course.",
+      "example_uz": "Kelasi hafta kursni boshlayman.",
+      "collocations": "next week",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U19_L01_V10",
+      "en": "maybe",
+      "ipa": "/ˈmeɪbi/",
+      "pronunciation_uz": "meybi",
+      "uz": "balki",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Plans with going to",
+      "example_en": "Maybe we go to the park.",
+      "example_uz": "Balki bog'ga boramiz.",
+      "collocations": "maybe not",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two friends talk about their weekend plans.",
+    "context_uz": "Ikki do'st dam olish kunlari rejalari haqida gaplashmoqda.",
+    "speakers": [
+      {
+        "name": "Sabina",
+        "role": "friend"
+      },
+      {
+        "name": "Eldor",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Sabina",
+        "en": "What are you going to do this weekend, Eldor?",
+        "uz": "Eldor, shu dam olish kunlari nima qilmoqchisan?"
+      },
+      {
+        "line": 2,
+        "speaker": "Eldor",
+        "en": "I'm going to visit my grandmother on Saturday.",
+        "uz": "Shanba kuni buvimnikiga bormoqchiman."
+      },
+      {
+        "line": 3,
+        "speaker": "Sabina",
+        "en": "And on Sunday?",
+        "uz": "Yakshanba kuni-chi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Eldor",
+        "en": "I'm going to relax at home. What about you?",
+        "uz": "Uyda dam olmoqchiman. Sen-chi?"
+      },
+      {
+        "line": 5,
+        "speaker": "Sabina",
+        "en": "I'm going to go to the park with my friends.",
+        "uz": "Men do'stlarim bilan bog'ga bormoqchiman."
+      },
+      {
+        "line": 6,
+        "speaker": "Eldor",
+        "en": "That sounds nice. Maybe I come too.",
+        "uz": "Yaxshi eshitiladi. Balki men ham kelaman."
+      }
+    ],
+    "key_expressions": [
+      "What are you going to do?",
+      "I'm going to visit my grandmother.",
+      "Maybe I come too."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is Eldor going to do on Saturday?",
+        "answer": "Visit his grandmother."
+      },
+      {
+        "q": "What is he going to do on Sunday?",
+        "answer": "Relax at home."
+      },
+      {
+        "q": "Where is Sabina going to go?",
+        "answer": "To the park."
+      }
+    ],
+    "shadowing_task": "Say: I'm going to visit my grandmother this weekend."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G145",
+      "pattern": "I'm/He's/They're going to + verb. What are you going to do? Am/Is/Are ... going to ...?",
+      "explanation_uz": "Reja: I'm going to visit (borishni rejalashtiraman). be (am/is/are) + going to + asosiy fe'l. I'm going to swim. She's going to cook. They're going to play. Inkor: I'm not going to go. He isn't going to work. Savol: What are you going to do? Are you going to swim? Qisqa javob: Yes, I am. / No, I'm not. Vaqt: tomorrow, this weekend, next week, on Saturday.",
+      "forms": {
+        "positive": "I'm going to visit my aunt. She's going to cook.",
+        "negative": "I'm not going to work. He isn't going to go.",
+        "question": "What are you going to do? Are you going to swim?"
+      },
+      "examples": [
+        {
+          "en": "I'm going to swim.",
+          "uz": "Men suzmoqchiman."
+        },
+        {
+          "en": "She's going to cook dinner.",
+          "uz": "U kechki ovqat pishirmoqchi."
+        },
+        {
+          "en": "Are you going to go out?",
+          "uz": "Tashqariga chiqmoqchimisiz?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I going to swim.",
+          "correct": "I'm going to swim.",
+          "note_uz": "am kerak."
+        },
+        {
+          "incorrect": "He is going to goes.",
+          "correct": "He is going to go.",
+          "note_uz": "going to + asosiy fe'l."
+        },
+        {
+          "incorrect": "What you are going to do?",
+          "correct": "What are you going to do?",
+          "note_uz": "are + ega."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "I / be / going / visit / aunt",
+          "answer": "I am going to visit my aunt."
+        },
+        {
+          "prompt": "what / you / going / do",
+          "answer": "What are you going to do?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: What are you going to do tomorrow? B: I'm going to swim in the morning. A: And in the evening? B: I'm going to cook dinner for my family. A: Are you going to invite friends? B: Maybe.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U19_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What is B going to do in the morning?",
+        "options": [
+          "Study",
+          "Swim",
+          "Cook",
+          "Visit friends"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "swim."
+      },
+      {
+        "q": "What is B going to do in the evening?",
+        "options": [
+          "Swim",
+          "Go out",
+          "Cook dinner",
+          "Sleep"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "cook dinner."
+      },
+      {
+        "q": "Is B going to invite friends?",
+        "options": [
+          "Always",
+          "No",
+          "Yes",
+          "Maybe"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "maybe."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "invite",
+        "uz": "taklif qilmoq"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "What are you going to do?",
+      "I'm going to visit my aunt.",
+      "She's going to cook.",
+      "this weekend",
+      "Maybe."
+    ],
+    "pronunciation_focus": "'going to' - 'gonna' (suhbatda). 'weekend' - VIIK-end. 'relax' - ri-LEKS.",
+    "question_answer": [
+      {
+        "q": "What are you going to do tomorrow?",
+        "model_answer": "I'm going to swim."
+      },
+      {
+        "q": "Are you going to go out?",
+        "model_answer": "Yes, I am."
+      }
+    ],
+    "sentence_construction": [
+      "Say 5 plans for the weekend.",
+      "Ask 3 friends What are you going to do?"
+    ],
+    "short_monologue": "Describe your plans for the weekend (8 sentences).",
+    "ai_tutor_conversation": "The AI tutor asks about your weekend plans. Answer with going to."
+  },
+  "reading": {
+    "title": "Weekend Plans",
+    "text_en": "This weekend I'm going to relax. On Saturday I'm going to visit my grandmother and help her in the garden. In the evening my cousins are going to come. On Sunday I'm going to stay at home, read a book and watch a film. I'm not going to go out.",
+    "text_uz": "Shu dam olish kunlari dam olmoqchiman. Shanba kuni buvimnikiga borib, bog'da unga yordam bermoqchiman. Kechqurun amakivachchalarim kelishadi. Yakshanba kuni uyda qolib, kitob o'qimoqchi va film ko'rmoqchiman. Tashqariga chiqmoqchi emasman.",
+    "key_vocabulary": [
+      "garden",
+      "cousins",
+      "film"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Weekend plans."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What is the writer going to do on Saturday?",
+        "answer": "Visit his grandmother."
+      },
+      {
+        "q": "What is he going to do on Sunday?",
+        "answer": "Stay at home."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Is he going to go out?",
+        "answer": "No, he isn't."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U19_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Dam olish kunlari rejalaringiz haqida 8 gap yozing.",
+    "model_answer": "This weekend I'm going to relax. On Saturday I'm going to visit my aunt. I'm going to help her cook. In the evening we're going to watch a film. On Sunday I'm going to stay at home. I'm going to read a book. I'm not going to go out. I'm going to sleep early.",
+    "assessment_criteria": [
+      "Uses going to",
+      "8 sentences"
+    ],
+    "common_mistakes": [
+      "I going to",
+      "going to goes"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U19_L01_MC1",
+        "q": "I ___ going to swim.",
+        "options": [
+          "are",
+          "am",
+          "is",
+          "do"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "I am."
+      },
+      {
+        "id": "A1_U19_L01_MC2",
+        "q": "She is going to ___.",
+        "options": [
+          "cooks",
+          "cooked",
+          "cook",
+          "cooking"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "going to + asosiy fe'l."
+      },
+      {
+        "id": "A1_U19_L01_MC3",
+        "q": "___ are you going to do?",
+        "options": [
+          "Who",
+          "Where",
+          "How",
+          "What"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "What are you going to do?"
+      },
+      {
+        "id": "A1_U19_L01_MC4",
+        "q": "He ___ going to work.",
+        "options": [
+          "isn't",
+          "not",
+          "doesn't",
+          "don't"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "isn't going to."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U19_L01_FB1",
+        "sentence": "I ____ going to swim.",
+        "answer": "am",
+        "explanation_uz": "I am."
+      },
+      {
+        "id": "A1_U19_L01_FB2",
+        "sentence": "She's going ____ cook.",
+        "answer": "to",
+        "explanation_uz": "going to."
+      },
+      {
+        "id": "A1_U19_L01_FB3",
+        "sentence": "What ____ you going to do?",
+        "answer": "are",
+        "explanation_uz": "are."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U19_L01_SB1",
+        "words": [
+          "I",
+          "am",
+          "going",
+          "to",
+          "swim",
+          "."
+        ],
+        "answer": "I am going to swim.",
+        "explanation_uz": "am going to + fe'l."
+      },
+      {
+        "id": "A1_U19_L01_SB2",
+        "words": [
+          "What",
+          "are",
+          "you",
+          "going",
+          "to",
+          "do",
+          "?"
+        ],
+        "answer": "What are you going to do?",
+        "explanation_uz": "What are you going to do?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U19_L01_TR1",
+        "direction": "en-uz",
+        "source": "I'm going to visit my aunt.",
+        "answer": "Men xolamnikiga bormoqchiman."
+      },
+      {
+        "id": "A1_U19_L01_TR2",
+        "direction": "uz-en",
+        "source": "U kechki ovqat pishirmoqchi.",
+        "answer": "She's going to cook dinner."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U19_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va rejalarni toping."
+    },
+    "speaking_task": {
+      "id": "A1_U19_L01_ST1",
+      "instruction_uz": "Rejalaringizni ayting."
+    },
+    "writing_task": {
+      "id": "A1_U19_L01_WT1",
+      "instruction_uz": "Rejalaringizni yozing.",
+      "model_answer": "I'm going to visit my aunt. I'm going to relax."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U19_L01_RP1",
+      "scenario": "Plans",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Ask about plans",
+      "useful_expressions": [
+        "What are you going to do?",
+        "I'm going to ...",
+        "Are you going to ...?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 2 questions",
+        "said 3 plans"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U19_L01_RP2",
+      "scenario": "Weekend",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Talk about the weekend",
+      "useful_expressions": [
+        "On Saturday I'm going to ...",
+        "On Sunday ...",
+        "Maybe ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "said 3 plans",
+        "used going to"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "going to",
+      "plan",
+      "weekend",
+      "tomorrow",
+      "visit",
+      "relax",
+      "go out",
+      "stay at home",
+      "next",
+      "maybe"
+    ],
+    "main_grammar": "be + going to + verb. What are you going to do? I'm not going to ...",
+    "useful_expressions": [
+      "I'm going to visit my aunt.",
+      "What are you going to do?",
+      "I'm not going to go out."
+    ],
+    "checklist": [
+      "I can say my plans",
+      "I use am/is/are going to",
+      "I can ask What are you going to do?"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write plans for the weekend.",
+    "Ask 3 people their plans."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

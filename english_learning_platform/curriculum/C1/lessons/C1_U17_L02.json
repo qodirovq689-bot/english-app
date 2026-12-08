@@ -1,0 +1,763 @@
+{
+  "lesson_id": "C1_U17_L02",
+  "level": "C1",
+  "unit_id": "C1_U17",
+  "lesson_number": 2,
+  "title_en": "Moral Dilemmas",
+  "title_uz": "Axloqiy dilemmalar",
+  "duration_minutes": 12,
+  "topic": "moral dilemmas and mixed conditionals",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: moral dilemmas and mixed conditionals",
+      "uz": "Grammatikani qo'llash: moral dilemmas and mixed conditionals"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U17_L01"
+  ],
+  "communication_outcome": "You can talk and write about: moral dilemmas and mixed conditionals.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U17_L02_V01",
+      "en": "dilemma",
+      "ipa": "/dɪˈlemə/",
+      "pronunciation_uz": "dilema",
+      "uz": "dilemma",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "moral dilemmas and mixed conditionals",
+      "example_en": "A real dilemma.",
+      "example_uz": "Haqiqiy dilemma.",
+      "collocations": "moral dilemma",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U17_L02_V02",
+      "en": "weigh up",
+      "ipa": "/weɪ ʌp/",
+      "pronunciation_uz": "vey ap",
+      "uz": "tortmoq",
+      "part_of_speech": "phrasal verb",
+      "level": "C1",
+      "topic": "moral dilemmas and mixed conditionals",
+      "example_en": "Weigh up options.",
+      "example_uz": "Variantlarni tortmoq.",
+      "collocations": "weigh up the risks",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U17_L02_V03",
+      "en": "compromise",
+      "ipa": "/ˈkɒmprəmaɪz/",
+      "pronunciation_uz": "komprimayz",
+      "uz": "murosa",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "moral dilemmas and mixed conditionals",
+      "example_en": "Reach a compromise.",
+      "example_uz": "Murosaga erishmoq.",
+      "collocations": "moral compromise",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U17_L02_V04",
+      "en": "sacrifice",
+      "ipa": "/ˈsækrɪfaɪs/",
+      "pronunciation_uz": "sakrifays",
+      "uz": "qurbon qilmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "moral dilemmas and mixed conditionals",
+      "example_en": "Sacrifice principles.",
+      "example_uz": "Tamoyillarni qurbon qilmoq.",
+      "collocations": "make a sacrifice",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U17_L02_V05",
+      "en": "justify",
+      "ipa": "/ˈdʒʌstɪfaɪ/",
+      "pronunciation_uz": "jastifay",
+      "uz": "oqlamoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "moral dilemmas and mixed conditionals",
+      "example_en": "Justify the action.",
+      "example_uz": "Harakatni oqlamoq.",
+      "collocations": "hard to justify",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U17_L02_V06",
+      "en": "conscience",
+      "ipa": "/ˈkɒnʃns/",
+      "pronunciation_uz": "konshns",
+      "uz": "vijdon",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "moral dilemmas and mixed conditionals",
+      "example_en": "A clear conscience.",
+      "example_uz": "Toza vijdon.",
+      "collocations": "guilty conscience",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U17_L02_V07",
+      "en": "regret",
+      "ipa": "/rɪˈɡret/",
+      "pronunciation_uz": "rigret",
+      "uz": "afsuslanmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "moral dilemmas and mixed conditionals",
+      "example_en": "Regret the decision.",
+      "example_uz": "Qarordan afsuslanmoq.",
+      "collocations": "deeply regret",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U17_L02_V08",
+      "en": "outcome",
+      "ipa": "/ˈaʊtkʌm/",
+      "pronunciation_uz": "autkam",
+      "uz": "natija",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "moral dilemmas and mixed conditionals",
+      "example_en": "A good outcome.",
+      "example_uz": "Yaxshi natija.",
+      "collocations": "likely outcome",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U17_L02_V09",
+      "en": "betray",
+      "ipa": "/bɪˈtreɪ/",
+      "pronunciation_uz": "bitrey",
+      "uz": "xiyonat qilmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "moral dilemmas and mixed conditionals",
+      "example_en": "Betray a friend.",
+      "example_uz": "Do'stga xiyonat qilmoq.",
+      "collocations": "betray trust",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U17_L02_V10",
+      "en": "hypothetical",
+      "ipa": "/ˌhaɪpəˈθetɪkl/",
+      "pronunciation_uz": "haypethetikl",
+      "uz": "faraziy",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "moral dilemmas and mixed conditionals",
+      "example_en": "A hypothetical case.",
+      "example_uz": "Faraziy holat.",
+      "collocations": "hypothetical situation",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U17_L02_V11",
+      "en": "morally",
+      "ipa": "/ˈmɒrəli/",
+      "pronunciation_uz": "moreli",
+      "uz": "axloqan",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "moral dilemmas and mixed conditionals",
+      "example_en": "Morally wrong.",
+      "example_uz": "Axloqan noto'g'ri.",
+      "collocations": "morally acceptable",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U17_L02_V12",
+      "en": "greater good",
+      "ipa": "/ˈɡreɪtə ɡʊd/",
+      "pronunciation_uz": "greyte gud",
+      "uz": "ulug' manfaat",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "moral dilemmas and mixed conditionals",
+      "example_en": "For the greater good.",
+      "example_uz": "Ulug' manfaat uchun.",
+      "collocations": "serve the greater good",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two students discuss a dilemma in an ethics class.",
+    "context_uz": "Ikki talaba axloq darsida dilemmani muhokama qiladi.",
+    "speakers": [
+      {
+        "name": "Aziz",
+        "role": "student"
+      },
+      {
+        "name": "Lena",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Aziz",
+        "en": "Suppose you saw a friend cheating. Would you report him?",
+        "uz": "Do'stingiz ko'chirayotganini ko'rsangiz, xabar berarmidingiz?"
+      },
+      {
+        "line": 2,
+        "speaker": "Lena",
+        "en": "If I were in that position, I would talk to him first.",
+        "uz": "Shu o'rinda bo'lsam, avval u bilan gaplashardim."
+      },
+      {
+        "line": 3,
+        "speaker": "Aziz",
+        "en": "What if he refused? Would you betray him?",
+        "uz": "U rad etsa-chi? Unga xiyonat qilarmidingiz?"
+      },
+      {
+        "line": 4,
+        "speaker": "Lena",
+        "en": "I'd rather he had told the teacher himself.",
+        "uz": "Qaniydi u o'zi ustozga aytganida."
+      },
+      {
+        "line": 5,
+        "speaker": "Aziz",
+        "en": "I wish I had spoken up when it happened to me.",
+        "uz": "Qaniydi, menda bu bo'lganida gapirganimda."
+      },
+      {
+        "line": 6,
+        "speaker": "Lena",
+        "en": "If you had, you would have a clear conscience now.",
+        "uz": "Gapirganingizda, hozir vijdoningiz toza bo'lardi."
+      }
+    ],
+    "key_expressions": [
+      "Suppose you saw a friend cheating. Would you report him?",
+      "What if he refused? Would you betray him?",
+      "I wish I had spoken up when it happened to me."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is the dilemma?",
+        "answer": "A friend cheating."
+      },
+      {
+        "q": "What would Lena do first?",
+        "answer": "Talk to him."
+      },
+      {
+        "q": "What does Aziz wish?",
+        "answer": "That he had spoken up."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G674",
+      "pattern": "discussing dilemmas: second and third conditionals, mixed conditionals, I wish / if only, should have, would rather, supposing / what if",
+      "explanation_uz": "Dilemma: If I were in her position, I would... (2-shart). If he had told the truth, he would be trusted now (aralash). I wish I had spoken up. Would rather + o'tgan: I'd rather he had told us. Supposing...? What if...?",
+      "forms": {
+        "positive": "If I had spoken up, she would still be employed.",
+        "negative": "I wouldn't have done it if I had known.",
+        "question": "What would you do in her position?"
+      },
+      "examples": [
+        {
+          "en": "If I were in her position, I would report it.",
+          "uz": "Uning o'rnida bo'lsam, xabar bergan bo'lardim."
+        },
+        {
+          "en": "If he had told the truth, he would be trusted now.",
+          "uz": "U rost aytganida, hozir unga ishonishardi."
+        },
+        {
+          "en": "I wish I had spoken up.",
+          "uz": "Qaniydi, gapirganimda."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "If I was her, I will report.",
+          "correct": "If I were her, I would report.",
+          "note_uz": "were/would."
+        },
+        {
+          "incorrect": "If he told, he would trusted.",
+          "correct": "If he had told, he would be trusted.",
+          "note_uz": "aralash."
+        },
+        {
+          "incorrect": "I wish I spoke up.",
+          "correct": "I wish I had spoken up.",
+          "note_uz": "had spoken."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "were / if / I / her / report / would / I",
+          "answer": "if i were her i would report"
+        },
+        {
+          "prompt": "spoken / had / wish / I / up",
+          "answer": "i wish i had spoken up"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "If I were in that position, I would talk to him first. I'd rather he had told the teacher himself. If you had, you would have a clear conscience now.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p04_b.zip",
+      "file": "C1_U17_L02_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Dilemma?",
+        "options": [
+          "Sport",
+          "Travel",
+          "Cooking",
+          "Cheating"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "cheating."
+      },
+      {
+        "q": "Lena?",
+        "options": [
+          "Talk first",
+          "Report",
+          "Laugh",
+          "Ignore"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "talk."
+      },
+      {
+        "q": "Aziz wishes?",
+        "options": [
+          "Slept",
+          "Spoken up",
+          "Left",
+          "Cheated"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "spoken."
+      },
+      {
+        "q": "Result?",
+        "options": [
+          "Cold",
+          "Fame",
+          "Clear conscience",
+          "Money"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "conscience."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "If I were in her position, I would report it.",
+        "uz": "Uning o'rnida bo'lsam, xabar bergan bo'lardim."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Suppose you saw a friend cheating. Would you report him?",
+      "If I were ..., I would ...",
+      "If he had ..., he would ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What is the dilemma?",
+        "model_answer": "A friend cheating."
+      },
+      {
+        "q": "What would Lena do first?",
+        "model_answer": "Talk to him."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: discuss a dilemma"
+  },
+  "reading": {
+    "title": "Reasoning About Choices",
+    "text_en": "Moral dilemmas invite hypothetical language. The second conditional imagines present choices, as in if I were in her position, while the third looks back, as in if he had told the truth. Mixed conditionals connect a past cause to a present result, and wish plus the past perfect expresses regret. Would rather with a past perfect states a preference about what someone should have done. Consider, for example, a manager who must decide whether to report a colleague's mistake, knowing that the consequences could be serious either way. If she had acted sooner, the problem might never have grown, and she would rather have spoken up than carry the burden now. Such language lets us weigh competing values without pretending that an easy answer exists.",
+    "text_uz": "Axloqiy dilemmalar faraziy tilni talab qiladi. Ikkinchi shartli gap hozirgi tanlovlarni tasavvur qiladi: if I were in her position, uchinchisi esa orqaga qaraydi: if he had told the truth. Aralash shartlar o'tgan sababni hozirgi natijaga bog'laydi, wish va past perfect esa afsusni bildiradi. Would rather va past perfect birovning nima qilishi kerak bo'lganiga oid xohishni bildiradi. Masalan, hamkasbining xatosi haqida xabar berish-bermaslikni hal qilishi kerak bo'lgan, har ikki holatda ham oqibatlar jiddiy bo'lishi mumkinligini biladigan menejerni ko'rib chiqing. Agar u ertaroq harakat qilganida, muammo hech qachon kattalashmagan bo'lardi va u hozir yukni ko'tarib yurgandan ko'ra gapirgani afzal edi. Bunday til bizga oson javob bor deb ko'rsatmasdan raqobatlashuvchi qadriyatlarni tortib ko'rish imkonini beradi.",
+    "key_vocabulary": [
+      "hypothetical",
+      "regret",
+      "preference"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Reasoning about choices."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does the second conditional imagine?",
+        "answer": "Present choices."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What does wish plus past perfect express?",
+        "answer": "Regret."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p10.zip",
+      "file": "C1_U17_L02_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 5 sentences about a moral dilemma using conditionals.",
+    "model_answer": "If I were in her position, I would report it. If he had told the truth, he would be trusted now. I wish I had spoken up. I would rather you had asked. What if he refused?",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "If I was her, I will report.",
+      "If he told, he would trusted."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U17_L02_MC1",
+        "q": "If I ___ her, I would report.",
+        "options": [
+          "was to",
+          "am",
+          "be",
+          "were"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "were."
+      },
+      {
+        "id": "C1_U17_L02_MC2",
+        "q": "If he had told, he ___ be trusted.",
+        "options": [
+          "would",
+          "did",
+          "can",
+          "will"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "would."
+      },
+      {
+        "id": "C1_U17_L02_MC3",
+        "q": "I wish I ___ spoken.",
+        "options": [
+          "have",
+          "had",
+          "would",
+          "did"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "had spoken."
+      },
+      {
+        "id": "C1_U17_L02_MC4",
+        "q": "I'd ___ you had asked.",
+        "options": [
+          "better",
+          "sooner to",
+          "rather",
+          "prefer"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "would rather."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U17_L02_FB1",
+        "sentence": "If I ____ her, I would report. (were)",
+        "answer": "were",
+        "explanation_uz": "were."
+      },
+      {
+        "id": "C1_U17_L02_FB2",
+        "sentence": "I wish I ____ spoken. (had)",
+        "answer": "had",
+        "explanation_uz": "had."
+      },
+      {
+        "id": "C1_U17_L02_FB3",
+        "sentence": "I'd ____ you had asked. (rather)",
+        "answer": "rather",
+        "explanation_uz": "rather."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U17_L02_SB1",
+        "words": [
+          "If",
+          "I",
+          "were",
+          "her",
+          "I",
+          "would",
+          "report",
+          "."
+        ],
+        "answer": "If I were her I would report.",
+        "explanation_uz": "second"
+      },
+      {
+        "id": "C1_U17_L02_SB2",
+        "words": [
+          "I",
+          "wish",
+          "I",
+          "had",
+          "spoken",
+          "up",
+          "."
+        ],
+        "answer": "I wish I had spoken up.",
+        "explanation_uz": "regret"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U17_L02_TR1",
+        "direction": "en-uz",
+        "source": "I wish I had spoken up.",
+        "answer": "Qaniydi, gapirganimda."
+      },
+      {
+        "id": "C1_U17_L02_TR2",
+        "direction": "uz-en",
+        "source": "Uning o'rnida bo'lsam, xabar bergan bo'lardim.",
+        "answer": "If I were in her position, I would report it."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U17_L02_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U17_L02_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U17_L02_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "If I were in her position, I would report it."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U17_L02_RP1",
+      "scenario": "Ethics class",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Discuss a dilemma",
+      "useful_expressions": [
+        "if I were",
+        "what if",
+        "I wish I had"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "reflective"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U17_L02_RP2",
+      "scenario": "Ethics class",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I'd rather",
+        "if you had",
+        "clear conscience"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "thoughtful"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "dilemma",
+      "weigh up",
+      "compromise",
+      "sacrifice",
+      "justify",
+      "conscience",
+      "regret",
+      "outcome",
+      "betray",
+      "hypothetical",
+      "morally",
+      "greater good"
+    ],
+    "main_grammar": "conditionals for dilemmas.",
+    "useful_expressions": [
+      "If I were ..., I would ...",
+      "If he had ..., he would ...",
+      "I wish I had ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

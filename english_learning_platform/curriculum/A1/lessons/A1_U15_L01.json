@@ -1,0 +1,723 @@
+{
+  "lesson_id": "A1_U15_L01",
+  "level": "A1",
+  "unit_id": "A1_U15",
+  "lesson_number": 1,
+  "title_en": "How Do You Get to School?",
+  "title_uz": "Maktabga qanday borasiz?",
+  "duration_minutes": 12,
+  "topic": "Means of transport",
+  "learning_objectives": [
+    {
+      "en": "Name means of transport",
+      "uz": "Transport turlarini nomlash"
+    },
+    {
+      "en": "Use by + transport",
+      "uz": "by + transport ishlatish"
+    },
+    {
+      "en": "Ask How do you get to ...?",
+      "uz": "How do you get to ...? deb so'rash"
+    }
+  ],
+  "prerequisites": [
+    "A1_U14_L08"
+  ],
+  "communication_outcome": "You can say how you travel to school or work.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U15_L01_V01",
+      "en": "bus",
+      "ipa": "/bʌs/",
+      "pronunciation_uz": "bas",
+      "uz": "avtobus",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Means of transport",
+      "example_en": "I go by bus.",
+      "example_uz": "Men avtobusda boraman.",
+      "collocations": "take a bus",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U15_L01_V02",
+      "en": "car",
+      "ipa": "/kɑː/",
+      "pronunciation_uz": "kaa",
+      "uz": "mashina",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Means of transport",
+      "example_en": "My father drives a car.",
+      "example_uz": "Dadam mashina haydaydi.",
+      "collocations": "by car",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U15_L01_V03",
+      "en": "train",
+      "ipa": "/treɪn/",
+      "pronunciation_uz": "treyn",
+      "uz": "poyezd",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Means of transport",
+      "example_en": "The train is fast.",
+      "example_uz": "Poyezd tez.",
+      "collocations": "by train",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U15_L01_V04",
+      "en": "bike",
+      "ipa": "/baɪk/",
+      "pronunciation_uz": "bayk",
+      "uz": "velosiped",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Means of transport",
+      "example_en": "I go by bike.",
+      "example_uz": "Men velosipedda boraman.",
+      "collocations": "ride a bike",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U15_L01_V05",
+      "en": "taxi",
+      "ipa": "/ˈtæksi/",
+      "pronunciation_uz": "teksi",
+      "uz": "taksi",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Means of transport",
+      "example_en": "We take a taxi.",
+      "example_uz": "Biz taksi olamiz.",
+      "collocations": "by taxi",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U15_L01_V06",
+      "en": "metro",
+      "ipa": "/ˈmetrəʊ/",
+      "pronunciation_uz": "metrou",
+      "uz": "metro",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Means of transport",
+      "example_en": "The metro is quick.",
+      "example_uz": "Metro tez.",
+      "collocations": "by metro",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U15_L01_V07",
+      "en": "on foot",
+      "ipa": "/ɒn fʊt/",
+      "pronunciation_uz": "on fut",
+      "uz": "piyoda",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Means of transport",
+      "example_en": "I go on foot.",
+      "example_uz": "Men piyoda boraman.",
+      "collocations": "go on foot",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U15_L01_V08",
+      "en": "get to",
+      "ipa": "/ɡet tuː/",
+      "pronunciation_uz": "get tu",
+      "uz": "yetib bormoq",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Means of transport",
+      "example_en": "How do you get to school?",
+      "example_uz": "Maktabga qanday borasiz?",
+      "collocations": "get to work",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U15_L01_V09",
+      "en": "every day",
+      "ipa": "/ˈevri deɪ/",
+      "pronunciation_uz": "evri dey",
+      "uz": "har kuni",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Means of transport",
+      "example_en": "I go to school every day.",
+      "example_uz": "Men har kuni maktabga boraman.",
+      "collocations": "every day",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U15_L01_V10",
+      "en": "fast",
+      "ipa": "/fɑːst/",
+      "pronunciation_uz": "faast",
+      "uz": "tez",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Means of transport",
+      "example_en": "The train is fast.",
+      "example_uz": "Poyezd tez.",
+      "collocations": "very fast",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two classmates talk about how they get to school.",
+    "context_uz": "Ikki sinfdosh maktabga qanday borishi haqida gaplashmoqda.",
+    "speakers": [
+      {
+        "name": "Karim",
+        "role": "classmate"
+      },
+      {
+        "name": "Sevinch",
+        "role": "classmate"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Karim",
+        "en": "How do you get to school, Sevinch?",
+        "uz": "Sevinch, maktabga qanday borasan?"
+      },
+      {
+        "line": 2,
+        "speaker": "Sevinch",
+        "en": "I go by bus. And you?",
+        "uz": "Men avtobusda boraman. Sen-chi?"
+      },
+      {
+        "line": 3,
+        "speaker": "Karim",
+        "en": "I go by bike. It's fast.",
+        "uz": "Men velosipedda boraman. U tez."
+      },
+      {
+        "line": 4,
+        "speaker": "Sevinch",
+        "en": "Does your sister go by bike too?",
+        "uz": "Opang ham velosipedda boradimi?"
+      },
+      {
+        "line": 5,
+        "speaker": "Karim",
+        "en": "No, she goes on foot. She lives near school.",
+        "uz": "Yo'q, u piyoda boradi. U maktab yaqinida yashaydi."
+      },
+      {
+        "line": 6,
+        "speaker": "Sevinch",
+        "en": "My brother goes by metro to university.",
+        "uz": "Akam universitetga metroda boradi."
+      }
+    ],
+    "key_expressions": [
+      "How do you get to school?",
+      "I go by bus.",
+      "She goes on foot."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "How does Sevinch go to school?",
+        "answer": "By bus."
+      },
+      {
+        "q": "How does Karim go?",
+        "answer": "By bike."
+      },
+      {
+        "q": "How does Karim's sister go?",
+        "answer": "On foot."
+      }
+    ],
+    "shadowing_task": "Say: I go to school by bus."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G113",
+      "pattern": "by + transport (by bus). on foot. How do you get to ...? / How does he get to ...?",
+      "explanation_uz": "Transport vositasi 'by' bilan: by bus, by car, by train, by bike, by taxi, by metro (a/the kerak emas). Piyoda - on foot. Savol: How do you get to school? How does she go to work? Javob: I go by bus. / She goes on foot. Faqat 'by bus' deyiladi, 'by the bus' emas, lekin 'take a bus' / 'take the metro' deyish mumkin.",
+      "forms": {
+        "positive": "I go to school by bus. She goes on foot.",
+        "negative": "I don't go by car.",
+        "question": "How do you get to school? How does he go?"
+      },
+      "examples": [
+        {
+          "en": "I go by bike.",
+          "uz": "Men velosipedda boraman."
+        },
+        {
+          "en": "She goes by train.",
+          "uz": "U poyezdda boradi."
+        },
+        {
+          "en": "How do you get to work?",
+          "uz": "Ishga qanday borasiz?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I go with bus.",
+          "correct": "I go by bus.",
+          "note_uz": "by + transport."
+        },
+        {
+          "incorrect": "by the bus",
+          "correct": "by bus",
+          "note_uz": "by dan keyin the yo'q."
+        },
+        {
+          "incorrect": "She go on foot.",
+          "correct": "She goes on foot.",
+          "note_uz": "she - goes."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "I / go / school / bus",
+          "answer": "I go to school by bus."
+        },
+        {
+          "prompt": "how / you / get / work",
+          "answer": "How do you get to work?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: How do you get to work? B: I go by metro. A: Is it fast? B: Yes, ten minutes. A: And your wife? B: She goes by bus. A: Does she go on foot? B: No, she doesn't.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U15_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "How does B go to work?",
+        "options": [
+          "By metro",
+          "On foot",
+          "By car",
+          "By bus"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "by metro."
+      },
+      {
+        "q": "How long is it?",
+        "options": [
+          "One hour",
+          "Ten minutes",
+          "Five minutes",
+          "Half an hour"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "ten minutes."
+      },
+      {
+        "q": "How does B's wife go?",
+        "options": [
+          "On foot",
+          "By metro",
+          "By bus",
+          "By car"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "by bus."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "wife",
+        "uz": "xotin"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "How do you get to school?",
+      "I go by bus.",
+      "She goes on foot.",
+      "We go by car.",
+      "He goes by metro."
+    ],
+    "pronunciation_focus": "'bus' - bas. 'taxi' - TEK-si. 'metro' - MET-rou.",
+    "question_answer": [
+      {
+        "q": "How do you get to school?",
+        "model_answer": "I go by bus."
+      },
+      {
+        "q": "How does your father go to work?",
+        "model_answer": "He goes by car."
+      }
+    ],
+    "sentence_construction": [
+      "Say how 5 people travel.",
+      "Ask 3 friends How do you get to ...?"
+    ],
+    "short_monologue": "Describe how your family travels (6 sentences).",
+    "ai_tutor_conversation": "The AI tutor asks how you get to school and work. Answer in full."
+  },
+  "reading": {
+    "title": "Going to School",
+    "text_en": "Our class goes to school in different ways. Karim goes by bike. Sevinch goes by bus. Anvar goes by metro and Dilnoza goes on foot. Nobody goes by car because the school is in the centre. We all arrive at eight o'clock.",
+    "text_uz": "Sinfimiz maktabga turli yo'llar bilan boradi. Karim velosipedda boradi. Sevinch avtobusda boradi. Anvar metroda, Dilnoza esa piyoda boradi. Hech kim mashinada bormaydi, chunki maktab markazda. Hammamiz soat sakkizda yetib kelamiz.",
+    "key_vocabulary": [
+      "nobody",
+      "arrive",
+      "different"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "How a class goes to school."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "How does Anvar go?",
+        "answer": "By metro."
+      },
+      {
+        "q": "How does Dilnoza go?",
+        "answer": "On foot."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Why does nobody go by car?",
+        "answer": "The school is in the centre."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U15_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Oilangiz qanday qatnashi haqida 6 gap yozing.",
+    "model_answer": "I go to school by bus. My brother goes by bike. My father goes to work by car. My mother goes on foot. My sister goes by metro. We don't go by taxi.",
+    "assessment_criteria": [
+      "Uses by + transport",
+      "6 sentences"
+    ],
+    "common_mistakes": [
+      "by the bus",
+      "She go"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U15_L01_MC1",
+        "q": "I go ___ bus.",
+        "options": [
+          "by",
+          "on",
+          "in",
+          "with"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "by bus."
+      },
+      {
+        "id": "A1_U15_L01_MC2",
+        "q": "She goes ___ foot.",
+        "options": [
+          "at",
+          "on",
+          "by",
+          "with"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "on foot."
+      },
+      {
+        "id": "A1_U15_L01_MC3",
+        "q": "How ___ you get to school?",
+        "options": [
+          "can",
+          "does",
+          "do",
+          "are"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "How do you."
+      },
+      {
+        "id": "A1_U15_L01_MC4",
+        "q": "He ___ by metro.",
+        "options": [
+          "go",
+          "going",
+          "is go",
+          "goes"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "he goes."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U15_L01_FB1",
+        "sentence": "I go ____ bus.",
+        "answer": "by",
+        "explanation_uz": "by bus."
+      },
+      {
+        "id": "A1_U15_L01_FB2",
+        "sentence": "She goes ____ foot.",
+        "answer": "on",
+        "explanation_uz": "on foot."
+      },
+      {
+        "id": "A1_U15_L01_FB3",
+        "sentence": "How ____ he get to work?",
+        "answer": "does",
+        "explanation_uz": "he - does."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U15_L01_SB1",
+        "words": [
+          "I",
+          "go",
+          "to",
+          "school",
+          "by",
+          "bus",
+          "."
+        ],
+        "answer": "I go to school by bus.",
+        "explanation_uz": "by bus."
+      },
+      {
+        "id": "A1_U15_L01_SB2",
+        "words": [
+          "How",
+          "do",
+          "you",
+          "get",
+          "to",
+          "work",
+          "?"
+        ],
+        "answer": "How do you get to work?",
+        "explanation_uz": "How do you get to ...?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U15_L01_TR1",
+        "direction": "en-uz",
+        "source": "I go by bike.",
+        "answer": "Men velosipedda boraman."
+      },
+      {
+        "id": "A1_U15_L01_TR2",
+        "direction": "uz-en",
+        "source": "U piyoda boradi.",
+        "answer": "She goes on foot."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U15_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va kim qanday borishini toping."
+    },
+    "speaking_task": {
+      "id": "A1_U15_L01_ST1",
+      "instruction_uz": "Qanday qatnashingizni ayting."
+    },
+    "writing_task": {
+      "id": "A1_U15_L01_WT1",
+      "instruction_uz": "Oilangiz qanday qatnashini yozing.",
+      "model_answer": "I go by bus. My father goes by car. My sister goes on foot."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U15_L01_RP1",
+      "scenario": "Survey",
+      "ai_role": "Classmate",
+      "learner_role": "You",
+      "goal": "Ask how people travel",
+      "useful_expressions": [
+        "How do you get to ...?",
+        "I go by ...",
+        "She goes on foot."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 2 questions",
+        "answered with by"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U15_L01_RP2",
+      "scenario": "Family",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Describe family transport",
+      "useful_expressions": [
+        "My father goes by ...",
+        "My mother ...",
+        "I ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 sentences",
+        "used by/on foot"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "bus",
+      "car",
+      "train",
+      "bike",
+      "taxi",
+      "metro",
+      "on foot",
+      "get to",
+      "every day",
+      "fast"
+    ],
+    "main_grammar": "by + transport; on foot. How do you get to ...?",
+    "useful_expressions": [
+      "I go by bus.",
+      "She goes on foot.",
+      "How do you get to school?"
+    ],
+    "checklist": [
+      "I know 8 transport words",
+      "I use by correctly",
+      "I can ask How do you get to ...?"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Ask 3 people how they go to work.",
+    "Write 6 sentences."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

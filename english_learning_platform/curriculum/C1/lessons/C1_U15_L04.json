@@ -1,0 +1,762 @@
+{
+  "lesson_id": "C1_U15_L04",
+  "level": "C1",
+  "unit_id": "C1_U15",
+  "lesson_number": 4,
+  "title_en": "Following Up",
+  "title_uz": "Eslatma va davomiy xatlar",
+  "duration_minutes": 12,
+  "topic": "following up and reminders",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: following up and reminders",
+      "uz": "Grammatikani qo'llash: following up and reminders"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U15_L03"
+  ],
+  "communication_outcome": "You can talk and write about: following up and reminders.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U15_L04_V01",
+      "en": "follow up",
+      "ipa": "/ˈfɒləʊ ʌp/",
+      "pronunciation_uz": "folou ap",
+      "uz": "davom ettirmoq",
+      "part_of_speech": "phrasal verb",
+      "level": "C1",
+      "topic": "following up and reminders",
+      "example_en": "Follow up on a request.",
+      "example_uz": "So'rovga davom etmoq.",
+      "collocations": "follow up with",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U15_L04_V02",
+      "en": "reminder",
+      "ipa": "/rɪˈmaɪndə/",
+      "pronunciation_uz": "rimaynde",
+      "uz": "eslatma",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "following up and reminders",
+      "example_en": "A gentle reminder.",
+      "example_uz": "Yumshoq eslatma.",
+      "collocations": "send a reminder",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U15_L04_V03",
+      "en": "update",
+      "ipa": "/ˈʌpdeɪt/",
+      "pronunciation_uz": "apdeyt",
+      "uz": "yangilanish",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "following up and reminders",
+      "example_en": "Give an update.",
+      "example_uz": "Yangilanish bering.",
+      "collocations": "provide an update",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U15_L04_V04",
+      "en": "convenience",
+      "ipa": "/kənˈviːniəns/",
+      "pronunciation_uz": "kenviiniens",
+      "uz": "qulaylik",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "following up and reminders",
+      "example_en": "At your convenience.",
+      "example_uz": "O'zingizga qulay payt.",
+      "collocations": "earliest convenience",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U15_L04_V05",
+      "en": "outstanding",
+      "ipa": "/aʊtˈstændɪŋ/",
+      "pronunciation_uz": "autstending",
+      "uz": "hal bo'lmagan",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "following up and reminders",
+      "example_en": "An outstanding invoice.",
+      "example_uz": "To'lanmagan hisob.",
+      "collocations": "outstanding payment",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U15_L04_V06",
+      "en": "overdue",
+      "ipa": "/ˌəʊvəˈdjuː/",
+      "pronunciation_uz": "ouvedyuu",
+      "uz": "muddati o'tgan",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "following up and reminders",
+      "example_en": "An overdue payment.",
+      "example_uz": "Muddati o'tgan to'lov.",
+      "collocations": "long overdue",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U15_L04_V07",
+      "en": "as discussed",
+      "ipa": "/æz dɪˈskʌst/",
+      "pronunciation_uz": "az diskast",
+      "uz": "muhokama qilinganidek",
+      "part_of_speech": "phrase",
+      "level": "C1",
+      "topic": "following up and reminders",
+      "example_en": "As discussed, I attach.",
+      "example_uz": "Muhokama qilinganidek, biriktiraman.",
+      "collocations": "as previously discussed",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U15_L04_V08",
+      "en": "pending",
+      "ipa": "/ˈpendɪŋ/",
+      "pronunciation_uz": "pending",
+      "uz": "kutilayotgan",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "following up and reminders",
+      "example_en": "A pending decision.",
+      "example_uz": "Kutilayotgan qaror.",
+      "collocations": "pending approval",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U15_L04_V09",
+      "en": "acknowledge",
+      "ipa": "/əkˈnɒlɪdʒ/",
+      "pronunciation_uz": "eknolij",
+      "uz": "qabul qilganini bildirmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "following up and reminders",
+      "example_en": "Acknowledge receipt.",
+      "example_uz": "Qabul qilinganini bildirmoq.",
+      "collocations": "acknowledge receipt",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U15_L04_V10",
+      "en": "escalate",
+      "ipa": "/ˈeskəleɪt/",
+      "pronunciation_uz": "eskeleyt",
+      "uz": "yuqoriga ko'tarmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "following up and reminders",
+      "example_en": "Escalate the issue.",
+      "example_uz": "Masalani yuqoriga ko'tarmoq.",
+      "collocations": "escalate to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U15_L04_V11",
+      "en": "deadline",
+      "ipa": "/ˈdedlaɪn/",
+      "pronunciation_uz": "dedlayn",
+      "uz": "muddat",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "following up and reminders",
+      "example_en": "Meet the deadline.",
+      "example_uz": "Muddatga ulgurmoq.",
+      "collocations": "tight deadline",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U15_L04_V12",
+      "en": "courtesy",
+      "ipa": "/ˈkɜːtəsi/",
+      "pronunciation_uz": "keetesi",
+      "uz": "xushmuomalalik",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "following up and reminders",
+      "example_en": "A courtesy reminder.",
+      "example_uz": "Xushmuomala eslatma.",
+      "collocations": "as a courtesy",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A freelancer drafts a reminder about an unpaid invoice.",
+    "context_uz": "Frilanser to'lanmagan hisob haqida eslatma yozadi.",
+    "speakers": [
+      {
+        "name": "Mentor",
+        "role": "mentor"
+      },
+      {
+        "name": "Ira",
+        "role": "freelancer"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Ira",
+        "en": "The client has not paid. Should I write: Pay me now?",
+        "uz": "Mijoz to'lamadi. Yozaymi: Hozir to'lang?"
+      },
+      {
+        "line": 2,
+        "speaker": "Mentor",
+        "en": "Too blunt. Say: I am following up on invoice 214.",
+        "uz": "Juda qo'pol. Deng: I am following up on invoice 214."
+      },
+      {
+        "line": 3,
+        "speaker": "Ira",
+        "en": "Then: It appears to be outstanding.",
+        "uz": "Keyin: It appears to be outstanding."
+      },
+      {
+        "line": 4,
+        "speaker": "Mentor",
+        "en": "Good. Add a gentle request: I would appreciate an update by Friday.",
+        "uz": "Yaxshi. Yumshoq so'rov qo'shing: I would appreciate an update by Friday."
+      },
+      {
+        "line": 5,
+        "speaker": "Ira",
+        "en": "If there is no reply, I'll escalate it to their manager.",
+        "uz": "Javob bo'lmasa, mijoz menejeriga ko'taraman."
+      },
+      {
+        "line": 6,
+        "speaker": "Mentor",
+        "en": "Yes, but keep a courteous tone throughout.",
+        "uz": "Ha, lekin hamma joyda xushmuomala ohangni saqlang."
+      }
+    ],
+    "key_expressions": [
+      "The client has not paid. Should I write: Pay me now?",
+      "Then: It appears to be outstanding.",
+      "If there is no reply, I'll escalate it to their manager."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is unpaid?",
+        "answer": "Invoice 214."
+      },
+      {
+        "q": "What update is requested?",
+        "answer": "By Friday."
+      },
+      {
+        "q": "What is escalated?",
+        "answer": "The matter."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G660",
+      "pattern": "polite chasing: I am following up on, just a gentle reminder, I wanted to check whether, I would appreciate an update, at your earliest convenience, as discussed",
+      "explanation_uz": "Eslatma: I am following up on my email of 5 May. Just a gentle reminder that... I wanted to check whether... I would appreciate an update by Friday. At your earliest convenience. Keskin buyruq emas.",
+      "forms": {
+        "positive": "I am following up on my earlier email.",
+        "negative": "I have not yet received a reply.",
+        "question": "Could you give me an update by Friday?"
+      },
+      "examples": [
+        {
+          "en": "I am following up on my email of 5 May.",
+          "uz": "Men 5 maydagi xatimga davom sifatida yozyapman."
+        },
+        {
+          "en": "Just a gentle reminder that the deadline is Friday.",
+          "uz": "Muddat juma ekani haqida yumshoq eslatma."
+        },
+        {
+          "en": "Please reply at your earliest convenience.",
+          "uz": "Iloji boricha tezroq javob bering."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I following up on my email.",
+          "correct": "I am following up on my email.",
+          "note_uz": "am."
+        },
+        {
+          "incorrect": "At your earliest convenient.",
+          "correct": "At your earliest convenience.",
+          "note_uz": "convenience."
+        },
+        {
+          "incorrect": "I would appreciate update.",
+          "correct": "I would appreciate an update.",
+          "note_uz": "an."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "following / I / up / am / email / my / on",
+          "answer": "i am following up on my email"
+        },
+        {
+          "prompt": "earliest / your / at / convenience",
+          "answer": "at your earliest convenience"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Too blunt. Say: I am following up on invoice 214. Good. Add a gentle request: I would appreciate an update by Friday. Yes, but keep a courteous tone throughout.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p04_a.zip",
+      "file": "C1_U15_L04_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Unpaid?",
+        "options": [
+          "Fine",
+          "Tax",
+          "Invoice",
+          "Rent"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "invoice."
+      },
+      {
+        "q": "Tone?",
+        "options": [
+          "Rude",
+          "Cold",
+          "Angry",
+          "Courteous"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "courteous."
+      },
+      {
+        "q": "Deadline?",
+        "options": [
+          "Friday",
+          "May",
+          "Never",
+          "Dawn"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Friday."
+      },
+      {
+        "q": "Next?",
+        "options": [
+          "Forget",
+          "Escalate",
+          "Quit",
+          "Delete"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "escalate."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "I am following up on my email of 5 May.",
+        "uz": "Men 5 maydagi xatimga davom sifatida yozyapman."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "The client has not paid. Should I write: Pay me now?",
+      "I am following up on ...",
+      "It appears to be ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What is unpaid?",
+        "model_answer": "Invoice 214."
+      },
+      {
+        "q": "What update is requested?",
+        "model_answer": "By Friday."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: write a polite reminder"
+  },
+  "reading": {
+    "title": "Chasing Politely",
+    "text_en": "Following up is delicate because the writer wants action without causing offence. Phrases such as I am following up on and just a gentle reminder frame the message as a courtesy, while it appears to be outstanding avoids accusing the reader. A specific deadline, such as by Friday, makes the request actionable, and escalation is mentioned only if earlier messages fail. Tone matters as much as content in such correspondence, since an abrupt message may damage an otherwise cordial relationship. A brief word of thanks at the end, together with an offer to help if anything is unclear, usually leaves the recipient more willing to respond promptly.",
+    "text_uz": "Davom xati nozik, chunki yozuvchi xafa qilmay harakat xohlaydi. I am following up on va just a gentle reminder kabi iboralar xabarni xushmuomalalik sifatida shakllantiradi, it appears to be outstanding esa o'quvchini ayblashdan saqlaydi. By Friday kabi aniq muddat so'rovni amaliy qiladi, yuqoriga ko'tarish faqat oldingi xabarlar natija bermasa eslatiladi. Bunday yozishmalarda ohang mazmun kabi muhim, chunki keskin xabar boshqacha iliq munosabatga zarar yetkazishi mumkin. Oxirida qisqa minnatdorchilik va biror narsa noaniq bo'lsa yordam berish taklifi odatda qabul qiluvchini tezroq javob berishga ko'proq tayyor qiladi.",
+    "key_vocabulary": [
+      "delicate",
+      "offence",
+      "actionable"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Chasing politely."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Why is following up delicate?",
+        "answer": "It wants action without offence."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What makes the request actionable?",
+        "answer": "A specific deadline."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p09.zip",
+      "file": "C1_U15_L04_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write a 5-sentence reminder email.",
+    "model_answer": "I am following up on invoice 214. It appears to be outstanding. I would appreciate an update by Friday. Please let me know if anything is unclear. Thank you for your attention.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "I following up on my email.",
+      "At your earliest convenient."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U15_L04_MC1",
+        "q": "I am ___ up on my email.",
+        "options": [
+          "follows",
+          "followed",
+          "following",
+          "follow"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "following up."
+      },
+      {
+        "id": "C1_U15_L04_MC2",
+        "q": "Please reply at your earliest ___.",
+        "options": [
+          "convenient",
+          "conveniently",
+          "convening",
+          "convenience"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "convenience."
+      },
+      {
+        "id": "C1_U15_L04_MC3",
+        "q": "I would appreciate an ___.",
+        "options": [
+          "update",
+          "upgrade",
+          "upset",
+          "upstate"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "update."
+      },
+      {
+        "id": "C1_U15_L04_MC4",
+        "q": "It appears to be ___.",
+        "options": [
+          "outstood",
+          "outstanding",
+          "outstands",
+          "outstand"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "outstanding."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U15_L04_FB1",
+        "sentence": "I am ____ up on my email. (following)",
+        "answer": "following",
+        "explanation_uz": "following."
+      },
+      {
+        "id": "C1_U15_L04_FB2",
+        "sentence": "At your earliest ____. (convenience)",
+        "answer": "convenience",
+        "explanation_uz": "convenience."
+      },
+      {
+        "id": "C1_U15_L04_FB3",
+        "sentence": "It appears to be ____. (outstanding)",
+        "answer": "outstanding",
+        "explanation_uz": "outstanding."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U15_L04_SB1",
+        "words": [
+          "I",
+          "am",
+          "following",
+          "up",
+          "on",
+          "invoice",
+          "214",
+          "."
+        ],
+        "answer": "I am following up on invoice 214.",
+        "explanation_uz": "follow up"
+      },
+      {
+        "id": "C1_U15_L04_SB2",
+        "words": [
+          "I",
+          "would",
+          "appreciate",
+          "an",
+          "update",
+          "."
+        ],
+        "answer": "I would appreciate an update.",
+        "explanation_uz": "request"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U15_L04_TR1",
+        "direction": "en-uz",
+        "source": "Just a gentle reminder that the deadline is Friday.",
+        "answer": "Muddat juma ekani haqida yumshoq eslatma."
+      },
+      {
+        "id": "C1_U15_L04_TR2",
+        "direction": "uz-en",
+        "source": "Iloji boricha tezroq javob bering.",
+        "answer": "Please reply at your earliest convenience."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U15_L04_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U15_L04_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U15_L04_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "I am following up on invoice 214."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U15_L04_RP1",
+      "scenario": "Invoices",
+      "ai_role": "Mentor",
+      "learner_role": "You",
+      "goal": "Coach a reminder",
+      "useful_expressions": [
+        "following up",
+        "outstanding",
+        "by Friday"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "guiding"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U15_L04_RP2",
+      "scenario": "Invoices",
+      "ai_role": "Freelancer",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I will write",
+        "a gentle reminder",
+        "escalate"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "careful"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "follow up",
+      "reminder",
+      "update",
+      "convenience",
+      "outstanding",
+      "overdue",
+      "as discussed",
+      "pending",
+      "acknowledge",
+      "escalate",
+      "deadline",
+      "courtesy"
+    ],
+    "main_grammar": "polite chasing emails.",
+    "useful_expressions": [
+      "I am following up on ...",
+      "It appears to be ...",
+      "I would appreciate an update by ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

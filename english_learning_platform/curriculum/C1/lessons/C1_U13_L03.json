@@ -1,0 +1,759 @@
+{
+  "lesson_id": "C1_U13_L03",
+  "level": "C1",
+  "unit_id": "C1_U13",
+  "lesson_number": 3,
+  "title_en": "Proportions and Statistics",
+  "title_uz": "Ulushlar va statistika",
+  "duration_minutes": 12,
+  "topic": "reporting proportions and statistics",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: reporting proportions and statistics",
+      "uz": "Grammatikani qo'llash: reporting proportions and statistics"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U13_L02"
+  ],
+  "communication_outcome": "You can talk and write about: reporting proportions and statistics.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U13_L03_V01",
+      "en": "proportion",
+      "ipa": "/prəˈpɔːʃn/",
+      "pronunciation_uz": "prepooshn",
+      "uz": "ulush",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reporting proportions and statistics",
+      "example_en": "A large proportion.",
+      "example_uz": "Katta ulush.",
+      "collocations": "a small proportion",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L03_V02",
+      "en": "majority",
+      "ipa": "/məˈdʒɒrəti/",
+      "pronunciation_uz": "mejoriti",
+      "uz": "ko'pchilik",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reporting proportions and statistics",
+      "example_en": "The vast majority.",
+      "example_uz": "Aksariyat qism.",
+      "collocations": "a clear majority",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L03_V03",
+      "en": "minority",
+      "ipa": "/maɪˈnɒrəti/",
+      "pronunciation_uz": "maynoriti",
+      "uz": "ozchilik",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reporting proportions and statistics",
+      "example_en": "A small minority.",
+      "example_uz": "Kichik ozchilik.",
+      "collocations": "a significant minority",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L03_V04",
+      "en": "respondent",
+      "ipa": "/rɪˈspɒndənt/",
+      "pronunciation_uz": "rispondent",
+      "uz": "respondent",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reporting proportions and statistics",
+      "example_en": "Survey respondents.",
+      "example_uz": "So'rov respondentlari.",
+      "collocations": "a respondent",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L03_V05",
+      "en": "survey",
+      "ipa": "/ˈsɜːveɪ/",
+      "pronunciation_uz": "seevey",
+      "uz": "so'rov",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reporting proportions and statistics",
+      "example_en": "Conduct a survey.",
+      "example_uz": "So'rov o'tkazmoq.",
+      "collocations": "a national survey",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L03_V06",
+      "en": "percentage",
+      "ipa": "/pəˈsentɪdʒ/",
+      "pronunciation_uz": "pesentij",
+      "uz": "foiz",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reporting proportions and statistics",
+      "example_en": "A high percentage.",
+      "example_uz": "Yuqori foiz.",
+      "collocations": "percentage of",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L03_V07",
+      "en": "approximately",
+      "ipa": "/əˈprɒksɪmətli/",
+      "pronunciation_uz": "eproksimetli",
+      "uz": "taxminan",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "reporting proportions and statistics",
+      "example_en": "Approximately half.",
+      "example_uz": "Taxminan yarmi.",
+      "collocations": "approximately equal",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L03_V08",
+      "en": "exceed",
+      "ipa": "/ɪkˈsiːd/",
+      "pronunciation_uz": "iksiid",
+      "uz": "oshib ketmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "reporting proportions and statistics",
+      "example_en": "Exceed expectations.",
+      "example_uz": "Kutishdan oshib ketmoq.",
+      "collocations": "far exceed",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L03_V09",
+      "en": "account for",
+      "ipa": "/əˈkaʊnt fɔː/",
+      "pronunciation_uz": "ekaunt foo",
+      "uz": "ulushni tashkil etmoq",
+      "part_of_speech": "phrasal verb",
+      "level": "C1",
+      "topic": "reporting proportions and statistics",
+      "example_en": "Account for 40%.",
+      "example_uz": "40% ni tashkil etmoq.",
+      "collocations": "account for the majority",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L03_V10",
+      "en": "sample size",
+      "ipa": "/ˈsɑːmpl saɪz/",
+      "pronunciation_uz": "saampl sayz",
+      "uz": "tanlama hajmi",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reporting proportions and statistics",
+      "example_en": "A large sample size.",
+      "example_uz": "Katta tanlama hajmi.",
+      "collocations": "increase sample size",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L03_V11",
+      "en": "margin of error",
+      "ipa": "/ˈmɑːdʒɪn əv ˈerə/",
+      "pronunciation_uz": "maajin ov ere",
+      "uz": "xato chegarasi",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reporting proportions and statistics",
+      "example_en": "A margin of error.",
+      "example_uz": "Xato chegarasi.",
+      "collocations": "within the margin of error",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U13_L03_V12",
+      "en": "outnumber",
+      "ipa": "/ˌaʊtˈnʌmbə/",
+      "pronunciation_uz": "autnambe",
+      "uz": "sonidan oshmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "reporting proportions and statistics",
+      "example_en": "Women outnumber men.",
+      "example_uz": "Ayollar erkaklardan ko'p.",
+      "collocations": "far outnumber",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A journalist asks a researcher about survey results.",
+    "context_uz": "Jurnalist tadqiqotchidan so'rov natijalarini so'raydi.",
+    "speakers": [
+      {
+        "name": "Journalist",
+        "role": "journalist"
+      },
+      {
+        "name": "Dr Lin",
+        "role": "researcher"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Journalist",
+        "en": "How many respondents preferred online classes?",
+        "uz": "Respondentlarning qanchasi onlayn darslarni afzal ko'rdi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Dr Lin",
+        "en": "A third of them, roughly one in three.",
+        "uz": "Ularning uchdan biri, taxminan uch kishidan biri."
+      },
+      {
+        "line": 3,
+        "speaker": "Journalist",
+        "en": "And the majority?",
+        "uz": "Ko'pchilik-chi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Dr Lin",
+        "en": "The vast majority wanted a mix, around 55 per cent.",
+        "uz": "Aksariyati aralash variantni xohladi, taxminan 55 foiz."
+      },
+      {
+        "line": 5,
+        "speaker": "Journalist",
+        "en": "Is the sample size large enough?",
+        "uz": "Tanlama hajmi yetarlimi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Dr Lin",
+        "en": "Yes, with a small margin of error. Twice as many as last year took part.",
+        "uz": "Ha, xato chegarasi kichik. O'tgan yilga nisbatan ikki barobar ko'p odam qatnashdi."
+      }
+    ],
+    "key_expressions": [
+      "How many respondents preferred online classes?",
+      "And the majority?",
+      "Is the sample size large enough?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What share prefer online?",
+        "answer": "A third."
+      },
+      {
+        "q": "What share wanted a mix?",
+        "answer": "55 per cent."
+      },
+      {
+        "q": "How many took part vs last year?",
+        "answer": "Twice as many."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G643",
+      "pattern": "expressing proportions: a third of, the vast majority, roughly one in five, a minority, X per cent, twice as many as, the proportion of ... who",
+      "explanation_uz": "Ulush: a third of, one in five, the vast majority, a small minority. Foiz: 40 per cent of. Taqqoslash: twice as many as, three times higher than. Kelishuv: A third of students are..., The majority of them were...",
+      "forms": {
+        "positive": "A third of respondents preferred online classes.",
+        "negative": "Fewer than one in ten refused to answer.",
+        "question": "What proportion of students work part-time?"
+      },
+      "examples": [
+        {
+          "en": "A third of respondents preferred online classes.",
+          "uz": "Respondentlarning uchdan biri onlayn darslarni afzal ko'rdi."
+        },
+        {
+          "en": "Roughly one in five students work part-time.",
+          "uz": "Talabalarning taxminan beshdan biri yarim kunlik ishlaydi."
+        },
+        {
+          "en": "The vast majority agreed.",
+          "uz": "Aksariyat qismi rozi bo'ldi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "A third of respondents prefers it.",
+          "correct": "A third of respondents prefer it.",
+          "note_uz": "prefer."
+        },
+        {
+          "incorrect": "The vast majority agrees.",
+          "correct": "The vast majority agree.",
+          "note_uz": "agree (UK)."
+        },
+        {
+          "incorrect": "Twice as many students than last year.",
+          "correct": "Twice as many students as last year.",
+          "note_uz": "as."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "third / respondents / a / of / preferred / it",
+          "answer": "a third of respondents preferred it"
+        },
+        {
+          "prompt": "many / twice / as / as / students / last year",
+          "answer": "twice as many students as last year"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A third of them, roughly one in three. The vast majority wanted a mix, around 55 per cent. Yes, with a small margin of error. Twice as many as last year took part.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p03_c.zip",
+      "file": "C1_U13_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Online?",
+        "options": [
+          "None",
+          "A third",
+          "Half",
+          "All"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "third."
+      },
+      {
+        "q": "Mix?",
+        "options": [
+          "0%",
+          "95%",
+          "55%",
+          "5%"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "55."
+      },
+      {
+        "q": "Participation?",
+        "options": [
+          "None",
+          "Half",
+          "Same",
+          "Twice"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "twice."
+      },
+      {
+        "q": "Sample?",
+        "options": [
+          "Large enough",
+          "Odd",
+          "Tiny",
+          "Zero"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "large."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "A third of respondents preferred online classes.",
+        "uz": "Respondentlarning uchdan biri onlayn darslarni afzal ko'rdi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "How many respondents preferred online classes?",
+      "A third of ...",
+      "One in five ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What share prefer online?",
+        "model_answer": "A third."
+      },
+      {
+        "q": "What share wanted a mix?",
+        "model_answer": "55 per cent."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: report survey results"
+  },
+  "reading": {
+    "title": "Talking in Proportions",
+    "text_en": "Proportions can be expressed as fractions, such as a third of, as ratios, such as one in five, as percentages, such as 40 per cent of, or as vague quantifiers, such as the vast majority. Comparisons use twice as many as or three times higher than. In British usage, collective nouns such as majority may take a plural verb when the group members are in mind. Precision matters, so the figure should always match what the data show. Writers should also take care with phrases such as nearly half and just over a quarter, which suggest a position relative to a round number. Translating a proportion into everyday terms, for instance one person in every four, can help a general audience grasp it immediately. Whichever form is chosen, consistency throughout a text prevents confusion.",
+    "text_uz": "Ulushlarni kasr (a third of), nisbat (one in five), foiz (40 per cent of) yoki noaniq miqdor so'zlari (the vast majority) bilan ifodalash mumkin. Taqqoslash twice as many as yoki three times higher than ishlatadi. Britaniya uslubida majority kabi jamlovchi otlar guruh a'zolari nazarda tutilganda ko'plik fe'lini olishi mumkin. Aniqlik muhim, shuning uchun raqam doim ma'lumotlarga mos bo'lishi kerak. Yozuvchilar nearly half va just over a quarter kabi iboralarga ham e'tibor berishi kerak, ular yaxlit songa nisbatan o'rinni bildiradi. Ulushni kundalik tilga o'girish, masalan har to'rt kishidan biri, keng auditoriyaga uni darhol tushunishga yordam beradi. Qaysi shakl tanlanmasin, matn bo'ylab izchillik chalkashlikning oldini oladi.",
+    "key_vocabulary": [
+      "fractions",
+      "ratios",
+      "precision"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Talking in proportions."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What are some ways to express proportion?",
+        "answer": "Fractions, ratios, percentages and quantifiers."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What does precision require?",
+        "answer": "Matching the data."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p08.zip",
+      "file": "C1_U13_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 5 sentences reporting survey proportions.",
+    "model_answer": "A third of respondents preferred online classes. Roughly one in five work part-time. The vast majority agreed. Twice as many took part as last year. Only a small minority refused.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "A third of respondents prefers it.",
+      "The vast majority agrees."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U13_L03_MC1",
+        "q": "A ___ of them agreed.",
+        "options": [
+          "threes",
+          "third",
+          "thirds to",
+          "three"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "fraction."
+      },
+      {
+        "id": "C1_U13_L03_MC2",
+        "q": "One ___ five works.",
+        "options": [
+          "at",
+          "on",
+          "in",
+          "of"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "one in five."
+      },
+      {
+        "id": "C1_U13_L03_MC3",
+        "q": "Twice ___ many took part.",
+        "options": [
+          "more",
+          "like",
+          "than",
+          "as"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "as many as."
+      },
+      {
+        "id": "C1_U13_L03_MC4",
+        "q": "The ___ majority agreed.",
+        "options": [
+          "vast",
+          "wide",
+          "long",
+          "big"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "vast."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U13_L03_FB1",
+        "sentence": "A ____ of them agreed. (third)",
+        "answer": "third",
+        "explanation_uz": "third."
+      },
+      {
+        "id": "C1_U13_L03_FB2",
+        "sentence": "One ____ five works. (in)",
+        "answer": "in",
+        "explanation_uz": "in."
+      },
+      {
+        "id": "C1_U13_L03_FB3",
+        "sentence": "Twice as many ____ last year. (as)",
+        "answer": "as",
+        "explanation_uz": "as."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U13_L03_SB1",
+        "words": [
+          "A",
+          "third",
+          "of",
+          "them",
+          "agreed",
+          "."
+        ],
+        "answer": "A third of them agreed.",
+        "explanation_uz": "fraction"
+      },
+      {
+        "id": "C1_U13_L03_SB2",
+        "words": [
+          "One",
+          "in",
+          "five",
+          "works",
+          "."
+        ],
+        "answer": "One in five works.",
+        "explanation_uz": "ratio"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U13_L03_TR1",
+        "direction": "en-uz",
+        "source": "Roughly one in five students work part-time.",
+        "answer": "Talabalarning taxminan beshdan biri yarim kunlik ishlaydi."
+      },
+      {
+        "id": "C1_U13_L03_TR2",
+        "direction": "uz-en",
+        "source": "Aksariyat qismi rozi bo'ldi.",
+        "answer": "The vast majority agreed."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U13_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U13_L03_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U13_L03_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "A third of respondents preferred online classes."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U13_L03_RP1",
+      "scenario": "Interview",
+      "ai_role": "Journalist",
+      "learner_role": "You",
+      "goal": "Ask about numbers",
+      "useful_expressions": [
+        "a third of",
+        "one in five",
+        "the vast majority"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "curious"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U13_L03_RP2",
+      "scenario": "Interview",
+      "ai_role": "Researcher",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "roughly",
+        "twice as many",
+        "per cent"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "precise"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "proportion",
+      "majority",
+      "minority",
+      "respondent",
+      "survey",
+      "percentage",
+      "approximately",
+      "exceed",
+      "account for",
+      "sample size",
+      "margin of error",
+      "outnumber"
+    ],
+    "main_grammar": "proportions and statistics.",
+    "useful_expressions": [
+      "A third of ...",
+      "One in five ...",
+      "Twice as many as ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

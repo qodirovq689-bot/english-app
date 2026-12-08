@@ -1,0 +1,720 @@
+{
+  "lesson_id": "A1_U17_L04",
+  "level": "A1",
+  "unit_id": "A1_U17",
+  "lesson_number": 4,
+  "title_en": "Does He Like His Job?",
+  "title_uz": "U ishini yoqtiradimi?",
+  "duration_minutes": 12,
+  "topic": "Present Simple questions",
+  "learning_objectives": [
+    {
+      "en": "Ask Yes/No questions about jobs",
+      "uz": "Kasb haqida ha/yo'q savollarini berish"
+    },
+    {
+      "en": "Give short answers",
+      "uz": "Qisqa javob berish"
+    },
+    {
+      "en": "Ask Wh- questions about work",
+      "uz": "Ish haqida Wh- savollarini berish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U17_L03"
+  ],
+  "communication_outcome": "You can ask and answer questions about work.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U17_L04_V01",
+      "en": "job",
+      "ipa": "/dʒɒb/",
+      "pronunciation_uz": "djob",
+      "uz": "ish, kasb",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Present Simple questions",
+      "example_en": "He likes his job.",
+      "example_uz": "U ishini yoqtiradi.",
+      "collocations": "a new job",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U17_L04_V02",
+      "en": "like",
+      "ipa": "/laɪk/",
+      "pronunciation_uz": "layk",
+      "uz": "yoqtirmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Present Simple questions",
+      "example_en": "Do you like your job?",
+      "example_uz": "Ishingizni yoqtirasizmi?",
+      "collocations": "like very much",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U17_L04_V03",
+      "en": "salary",
+      "ipa": "/ˈsæləri/",
+      "pronunciation_uz": "seleri",
+      "uz": "maosh",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Present Simple questions",
+      "example_en": "The salary is good.",
+      "example_uz": "Maosh yaxshi.",
+      "collocations": "a high salary",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U17_L04_V04",
+      "en": "boss",
+      "ipa": "/bɒs/",
+      "pronunciation_uz": "bos",
+      "uz": "boshliq",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Present Simple questions",
+      "example_en": "My boss is kind.",
+      "example_uz": "Boshlig'im mehribon.",
+      "collocations": "a good boss",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U17_L04_V05",
+      "en": "colleague",
+      "ipa": "/ˈkɒliːɡ/",
+      "pronunciation_uz": "koliig",
+      "uz": "hamkasb",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Present Simple questions",
+      "example_en": "My colleagues are friendly.",
+      "example_uz": "Hamkasblarim samimiy.",
+      "collocations": "a new colleague",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U17_L04_V06",
+      "en": "travel",
+      "ipa": "/ˈtrævl/",
+      "pronunciation_uz": "trevl",
+      "uz": "sayohat qilmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Present Simple questions",
+      "example_en": "She travels for work.",
+      "example_uz": "U ish uchun sayohat qiladi.",
+      "collocations": "travel a lot",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U17_L04_V07",
+      "en": "easy",
+      "ipa": "/ˈiːzi/",
+      "pronunciation_uz": "iizi",
+      "uz": "oson",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Present Simple questions",
+      "example_en": "The job is easy.",
+      "example_uz": "Ish oson.",
+      "collocations": "an easy job",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U17_L04_V08",
+      "en": "difficult",
+      "ipa": "/ˈdɪfɪkəlt/",
+      "pronunciation_uz": "difikelt",
+      "uz": "qiyin",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Present Simple questions",
+      "example_en": "The job is difficult.",
+      "example_uz": "Ish qiyin.",
+      "collocations": "a difficult job",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U17_L04_V09",
+      "en": "interesting",
+      "ipa": "/ˈɪntrəstɪŋ/",
+      "pronunciation_uz": "intresting",
+      "uz": "qiziqarli",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Present Simple questions",
+      "example_en": "His job is interesting.",
+      "example_uz": "Uning ishi qiziqarli.",
+      "collocations": "interesting work",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U17_L04_V10",
+      "en": "tired",
+      "ipa": "/ˈtaɪəd/",
+      "pronunciation_uz": "tayed",
+      "uz": "charchagan",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Present Simple questions",
+      "example_en": "I'm tired after work.",
+      "example_uz": "Ishdan keyin charchayman.",
+      "collocations": "very tired",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A friend asks about a new job.",
+    "context_uz": "Do'st yangi ish haqida so'ramoqda.",
+    "speakers": [
+      {
+        "name": "Friend",
+        "role": "friend"
+      },
+      {
+        "name": "Sardor",
+        "role": "man"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Friend",
+        "en": "Do you like your new job, Sardor?",
+        "uz": "Sardor, yangi ishingni yoqtirasanmi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Sardor",
+        "en": "Yes, I do. It's interesting.",
+        "uz": "Ha. U qiziqarli."
+      },
+      {
+        "line": 3,
+        "speaker": "Friend",
+        "en": "Does your boss help you?",
+        "uz": "Boshliq sizga yordam beradimi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Sardor",
+        "en": "Yes, he does. He's very kind.",
+        "uz": "Ha. U juda mehribon."
+      },
+      {
+        "line": 5,
+        "speaker": "Friend",
+        "en": "Do you work at the weekend?",
+        "uz": "Dam olish kunlari ishlaysanmi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Sardor",
+        "en": "No, I don't. I rest at home.",
+        "uz": "Yo'q. Uyda dam olaman."
+      }
+    ],
+    "key_expressions": [
+      "Do you like your job?",
+      "Yes, I do.",
+      "Does your boss help you?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Does Sardor like his job?",
+        "answer": "Yes, he does."
+      },
+      {
+        "q": "Is the boss kind?",
+        "answer": "Yes, he is."
+      },
+      {
+        "q": "Does he work at the weekend?",
+        "answer": "No, he doesn't."
+      }
+    ],
+    "shadowing_task": "Say: Do you like your job? Yes, I do."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G132",
+      "pattern": "Do/Does + subject + verb? Yes, I do. / No, she doesn't. Wh-: What/Where/When + do/does ...?",
+      "explanation_uz": "Present Simple savollari: Do you like your job? (I, you, we, they) Does he like his job? (he, she, it). Qisqa javoblar: Yes, I do. / No, I don't. / Yes, he does. / No, he doesn't. Fe'lga -s qo'shilmaydi: Does she work (works emas). Wh-: Where does he work? What do you do? When does she start? Why do you like it?",
+      "forms": {
+        "positive": "He likes his job. She works hard.",
+        "negative": "I don't like my boss. She doesn't work at night.",
+        "question": "Do you like your job? Does he work here?"
+      },
+      "examples": [
+        {
+          "en": "Do you work here?",
+          "uz": "Siz bu yerda ishlaysizmi?"
+        },
+        {
+          "en": "Does she like her job?",
+          "uz": "U ishini yoqtiradimi?"
+        },
+        {
+          "en": "Where does he work?",
+          "uz": "U qayerda ishlaydi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Does he works here?",
+          "correct": "Does he work here?",
+          "note_uz": "does + asosiy fe'l."
+        },
+        {
+          "incorrect": "Yes, he works.",
+          "correct": "Yes, he does.",
+          "note_uz": "qisqa javobda does."
+        },
+        {
+          "incorrect": "Do she like it?",
+          "correct": "Does she like it?",
+          "note_uz": "she - does."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "do / you / like / your / job",
+          "answer": "Do you like your job?"
+        },
+        {
+          "prompt": "does / she / work / hospital",
+          "answer": "Does she work in a hospital?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Does your sister work in a hospital? B: Yes, she does. She's a nurse. A: Does she like her job? B: Yes, she does, but it's tiring. A: Does she work at night? B: Sometimes.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U17_L04_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Does B's sister work in a hospital?",
+        "options": [
+          "No",
+          "Never",
+          "Sometimes",
+          "Yes"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Yes, she does."
+      },
+      {
+        "q": "Does she like her job?",
+        "options": [
+          "Yes, but it's tiring",
+          "A little",
+          "No",
+          "Never"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "yes, but tiring."
+      },
+      {
+        "q": "Does she work at night?",
+        "options": [
+          "Always",
+          "Sometimes",
+          "Every day",
+          "Never"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "sometimes."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "tiring",
+        "uz": "charchatuvchi"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Do you like your job?",
+      "Yes, I do.",
+      "No, she doesn't.",
+      "Where does he work?",
+      "When does she start?"
+    ],
+    "pronunciation_focus": "'colleague' - KO-liig. 'salary' - SE-le-ri. 'tired' - TAY-ed.",
+    "question_answer": [
+      {
+        "q": "Do you like your job?",
+        "model_answer": "Yes, I do."
+      },
+      {
+        "q": "Does your father work at night?",
+        "model_answer": "No, he doesn't."
+      }
+    ],
+    "sentence_construction": [
+      "Ask 5 questions about someone's job.",
+      "Answer with short answers."
+    ],
+    "short_monologue": "Interview someone about their job (8 questions and answers).",
+    "ai_tutor_conversation": "The AI tutor is a friend with a new job. Ask it Do/Does questions."
+  },
+  "reading": {
+    "title": "Job Interview Questions",
+    "text_en": "Is your job interesting? Do you work with a team? Does your boss help you? Where do you work and when do you start? Do you like your colleagues? Does your company give you a good salary? These are good questions to ask a friend about work.",
+    "text_uz": "Ishingiz qiziqarlimi? Jamoa bilan ishlaysizmi? Boshlig'ingiz sizga yordam beradimi? Qayerda ishlaysiz va qachon boshlaysiz? Hamkasblaringizni yoqtirasizmi? Kompaniyangiz yaxshi maosh beradimi? Bular do'stingizdan ish haqida so'rash uchun yaxshi savollar.",
+    "key_vocabulary": [
+      "team",
+      "company",
+      "salary"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Questions about a job."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What can you ask about the boss?",
+        "answer": "Does your boss help you?"
+      },
+      {
+        "q": "What can you ask about the salary?",
+        "answer": "Does your company give you a good salary?"
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Are these questions for a friend?",
+        "answer": "Yes."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U17_L04_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Do'stingizning ishi haqida 6 ta savol va javob yozing.",
+    "model_answer": "Do you like your job? Yes, I do. Does your boss help you? Yes, he does. Do you work at the weekend? No, I don't. Where do you work? In a bank.",
+    "assessment_criteria": [
+      "Uses Do/Does",
+      "Short answers correct"
+    ],
+    "common_mistakes": [
+      "Does he works",
+      "Yes, he works"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U17_L04_MC1",
+        "q": "___ you like your job?",
+        "options": [
+          "Does",
+          "Is",
+          "Are",
+          "Do"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "you - Do."
+      },
+      {
+        "id": "A1_U17_L04_MC2",
+        "q": "___ she work here?",
+        "options": [
+          "Does",
+          "Is",
+          "Are",
+          "Do"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "she - Does."
+      },
+      {
+        "id": "A1_U17_L04_MC3",
+        "q": "Yes, he ___.",
+        "options": [
+          "do",
+          "does",
+          "is",
+          "works"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Yes, he does."
+      },
+      {
+        "id": "A1_U17_L04_MC4",
+        "q": "No, I ___.",
+        "options": [
+          "isn't",
+          "not",
+          "don't",
+          "doesn't"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "I don't."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U17_L04_FB1",
+        "sentence": "____ he like his job?",
+        "answer": "Does",
+        "explanation_uz": "he - Does."
+      },
+      {
+        "id": "A1_U17_L04_FB2",
+        "sentence": "Yes, she ____.",
+        "answer": "does",
+        "explanation_uz": "qisqa javob."
+      },
+      {
+        "id": "A1_U17_L04_FB3",
+        "sentence": "Where ____ you work?",
+        "answer": "do",
+        "explanation_uz": "you - do."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U17_L04_SB1",
+        "words": [
+          "Do",
+          "you",
+          "like",
+          "your",
+          "job",
+          "?"
+        ],
+        "answer": "Do you like your job?",
+        "explanation_uz": "Do you like ...?"
+      },
+      {
+        "id": "A1_U17_L04_SB2",
+        "words": [
+          "Does",
+          "he",
+          "work",
+          "here",
+          "?"
+        ],
+        "answer": "Does he work here?",
+        "explanation_uz": "Does he work ...?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U17_L04_TR1",
+        "direction": "en-uz",
+        "source": "Does she like her job?",
+        "answer": "U ishini yoqtiradimi?"
+      },
+      {
+        "id": "A1_U17_L04_TR2",
+        "direction": "uz-en",
+        "source": "Siz bu yerda ishlaysizmi?",
+        "answer": "Do you work here?"
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U17_L04_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va savollarga javob bering."
+    },
+    "speaking_task": {
+      "id": "A1_U17_L04_ST1",
+      "instruction_uz": "Ish haqida savollar bering."
+    },
+    "writing_task": {
+      "id": "A1_U17_L04_WT1",
+      "instruction_uz": "Ish haqida savol-javob yozing.",
+      "model_answer": "Do you like your job? Yes, I do. Does your boss help you? Yes, he does."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U17_L04_RP1",
+      "scenario": "Interview",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Ask about a new job",
+      "useful_expressions": [
+        "Do you like ...?",
+        "Does your boss ...?",
+        "Where do you work?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 3 questions",
+        "gave short answers"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U17_L04_RP2",
+      "scenario": "Survey",
+      "ai_role": "Classmate",
+      "learner_role": "You",
+      "goal": "Survey about work",
+      "useful_expressions": [
+        "Does your father ...?",
+        "Yes, he does.",
+        "No, he doesn't."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 3",
+        "answered 3"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "job",
+      "like",
+      "salary",
+      "boss",
+      "colleague",
+      "travel",
+      "easy",
+      "difficult",
+      "interesting",
+      "tired"
+    ],
+    "main_grammar": "Do you ...? Does he/she ...? Yes, I do. / No, he doesn't. Wh- + do/does + subject.",
+    "useful_expressions": [
+      "Do you like your job?",
+      "Does he work here?",
+      "Where does she work?"
+    ],
+    "checklist": [
+      "I can ask Do/Does questions",
+      "I can give short answers",
+      "I can ask Wh- questions"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Interview a family member about work.",
+    "Write 6 questions."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

@@ -1,0 +1,785 @@
+{
+  "lesson_id": "B2_U07_L06",
+  "level": "B2",
+  "unit_id": "B2_U07",
+  "lesson_number": 6,
+  "title_en": "Reading: The Chef Who Changed Direction",
+  "title_uz": "O'qish: yo'nalishini o'zgartirgan oshpaz",
+  "duration_minutes": 12,
+  "topic": "reading: an interview reported in a news story",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: reading: an interview reported in a news story",
+      "uz": "Grammatikani qo'llash: reading: an interview reported in a news story"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B2 skills",
+      "uz": "B2 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B2_U07_L05"
+  ],
+  "communication_outcome": "You can talk and write about: reading: an interview reported in a news story.",
+  "vocabulary": [
+    {
+      "vocab_id": "B2_U07_L06_V01",
+      "en": "chef",
+      "ipa": "/ʃef/",
+      "pronunciation_uz": "shef",
+      "uz": "oshpaz",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: an interview reported in a news story",
+      "example_en": "A famous chef.",
+      "example_uz": "Mashhur oshpaz.",
+      "collocations": "head chef",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U07_L06_V02",
+      "en": "career",
+      "ipa": "/kəˈrɪə/",
+      "pronunciation_uz": "keriə",
+      "uz": "kasb yo'li",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: an interview reported in a news story",
+      "example_en": "A new career.",
+      "example_uz": "Yangi kasb.",
+      "collocations": "career change",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U07_L06_V03",
+      "en": "pressure",
+      "ipa": "/ˈpreʃə/",
+      "pronunciation_uz": "preshe",
+      "uz": "bosim",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: an interview reported in a news story",
+      "example_en": "Work pressure.",
+      "example_uz": "Ish bosimi.",
+      "collocations": "under pressure",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U07_L06_V04",
+      "en": "restaurant",
+      "ipa": "/ˈrestrɒnt/",
+      "pronunciation_uz": "restront",
+      "uz": "restoran",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: an interview reported in a news story",
+      "example_en": "Open a restaurant.",
+      "example_uz": "Restoran oching.",
+      "collocations": "a busy restaurant",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U07_L06_V05",
+      "en": "ingredient",
+      "ipa": "/ɪnˈɡriːdiənt/",
+      "pronunciation_uz": "ingriidient",
+      "uz": "masalliq",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: an interview reported in a news story",
+      "example_en": "Fresh ingredients.",
+      "example_uz": "Yangi masalliqlar.",
+      "collocations": "key ingredient",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U07_L06_V06",
+      "en": "local",
+      "ipa": "/ˈləʊkl/",
+      "pronunciation_uz": "loukl",
+      "uz": "mahalliy",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "reading: an interview reported in a news story",
+      "example_en": "Local produce.",
+      "example_uz": "Mahalliy mahsulot.",
+      "collocations": "local farmers",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U07_L06_V07",
+      "en": "sustainable",
+      "ipa": "/səˈsteɪnəbl/",
+      "pronunciation_uz": "sesteynebl",
+      "uz": "barqaror",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "reading: an interview reported in a news story",
+      "example_en": "Sustainable food.",
+      "example_uz": "Barqaror oziq-ovqat.",
+      "collocations": "sustainable farming",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U07_L06_V08",
+      "en": "recipe",
+      "ipa": "/ˈresəpi/",
+      "pronunciation_uz": "resepi",
+      "uz": "retsept",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: an interview reported in a news story",
+      "example_en": "A family recipe.",
+      "example_uz": "Oilaviy retsept.",
+      "collocations": "follow a recipe",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U07_L06_V09",
+      "en": "burnout",
+      "ipa": "/ˈbɜːnaʊt/",
+      "pronunciation_uz": "bernaut",
+      "uz": "charchash",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: an interview reported in a news story",
+      "example_en": "Suffer burnout.",
+      "example_uz": "Charchab qolish.",
+      "collocations": "avoid burnout",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U07_L06_V10",
+      "en": "reveal",
+      "ipa": "/rɪˈviːl/",
+      "pronunciation_uz": "riviil",
+      "uz": "oshkor qilmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "reading: an interview reported in a news story",
+      "example_en": "He revealed his plans.",
+      "example_uz": "U rejalarini oshkor qildi.",
+      "collocations": "reveal a secret",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U07_L06_V11",
+      "en": "admit",
+      "ipa": "/ədˈmɪt/",
+      "pronunciation_uz": "edmit",
+      "uz": "tan olmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "reading: an interview reported in a news story",
+      "example_en": "He admitted failure.",
+      "example_uz": "U muvaffaqiyatsizlikni tan oldi.",
+      "collocations": "admit defeat",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U07_L06_V12",
+      "en": "struggle",
+      "ipa": "/ˈstrʌɡl/",
+      "pronunciation_uz": "stragl",
+      "uz": "kurashmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "reading: an interview reported in a news story",
+      "example_en": "Struggle to survive.",
+      "example_uz": "Omon qolish uchun kurashmoq.",
+      "collocations": "struggle with",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U07_L06_V13",
+      "en": "passion",
+      "ipa": "/ˈpæʃn/",
+      "pronunciation_uz": "pæshn",
+      "uz": "ishtiyoq",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: an interview reported in a news story",
+      "example_en": "A passion for food.",
+      "example_uz": "Ovqatga ishtiyoq.",
+      "collocations": "follow your passion",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U07_L06_V14",
+      "en": "venture",
+      "ipa": "/ˈventʃə/",
+      "pronunciation_uz": "ventshe",
+      "uz": "tavakkalchilik",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: an interview reported in a news story",
+      "example_en": "A new venture.",
+      "example_uz": "Yangi korxona.",
+      "collocations": "business venture",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A journalist and a colleague discuss an interview.",
+    "context_uz": "Jurnalist va hamkasbi intervyu haqida gaplashadi.",
+    "speakers": [
+      {
+        "name": "Nell",
+        "role": "journalist"
+      },
+      {
+        "name": "Paul",
+        "role": "editor"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Paul",
+        "en": "How did the chef interview go?",
+        "uz": "Oshpaz bilan intervyu qanday o'tdi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Nell",
+        "en": "She said she had left a top restaurant because of the pressure.",
+        "uz": "U bosim sababli eng yaxshi restoranlardan birini tark etganini aytdi."
+      },
+      {
+        "line": 3,
+        "speaker": "Paul",
+        "en": "Did she admit suffering burnout?",
+        "uz": "U charchab qolganini tan oldimi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Nell",
+        "en": "Yes, she explained that she had been working eighteen hours a day.",
+        "uz": "Ha, u kuniga o'n sakkiz soat ishlaganini tushuntirdi."
+      },
+      {
+        "line": 5,
+        "speaker": "Paul",
+        "en": "And what did she plan to do next?",
+        "uz": "Keyin nima qilmoqchi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Nell",
+        "en": "She told me she would open a small cafe using only local ingredients.",
+        "uz": "U kichik kafe ochib, faqat mahalliy masalliqlardan foydalanishini aytdi."
+      }
+    ],
+    "key_expressions": [
+      "She said she had left a top restaurant.",
+      "She explained that she had been working eighteen hours a day.",
+      "She would open a small cafe."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Why did she leave?",
+        "answer": "Because of the pressure."
+      },
+      {
+        "q": "How many hours did she work?",
+        "answer": "Eighteen hours a day."
+      },
+      {
+        "q": "What will she open?",
+        "answer": "A small cafe."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B2_G406",
+      "pattern": "reported speech in feature writing: mix of direct quotes and reported statements",
+      "explanation_uz": "Matnda toping: She said (that)..., He explained that..., When asked whether..., He admitted having..., She told reporters to..., He insisted that... Maqolada to'g'ridan-to'g'ri iqtibos va ko'chirma gap aralash ishlatiladi. Backshift: is -> was, will -> would. Savol: asked what she planned. Diqqat: said/told farqi (told + obj).",
+      "forms": {
+        "positive": "She explained that she had quit her job.",
+        "negative": "He didn't admit making a mistake.",
+        "question": "When asked what she planned, what did she say?"
+      },
+      "examples": [
+        {
+          "en": "She explained that she had quit.",
+          "uz": "U ishdan ketganini tushuntirdi."
+        },
+        {
+          "en": "Asked what she planned, she said she would open a cafe.",
+          "uz": "Nima rejalashtirgani so'ralganda, u kafe ochishini aytdi."
+        },
+        {
+          "en": "He told reporters to be patient.",
+          "uz": "U jurnalistlarga sabrli bo'lishni aytdi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "She said me that.",
+          "correct": "She told me that.",
+          "note_uz": "told + obj."
+        },
+        {
+          "incorrect": "He asked what did she plan.",
+          "correct": "He asked what she planned.",
+          "note_uz": "tartib."
+        },
+        {
+          "incorrect": "She said she will open.",
+          "correct": "She said she would open.",
+          "note_uz": "would."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "explained / she / had / that / quit",
+          "answer": "she explained that she had quit"
+        },
+        {
+          "prompt": "planned / asked / what / she / he",
+          "answer": "he asked what she planned"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: She told reporters she was happy. B: She admitted having doubts. A: Asked whether she would return, she said no. B: She insisted that she had no regrets.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B2_audio_p02_c.zip",
+      "file": "B2_U07_L06_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "She told reporters she was?",
+        "options": [
+          "Happy",
+          "Angry",
+          "Sad",
+          "Tired"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "happy."
+      },
+      {
+        "q": "She admitted?",
+        "options": [
+          "Lying",
+          "Having doubts",
+          "Winning",
+          "Leaving"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "doubts."
+      },
+      {
+        "q": "She insisted she had?",
+        "options": [
+          "A car",
+          "Many",
+          "No regrets",
+          "Money"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "no regrets."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "She explained that she had quit.",
+        "uz": "U ishdan ketganini tushuntirdi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "How did the chef interview go?",
+      "She said she had ...",
+      "He explained that ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "Why did she leave?",
+        "model_answer": "Because of the pressure."
+      },
+      {
+        "q": "How many hours did she work?",
+        "model_answer": "Eighteen hours a day."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: read and write interview reports"
+  },
+  "reading": {
+    "title": "The Chef Who Changed Direction",
+    "text_en": "For ten years, Amira Lowe was one of the busiest chefs in London. When asked why she had left her famous restaurant, she said she had been exhausted. 'I was working eighteen hours a day,' she explained, adding that she had barely seen her family. She admitted having suffered burnout and told reporters she did not regret her decision. Her new venture, she revealed, would be a small cafe using only local and sustainable ingredients. Asked whether she would ever return to the big kitchens, she insisted that she would not. 'Cooking should be a passion, not a struggle,' she said.",
+    "text_uz": "O'n yil davomida Amira Lou Londonning eng band oshpazlaridan biri edi. Mashhur restoranini nega tark etgani so'ralganda, u juda charchaganini aytdi. 'Kuniga o'n sakkiz soat ishlardim,' deb tushuntirdi u va oilasini zo'rg'a ko'rganini qo'shimcha qildi. U charchab qolganini tan oldi va jurnalistlarga qaroridan afsuslanmasligini aytdi. Uning yangi korxonasi, deb oshkor qildi u, faqat mahalliy va barqaror masalliqlardan foydalanadigan kichik kafe bo'ladi. Katta oshxonalarga qaytadimi deb so'ralganda, u qaytmasligini qat'iy aytdi. 'Pishirish ishtiyoq bo'lishi kerak, kurash emas,' dedi u.",
+    "key_vocabulary": [
+      "exhausted",
+      "revealed",
+      "venture"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A chef changes career."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Why did she leave?",
+        "answer": "She was exhausted."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What is her new plan?",
+        "answer": "A small local cafe."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B2_audio_p02_c.zip",
+      "file": "B2_U07_L06_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write a short news paragraph (6 sentences) reporting an interview with a person you admire.",
+    "model_answer": "She said she had always loved music. She explained that she had started at the age of five. He told reporters he was proud. She admitted feeling nervous. She insisted that she would keep working. Asked about the future, she said she would travel.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "She said me that.",
+      "He asked what did she plan."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B2_U07_L06_MC1",
+        "q": "She said she ___ left.",
+        "options": [
+          "had",
+          "have been",
+          "has",
+          "is"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "past perfect."
+      },
+      {
+        "id": "B2_U07_L06_MC2",
+        "q": "He told reporters ___ patient.",
+        "options": [
+          "be",
+          "to be",
+          "being",
+          "was"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "told + obj + to."
+      },
+      {
+        "id": "B2_U07_L06_MC3",
+        "q": "She admitted ___ burnout.",
+        "options": [
+          "suffer",
+          "suffered to",
+          "suffering",
+          "to suffer"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "admit -ing."
+      },
+      {
+        "id": "B2_U07_L06_MC4",
+        "q": "Asked what she planned, she said she ___ open a cafe.",
+        "options": [
+          "does",
+          "will",
+          "is",
+          "would"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "would."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B2_U07_L06_FB1",
+        "sentence": "She explained ____ she had quit.",
+        "answer": "that",
+        "explanation_uz": "that."
+      },
+      {
+        "id": "B2_U07_L06_FB2",
+        "sentence": "Asked what she ____, she smiled.",
+        "answer": "planned",
+        "explanation_uz": "statement order."
+      },
+      {
+        "id": "B2_U07_L06_FB3",
+        "sentence": "He told ____ to be patient.",
+        "answer": "reporters",
+        "explanation_uz": "told + obj."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B2_U07_L06_SB1",
+        "words": [
+          "She",
+          "explained",
+          "that",
+          "she",
+          "had",
+          "quit",
+          "."
+        ],
+        "answer": "She explained that she had quit.",
+        "explanation_uz": "explained"
+      },
+      {
+        "id": "B2_U07_L06_SB2",
+        "words": [
+          "He",
+          "told",
+          "reporters",
+          "to",
+          "be",
+          "patient",
+          "."
+        ],
+        "answer": "He told reporters to be patient.",
+        "explanation_uz": "told"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B2_U07_L06_TR1",
+        "direction": "en-uz",
+        "source": "She admitted having suffered burnout.",
+        "answer": "U charchab qolganini tan oldi."
+      },
+      {
+        "id": "B2_U07_L06_TR2",
+        "direction": "uz-en",
+        "source": "U kafe ochishini aytdi.",
+        "answer": "She said she would open a cafe."
+      }
+    ],
+    "listening_task": {
+      "id": "B2_U07_L06_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B2_U07_L06_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B2_U07_L06_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "She said she had always loved music."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B2_U07_L06_RP1",
+      "scenario": "Newsroom",
+      "ai_role": "Editor",
+      "learner_role": "You",
+      "goal": "Report an interview in indirect speech",
+      "useful_expressions": [
+        "said she had",
+        "explained that",
+        "admitted -ing"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "backshift"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B2_U07_L06_RP2",
+      "scenario": "Class",
+      "ai_role": "Teacher",
+      "learner_role": "You",
+      "goal": "Summarise an interview you heard",
+      "useful_expressions": [
+        "told us that",
+        "asked whether",
+        "insisted that"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "varied verbs"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "chef",
+      "career",
+      "pressure",
+      "restaurant",
+      "ingredient",
+      "local",
+      "sustainable",
+      "recipe",
+      "burnout",
+      "reveal",
+      "admit",
+      "struggle",
+      "passion",
+      "venture"
+    ],
+    "main_grammar": "reported speech in feature writing.",
+    "useful_expressions": [
+      "She said she had ...",
+      "He explained that ...",
+      "Asked whether ..., she said ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

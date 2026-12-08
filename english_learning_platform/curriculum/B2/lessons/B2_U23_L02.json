@@ -1,0 +1,785 @@
+{
+  "lesson_id": "B2_U23_L02",
+  "level": "B2",
+  "unit_id": "B2_U23",
+  "lesson_number": 2,
+  "title_en": "Adding Extra Information",
+  "title_uz": "Qo'shimcha ma'lumot qo'shish",
+  "duration_minutes": 12,
+  "topic": "non-defining relative clauses: which, whose, where, and commas",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: non-defining relative clauses: which, whose, where, and commas",
+      "uz": "Grammatikani qo'llash: non-defining relative clauses: which, whose, where, and commas"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B2 skills",
+      "uz": "B2 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B2_U23_L01"
+  ],
+  "communication_outcome": "You can talk and write about: non-defining relative clauses: which, whose, where, and commas.",
+  "vocabulary": [
+    {
+      "vocab_id": "B2_U23_L02_V01",
+      "en": "relative clause",
+      "ipa": "/ˈrelətɪv klɔːz/",
+      "pronunciation_uz": "relativ kloz",
+      "uz": "aniqlovchi gap",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "non-defining relative clauses: which, whose, where, and commas",
+      "example_en": "Add a relative clause.",
+      "example_uz": "Aniqlovchi gap qo'shing.",
+      "collocations": "non-defining clause",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L02_V02",
+      "en": "defining",
+      "ipa": "/dɪˈfaɪnɪŋ/",
+      "pronunciation_uz": "difayning",
+      "uz": "aniqlovchi",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "non-defining relative clauses: which, whose, where, and commas",
+      "example_en": "A defining clause.",
+      "example_uz": "Aniqlovchi gap.",
+      "collocations": "defining relative clause",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L02_V03",
+      "en": "whose",
+      "ipa": "/huːz/",
+      "pronunciation_uz": "huuz",
+      "uz": "kimning",
+      "part_of_speech": "pronoun",
+      "level": "B2",
+      "topic": "non-defining relative clauses: which, whose, where, and commas",
+      "example_en": "A man whose car.",
+      "example_uz": "Mashinasi bo'lgan odam.",
+      "collocations": "whose + noun",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L02_V04",
+      "en": "whom",
+      "ipa": "/huːm/",
+      "pronunciation_uz": "huum",
+      "uz": "kimni",
+      "part_of_speech": "pronoun",
+      "level": "B2",
+      "topic": "non-defining relative clauses: which, whose, where, and commas",
+      "example_en": "The man whom I met.",
+      "example_uz": "Men uchratgan odam.",
+      "collocations": "with whom",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L02_V05",
+      "en": "comma",
+      "ipa": "/ˈkɒmə/",
+      "pronunciation_uz": "kome",
+      "uz": "vergul",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "non-defining relative clauses: which, whose, where, and commas",
+      "example_en": "Use a comma.",
+      "example_uz": "Vergul ishlating.",
+      "collocations": "comma splice",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L02_V06",
+      "en": "extra",
+      "ipa": "/ˈekstrə/",
+      "pronunciation_uz": "ekstre",
+      "uz": "qo'shimcha",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "non-defining relative clauses: which, whose, where, and commas",
+      "example_en": "Extra information.",
+      "example_uz": "Qo'shimcha ma'lumot.",
+      "collocations": "extra detail",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L02_V07",
+      "en": "clause",
+      "ipa": "/klɔːz/",
+      "pronunciation_uz": "klooz",
+      "uz": "gap bo'lagi",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "non-defining relative clauses: which, whose, where, and commas",
+      "example_en": "A main clause.",
+      "example_uz": "Bosh gap.",
+      "collocations": "subordinate clause",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L02_V08",
+      "en": "whole",
+      "ipa": "/həʊl/",
+      "pronunciation_uz": "houl",
+      "uz": "butun",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "non-defining relative clauses: which, whose, where, and commas",
+      "example_en": "The whole sentence.",
+      "example_uz": "Butun gap.",
+      "collocations": "the whole clause",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L02_V09",
+      "en": "refer to",
+      "ipa": "/rɪˈfɜː tuː/",
+      "pronunciation_uz": "rifer tu",
+      "uz": "ishora qilmoq",
+      "part_of_speech": "phrasal verb",
+      "level": "B2",
+      "topic": "non-defining relative clauses: which, whose, where, and commas",
+      "example_en": "Refer to a noun.",
+      "example_uz": "Otga ishora qiling.",
+      "collocations": "refer to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L02_V10",
+      "en": "omit",
+      "ipa": "/əˈmɪt/",
+      "pronunciation_uz": "emit",
+      "uz": "tushirib qoldirmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "non-defining relative clauses: which, whose, where, and commas",
+      "example_en": "Omit the pronoun.",
+      "example_uz": "Olmoshni tushiring.",
+      "collocations": "may be omitted",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L02_V11",
+      "en": "essential",
+      "ipa": "/ɪˈsenʃl/",
+      "pronunciation_uz": "isenshl",
+      "uz": "zarur",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "non-defining relative clauses: which, whose, where, and commas",
+      "example_en": "Essential information.",
+      "example_uz": "Zarur ma'lumot.",
+      "collocations": "essential to meaning",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L02_V12",
+      "en": "nonessential",
+      "ipa": "/ˌnɒnɪˈsenʃl/",
+      "pronunciation_uz": "nonisenshl",
+      "uz": "zarur bo'lmagan",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "non-defining relative clauses: which, whose, where, and commas",
+      "example_en": "Nonessential detail.",
+      "example_uz": "Zarur bo'lmagan tafsilot.",
+      "collocations": "nonessential clause",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L02_V13",
+      "en": "pollutant",
+      "ipa": "/pəˈluːtənt/",
+      "pronunciation_uz": "peluutent",
+      "uz": "ifloslantiruvchi",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "non-defining relative clauses: which, whose, where, and commas",
+      "example_en": "A harmful pollutant.",
+      "example_uz": "Zararli ifloslantiruvchi.",
+      "collocations": "toxic pollutant",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U23_L02_V14",
+      "en": "region",
+      "ipa": "/ˈriːdʒən/",
+      "pronunciation_uz": "riidjen",
+      "uz": "hudud",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "non-defining relative clauses: which, whose, where, and commas",
+      "example_en": "A coastal region.",
+      "example_uz": "Qirg'oq hududi.",
+      "collocations": "in the region",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A teacher explains relative clauses.",
+    "context_uz": "O'qituvchi aniqlovchi gaplarni tushuntiradi.",
+    "speakers": [
+      {
+        "name": "Mr Park",
+        "role": "teacher"
+      },
+      {
+        "name": "Lea",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Mr Park",
+        "en": "Compare: 'The scientist who won is French' and 'Dr Lee, who won the prize, is French'.",
+        "uz": "Solishtiring: 'The scientist who won is French' va 'Dr Lee, who won the prize, is French'."
+      },
+      {
+        "line": 2,
+        "speaker": "Lea",
+        "en": "The second has commas because it adds extra information.",
+        "uz": "Ikkinchisida vergul bor, chunki u qo'shimcha ma'lumot beradi."
+      },
+      {
+        "line": 3,
+        "speaker": "Mr Park",
+        "en": "Right. Can we use 'that' in the second?",
+        "uz": "To'g'ri. Ikkinchisida 'that' ishlatsa bo'ladimi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Lea",
+        "en": "No. Non-defining clauses need who or which.",
+        "uz": "Yo'q. Qo'shimcha gaplar who yoki which talab qiladi."
+      },
+      {
+        "line": 5,
+        "speaker": "Mr Park",
+        "en": "And 'which' can refer to a whole clause: Emissions rose, which worried experts.",
+        "uz": "Va 'which' butun gapga ishora qilishi mumkin: Emissions rose, which worried experts."
+      },
+      {
+        "line": 6,
+        "speaker": "Lea",
+        "en": "Got it. And whose is for possession.",
+        "uz": "Tushundim. Va whose egalik uchun."
+      }
+    ],
+    "key_expressions": [
+      "Compare: 'The scientist who won is French' and 'Dr Lee, who won the prize, is French'.",
+      "Right. Can we use 'that' in the second?",
+      "And 'which' can refer to a whole clause: Emissions rose, which worried experts."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Why commas?",
+        "answer": "Extra information."
+      },
+      {
+        "q": "Can that be used?",
+        "answer": "No."
+      },
+      {
+        "q": "What can which refer to?",
+        "answer": "A whole clause."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B2_G530",
+      "pattern": "relative clauses: defining vs non-defining; commas; which referring to a whole clause; whose; where; prepositions + whom/which",
+      "explanation_uz": "Aniqlovchi (defining): komma yo'q: The scientist who won the prize is French. Qo'shimcha (non-defining): komma bilan: Dr Lee, who won the prize, is French. Non-defining'da that ishlatilmaydi. Which butun gapga: Prices rose, which worried everyone. Whose: a country whose economy is growing. Where: a city where emissions are high. Predlog + whom/which (rasmiy): the people with whom I work. Xato: ortiqcha olmosh (who he).",
+      "forms": {
+        "positive": "Dr Lee, who won the prize, spoke first.",
+        "negative": "The report, which was long, wasn't read.",
+        "question": "Which country is he from?"
+      },
+      "examples": [
+        {
+          "en": "Dr Lee, who won the prize, spoke first.",
+          "uz": "Mukofot sohibi doktor Li birinchi so'zladi."
+        },
+        {
+          "en": "Prices rose, which worried everyone.",
+          "uz": "Narxlar oshdi, bu hammani tashvishga soldi."
+        },
+        {
+          "en": "The city, where I grew up, is changing.",
+          "uz": "Men o'sgan shahar o'zgarmoqda."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Dr Lee, that won the prize.",
+          "correct": "Dr Lee, who won the prize.",
+          "note_uz": "that yo'q."
+        },
+        {
+          "incorrect": "The man who he won.",
+          "correct": "The man who won.",
+          "note_uz": "olmosh takror."
+        },
+        {
+          "incorrect": "Prices rose, that worried us.",
+          "correct": "Prices rose, which worried us.",
+          "note_uz": "which."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "lee / dr / who / prize / won / the",
+          "answer": "dr lee who won the prize"
+        },
+        {
+          "prompt": "rose / prices / which / worried / everyone",
+          "answer": "prices rose which worried everyone"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "The second has commas because it adds extra information. No. Non-defining clauses need who or which. Got it. And whose is for possession.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B2_audio_p06_b.zip",
+      "file": "B2_U23_L02_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Commas show?",
+        "options": [
+          "Speed",
+          "Anger",
+          "Extra information",
+          "Questions"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "extra."
+      },
+      {
+        "q": "That in non-defining?",
+        "options": [
+          "Loud",
+          "Common",
+          "Required",
+          "Not allowed"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "not."
+      },
+      {
+        "q": "Which refers to?",
+        "options": [
+          "Whole clause",
+          "Only names",
+          "Numbers",
+          "Dates"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "clause."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Dr Lee, who won the prize, spoke first.",
+        "uz": "Mukofot sohibi doktor Li birinchi so'zladi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Compare: 'The scientist who won is French' and 'Dr Lee, who won the prize, is French'.",
+      "..., who ..., ...",
+      "..., which ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "Why commas?",
+        "model_answer": "Extra information."
+      },
+      {
+        "q": "Can that be used?",
+        "model_answer": "No."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: add extra information with relative clauses"
+  },
+  "reading": {
+    "title": "Defining and Non-defining Clauses",
+    "text_en": "Relative clauses give information about a noun. A defining clause is essential to identify the noun and has no commas: the scientist who won the prize is French. A non-defining clause adds extra information and is separated by commas: Dr Lee, who won the prize, is French. In non-defining clauses we cannot use that. Which can also comment on a whole idea, as in prices rose, which worried everyone. Whose shows possession, and where refers to places, as in a country whose economy is growing. Punctuation therefore changes meaning, so read your sentences carefully and decide whether the information is truly essential.",
+    "text_uz": "Aniqlovchi gaplar otga oid ma'lumot beradi. Defining clause otni aniqlash uchun zarur va vergulsiz bo'ladi: the scientist who won the prize is French. Non-defining clause qo'shimcha ma'lumot beradi va vergul bilan ajratiladi: Dr Lee, who won the prize, is French. Non-defining gaplarda that ishlata olmaymiz. Which butun fikrga ham izoh bera oladi: prices rose, which worried everyone. Whose egalikni, where esa joylarni bildiradi: a country whose economy is growing. Shunday qilib, tinish belgilari ma'noni o'zgartiradi, shuning uchun gaplaringizni diqqat bilan o'qing va ma'lumot haqiqatan ham muhimmi yoki yo'qligini hal qiling.",
+    "key_vocabulary": [
+      "essential",
+      "possession",
+      "separated"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Relative clauses."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does a defining clause do?",
+        "answer": "Identifies the noun."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Can we use that in non-defining?",
+        "answer": "No."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B2_reading_v2_p10.zip",
+      "file": "B2_U23_L02_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Combine pairs of sentences into sentences with non-defining relative clauses (5 sentences).",
+    "model_answer": "Dr Lee, who won the prize, spoke. Emissions rose, which worried experts. The city, where I live, is hot. The firm, whose profits fell, closed. My father, who is a pilot, travels.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "Dr Lee, that won the prize.",
+      "The man who he won."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B2_U23_L02_MC1",
+        "q": "Dr Lee, ___ won the prize, spoke.",
+        "options": [
+          "which",
+          "whom of",
+          "who",
+          "that"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "who."
+      },
+      {
+        "id": "B2_U23_L02_MC2",
+        "q": "Prices rose, ___ worried us.",
+        "options": [
+          "that",
+          "what",
+          "who",
+          "which"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "which."
+      },
+      {
+        "id": "B2_U23_L02_MC3",
+        "q": "A country ___ economy grows.",
+        "options": [
+          "whose",
+          "whom",
+          "which",
+          "who"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "whose."
+      },
+      {
+        "id": "B2_U23_L02_MC4",
+        "q": "The city, ___ I grew up, is hot.",
+        "options": [
+          "that",
+          "where",
+          "who",
+          "which"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "where."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B2_U23_L02_FB1",
+        "sentence": "Dr Lee, ____ won the prize, spoke.",
+        "answer": "who",
+        "explanation_uz": "who."
+      },
+      {
+        "id": "B2_U23_L02_FB2",
+        "sentence": "Prices rose, ____ worried everyone.",
+        "answer": "which",
+        "explanation_uz": "which."
+      },
+      {
+        "id": "B2_U23_L02_FB3",
+        "sentence": "A country ____ economy is growing.",
+        "answer": "whose",
+        "explanation_uz": "whose."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B2_U23_L02_SB1",
+        "words": [
+          "Dr",
+          "Lee",
+          "who",
+          "won",
+          "the",
+          "prize",
+          "spoke",
+          "."
+        ],
+        "answer": "Dr Lee, who won the prize, spoke.",
+        "explanation_uz": "non-defining"
+      },
+      {
+        "id": "B2_U23_L02_SB2",
+        "words": [
+          "Prices",
+          "rose",
+          "which",
+          "worried",
+          "everyone",
+          "."
+        ],
+        "answer": "Prices rose, which worried everyone.",
+        "explanation_uz": "which = clause"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B2_U23_L02_TR1",
+        "direction": "en-uz",
+        "source": "Dr Lee, who won the prize, spoke first.",
+        "answer": "Mukofot sohibi doktor Li birinchi so'zladi."
+      },
+      {
+        "id": "B2_U23_L02_TR2",
+        "direction": "uz-en",
+        "source": "Narxlar oshdi, bu hammani tashvishga soldi.",
+        "answer": "Prices rose, which worried everyone."
+      }
+    ],
+    "listening_task": {
+      "id": "B2_U23_L02_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B2_U23_L02_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B2_U23_L02_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Dr Lee, who won the prize, spoke."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B2_U23_L02_RP1",
+      "scenario": "Class",
+      "ai_role": "Teacher",
+      "learner_role": "You",
+      "goal": "Explain clauses",
+      "useful_expressions": [
+        "who",
+        "which",
+        "whose"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "correct punctuation"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B2_U23_L02_RP2",
+      "scenario": "Writing",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Add extra information",
+      "useful_expressions": [
+        "where",
+        "whom",
+        "commas"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "relative clause",
+      "defining",
+      "whose",
+      "whom",
+      "comma",
+      "extra",
+      "clause",
+      "whole",
+      "refer to",
+      "omit",
+      "essential",
+      "nonessential",
+      "pollutant",
+      "region"
+    ],
+    "main_grammar": "non-defining relative clauses.",
+    "useful_expressions": [
+      "..., who ..., ...",
+      "..., which ...",
+      "a country whose ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

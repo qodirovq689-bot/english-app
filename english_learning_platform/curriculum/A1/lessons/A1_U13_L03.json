@@ -1,0 +1,733 @@
+{
+  "lesson_id": "A1_U13_L03",
+  "level": "A1",
+  "unit_id": "A1_U13",
+  "lesson_number": 3,
+  "title_en": "She Can Play the Piano",
+  "title_uz": "U pianino chala oladi",
+  "duration_minutes": 12,
+  "topic": "Skills and talents",
+  "learning_objectives": [
+    {
+      "en": "Talk about skills and talents",
+      "uz": "Mahorat va iste'dod haqida gapirish"
+    },
+    {
+      "en": "Use can with he/she/it",
+      "uz": "he/she/it bilan can ishlatish"
+    },
+    {
+      "en": "Use very well, quite well, a little",
+      "uz": "very well, quite well, a little ishlatish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U13_L02"
+  ],
+  "communication_outcome": "You can describe other people's skills.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U13_L03_V01",
+      "en": "piano",
+      "ipa": "/piˈænəʊ/",
+      "pronunciation_uz": "pianou",
+      "uz": "pianino",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Skills and talents",
+      "example_en": "She plays the piano.",
+      "example_uz": "U pianino chaladi.",
+      "collocations": "play the piano",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L03_V02",
+      "en": "paint",
+      "ipa": "/peɪnt/",
+      "pronunciation_uz": "peynt",
+      "uz": "bo'yamoq, rasm chizmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Skills and talents",
+      "example_en": "He can paint animals.",
+      "example_uz": "U hayvonlarni chiza oladi.",
+      "collocations": "paint a picture",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L03_V03",
+      "en": "fix",
+      "ipa": "/fɪks/",
+      "pronunciation_uz": "fiks",
+      "uz": "tuzatmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Skills and talents",
+      "example_en": "My father can fix cars.",
+      "example_uz": "Dadam mashinalarni tuzata oladi.",
+      "collocations": "fix a bike",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L03_V04",
+      "en": "make",
+      "ipa": "/meɪk/",
+      "pronunciation_uz": "meyk",
+      "uz": "yasamoq, qilmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Skills and talents",
+      "example_en": "She can make cakes.",
+      "example_uz": "U tort pishira oladi.",
+      "collocations": "make a cake",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L03_V05",
+      "en": "use a computer",
+      "ipa": "/juːz ə kəmˈpjuːtə/",
+      "pronunciation_uz": "yuz e kempyute",
+      "uz": "kompyuterdan foydalanmoq",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Skills and talents",
+      "example_en": "He can use a computer.",
+      "example_uz": "U kompyuterdan foydalana oladi.",
+      "collocations": "use a computer",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L03_V06",
+      "en": "a little",
+      "ipa": "/ə ˈlɪtl/",
+      "pronunciation_uz": "e litl",
+      "uz": "ozgina",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Skills and talents",
+      "example_en": "I can speak a little English.",
+      "example_uz": "Men ozgina inglizcha gapira olaman.",
+      "collocations": "a little bit",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L03_V07",
+      "en": "quite well",
+      "ipa": "/kwaɪt wel/",
+      "pronunciation_uz": "kvayt vel",
+      "uz": "ancha yaxshi",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Skills and talents",
+      "example_en": "She can sing quite well.",
+      "example_uz": "U ancha yaxshi qo'shiq ayta oladi.",
+      "collocations": "quite good",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L03_V08",
+      "en": "talent",
+      "ipa": "/ˈtælənt/",
+      "pronunciation_uz": "tælent",
+      "uz": "iste'dod",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Skills and talents",
+      "example_en": "She has a lot of talent.",
+      "example_uz": "Uning katta iste'dodi bor.",
+      "collocations": "a great talent",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L03_V09",
+      "en": "skill",
+      "ipa": "/skɪl/",
+      "pronunciation_uz": "skil",
+      "uz": "mahorat",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Skills and talents",
+      "example_en": "Cooking is a useful skill.",
+      "example_uz": "Ovqat pishirish foydali mahorat.",
+      "collocations": "a new skill",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U13_L03_V10",
+      "en": "show",
+      "ipa": "/ʃəʊ/",
+      "pronunciation_uz": "shou",
+      "uz": "ko'rsatmoq, shou",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Skills and talents",
+      "example_en": "Can you show me?",
+      "example_uz": "Menga ko'rsata olasizmi?",
+      "collocations": "a talent show",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two students watch a school talent show.",
+    "context_uz": "Ikki o'quvchi maktab iste'dodlar ko'rigini ko'rmoqda.",
+    "speakers": [
+      {
+        "name": "Nilufar",
+        "role": "student"
+      },
+      {
+        "name": "Bekzod",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Nilufar",
+        "en": "Look! That girl can play the piano.",
+        "uz": "Qara! Anavi qiz pianino chala oladi."
+      },
+      {
+        "line": 2,
+        "speaker": "Bekzod",
+        "en": "She can play very well. Can she sing too?",
+        "uz": "U juda yaxshi chalyapti. U qo'shiq ham ayta oladimi?"
+      },
+      {
+        "line": 3,
+        "speaker": "Nilufar",
+        "en": "Yes, she can. She can sing quite well.",
+        "uz": "Ha. U ancha yaxshi qo'shiq ayta oladi."
+      },
+      {
+        "line": 4,
+        "speaker": "Bekzod",
+        "en": "And that boy? What can he do?",
+        "uz": "Anavi bola-chi? U nima qila oladi?"
+      },
+      {
+        "line": 5,
+        "speaker": "Nilufar",
+        "en": "He can paint. He can't sing or dance.",
+        "uz": "U rasm chiza oladi. Qo'shiq aytolmaydi va raqsga tusha olmaydi."
+      },
+      {
+        "line": 6,
+        "speaker": "Bekzod",
+        "en": "Can you do something?",
+        "uz": "Sen biror narsa qila olasanmi?"
+      },
+      {
+        "line": 7,
+        "speaker": "Nilufar",
+        "en": "I can make cakes! And you?",
+        "uz": "Men tort pishira olaman! Sen-chi?"
+      },
+      {
+        "line": 8,
+        "speaker": "Bekzod",
+        "en": "I can fix bikes. I'm not a star!",
+        "uz": "Men velosipedlarni tuzata olaman. Men yulduz emasman!"
+      }
+    ],
+    "key_expressions": [
+      "She can play the piano.",
+      "He can't sing or dance.",
+      "I can fix bikes."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What can the girl play?",
+        "answer": "The piano."
+      },
+      {
+        "q": "Can the boy sing?",
+        "answer": "No, he can't."
+      },
+      {
+        "q": "What can Bekzod fix?",
+        "answer": "Bikes."
+      }
+    ],
+    "shadowing_task": "Say: She can play the piano very well."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G099",
+      "pattern": "He/She can + verb + well / quite well / a little.",
+      "explanation_uz": "can he/she/it bilan ham o'zgarmaydi: She can play, he can paint. Mahorat darajasi: very well (juda yaxshi), quite well (ancha yaxshi), a little (ozgina). Joyi - gap oxirida: She can swim very well. 'or' - inkor gapda 'yoki': He can't sing or dance. 'and' - tasdiq gapda: He can sing and dance.",
+      "forms": {
+        "positive": "She can play the piano very well.",
+        "negative": "He can't sing or dance.",
+        "question": "Can she sing? What can he do?"
+      },
+      "examples": [
+        {
+          "en": "He can paint very well.",
+          "uz": "U juda yaxshi rasm chiza oladi."
+        },
+        {
+          "en": "She can speak a little English.",
+          "uz": "U ozgina inglizcha gapira oladi."
+        },
+        {
+          "en": "He can't fix cars.",
+          "uz": "U mashinalarni tuzata olmaydi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "She can plays.",
+          "correct": "She can play.",
+          "note_uz": "can + asosiy fe'l."
+        },
+        {
+          "incorrect": "He can sing and dance. (no)",
+          "correct": "He can't sing or dance.",
+          "note_uz": "inkorda or."
+        },
+        {
+          "incorrect": "I can speak little English.",
+          "correct": "I can speak a little English.",
+          "note_uz": "a little."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "she / can / play / piano / well",
+          "answer": "She can play the piano well."
+        },
+        {
+          "prompt": "he / can't / sing / or / dance",
+          "answer": "He can't sing or dance."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: This is my cousin Ali. He can fix computers. B: Can he fix phones too? A: Yes, he can, but he can't fix cars. B: Can he play any instrument? A: He can play the guitar a little.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U13_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What can Ali fix?",
+        "options": [
+          "Computers",
+          "Houses",
+          "Bikes",
+          "Cars"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "computers."
+      },
+      {
+        "q": "Can Ali fix cars?",
+        "options": [
+          "Very well",
+          "No",
+          "Yes",
+          "A little"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "he can't fix cars."
+      },
+      {
+        "q": "How well can he play the guitar?",
+        "options": [
+          "Very well",
+          "Quite well",
+          "A little",
+          "Not at all"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "a little."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "instrument",
+        "uz": "musiqa asbobi"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "She can play very well.",
+      "He can't sing or dance.",
+      "I can fix bikes.",
+      "a little English",
+      "quite well"
+    ],
+    "pronunciation_focus": "'piano' - pi-A-nou. 'talent' - TÆ-lent. 'quite' - kvayt.",
+    "question_answer": [
+      {
+        "q": "What can your sister do?",
+        "model_answer": "She can paint."
+      },
+      {
+        "q": "Can she paint well?",
+        "model_answer": "Yes, she can paint quite well."
+      }
+    ],
+    "sentence_construction": [
+      "Say what 4 people can do.",
+      "Use very well and a little."
+    ],
+    "short_monologue": "Describe 3 family members' skills (6 sentences).",
+    "ai_tutor_conversation": "The AI tutor shows photos. Say what each person can do."
+  },
+  "reading": {
+    "title": "The Talent Show",
+    "text_en": "Our school has a talent show every year. This year Dilnoza can play the piano very well. Rustam can paint and he can also sing quite well. Malika can't sing or dance, but she can make funny jokes. The teacher can't do anything - he only watches and claps!",
+    "text_uz": "Maktabimizda har yili iste'dodlar ko'rigi bo'ladi. Bu yil Dilnoza juda yaxshi pianino chala oladi. Rustam rasm chiza oladi va ancha yaxshi qo'shiq ham ayta oladi. Malika qo'shiq aytolmaydi va raqsga tusha olmaydi, lekin kulgili hazillar qila oladi. O'qituvchi hech narsa qila olmaydi - u faqat tomosha qiladi va qarsak chaladi!",
+    "key_vocabulary": [
+      "joke",
+      "clap",
+      "funny"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A school talent show."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What can Dilnoza do?",
+        "answer": "She can play the piano very well."
+      },
+      {
+        "q": "What can Rustam do?",
+        "answer": "He can paint and sing quite well."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Why is the last sentence funny?",
+        "answer": "The teacher only watches and claps."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U13_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Oila a'zolaringizning mahorati haqida 6 gap yozing.",
+    "model_answer": "My father can fix cars. My mother can cook very well. My sister can play the piano quite well. My brother can paint. He can't sing or dance. I can speak a little English.",
+    "assessment_criteria": [
+      "Uses can for others",
+      "Uses well/a little"
+    ],
+    "common_mistakes": [
+      "She can plays",
+      "can sing and dance (neg)"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U13_L03_MC1",
+        "q": "She can ___ the piano.",
+        "options": [
+          "play",
+          "to play",
+          "plays",
+          "playing"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "can + fe'l."
+      },
+      {
+        "id": "A1_U13_L03_MC2",
+        "q": "He ___ sing or dance.",
+        "options": [
+          "don't can",
+          "can't",
+          "not",
+          "isn't"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "can't ... or."
+      },
+      {
+        "id": "A1_U13_L03_MC3",
+        "q": "I can speak ___ English.",
+        "options": [
+          "a lot",
+          "a few",
+          "a little",
+          "little a"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "a little."
+      },
+      {
+        "id": "A1_U13_L03_MC4",
+        "q": "She can paint ___ well.",
+        "options": [
+          "much",
+          "more",
+          "many",
+          "very"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "very well."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U13_L03_FB1",
+        "sentence": "She ____ play the piano.",
+        "answer": "can",
+        "explanation_uz": "can."
+      },
+      {
+        "id": "A1_U13_L03_FB2",
+        "sentence": "He can't sing ____ dance.",
+        "answer": "or",
+        "explanation_uz": "inkorda or."
+      },
+      {
+        "id": "A1_U13_L03_FB3",
+        "sentence": "I can speak ____ little English.",
+        "answer": "a",
+        "explanation_uz": "a little."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U13_L03_SB1",
+        "words": [
+          "She",
+          "can",
+          "paint",
+          "very",
+          "well",
+          "."
+        ],
+        "answer": "She can paint very well.",
+        "explanation_uz": "can + fe'l + well."
+      },
+      {
+        "id": "A1_U13_L03_SB2",
+        "words": [
+          "He",
+          "can't",
+          "sing",
+          "or",
+          "dance",
+          "."
+        ],
+        "answer": "He can't sing or dance.",
+        "explanation_uz": "can't ... or."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U13_L03_TR1",
+        "direction": "en-uz",
+        "source": "She can play the piano.",
+        "answer": "U pianino chala oladi."
+      },
+      {
+        "id": "A1_U13_L03_TR2",
+        "direction": "uz-en",
+        "source": "U ozgina inglizcha gapira oladi.",
+        "answer": "He can speak a little English."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U13_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va kim nima qila olishini toping."
+    },
+    "speaking_task": {
+      "id": "A1_U13_L03_ST1",
+      "instruction_uz": "Mahoratlaringizni ayting."
+    },
+    "writing_task": {
+      "id": "A1_U13_L03_WT1",
+      "instruction_uz": "Do'stingiz mahorati haqida yozing.",
+      "model_answer": "My friend can paint very well. He can't sing. He can speak a little English."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U13_L03_RP1",
+      "scenario": "Talent show",
+      "ai_role": "Host",
+      "learner_role": "You",
+      "goal": "Introduce a performer",
+      "useful_expressions": [
+        "This is ...",
+        "He/She can ...",
+        "He/She can't ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "introduced 1 person",
+        "3 sentences"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U13_L03_RP2",
+      "scenario": "CV",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Say your skills",
+      "useful_expressions": [
+        "I can ...",
+        "I can ... well",
+        "I can't ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "said 4 skills",
+        "used well/a little"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "piano",
+      "paint",
+      "fix",
+      "make",
+      "use a computer",
+      "a little",
+      "quite well",
+      "talent",
+      "skill",
+      "show"
+    ],
+    "main_grammar": "He/She can + verb. very well, quite well, a little. can't ... or ...",
+    "useful_expressions": [
+      "She can play very well.",
+      "He can't sing or dance.",
+      "I can speak a little English."
+    ],
+    "checklist": [
+      "I can talk about others' skills",
+      "I can use very well/a little",
+      "I can use or in negatives"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write skills of 4 people.",
+    "Interview a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

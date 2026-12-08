@@ -1,0 +1,753 @@
+{
+  "lesson_id": "B1_U22_L05",
+  "level": "B1",
+  "unit_id": "B1_U22",
+  "lesson_number": 5,
+  "title_en": "Firstly, Secondly, In Conclusion",
+  "title_uz": "Birinchidan, ikkinchidan, xulosa qilib",
+  "duration_minutes": 12,
+  "topic": "Writing a report: structure and sequencing",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: writing a report: structure and sequencing",
+      "uz": "Grammatikani qo'llash: writing a report: structure and sequencing"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B1_U22_L04"
+  ],
+  "communication_outcome": "You can talk and write about: writing a report: structure and sequencing.",
+  "vocabulary": [
+    {
+      "vocab_id": "B1_U22_L05_V01",
+      "en": "report",
+      "ipa": "/rɪˈpɔːt/",
+      "pronunciation_uz": "ripoot",
+      "uz": "hisobot",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Writing a report: structure and sequencing",
+      "example_en": "I wrote a report.",
+      "example_uz": "Men hisobot yozdim.",
+      "collocations": "write a report",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U22_L05_V02",
+      "en": "aim",
+      "ipa": "/eɪm/",
+      "pronunciation_uz": "eym",
+      "uz": "maqsad",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Writing a report: structure and sequencing",
+      "example_en": "The aim is to save money.",
+      "example_uz": "Maqsad pulni tejash.",
+      "collocations": "the aim of",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U22_L05_V03",
+      "en": "survey",
+      "ipa": "/ˈsɜːveɪ/",
+      "pronunciation_uz": "serveyi",
+      "uz": "so'rovnoma",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Writing a report: structure and sequencing",
+      "example_en": "We did a survey.",
+      "example_uz": "Biz so'rovnoma o'tkazdik.",
+      "collocations": "carry out a survey",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U22_L05_V04",
+      "en": "findings",
+      "ipa": "/ˈfaɪndɪŋz/",
+      "pronunciation_uz": "fayndingz",
+      "uz": "natijalar",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Writing a report: structure and sequencing",
+      "example_en": "The findings are clear.",
+      "example_uz": "Natijalar aniq.",
+      "collocations": "main findings",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U22_L05_V05",
+      "en": "recommend",
+      "ipa": "/ˌrekəˈmend/",
+      "pronunciation_uz": "rekemend",
+      "uz": "tavsiya qilmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Writing a report: structure and sequencing",
+      "example_en": "I recommend a change.",
+      "example_uz": "O'zgartirishni tavsiya qilaman.",
+      "collocations": "recommend that",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U22_L05_V06",
+      "en": "conclusion",
+      "ipa": "/kənˈkluːʒn/",
+      "pronunciation_uz": "kenkluuzhn",
+      "uz": "xulosa",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Writing a report: structure and sequencing",
+      "example_en": "In conclusion, it works.",
+      "example_uz": "Xulosa qilib, ishlaydi.",
+      "collocations": "in conclusion",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U22_L05_V07",
+      "en": "introduction",
+      "ipa": "/ˌɪntrəˈdʌkʃn/",
+      "pronunciation_uz": "intredakshn",
+      "uz": "kirish",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Writing a report: structure and sequencing",
+      "example_en": "Write an introduction.",
+      "example_uz": "Kirish yozing.",
+      "collocations": "a short introduction",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U22_L05_V08",
+      "en": "firstly",
+      "ipa": "/ˈfɜːstli/",
+      "pronunciation_uz": "fe'stli",
+      "uz": "birinchidan",
+      "part_of_speech": "adverb",
+      "level": "B1",
+      "topic": "Writing a report: structure and sequencing",
+      "example_en": "Firstly, it's cheap.",
+      "example_uz": "Birinchidan, arzon.",
+      "collocations": "firstly, ...",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U22_L05_V09",
+      "en": "finally",
+      "ipa": "/ˈfaɪnəli/",
+      "pronunciation_uz": "fayneli",
+      "uz": "nihoyat",
+      "part_of_speech": "adverb",
+      "level": "B1",
+      "topic": "Writing a report: structure and sequencing",
+      "example_en": "Finally, it's safe.",
+      "example_uz": "Nihoyat, xavfsiz.",
+      "collocations": "finally, ...",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U22_L05_V10",
+      "en": "percentage",
+      "ipa": "/pəˈsentɪdʒ/",
+      "pronunciation_uz": "pesentidj",
+      "uz": "foiz",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Writing a report: structure and sequencing",
+      "example_en": "A high percentage agreed.",
+      "example_uz": "Yuqori foiz rozi bo'ldi.",
+      "collocations": "a large percentage",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U22_L05_V11",
+      "en": "majority",
+      "ipa": "/məˈdʒɒrəti/",
+      "pronunciation_uz": "medjoroti",
+      "uz": "ko'pchilik",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Writing a report: structure and sequencing",
+      "example_en": "The majority agreed.",
+      "example_uz": "Ko'pchilik rozi bo'ldi.",
+      "collocations": "the majority of",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U22_L05_V12",
+      "en": "improvement",
+      "ipa": "/ɪmˈpruːvmənt/",
+      "pronunciation_uz": "impruuvment",
+      "uz": "yaxshilanish",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Writing a report: structure and sequencing",
+      "example_en": "There was an improvement.",
+      "example_uz": "Yaxshilanish bo'ldi.",
+      "collocations": "a big improvement",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A manager and an employee plan a report.",
+    "context_uz": "Menejer va xodim hisobotni rejalashtiradi.",
+    "speakers": [
+      {
+        "name": "Manager",
+        "role": "manager"
+      },
+      {
+        "name": "Lily",
+        "role": "employee"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Manager",
+        "en": "Lily, can you write a short report on our customer survey?",
+        "uz": "Lily, mijozlar so'rovnomasi bo'yicha qisqa hisobot yoza olasizmi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Lily",
+        "en": "Of course. I'll start with the aim: to find out what customers think.",
+        "uz": "Albatta. Maqsaddan boshlayman: mijozlar nima deb o'ylashini bilish."
+      },
+      {
+        "line": 3,
+        "speaker": "Manager",
+        "en": "Good. Then give the main findings. Use firstly, secondly and finally.",
+        "uz": "Yaxshi. Keyin asosiy natijalarni keltiring. Birinchidan, ikkinchidan va nihoyat dan foydalaning."
+      },
+      {
+        "line": 4,
+        "speaker": "Lily",
+        "en": "Firstly, the majority like our prices. Secondly, delivery is slow.",
+        "uz": "Birinchidan, ko'pchilik narxlarimizni yoqtiradi. Ikkinchidan, yetkazib berish sekin."
+      },
+      {
+        "line": 5,
+        "speaker": "Manager",
+        "en": "And the conclusion?",
+        "uz": "Xulosa-chi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Lily",
+        "en": "In conclusion, we should improve delivery. I recommend using a faster courier.",
+        "uz": "Xulosa qilib, yetkazib berishni yaxshilashimiz kerak. Tezroq kuryerdan foydalanishni tavsiya qilaman."
+      }
+    ],
+    "key_expressions": [
+      "The aim is to find out what customers think.",
+      "Firstly, the majority like our prices.",
+      "I recommend using a faster courier."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is the report about?",
+        "answer": "A customer survey."
+      },
+      {
+        "q": "What is slow?",
+        "answer": "Delivery."
+      },
+      {
+        "q": "What does Lily recommend?",
+        "answer": "A faster courier."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B1_G333",
+      "pattern": "report structure and sequencing words: firstly, secondly, finally, in conclusion",
+      "explanation_uz": "Hisobot tuzilishi: Title - Introduction (The aim of this report is to...) - Main points (Firstly, ... Secondly, ... Finally, ...) - Conclusion (In conclusion, ... / To sum up, ...) - Recommendation (I recommend that...). Rasmiy, aniq til. Passiv: The survey was carried out in May.",
+      "forms": {
+        "positive": "The aim of this report is to compare two shops.",
+        "negative": "The survey was not completed.",
+        "question": "What do you recommend?"
+      },
+      "examples": [
+        {
+          "en": "The aim of this report is to describe the problem.",
+          "uz": "Ushbu hisobotning maqsadi muammoni tasvirlash."
+        },
+        {
+          "en": "Firstly, prices are high.",
+          "uz": "Birinchidan, narxlar baland."
+        },
+        {
+          "en": "In conclusion, we should change supplier.",
+          "uz": "Xulosa qilib, yetkazib beruvchini almashtirishimiz kerak."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "The aim of this report it to compare.",
+          "correct": "The aim of this report is to compare.",
+          "note_uz": "is."
+        },
+        {
+          "incorrect": "Firstly, ... Second, ...",
+          "correct": "Firstly, ... Secondly, ...",
+          "note_uz": "secondly."
+        },
+        {
+          "incorrect": "In conclude, ...",
+          "correct": "In conclusion, ...",
+          "note_uz": "in conclusion."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "report / this / of / the aim / is / to compare",
+          "answer": "The aim of this report is to compare"
+        },
+        {
+          "prompt": "conclusion / in / we / should change",
+          "answer": "In conclusion we should change"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Is the report ready? B: Nearly. I've written the introduction and the findings. A: What's the conclusion? B: We should improve delivery.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B1_audio_p05_b.zip",
+      "file": "B1_U22_L05_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Report?",
+        "options": [
+          "Nearly ready",
+          "Lost",
+          "Finished",
+          "Cancelled"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "nearly."
+      },
+      {
+        "q": "Written?",
+        "options": [
+          "Email",
+          "Introduction and findings",
+          "Nothing",
+          "Only a title"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "intro."
+      },
+      {
+        "q": "Conclusion?",
+        "options": [
+          "Raise prices",
+          "Hire cook",
+          "Improve delivery",
+          "Close shop"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "delivery."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "The aim of this report is to describe the problem.",
+        "uz": "Ushbu hisobotning maqsadi muammoni tasvirlash."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Lily, can you write a short report on our customer survey?",
+      "The aim of this report is to ...",
+      "Firstly, ... Secondly, ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What is the report about?",
+        "model_answer": "A customer survey."
+      },
+      {
+        "q": "What is slow?",
+        "model_answer": "Delivery."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: write a short report"
+  },
+  "reading": {
+    "title": "A Short Report",
+    "text_en": "Report on the staff canteen. The aim of this report is to describe how staff feel about the canteen. A survey was carried out in March, and 80 employees answered. Firstly, the majority like the food. Secondly, 60 percent say prices are too high. Finally, the opening hours are too short. In conclusion, the canteen is popular but needs some changes. I recommend lowering prices and opening an hour earlier. It would also be useful to offer more vegetarian dishes and a wider choice of drinks. A follow-up survey could be carried out in six months to check whether staff are more satisfied.",
+    "text_uz": "Xodimlar oshxonasi bo'yicha hisobot. Ushbu hisobotning maqsadi xodimlarning oshxonaga munosabatini tasvirlash. So'rovnoma mart oyida o'tkazildi va 80 xodim javob berdi. Birinchidan, ko'pchilik ovqatni yoqtiradi. Ikkinchidan, 60 foiz narxlar juda baland deydi. Nihoyat, ish vaqti juda qisqa. Xulosa qilib, oshxona mashhur, lekin ayrim o'zgarishlar kerak. Narxlarni pasaytirish va bir soat erta ochishni tavsiya qilaman. Vegetarian taomlarni va ichimliklarning keng tanlovini taklif qilish ham foydali bo'lardi. Xodimlar ko'proq mamnun bo'lganini tekshirish uchun olti oydan keyin qo'shimcha so'rovnoma o'tkazish mumkin.",
+    "key_vocabulary": [
+      "canteen",
+      "answered",
+      "opening hours"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A canteen report."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "How many employees answered?",
+        "answer": "80."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What do 60 percent say?",
+        "answer": "Prices are too high."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B1_reading_v2_p12.zip",
+      "file": "B1_U22_L05_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write a short report (6 sentences) on a place you know: aim, findings, conclusion.",
+    "model_answer": "The aim of this report is to describe our library. Firstly, the books are modern. Secondly, it is often noisy. Finally, it closes early. In conclusion, the library is useful but needs changes. I recommend longer opening hours.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "The aim of this report it to compare.",
+      "Firstly, ... Second, ..."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B1_U22_L05_MC1",
+        "q": "The ___ of this report is to compare shops.",
+        "options": [
+          "aim",
+          "aimed",
+          "aims to",
+          "aiming"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "aim."
+      },
+      {
+        "id": "B1_U22_L05_MC2",
+        "q": "___, prices are high. Secondly, ...",
+        "options": [
+          "First of",
+          "Firstly",
+          "One",
+          "At first of"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "firstly."
+      },
+      {
+        "id": "B1_U22_L05_MC3",
+        "q": "In ___, we should change.",
+        "options": [
+          "concluding",
+          "concluded",
+          "conclusion",
+          "conclude"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "conclusion."
+      },
+      {
+        "id": "B1_U22_L05_MC4",
+        "q": "I ___ using a faster courier.",
+        "options": [
+          "recommends",
+          "recommended to",
+          "am recommend",
+          "recommend"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "recommend."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B1_U22_L05_FB1",
+        "sentence": "The ____ of this report is to explain.",
+        "answer": "aim",
+        "explanation_uz": "aim."
+      },
+      {
+        "id": "B1_U22_L05_FB2",
+        "sentence": "____, prices are low.",
+        "answer": "Firstly",
+        "explanation_uz": "Firstly."
+      },
+      {
+        "id": "B1_U22_L05_FB3",
+        "sentence": "In ____, it works well.",
+        "answer": "conclusion",
+        "explanation_uz": "conclusion."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B1_U22_L05_SB1",
+        "words": [
+          "The",
+          "aim",
+          "of",
+          "this",
+          "report",
+          "is",
+          "to",
+          "compare",
+          "."
+        ],
+        "answer": "The aim of this report is to compare.",
+        "explanation_uz": "report"
+      },
+      {
+        "id": "B1_U22_L05_SB2",
+        "words": [
+          "In",
+          "conclusion",
+          ",",
+          "we",
+          "should",
+          "change",
+          "."
+        ],
+        "answer": "In conclusion, we should change.",
+        "explanation_uz": "conclusion"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B1_U22_L05_TR1",
+        "direction": "en-uz",
+        "source": "The majority like our prices.",
+        "answer": "Ko'pchilik narxlarimizni yoqtiradi."
+      },
+      {
+        "id": "B1_U22_L05_TR2",
+        "direction": "uz-en",
+        "source": "Tezroq kuryerni tavsiya qilaman.",
+        "answer": "I recommend a faster courier."
+      }
+    ],
+    "listening_task": {
+      "id": "B1_U22_L05_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B1_U22_L05_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B1_U22_L05_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "The aim of this report is to describe our library."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B1_U22_L05_RP1",
+      "scenario": "Office",
+      "ai_role": "Manager",
+      "learner_role": "You",
+      "goal": "Plan a report",
+      "useful_expressions": [
+        "The aim is to ...",
+        "Firstly, ...",
+        "In conclusion, ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "report"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B1_U22_L05_RP2",
+      "scenario": "Meeting",
+      "ai_role": "Boss",
+      "learner_role": "You",
+      "goal": "Present findings",
+      "useful_expressions": [
+        "The findings show ...",
+        "The majority ...",
+        "I recommend ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 sentences",
+        "findings"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "report",
+      "aim",
+      "survey",
+      "findings",
+      "recommend",
+      "conclusion",
+      "introduction",
+      "firstly",
+      "finally",
+      "percentage",
+      "majority",
+      "improvement"
+    ],
+    "main_grammar": "Report structure and sequencing words.",
+    "useful_expressions": [
+      "The aim of this report is to ...",
+      "Firstly, ... Secondly, ...",
+      "In conclusion, ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

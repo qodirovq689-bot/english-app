@@ -1,0 +1,794 @@
+{
+  "lesson_id": "C1_U06_L03",
+  "level": "C1",
+  "unit_id": "C1_U06",
+  "lesson_number": 3,
+  "title_en": "Absolute Constructions",
+  "title_uz": "Absolyut tuzilmalar",
+  "duration_minutes": 12,
+  "topic": "absolute constructions and with-phrases",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: absolute constructions and with-phrases",
+      "uz": "Grammatikani qo'llash: absolute constructions and with-phrases"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U06_L02"
+  ],
+  "communication_outcome": "You can talk and write about: absolute constructions and with-phrases.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U06_L03_V01",
+      "en": "permit",
+      "ipa": "/pəˈmɪt/",
+      "pronunciation_uz": "pemit",
+      "uz": "ruxsat bermoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "absolute constructions and with-phrases",
+      "example_en": "Weather permitting.",
+      "example_uz": "Ob-havo ruxsat bersa.",
+      "collocations": "if time permits",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L03_V02",
+      "en": "considering",
+      "ipa": "/kənˈsɪdərɪŋ/",
+      "pronunciation_uz": "kensidering",
+      "uz": "e'tiborga olib",
+      "part_of_speech": "preposition",
+      "level": "C1",
+      "topic": "absolute constructions and with-phrases",
+      "example_en": "All things considered.",
+      "example_uz": "Hamma narsani hisobga olib.",
+      "collocations": "all things considered",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L03_V03",
+      "en": "approach",
+      "ipa": "/əˈprəʊtʃ/",
+      "pronunciation_uz": "eproutch",
+      "uz": "yaqinlashmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "absolute constructions and with-phrases",
+      "example_en": "The deadline approaches.",
+      "example_uz": "Muddat yaqinlashmoqda.",
+      "collocations": "approach rapidly",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L03_V04",
+      "en": "cut back",
+      "ipa": "/kʌt bæk/",
+      "pronunciation_uz": "kat bek",
+      "uz": "qisqartirmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "absolute constructions and with-phrases",
+      "example_en": "Cut back spending.",
+      "example_uz": "Xarajatni qisqartiring.",
+      "collocations": "cut back on",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L03_V05",
+      "en": "stagnate",
+      "ipa": "/stæɡˈneɪt/",
+      "pronunciation_uz": "stegneyt",
+      "uz": "turg'unlashmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "absolute constructions and with-phrases",
+      "example_en": "Wages stagnate.",
+      "example_uz": "Maoshlar turg'unlashadi.",
+      "collocations": "stagnate for years",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L03_V06",
+      "en": "fluctuate",
+      "ipa": "/ˈflʌktʃueɪt/",
+      "pronunciation_uz": "flaktchueyt",
+      "uz": "tebranmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "absolute constructions and with-phrases",
+      "example_en": "Prices fluctuate.",
+      "example_uz": "Narxlar tebranadi.",
+      "collocations": "fluctuate wildly",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L03_V07",
+      "en": "mounting",
+      "ipa": "/ˈmaʊntɪŋ/",
+      "pronunciation_uz": "maunting",
+      "uz": "ortib borayotgan",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "absolute constructions and with-phrases",
+      "example_en": "Mounting pressure.",
+      "example_uz": "Ortib borayotgan bosim.",
+      "collocations": "mounting evidence",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L03_V08",
+      "en": "tension",
+      "ipa": "/ˈtenʃn/",
+      "pronunciation_uz": "tenshn",
+      "uz": "taranglik",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "absolute constructions and with-phrases",
+      "example_en": "Rising tension.",
+      "example_uz": "Ortib borayotgan taranglik.",
+      "collocations": "ease tension",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L03_V09",
+      "en": "unrest",
+      "ipa": "/ʌnˈrest/",
+      "pronunciation_uz": "anrest",
+      "uz": "notinchlik",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "absolute constructions and with-phrases",
+      "example_en": "Social unrest.",
+      "example_uz": "Ijtimoiy notinchlik.",
+      "collocations": "civil unrest",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L03_V10",
+      "en": "remain",
+      "ipa": "/rɪˈmeɪn/",
+      "pronunciation_uz": "rimeyn",
+      "uz": "qolmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "absolute constructions and with-phrases",
+      "example_en": "Details remain unclear.",
+      "example_uz": "Tafsilotlar noaniq qolmoqda.",
+      "collocations": "remain unchanged",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L03_V11",
+      "en": "notwithstanding",
+      "ipa": "/ˌnɒtwɪθˈstændɪŋ/",
+      "pronunciation_uz": "notwithstending",
+      "uz": "...ga qaramay",
+      "part_of_speech": "preposition",
+      "level": "C1",
+      "topic": "absolute constructions and with-phrases",
+      "example_en": "Notwithstanding the delay.",
+      "example_uz": "Kechikishga qaramay.",
+      "collocations": "notwithstanding this",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L03_V12",
+      "en": "outlook",
+      "ipa": "/ˈaʊtlʊk/",
+      "pronunciation_uz": "autluk",
+      "uz": "istiqbol",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "absolute constructions and with-phrases",
+      "example_en": "A bleak outlook.",
+      "example_uz": "Qorong'i istiqbol.",
+      "collocations": "economic outlook",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L03_V13",
+      "en": "brace",
+      "ipa": "/breɪs/",
+      "pronunciation_uz": "breys",
+      "uz": "tayyorlanmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "absolute constructions and with-phrases",
+      "example_en": "Brace for impact.",
+      "example_uz": "Zarbaga tayyorlaning.",
+      "collocations": "brace for",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U06_L03_V14",
+      "en": "resilient",
+      "ipa": "/rɪˈzɪliənt/",
+      "pronunciation_uz": "riziliənt",
+      "uz": "chidamli",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "absolute constructions and with-phrases",
+      "example_en": "Resilient households.",
+      "example_uz": "Chidamli xonadonlar.",
+      "collocations": "remarkably resilient",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two economists talk about the outlook.",
+    "context_uz": "Ikki iqtisodchi istiqbol haqida gaplashadi.",
+    "speakers": [
+      {
+        "name": "Ina",
+        "role": "economist"
+      },
+      {
+        "name": "Tomas",
+        "role": "economist"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Ina",
+        "en": "With prices rising, households are cutting back.",
+        "uz": "Narxlar oshgani sari xonadonlar xarajatni qisqartirmoqda."
+      },
+      {
+        "line": 2,
+        "speaker": "Tomas",
+        "en": "With wages stagnating, the pressure is mounting.",
+        "uz": "Maoshlar turg'unlashgani sari bosim ortmoqda."
+      },
+      {
+        "line": 3,
+        "speaker": "Ina",
+        "en": "The budget agreed, the government can act.",
+        "uz": "Byudjet kelishilgach, hukumat harakat qila oladi."
+      },
+      {
+        "line": 4,
+        "speaker": "Tomas",
+        "en": "Weather permitting, harvests may recover.",
+        "uz": "Ob-havo ruxsat bersa, hosil tiklanishi mumkin."
+      },
+      {
+        "line": 5,
+        "speaker": "Ina",
+        "en": "All things considered, the outlook is bleak.",
+        "uz": "Hamma narsani hisobga olsak, istiqbol qorong'i."
+      },
+      {
+        "line": 6,
+        "speaker": "Tomas",
+        "en": "Notwithstanding that, households remain remarkably resilient.",
+        "uz": "Shunga qaramay, xonadonlar ajoyib darajada chidamli."
+      }
+    ],
+    "key_expressions": [
+      "With prices rising, households are cutting back.",
+      "The budget agreed, the government can act.",
+      "All things considered, the outlook is bleak."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What are households doing?",
+        "answer": "Cutting back."
+      },
+      {
+        "q": "What may recover?",
+        "answer": "Harvests."
+      },
+      {
+        "q": "What is the outlook?",
+        "answer": "Bleak."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G587",
+      "pattern": "absolute constructions (The work done, we left; Weather permitting, ...) and with + noun + participle/adjective",
+      "explanation_uz": "Absolyut tuzilma: o'z subyektiga ega: The meeting over, we left. Weather permitting, we'll go. Everything considered,... With + ot + holat: With prices rising, ...; With the deadline approaching,... Adabiy/hisobotda ixcham.",
+      "forms": {
+        "positive": "The work done, we went home.",
+        "negative": "Weather not permitting, the match was cancelled.",
+        "question": "With prices rising, what will consumers do?"
+      },
+      "examples": [
+        {
+          "en": "The work done, we went home.",
+          "uz": "Ish tugagach, uyga ketdik."
+        },
+        {
+          "en": "Weather permitting, we will hold the event outdoors.",
+          "uz": "Ob-havo ruxsat bersa, tadbirni ochiq havoda o'tkazamiz."
+        },
+        {
+          "en": "With prices rising, consumers are cutting back.",
+          "uz": "Narxlar oshgani sari iste'molchilar kamaytirmoqda."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "The work doing, we left.",
+          "correct": "The work done, we left.",
+          "note_uz": "done."
+        },
+        {
+          "incorrect": "Weather permit, we go.",
+          "correct": "Weather permitting, we go.",
+          "note_uz": "-ing."
+        },
+        {
+          "incorrect": "With prices to rise",
+          "correct": "With prices rising",
+          "note_uz": "-ing."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "done / work / the / we / left",
+          "answer": "the work done we left"
+        },
+        {
+          "prompt": "rising / prices / with / cutting / back",
+          "answer": "with prices rising cutting back"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "With wages stagnating, the pressure is mounting. Weather permitting, harvests may recover. Notwithstanding that, households remain remarkably resilient.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p02_a.zip",
+      "file": "C1_U06_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Prices?",
+        "options": [
+          "Rising",
+          "Frozen",
+          "Falling",
+          "Gone"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "rising."
+      },
+      {
+        "q": "Wages?",
+        "options": [
+          "Vanishing",
+          "Stagnating",
+          "Soaring",
+          "Doubling"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "stagnating."
+      },
+      {
+        "q": "Households?",
+        "options": [
+          "Rich",
+          "Weak",
+          "Resilient",
+          "Absent"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "resilient."
+      },
+      {
+        "q": "Outlook?",
+        "options": [
+          "Fast",
+          "Bright",
+          "Funny",
+          "Bleak"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "bleak."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "The work done, we went home.",
+        "uz": "Ish tugagach, uyga ketdik."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "With prices rising, households are cutting back.",
+      "The work done, ...",
+      "Weather permitting, ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What are households doing?",
+        "model_answer": "Cutting back."
+      },
+      {
+        "q": "What may recover?",
+        "model_answer": "Harvests."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: use compact constructions"
+  },
+  "reading": {
+    "title": "Compact Constructions",
+    "text_en": "Absolute constructions, in which a participle clause has its own subject, allow writers to set the scene economically. The budget agreed, the ministers adjourned; weather permitting, the festival will proceed. With plus a noun and a participle, as in with inflation rising, adds causal or circumstantial colour. Though concise, such structures belong to written or formal registers, and overuse can make prose seem mannered. Similarly, the guests having departed, the staff began to clear the hall, and with the deadline approaching, the team worked through the night. A writer who masters these patterns can compress several ideas into a single elegant sentence. Nevertheless, readers may find a text tiring if every other sentence relies on this device.",
+    "text_uz": "Absolyut tuzilmalarda sifatdosh gapi o'z subyektiga ega bo'lib, yozuvchiga voqeani tejamkor tasvirlash imkonini beradi. The budget agreed, the ministers adjourned; weather permitting, the festival will proceed. With plus ot va sifatdosh, with inflation rising kabi, sabab yoki holat ohangini qo'shadi. Ixcham bo'lsa-da, bunday tuzilmalar yozma yoki rasmiy uslubga xos, ortiqcha ishlatish esa nasrni soxta ko'rsatishi mumkin. Xuddi shunday, mehmonlar ketgach, xodimlar zalni yig'ishtira boshladi va muddat yaqinlashayotgani bois jamoa tun bo'yi ishladi. Bu qoliplarni egallagan yozuvchi bir nechta fikrni bitta nafis gapga sig'dira oladi. Shunga qaramay, har ikkinchi gap shu vositaga tayansa, o'quvchi matnni charchatuvchi deb topishi mumkin.",
+    "key_vocabulary": [
+      "absolute",
+      "circumstantial",
+      "mannered"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Compact constructions."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What do absolute constructions do?",
+        "answer": "Set the scene economically."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What does with + noun + participle add?",
+        "answer": "Causal colour."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p04.zip",
+      "file": "C1_U06_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 5 sentences with absolute constructions and with-phrases.",
+    "model_answer": "The work done, we left. Weather permitting, we will go. With prices rising, people save. All things considered, it went well. The meeting over, they ate.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "The work doing, we left.",
+      "Weather permit, we go."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U06_L03_MC1",
+        "q": "The work ___, we left.",
+        "options": [
+          "done",
+          "do",
+          "to do",
+          "doing"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "done."
+      },
+      {
+        "id": "C1_U06_L03_MC2",
+        "q": "Weather ___, we will go.",
+        "options": [
+          "permit",
+          "permitting",
+          "permits",
+          "permitted to"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "permitting."
+      },
+      {
+        "id": "C1_U06_L03_MC3",
+        "q": "With prices ___, people save.",
+        "options": [
+          "to rise",
+          "rise",
+          "rising",
+          "risen to"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "rising."
+      },
+      {
+        "id": "C1_U06_L03_MC4",
+        "q": "All things ___, it went well.",
+        "options": [
+          "considers",
+          "consider",
+          "considering to",
+          "considered"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "considered."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U06_L03_FB1",
+        "sentence": "The work ____, we left. (do)",
+        "answer": "done",
+        "explanation_uz": "done."
+      },
+      {
+        "id": "C1_U06_L03_FB2",
+        "sentence": "Weather ____, we will go. (permit)",
+        "answer": "permitting",
+        "explanation_uz": "permitting."
+      },
+      {
+        "id": "C1_U06_L03_FB3",
+        "sentence": "With prices ____, people save. (rise)",
+        "answer": "rising",
+        "explanation_uz": "rising."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U06_L03_SB1",
+        "words": [
+          "The",
+          "work",
+          "done",
+          "we",
+          "left",
+          "."
+        ],
+        "answer": "The work done, we left.",
+        "explanation_uz": "absolute"
+      },
+      {
+        "id": "C1_U06_L03_SB2",
+        "words": [
+          "With",
+          "prices",
+          "rising",
+          "people",
+          "save",
+          "."
+        ],
+        "answer": "With prices rising, people save.",
+        "explanation_uz": "with"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U06_L03_TR1",
+        "direction": "en-uz",
+        "source": "Weather permitting, we will hold the event outdoors.",
+        "answer": "Ob-havo ruxsat bersa, tadbirni ochiq havoda o'tkazamiz."
+      },
+      {
+        "id": "C1_U06_L03_TR2",
+        "direction": "uz-en",
+        "source": "Narxlar oshgani sari odamlar tejamoqda.",
+        "answer": "With prices rising, people are saving."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U06_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U06_L03_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U06_L03_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "The work done, we left."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U06_L03_RP1",
+      "scenario": "Briefing",
+      "ai_role": "Economist",
+      "learner_role": "You",
+      "goal": "Describe the outlook",
+      "useful_expressions": [
+        "with prices rising",
+        "all things considered",
+        "the budget agreed"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U06_L03_RP2",
+      "scenario": "Briefing",
+      "ai_role": "Colleague",
+      "learner_role": "You",
+      "goal": "React",
+      "useful_expressions": [
+        "notwithstanding",
+        "weather permitting",
+        "with wages"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "permit",
+      "considering",
+      "approach",
+      "cut back",
+      "stagnate",
+      "fluctuate",
+      "mounting",
+      "tension",
+      "unrest",
+      "remain",
+      "notwithstanding",
+      "outlook",
+      "brace",
+      "resilient"
+    ],
+    "main_grammar": "absolute constructions.",
+    "useful_expressions": [
+      "The work done, ...",
+      "Weather permitting, ...",
+      "With prices rising, ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

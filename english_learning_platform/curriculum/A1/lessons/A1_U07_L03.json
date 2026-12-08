@@ -1,0 +1,737 @@
+{
+  "lesson_id": "A1_U07_L03",
+  "level": "A1",
+  "unit_id": "A1_U07",
+  "lesson_number": 3,
+  "title_en": "On, In, Under, Next To",
+  "title_uz": "Ustida, ichida, tagida, yonida",
+  "duration_minutes": 12,
+  "topic": "Prepositions of place",
+  "learning_objectives": [
+    {
+      "en": "Use in, on, under and next to",
+      "uz": "in, on, under va next to ishlatish"
+    },
+    {
+      "en": "Say where things are",
+      "uz": "Narsalar qayerdaligini aytish"
+    },
+    {
+      "en": "Ask Where is ...?",
+      "uz": "Where is ...? deb so'rash"
+    }
+  ],
+  "prerequisites": [
+    "A1_U07_L02"
+  ],
+  "communication_outcome": "You can say where things are in a room.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U07_L03_V01",
+      "en": "in",
+      "ipa": "/ɪn/",
+      "pronunciation_uz": "in",
+      "uz": "ichida",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Prepositions of place",
+      "example_en": "The book is in the bag.",
+      "example_uz": "Kitob sumkada.",
+      "collocations": "in the room",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L03_V02",
+      "en": "on",
+      "ipa": "/ɒn/",
+      "pronunciation_uz": "on",
+      "uz": "ustida",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Prepositions of place",
+      "example_en": "The lamp is on the table.",
+      "example_uz": "Chiroq stol ustida.",
+      "collocations": "on the table",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L03_V03",
+      "en": "under",
+      "ipa": "/ˈʌndə/",
+      "pronunciation_uz": "ande",
+      "uz": "tagida",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Prepositions of place",
+      "example_en": "The cat is under the chair.",
+      "example_uz": "Mushuk stul tagida.",
+      "collocations": "under the bed",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L03_V04",
+      "en": "next to",
+      "ipa": "/nekst tuː/",
+      "pronunciation_uz": "nekst tuu",
+      "uz": "yonida",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Prepositions of place",
+      "example_en": "The sofa is next to the window.",
+      "example_uz": "Divan deraza yonida.",
+      "collocations": "next to me",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L03_V05",
+      "en": "behind",
+      "ipa": "/bɪˈhaɪnd/",
+      "pronunciation_uz": "bihaynd",
+      "uz": "orqasida",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Prepositions of place",
+      "example_en": "The garden is behind the house.",
+      "example_uz": "Bog' uyning orqasida.",
+      "collocations": "behind the door",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L03_V06",
+      "en": "between",
+      "ipa": "/bɪˈtwiːn/",
+      "pronunciation_uz": "bitwiin",
+      "uz": "o'rtasida",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Prepositions of place",
+      "example_en": "The lamp is between the beds.",
+      "example_uz": "Chiroq krovatlar o'rtasida.",
+      "collocations": "between two things",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L03_V07",
+      "en": "in front of",
+      "ipa": "/ɪn frʌnt əv/",
+      "pronunciation_uz": "in frant ev",
+      "uz": "oldida",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Prepositions of place",
+      "example_en": "The TV is in front of the sofa.",
+      "example_uz": "Televizor divan oldida.",
+      "collocations": "in front of the house",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L03_V08",
+      "en": "where",
+      "ipa": "/weə/",
+      "pronunciation_uz": "wee",
+      "uz": "qayerda",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Prepositions of place",
+      "example_en": "Where is my bag?",
+      "example_uz": "Sumkam qayerda?",
+      "collocations": "where is",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L03_V09",
+      "en": "cat",
+      "ipa": "/kæt/",
+      "pronunciation_uz": "ket",
+      "uz": "mushuk",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Prepositions of place",
+      "example_en": "The cat is on the sofa.",
+      "example_uz": "Mushuk divanda.",
+      "collocations": "a black cat",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L03_V10",
+      "en": "bag",
+      "ipa": "/bæɡ/",
+      "pronunciation_uz": "beg",
+      "uz": "sumka",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Prepositions of place",
+      "example_en": "My bag is under the desk.",
+      "example_uz": "Sumkam stol tagida.",
+      "collocations": "a school bag",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A mother asks her son about his things.",
+    "context_uz": "Ona o'g'lidan narsalari haqida so'ramoqda.",
+    "speakers": [
+      {
+        "name": "Mum",
+        "role": "mother"
+      },
+      {
+        "name": "Leo",
+        "role": "son"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Mum",
+        "en": "Leo, where is your bag?",
+        "uz": "Leo, sumkang qayerda?"
+      },
+      {
+        "line": 2,
+        "speaker": "Leo",
+        "en": "It's under the desk.",
+        "uz": "U stol tagida."
+      },
+      {
+        "line": 3,
+        "speaker": "Mum",
+        "en": "And where are your books?",
+        "uz": "Kitoblaring qayerda?"
+      },
+      {
+        "line": 4,
+        "speaker": "Leo",
+        "en": "They are on the shelf, next to the lamp.",
+        "uz": "Ular javonda, chiroq yonida."
+      },
+      {
+        "line": 5,
+        "speaker": "Mum",
+        "en": "Where is the cat?",
+        "uz": "Mushuk qayerda?"
+      },
+      {
+        "line": 6,
+        "speaker": "Leo",
+        "en": "It's in the wardrobe!",
+        "uz": "U shkafda!"
+      },
+      {
+        "line": 7,
+        "speaker": "Mum",
+        "en": "Oh no! Is it behind the clothes?",
+        "uz": "Voy! Kiyimlar orqasidami?"
+      },
+      {
+        "line": 8,
+        "speaker": "Leo",
+        "en": "No, it's between the shoes.",
+        "uz": "Yo'q, u poyabzallar o'rtasida."
+      }
+    ],
+    "key_expressions": [
+      "Where is ...?",
+      "It's under the desk.",
+      "next to the lamp"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Where is Leo's bag?",
+        "answer": "Under the desk."
+      },
+      {
+        "q": "Where are the books?",
+        "answer": "On the shelf."
+      },
+      {
+        "q": "Where is the cat?",
+        "answer": "In the wardrobe."
+      }
+    ],
+    "shadowing_task": "Say: It's on the table. It's under the chair."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G051",
+      "pattern": "Where is / are + noun? It is / They are + preposition + noun.",
+      "explanation_uz": "Joylashuvni so'rash: Where is the bag? (birlik) / Where are the books? (ko'plik). Javob: It's on the table. / They are under the bed. Predloglar: in (ichida), on (ustida), under (tagida), next to (yonida), behind (orqasida), between (o'rtasida), in front of (oldida). O'zbek tilida bu so'zlar ot oxiridagi qo'shimcha (-da, -ning ustida) bilan beriladi, inglizcha esa ot oldidan keladi.",
+      "forms": {
+        "positive": "The bag is under the desk.",
+        "negative": "The bag isn't on the desk.",
+        "question": "Where is the bag?"
+      },
+      "examples": [
+        {
+          "en": "Where is the cat?",
+          "uz": "Mushuk qayerda?"
+        },
+        {
+          "en": "It's on the sofa.",
+          "uz": "U divanda."
+        },
+        {
+          "en": "The books are next to the lamp.",
+          "uz": "Kitoblar chiroq yonida."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "The cat is in the sofa.",
+          "correct": "The cat is on the sofa.",
+          "note_uz": "Ust sirtda - on."
+        },
+        {
+          "incorrect": "Where are the bag?",
+          "correct": "Where is the bag?",
+          "note_uz": "bag - birlik: is."
+        },
+        {
+          "incorrect": "Under of the bed.",
+          "correct": "Under the bed.",
+          "note_uz": "under dan keyin of yo'q."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Ask: the bag",
+          "answer": "Where is the bag?"
+        },
+        {
+          "prompt": "Say: book / on / table",
+          "answer": "The book is on the table."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Mum: Where is the remote? Leo: It's on the sofa, next to the cat. Mum: And where are the keys? Leo: They are in the kitchen, on the table. Mum: Where is your phone? Leo: It's under the book.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U07_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Where is the remote?",
+        "options": [
+          "on the table",
+          "on the sofa",
+          "in the kitchen",
+          "under the book"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Divanda."
+      },
+      {
+        "q": "Where are the keys?",
+        "options": [
+          "on the sofa",
+          "under the bed",
+          "in the kitchen",
+          "in the bag"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Oshxonada."
+      },
+      {
+        "q": "Where is the phone?",
+        "options": [
+          "on the sofa",
+          "in the kitchen",
+          "next to the cat",
+          "under the book"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Kitob tagida."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "remote",
+        "uz": "pult"
+      },
+      {
+        "en": "keys",
+        "uz": "kalitlar"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Where is the cat?",
+      "It's on the sofa.",
+      "They are under the bed.",
+      "It's next to the lamp.",
+      "It's between the beds."
+    ],
+    "pronunciation_focus": "'under' - AN-de. 'between' - bi-TWIIN. 'behind' - bi-HAYND.",
+    "question_answer": [
+      {
+        "q": "Where is the bag?",
+        "model_answer": "It's under the desk."
+      },
+      {
+        "q": "Where are the books?",
+        "model_answer": "They are on the shelf."
+      }
+    ],
+    "sentence_construction": [
+      "Say where 5 things in your room are.",
+      "Ask 3 Where questions."
+    ],
+    "short_monologue": "Write 6 sentences about where things are in your room.",
+    "ai_tutor_conversation": "The AI tutor is a visitor. Tell it where things are."
+  },
+  "reading": {
+    "title": "Where Is the Cat?",
+    "text_en": "Leo cannot find his cat. It is not on the sofa. It is not under the bed. Leo looks in the kitchen. It is not next to the table. At last Leo opens the wardrobe. The cat is in the wardrobe, between his shoes! It is sleeping.",
+    "text_uz": "Leo mushugini topa olmayapti. U divanda emas. Krovat tagida emas. Leo oshxonaga qaraydi. Stol yonida emas. Nihoyat Leo shkafni ochadi. Mushuk shkafda, poyabzallari o'rtasida! U uxlayapti.",
+    "key_vocabulary": [
+      "find",
+      "look",
+      "at last"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Leo looks for his cat."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Where is the cat at last?",
+        "answer": "In the wardrobe."
+      },
+      {
+        "q": "Is the cat under the bed?",
+        "answer": "No, it isn't."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Is the cat awake?",
+        "answer": "No, it is sleeping."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U07_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Xonangizdagi 6 ta narsa qayerdaligini yozing.",
+    "model_answer": "My bag is under the desk. The lamp is on the table. The books are next to the lamp. The TV is in front of the sofa. The cat is between the beds. My phone is in my bag.",
+    "assessment_criteria": [
+      "Uses prepositions",
+      "is / are correct"
+    ],
+    "common_mistakes": [
+      "in the table",
+      "Where are the bag"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U07_L03_MC1",
+        "q": "The book is ___ the table.",
+        "options": [
+          "under of",
+          "on",
+          "at of",
+          "in"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "stol ustida - on."
+      },
+      {
+        "id": "A1_U07_L03_MC2",
+        "q": "Where ___ the keys?",
+        "options": [
+          "is",
+          "am",
+          "are",
+          "be"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "keys - ko'plik."
+      },
+      {
+        "id": "A1_U07_L03_MC3",
+        "q": "The cat is ___ the bed.",
+        "options": [
+          "next",
+          "between of",
+          "on of",
+          "under"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "krovat tagida."
+      },
+      {
+        "id": "A1_U07_L03_MC4",
+        "q": "The lamp is ___ to the sofa.",
+        "options": [
+          "next",
+          "behind",
+          "under",
+          "on"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "next to."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U07_L03_FB1",
+        "sentence": "The cat is ____ the chair.",
+        "answer": "under",
+        "explanation_uz": "chair tagida."
+      },
+      {
+        "id": "A1_U07_L03_FB2",
+        "sentence": "The bag is ____ the desk.",
+        "answer": "on",
+        "explanation_uz": "ust - on."
+      },
+      {
+        "id": "A1_U07_L03_FB3",
+        "sentence": "The TV is ____ the sofa. (oldida)",
+        "answer": "in front of",
+        "explanation_uz": "oldida - in front of."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U07_L03_SB1",
+        "words": [
+          "is",
+          "Where",
+          "the",
+          "bag",
+          "?"
+        ],
+        "answer": "Where is the bag?",
+        "explanation_uz": "Where is + the + ot?"
+      },
+      {
+        "id": "A1_U07_L03_SB2",
+        "words": [
+          "the",
+          "on",
+          "book",
+          "is",
+          "table",
+          "The",
+          "."
+        ],
+        "answer": "The book is on the table.",
+        "explanation_uz": "Ot + is + predlog + ot."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U07_L03_TR1",
+        "direction": "en-uz",
+        "source": "The cat is under the chair.",
+        "answer": "Mushuk stul tagida."
+      },
+      {
+        "id": "A1_U07_L03_TR2",
+        "direction": "uz-en",
+        "source": "Sumka stol ustida.",
+        "answer": "The bag is on the table."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U07_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va narsalar qayerdaligini yozing."
+    },
+    "speaking_task": {
+      "id": "A1_U07_L03_ST1",
+      "instruction_uz": "5 ta narsaning joyini ayting."
+    },
+    "writing_task": {
+      "id": "A1_U07_L03_WT1",
+      "instruction_uz": "Xona haqida yozing.",
+      "model_answer": "The bag is under the desk. The lamp is on the table. The cat is next to the sofa."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U07_L03_RP1",
+      "scenario": "Where is it?",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Ask where 3 things are",
+      "useful_expressions": [
+        "Where is ...?",
+        "It's on ...",
+        "They are in ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 questions",
+        "3 correct answers"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U07_L03_RP2",
+      "scenario": "Describe the room",
+      "ai_role": "Visitor",
+      "learner_role": "You",
+      "goal": "Say where 5 things are",
+      "useful_expressions": [
+        "next to",
+        "between",
+        "in front of"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "Correct prepositions"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "in",
+      "on",
+      "under",
+      "next to",
+      "behind",
+      "between",
+      "in front of",
+      "where",
+      "cat",
+      "bag"
+    ],
+    "main_grammar": "Where is / are ...? It's / They're + in / on / under / next to ...",
+    "useful_expressions": [
+      "Where is ...?",
+      "It's on ...",
+      "They're under ..."
+    ],
+    "checklist": [
+      "I can use in, on, under",
+      "I can ask Where is?",
+      "I can describe where things are"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write where 8 things are in your room.",
+    "Look around and say where things are in English."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-05"
+  },
+  "content_version": "0.1.0"
+}

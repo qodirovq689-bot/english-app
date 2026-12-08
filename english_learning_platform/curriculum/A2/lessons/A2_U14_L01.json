@@ -1,0 +1,749 @@
+{
+  "lesson_id": "A2_U14_L01",
+  "level": "A2",
+  "unit_id": "A2_U14",
+  "lesson_number": 1,
+  "title_en": "What Were You Doing at Eight?",
+  "title_uz": "Soat sakkizda nima qilayotgandingiz?",
+  "duration_minutes": 12,
+  "topic": "Past Continuous: was/were + -ing",
+  "learning_objectives": [
+    {
+      "en": "Review and use: past continuous: was/were + -ing",
+      "uz": "Takrorlash va qo'llash: past continuous: was/were + -ing"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your A1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "A2_U13_L08"
+  ],
+  "communication_outcome": "You can handle a real-life situation: past continuous: was/were + -ing.",
+  "vocabulary": [
+    {
+      "vocab_id": "A2_U14_L01_V01",
+      "en": "wait",
+      "ipa": "/weɪt/",
+      "pronunciation_uz": "weyt",
+      "uz": "kutmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Past Continuous: was/were + -ing",
+      "example_en": "I was waiting.",
+      "example_uz": "Kutayotgan edim.",
+      "collocations": "wait for a bus",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U14_L01_V02",
+      "en": "travel",
+      "ipa": "/ˈtrævl/",
+      "pronunciation_uz": "trevl",
+      "uz": "sayohat qilmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Past Continuous: was/were + -ing",
+      "example_en": "We were travelling.",
+      "example_uz": "Sayohat qilayotgan edik.",
+      "collocations": "travel abroad",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U14_L01_V03",
+      "en": "queue",
+      "ipa": "/kjuː/",
+      "pronunciation_uz": "kyu",
+      "uz": "navbat",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Past Continuous: was/were + -ing",
+      "example_en": "We were in a queue.",
+      "example_uz": "Navbatda turgan edik.",
+      "collocations": "join the queue",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U14_L01_V04",
+      "en": "platform",
+      "ipa": "/ˈplætfɔːm/",
+      "pronunciation_uz": "pletfoom",
+      "uz": "platforma",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Past Continuous: was/were + -ing",
+      "example_en": "We stood on the platform.",
+      "example_uz": "Platformada turdik.",
+      "collocations": "platform two",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U14_L01_V05",
+      "en": "station",
+      "ipa": "/ˈsteɪʃn/",
+      "pronunciation_uz": "steyshn",
+      "uz": "bekat, vokzal",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Past Continuous: was/were + -ing",
+      "example_en": "I was at the station.",
+      "example_uz": "Vokzalda edim.",
+      "collocations": "a train station",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U14_L01_V06",
+      "en": "luggage",
+      "ipa": "/ˈlʌgɪdʒ/",
+      "pronunciation_uz": "lagij",
+      "uz": "yuk",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Past Continuous: was/were + -ing",
+      "example_en": "I was carrying my luggage.",
+      "example_uz": "Yukimni ko'tarib ketayotgan edim.",
+      "collocations": "heavy luggage",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U14_L01_V07",
+      "en": "sleep",
+      "ipa": "/sliːp/",
+      "pronunciation_uz": "sliip",
+      "uz": "uxlamoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Past Continuous: was/were + -ing",
+      "example_en": "They were sleeping.",
+      "example_uz": "Ular uxlayotgan edi.",
+      "collocations": "sleep well",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U14_L01_V08",
+      "en": "read",
+      "ipa": "/riːd/",
+      "pronunciation_uz": "riid",
+      "uz": "o'qimoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Past Continuous: was/were + -ing",
+      "example_en": "I was reading a book.",
+      "example_uz": "Kitob o'qiyotgan edim.",
+      "collocations": "read a magazine",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U14_L01_V09",
+      "en": "listen",
+      "ipa": "/ˈlɪsn/",
+      "pronunciation_uz": "lisn",
+      "uz": "tinglamoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Past Continuous: was/were + -ing",
+      "example_en": "I was listening to music.",
+      "example_uz": "Musiqa tinglayotgan edim.",
+      "collocations": "listen to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U14_L01_V10",
+      "en": "talk",
+      "ipa": "/tɔːk/",
+      "pronunciation_uz": "took",
+      "uz": "gaplashmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Past Continuous: was/were + -ing",
+      "example_en": "We were talking.",
+      "example_uz": "Gaplashayotgan edik.",
+      "collocations": "talk to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U14_L01_V11",
+      "en": "rain",
+      "ipa": "/reɪn/",
+      "pronunciation_uz": "reyn",
+      "uz": "yomg'ir yog'moq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Past Continuous: was/were + -ing",
+      "example_en": "It was raining.",
+      "example_uz": "Yomg'ir yog'ayotgan edi.",
+      "collocations": "heavy rain",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U14_L01_V12",
+      "en": "journey",
+      "ipa": "/ˈdʒɜːni/",
+      "pronunciation_uz": "jorni",
+      "uz": "safar",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Past Continuous: was/were + -ing",
+      "example_en": "The journey was long.",
+      "example_uz": "Safar uzoq edi.",
+      "collocations": "a long journey",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A police officer asks a traveller what he was doing.",
+    "context_uz": "Politsiyachi sayohatchidan nima qilayotganini so'raydi.",
+    "speakers": [
+      {
+        "name": "Officer",
+        "role": "police officer"
+      },
+      {
+        "name": "Joe",
+        "role": "traveller"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Officer",
+        "en": "Where were you at eight o'clock, sir?",
+        "uz": "Soat sakkizda qayerda edingiz, janob?"
+      },
+      {
+        "line": 2,
+        "speaker": "Joe",
+        "en": "I was at the station. I was waiting for the train to Boston.",
+        "uz": "Vokzalda edim. Bostonga poyezdni kutayotgan edim."
+      },
+      {
+        "line": 3,
+        "speaker": "Officer",
+        "en": "What were you doing exactly?",
+        "uz": "Aniq nima qilayotgan edingiz?"
+      },
+      {
+        "line": 4,
+        "speaker": "Joe",
+        "en": "I was reading a magazine and drinking coffee.",
+        "uz": "Jurnal o'qib, qahva ichayotgan edim."
+      },
+      {
+        "line": 5,
+        "speaker": "Officer",
+        "en": "Was anyone with you?",
+        "uz": "Yoningizda kimdir bormidi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Joe",
+        "en": "Yes, my wife was sitting next to me. We were talking about our trip.",
+        "uz": "Ha, xotinim yonimda o'tirgan edi. Safarimiz haqida gaplashayotgan edik."
+      }
+    ],
+    "key_expressions": [
+      "Where were you at eight?",
+      "I was waiting for the train.",
+      "We were talking about our trip."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Where was Joe at eight?",
+        "answer": "At the station."
+      },
+      {
+        "q": "What was he reading?",
+        "answer": "A magazine."
+      },
+      {
+        "q": "Who was with him?",
+        "answer": "His wife."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A2_G105",
+      "pattern": "Past Continuous: I was waiting. They were sleeping. Negative: wasn't/weren't. Question: Was he ...? Were you ...?",
+      "explanation_uz": "Past Continuous o'tgan paytda davom etayotgan harakat: I was waiting at the station at eight. They were sleeping. Shakl: was/were + fe'l-ing. Inkor: I wasn't listening. They weren't working. Savol: What were you doing? Was she travelling? I/he/she/it - was; you/we/they - were.",
+      "forms": {
+        "positive": "I was waiting at eight. They were sleeping.",
+        "negative": "I wasn't sleeping. We weren't travelling.",
+        "question": "What were you doing? Was he working?"
+      },
+      "examples": [
+        {
+          "en": "I was waiting for the train at eight.",
+          "uz": "Soat sakkizda poyezdni kutayotgan edim."
+        },
+        {
+          "en": "They weren't sleeping.",
+          "uz": "Ular uxlamayotgan edi."
+        },
+        {
+          "en": "What were you doing?",
+          "uz": "Nima qilayotgan edingiz?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I was wait.",
+          "correct": "I was waiting.",
+          "note_uz": "was + -ing."
+        },
+        {
+          "incorrect": "They was sleeping.",
+          "correct": "They were sleeping.",
+          "note_uz": "they - were."
+        },
+        {
+          "incorrect": "What you were doing?",
+          "correct": "What were you doing?",
+          "note_uz": "Savol tartibi."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "waiting / I / was / train / for / the",
+          "answer": "I was waiting for the train."
+        },
+        {
+          "prompt": "were / what / doing / you",
+          "answer": "What were you doing?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: What were you doing at six? B: I was driving home. A: Was it raining? B: Yes, it was raining heavily. A: Weren't you afraid? B: No, I wasn't. I was listening to music.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A2_audio_p03.zip",
+      "file": "A2_U14_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "At six?",
+        "options": [
+          "Eating",
+          "Driving home",
+          "Sleeping",
+          "Working"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "driving."
+      },
+      {
+        "q": "Weather?",
+        "options": [
+          "Windy",
+          "Snowing",
+          "Raining",
+          "Sunny"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "raining."
+      },
+      {
+        "q": "Afraid?",
+        "options": [
+          "Very",
+          "A bit",
+          "Yes",
+          "No"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "no."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "I was waiting for the train at eight.",
+        "uz": "Soat sakkizda poyezdni kutayotgan edim."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Where were you at eight o'clock, sir?",
+      "I was waiting.",
+      "They were sleeping."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "Where was Joe at eight?",
+        "model_answer": "At the station."
+      },
+      {
+        "q": "What was he reading?",
+        "model_answer": "A magazine."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: say what you were doing at a certain time"
+  },
+  "reading": {
+    "title": "A Long Journey",
+    "text_en": "Last Friday I was travelling to Samarkand by train. It was raining, and many passengers were sleeping. I was reading a book and listening to music. A man was selling tea in the aisle. Nobody was talking, and the journey was very peaceful. Outside the window I could see green fields and small villages, and the rain was getting lighter. Around noon the sun came out, and some passengers woke up and looked outside. I was feeling relaxed, and I wasn't thinking about anything at all.",
+    "text_uz": "O'tgan juma Samarqandga poyezdda ketayotgan edim. Yomg'ir yog'ayotgan edi va ko'p yo'lovchilar uxlayotgan edi. Men kitob o'qib, musiqa tinglayotgan edim. Bir kishi yo'lakda choy sotayotgan edi. Hech kim gaplashmayotgan edi va safar juda tinch o'tdi. Deraza tashqarisida yashil dalalar va kichik qishloqlar ko'rinardi, yomg'ir esa yengillashayotgan edi. Tush payti quyosh chiqdi va ba'zi yo'lovchilar uyg'onib, tashqariga qarashdi. Men o'zimni bemalol his qilardim va umuman hech narsa haqida o'ylamayotgan edim.",
+    "key_vocabulary": [
+      "passengers",
+      "aisle",
+      "peaceful"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A long journey."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Where was he going?",
+        "answer": "To Samarkand."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What was the man selling?",
+        "answer": "Tea."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A2_reading_v2_p06.zip",
+      "file": "A2_U14_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write what you and people around you were doing yesterday at 8 pm (6 sentences).",
+    "model_answer": "At eight I was watching TV. My mother was cooking dinner. My father was reading a newspaper. My brother was doing homework. It was raining. Nobody was sleeping.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "I was wait.",
+      "They was sleeping."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A2_U14_L01_MC1",
+        "q": "I ___ waiting for the train.",
+        "options": [
+          "did",
+          "was",
+          "am",
+          "were"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "was."
+      },
+      {
+        "id": "A2_U14_L01_MC2",
+        "q": "They ___ sleeping.",
+        "options": [
+          "are",
+          "was",
+          "were",
+          "did"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "were."
+      },
+      {
+        "id": "A2_U14_L01_MC3",
+        "q": "___ it raining?",
+        "options": [
+          "Did",
+          "Is",
+          "Were",
+          "Was"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Was."
+      },
+      {
+        "id": "A2_U14_L01_MC4",
+        "q": "We ___ talking.",
+        "options": [
+          "weren't",
+          "wasn't",
+          "didn't",
+          "aren't"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "weren't."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A2_U14_L01_FB1",
+        "sentence": "I ____ reading.",
+        "answer": "was",
+        "explanation_uz": "was."
+      },
+      {
+        "id": "A2_U14_L01_FB2",
+        "sentence": "They ____ sleeping.",
+        "answer": "were",
+        "explanation_uz": "were."
+      },
+      {
+        "id": "A2_U14_L01_FB3",
+        "sentence": "What ____ you doing?",
+        "answer": "were",
+        "explanation_uz": "were."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A2_U14_L01_SB1",
+        "words": [
+          "I",
+          "was",
+          "waiting",
+          "for",
+          "the",
+          "train",
+          "."
+        ],
+        "answer": "I was waiting for the train.",
+        "explanation_uz": "was + -ing"
+      },
+      {
+        "id": "A2_U14_L01_SB2",
+        "words": [
+          "What",
+          "were",
+          "you",
+          "doing",
+          "?"
+        ],
+        "answer": "What were you doing?",
+        "explanation_uz": "What were you + -ing"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A2_U14_L01_TR1",
+        "direction": "en-uz",
+        "source": "It was raining.",
+        "answer": "Yomg'ir yog'ayotgan edi."
+      },
+      {
+        "id": "A2_U14_L01_TR2",
+        "direction": "uz-en",
+        "source": "Biz gaplashayotgan edik.",
+        "answer": "We were talking."
+      }
+    ],
+    "listening_task": {
+      "id": "A2_U14_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "A2_U14_L01_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "A2_U14_L01_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "At eight I was watching TV."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A2_U14_L01_RP1",
+      "scenario": "Alibi",
+      "ai_role": "Officer",
+      "learner_role": "You",
+      "goal": "Say what you were doing",
+      "useful_expressions": [
+        "I was ...-ing",
+        "We were ...-ing",
+        "I wasn't ...-ing"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "gave 3 actions",
+        "used was/were"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A2_U14_L01_RP2",
+      "scenario": "Chat",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Ask what they were doing",
+      "useful_expressions": [
+        "What were you doing at ...?",
+        "Were you ...?",
+        "I was ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 2 questions",
+        "answered"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "wait",
+      "travel",
+      "queue",
+      "platform",
+      "station",
+      "luggage",
+      "sleep",
+      "read",
+      "listen",
+      "talk",
+      "rain",
+      "journey"
+    ],
+    "main_grammar": "Past Continuous affirmative, negative and questions.",
+    "useful_expressions": [
+      "I was waiting.",
+      "They were sleeping.",
+      "What were you doing?"
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

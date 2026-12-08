@@ -1,0 +1,717 @@
+{
+  "lesson_id": "A1_U01_L01",
+  "level": "A1",
+  "unit_id": "A1_U01",
+  "lesson_number": 1,
+  "title_en": "Hello! Greetings and Goodbyes",
+  "title_uz": "Salom! Salomlashish va xayrlashish",
+  "duration_minutes": 12,
+  "topic": "Greetings",
+  "learning_objectives": [
+    {
+      "en": "Greet people at different times of day",
+      "uz": "Kunning turli vaqtlarida odamlar bilan salomlashish"
+    },
+    {
+      "en": "Ask and answer 'How are you?'",
+      "uz": "'How are you?' savoliga so'rash va javob berish"
+    },
+    {
+      "en": "Say goodbye politely",
+      "uz": "Xushmuomalalik bilan xayrlashish"
+    }
+  ],
+  "prerequisites": [
+    "None - this is the first lesson"
+  ],
+  "communication_outcome": "You can greet someone, ask how they are, and say goodbye.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U01_L01_V01",
+      "en": "hello",
+      "ipa": "/həˈləʊ/",
+      "pronunciation_uz": "xelou",
+      "uz": "salom",
+      "part_of_speech": "interjection",
+      "level": "A1",
+      "topic": "Greetings",
+      "example_en": "Hello! Nice day today.",
+      "example_uz": "Salom! Bugun yaxshi kun.",
+      "collocations": "say hello",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L01_V02",
+      "en": "hi",
+      "ipa": "/haɪ/",
+      "pronunciation_uz": "hay",
+      "uz": "salom (norasmiy)",
+      "part_of_speech": "interjection",
+      "level": "A1",
+      "topic": "Greetings",
+      "example_en": "Hi, Tom! How are you?",
+      "example_uz": "Salom, Tom! Ahvolingiz qalay?",
+      "collocations": "say hi",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L01_V03",
+      "en": "good morning",
+      "ipa": "/ˌɡʊd ˈmɔːnɪŋ/",
+      "pronunciation_uz": "gud morning",
+      "uz": "xayrli tong",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Greetings",
+      "example_en": "Good morning, Mrs Brown.",
+      "example_uz": "Xayrli tong, Braun xonim.",
+      "collocations": "until about 12:00",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L01_V04",
+      "en": "good afternoon",
+      "ipa": "/ˌɡʊd ˌɑːftəˈnuːn/",
+      "pronunciation_uz": "gud aftenun",
+      "uz": "xayrli kun",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Greetings",
+      "example_en": "Good afternoon, everyone.",
+      "example_uz": "Xayrli kun, hammaga.",
+      "collocations": "from 12:00 to 18:00",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L01_V05",
+      "en": "good evening",
+      "ipa": "/ˌɡʊd ˈiːvnɪŋ/",
+      "pronunciation_uz": "gud ivning",
+      "uz": "xayrli kech",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Greetings",
+      "example_en": "Good evening, Mr Khan.",
+      "example_uz": "Xayrli kech, Xon janob.",
+      "collocations": "after about 18:00",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L01_V06",
+      "en": "goodbye",
+      "ipa": "/ˌɡʊdˈbaɪ/",
+      "pronunciation_uz": "gudbay",
+      "uz": "xayr, ko'rishguncha",
+      "part_of_speech": "interjection",
+      "level": "A1",
+      "topic": "Greetings",
+      "example_en": "Goodbye! See you soon.",
+      "example_uz": "Xayr! Tez ko'rishamiz.",
+      "collocations": "say goodbye",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L01_V07",
+      "en": "see you",
+      "ipa": "/ˈsiː juː/",
+      "pronunciation_uz": "si yu",
+      "uz": "ko'rishguncha",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Greetings",
+      "example_en": "See you tomorrow!",
+      "example_uz": "Ertaga ko'rishamiz!",
+      "collocations": "see you later / tomorrow",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L01_V08",
+      "en": "thank you",
+      "ipa": "/ˈθæŋk juː/",
+      "pronunciation_uz": "senk yu",
+      "uz": "rahmat",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Greetings",
+      "example_en": "Thank you very much.",
+      "example_uz": "Katta rahmat.",
+      "collocations": "thank you very much",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L01_V09",
+      "en": "please",
+      "ipa": "/pliːz/",
+      "pronunciation_uz": "pliz",
+      "uz": "iltimos",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Greetings",
+      "example_en": "Sit down, please.",
+      "example_uz": "Iltimos, o'tiring.",
+      "collocations": "yes, please",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L01_V10",
+      "en": "fine",
+      "ipa": "/faɪn/",
+      "pronunciation_uz": "fayn",
+      "uz": "yaxshi (ahvol)",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Greetings",
+      "example_en": "I'm fine, thank you.",
+      "example_uz": "Men yaxshiman, rahmat.",
+      "collocations": "I'm fine",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two colleagues meet at the office in the morning.",
+    "context_uz": "Ikki hamkasb ertalab ofisda uchrashadi.",
+    "speakers": [
+      {
+        "name": "Anna",
+        "role": "colleague"
+      },
+      {
+        "name": "Ben",
+        "role": "colleague"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Anna",
+        "en": "Good morning, Ben!",
+        "uz": "Xayrli tong, Ben!"
+      },
+      {
+        "line": 2,
+        "speaker": "Ben",
+        "en": "Good morning, Anna. How are you?",
+        "uz": "Xayrli tong, Anna. Ahvolingiz qalay?"
+      },
+      {
+        "line": 3,
+        "speaker": "Anna",
+        "en": "I'm fine, thank you. And you?",
+        "uz": "Men yaxshiman, rahmat. O'zingiz-chi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Ben",
+        "en": "I'm fine, thanks.",
+        "uz": "Men ham yaxshiman, rahmat."
+      },
+      {
+        "line": 5,
+        "speaker": "Anna",
+        "en": "Great. See you at lunch!",
+        "uz": "Ajoyib. Tushlikda ko'rishamiz!"
+      },
+      {
+        "line": 6,
+        "speaker": "Ben",
+        "en": "Yes, see you! Goodbye.",
+        "uz": "Ha, ko'rishguncha! Xayr."
+      }
+    ],
+    "key_expressions": [
+      "Good morning",
+      "How are you?",
+      "I'm fine, thank you.",
+      "And you?",
+      "See you at lunch"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What time of day is it?",
+        "answer": "Morning."
+      },
+      {
+        "q": "How is Anna?",
+        "answer": "She is fine."
+      },
+      {
+        "q": "When do they see each other again?",
+        "answer": "At lunch."
+      }
+    ],
+    "shadowing_task": "Listen to the dialogue three times. Repeat each line after the speaker, copying rhythm and intonation. Then play Anna and read Ben's lines aloud."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G001",
+      "pattern": "Greeting + (name). How are you? - I'm fine, thank you.",
+      "explanation_uz": "Bu darsda grammatika qoidasi emas, tayyor iboralarni o'rganasiz. 'I'm' = 'I am' (men ...man). 'How are you?' - ahvol so'rash. Javobda 'I'm fine, thank you. And you?' deyiladi. Inglizchada kun vaqtiga qarab salom o'zgaradi: morning, afternoon, evening.",
+      "forms": {
+        "question": "How are you?",
+        "answer": "I'm fine, thank you.",
+        "return_question": "And you?"
+      },
+      "examples": [
+        {
+          "en": "Good afternoon, Sara.",
+          "uz": "Xayrli kun, Sara."
+        },
+        {
+          "en": "How are you?",
+          "uz": "Ahvolingiz qalay?"
+        },
+        {
+          "en": "I'm fine, thank you.",
+          "uz": "Men yaxshiman, rahmat."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Good night! (at 7 pm greeting)",
+          "correct": "Good evening!",
+          "note_uz": "'Good night' faqat uxlashdan oldin xayrlashganda aytiladi, salomlashishda emas."
+        },
+        {
+          "incorrect": "I fine.",
+          "correct": "I'm fine.",
+          "note_uz": "Inglizchada 'I am' (I'm) tushirib qoldirilmaydi; o'zbekchada 'man' qo'shimchasi bor, inglizchada alohida so'z kerak."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Choose the greeting at 9 am: Good morning / Good evening",
+          "answer": "Good morning"
+        },
+        {
+          "prompt": "Answer: How are you?",
+          "answer": "I'm fine, thank you."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Mia",
+        "accent": "British"
+      },
+      {
+        "name": "Tom",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Mia: Hello, Tom! Tom: Hi, Mia. Good afternoon. How are you? Mia: I'm fine, thank you. And you? Tom: I'm fine, thanks. Mia: I have a class now. Goodbye! Tom: Goodbye, Mia. See you tomorrow!",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U01_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What time of day is it?",
+        "options": [
+          "Night",
+          "Afternoon",
+          "Morning",
+          "Evening"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Tom 'Good afternoon' deydi."
+      },
+      {
+        "q": "How is Mia?",
+        "options": [
+          "She is late",
+          "She is tired",
+          "She is fine",
+          "She is sad"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Mia: 'I'm fine, thank you.'"
+      },
+      {
+        "q": "When do they meet again?",
+        "options": [
+          "Today",
+          "On Monday",
+          "Tonight",
+          "Tomorrow"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Tom: 'See you tomorrow!'"
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "I have a class now",
+        "uz": "Menda hozir dars bor"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Hello!",
+      "Good morning.",
+      "How are you?",
+      "I'm fine, thank you.",
+      "See you tomorrow."
+    ],
+    "pronunciation_focus": "'th' in 'thank' is /θ/: put your tongue lightly between your teeth. It is not 't' or 's'.",
+    "question_answer": [
+      {
+        "q": "How are you?",
+        "model_answer": "I'm fine, thank you."
+      },
+      {
+        "q": "Good evening! How are you?",
+        "model_answer": "Good evening. I'm fine, thanks. And you?"
+      }
+    ],
+    "sentence_construction": [
+      "Make a greeting for 8 am.",
+      "Make a greeting for 7 pm."
+    ],
+    "short_monologue": "Say 3 sentences: greet a person, ask how they are, say goodbye. Example: Good morning! How are you? Goodbye!",
+    "ai_tutor_conversation": "Practise greetings with the AI tutor: it greets you at a random time of day; you answer correctly and ask 'And you?'."
+  },
+  "reading": {
+    "title": "Greetings Around the Day",
+    "text_en": "In English, we say 'Good morning' before 12 o'clock. We say 'Good afternoon' after 12 o'clock. We say 'Good evening' in the evening. When we meet a friend, we can say 'Hi' or 'Hello'. We say 'Goodbye' or 'See you' when we leave.",
+    "text_uz": "Inglizchada soat 12 gacha 'Good morning' deymiz. 12 dan keyin 'Good afternoon' deymiz. Kechqurun 'Good evening' deymiz. Do'stimiz bilan uchrashganda 'Hi' yoki 'Hello' deyish mumkin. Ketayotganda 'Goodbye' yoki 'See you' deymiz.",
+    "key_vocabulary": [
+      "before",
+      "after",
+      "meet",
+      "leave"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Greetings at different times of day."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "When do we say 'Good morning'?",
+        "answer": "Before 12 o'clock."
+      },
+      {
+        "q": "What can we say when we leave?",
+        "answer": "Goodbye or See you."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Is 'Hi' good for a friend?",
+        "answer": "Yes, it is informal."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U01_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "O'zingiz uchun 3 ta qisqa jumla yozing: ertalab salom bering, ahvol so'rang, xayrlashing.",
+    "model_answer": "Good morning, Sam! How are you? Goodbye!",
+    "assessment_criteria": [
+      "Correct greeting for time of day",
+      "Capital letters and punctuation",
+      "3 sentences"
+    ],
+    "common_mistakes": [
+      "Writing 'good morning' without a capital letter at the start of a sentence",
+      "Forgetting the question mark"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U01_L01_MC1",
+        "q": "At 8 am you say:",
+        "options": [
+          "Good evening",
+          "Good morning",
+          "Good afternoon",
+          "Goodbye"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Ertalab 'Good morning' aytiladi."
+      },
+      {
+        "id": "A1_U01_L01_MC2",
+        "q": "'How are you?' - best answer:",
+        "options": [
+          "Good morning.",
+          "See you.",
+          "I'm fine, thank you.",
+          "Please."
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Ahvol so'ralganda 'I'm fine' deb javob beriladi."
+      },
+      {
+        "id": "A1_U01_L01_MC3",
+        "q": "You leave a friend. You say:",
+        "options": [
+          "How are you",
+          "Hello",
+          "Good morning",
+          "See you"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Ketayotganda 'See you' aytiladi."
+      },
+      {
+        "id": "A1_U01_L01_MC4",
+        "q": "'Rahmat' in English is:",
+        "options": [
+          "Thank you",
+          "Please",
+          "Fine",
+          "Hi"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Rahmat = Thank you."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U01_L01_FB1",
+        "sentence": "Good ____, Mr Lee! (8 am)",
+        "answer": "morning",
+        "explanation_uz": "Ertalab 'morning' ishlatiladi."
+      },
+      {
+        "id": "A1_U01_L01_FB2",
+        "sentence": "How ____ you?",
+        "answer": "are",
+        "explanation_uz": "'How are you?' - ahvol so'rash."
+      },
+      {
+        "id": "A1_U01_L01_FB3",
+        "sentence": "I'm ____, thank you.",
+        "answer": "fine",
+        "explanation_uz": "'fine' - yaxshi (ahvol)."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U01_L01_SB1",
+        "words": [
+          "you",
+          "How",
+          "are",
+          "?"
+        ],
+        "answer": "How are you?",
+        "explanation_uz": "Savol 'How are you?' tartibida."
+      },
+      {
+        "id": "A1_U01_L01_SB2",
+        "words": [
+          "fine",
+          "I'm",
+          "thank",
+          "you"
+        ],
+        "answer": "I'm fine thank you",
+        "explanation_uz": "Javob: I'm fine, thank you."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U01_L01_TR1",
+        "direction": "en-uz",
+        "source": "Good evening!",
+        "answer": "Xayrli kech!"
+      },
+      {
+        "id": "A1_U01_L01_TR2",
+        "direction": "uz-en",
+        "source": "Rahmat.",
+        "answer": "Thank you."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U01_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Dialogni tinglang va Mia va Tom qachon yana ko'rishishini toping."
+    },
+    "speaking_task": {
+      "id": "A1_U01_L01_ST1",
+      "instruction_uz": "'How are you?' savoliga 3 xil javob bering (masalan: I'm fine. / I'm good. / I'm OK.) va ovoz chiqarib ayting."
+    },
+    "writing_task": {
+      "id": "A1_U01_L01_WT1",
+      "instruction_uz": "Do'stingizga 2 jumlali salom yozing.",
+      "model_answer": "Hi, Ali! How are you?"
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U01_L01_RP1",
+      "scenario": "Meeting a teacher in the morning",
+      "ai_role": "Teacher",
+      "learner_role": "Student",
+      "goal": "Greet and ask how the teacher is",
+      "useful_expressions": [
+        "Good morning",
+        "How are you?",
+        "I'm fine, thank you"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Uses correct greeting",
+        "Asks 'How are you?'",
+        "Says goodbye"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U01_L01_RP2",
+      "scenario": "Saying goodbye to a friend in the evening",
+      "ai_role": "Friend",
+      "learner_role": "Friend",
+      "goal": "Greet and say goodbye in the evening",
+      "useful_expressions": [
+        "Good evening",
+        "See you tomorrow",
+        "Goodbye"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Uses 'Good evening'",
+        "Uses a goodbye phrase"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "hello",
+      "hi",
+      "good morning",
+      "good afternoon",
+      "good evening",
+      "goodbye",
+      "see you",
+      "thank you",
+      "please",
+      "fine"
+    ],
+    "main_grammar": "I'm fine. / How are you?",
+    "useful_expressions": [
+      "Good morning",
+      "How are you?",
+      "I'm fine, thank you",
+      "See you"
+    ],
+    "checklist": [
+      "I can greet at 3 times of day",
+      "I can ask and answer 'How are you?'",
+      "I can say goodbye"
+    ]
+  },
+  "homework": [
+    "Greet 3 people today in English (or aloud to yourself).",
+    "Write the 10 words in sentences."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

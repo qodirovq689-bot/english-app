@@ -1,0 +1,750 @@
+{
+  "lesson_id": "B1_U02_L01",
+  "level": "B1",
+  "unit_id": "B1_U02",
+  "lesson_number": 1,
+  "title_en": "Have You Ever...?",
+  "title_uz": "Hech ... qilganmisiz?",
+  "duration_minutes": 12,
+  "topic": "Have you ever...? Asking about experiences",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: have you ever...? asking about experiences",
+      "uz": "Grammatikani qo'llash: have you ever...? asking about experiences"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B1_U01_L08"
+  ],
+  "communication_outcome": "You can talk and write about: have you ever...? asking about experiences.",
+  "vocabulary": [
+    {
+      "vocab_id": "B1_U02_L01_V01",
+      "en": "experience",
+      "ipa": "/ɪkˈspɪəriəns/",
+      "pronunciation_uz": "ikspiriens",
+      "uz": "tajriba",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Have you ever...? Asking about experiences",
+      "example_en": "It was a new experience.",
+      "example_uz": "Bu yangi tajriba edi.",
+      "collocations": "a unique experience",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U02_L01_V02",
+      "en": "try",
+      "ipa": "/traɪ/",
+      "pronunciation_uz": "tray",
+      "uz": "sinab ko'rmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Have you ever...? Asking about experiences",
+      "example_en": "I have tried Thai food.",
+      "example_uz": "Men tailand taomini sinab ko'rganman.",
+      "collocations": "try something new",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U02_L01_V03",
+      "en": "adventure",
+      "ipa": "/ədˈventʃə/",
+      "pronunciation_uz": "advenche",
+      "uz": "sarguzasht",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Have you ever...? Asking about experiences",
+      "example_en": "We had a great adventure.",
+      "example_uz": "Biz ajoyib sarguzasht qildik.",
+      "collocations": "go on an adventure",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U02_L01_V04",
+      "en": "brave",
+      "ipa": "/breɪv/",
+      "pronunciation_uz": "breyv",
+      "uz": "jasur",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Have you ever...? Asking about experiences",
+      "example_en": "You are very brave.",
+      "example_uz": "Siz juda jasursiz.",
+      "collocations": "a brave person",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U02_L01_V05",
+      "en": "scary",
+      "ipa": "/ˈskeəri/",
+      "pronunciation_uz": "skeari",
+      "uz": "qo'rqinchli",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Have you ever...? Asking about experiences",
+      "example_en": "It was a scary film.",
+      "example_uz": "Bu qo'rqinchli film edi.",
+      "collocations": "a scary moment",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U02_L01_V06",
+      "en": "ride",
+      "ipa": "/raɪd/",
+      "pronunciation_uz": "rayd",
+      "uz": "minmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Have you ever...? Asking about experiences",
+      "example_en": "I have ridden a camel.",
+      "example_uz": "Men tuyaga minganman.",
+      "collocations": "ride a bike",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U02_L01_V07",
+      "en": "swim",
+      "ipa": "/swɪm/",
+      "pronunciation_uz": "svim",
+      "uz": "suzmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Have you ever...? Asking about experiences",
+      "example_en": "I have swum in the sea.",
+      "example_uz": "Men dengizda suzganman.",
+      "collocations": "swim in the sea",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U02_L01_V08",
+      "en": "climb",
+      "ipa": "/klaɪm/",
+      "pronunciation_uz": "klaym",
+      "uz": "chiqmoq (toqqa)",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Have you ever...? Asking about experiences",
+      "example_en": "He has climbed a mountain.",
+      "example_uz": "U toqqa chiqqan.",
+      "collocations": "climb a mountain",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U02_L01_V09",
+      "en": "meet",
+      "ipa": "/miːt/",
+      "pronunciation_uz": "miit",
+      "uz": "uchrashmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Have you ever...? Asking about experiences",
+      "example_en": "I have met a famous actor.",
+      "example_uz": "Men mashhur aktyor bilan uchrashganman.",
+      "collocations": "meet someone",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U02_L01_V10",
+      "en": "exciting",
+      "ipa": "/ɪkˈsaɪtɪŋ/",
+      "pronunciation_uz": "iksayting",
+      "uz": "hayajonli",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Have you ever...? Asking about experiences",
+      "example_en": "It was an exciting trip.",
+      "example_uz": "Bu hayajonli sayohat edi.",
+      "collocations": "an exciting day",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U02_L01_V11",
+      "en": "fear",
+      "ipa": "/fɪə/",
+      "pronunciation_uz": "fie",
+      "uz": "qo'rquv",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Have you ever...? Asking about experiences",
+      "example_en": "I have a fear of heights.",
+      "example_uz": "Mening balandlik qo'rquvim bor.",
+      "collocations": "overcome a fear",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U02_L01_V12",
+      "en": "once",
+      "ipa": "/wʌns/",
+      "pronunciation_uz": "vans",
+      "uz": "bir marta",
+      "part_of_speech": "adverb",
+      "level": "B1",
+      "topic": "Have you ever...? Asking about experiences",
+      "example_en": "I have been there once.",
+      "example_uz": "Men u yerda bir marta bo'lganman.",
+      "collocations": "once or twice",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Friends at a café talk about the most unusual things they have done.",
+    "context_uz": "Do'stlar kafeda qilgan eng g'alati ishlari haqida gaplashadi.",
+    "speakers": [
+      {
+        "name": "Ali",
+        "role": "friend"
+      },
+      {
+        "name": "Kate",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Kate",
+        "en": "Ali, have you ever done anything really adventurous?",
+        "uz": "Ali, hech qachon haqiqatan sarguzashtli ish qilganmisiz?"
+      },
+      {
+        "line": 2,
+        "speaker": "Ali",
+        "en": "Yes, I have climbed a mountain in Kyrgyzstan. It was scary but exciting.",
+        "uz": "Ha, Qirg'izistonda toqqa chiqqanman. Qo'rqinchli, lekin hayajonli edi."
+      },
+      {
+        "line": 3,
+        "speaker": "Kate",
+        "en": "Wow! I have never done anything like that. I am afraid of heights.",
+        "uz": "Voy! Men hech qachon bunday ish qilmaganman. Balandlikdan qo'rqaman."
+      },
+      {
+        "line": 4,
+        "speaker": "Ali",
+        "en": "Have you ever tried swimming in the sea at night?",
+        "uz": "Hech tunda dengizda suzib ko'rganmisiz?"
+      },
+      {
+        "line": 5,
+        "speaker": "Kate",
+        "en": "No, never! But I have ridden a camel once.",
+        "uz": "Yo'q, hech qachon! Lekin bir marta tuyaga minganman."
+      },
+      {
+        "line": 6,
+        "speaker": "Ali",
+        "en": "That sounds fun. Maybe we should plan an adventure together.",
+        "uz": "Qiziq eshitiladi. Balki birga sarguzasht rejalashtirishimiz kerak."
+      }
+    ],
+    "key_expressions": [
+      "Have you ever done anything adventurous?",
+      "I have never done anything like that.",
+      "I have ridden a camel once."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What has Ali climbed?",
+        "answer": "A mountain."
+      },
+      {
+        "q": "What is Kate afraid of?",
+        "answer": "Heights."
+      },
+      {
+        "q": "What has Kate ridden?",
+        "answer": "A camel."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B1_G169",
+      "pattern": "Have you ever + past participle? / I have never + past participle",
+      "explanation_uz": "Hayotdagi tajribani so'rash: Have you ever eaten sushi? Javob: Yes, I have. / No, I haven't. / I have never tried it. Never = hech qachon (inkor ma'noli, haven't never emas). Ever faqat savol va inkor gaplarda.",
+      "forms": {
+        "positive": "I have ridden a horse.",
+        "negative": "I have never eaten sushi.",
+        "question": "Have you ever tried skydiving?"
+      },
+      "examples": [
+        {
+          "en": "Have you ever eaten sushi?",
+          "uz": "Hech sushi yeganmisiz?"
+        },
+        {
+          "en": "I have never ridden a horse.",
+          "uz": "Men hech qachon ot minmaganman."
+        },
+        {
+          "en": "Yes, I have. It was delicious.",
+          "uz": "Ha, yeganman. Mazali edi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I haven't never been there.",
+          "correct": "I have never been there.",
+          "note_uz": "never o'zi inkor."
+        },
+        {
+          "incorrect": "Did you ever try it?",
+          "correct": "Have you ever tried it?",
+          "note_uz": "tajriba: PP."
+        },
+        {
+          "incorrect": "Have you ever went there?",
+          "correct": "Have you ever gone there?",
+          "note_uz": "V3: gone."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "ever / have / you / sushi / eaten",
+          "answer": "Have you ever eaten sushi?"
+        },
+        {
+          "prompt": "never / I / skydived / have",
+          "answer": "I have never skydived."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Have you ever eaten sushi? B: No, I never have. A: Would you like to try it? B: Maybe. I have heard it is delicious but I am a little afraid of raw fish.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B1_audio_p01_a.zip",
+      "file": "B1_U02_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Eaten sushi?",
+        "options": [
+          "Once",
+          "Often",
+          "No",
+          "Yes"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "never."
+      },
+      {
+        "q": "Afraid of?",
+        "options": [
+          "Tea",
+          "Soup",
+          "Rice",
+          "Raw fish"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "raw fish."
+      },
+      {
+        "q": "Heard?",
+        "options": [
+          "Delicious",
+          "Bad",
+          "Hot",
+          "Cheap"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "delicious."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Have you ever eaten sushi?",
+        "uz": "Hech sushi yeganmisiz?"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Ali, have you ever done anything really adventurous?",
+      "Have you ever eaten sushi?",
+      "I have never ridden a horse."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What has Ali climbed?",
+        "model_answer": "A mountain."
+      },
+      {
+        "q": "What is Kate afraid of?",
+        "model_answer": "Heights."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: ask and answer about experiences"
+  },
+  "reading": {
+    "title": "Try Something New",
+    "text_en": "Many people say that new experiences make us stronger. Last year I decided to try three things I had never done before. I have taken a pottery class, I have joined a running club and I have cooked a meal for twenty people. Not everything was easy, but I have never felt so alive. Have you ever stepped out of your comfort zone? Since then I have met many interesting people who have helped me grow in confidence. I have also discovered that failure is not the end, because I have always learned something useful from it. This year I want to try something even more challenging, so I am thinking about learning to dive.",
+    "text_uz": "Ko'pchilik yangi tajribalar bizni kuchli qiladi, deydi. O'tgan yili ilgari hech qilmagan uchta ishni sinab ko'rishga qaror qildim. Kulolchilik darsiga yozildim, yugurish klubiga qo'shildim va yigirma kishiga ovqat pishirdim. Hammasi oson bo'lmadi, lekin hech qachon o'zimni bunchalik tirik his qilmaganman. Siz hech qulaylik zonasidan chiqqanmisiz? O'shandan beri ko'plab qiziqarli odamlar bilan tanishdim va ular o'zimga ishonchimni oshirishga yordam berdi. Shuningdek, mag'lubiyat oxiri emasligini angladim, chunki undan doim foydali narsa o'rganganman. Bu yil yanada qiyinroq narsani sinab ko'rmoqchiman, shuning uchun sho'ng'ishni o'rganish haqida o'ylayapman.",
+    "key_vocabulary": [
+      "pottery",
+      "comfort zone",
+      "alive"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Try Something New"
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Three.",
+        "answer": "Pottery, running, cooking."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Twenty people.",
+        "answer": "Alive."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B1_reading_v2_p01.zip",
+      "file": "B1_U02_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 8 sentences about experiences you have and have not had. Use ever and never.",
+    "model_answer": "I have never ridden a horse. I have eaten many kinds of food. I have met a famous singer once. I have never been to the mountains. Have you ever seen snow? I have seen it twice. I have never felt scared in a plane. I want to try new things.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "I haven't never been there.",
+      "Did you ever try it?"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B1_U02_L01_MC1",
+        "q": "Have you ___ eaten sushi?",
+        "options": [
+          "ago",
+          "never",
+          "ever",
+          "yet"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "ever."
+      },
+      {
+        "id": "B1_U02_L01_MC2",
+        "q": "I have ___ ridden a horse.",
+        "options": [
+          "ever",
+          "ago",
+          "yet",
+          "never"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "never."
+      },
+      {
+        "id": "B1_U02_L01_MC3",
+        "q": "I ___ never been there.",
+        "options": [
+          "have",
+          "am",
+          "did",
+          "has"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "have."
+      },
+      {
+        "id": "B1_U02_L01_MC4",
+        "q": "She has ___ a mountain.",
+        "options": [
+          "climb",
+          "climbed",
+          "climbing",
+          "climbs"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "climbed."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B1_U02_L01_FB1",
+        "sentence": "Have you ____ tried it?",
+        "answer": "ever",
+        "explanation_uz": "ever."
+      },
+      {
+        "id": "B1_U02_L01_FB2",
+        "sentence": "I have ____ seen snow.",
+        "answer": "never",
+        "explanation_uz": "never."
+      },
+      {
+        "id": "B1_U02_L01_FB3",
+        "sentence": "He has ____ a camel.",
+        "answer": "ridden",
+        "explanation_uz": "ridden."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B1_U02_L01_SB1",
+        "words": [
+          "Have",
+          "you",
+          "ever",
+          "tried",
+          "sushi",
+          "?"
+        ],
+        "answer": "Have you ever tried sushi?",
+        "explanation_uz": "ever"
+      },
+      {
+        "id": "B1_U02_L01_SB2",
+        "words": [
+          "I",
+          "have",
+          "never",
+          "climbed",
+          "a",
+          "mountain",
+          "."
+        ],
+        "answer": "I have never climbed a mountain.",
+        "explanation_uz": "never"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B1_U02_L01_TR1",
+        "direction": "en-uz",
+        "source": "I have never done that.",
+        "answer": "Men hech qachon buni qilmaganman."
+      },
+      {
+        "id": "B1_U02_L01_TR2",
+        "direction": "uz-en",
+        "source": "Hech tuyaga minganmisiz?",
+        "answer": "Have you ever ridden a camel?"
+      }
+    ],
+    "listening_task": {
+      "id": "B1_U02_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B1_U02_L01_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B1_U02_L01_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "I have never ridden a horse."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B1_U02_L01_RP1",
+      "scenario": "Café",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Ask about experiences",
+      "useful_expressions": [
+        "Have you ever ...?",
+        "I have never ...",
+        "I have ... once."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 3 questions",
+        "used never"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B1_U02_L01_RP2",
+      "scenario": "Club",
+      "ai_role": "New member",
+      "learner_role": "You",
+      "goal": "Share adventures",
+      "useful_expressions": [
+        "I have climbed ...",
+        "It was ...",
+        "I would like to ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "named 3 experiences",
+        "described feelings"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "experience",
+      "try",
+      "adventure",
+      "brave",
+      "scary",
+      "ride",
+      "swim",
+      "climb",
+      "meet",
+      "exciting",
+      "fear",
+      "once"
+    ],
+    "main_grammar": "Have you ever + V3?; I have never + V3.",
+    "useful_expressions": [
+      "Have you ever eaten sushi?",
+      "I have never ridden a horse.",
+      "I have climbed a mountain."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

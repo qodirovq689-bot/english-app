@@ -1,0 +1,720 @@
+{
+  "lesson_id": "A1_U15_L02",
+  "level": "A1",
+  "unit_id": "A1_U15",
+  "lesson_number": 2,
+  "title_en": "Which Bus Goes to the Centre?",
+  "title_uz": "Qaysi avtobus markazga boradi?",
+  "duration_minutes": 12,
+  "topic": "Public transport",
+  "learning_objectives": [
+    {
+      "en": "Ask about buses and trains",
+      "uz": "Avtobus va poyezd haqida so'rash"
+    },
+    {
+      "en": "Understand times and platforms",
+      "uz": "Vaqt va platformani tushunish"
+    },
+    {
+      "en": "Use What time ...? Which ...?",
+      "uz": "What time ...? Which ...? ishlatish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U15_L01"
+  ],
+  "communication_outcome": "You can ask simple questions about public transport.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U15_L02_V01",
+      "en": "ticket",
+      "ipa": "/ˈtɪkɪt/",
+      "pronunciation_uz": "tikit",
+      "uz": "chipta",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Public transport",
+      "example_en": "I need a ticket.",
+      "example_uz": "Menga chipta kerak.",
+      "collocations": "buy a ticket",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U15_L02_V02",
+      "en": "platform",
+      "ipa": "/ˈplætfɔːm/",
+      "pronunciation_uz": "pletfoom",
+      "uz": "platforma",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Public transport",
+      "example_en": "The train is at platform two.",
+      "example_uz": "Poyezd ikkinchi platformada.",
+      "collocations": "platform number",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U15_L02_V03",
+      "en": "timetable",
+      "ipa": "/ˈtaɪmteɪbl/",
+      "pronunciation_uz": "taymteybl",
+      "uz": "jadval",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Public transport",
+      "example_en": "Look at the timetable.",
+      "example_uz": "Jadvalga qarang.",
+      "collocations": "a bus timetable",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U15_L02_V04",
+      "en": "leave",
+      "ipa": "/liːv/",
+      "pronunciation_uz": "liiv",
+      "uz": "jo'namoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Public transport",
+      "example_en": "The bus leaves at nine.",
+      "example_uz": "Avtobus to'qqizda jo'naydi.",
+      "collocations": "leave home",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U15_L02_V05",
+      "en": "arrive",
+      "ipa": "/əˈraɪv/",
+      "pronunciation_uz": "erayv",
+      "uz": "yetib kelmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Public transport",
+      "example_en": "The train arrives at ten.",
+      "example_uz": "Poyezd o'nda yetib keladi.",
+      "collocations": "arrive late",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U15_L02_V06",
+      "en": "which",
+      "ipa": "/wɪtʃ/",
+      "pronunciation_uz": "vich",
+      "uz": "qaysi",
+      "part_of_speech": "pronoun",
+      "level": "A1",
+      "topic": "Public transport",
+      "example_en": "Which bus goes to the centre?",
+      "example_uz": "Qaysi avtobus markazga boradi?",
+      "collocations": "which one",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U15_L02_V07",
+      "en": "number",
+      "ipa": "/ˈnʌmbə/",
+      "pronunciation_uz": "nambe",
+      "uz": "raqam",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Public transport",
+      "example_en": "Take bus number five.",
+      "example_uz": "Beshinchi avtobusga o'ting.",
+      "collocations": "a phone number",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U15_L02_V08",
+      "en": "single",
+      "ipa": "/ˈsɪŋɡl/",
+      "pronunciation_uz": "singl",
+      "uz": "bir tomonga",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Public transport",
+      "example_en": "A single ticket, please.",
+      "example_uz": "Bir tomonga chipta, iltimos.",
+      "collocations": "a single ticket",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U15_L02_V09",
+      "en": "return",
+      "ipa": "/rɪˈtɜːn/",
+      "pronunciation_uz": "riteen",
+      "uz": "borib kelish",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Public transport",
+      "example_en": "A return ticket, please.",
+      "example_uz": "Borib kelish chiptasi, iltimos.",
+      "collocations": "return ticket",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U15_L02_V10",
+      "en": "late",
+      "ipa": "/leɪt/",
+      "pronunciation_uz": "leyt",
+      "uz": "kech",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Public transport",
+      "example_en": "The bus is late.",
+      "example_uz": "Avtobus kech qoldi.",
+      "collocations": "be late",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A man buys a ticket at the station.",
+    "context_uz": "Erkak vokzalda chipta olmoqda.",
+    "speakers": [
+      {
+        "name": "Man",
+        "role": "passenger"
+      },
+      {
+        "name": "Clerk",
+        "role": "ticket seller"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Man",
+        "en": "Good morning. A return ticket to Samarkand, please.",
+        "uz": "Xayrli tong. Samarqandga borib kelish chiptasi, iltimos."
+      },
+      {
+        "line": 2,
+        "speaker": "Clerk",
+        "en": "Here you are. That's ten dollars.",
+        "uz": "Marhamat. Bu o'n dollar."
+      },
+      {
+        "line": 3,
+        "speaker": "Man",
+        "en": "What time does the train leave?",
+        "uz": "Poyezd soat nechada jo'naydi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Clerk",
+        "en": "It leaves at nine fifteen from platform three.",
+        "uz": "U to'qqiz o'n beshda uchinchi platformadan jo'naydi."
+      },
+      {
+        "line": 5,
+        "speaker": "Man",
+        "en": "What time does it arrive?",
+        "uz": "U soat nechada yetib boradi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Clerk",
+        "en": "At twelve o'clock. Don't be late!",
+        "uz": "O'n ikkida. Kech qolmang!"
+      }
+    ],
+    "key_expressions": [
+      "A return ticket, please.",
+      "What time does the train leave?",
+      "Platform three."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What ticket does the man buy?",
+        "answer": "A return ticket to Samarkand."
+      },
+      {
+        "q": "What time does the train leave?",
+        "answer": "At nine fifteen."
+      },
+      {
+        "q": "Which platform?",
+        "answer": "Platform three."
+      }
+    ],
+    "shadowing_task": "Say: A return ticket, please."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G114",
+      "pattern": "What time does ... leave/arrive? Which bus/train ...? at + time, from + platform",
+      "explanation_uz": "Transport savollari: What time does the train leave? Which bus goes to the centre? Javob: It leaves at nine. It arrives at ten. Time bilan 'at': at nine o'clock. Joy bilan 'from/to': from platform two, to Samarkand. Chipta: a single / a return ticket. 'leave' - jo'namoq, 'arrive' - yetib kelmoq; ular 'does' bilan: does the train leave? (leaves emas).",
+      "forms": {
+        "positive": "The train leaves at nine.",
+        "negative": "The bus doesn't arrive at ten.",
+        "question": "What time does the train leave? Which bus goes there?"
+      },
+      "examples": [
+        {
+          "en": "What time does the bus leave?",
+          "uz": "Avtobus soat nechada jo'naydi?"
+        },
+        {
+          "en": "It arrives at ten.",
+          "uz": "U o'nda yetib keladi."
+        },
+        {
+          "en": "Which train goes to the city?",
+          "uz": "Qaysi poyezd shaharga boradi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "What time leaves the bus?",
+          "correct": "What time does the bus leave?",
+          "note_uz": "does kerak."
+        },
+        {
+          "incorrect": "The train leave at nine.",
+          "correct": "The train leaves at nine.",
+          "note_uz": "train - leaves."
+        },
+        {
+          "incorrect": "What time does it arrives?",
+          "correct": "What time does it arrive?",
+          "note_uz": "does + asosiy fe'l."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "what time / does / bus / leave",
+          "answer": "What time does the bus leave?"
+        },
+        {
+          "prompt": "which / bus / go / centre",
+          "answer": "Which bus goes to the centre?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Excuse me, which bus goes to the centre? B: Number five. A: What time does it leave? B: It leaves every ten minutes. A: Where is the bus stop? B: In front of the station.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U15_L02_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Which bus goes to the centre?",
+        "options": [
+          "Number nine",
+          "Number ten",
+          "Number five",
+          "Number two"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "number five."
+      },
+      {
+        "q": "How often does it leave?",
+        "options": [
+          "Once a day",
+          "Never",
+          "Every hour",
+          "Every ten minutes"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "every ten minutes."
+      },
+      {
+        "q": "Where is the bus stop?",
+        "options": [
+          "In front of the station",
+          "At the park",
+          "Near the school",
+          "Behind the bank"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "in front of the station."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "every ten minutes",
+        "uz": "har o'n daqiqada"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "A return ticket, please.",
+      "What time does it leave?",
+      "Which bus goes to the centre?",
+      "It arrives at ten.",
+      "Platform two."
+    ],
+    "pronunciation_focus": "'platform' - PLET-foom. 'ticket' - TI-kit. 'arrive' - e-RAYV.",
+    "question_answer": [
+      {
+        "q": "What time does the train leave?",
+        "model_answer": "At nine fifteen."
+      },
+      {
+        "q": "Which bus goes to the park?",
+        "model_answer": "Number three."
+      }
+    ],
+    "sentence_construction": [
+      "Buy a ticket in a role-play.",
+      "Ask 3 transport questions."
+    ],
+    "short_monologue": "Role-play: buy a ticket and ask times (8 lines).",
+    "ai_tutor_conversation": "The AI tutor is a ticket seller. Buy a ticket and ask the time."
+  },
+  "reading": {
+    "title": "At the Station",
+    "text_en": "Every morning many people wait at the station. The train to Samarkand leaves at nine fifteen from platform three. The bus to the centre is number five. It leaves every ten minutes. Tickets are cheap. A single ticket costs five dollars and a return ticket costs ten.",
+    "text_uz": "Har ertalab ko'p odam vokzalda kutadi. Samarqand poyezdi to'qqiz o'n beshda uchinchi platformadan jo'naydi. Markazga avtobus - beshinchi raqam. U har o'n daqiqada jo'naydi. Chiptalar arzon. Bir tomonga chipta besh dollar, borib kelish chiptasi esa o'n dollar.",
+    "key_vocabulary": [
+      "wait",
+      "cheap",
+      "costs"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A station in the morning."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Which bus goes to the centre?",
+        "answer": "Number five."
+      },
+      {
+        "q": "How much is a return ticket?",
+        "answer": "Ten dollars."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Are tickets expensive?",
+        "answer": "No, they are cheap."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U15_L02_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Vokzalda chipta olish dialogini yozing (8 qator).",
+    "model_answer": "A: A return ticket to the centre, please. B: Here you are. A: What time does the bus leave? B: At nine. A: Thank you. B: You're welcome.",
+    "assessment_criteria": [
+      "Dialogue is polite",
+      "Uses What time/Which"
+    ],
+    "common_mistakes": [
+      "What time leaves",
+      "The bus leave"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U15_L02_MC1",
+        "q": "What time ___ the bus leave?",
+        "options": [
+          "is",
+          "are",
+          "does",
+          "do"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "does."
+      },
+      {
+        "id": "A1_U15_L02_MC2",
+        "q": "It ___ at nine.",
+        "options": [
+          "is leave",
+          "leave",
+          "leaving",
+          "leaves"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "it leaves."
+      },
+      {
+        "id": "A1_U15_L02_MC3",
+        "q": "___ bus goes to the centre?",
+        "options": [
+          "Which",
+          "What time",
+          "How",
+          "Where do"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Which bus."
+      },
+      {
+        "id": "A1_U15_L02_MC4",
+        "q": "A ___ ticket, please.",
+        "options": [
+          "double",
+          "return",
+          "back",
+          "come"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "return ticket."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U15_L02_FB1",
+        "sentence": "What time ____ the train leave?",
+        "answer": "does",
+        "explanation_uz": "does."
+      },
+      {
+        "id": "A1_U15_L02_FB2",
+        "sentence": "It ____ at ten.",
+        "answer": "arrives",
+        "explanation_uz": "it arrives."
+      },
+      {
+        "id": "A1_U15_L02_FB3",
+        "sentence": "____ bus goes there?",
+        "answer": "Which",
+        "explanation_uz": "Which."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U15_L02_SB1",
+        "words": [
+          "What",
+          "time",
+          "does",
+          "it",
+          "leave",
+          "?"
+        ],
+        "answer": "What time does it leave?",
+        "explanation_uz": "What time does it leave?"
+      },
+      {
+        "id": "A1_U15_L02_SB2",
+        "words": [
+          "A",
+          "return",
+          "ticket",
+          "please",
+          "."
+        ],
+        "answer": "A return ticket please.",
+        "explanation_uz": "A return ticket."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U15_L02_TR1",
+        "direction": "en-uz",
+        "source": "What time does the train leave?",
+        "answer": "Poyezd soat nechada jo'naydi?"
+      },
+      {
+        "id": "A1_U15_L02_TR2",
+        "direction": "uz-en",
+        "source": "Qaysi avtobus markazga boradi?",
+        "answer": "Which bus goes to the centre?"
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U15_L02_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va vaqt va raqamni toping."
+    },
+    "speaking_task": {
+      "id": "A1_U15_L02_ST1",
+      "instruction_uz": "Chipta oling va vaqt so'rang."
+    },
+    "writing_task": {
+      "id": "A1_U15_L02_WT1",
+      "instruction_uz": "Chipta olish dialogini yozing.",
+      "model_answer": "A: A return ticket, please. B: Here you are. A: What time does it leave?"
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U15_L02_RP1",
+      "scenario": "Ticket",
+      "ai_role": "Ticket seller",
+      "learner_role": "You",
+      "goal": "Buy a ticket",
+      "useful_expressions": [
+        "A return ticket, please.",
+        "What time does it leave?",
+        "Which platform?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "bought ticket",
+        "asked time"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U15_L02_RP2",
+      "scenario": "Bus stop",
+      "ai_role": "Local",
+      "learner_role": "You",
+      "goal": "Ask which bus",
+      "useful_expressions": [
+        "Which bus goes to ...?",
+        "What time ...?",
+        "Thank you."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 2 questions",
+        "polite"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "ticket",
+      "platform",
+      "timetable",
+      "leave",
+      "arrive",
+      "which",
+      "number",
+      "single",
+      "return",
+      "late"
+    ],
+    "main_grammar": "What time does ... leave/arrive? Which bus ...? single/return ticket.",
+    "useful_expressions": [
+      "What time does it leave?",
+      "Which bus goes to the centre?",
+      "A return ticket, please."
+    ],
+    "checklist": [
+      "I can buy a ticket",
+      "I can ask times",
+      "I can ask which bus/train"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Look at a real timetable.",
+    "Practise the role-play."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

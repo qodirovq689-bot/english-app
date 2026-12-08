@@ -1,0 +1,732 @@
+{
+  "lesson_id": "A1_U10_L07",
+  "level": "A1",
+  "unit_id": "A1_U10",
+  "lesson_number": 7,
+  "title_en": "Half Price!",
+  "title_uz": "Yarim narxda!",
+  "duration_minutes": 12,
+  "topic": "Sales and discounts",
+  "learning_objectives": [
+    {
+      "en": "Understand sales signs",
+      "uz": "Chegirma e'lonlarini tushunish"
+    },
+    {
+      "en": "Say percent and half price",
+      "uz": "Foiz va yarim narxni aytish"
+    },
+    {
+      "en": "Ask for the total altogether",
+      "uz": "Umumiy summani so'rash"
+    }
+  ],
+  "prerequisites": [
+    "A1_U10_L06"
+  ],
+  "communication_outcome": "You can understand sale signs and ask for the total.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U10_L07_V01",
+      "en": "sale",
+      "ipa": "/seɪl/",
+      "pronunciation_uz": "seyl",
+      "uz": "chegirmali savdo",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Sales and discounts",
+      "example_en": "There is a sale today.",
+      "example_uz": "Bugun chegirmali savdo bor.",
+      "collocations": "on sale",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L07_V02",
+      "en": "discount",
+      "ipa": "/ˈdɪskaʊnt/",
+      "pronunciation_uz": "diskaunt",
+      "uz": "chegirma",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Sales and discounts",
+      "example_en": "There is a ten percent discount.",
+      "example_uz": "O'n foiz chegirma bor.",
+      "collocations": "a big discount",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L07_V03",
+      "en": "percent",
+      "ipa": "/pəˈsent/",
+      "pronunciation_uz": "persent",
+      "uz": "foiz",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Sales and discounts",
+      "example_en": "It is twenty percent off.",
+      "example_uz": "Yigirma foiz arzon.",
+      "collocations": "ten percent",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L07_V04",
+      "en": "half price",
+      "ipa": "/hɑːf praɪs/",
+      "pronunciation_uz": "haaf prays",
+      "uz": "yarim narx",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Sales and discounts",
+      "example_en": "The shoes are half price.",
+      "example_uz": "Poyabzal yarim narxda.",
+      "collocations": "at half price",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L07_V05",
+      "en": "off",
+      "ipa": "/ɒf/",
+      "pronunciation_uz": "of",
+      "uz": "(narxdan) arzon",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Sales and discounts",
+      "example_en": "Fifty percent off!",
+      "example_uz": "Ellik foiz chegirma!",
+      "collocations": "ten dollars off",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L07_V06",
+      "en": "free",
+      "ipa": "/friː/",
+      "pronunciation_uz": "frii",
+      "uz": "bepul",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Sales and discounts",
+      "example_en": "The bag is free.",
+      "example_uz": "Sumka bepul.",
+      "collocations": "free delivery",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L07_V07",
+      "en": "altogether",
+      "ipa": "/ˌɔːltəˈɡeðə/",
+      "pronunciation_uz": "oltegeze",
+      "uz": "hammasi bo'lib",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Sales and discounts",
+      "example_en": "How much is it altogether?",
+      "example_uz": "Hammasi bo'lib qancha?",
+      "collocations": "pay altogether",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L07_V08",
+      "en": "bargain",
+      "ipa": "/ˈbɑːɡɪn/",
+      "pronunciation_uz": "baagin",
+      "uz": "foydali xarid, arzon narx",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Sales and discounts",
+      "example_en": "This is a bargain!",
+      "example_uz": "Bu juda arzon!",
+      "collocations": "a real bargain",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L07_V09",
+      "en": "original",
+      "ipa": "/əˈrɪdʒənl/",
+      "pronunciation_uz": "eridjenl",
+      "uz": "asl, dastlabki",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Sales and discounts",
+      "example_en": "The original price is 80 dollars.",
+      "example_uz": "Asl narxi 80 dollar.",
+      "collocations": "original price",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L07_V10",
+      "en": "buy",
+      "ipa": "/baɪ/",
+      "pronunciation_uz": "bay",
+      "uz": "sotib olmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Sales and discounts",
+      "example_en": "I want to buy two.",
+      "example_uz": "Men ikkitasini sotib olmoqchiman.",
+      "collocations": "buy a gift",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two friends see a sale in a shop window.",
+    "context_uz": "Ikki do'st do'kon vitrinasida chegirmani ko'rmoqda.",
+    "speakers": [
+      {
+        "name": "Dilnoza",
+        "role": "friend"
+      },
+      {
+        "name": "Malika",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Dilnoza",
+        "en": "Look! There is a sale. Everything is thirty percent off.",
+        "uz": "Qara! Chegirma bor. Hammasi o'ttiz foiz arzon."
+      },
+      {
+        "line": 2,
+        "speaker": "Malika",
+        "en": "The shoes are half price!",
+        "uz": "Poyabzal yarim narxda!"
+      },
+      {
+        "line": 3,
+        "speaker": "Dilnoza",
+        "en": "The original price is eighty dollars.",
+        "uz": "Asl narxi sakson dollar."
+      },
+      {
+        "line": 4,
+        "speaker": "Malika",
+        "en": "So now they are forty dollars. That's a bargain.",
+        "uz": "Demak, hozir qirq dollar. Bu juda arzon."
+      },
+      {
+        "line": 5,
+        "speaker": "Dilnoza",
+        "en": "I'll buy the shoes and this bag.",
+        "uz": "Men poyabzal va shu sumkani sotib olaman."
+      },
+      {
+        "line": 6,
+        "speaker": "Malika",
+        "en": "How much is it altogether?",
+        "uz": "Hammasi bo'lib qancha?"
+      },
+      {
+        "line": 7,
+        "speaker": "Dilnoza",
+        "en": "The shoes are forty and the bag is twenty. Sixty dollars altogether.",
+        "uz": "Poyabzal qirq, sumka yigirma. Hammasi bo'lib oltmish dollar."
+      },
+      {
+        "line": 8,
+        "speaker": "Malika",
+        "en": "Great. Let's go in!",
+        "uz": "Zo'r. Keling, kiramiz!"
+      }
+    ],
+    "key_expressions": [
+      "There is a sale.",
+      "Half price!",
+      "How much is it altogether?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "How much off is everything?",
+        "answer": "Thirty percent."
+      },
+      {
+        "q": "What is the new price of the shoes?",
+        "answer": "Forty dollars."
+      },
+      {
+        "q": "How much is it altogether?",
+        "answer": "Sixty dollars."
+      }
+    ],
+    "shadowing_task": "Say: The shoes are half price. How much is it altogether?"
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G079",
+      "pattern": "percent off / half price / How much is it altogether? There is a sale. Everything is 30% off.",
+      "explanation_uz": "'30% off' - 'thirty percent off' - o'ttiz foiz arzon. 'half price' - yarim narx (artikl yo'q). 'original price' - asl narx, 'sale price' - chegirmali narx. 'altogether' - hammasi bo'lib, jami: How much is it altogether? Sonli narxlar: 80 - 40 = forty. Ko'plik: How much are they altogether? 'There is a sale' - bir son (sale), 'There are sales' - ko'plik (har xil chegirmalar).",
+      "forms": {
+        "positive": "Everything is thirty percent off. The shoes are half price.",
+        "negative": "The bag isn't free. It isn't half price.",
+        "question": "How much is it altogether? Is it on sale?"
+      },
+      "examples": [
+        {
+          "en": "The coat is twenty percent off.",
+          "uz": "Palto yigirma foiz arzon."
+        },
+        {
+          "en": "These shoes are half price.",
+          "uz": "Bu poyabzal yarim narxda."
+        },
+        {
+          "en": "How much are they altogether?",
+          "uz": "Ular hammasi bo'lib qancha?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "The shoes are half of price.",
+          "correct": "The shoes are half price.",
+          "note_uz": "'half price' - qotib qolgan ibora, 'of' kerak emas."
+        },
+        {
+          "incorrect": "30 percents off",
+          "correct": "30 percent off",
+          "note_uz": "'percent' ko'plik -s olmaydi."
+        },
+        {
+          "incorrect": "How much altogether is it?",
+          "correct": "How much is it altogether?",
+          "note_uz": "'altogether' gap oxirida."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "shoes $80, half price",
+          "answer": "The shoes are forty dollars."
+        },
+        {
+          "prompt": "shirt $20 + bag $30",
+          "answer": "It's fifty dollars altogether."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: There is a big sale at the shop. Everything is twenty percent off. B: The coat was one hundred dollars. A: Now it's eighty dollars. B: And the hat is free if you buy the coat. A: That's a bargain!",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U10_L07_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "How much off is everything?",
+        "options": [
+          "30 percent",
+          "20 percent",
+          "12 percent",
+          "50 percent"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "20 percent."
+      },
+      {
+        "q": "How much is the coat now?",
+        "options": [
+          "120 dollars",
+          "20 dollars",
+          "80 dollars",
+          "100 dollars"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "100 - 20% = 80."
+      },
+      {
+        "q": "When is the hat free?",
+        "options": [
+          "On Sunday",
+          "Always",
+          "If you buy the shoes",
+          "If you buy the coat"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "free with the coat."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "That's a bargain",
+        "uz": "Bu juda arzon"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Fifty percent off.",
+      "Half price!",
+      "It's on sale.",
+      "How much altogether?",
+      "It's a bargain."
+    ],
+    "pronunciation_focus": "'percent' - per-SENT, urg'u ikkinchi bo'g'inda. 'altogether' - ol-te-GE-ze. 'free' - uzun 'ii'.",
+    "question_answer": [
+      {
+        "q": "Is it on sale?",
+        "model_answer": "Yes, it's half price."
+      },
+      {
+        "q": "How much is it altogether?",
+        "model_answer": "It's sixty dollars."
+      }
+    ],
+    "sentence_construction": [
+      "Say 4 discounts: 10%, 20%, 50%, free.",
+      "Ask for the total altogether."
+    ],
+    "short_monologue": "Tell your friend about a sale you saw (5 sentences).",
+    "ai_tutor_conversation": "The AI tutor is a seller. Ask about the sale and the total price."
+  },
+  "reading": {
+    "title": "The Big Sale",
+    "text_en": "Today there is a big sale in the town centre. Everything in the shoe shop is thirty percent off. The best bargain is a pair of shoes at half price. The original price is eighty dollars, but now it is only forty. A customer buys the shoes and a bag. The bag costs twenty dollars. Altogether she pays sixty dollars.",
+    "text_uz": "Bugun shahar markazida katta chegirmali savdo. Poyabzal do'konidagi hamma narsa o'ttiz foiz arzon. Eng yaxshi xarid - yarim narxdagi bir juft poyabzal. Asl narxi sakson dollar, lekin hozir atigi qirq. Bir xaridor poyabzal va sumka sotib oladi. Sumka yigirma dollar turadi. Hammasi bo'lib u oltmish dollar to'laydi.",
+    "key_vocabulary": [
+      "centre",
+      "customer",
+      "best"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A sale in a shoe shop."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "How much off is everything?",
+        "answer": "Thirty percent."
+      },
+      {
+        "q": "What is the original price of the shoes?",
+        "answer": "Eighty dollars."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "How much does the customer pay altogether?",
+        "answer": "Sixty dollars."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U10_L07_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Chegirmali savdo haqida 5 gap yozing.",
+    "model_answer": "There is a sale in my town. The shoes are half price. The original price is sixty dollars, so now they are thirty dollars. I buy the shoes and a hat. The hat is ten dollars. Altogether I pay forty dollars.",
+    "assessment_criteria": [
+      "Uses percent / half price",
+      "Uses altogether"
+    ],
+    "common_mistakes": [
+      "half of price",
+      "30 percents"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U10_L07_MC1",
+        "q": "The shoes are ___ price.",
+        "options": [
+          "halves",
+          "half",
+          "half of",
+          "a half"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "half price."
+      },
+      {
+        "id": "A1_U10_L07_MC2",
+        "q": "It is twenty ___ off.",
+        "options": [
+          "percentage",
+          "percents",
+          "percent",
+          "per cents"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "percent."
+      },
+      {
+        "id": "A1_U10_L07_MC3",
+        "q": "How much is it ___?",
+        "options": [
+          "together all",
+          "all",
+          "togethers",
+          "altogether"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "altogether."
+      },
+      {
+        "id": "A1_U10_L07_MC4",
+        "q": "$80 - 50% = ___.",
+        "options": [
+          "$40",
+          "$50",
+          "$30",
+          "$60"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "80 / 2 = 40."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U10_L07_FB1",
+        "sentence": "The shoes are ____ price.",
+        "answer": "half",
+        "explanation_uz": "half price."
+      },
+      {
+        "id": "A1_U10_L07_FB2",
+        "sentence": "It's ten ____ off.",
+        "answer": "percent",
+        "explanation_uz": "percent off."
+      },
+      {
+        "id": "A1_U10_L07_FB3",
+        "sentence": "How much is it ____?",
+        "answer": "altogether",
+        "explanation_uz": "gap oxirida."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U10_L07_SB1",
+        "words": [
+          "off",
+          "It's",
+          "percent",
+          "twenty",
+          "."
+        ],
+        "answer": "It's twenty percent off.",
+        "explanation_uz": "It's + son + percent + off."
+      },
+      {
+        "id": "A1_U10_L07_SB2",
+        "words": [
+          "altogether",
+          "is",
+          "How",
+          "it",
+          "much",
+          "?"
+        ],
+        "answer": "How much is it altogether?",
+        "explanation_uz": "How much is it altogether?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U10_L07_TR1",
+        "direction": "en-uz",
+        "source": "The shoes are half price.",
+        "answer": "Poyabzal yarim narxda."
+      },
+      {
+        "id": "A1_U10_L07_TR2",
+        "direction": "uz-en",
+        "source": "Hammasi bo'lib qancha?",
+        "answer": "How much is it altogether?"
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U10_L07_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va chegirmani toping."
+    },
+    "speaking_task": {
+      "id": "A1_U10_L07_ST1",
+      "instruction_uz": "Chegirmalar haqida gapiring."
+    },
+    "writing_task": {
+      "id": "A1_U10_L07_WT1",
+      "instruction_uz": "Chegirmali savdo haqida do'stingizga xabar yozing.",
+      "model_answer": "There is a sale at the shop. The shoes are half price. The bags are twenty percent off."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U10_L07_RP1",
+      "scenario": "Sale shop",
+      "ai_role": "Seller",
+      "learner_role": "You",
+      "goal": "Ask about a discount",
+      "useful_expressions": [
+        "Is it on sale?",
+        "How much off?",
+        "How much altogether?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked about discount",
+        "asked total"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U10_L07_RP2",
+      "scenario": "Friends",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Tell about a bargain",
+      "useful_expressions": [
+        "It's half price.",
+        "It's a bargain!",
+        "Let's go!"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "said the discount",
+        "gave the price"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "sale",
+      "discount",
+      "percent",
+      "half price",
+      "off",
+      "free",
+      "altogether",
+      "bargain",
+      "original",
+      "buy"
+    ],
+    "main_grammar": "30% off, half price, free, altogether. How much is it altogether?",
+    "useful_expressions": [
+      "It's half price.",
+      "Thirty percent off.",
+      "How much altogether?"
+    ],
+    "checklist": [
+      "I can understand sale signs",
+      "I can say percent and half price",
+      "I can ask the total"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write 5 sale signs in English.",
+    "Calculate 5 discounts and say them aloud."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

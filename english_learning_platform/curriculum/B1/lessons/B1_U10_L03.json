@@ -1,0 +1,752 @@
+{
+  "lesson_id": "B1_U10_L03",
+  "level": "B1",
+  "unit_id": "B1_U10",
+  "lesson_number": 3,
+  "title_en": "Look at the Evidence",
+  "title_uz": "Dalillarga qarang",
+  "duration_minutes": 12,
+  "topic": "Evidence and clues",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: evidence and clues",
+      "uz": "Grammatikani qo'llash: evidence and clues"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B1_U10_L02"
+  ],
+  "communication_outcome": "You can talk and write about: evidence and clues.",
+  "vocabulary": [
+    {
+      "vocab_id": "B1_U10_L03_V01",
+      "en": "because",
+      "ipa": "/bɪˈkɒz/",
+      "pronunciation_uz": "bikoz",
+      "uz": "chunki",
+      "part_of_speech": "conjunction",
+      "level": "B1",
+      "topic": "Evidence and clues",
+      "example_en": "He's rich because he works hard.",
+      "example_uz": "U boy, chunki qattiq ishlaydi.",
+      "collocations": "because of",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U10_L03_V02",
+      "en": "since",
+      "ipa": "/sɪns/",
+      "pronunciation_uz": "sins",
+      "uz": "chunki",
+      "part_of_speech": "conjunction",
+      "level": "B1",
+      "topic": "Evidence and clues",
+      "example_en": "Since it's late, he must be asleep.",
+      "example_uz": "Kech bo'lgani uchun u uxlayotgan bo'lsa kerak.",
+      "collocations": "since then",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U10_L03_V03",
+      "en": "therefore",
+      "ipa": "/ˈðeəfɔː/",
+      "pronunciation_uz": "deafoo",
+      "uz": "shuning uchun",
+      "part_of_speech": "adverb",
+      "level": "B1",
+      "topic": "Evidence and clues",
+      "example_en": "He is late; therefore he must be tired.",
+      "example_uz": "U kech; shuning uchun charchagan bo'lsa kerak.",
+      "collocations": "therefore",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U10_L03_V04",
+      "en": "suit",
+      "ipa": "/suːt/",
+      "pronunciation_uz": "suut",
+      "uz": "kostyum",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Evidence and clues",
+      "example_en": "He's wearing a suit.",
+      "example_uz": "U kostyum kiygan.",
+      "collocations": "wear a suit",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U10_L03_V05",
+      "en": "briefcase",
+      "ipa": "/ˈbriːfkeɪs/",
+      "pronunciation_uz": "briifkeys",
+      "uz": "portfel",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Evidence and clues",
+      "example_en": "He carries a briefcase.",
+      "example_uz": "U portfel ko'taradi.",
+      "collocations": "a leather briefcase",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U10_L03_V06",
+      "en": "lab coat",
+      "ipa": "/læb kəʊt/",
+      "pronunciation_uz": "leb kout",
+      "uz": "laboratoriya xalati",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Evidence and clues",
+      "example_en": "She wears a lab coat.",
+      "example_uz": "U laboratoriya xalatini kiygan.",
+      "collocations": "a white lab coat",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U10_L03_V07",
+      "en": "uniform",
+      "ipa": "/ˈjuːnɪfɔːm/",
+      "pronunciation_uz": "yuunifoom",
+      "uz": "forma",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Evidence and clues",
+      "example_en": "He's in uniform.",
+      "example_uz": "U formada.",
+      "collocations": "wear a uniform",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U10_L03_V08",
+      "en": "accent",
+      "ipa": "/ˈæksənt/",
+      "pronunciation_uz": "eksent",
+      "uz": "talaffuz",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Evidence and clues",
+      "example_en": "She has a French accent.",
+      "example_uz": "Uning fransuzcha talaffuzi bor.",
+      "collocations": "a strong accent",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U10_L03_V09",
+      "en": "foreign",
+      "ipa": "/ˈfɒrən/",
+      "pronunciation_uz": "foren",
+      "uz": "xorijiy",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Evidence and clues",
+      "example_en": "He must be foreign.",
+      "example_uz": "U chet ellik bo'lsa kerak.",
+      "collocations": "a foreign language",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U10_L03_V10",
+      "en": "local",
+      "ipa": "/ˈləʊkl/",
+      "pronunciation_uz": "loukl",
+      "uz": "mahalliy",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Evidence and clues",
+      "example_en": "She must be local.",
+      "example_uz": "U mahalliy bo'lsa kerak.",
+      "collocations": "a local resident",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U10_L03_V11",
+      "en": "sportsman",
+      "ipa": "/ˈspɔːtsmən/",
+      "pronunciation_uz": "spootsmen",
+      "uz": "sportchi",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Evidence and clues",
+      "example_en": "He must be a sportsman.",
+      "example_uz": "U sportchi bo'lsa kerak.",
+      "collocations": "a sportsman",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U10_L03_V12",
+      "en": "expensive",
+      "ipa": "/ɪkˈspensɪv/",
+      "pronunciation_uz": "ikspensiv",
+      "uz": "qimmat",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Evidence and clues",
+      "example_en": "That watch is expensive.",
+      "example_uz": "Bu soat qimmat.",
+      "collocations": "an expensive car",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two friends in a café guess about the people around them.",
+    "context_uz": "Kafedagi ikki do'st atrofdagi odamlar haqida taxmin qiladi.",
+    "speakers": [
+      {
+        "name": "Vera",
+        "role": "friend"
+      },
+      {
+        "name": "Sam",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Vera",
+        "en": "Look at that man in the suit. He must be a businessman.",
+        "uz": "Kostyum kiygan o'sha odamga qarang. U biznesmen bo'lsa kerak."
+      },
+      {
+        "line": 2,
+        "speaker": "Sam",
+        "en": "Maybe. He's carrying a briefcase, so he might be a lawyer.",
+        "uz": "Balki. U portfel ko'tarib yuribdi, shuning uchun u advokat bo'lishi mumkin."
+      },
+      {
+        "line": 3,
+        "speaker": "Vera",
+        "en": "And the woman at the corner? She has a strong accent.",
+        "uz": "Burchakdagi ayol-chi? Uning talaffuzi kuchli."
+      },
+      {
+        "line": 4,
+        "speaker": "Sam",
+        "en": "She must be foreign. She can't be from here.",
+        "uz": "U chet ellik bo'lsa kerak. U bu yerdan bo'lishi mumkin emas."
+      },
+      {
+        "line": 5,
+        "speaker": "Vera",
+        "en": "Why do you say that?",
+        "uz": "Nega bunday deysiz?"
+      },
+      {
+        "line": 6,
+        "speaker": "Sam",
+        "en": "Because she is looking at the map all the time. She might be a tourist.",
+        "uz": "Chunki u doim xaritaga qarayapti. U sayyoh bo'lishi mumkin."
+      }
+    ],
+    "key_expressions": [
+      "He must be a businessman.",
+      "She must be foreign.",
+      "She might be a tourist."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is the man carrying?",
+        "answer": "A briefcase."
+      },
+      {
+        "q": "Why does Sam think she is foreign?",
+        "answer": "Accent and map."
+      },
+      {
+        "q": "What might she be?",
+        "answer": "A tourist."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B1_G235",
+      "pattern": "must / might / can't be with reasons: because, so, since",
+      "explanation_uz": "Xulosa va sabab: He must be rich because he drives a Ferrari. She can't be a teacher; she doesn't have any books. Sabab bog'lovchilari: because, since, as; natija: so, therefore. Qisqa javoblar: He must be. / She can't be. / It might be.",
+      "forms": {
+        "positive": "He must be rich because he drives a Ferrari.",
+        "negative": "She can't be a teacher.",
+        "question": "Do you think he is a doctor?"
+      },
+      "examples": [
+        {
+          "en": "He must be rich because he drives a Ferrari.",
+          "uz": "U Ferrari haydagani uchun boy bo'lsa kerak."
+        },
+        {
+          "en": "She can't be a teacher; she doesn't have any books.",
+          "uz": "U o'qituvchi bo'lishi mumkin emas; uning kitoblari yo'q."
+        },
+        {
+          "en": "He might be a doctor. He's wearing a white coat.",
+          "uz": "U shifokor bo'lishi mumkin. U oq xalat kiygan."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "He must be rich because he drive a car.",
+          "correct": "He must be rich because he drives a car.",
+          "note_uz": "drives."
+        },
+        {
+          "incorrect": "She can't be a teacher because she have no books.",
+          "correct": "She can't be a teacher because she has no books.",
+          "note_uz": "has."
+        },
+        {
+          "incorrect": "Do you think he is? Yes, he must.",
+          "correct": "He must be.",
+          "note_uz": "be."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "rich / must / he / be / because / drives / a / Ferrari / he",
+          "answer": "He must be rich because he drives a Ferrari."
+        },
+        {
+          "prompt": "teacher / she / a / can't / be",
+          "answer": "She can't be a teacher."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Look at his hands. He can't be an office worker. B: Why not? A: They're too rough. He must be a builder. B: Or maybe a farmer.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B1_audio_p03_a.zip",
+      "file": "B1_U10_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Hands?",
+        "options": [
+          "Small",
+          "Soft",
+          "Clean",
+          "Rough"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "rough."
+      },
+      {
+        "q": "Not?",
+        "options": [
+          "Office worker",
+          "Farmer",
+          "Builder",
+          "Chef"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "can't."
+      },
+      {
+        "q": "Maybe?",
+        "options": [
+          "Pilot",
+          "Builder",
+          "Doctor",
+          "Teacher"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "builder."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "He must be rich because he drives a Ferrari.",
+        "uz": "U Ferrari haydagani uchun boy bo'lsa kerak."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Look at that man in the suit. He must be a businessman.",
+      "He must be rich because he drives a Ferrari.",
+      "She can't be a teacher."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What is the man carrying?",
+        "model_answer": "A briefcase."
+      },
+      {
+        "q": "Why does Sam think she is foreign?",
+        "model_answer": "Accent and map."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: make deductions and give reasons"
+  },
+  "reading": {
+    "title": "Clues in Everyday Life",
+    "text_en": "Every day we make deductions without noticing. If a person is carrying a violin case, they must be a musician. If someone has a tan in winter, they might have been on holiday. When we have strong evidence we use must, and when the evidence is weaker we use might or could. Of course we can be wrong, so it is polite to say 'He might be ...' rather than 'He is ...'. So it is wise to say might when we are not completely sure. Asking a polite question is often the best way to check.",
+    "text_uz": "Har kuni sezmasdan xulosa chiqaramiz. Odam skripka qutisini ko'tarib yursa, u musiqachi bo'lsa kerak. Kimdir qishda qoraygan bo'lsa, ta'tilda bo'lgan bo'lishi mumkin. Dalil kuchli bo'lsa must, kuchsiz bo'lsa might yoki could ishlatamiz. Albatta xato qilishimiz mumkin, shuning uchun 'U ... ' deyishdan ko'ra 'U ... bo'lishi mumkin' deyish muloyimroq. Shuning uchun to'liq ishonchimiz komil bo'lmasa, might deyish donolikdir. Xushmuomalalik bilan savol berish ko'pincha tekshirishning eng yaxshi usulidir.",
+    "key_vocabulary": [
+      "violin",
+      "tan",
+      "noticing"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Clues in Everyday Life"
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Without noticing.",
+        "answer": "Musician."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "On holiday.",
+        "answer": "Polite."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B1_reading_v2_p05.zip",
+      "file": "B1_U10_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 8 deductions about people you see, giving reasons.",
+    "model_answer": "He must be a doctor because he is wearing a white coat. She must be a student because she carries many books. He can't be a pilot because he is afraid of heights. They might be tourists since they have a map. She could be a singer. He must be tired because he is yawning. It can't be her bag because it is blue. They might be brothers.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "He must be rich because he drive a car.",
+      "She can't be a teacher because she have no books."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B1_U10_L03_MC1",
+        "q": "He must be rich ___ he has a big car.",
+        "options": [
+          "but",
+          "so",
+          "or",
+          "because"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "because."
+      },
+      {
+        "id": "B1_U10_L03_MC2",
+        "q": "She ___ be a teacher; she has no books.",
+        "options": [
+          "can't",
+          "must",
+          "might to",
+          "has"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "can't."
+      },
+      {
+        "id": "B1_U10_L03_MC3",
+        "q": "He's wearing a lab coat. He ___ be a scientist.",
+        "options": [
+          "ought to be",
+          "might",
+          "isn't",
+          "can't"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "might."
+      },
+      {
+        "id": "B1_U10_L03_MC4",
+        "q": "It ___ be her bag. It's blue and she hates blue.",
+        "options": [
+          "must",
+          "has",
+          "can't",
+          "should to"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "can't."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B1_U10_L03_FB1",
+        "sentence": "He ____ be a doctor.",
+        "answer": "must",
+        "explanation_uz": "must."
+      },
+      {
+        "id": "B1_U10_L03_FB2",
+        "sentence": "She ____ be a teacher.",
+        "answer": "can't",
+        "explanation_uz": "can't."
+      },
+      {
+        "id": "B1_U10_L03_FB3",
+        "sentence": "He is rich ____ he works hard.",
+        "answer": "because",
+        "explanation_uz": "because."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B1_U10_L03_SB1",
+        "words": [
+          "He",
+          "must",
+          "be",
+          "rich",
+          "because",
+          "he",
+          "works",
+          "hard",
+          "."
+        ],
+        "answer": "He must be rich because he works hard.",
+        "explanation_uz": "reason"
+      },
+      {
+        "id": "B1_U10_L03_SB2",
+        "words": [
+          "She",
+          "can't",
+          "be",
+          "a",
+          "teacher",
+          "."
+        ],
+        "answer": "She can't be a teacher.",
+        "explanation_uz": "can't"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B1_U10_L03_TR1",
+        "direction": "en-uz",
+        "source": "She has a strong accent.",
+        "answer": "Uning talaffuzi kuchli."
+      },
+      {
+        "id": "B1_U10_L03_TR2",
+        "direction": "uz-en",
+        "source": "U sayyoh bo'lishi mumkin.",
+        "answer": "She might be a tourist."
+      }
+    ],
+    "listening_task": {
+      "id": "B1_U10_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B1_U10_L03_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B1_U10_L03_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "He must be a doctor because he is wearing a white coat."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B1_U10_L03_RP1",
+      "scenario": "Café",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Guess about people",
+      "useful_expressions": [
+        "He must be ... because ...",
+        "She might be ...",
+        "He can't be ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 deductions",
+        "reasons"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B1_U10_L03_RP2",
+      "scenario": "Café",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Agree or disagree",
+      "useful_expressions": [
+        "I agree",
+        "I don't think so",
+        "Maybe, but ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "2 responses",
+        "reasons"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "because",
+      "since",
+      "therefore",
+      "suit",
+      "briefcase",
+      "lab coat",
+      "uniform",
+      "accent",
+      "foreign",
+      "local",
+      "sportsman",
+      "expensive"
+    ],
+    "main_grammar": "Deductions with reasons.",
+    "useful_expressions": [
+      "He must be rich because he drives a Ferrari.",
+      "She can't be a teacher.",
+      "He might be a doctor."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

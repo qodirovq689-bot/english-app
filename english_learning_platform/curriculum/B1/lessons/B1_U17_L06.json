@@ -1,0 +1,752 @@
+{
+  "lesson_id": "B1_U17_L06",
+  "level": "B1",
+  "unit_id": "B1_U17",
+  "lesson_number": 6,
+  "title_en": "I'll Call You as Soon as I Arrive",
+  "title_uz": "Yetib borishim bilanoq qo'ng'iroq qilaman",
+  "duration_minutes": 12,
+  "topic": "Time clauses: when, as soon as, until, while",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: time clauses: when, as soon as, until, while",
+      "uz": "Grammatikani qo'llash: time clauses: when, as soon as, until, while"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B1_U17_L05"
+  ],
+  "communication_outcome": "You can talk and write about: time clauses: when, as soon as, until, while.",
+  "vocabulary": [
+    {
+      "vocab_id": "B1_U17_L06_V01",
+      "en": "as soon as",
+      "ipa": "/əz suːn əz/",
+      "pronunciation_uz": "az suun az",
+      "uz": "...bilanoq",
+      "part_of_speech": "conjunction",
+      "level": "B1",
+      "topic": "Time clauses: when, as soon as, until, while",
+      "example_en": "Call me as soon as you land.",
+      "example_uz": "Qo'nishingiz bilanoq qo'ng'iroq qiling.",
+      "collocations": "as soon as possible",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U17_L06_V02",
+      "en": "until",
+      "ipa": "/ənˈtɪl/",
+      "pronunciation_uz": "entil",
+      "uz": "...gacha",
+      "part_of_speech": "conjunction",
+      "level": "B1",
+      "topic": "Time clauses: when, as soon as, until, while",
+      "example_en": "Wait until I return.",
+      "example_uz": "Qaytguncha kuting.",
+      "collocations": "until now",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U17_L06_V03",
+      "en": "before",
+      "ipa": "/bɪˈfɔː/",
+      "pronunciation_uz": "bifoo",
+      "uz": "...dan oldin",
+      "part_of_speech": "conjunction",
+      "level": "B1",
+      "topic": "Time clauses: when, as soon as, until, while",
+      "example_en": "Call before you come.",
+      "example_uz": "Kelishdan oldin qo'ng'iroq qiling.",
+      "collocations": "before long",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U17_L06_V04",
+      "en": "after",
+      "ipa": "/ˈɑːftə/",
+      "pronunciation_uz": "aafte",
+      "uz": "...dan keyin",
+      "part_of_speech": "conjunction",
+      "level": "B1",
+      "topic": "Time clauses: when, as soon as, until, while",
+      "example_en": "After I finish, I'll rest.",
+      "example_uz": "Tugatgach, dam olaman.",
+      "collocations": "after that",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U17_L06_V05",
+      "en": "while",
+      "ipa": "/waɪl/",
+      "pronunciation_uz": "wayl",
+      "uz": "...paytida",
+      "part_of_speech": "conjunction",
+      "level": "B1",
+      "topic": "Time clauses: when, as soon as, until, while",
+      "example_en": "While I was sleeping, it rained.",
+      "example_uz": "Uxlayotganimda yomg'ir yog'di.",
+      "collocations": "a while ago",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U17_L06_V06",
+      "en": "by the time",
+      "ipa": "/baɪ ðə taɪm/",
+      "pronunciation_uz": "bay dhe taym",
+      "uz": "...ga qadar",
+      "part_of_speech": "phrase",
+      "level": "B1",
+      "topic": "Time clauses: when, as soon as, until, while",
+      "example_en": "By the time I came, he'd left.",
+      "example_uz": "Kelganimda u ketib bo'lgan edi.",
+      "collocations": "by the time",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U17_L06_V07",
+      "en": "once",
+      "ipa": "/wʌns/",
+      "pronunciation_uz": "wans",
+      "uz": "bir marta ...",
+      "part_of_speech": "conjunction",
+      "level": "B1",
+      "topic": "Time clauses: when, as soon as, until, while",
+      "example_en": "Once you finish, call me.",
+      "example_uz": "Tugatgach, menga qo'ng'iroq qiling.",
+      "collocations": "once upon a time",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U17_L06_V08",
+      "en": "whenever",
+      "ipa": "/wenˈevə/",
+      "pronunciation_uz": "wenevə",
+      "uz": "qachonki",
+      "part_of_speech": "conjunction",
+      "level": "B1",
+      "topic": "Time clauses: when, as soon as, until, while",
+      "example_en": "Call me whenever you want.",
+      "example_uz": "Xohlaganingizda qo'ng'iroq qiling.",
+      "collocations": "whenever possible",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U17_L06_V09",
+      "en": "arrive",
+      "ipa": "/əˈraɪv/",
+      "pronunciation_uz": "araiv",
+      "uz": "yetib kelmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Time clauses: when, as soon as, until, while",
+      "example_en": "I'll arrive at six.",
+      "example_uz": "Oltida yetib boraman.",
+      "collocations": "arrive at",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U17_L06_V10",
+      "en": "land",
+      "ipa": "/lænd/",
+      "pronunciation_uz": "lend",
+      "uz": "qo'nmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Time clauses: when, as soon as, until, while",
+      "example_en": "The plane will land soon.",
+      "example_uz": "Samolyot tez qo'nadi.",
+      "collocations": "land safely",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U17_L06_V11",
+      "en": "wait",
+      "ipa": "/weɪt/",
+      "pronunciation_uz": "weyt",
+      "uz": "kutmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Time clauses: when, as soon as, until, while",
+      "example_en": "I'll wait here.",
+      "example_uz": "Shu yerda kutaman.",
+      "collocations": "wait for",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U17_L06_V12",
+      "en": "promise",
+      "ipa": "/ˈprɒmɪs/",
+      "pronunciation_uz": "promis",
+      "uz": "va'da bermoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Time clauses: when, as soon as, until, while",
+      "example_en": "I promise I'll call.",
+      "example_uz": "Qo'ng'iroq qilishga va'da beraman.",
+      "collocations": "keep a promise",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A mother and a daughter arrange a trip.",
+    "context_uz": "Ona va qiz sayohatni kelishib oladi.",
+    "speakers": [
+      {
+        "name": "Mum",
+        "role": "mother"
+      },
+      {
+        "name": "Zoe",
+        "role": "daughter"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Mum",
+        "en": "Zoe, call me as soon as you arrive at the airport.",
+        "uz": "Zoe, aeroportga yetib borishing bilanoq menga qo'ng'iroq qil."
+      },
+      {
+        "line": 2,
+        "speaker": "Zoe",
+        "en": "I will. I'll text you when we land too.",
+        "uz": "Qo'ng'iroq qilaman. Qo'nganimizda ham xabar yozaman."
+      },
+      {
+        "line": 3,
+        "speaker": "Mum",
+        "en": "Don't leave the airport until your friend picks you up.",
+        "uz": "Do'sting seni olib ketgunicha aeroportdan chiqma."
+      },
+      {
+        "line": 4,
+        "speaker": "Zoe",
+        "en": "Okay. While we're waiting, we'll have a coffee.",
+        "uz": "Mayli. Kutayotganimizda qahva ichamiz."
+      },
+      {
+        "line": 5,
+        "speaker": "Mum",
+        "en": "And before you go to bed, send me a message.",
+        "uz": "Va uxlashdan oldin menga xabar yoz."
+      },
+      {
+        "line": 6,
+        "speaker": "Zoe",
+        "en": "Promise! Once I settle in, I'll call you every day.",
+        "uz": "Va'da! Joylashib olgach, har kuni qo'ng'iroq qilaman."
+      }
+    ],
+    "key_expressions": [
+      "Call me as soon as you arrive.",
+      "Don't leave until your friend picks you up.",
+      "Once I settle in, I'll call."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "When should Zoe call?",
+        "answer": "As soon as she arrives."
+      },
+      {
+        "q": "Where should she wait?",
+        "answer": "At the airport."
+      },
+      {
+        "q": "When will she message?",
+        "answer": "Before bed."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B1_G294",
+      "pattern": "time clauses: when, as soon as, until, while, before, after (+ present for future)",
+      "explanation_uz": "Vaqt gaplari: when, as soon as, until, before, after, while. Kelajak ma'nosida ham ergash gapda present simple: I'll call you as soon as I arrive (will emas). We'll wait until she comes. While + continuous: While I was cooking, he called. By the time + present.",
+      "forms": {
+        "positive": "I'll call you as soon as I arrive.",
+        "negative": "We won't leave until she comes.",
+        "question": "What will you do when you arrive?"
+      },
+      "examples": [
+        {
+          "en": "I'll call you as soon as I arrive.",
+          "uz": "Yetib borishim bilanoq qo'ng'iroq qilaman."
+        },
+        {
+          "en": "We'll wait until she comes.",
+          "uz": "U kelguncha kutamiz."
+        },
+        {
+          "en": "While I was cooking, he called.",
+          "uz": "Men ovqat pishirayotganimda u qo'ng'iroq qildi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I'll call you when I will arrive.",
+          "correct": "I'll call you when I arrive.",
+          "note_uz": "will yo'q."
+        },
+        {
+          "incorrect": "We'll wait until she will come.",
+          "correct": "We'll wait until she comes.",
+          "note_uz": "present."
+        },
+        {
+          "incorrect": "While I cooked, he called me.",
+          "correct": "While I was cooking, he called me.",
+          "note_uz": "continuous."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "arrive / I'll / as soon as / I / call you",
+          "answer": "I'll call you as soon as I arrive."
+        },
+        {
+          "prompt": "until / wait / we'll / comes / she",
+          "answer": "We'll wait until she comes."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: I'll tell him when I see him. B: Wait until he calls you. A: While I wait, I'll cook. B: After you finish, let's eat.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B1_audio_p04_b.zip",
+      "file": "B1_U17_L06_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "A will?",
+        "options": [
+          "Tell him",
+          "Buy",
+          "Sing",
+          "Fly"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "tell."
+      },
+      {
+        "q": "Wait until?",
+        "options": [
+          "It rains",
+          "He calls",
+          "Night",
+          "Monday"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "calls."
+      },
+      {
+        "q": "After cooking?",
+        "options": [
+          "Study",
+          "Sleep",
+          "Eat",
+          "Run"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "eat."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "I'll call you as soon as I arrive.",
+        "uz": "Yetib borishim bilanoq qo'ng'iroq qilaman."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Zoe, call me as soon as you arrive at the airport.",
+      "I'll call you as soon as I arrive.",
+      "We'll wait until she comes."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "When should Zoe call?",
+        "model_answer": "As soon as she arrives."
+      },
+      {
+        "q": "Where should she wait?",
+        "model_answer": "At the airport."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: use time clauses correctly"
+  },
+  "reading": {
+    "title": "Travel Plans",
+    "text_en": "Next month I'm travelling to Italy. As soon as I land, I'll send a message to my family. After I check into the hotel, I'll look for a restaurant. I won't visit the museum until I have a map. While I'm there, I'll try to speak Italian, and when I get back, I'll show everyone my photos. If the weather is good, I will walk around the old town and take a lot of pictures. I will also buy a small present for each member of my family before I come home. As long as I stay careful with my money, this trip will be one of the best experiences of my life.",
+    "text_uz": "Kelasi oy Italiyaga sayohat qilaman. Qo'nishim bilanoq oilamga xabar yozaman. Mehmonxonaga joylashgach, restoran qidiraman. Xaritam bo'lmaguncha muzeyga bormayman. U yerda bo'lganimda italyancha gapirishga harakat qilaman va qaytganimda hammaga suratlarimni ko'rsataman. Ob-havo yaxshi bo'lsa, eski shahar bo'ylab sayr qilib, ko'plab suratga olaman. Uyga qaytishdan oldin oilamning har bir a'zosi uchun kichik sovg'a ham sotib olaman. Pulimni ehtiyotkorlik bilan sarflasam, bu safar hayotimdagi eng yaxshi tajribalardan biri bo'ladi.",
+    "key_vocabulary": [
+      "land",
+      "check in",
+      "map"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Travel Plans"
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Italy.",
+        "answer": "Message."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Restaurant.",
+        "answer": "Photos."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B1_reading_v2_p09.zip",
+      "file": "B1_U17_L06_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 6 sentences about future plans using time clauses.",
+    "model_answer": "I'll call you when I get home. We'll leave as soon as it stops raining. I won't go out until I finish my homework. While I'm abroad, I'll write letters. After I graduate, I'll look for a job. Before I go to bed, I'll read.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "I'll call you when I will arrive.",
+      "We'll wait until she will come."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B1_U17_L06_MC1",
+        "q": "I'll call you when I ___ .",
+        "options": [
+          "arrive",
+          "arrived",
+          "am arriving",
+          "will arrive"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "arrive."
+      },
+      {
+        "id": "B1_U17_L06_MC2",
+        "q": "We'll wait until she ___ .",
+        "options": [
+          "is coming",
+          "comes",
+          "came",
+          "will come"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "comes."
+      },
+      {
+        "id": "B1_U17_L06_MC3",
+        "q": "___ I was cooking, he called.",
+        "options": [
+          "As soon",
+          "Before",
+          "While",
+          "Until"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "While."
+      },
+      {
+        "id": "B1_U17_L06_MC4",
+        "q": "Call me as soon as you ___ .",
+        "options": [
+          "will land",
+          "lands to",
+          "landed",
+          "land"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "land."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B1_U17_L06_FB1",
+        "sentence": "I'll call you when I ____ .",
+        "answer": "arrive",
+        "explanation_uz": "arrive."
+      },
+      {
+        "id": "B1_U17_L06_FB2",
+        "sentence": "We'll wait until she ____ .",
+        "answer": "comes",
+        "explanation_uz": "comes."
+      },
+      {
+        "id": "B1_U17_L06_FB3",
+        "sentence": "____ I was cooking, he called.",
+        "answer": "While",
+        "explanation_uz": "While."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B1_U17_L06_SB1",
+        "words": [
+          "I'll",
+          "call",
+          "you",
+          "as",
+          "soon",
+          "as",
+          "I",
+          "arrive",
+          "."
+        ],
+        "answer": "I'll call you as soon as I arrive.",
+        "explanation_uz": "as soon as"
+      },
+      {
+        "id": "B1_U17_L06_SB2",
+        "words": [
+          "We'll",
+          "wait",
+          "until",
+          "she",
+          "comes",
+          "."
+        ],
+        "answer": "We'll wait until she comes.",
+        "explanation_uz": "until"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B1_U17_L06_TR1",
+        "direction": "en-uz",
+        "source": "Call me whenever you want.",
+        "answer": "Xohlaganingizda qo'ng'iroq qiling."
+      },
+      {
+        "id": "B1_U17_L06_TR2",
+        "direction": "uz-en",
+        "source": "Yetib borishim bilanoq qo'ng'iroq qilaman.",
+        "answer": "I'll call you as soon as I arrive."
+      }
+    ],
+    "listening_task": {
+      "id": "B1_U17_L06_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B1_U17_L06_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B1_U17_L06_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "I'll call you when I get home."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B1_U17_L06_RP1",
+      "scenario": "Phone",
+      "ai_role": "Family",
+      "learner_role": "You",
+      "goal": "Arrange plans",
+      "useful_expressions": [
+        "I'll call you when ...",
+        "We'll wait until ...",
+        "As soon as ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "time clauses"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B1_U17_L06_RP2",
+      "scenario": "Class",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Talk about the future",
+      "useful_expressions": [
+        "After I ..., I'll ...",
+        "Before I ..., I'll ...",
+        "While I'm ..., I'll ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 sentences",
+        "future"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "as soon as",
+      "until",
+      "before",
+      "after",
+      "while",
+      "by the time",
+      "once",
+      "whenever",
+      "arrive",
+      "land",
+      "wait",
+      "promise"
+    ],
+    "main_grammar": "Time clauses with present for future.",
+    "useful_expressions": [
+      "I'll call you as soon as I arrive.",
+      "We'll wait until she comes.",
+      "While I was cooking, he called."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

@@ -1,0 +1,762 @@
+{
+  "lesson_id": "C1_U11_L06",
+  "level": "C1",
+  "unit_id": "C1_U11",
+  "lesson_number": 6,
+  "title_en": "Reading: Cohesion at Work",
+  "title_uz": "O'qish: Kohesiya amalda",
+  "duration_minutes": 12,
+  "topic": "reading: cohesion and ellipsis in a text",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: reading: cohesion and ellipsis in a text",
+      "uz": "Grammatikani qo'llash: reading: cohesion and ellipsis in a text"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U11_L05"
+  ],
+  "communication_outcome": "You can talk and write about: reading: cohesion and ellipsis in a text.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U11_L06_V01",
+      "en": "passage",
+      "ipa": "/ˈpæsɪdʒ/",
+      "pronunciation_uz": "pasij",
+      "uz": "parcha",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reading: cohesion and ellipsis in a text",
+      "example_en": "Read the passage.",
+      "example_uz": "Parchani o'qing.",
+      "collocations": "a short passage",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L06_V02",
+      "en": "identify",
+      "ipa": "/aɪˈdentɪfaɪ/",
+      "pronunciation_uz": "aydentifay",
+      "uz": "aniqlamoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "reading: cohesion and ellipsis in a text",
+      "example_en": "Identify the device.",
+      "example_uz": "Vositani aniqlamoq.",
+      "collocations": "identify a pattern",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L06_V03",
+      "en": "device",
+      "ipa": "/dɪˈvaɪs/",
+      "pronunciation_uz": "divays",
+      "uz": "vosita",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reading: cohesion and ellipsis in a text",
+      "example_en": "A stylistic device.",
+      "example_uz": "Uslubiy vosita.",
+      "collocations": "cohesive device",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L06_V04",
+      "en": "contrast",
+      "ipa": "/ˈkɒntrɑːst/",
+      "pronunciation_uz": "kontraast",
+      "uz": "qarama-qarshilik",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reading: cohesion and ellipsis in a text",
+      "example_en": "A sharp contrast.",
+      "example_uz": "Keskin qarama-qarshilik.",
+      "collocations": "in contrast",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L06_V05",
+      "en": "reader",
+      "ipa": "/ˈriːdə/",
+      "pronunciation_uz": "riide",
+      "uz": "o'quvchi",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reading: cohesion and ellipsis in a text",
+      "example_en": "An attentive reader.",
+      "example_uz": "Diqqatli o'quvchi.",
+      "collocations": "general reader",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L06_V06",
+      "en": "retrieve",
+      "ipa": "/rɪˈtriːv/",
+      "pronunciation_uz": "ritriiv",
+      "uz": "tiklamoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "reading: cohesion and ellipsis in a text",
+      "example_en": "Retrieve the meaning.",
+      "example_uz": "Ma'noni tiklamoq.",
+      "collocations": "retrieve information",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L06_V07",
+      "en": "antecedent",
+      "ipa": "/ˌæntɪˈsiːdnt/",
+      "pronunciation_uz": "antisiident",
+      "uz": "oldingi so'z",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reading: cohesion and ellipsis in a text",
+      "example_en": "A missing antecedent.",
+      "example_uz": "Yo'q oldingi so'z.",
+      "collocations": "unclear antecedent",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L06_V08",
+      "en": "trace",
+      "ipa": "/treɪs/",
+      "pronunciation_uz": "treys",
+      "uz": "kuzatmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "reading: cohesion and ellipsis in a text",
+      "example_en": "Trace the reference.",
+      "example_uz": "Ishorani kuzatmoq.",
+      "collocations": "trace back",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L06_V09",
+      "en": "rhythm",
+      "ipa": "/ˈrɪðəm/",
+      "pronunciation_uz": "ridhem",
+      "uz": "ritm",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reading: cohesion and ellipsis in a text",
+      "example_en": "Natural rhythm.",
+      "example_uz": "Tabiiy ritm.",
+      "collocations": "rhythm of prose",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L06_V10",
+      "en": "terse",
+      "ipa": "/tɜːs/",
+      "pronunciation_uz": "tees",
+      "uz": "lo'nda",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "reading: cohesion and ellipsis in a text",
+      "example_en": "A terse style.",
+      "example_uz": "Lo'nda uslub.",
+      "collocations": "terse reply",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L06_V11",
+      "en": "verbose",
+      "ipa": "/vɜːˈbəʊs/",
+      "pronunciation_uz": "veebous",
+      "uz": "so'zga o'ch",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "reading: cohesion and ellipsis in a text",
+      "example_en": "A verbose text.",
+      "example_uz": "So'zga o'ch matn.",
+      "collocations": "overly verbose",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U11_L06_V12",
+      "en": "balance",
+      "ipa": "/ˈbæləns/",
+      "pronunciation_uz": "balens",
+      "uz": "muvozanat",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reading: cohesion and ellipsis in a text",
+      "example_en": "Strike a balance.",
+      "example_uz": "Muvozanatni topmoq.",
+      "collocations": "strike a balance",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A teacher guides students through a short text.",
+    "context_uz": "O'qituvchi talabalarni qisqa matn bo'ylab yetaklaydi.",
+    "speakers": [
+      {
+        "name": "Teacher",
+        "role": "teacher"
+      },
+      {
+        "name": "Ali",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Teacher",
+        "en": "Read the sentence: Some students prefer lectures, others do not.",
+        "uz": "Gapni o'qing: Some students prefer lectures, others do not."
+      },
+      {
+        "line": 2,
+        "speaker": "Ali",
+        "en": "Others do not prefer lectures. The words are omitted.",
+        "uz": "Others do not prefer lectures. So'zlar tushirilgan."
+      },
+      {
+        "line": 3,
+        "speaker": "Teacher",
+        "en": "Right, that is ellipsis. Now find a substitution in the next line.",
+        "uz": "To'g'ri, bu ellipsis. Endi keyingi qatordagi o'rniga qo'yishni toping."
+      },
+      {
+        "line": 4,
+        "speaker": "Ali",
+        "en": "The shorter ones replace the longer sessions.",
+        "uz": "Qisqaroq lar uzunroq mashg'ulotlarni almashtiradi."
+      },
+      {
+        "line": 5,
+        "speaker": "Teacher",
+        "en": "Good. Which device refers back to the whole idea?",
+        "uz": "Yaxshi. Qaysi vosita butun g'oyaga qaytib ishora qiladi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Ali",
+        "en": "This, in This suggests flexibility matters.",
+        "uz": "This suggests flexibility matters dagi this."
+      }
+    ],
+    "key_expressions": [
+      "Read the sentence: Some students prefer lectures, others do not.",
+      "Right, that is ellipsis. Now find a substitution in the next line.",
+      "Good. Which device refers back to the whole idea?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is omitted?",
+        "answer": "Prefer lectures."
+      },
+      {
+        "q": "What replaces sessions?",
+        "answer": "Ones."
+      },
+      {
+        "q": "Which word refers back?",
+        "answer": "This."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G630",
+      "pattern": "analysing how a text uses ellipsis, substitution and reference to avoid repetition while keeping meaning clear",
+      "explanation_uz": "Matnda ellipsis (tushirish), substitution (one, do so) va reference (this, the former) qanday ishlashini aniqlang. Savol: tushirilgan so'z aniq tiklanadimi? Havola noaniq emasmi?",
+      "forms": {
+        "positive": "The first option is cheaper, but the second is faster.",
+        "negative": "The report does not say which is better.",
+        "question": "What does this refer to in the second sentence?"
+      },
+      "examples": [
+        {
+          "en": "The first option is cheaper, but the second is faster.",
+          "uz": "Birinchi variant arzonroq, ikkinchisi tezroq."
+        },
+        {
+          "en": "Some students prefer lectures, others do not.",
+          "uz": "Ba'zi talabalar ma'ruzani afzal ko'radi, boshqalar yo'q."
+        },
+        {
+          "en": "This approach has risks, though few are serious.",
+          "uz": "Bu yondashuvda xavflar bor, ammo kam ularning jiddiy."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "The first is cheaper, but the second is faster is.",
+          "correct": "The first is cheaper, but the second is faster.",
+          "note_uz": "is ortiqcha."
+        },
+        {
+          "incorrect": "Some prefer it, others don't prefer it.",
+          "correct": "Some prefer it, others don't.",
+          "note_uz": "tushirish."
+        },
+        {
+          "incorrect": "This approach has risks, few of them is serious.",
+          "correct": "This approach has risks, though few are serious.",
+          "note_uz": "few are."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "others / some / do / prefer / not",
+          "answer": "some prefer others do not"
+        },
+        {
+          "prompt": "cheaper / first / is / the",
+          "answer": "the first is cheaper"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Others do not prefer lectures. The words are omitted. The shorter ones replace the longer sessions. This, in This suggests flexibility matters.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p03_b.zip",
+      "file": "C1_U11_L06_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Device one?",
+        "options": [
+          "Quote",
+          "Pun",
+          "Ellipsis",
+          "Rhyme"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "ellipsis."
+      },
+      {
+        "q": "Substitution?",
+        "options": [
+          "cars",
+          "none",
+          "dogs",
+          "ones"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "ones."
+      },
+      {
+        "q": "Refers back?",
+        "options": [
+          "This",
+          "Door",
+          "Cat",
+          "Yes"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "this."
+      },
+      {
+        "q": "Teacher asks?",
+        "options": [
+          "Leave",
+          "Find devices",
+          "Draw",
+          "Sing"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "devices."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "The first option is cheaper, but the second is faster.",
+        "uz": "Birinchi variant arzonroq, ikkinchisi tezroq."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Read the sentence: Some students prefer lectures, others do not.",
+      "Some ..., others do not.",
+      "This suggests ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What is omitted?",
+        "model_answer": "Prefer lectures."
+      },
+      {
+        "q": "What replaces sessions?",
+        "model_answer": "Ones."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: analyse cohesion in a text"
+  },
+  "reading": {
+    "title": "Reading for Devices",
+    "text_en": "A skilled reader notices how a text avoids repetition. Ellipsis removes words the reader can supply, substitution replaces them with a shorter form, and reference points back or forward to other ideas. Together they keep prose compact and its rhythm natural. A good test is to ask whether each omitted or replaced item can be recovered without effort, because if not, the text is too terse. Writers who overuse these devices risk leaving readers to puzzle over what has been omitted, particularly in technical or legal contexts. In literary writing, on the other hand, deliberate gaps can create atmosphere and invite interpretation. The skill lies in knowing when economy helps and when it merely obscures.",
+    "text_uz": "Tajribali o'quvchi matn takrordan qanday qochishini payqaydi. Ellipsis o'quvchi to'ldira oladigan so'zlarni olib tashlaydi, substitutsiya ularni qisqaroq shakl bilan almashtiradi, reference esa boshqa g'oyalarga orqaga yoki oldinga ishora qiladi. Birgalikda ular nasrni ixcham va ritmini tabiiy saqlaydi. Yaxshi sinov: har bir tushirilgan yoki almashtirilgan narsani osongina tiklash mumkinmi, deb so'rang, aks holda matn juda lo'nda. Bu vositalarni haddan ziyod ishlatgan yozuvchilar o'quvchini nima tushirib qoldirilganini o'ylashga majbur qilish xavfiga duch keladi, ayniqsa texnik yoki huquqiy kontekstlarda. Badiiy yozuvda esa ataylab qoldirilgan bo'shliqlar muhit yaratishi va talqinga undashi mumkin. Mahorat tejamkorlik qachon yordam berishi va qachon shunchaki mazmunni xiralashtirishini bilishda.",
+    "key_vocabulary": [
+      "supply",
+      "compact",
+      "terse"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Reading for devices."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does ellipsis remove?",
+        "answer": "Words the reader can supply."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What is a good test?",
+        "answer": "Whether the item can be recovered."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p07.zip",
+      "file": "C1_U11_L06_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 5 sentences that avoid repetition using ellipsis, substitution and reference.",
+    "model_answer": "Some students prefer lectures, others do not. The shorter ones are popular. This suggests flexibility matters. The first is cheaper, the second faster. Anyone wishing to may do so.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "The first is cheaper, but the second is faster is.",
+      "Some prefer it, others don't prefer it."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U11_L06_MC1",
+        "q": "Some prefer it, others ___.",
+        "options": [
+          "do not prefer it",
+          "not do",
+          "do not",
+          "are not"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "ellipsis."
+      },
+      {
+        "id": "C1_U11_L06_MC2",
+        "q": "The short ___ are popular.",
+        "options": [
+          "them",
+          "it",
+          "one",
+          "ones"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "ones."
+      },
+      {
+        "id": "C1_U11_L06_MC3",
+        "q": "___ suggests flexibility matters.",
+        "options": [
+          "This",
+          "What",
+          "Those",
+          "Such a"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "this."
+      },
+      {
+        "id": "C1_U11_L06_MC4",
+        "q": "Anyone wishing to may do ___.",
+        "options": [
+          "that",
+          "so",
+          "it so",
+          "such"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "do so."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U11_L06_FB1",
+        "sentence": "Some prefer it, others do ____. (not)",
+        "answer": "not",
+        "explanation_uz": "not."
+      },
+      {
+        "id": "C1_U11_L06_FB2",
+        "sentence": "The short ____ are popular. (ones)",
+        "answer": "ones",
+        "explanation_uz": "ones."
+      },
+      {
+        "id": "C1_U11_L06_FB3",
+        "sentence": "____ suggests flexibility. (This)",
+        "answer": "This",
+        "explanation_uz": "This."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U11_L06_SB1",
+        "words": [
+          "Some",
+          "prefer",
+          "it",
+          "others",
+          "do",
+          "not",
+          "."
+        ],
+        "answer": "Some prefer it others do not.",
+        "explanation_uz": "ellipsis"
+      },
+      {
+        "id": "C1_U11_L06_SB2",
+        "words": [
+          "Anyone",
+          "wishing",
+          "to",
+          "may",
+          "do",
+          "so",
+          "."
+        ],
+        "answer": "Anyone wishing to may do so.",
+        "explanation_uz": "do so"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U11_L06_TR1",
+        "direction": "en-uz",
+        "source": "Some students prefer lectures, others do not.",
+        "answer": "Ba'zi talabalar ma'ruzani afzal ko'radi, boshqalar yo'q."
+      },
+      {
+        "id": "C1_U11_L06_TR2",
+        "direction": "uz-en",
+        "source": "Bu moslashuvchanlik muhim ekanini ko'rsatadi.",
+        "answer": "This suggests flexibility matters."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U11_L06_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U11_L06_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U11_L06_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Some students prefer lectures, others do not."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U11_L06_RP1",
+      "scenario": "Class",
+      "ai_role": "Teacher",
+      "learner_role": "You",
+      "goal": "Analyse a text",
+      "useful_expressions": [
+        "ellipsis",
+        "substitution",
+        "reference"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "analytic"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U11_L06_RP2",
+      "scenario": "Class",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I can see",
+        "this refers to",
+        "that is omitted"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "attentive"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "passage",
+      "identify",
+      "device",
+      "contrast",
+      "reader",
+      "retrieve",
+      "antecedent",
+      "trace",
+      "rhythm",
+      "terse",
+      "verbose",
+      "balance"
+    ],
+    "main_grammar": "cohesive devices in reading.",
+    "useful_expressions": [
+      "Some ..., others do not.",
+      "This suggests ...",
+      "The ones ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

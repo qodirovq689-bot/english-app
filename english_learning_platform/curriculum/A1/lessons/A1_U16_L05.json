@@ -1,0 +1,723 @@
+{
+  "lesson_id": "A1_U16_L05",
+  "level": "A1",
+  "unit_id": "A1_U16",
+  "lesson_number": 5,
+  "title_en": "What Do You Do When It Rains?",
+  "title_uz": "Yomg'ir yog'sa nima qilasiz?",
+  "duration_minutes": 12,
+  "topic": "Weather and activities",
+  "learning_objectives": [
+    {
+      "en": "Say what you do in different weather",
+      "uz": "Turli ob-havoda nima qilishingizni aytish"
+    },
+    {
+      "en": "Use When it's ..., I ...",
+      "uz": "When it's ..., I ... ishlatish"
+    },
+    {
+      "en": "Suggest activities",
+      "uz": "Mashg'ulotlarni taklif qilish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U16_L04"
+  ],
+  "communication_outcome": "You can say what you do in different kinds of weather.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U16_L05_V01",
+      "en": "when",
+      "ipa": "/wen/",
+      "pronunciation_uz": "ven",
+      "uz": "qachonki",
+      "part_of_speech": "conjunction",
+      "level": "A1",
+      "topic": "Weather and activities",
+      "example_en": "When it rains, I stay at home.",
+      "example_uz": "Yomg'ir yog'sa, men uyda qolaman.",
+      "collocations": "when it rains",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L05_V02",
+      "en": "stay",
+      "ipa": "/steɪ/",
+      "pronunciation_uz": "stey",
+      "uz": "qolmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Weather and activities",
+      "example_en": "I stay at home.",
+      "example_uz": "Men uyda qolaman.",
+      "collocations": "stay at home",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L05_V03",
+      "en": "outside",
+      "ipa": "/ˌaʊtˈsaɪd/",
+      "pronunciation_uz": "autsayd",
+      "uz": "tashqarida",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Weather and activities",
+      "example_en": "We play outside.",
+      "example_uz": "Biz tashqarida o'ynaymiz.",
+      "collocations": "go outside",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L05_V04",
+      "en": "inside",
+      "ipa": "/ˌɪnˈsaɪd/",
+      "pronunciation_uz": "insayd",
+      "uz": "ichkarida",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Weather and activities",
+      "example_en": "We stay inside.",
+      "example_uz": "Biz ichkarida qolamiz.",
+      "collocations": "stay inside",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L05_V05",
+      "en": "picnic",
+      "ipa": "/ˈpɪknɪk/",
+      "pronunciation_uz": "piknik",
+      "uz": "piknik",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Weather and activities",
+      "example_en": "We have a picnic in spring.",
+      "example_uz": "Biz bahorda piknik qilamiz.",
+      "collocations": "have a picnic",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L05_V06",
+      "en": "snowman",
+      "ipa": "/ˈsnəʊmæn/",
+      "pronunciation_uz": "snouman",
+      "uz": "qorbobo",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Weather and activities",
+      "example_en": "The children make a snowman.",
+      "example_uz": "Bolalar qorbobo yasaydi.",
+      "collocations": "build a snowman",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L05_V07",
+      "en": "swim",
+      "ipa": "/swɪm/",
+      "pronunciation_uz": "svim",
+      "uz": "suzmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Weather and activities",
+      "example_en": "I swim when it's hot.",
+      "example_uz": "Issiq bo'lsa suzaman.",
+      "collocations": "swim in the river",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L05_V08",
+      "en": "read",
+      "ipa": "/riːd/",
+      "pronunciation_uz": "riid",
+      "uz": "o'qimoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Weather and activities",
+      "example_en": "I read when it rains.",
+      "example_uz": "Yomg'ir yog'sa kitob o'qiyman.",
+      "collocations": "read a book",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L05_V09",
+      "en": "walk",
+      "ipa": "/wɔːk/",
+      "pronunciation_uz": "vook",
+      "uz": "sayr qilmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Weather and activities",
+      "example_en": "We walk in the park.",
+      "example_uz": "Biz bog'da sayr qilamiz.",
+      "collocations": "go for a walk",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U16_L05_V10",
+      "en": "fly a kite",
+      "ipa": "/flaɪ ə kaɪt/",
+      "pronunciation_uz": "flay e kayt",
+      "uz": "uçurtma uchirmoq",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Weather and activities",
+      "example_en": "We fly a kite when it's windy.",
+      "example_uz": "Shamolli bo'lsa uçurtma uchiramiz.",
+      "collocations": "fly a kite",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two friends decide what to do on a rainy day.",
+    "context_uz": "Ikki do'st yomg'irli kuni nima qilishni hal qilmoqda.",
+    "speakers": [
+      {
+        "name": "Farrux",
+        "role": "friend"
+      },
+      {
+        "name": "Gavhar",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Farrux",
+        "en": "It's raining. What do you do when it rains?",
+        "uz": "Yomg'ir yog'yapti. Yomg'ir yog'sa nima qilasan?"
+      },
+      {
+        "line": 2,
+        "speaker": "Gavhar",
+        "en": "I stay at home and read a book.",
+        "uz": "Uyda qolib kitob o'qiyman."
+      },
+      {
+        "line": 3,
+        "speaker": "Farrux",
+        "en": "I play games inside. What do you do when it's sunny?",
+        "uz": "Men ichkarida o'yin o'ynayman. Quyoshli bo'lsa nima qilasan?"
+      },
+      {
+        "line": 4,
+        "speaker": "Gavhar",
+        "en": "I go for a walk or have a picnic.",
+        "uz": "Sayrga chiqaman yoki piknik qilaman."
+      },
+      {
+        "line": 5,
+        "speaker": "Farrux",
+        "en": "And when it snows?",
+        "uz": "Qor yog'sa-chi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Gavhar",
+        "en": "We build a snowman. It's fun!",
+        "uz": "Qorbobo yasaymiz. Qiziq!"
+      }
+    ],
+    "key_expressions": [
+      "What do you do when it rains?",
+      "I stay at home.",
+      "We build a snowman."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What does Gavhar do when it rains?",
+        "answer": "She stays at home and reads."
+      },
+      {
+        "q": "What does she do when it's sunny?",
+        "answer": "She goes for a walk or has a picnic."
+      },
+      {
+        "q": "What do they do when it snows?",
+        "answer": "They build a snowman."
+      }
+    ],
+    "shadowing_task": "Say: When it rains, I stay at home and read."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G125",
+      "pattern": "When + it's/it rains, I + verb. What do you do when ...?",
+      "explanation_uz": "'When' - qachonki: When it rains, I read. When it's sunny, I swim. (gap boshida bo'lsa vergul). Savol: What do you do when it's cold? Ikki qismning tartibini o'zgartirish mumkin: I read when it rains (vergul kerak emas). 'it rains' - yomg'ir yog'adi (fe'l), 'it's rainy' - yomg'irli (sifat). Hozirgi: It rains, it snows, it's windy.",
+      "forms": {
+        "positive": "When it rains, I stay at home.",
+        "negative": "When it's cold, I don't swim.",
+        "question": "What do you do when it's sunny?"
+      },
+      "examples": [
+        {
+          "en": "When it's hot, I swim.",
+          "uz": "Issiq bo'lsa, men suzaman."
+        },
+        {
+          "en": "I stay inside when it rains.",
+          "uz": "Yomg'ir yog'sa, ichkarida qolaman."
+        },
+        {
+          "en": "What do you do when it snows?",
+          "uz": "Qor yog'sa nima qilasiz?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "When it will rain, I stay.",
+          "correct": "When it rains, I stay.",
+          "note_uz": "when dan keyin hozirgi zamon."
+        },
+        {
+          "incorrect": "When rains, I read.",
+          "correct": "When it rains, I read.",
+          "note_uz": "it kerak."
+        },
+        {
+          "incorrect": "I read, when it rains",
+          "correct": "I read when it rains.",
+          "note_uz": "oxirida vergul yo'q."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "when / rain / I / read",
+          "answer": "When it rains, I read."
+        },
+        {
+          "prompt": "I / swim / when / hot",
+          "answer": "I swim when it is hot."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: What do you do when it's hot? B: I swim in the river. A: And when it's windy? B: I fly a kite. A: What about when it's cold? B: I stay inside and drink hot tea.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U16_L05_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What does B do when it's hot?",
+        "options": [
+          "Reads",
+          "Swims in the river",
+          "Drinks tea",
+          "Flies a kite"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "swims in the river."
+      },
+      {
+        "q": "What does B do when it's windy?",
+        "options": [
+          "Reads",
+          "Swims",
+          "Flies a kite",
+          "Walks"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "flies a kite."
+      },
+      {
+        "q": "What does B do when it's cold?",
+        "options": [
+          "Has a picnic",
+          "Plays outside",
+          "Swims",
+          "Stays inside and drinks tea"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "stays inside, drinks tea."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "river",
+        "uz": "daryo"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "What do you do when it rains?",
+      "When it's hot, I swim.",
+      "I stay at home.",
+      "We have a picnic.",
+      "We build a snowman."
+    ],
+    "pronunciation_focus": "'picnic' - PIK-nik. 'outside' - aut-SAYD. 'snowman' - SNOU-men.",
+    "question_answer": [
+      {
+        "q": "What do you do when it rains?",
+        "model_answer": "I read a book."
+      },
+      {
+        "q": "What do you do when it's sunny?",
+        "model_answer": "I go for a walk."
+      }
+    ],
+    "sentence_construction": [
+      "Say what you do in 4 weather types.",
+      "Ask a friend What do you do when ...?"
+    ],
+    "short_monologue": "Describe your activities in 4 weather conditions (8 sentences).",
+    "ai_tutor_conversation": "The AI tutor asks What do you do when ...? Answer for 3 weather types."
+  },
+  "reading": {
+    "title": "Rainy Days and Sunny Days",
+    "text_en": "I like all kinds of weather. When it's sunny, I go outside and play football. When it rains, I stay at home and read. When it snows, I build a snowman with my little brother. When it's windy, we fly a kite in the park. Every day has fun things to do.",
+    "text_uz": "Menga har qanday ob-havo yoqadi. Quyoshli bo'lsa, tashqariga chiqib futbol o'ynayman. Yomg'ir yog'sa, uyda qolib kitob o'qiyman. Qor yog'sa, kichik ukam bilan qorbobo yasayman. Shamolli bo'lsa, bog'da uçurtma uchiramiz. Har kunda qiziqarli ishlar bor.",
+    "key_vocabulary": [
+      "all kinds of",
+      "little",
+      "fun"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "What the writer does in different weather."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does he do when it's sunny?",
+        "answer": "Plays football outside."
+      },
+      {
+        "q": "What does he do when it snows?",
+        "answer": "Builds a snowman."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Does he dislike rain?",
+        "answer": "No, he reads when it rains."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U16_L05_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Turli ob-havoda nima qilishingiz haqida 8 gap yozing (When ...).",
+    "model_answer": "When it's sunny, I play football. When it rains, I read. When it's cold, I drink tea. When it snows, I build a snowman. When it's windy, I fly a kite. When it's hot, I swim.",
+    "assessment_criteria": [
+      "Uses When ..., I ...",
+      "8 sentences"
+    ],
+    "common_mistakes": [
+      "When will rain",
+      "When rains"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U16_L05_MC1",
+        "q": "___ it rains, I read.",
+        "options": [
+          "Where",
+          "When",
+          "What",
+          "Who"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "When."
+      },
+      {
+        "id": "A1_U16_L05_MC2",
+        "q": "When it ___, I stay at home.",
+        "options": [
+          "raining",
+          "will rain",
+          "rains",
+          "rain"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "it rains."
+      },
+      {
+        "id": "A1_U16_L05_MC3",
+        "q": "I swim ___ it's hot.",
+        "options": [
+          "what",
+          "where",
+          "which",
+          "when"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "when."
+      },
+      {
+        "id": "A1_U16_L05_MC4",
+        "q": "What do you do ___ it snows?",
+        "options": [
+          "when",
+          "how",
+          "where",
+          "if to"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "when."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U16_L05_FB1",
+        "sentence": "____ it rains, I read.",
+        "answer": "When",
+        "explanation_uz": "When."
+      },
+      {
+        "id": "A1_U16_L05_FB2",
+        "sentence": "I swim ____ it's hot.",
+        "answer": "when",
+        "explanation_uz": "when."
+      },
+      {
+        "id": "A1_U16_L05_FB3",
+        "sentence": "When it ____, I stay inside.",
+        "answer": "rains",
+        "explanation_uz": "it rains."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U16_L05_SB1",
+        "words": [
+          "When",
+          "it",
+          "rains",
+          "I",
+          "read",
+          "."
+        ],
+        "answer": "When it rains I read.",
+        "explanation_uz": "When it rains, I read."
+      },
+      {
+        "id": "A1_U16_L05_SB2",
+        "words": [
+          "What",
+          "do",
+          "you",
+          "do",
+          "when",
+          "it",
+          "snows",
+          "?"
+        ],
+        "answer": "What do you do when it snows?",
+        "explanation_uz": "What do you do when ...?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U16_L05_TR1",
+        "direction": "en-uz",
+        "source": "When it rains, I stay at home.",
+        "answer": "Yomg'ir yog'sa, uyda qolaman."
+      },
+      {
+        "id": "A1_U16_L05_TR2",
+        "direction": "uz-en",
+        "source": "Issiq bo'lsa suzaman.",
+        "answer": "I swim when it's hot."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U16_L05_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va ob-havo va mashg'ulotni toping."
+    },
+    "speaking_task": {
+      "id": "A1_U16_L05_ST1",
+      "instruction_uz": "Ob-havoga qarab nima qilishingizni ayting."
+    },
+    "writing_task": {
+      "id": "A1_U16_L05_WT1",
+      "instruction_uz": "Ob-havoga qarab mashg'ulotlaringizni yozing.",
+      "model_answer": "When it rains, I read. When it's sunny, I play football."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U16_L05_RP1",
+      "scenario": "Weather chat",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Say what you do",
+      "useful_expressions": [
+        "What do you do when ...?",
+        "When it's ..., I ...",
+        "Me too!"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 1 question",
+        "said 3 activities"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U16_L05_RP2",
+      "scenario": "Plan",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Plan a day",
+      "useful_expressions": [
+        "If it's sunny, let's ...",
+        "When it rains, we ...",
+        "OK!"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "made 2 plans",
+        "used when"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "when",
+      "stay",
+      "outside",
+      "inside",
+      "picnic",
+      "snowman",
+      "swim",
+      "read",
+      "walk",
+      "fly a kite"
+    ],
+    "main_grammar": "When + it's/it rains, I + verb. What do you do when ...?",
+    "useful_expressions": [
+      "When it rains, I read.",
+      "What do you do when it's hot?",
+      "I swim when it's hot."
+    ],
+    "checklist": [
+      "I can say what I do in 4 weathers",
+      "I use when correctly",
+      "I can ask What do you do when ...?"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write 6 When sentences.",
+    "Ask 3 people What do you do when it rains?"
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

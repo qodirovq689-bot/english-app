@@ -1,0 +1,785 @@
+{
+  "lesson_id": "B2_U05_L02",
+  "level": "B2",
+  "unit_id": "B2_U05",
+  "lesson_number": 2,
+  "title_en": "I Wish People Would Recycle More",
+  "title_uz": "Qaniydi odamlar ko'proq qayta ishlasa",
+  "duration_minutes": 12,
+  "topic": "wish + would / could: complaints and global issues",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: wish + would / could: complaints and global issues",
+      "uz": "Grammatikani qo'llash: wish + would / could: complaints and global issues"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B2 skills",
+      "uz": "B2 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B2_U05_L01"
+  ],
+  "communication_outcome": "You can talk and write about: wish + would / could: complaints and global issues.",
+  "vocabulary": [
+    {
+      "vocab_id": "B2_U05_L02_V01",
+      "en": "climate",
+      "ipa": "/ˈklaɪmət/",
+      "pronunciation_uz": "klaymet",
+      "uz": "iqlim",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "wish + would / could: complaints and global issues",
+      "example_en": "Climate change.",
+      "example_uz": "Iqlim o'zgarishi.",
+      "collocations": "climate crisis",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U05_L02_V02",
+      "en": "emissions",
+      "ipa": "/ɪˈmɪʃnz/",
+      "pronunciation_uz": "imishnz",
+      "uz": "chiqindi gazlar",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "wish + would / could: complaints and global issues",
+      "example_en": "Reduce emissions.",
+      "example_uz": "Chiqindi gazlarni kamaytiring.",
+      "collocations": "carbon emissions",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U05_L02_V03",
+      "en": "pollute",
+      "ipa": "/pəˈluːt/",
+      "pronunciation_uz": "pelluut",
+      "uz": "ifloslantirmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "wish + would / could: complaints and global issues",
+      "example_en": "Factories pollute rivers.",
+      "example_uz": "Zavodlar daryolarni ifloslantiradi.",
+      "collocations": "pollute the air",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U05_L02_V04",
+      "en": "renewable",
+      "ipa": "/rɪˈnjuːəbl/",
+      "pronunciation_uz": "rinyuuebl",
+      "uz": "qayta tiklanadigan",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "wish + would / could: complaints and global issues",
+      "example_en": "Renewable energy.",
+      "example_uz": "Qayta tiklanadigan energiya.",
+      "collocations": "renewable sources",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U05_L02_V05",
+      "en": "landfill",
+      "ipa": "/ˈlændfɪl/",
+      "pronunciation_uz": "landfil",
+      "uz": "poligon",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "wish + would / could: complaints and global issues",
+      "example_en": "Waste goes to landfill.",
+      "example_uz": "Chiqindi poligonga boradi.",
+      "collocations": "landfill site",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U05_L02_V06",
+      "en": "single-use",
+      "ipa": "/ˌsɪŋɡl ˈjuːs/",
+      "pronunciation_uz": "singl yuus",
+      "uz": "bir martalik",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "wish + would / could: complaints and global issues",
+      "example_en": "Single-use plastic.",
+      "example_uz": "Bir martalik plastik.",
+      "collocations": "ban single-use",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U05_L02_V07",
+      "en": "campaign",
+      "ipa": "/kæmˈpeɪn/",
+      "pronunciation_uz": "kempeyn",
+      "uz": "kampaniya",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "wish + would / could: complaints and global issues",
+      "example_en": "Launch a campaign.",
+      "example_uz": "Kampaniya boshlang.",
+      "collocations": "a campaign for",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U05_L02_V08",
+      "en": "regulate",
+      "ipa": "/ˈreɡjuleɪt/",
+      "pronunciation_uz": "regyuleyt",
+      "uz": "tartibga solmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "wish + would / could: complaints and global issues",
+      "example_en": "Regulate emissions.",
+      "example_uz": "Chiqindilarni tartibga soling.",
+      "collocations": "strictly regulated",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U05_L02_V09",
+      "en": "responsible",
+      "ipa": "/rɪˈspɒnsəbl/",
+      "pronunciation_uz": "rispon'sebl",
+      "uz": "mas'ul",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "wish + would / could: complaints and global issues",
+      "example_en": "Be responsible.",
+      "example_uz": "Mas'ul bo'ling.",
+      "collocations": "responsible for",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U05_L02_V10",
+      "en": "ignore",
+      "ipa": "/ɪɡˈnɔː/",
+      "pronunciation_uz": "ignoo",
+      "uz": "e'tibor bermaslik",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "wish + would / could: complaints and global issues",
+      "example_en": "Governments ignore it.",
+      "example_uz": "Hukumatlar e'tibor bermaydi.",
+      "collocations": "ignore the problem",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U05_L02_V11",
+      "en": "urgent",
+      "ipa": "/ˈɜːdʒənt/",
+      "pronunciation_uz": "ejent",
+      "uz": "shoshilinch",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "wish + would / could: complaints and global issues",
+      "example_en": "An urgent matter.",
+      "example_uz": "Shoshilinch masala.",
+      "collocations": "urgent action",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U05_L02_V12",
+      "en": "habit",
+      "ipa": "/ˈhæbɪt/",
+      "pronunciation_uz": "xebit",
+      "uz": "odat",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "wish + would / could: complaints and global issues",
+      "example_en": "Change your habits.",
+      "example_uz": "Odatlaringizni o'zgartiring.",
+      "collocations": "a bad habit",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U05_L02_V13",
+      "en": "awareness",
+      "ipa": "/əˈweənəs/",
+      "pronunciation_uz": "eweenes",
+      "uz": "xabardorlik",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "wish + would / could: complaints and global issues",
+      "example_en": "Raise awareness.",
+      "example_uz": "Xabardorlikni oshiring.",
+      "collocations": "raise awareness",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U05_L02_V14",
+      "en": "wasteful",
+      "ipa": "/ˈweɪstfl/",
+      "pronunciation_uz": "weystfl",
+      "uz": "isrofgar",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "wish + would / could: complaints and global issues",
+      "example_en": "A wasteful habit.",
+      "example_uz": "Isrofgarlik odati.",
+      "collocations": "wasteful use",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two activists discuss environmental problems.",
+    "context_uz": "Ikki faol ekologik muammolarni muhokama qiladi.",
+    "speakers": [
+      {
+        "name": "Ria",
+        "role": "activist"
+      },
+      {
+        "name": "Ken",
+        "role": "activist"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Ria",
+        "en": "I wish people would recycle more. So much plastic still goes to landfill.",
+        "uz": "Qaniydi odamlar ko'proq qayta ishlasa. Hali ham juda ko'p plastik poligonga ketadi."
+      },
+      {
+        "line": 2,
+        "speaker": "Ken",
+        "en": "And I wish governments would regulate emissions more strictly.",
+        "uz": "Va qaniydi hukumatlar chiqindi gazlarni qattiqroq tartibga solsa."
+      },
+      {
+        "line": 3,
+        "speaker": "Ria",
+        "en": "I wish companies wouldn't use so much single-use packaging.",
+        "uz": "Qaniydi kompaniyalar bunchalik ko'p bir martalik qadoq ishlatmasa."
+      },
+      {
+        "line": 4,
+        "speaker": "Ken",
+        "en": "If only more people would take the problem seriously.",
+        "uz": "Qaniydi ko'proq odamlar muammoga jiddiy qarasa."
+      },
+      {
+        "line": 5,
+        "speaker": "Ria",
+        "en": "I wish I could do more, but one person can't change everything.",
+        "uz": "Qaniydi ko'proq narsa qila olsam, lekin bir odam hamma narsani o'zgartira olmaydi."
+      },
+      {
+        "line": 6,
+        "speaker": "Ken",
+        "en": "True, but raising awareness helps. I wish you wouldn't give up.",
+        "uz": "To'g'ri, lekin xabardorlikni oshirish yordam beradi. Qaniydi taslim bo'lmasangiz."
+      }
+    ],
+    "key_expressions": [
+      "I wish people would recycle more.",
+      "I wish companies wouldn't use so much packaging.",
+      "I wish I could do more."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What goes to landfill?",
+        "answer": "Plastic."
+      },
+      {
+        "q": "What do they want governments to do?",
+        "answer": "Regulate emissions."
+      },
+      {
+        "q": "What helps?",
+        "answer": "Raising awareness."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B2_G386",
+      "pattern": "wish + would (complaints about others/situations), wish + could (ability), wish + were (state)",
+      "explanation_uz": "wish + would + V1: boshqalarning odati yoki voqelikdan norozilik (o'zgarish mumkin): I wish he would listen. I wish prices would fall. wish + wouldn't: I wish you wouldn't interrupt. O'zimizga nisbatan would ishlatilmaydi: I wish I could (not 'would'). Noaniq o'zgarish: I wish it would stop raining. Global masalalar: I wish governments would act. If only + would ham mumkin.",
+      "forms": {
+        "positive": "I wish people would recycle more.",
+        "negative": "I wish you wouldn't interrupt.",
+        "question": "What do you wish would change?"
+      },
+      "examples": [
+        {
+          "en": "I wish people would recycle more.",
+          "uz": "Qaniydi odamlar ko'proq qayta ishlasa."
+        },
+        {
+          "en": "I wish you wouldn't interrupt me.",
+          "uz": "Qaniydi gapimni bo'lmasangiz."
+        },
+        {
+          "en": "I wish governments would act now.",
+          "uz": "Qaniydi hukumatlar hozir harakat qilsa."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I wish I would speak French.",
+          "correct": "I wish I could speak French.",
+          "note_uz": "o'zim: could."
+        },
+        {
+          "incorrect": "I wish he doesn't shout.",
+          "correct": "I wish he wouldn't shout.",
+          "note_uz": "wouldn't."
+        },
+        {
+          "incorrect": "I wish prices will fall.",
+          "correct": "I wish prices would fall.",
+          "note_uz": "would."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "wish / would / recycle / people / I / more",
+          "answer": "I wish people would recycle more"
+        },
+        {
+          "prompt": "interrupt / wouldn't / you / wish / I",
+          "answer": "I wish you wouldn't interrupt"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: I wish the neighbours would turn the music down. B: I wish they wouldn't play it so late. A: I wish I could sleep. B: Let's ask them politely.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B2_audio_p02_a.zip",
+      "file": "B2_U05_L02_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "A wishes?",
+        "options": [
+          "Sleep less",
+          "Music down",
+          "Music up",
+          "Party"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "down."
+      },
+      {
+        "q": "B wishes?",
+        "options": [
+          "More",
+          "Louder",
+          "Not so late",
+          "Never"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "late."
+      },
+      {
+        "q": "Plan?",
+        "options": [
+          "Move",
+          "Shout",
+          "Ignore",
+          "Ask politely"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "politely."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "I wish people would recycle more.",
+        "uz": "Qaniydi odamlar ko'proq qayta ishlasa."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "I wish people would recycle more. So much plastic still goes to landfill.",
+      "I wish people would ...",
+      "I wish you wouldn't ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What goes to landfill?",
+        "model_answer": "Plastic."
+      },
+      {
+        "q": "What do they want governments to do?",
+        "model_answer": "Regulate emissions."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: voice complaints and wishes for change"
+  },
+  "reading": {
+    "title": "Can Wishes Change the World?",
+    "text_en": "It is easy to complain: 'I wish politicians would act' or 'I wish factories wouldn't pollute the rivers.' However, wishing alone changes nothing. Campaigns work when people turn wishes into demands. For example, many shops now charge for plastic bags because customers asked for change. If everyone wished only for what they could control, they would rather say 'I wish I could do more' and then take one small step. Small, consistent actions often matter more than large wishes. In that sense, a wish becomes powerful only when it is shared by many people who are ready to act on it.",
+    "text_uz": "Shikoyat qilish oson: 'Qaniydi siyosatchilar harakat qilsa' yoki 'Qaniydi zavodlar daryolarni ifloslantirmasa.' Biroq faqat istak hech narsani o'zgartirmaydi. Kampaniyalar odamlar istaklarni talablarga aylantirganda ishlaydi. Masalan, ko'p do'konlar endi plastik paketlar uchun haq oladi, chunki mijozlar o'zgarishni so'ragan. Hamma faqat nazorat qila oladigan narsani istasa, 'Qaniydi ko'proq narsa qila olsam' deb, keyin bitta kichik qadam tashlardi. Kichik, izchil harakatlar ko'pincha katta istaklardan muhimroq. Shu ma'noda, orzu faqat unga amal qilishga tayyor ko'p odamlar tomonidan bo'lishilgandagina kuchli bo'ladi.",
+    "key_vocabulary": [
+      "demands",
+      "consistent",
+      "politicians"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Wishes and change."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "When do campaigns work?",
+        "answer": "When wishes become demands."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What do shops charge for?",
+        "answer": "Plastic bags."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B2_reading_v2_p03.zip",
+      "file": "B2_U05_L02_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 6 sentences with wish + would/wouldn't/could about problems in your community.",
+    "model_answer": "I wish people would recycle more. I wish drivers wouldn't park on the pavement. I wish the council would plant more trees. I wish buses would come more often. I wish I could cycle to work safely. I wish shops wouldn't use plastic bags.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "I wish I would speak French.",
+      "I wish he doesn't shout."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B2_U05_L02_MC1",
+        "q": "I wish people ___ recycle more.",
+        "options": [
+          "did",
+          "would",
+          "are",
+          "will"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "would."
+      },
+      {
+        "id": "B2_U05_L02_MC2",
+        "q": "I wish you ___ interrupt me.",
+        "options": [
+          "won't",
+          "didn't to",
+          "wouldn't",
+          "don't"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "wouldn't."
+      },
+      {
+        "id": "B2_U05_L02_MC3",
+        "q": "I wish I ___ do more.",
+        "options": [
+          "did to",
+          "would",
+          "will",
+          "could"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "could."
+      },
+      {
+        "id": "B2_U05_L02_MC4",
+        "q": "I wish prices ___ fall.",
+        "options": [
+          "would",
+          "are",
+          "do",
+          "will"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "would."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B2_U05_L02_FB1",
+        "sentence": "I wish people ____ recycle more.",
+        "answer": "would",
+        "explanation_uz": "would."
+      },
+      {
+        "id": "B2_U05_L02_FB2",
+        "sentence": "I wish you ____ interrupt.",
+        "answer": "wouldn't",
+        "explanation_uz": "wouldn't."
+      },
+      {
+        "id": "B2_U05_L02_FB3",
+        "sentence": "I wish I ____ do more.",
+        "answer": "could",
+        "explanation_uz": "could."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B2_U05_L02_SB1",
+        "words": [
+          "I",
+          "wish",
+          "people",
+          "would",
+          "recycle",
+          "more",
+          "."
+        ],
+        "answer": "I wish people would recycle more.",
+        "explanation_uz": "wish would"
+      },
+      {
+        "id": "B2_U05_L02_SB2",
+        "words": [
+          "I",
+          "wish",
+          "you",
+          "wouldn't",
+          "interrupt",
+          "me",
+          "."
+        ],
+        "answer": "I wish you wouldn't interrupt me.",
+        "explanation_uz": "wish wouldn't"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B2_U05_L02_TR1",
+        "direction": "en-uz",
+        "source": "I wish governments would act now.",
+        "answer": "Qaniydi hukumatlar hozir harakat qilsa."
+      },
+      {
+        "id": "B2_U05_L02_TR2",
+        "direction": "uz-en",
+        "source": "Qaniydi gapimni bo'lmasangiz.",
+        "answer": "I wish you wouldn't interrupt me."
+      }
+    ],
+    "listening_task": {
+      "id": "B2_U05_L02_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B2_U05_L02_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B2_U05_L02_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "I wish people would recycle more."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B2_U05_L02_RP1",
+      "scenario": "Town hall",
+      "ai_role": "Activist",
+      "learner_role": "You",
+      "goal": "Request changes",
+      "useful_expressions": [
+        "I wish the council would ...",
+        "I wish companies wouldn't ...",
+        "If only ... would"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "wish would"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B2_U05_L02_RP2",
+      "scenario": "Class",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Discuss global issues",
+      "useful_expressions": [
+        "I wish people would ...",
+        "I wish I could ...",
+        "Urgent action"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "issues"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "climate",
+      "emissions",
+      "pollute",
+      "renewable",
+      "landfill",
+      "single-use",
+      "campaign",
+      "regulate",
+      "responsible",
+      "ignore",
+      "urgent",
+      "habit",
+      "awareness",
+      "wasteful"
+    ],
+    "main_grammar": "wish + would for complaints.",
+    "useful_expressions": [
+      "I wish people would ...",
+      "I wish you wouldn't ...",
+      "I wish I could ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

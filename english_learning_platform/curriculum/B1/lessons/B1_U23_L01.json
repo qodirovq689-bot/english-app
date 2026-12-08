@@ -1,0 +1,750 @@
+{
+  "lesson_id": "B1_U23_L01",
+  "level": "B1",
+  "unit_id": "B1_U23",
+  "lesson_number": 1,
+  "title_en": "I Wish I Had More Time (Review)",
+  "title_uz": "Qaniydi vaqtim ko'proq bo'lsa (takrorlash)",
+  "duration_minutes": 12,
+  "topic": "Wishes about the present: I wish + past simple",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: wishes about the present: i wish + past simple",
+      "uz": "Grammatikani qo'llash: wishes about the present: i wish + past simple"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B1_U22_L08"
+  ],
+  "communication_outcome": "You can talk and write about: wishes about the present: i wish + past simple.",
+  "vocabulary": [
+    {
+      "vocab_id": "B1_U23_L01_V01",
+      "en": "wish",
+      "ipa": "/wɪʃ/",
+      "pronunciation_uz": "vish",
+      "uz": "orzu qilmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Wishes about the present: I wish + past simple",
+      "example_en": "I wish I were rich.",
+      "example_uz": "Qaniydi boy bo'lsam.",
+      "collocations": "I wish I could",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U23_L01_V02",
+      "en": "regret",
+      "ipa": "/rɪˈɡret/",
+      "pronunciation_uz": "rigret",
+      "uz": "afsuslanish",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Wishes about the present: I wish + past simple",
+      "example_en": "I have no regrets.",
+      "example_uz": "Afsuslarim yo'q.",
+      "collocations": "a big regret",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U23_L01_V03",
+      "en": "unfortunately",
+      "ipa": "/ʌnˈfɔːtʃnətli/",
+      "pronunciation_uz": "anfoochenetli",
+      "uz": "afsuski",
+      "part_of_speech": "adverb",
+      "level": "B1",
+      "topic": "Wishes about the present: I wish + past simple",
+      "example_en": "Unfortunately, I can't come.",
+      "example_uz": "Afsuski, kela olmayman.",
+      "collocations": "unfortunately, ...",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U23_L01_V04",
+      "en": "flat",
+      "ipa": "/flæt/",
+      "pronunciation_uz": "flet",
+      "uz": "kvartira",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Wishes about the present: I wish + past simple",
+      "example_en": "I live in a small flat.",
+      "example_uz": "Men kichik kvartirada yashayman.",
+      "collocations": "rent a flat",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U23_L01_V05",
+      "en": "garden",
+      "ipa": "/ˈɡɑːdn/",
+      "pronunciation_uz": "gaadn",
+      "uz": "bog'",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Wishes about the present: I wish + past simple",
+      "example_en": "I wish I had a garden.",
+      "example_uz": "Qaniydi bog'im bo'lsa.",
+      "collocations": "a large garden",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U23_L01_V06",
+      "en": "rich",
+      "ipa": "/rɪtʃ/",
+      "pronunciation_uz": "rich",
+      "uz": "boy",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Wishes about the present: I wish + past simple",
+      "example_en": "He's very rich.",
+      "example_uz": "U juda boy.",
+      "collocations": "get rich",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U23_L01_V07",
+      "en": "tall",
+      "ipa": "/tɔːl/",
+      "pronunciation_uz": "tool",
+      "uz": "bo'yi baland",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Wishes about the present: I wish + past simple",
+      "example_en": "I wish I were taller.",
+      "example_uz": "Qaniydi bo'yim balandroq bo'lsa.",
+      "collocations": "tall and slim",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U23_L01_V08",
+      "en": "lonely",
+      "ipa": "/ˈləʊnli/",
+      "pronunciation_uz": "lounli",
+      "uz": "yolg'iz",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Wishes about the present: I wish + past simple",
+      "example_en": "I feel lonely.",
+      "example_uz": "O'zimni yolg'iz his qilaman.",
+      "collocations": "feel lonely",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U23_L01_V09",
+      "en": "noisy",
+      "ipa": "/ˈnɔɪzi/",
+      "pronunciation_uz": "noyzi",
+      "uz": "shovqinli",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Wishes about the present: I wish + past simple",
+      "example_en": "The street is noisy.",
+      "example_uz": "Ko'cha shovqinli.",
+      "collocations": "a noisy street",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U23_L01_V10",
+      "en": "spare time",
+      "ipa": "/speə taɪm/",
+      "pronunciation_uz": "spee taym",
+      "uz": "bo'sh vaqt",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Wishes about the present: I wish + past simple",
+      "example_en": "I have little spare time.",
+      "example_uz": "Bo'sh vaqtim kam.",
+      "collocations": "in your spare time",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U23_L01_V11",
+      "en": "commute",
+      "ipa": "/kəˈmjuːt/",
+      "pronunciation_uz": "kemyuut",
+      "uz": "ishga qatnamoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Wishes about the present: I wish + past simple",
+      "example_en": "I commute by train.",
+      "example_uz": "Ishga poyezdda qatnayman.",
+      "collocations": "a long commute",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U23_L01_V12",
+      "en": "neighbourhood",
+      "ipa": "/ˈneɪbəhʊd/",
+      "pronunciation_uz": "neybehud",
+      "uz": "mahalla",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Wishes about the present: I wish + past simple",
+      "example_en": "It's a quiet neighbourhood.",
+      "example_uz": "Bu tinch mahalla.",
+      "collocations": "a safe neighbourhood",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two friends talk about things they wish were different.",
+    "context_uz": "Ikki do'st boshqacha bo'lishini istagan narsalar haqida gaplashadi.",
+    "speakers": [
+      {
+        "name": "Nina",
+        "role": "friend"
+      },
+      {
+        "name": "Omar",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Nina",
+        "en": "I wish I had more spare time. I'm always busy.",
+        "uz": "Qaniydi bo'sh vaqtim ko'proq bo'lsa. Doim bandman."
+      },
+      {
+        "line": 2,
+        "speaker": "Omar",
+        "en": "I wish I didn't commute two hours every day.",
+        "uz": "Qaniydi har kuni ikki soat qatnamasam."
+      },
+      {
+        "line": 3,
+        "speaker": "Nina",
+        "en": "Don't you live near the office?",
+        "uz": "Ofis yaqinida yashamaysizmi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Omar",
+        "en": "No. I wish I lived closer. My flat is small and noisy too.",
+        "uz": "Yo'q. Qaniydi yaqinroq yashasam. Kvartiram ham kichik va shovqinli."
+      },
+      {
+        "line": 5,
+        "speaker": "Nina",
+        "en": "I wish I could help. Maybe you could move.",
+        "uz": "Qaniydi yordam bera olsam. Balki ko'chib o'tarsiz."
+      },
+      {
+        "line": 6,
+        "speaker": "Omar",
+        "en": "I wish it were that easy. Unfortunately, rent is high.",
+        "uz": "Qaniydi bu shunchalik oson bo'lsa. Afsuski, ijara baland."
+      }
+    ],
+    "key_expressions": [
+      "I wish I had more spare time.",
+      "I wish I lived closer.",
+      "I wish it were that easy."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What does Nina wish for?",
+        "answer": "More spare time."
+      },
+      {
+        "q": "How long is Omar's commute?",
+        "answer": "Two hours."
+      },
+      {
+        "q": "Why can't Omar move?",
+        "answer": "Rent is high."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B1_G337",
+      "pattern": "wish + past simple for present situations",
+      "explanation_uz": "Hozirgi holatdan afsuslanish: I wish + past simple. I wish I had more time. (Aslida vaqtim yo'q.) I wish I lived by the sea. I wish I could speak French. be fe'li: I wish I were / was taller. Hozirgi haqiqatning aksi, shuning uchun o'tgan zamon shakli ishlatiladi, lekin ma'no hozirgi.",
+      "forms": {
+        "positive": "I wish I had more time.",
+        "negative": "I wish I didn't live so far away.",
+        "question": "What do you wish?"
+      },
+      "examples": [
+        {
+          "en": "I wish I had a bigger flat.",
+          "uz": "Qaniydi kattaroq kvartiram bo'lsa."
+        },
+        {
+          "en": "I wish I could drive.",
+          "uz": "Qaniydi mashina haydasam."
+        },
+        {
+          "en": "She wishes she lived in Paris.",
+          "uz": "U Parijda yashasa edi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I wish I have more time.",
+          "correct": "I wish I had more time.",
+          "note_uz": "wish + past."
+        },
+        {
+          "incorrect": "I wish I can swim.",
+          "correct": "I wish I could swim.",
+          "note_uz": "could."
+        },
+        {
+          "incorrect": "I wish I am taller.",
+          "correct": "I wish I were taller.",
+          "note_uz": "were/was."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "wish / I / more / time / had / I",
+          "answer": "I wish I had more time"
+        },
+        {
+          "prompt": "could / I / wish / swim / I",
+          "answer": "I wish I could swim"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: I wish I could play the guitar. B: Why don't you take lessons? A: I wish I had the time! B: Try ten minutes a day.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B1_audio_p05_c.zip",
+      "file": "B1_U23_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "A wishes?",
+        "options": [
+          "Cook",
+          "Play guitar",
+          "Sing",
+          "Run"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "guitar."
+      },
+      {
+        "q": "B suggests?",
+        "options": [
+          "Give up",
+          "Sell it",
+          "Take lessons",
+          "Buy one"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "lessons."
+      },
+      {
+        "q": "A lacks?",
+        "options": [
+          "Money",
+          "Talent",
+          "A guitar",
+          "Time"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "time."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "I wish I had a bigger flat.",
+        "uz": "Qaniydi kattaroq kvartiram bo'lsa."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "I wish I had more spare time. I'm always busy.",
+      "I wish I had more time.",
+      "I wish I could drive."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What does Nina wish for?",
+        "model_answer": "More spare time."
+      },
+      {
+        "q": "How long is Omar's commute?",
+        "model_answer": "Two hours."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: talk about present wishes"
+  },
+  "reading": {
+    "title": "If Only...",
+    "text_en": "Everyone has wishes. Anna wishes she lived in a warmer country because winters here are long and grey. Her brother wishes he were taller so that he could join the basketball team. Their father wishes he had a garden, but they live in a small flat. Unfortunately, wishes are not always possible. However, small changes can make a difference: Anna now walks outside every day. Their mother wishes she had more free time, so she has started to read for half an hour every night. The family often talks about their wishes at dinner, and they laugh together. Perhaps the most important wish is that everyone stays healthy and happy.",
+    "text_uz": "Hammada orzular bor. Anna issiqroq mamlakatda yashashni istaydi, chunki bu yerda qishlar uzun va kulrang. Uning akasi basketbol jamoasiga kira olishi uchun bo'yi balandroq bo'lishini istaydi. Ularning otasi bog'i bo'lishini istaydi, lekin ular kichik kvartirada yashaydi. Afsuski, orzular har doim ham amalga oshmaydi. Biroq kichik o'zgarishlar farq qilishi mumkin: Anna endi har kuni tashqarida sayr qiladi. Ularning onasi ko'proq bo'sh vaqti bo'lishini istaydi, shuning uchun har kecha yarim soat kitob o'qiy boshladi. Oila kechki ovqatda ko'pincha orzulari haqida gaplashadi va birga kulishadi. Balki eng muhim istak hamma sog'lom va baxtli bo'lishidir.",
+    "key_vocabulary": [
+      "winters",
+      "grey",
+      "difference"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Wishes."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Why does Anna wish for a warmer country?",
+        "answer": "Winters are long and grey."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Why does her brother wish he were taller?",
+        "answer": "To join the basketball team."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B1_reading_v2_p12.zip",
+      "file": "B1_U23_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 6 sentences: things you wish were different now.",
+    "model_answer": "I wish I had more time. I wish I could speak French. I wish I lived near the sea. I wish I were taller. I wish I didn't work so late. I wish I had a garden.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "I wish I have more time.",
+      "I wish I can swim."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B1_U23_L01_MC1",
+        "q": "I wish I ___ more time.",
+        "options": [
+          "will have",
+          "had",
+          "have",
+          "having"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "past."
+      },
+      {
+        "id": "B1_U23_L01_MC2",
+        "q": "I wish I ___ swim.",
+        "options": [
+          "will",
+          "am able",
+          "could",
+          "can"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "could."
+      },
+      {
+        "id": "B1_U23_L01_MC3",
+        "q": "I wish I ___ taller.",
+        "options": [
+          "will be",
+          "am",
+          "being",
+          "were"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "were."
+      },
+      {
+        "id": "B1_U23_L01_MC4",
+        "q": "She wishes she ___ in Paris.",
+        "options": [
+          "lived",
+          "lives",
+          "is living",
+          "live"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "lived."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B1_U23_L01_FB1",
+        "sentence": "I wish I ____ a car.",
+        "answer": "had",
+        "explanation_uz": "had."
+      },
+      {
+        "id": "B1_U23_L01_FB2",
+        "sentence": "I wish I ____ speak French.",
+        "answer": "could",
+        "explanation_uz": "could."
+      },
+      {
+        "id": "B1_U23_L01_FB3",
+        "sentence": "I wish it ____ warmer.",
+        "answer": "were",
+        "explanation_uz": "were."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B1_U23_L01_SB1",
+        "words": [
+          "I",
+          "wish",
+          "I",
+          "had",
+          "more",
+          "time",
+          "."
+        ],
+        "answer": "I wish I had more time.",
+        "explanation_uz": "wish"
+      },
+      {
+        "id": "B1_U23_L01_SB2",
+        "words": [
+          "I",
+          "wish",
+          "I",
+          "could",
+          "swim",
+          "."
+        ],
+        "answer": "I wish I could swim.",
+        "explanation_uz": "could"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B1_U23_L01_TR1",
+        "direction": "en-uz",
+        "source": "I wish I had a garden.",
+        "answer": "Qaniydi bog'im bo'lsa."
+      },
+      {
+        "id": "B1_U23_L01_TR2",
+        "direction": "uz-en",
+        "source": "Qaniydi mashina haydasam.",
+        "answer": "I wish I could drive."
+      }
+    ],
+    "listening_task": {
+      "id": "B1_U23_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B1_U23_L01_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B1_U23_L01_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "I wish I had more time."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B1_U23_L01_RP1",
+      "scenario": "Cafe",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Share wishes",
+      "useful_expressions": [
+        "I wish I had ...",
+        "I wish I could ...",
+        "Unfortunately, ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "wish"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B1_U23_L01_RP2",
+      "scenario": "Home",
+      "ai_role": "Family",
+      "learner_role": "You",
+      "goal": "Talk about your flat",
+      "useful_expressions": [
+        "I wish it were ...",
+        "I wish we had ...",
+        "I wish I lived ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 sentences",
+        "wish"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "wish",
+      "regret",
+      "unfortunately",
+      "flat",
+      "garden",
+      "rich",
+      "tall",
+      "lonely",
+      "noisy",
+      "spare time",
+      "commute",
+      "neighbourhood"
+    ],
+    "main_grammar": "wish + past simple for present regrets.",
+    "useful_expressions": [
+      "I wish I had more time.",
+      "I wish I could drive.",
+      "I wish it were warmer."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

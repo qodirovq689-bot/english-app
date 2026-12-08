@@ -1,0 +1,730 @@
+{
+  "lesson_id": "A1_U09_L07",
+  "level": "A1",
+  "unit_id": "A1_U09",
+  "lesson_number": 7,
+  "title_en": "How Much Is This Jacket?",
+  "title_uz": "Bu kurtka qancha turadi?",
+  "duration_minutes": 12,
+  "topic": "Buying clothes: prices and paying",
+  "learning_objectives": [
+    {
+      "en": "Ask the price of clothes",
+      "uz": "Kiyim narxini so'rash"
+    },
+    {
+      "en": "Use how much with this/these",
+      "uz": "this/these bilan how much ishlatish"
+    },
+    {
+      "en": "Pay and say thank you",
+      "uz": "To'lash va rahmat aytish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U09_L06"
+  ],
+  "communication_outcome": "You can ask the price, say you will buy, and pay in a clothes shop.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U09_L07_V01",
+      "en": "how much",
+      "ipa": "/haʊ mʌtʃ/",
+      "pronunciation_uz": "hau mach",
+      "uz": "qancha (narx)",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Buying clothes: prices and paying",
+      "example_en": "How much is this shirt?",
+      "example_uz": "Bu ko'ylak qancha?",
+      "collocations": "how much is it",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U09_L07_V02",
+      "en": "price",
+      "ipa": "/praɪs/",
+      "pronunciation_uz": "prays",
+      "uz": "narx",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Buying clothes: prices and paying",
+      "example_en": "The price is on the label.",
+      "example_uz": "Narx yorliqda.",
+      "collocations": "a good price",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U09_L07_V03",
+      "en": "pay",
+      "ipa": "/peɪ/",
+      "pronunciation_uz": "pey",
+      "uz": "to'lamoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Buying clothes: prices and paying",
+      "example_en": "Can I pay by card?",
+      "example_uz": "Karta bilan to'lasam bo'ladimi?",
+      "collocations": "pay by card",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U09_L07_V04",
+      "en": "cash",
+      "ipa": "/kæʃ/",
+      "pronunciation_uz": "kash",
+      "uz": "naqd pul",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Buying clothes: prices and paying",
+      "example_en": "I pay in cash.",
+      "example_uz": "Men naqd to'layman.",
+      "collocations": "pay cash",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U09_L07_V05",
+      "en": "card",
+      "ipa": "/kɑːd/",
+      "pronunciation_uz": "kaad",
+      "uz": "karta",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Buying clothes: prices and paying",
+      "example_en": "Do you take cards?",
+      "example_uz": "Karta qabul qilasizmi?",
+      "collocations": "a bank card",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U09_L07_V06",
+      "en": "sale",
+      "ipa": "/seɪl/",
+      "pronunciation_uz": "seyl",
+      "uz": "chegirma",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Buying clothes: prices and paying",
+      "example_en": "There is a sale today.",
+      "example_uz": "Bugun chegirma bor.",
+      "collocations": "on sale",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U09_L07_V07",
+      "en": "discount",
+      "ipa": "/ˈdɪskaʊnt/",
+      "pronunciation_uz": "diskaunt",
+      "uz": "chegirma",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Buying clothes: prices and paying",
+      "example_en": "This coat has a discount.",
+      "example_uz": "Bu paltoga chegirma bor.",
+      "collocations": "ten percent discount",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U09_L07_V08",
+      "en": "receipt",
+      "ipa": "/rɪˈsiːt/",
+      "pronunciation_uz": "risiit",
+      "uz": "chek",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Buying clothes: prices and paying",
+      "example_en": "Here is your receipt.",
+      "example_uz": "Mana chekingiz.",
+      "collocations": "keep the receipt",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U09_L07_V09",
+      "en": "take",
+      "ipa": "/teɪk/",
+      "pronunciation_uz": "teyk",
+      "uz": "olmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Buying clothes: prices and paying",
+      "example_en": "I'll take this one.",
+      "example_uz": "Men buni olaman.",
+      "collocations": "I'll take it",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U09_L07_V10",
+      "en": "change",
+      "ipa": "/tʃeɪndʒ/",
+      "pronunciation_uz": "cheynj",
+      "uz": "qaytim",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Buying clothes: prices and paying",
+      "example_en": "Here is your change.",
+      "example_uz": "Mana qaytimingiz.",
+      "collocations": "keep the change",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A customer buys a jacket and pays at the till.",
+    "context_uz": "Xaridor kurtka sotib olib, kassada to'lamoqda.",
+    "speakers": [
+      {
+        "name": "Customer",
+        "role": "buyer"
+      },
+      {
+        "name": "Cashier",
+        "role": "shop worker"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Customer",
+        "en": "How much is this jacket?",
+        "uz": "Bu kurtka qancha turadi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Cashier",
+        "en": "It's eighty dollars, but there's a sale.",
+        "uz": "Sakson dollar, lekin chegirma bor."
+      },
+      {
+        "line": 3,
+        "speaker": "Customer",
+        "en": "How much is it in the sale?",
+        "uz": "Chegirma bilan qancha?"
+      },
+      {
+        "line": 4,
+        "speaker": "Cashier",
+        "en": "Sixty dollars. That's a good price.",
+        "uz": "Oltmish dollar. Bu yaxshi narx."
+      },
+      {
+        "line": 5,
+        "speaker": "Customer",
+        "en": "OK, I'll take it. Can I pay by card?",
+        "uz": "Xo'p, men uni olaman. Karta bilan to'lasam bo'ladimi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Cashier",
+        "en": "Yes, of course. Please put your card here.",
+        "uz": "Ha, albatta. Kartangizni mana bu yerga qo'ying."
+      },
+      {
+        "line": 7,
+        "speaker": "Customer",
+        "en": "Can I have a receipt, please?",
+        "uz": "Chek bersangiz bo'ladimi?"
+      },
+      {
+        "line": 8,
+        "speaker": "Cashier",
+        "en": "Here you are. Thank you, goodbye!",
+        "uz": "Marhamat. Rahmat, xayr!"
+      }
+    ],
+    "key_expressions": [
+      "How much is it?",
+      "I'll take it.",
+      "Can I pay by card?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is the price before the sale?",
+        "answer": "Eighty dollars."
+      },
+      {
+        "q": "What is the sale price?",
+        "answer": "Sixty dollars."
+      },
+      {
+        "q": "How does the customer pay?",
+        "answer": "By card."
+      }
+    ],
+    "shadowing_task": "Say: How much is this? I'll take it."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G071",
+      "pattern": "How much is this/that + singular? How much are these/those + plural? I'll take it/them.",
+      "explanation_uz": "Narx so'rash: How much is this jacket? (birlik) / How much are these shoes? (ko'plik). Javob: It's sixty dollars. / They're forty dollars. Sotib olish: I'll take it. / I'll take them. To'lash: Can I pay by card / in cash? Chegirma: It's on sale. Raqamlar: 20 twenty, 30 thirty, 60 sixty, 80 eighty. Eslang: 13 thirteen, 30 thirty - ularni farqlang.",
+      "forms": {
+        "positive": "It's sixty dollars. They're forty dollars.",
+        "negative": "It isn't expensive. They aren't on sale.",
+        "question": "How much is this? How much are these?"
+      },
+      "examples": [
+        {
+          "en": "How much is this shirt?",
+          "uz": "Bu ko'ylak qancha?"
+        },
+        {
+          "en": "How much are these shoes?",
+          "uz": "Bu poyabzal qancha?"
+        },
+        {
+          "en": "I'll take them.",
+          "uz": "Men ularni olaman."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "How much cost this?",
+          "correct": "How much is this?",
+          "note_uz": "'cost' emas, 'is/are'."
+        },
+        {
+          "incorrect": "How much is these shoes?",
+          "correct": "How much are these shoes?",
+          "note_uz": "ko'plik - are."
+        },
+        {
+          "incorrect": "I'll to take it.",
+          "correct": "I'll take it.",
+          "note_uz": "'will' dan keyin 'to' yo'q."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "shirt $20",
+          "answer": "It's twenty dollars."
+        },
+        {
+          "prompt": "shoes $50",
+          "answer": "They're fifty dollars."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Customer: How much are these shoes? Cashier: They're fifty dollars. Customer: And how much is this belt? Cashier: It's fifteen dollars. There is a sale today. Customer: OK, I'll take the shoes and the belt. Can I pay in cash? Cashier: Yes, that's sixty-five dollars.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U09_L07_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "How much are the shoes?",
+        "options": [
+          "forty",
+          "fifty dollars",
+          "fifteen dollars",
+          "sixty-five"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Shoes - 50."
+      },
+      {
+        "q": "How much is the belt?",
+        "options": [
+          "five",
+          "sixty-five",
+          "fifteen dollars",
+          "fifty"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Belt - 15."
+      },
+      {
+        "q": "What is the total?",
+        "options": [
+          "seventy",
+          "fifteen",
+          "fifty dollars",
+          "sixty-five dollars"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "50 + 15 = 65."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "That's sixty-five dollars",
+        "uz": "Jami 65 dollar"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "How much is this?",
+      "How much are these?",
+      "I'll take it.",
+      "Can I pay by card?",
+      "Here is your change."
+    ],
+    "pronunciation_focus": "'fifteen' va 'fifty' - fif-TIIN / FIF-ti: urg'u farqlanadi. 'receipt' - ri-SIIT ('p' o'qilmaydi).",
+    "question_answer": [
+      {
+        "q": "How much is this jacket? ($60)",
+        "model_answer": "It's sixty dollars."
+      },
+      {
+        "q": "Can you pay by card?",
+        "model_answer": "Yes, I can."
+      }
+    ],
+    "sentence_construction": [
+      "Ask the price of 3 things.",
+      "Say you will take one."
+    ],
+    "short_monologue": "Make a short shop dialogue: ask the price, take it, pay.",
+    "ai_tutor_conversation": "The AI tutor is a cashier. Ask the price and pay."
+  },
+  "reading": {
+    "title": "A Good Price",
+    "text_en": "Dilya wants a coat. In the shop there is a sale. The black coat is one hundred dollars, but in the sale it is seventy. Dilya likes it. She says, I'll take it. She pays by card and the cashier gives her a receipt. Dilya is happy because the price is good.",
+    "text_uz": "Dilya palto xohlaydi. Do'konda chegirma bor. Qora palto yuz dollar, lekin chegirma bilan yetmish. Dilyaga yoqadi. U: 'Men uni olaman', deydi. U karta bilan to'laydi va kassir unga chek beradi. Dilya xursand, chunki narx yaxshi.",
+    "key_vocabulary": [
+      "coat",
+      "happy",
+      "gives"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Buying a coat in a sale."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What is the sale price?",
+        "answer": "Seventy dollars."
+      },
+      {
+        "q": "How does Dilya pay?",
+        "answer": "By card."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Why is Dilya happy?",
+        "answer": "The price is good."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U09_L07_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Kiyim sotib olish haqida qisqa dialog yozing.",
+    "model_answer": "A: How much is this shirt? B: It's thirty dollars. A: I'll take it. Can I pay by card? B: Yes, of course.",
+    "assessment_criteria": [
+      "Uses How much is/are",
+      "Uses I'll take it"
+    ],
+    "common_mistakes": [
+      "How much cost",
+      "is these"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U09_L07_MC1",
+        "q": "How much ___ this shirt?",
+        "options": [
+          "are",
+          "is",
+          "do",
+          "does"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "birlik - is."
+      },
+      {
+        "id": "A1_U09_L07_MC2",
+        "q": "How much ___ these shoes?",
+        "options": [
+          "is",
+          "does",
+          "are",
+          "do"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "ko'plik - are."
+      },
+      {
+        "id": "A1_U09_L07_MC3",
+        "q": "I'll ___ it.",
+        "options": [
+          "to take",
+          "taking",
+          "takes",
+          "take"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "I'll + fe'l."
+      },
+      {
+        "id": "A1_U09_L07_MC4",
+        "q": "Can I pay ___ card?",
+        "options": [
+          "by",
+          "at",
+          "with the",
+          "on"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "by card."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U09_L07_FB1",
+        "sentence": "How much ____ that coat?",
+        "answer": "is",
+        "explanation_uz": "birlik - is."
+      },
+      {
+        "id": "A1_U09_L07_FB2",
+        "sentence": "How much ____ those socks?",
+        "answer": "are",
+        "explanation_uz": "ko'plik - are."
+      },
+      {
+        "id": "A1_U09_L07_FB3",
+        "sentence": "I'll ____ them.",
+        "answer": "take",
+        "explanation_uz": "I'll + take."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U09_L07_SB1",
+        "words": [
+          "much",
+          "How",
+          "is",
+          "this",
+          "?"
+        ],
+        "answer": "How much is this?",
+        "explanation_uz": "How much + is + this."
+      },
+      {
+        "id": "A1_U09_L07_SB2",
+        "words": [
+          "I'll",
+          "it",
+          "take",
+          "."
+        ],
+        "answer": "I'll take it.",
+        "explanation_uz": "I'll + fe'l + it."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U09_L07_TR1",
+        "direction": "en-uz",
+        "source": "How much are these shoes?",
+        "answer": "Bu poyabzal qancha?"
+      },
+      {
+        "id": "A1_U09_L07_TR2",
+        "direction": "uz-en",
+        "source": "Men uni olaman.",
+        "answer": "I'll take it."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U09_L07_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va narxlarni yozing."
+    },
+    "speaking_task": {
+      "id": "A1_U09_L07_ST1",
+      "instruction_uz": "Narx so'rab, sotib oling."
+    },
+    "writing_task": {
+      "id": "A1_U09_L07_WT1",
+      "instruction_uz": "Kassada dialog yozing (6 qator).",
+      "model_answer": "A: How much is this? B: It's twenty dollars. A: I'll take it. B: Cash or card? A: Card. B: Thank you."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U09_L07_RP1",
+      "scenario": "Till",
+      "ai_role": "Cashier",
+      "learner_role": "You",
+      "goal": "Buy 2 things",
+      "useful_expressions": [
+        "How much is ...?",
+        "I'll take ...",
+        "By card"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked price",
+        "paid"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U09_L07_RP2",
+      "scenario": "Sale",
+      "ai_role": "Seller",
+      "learner_role": "You",
+      "goal": "Get a discount",
+      "useful_expressions": [
+        "Is it on sale?",
+        "How much is it now?",
+        "I'll take it"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked about sale",
+        "bought"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "how much",
+      "price",
+      "pay",
+      "cash",
+      "card",
+      "sale",
+      "discount",
+      "receipt",
+      "take",
+      "change"
+    ],
+    "main_grammar": "How much is/are...? I'll take it/them.",
+    "useful_expressions": [
+      "How much is this?",
+      "I'll take it.",
+      "Can I pay by card?"
+    ],
+    "checklist": [
+      "I can ask the price",
+      "I can use is/are with how much",
+      "I can pay politely"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write a 8-line dialogue buying clothes.",
+    "Say 8 prices in English."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

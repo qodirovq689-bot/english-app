@@ -1,0 +1,753 @@
+{
+  "lesson_id": "B1_U20_L06",
+  "level": "B1",
+  "unit_id": "B1_U20",
+  "lesson_number": 6,
+  "title_en": "If You Don't Sleep, You Feel Tired",
+  "title_uz": "Uxlamasangiz, charchaysiz",
+  "duration_minutes": 12,
+  "topic": "Stress and sleep: zero conditional",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: stress and sleep: zero conditional",
+      "uz": "Grammatikani qo'llash: stress and sleep: zero conditional"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B1_U20_L05"
+  ],
+  "communication_outcome": "You can talk and write about: stress and sleep: zero conditional.",
+  "vocabulary": [
+    {
+      "vocab_id": "B1_U20_L06_V01",
+      "en": "stress",
+      "ipa": "/stres/",
+      "pronunciation_uz": "stres",
+      "uz": "stress",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Stress and sleep: zero conditional",
+      "example_en": "Stress is bad for health.",
+      "example_uz": "Stress sog'liq uchun yomon.",
+      "collocations": "under stress",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U20_L06_V02",
+      "en": "relax",
+      "ipa": "/rɪˈlæks/",
+      "pronunciation_uz": "rilaks",
+      "uz": "dam olmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Stress and sleep: zero conditional",
+      "example_en": "I relax by reading.",
+      "example_uz": "Men o'qib dam olaman.",
+      "collocations": "relax at home",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U20_L06_V03",
+      "en": "worry",
+      "ipa": "/ˈwʌri/",
+      "pronunciation_uz": "wari",
+      "uz": "tashvishlanmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Stress and sleep: zero conditional",
+      "example_en": "Don't worry.",
+      "example_uz": "Tashvishlanmang.",
+      "collocations": "worry about",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U20_L06_V04",
+      "en": "sleepy",
+      "ipa": "/ˈsliːpi/",
+      "pronunciation_uz": "sliipi",
+      "uz": "uyqusi kelgan",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Stress and sleep: zero conditional",
+      "example_en": "I feel sleepy.",
+      "example_uz": "Uyqum kelyapti.",
+      "collocations": "feel sleepy",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U20_L06_V05",
+      "en": "insomnia",
+      "ipa": "/ɪnˈsɒmniə/",
+      "pronunciation_uz": "insomnie",
+      "uz": "uyqusizlik",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Stress and sleep: zero conditional",
+      "example_en": "He suffers from insomnia.",
+      "example_uz": "U uyqusizlikdan aziyat chekadi.",
+      "collocations": "suffer from insomnia",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U20_L06_V06",
+      "en": "bedtime",
+      "ipa": "/ˈbedtaɪm/",
+      "pronunciation_uz": "bedtaym",
+      "uz": "yotish vaqti",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Stress and sleep: zero conditional",
+      "example_en": "Bedtime is at ten.",
+      "example_uz": "Yotish vaqti o'nda.",
+      "collocations": "before bedtime",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U20_L06_V07",
+      "en": "deadline",
+      "ipa": "/ˈdedlaɪn/",
+      "pronunciation_uz": "dedlayn",
+      "uz": "muddat",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Stress and sleep: zero conditional",
+      "example_en": "I have a deadline.",
+      "example_uz": "Menda muddat bor.",
+      "collocations": "meet a deadline",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U20_L06_V08",
+      "en": "pressure",
+      "ipa": "/ˈpreʃə/",
+      "pronunciation_uz": "preshe",
+      "uz": "bosim",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Stress and sleep: zero conditional",
+      "example_en": "I feel pressure at work.",
+      "example_uz": "Ishda bosim his qilaman.",
+      "collocations": "under pressure",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U20_L06_V09",
+      "en": "calm",
+      "ipa": "/kɑːm/",
+      "pronunciation_uz": "kaam",
+      "uz": "xotirjam",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Stress and sleep: zero conditional",
+      "example_en": "Stay calm.",
+      "example_uz": "Xotirjam bo'ling.",
+      "collocations": "keep calm",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U20_L06_V10",
+      "en": "tense",
+      "ipa": "/tens/",
+      "pronunciation_uz": "tens",
+      "uz": "tarang",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Stress and sleep: zero conditional",
+      "example_en": "My shoulders feel tense.",
+      "example_uz": "Yelkalarim tarang.",
+      "collocations": "feel tense",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U20_L06_V11",
+      "en": "wake up",
+      "ipa": "/weɪk ʌp/",
+      "pronunciation_uz": "weyk ap",
+      "uz": "uyg'onmoq",
+      "part_of_speech": "phrasal verb",
+      "level": "B1",
+      "topic": "Stress and sleep: zero conditional",
+      "example_en": "I wake up at six.",
+      "example_uz": "Men oltida uyg'onaman.",
+      "collocations": "wake up early",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U20_L06_V12",
+      "en": "fall asleep",
+      "ipa": "/fɔːl əˈsliːp/",
+      "pronunciation_uz": "fool esliip",
+      "uz": "uxlab qolmoq",
+      "part_of_speech": "phrase",
+      "level": "B1",
+      "topic": "Stress and sleep: zero conditional",
+      "example_en": "I fall asleep quickly.",
+      "example_uz": "Men tez uxlab qolaman.",
+      "collocations": "fall asleep quickly",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A student talks about stress before exams.",
+    "context_uz": "Talaba imtihon oldidan stress haqida gapiradi.",
+    "speakers": [
+      {
+        "name": "Mia",
+        "role": "student"
+      },
+      {
+        "name": "Dan",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Dan",
+        "en": "You look tired, Mia. Can't you sleep?",
+        "uz": "Charchagan ko'rinasiz, Mia. Uxlay olmayapsizmi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Mia",
+        "en": "If I worry about exams, I can't fall asleep.",
+        "uz": "Imtihonlar haqida tashvishlansam, uxlab qola olmayman."
+      },
+      {
+        "line": 3,
+        "speaker": "Dan",
+        "en": "If I'm under pressure, I go for a run. It helps me relax.",
+        "uz": "Bosim ostida bo'lsam, yugurishga chiqaman. Bu dam olishimga yordam beradi."
+      },
+      {
+        "line": 4,
+        "speaker": "Mia",
+        "en": "Do you drink coffee? If I drink coffee at night, I stay awake.",
+        "uz": "Qahva ichasizmi? Kechqurun qahva ichsam, uyqum qochadi."
+      },
+      {
+        "line": 5,
+        "speaker": "Dan",
+        "en": "Try tea instead. If you go to bed at the same time, you sleep better.",
+        "uz": "Uning o'rniga choy ichib ko'ring. Bir vaqtda yotsangiz, yaxshiroq uxlaysiz."
+      },
+      {
+        "line": 6,
+        "speaker": "Mia",
+        "en": "Thanks. If I feel calm, I study better too.",
+        "uz": "Rahmat. Xotirjam bo'lsam, yaxshiroq o'qiyman ham."
+      }
+    ],
+    "key_expressions": [
+      "If I worry, I can't sleep.",
+      "If you go to bed at the same time, you sleep better.",
+      "If I feel calm, I study better."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Why can't Mia sleep?",
+        "answer": "She worries about exams."
+      },
+      {
+        "q": "What does Dan do under pressure?",
+        "answer": "He goes for a run."
+      },
+      {
+        "q": "What should Mia drink?",
+        "answer": "Tea."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B1_G318",
+      "pattern": "zero conditional: If + present simple, present simple",
+      "explanation_uz": "Zero conditional umumiy haqiqatlar uchun: If + present simple, present simple. If you don't sleep, you feel tired. If I drink coffee at night, I can't sleep. Oldin if-gap ham kelishi mumkin: You feel tired if you don't sleep. When ham ishlatiladi: When I'm stressed, I walk.",
+      "forms": {
+        "positive": "If you sleep well, you feel better.",
+        "negative": "If I don't sleep, I feel tired.",
+        "question": "What happens if you don't sleep?"
+      },
+      "examples": [
+        {
+          "en": "If you sleep well, you feel better.",
+          "uz": "Yaxshi uxlasangiz, o'zingizni yaxshi his qilasiz."
+        },
+        {
+          "en": "If I drink coffee late, I can't sleep.",
+          "uz": "Kech qahva ichsam, uxlay olmayman."
+        },
+        {
+          "en": "When I'm stressed, I go for a walk.",
+          "uz": "Stress bo'lsam, sayrga chiqaman."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "If you will sleep, you feel better.",
+          "correct": "If you sleep, you feel better.",
+          "note_uz": "present simple."
+        },
+        {
+          "incorrect": "If I am tired, I will sleep always.",
+          "correct": "If I'm tired, I sleep.",
+          "note_uz": "zero conditional."
+        },
+        {
+          "incorrect": "If you don't sleep you feel tired.",
+          "correct": "If you don't sleep, you feel tired.",
+          "note_uz": "vergul."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "you / if / don't sleep / feel tired / you",
+          "answer": "If you don't sleep, you feel tired."
+        },
+        {
+          "prompt": "I / if / stressed / am / walk / I",
+          "answer": "If I am stressed, I walk."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: If I don't sleep well, I feel stressed. B: If you exercise, you sleep better. A: And if I have coffee? B: Then you stay awake.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B1_audio_p05_a.zip",
+      "file": "B1_U20_L06_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "No sleep?",
+        "options": [
+          "Hungry",
+          "Rich",
+          "Stressed",
+          "Happy"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "stressed."
+      },
+      {
+        "q": "Exercise?",
+        "options": [
+          "Sleep less",
+          "Eat more",
+          "Worry",
+          "Sleep better"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "sleep better."
+      },
+      {
+        "q": "Coffee?",
+        "options": [
+          "Stay awake",
+          "Fall asleep",
+          "Run",
+          "Calm down"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "awake."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "If you sleep well, you feel better.",
+        "uz": "Yaxshi uxlasangiz, o'zingizni yaxshi his qilasiz."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "You look tired, Mia. Can't you sleep?",
+      "If you don't sleep, you feel tired.",
+      "If I'm stressed, I walk."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "Why can't Mia sleep?",
+        "model_answer": "She worries about exams."
+      },
+      {
+        "q": "What does Dan do under pressure?",
+        "model_answer": "He goes for a run."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: talk about stress and sleep"
+  },
+  "reading": {
+    "title": "Sleep and Stress",
+    "text_en": "Sleep and stress are closely connected. If you don't sleep enough, you feel tense and you can't concentrate. If you feel stressed, it is difficult to fall asleep. Doctors say that if you keep a regular bedtime, your body relaxes. When you avoid screens before bed, you sleep better. It also helps to keep your bedroom dark, quiet and a little cool. A warm bath or a few pages of a book can calm your mind after a busy day. Over time these simple habits can reduce your stress and give you more energy during the day, so your health will improve.",
+    "text_uz": "Uyqu va stress bir-biri bilan chambarchas bog'liq. Yetarli uxlamasangiz, o'zingizni tarang his qilasiz va diqqatni jamlay olmaysiz. Stress his qilsangiz, uxlab qolish qiyin. Shifokorlar aytishicha, yotish vaqtini doimiy saqlasangiz, tanangiz dam oladi. Yotishdan oldin ekranlardan qochsangiz, yaxshiroq uxlaysiz. Yotoqxonangizni qorong'i, sokin va biroz salqin saqlash ham yordam beradi. Iliq vanna yoki kitobning bir necha sahifasi band kundan keyin ongingizni tinchlantirishi mumkin. Vaqt o'tishi bilan bu oddiy odatlar stressingizni kamaytirib, kunduzi sizga ko'proq energiya beradi, shunda sog'ligingiz yaxshilanadi.",
+    "key_vocabulary": [
+      "concentrate",
+      "connected",
+      "regular"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Sleep and stress."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What happens if you don't sleep enough?",
+        "answer": "You feel tense."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What helps your body relax?",
+        "answer": "A regular bedtime."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B1_reading_v2_p11.zip",
+      "file": "B1_U20_L06_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 6 zero conditional sentences about sleep and stress.",
+    "model_answer": "If I sleep well, I feel great. If I don't sleep, I feel tired. If I drink coffee at night, I stay awake. If I'm stressed, I go for a walk. If I read before bed, I fall asleep fast. If I use my phone late, I sleep badly.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "If you will sleep, you feel better.",
+      "If I am tired, I will sleep always."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B1_U20_L06_MC1",
+        "q": "If you don't sleep, you ___ tired.",
+        "options": [
+          "felt",
+          "will feel",
+          "feel",
+          "are feel"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "present simple."
+      },
+      {
+        "id": "B1_U20_L06_MC2",
+        "q": "If I ___ coffee at night, I can't sleep.",
+        "options": [
+          "will drink",
+          "drinking",
+          "drank",
+          "drink"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "drink."
+      },
+      {
+        "id": "B1_U20_L06_MC3",
+        "q": "___ I'm stressed, I walk.",
+        "options": [
+          "When",
+          "Although",
+          "Unless",
+          "Because"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "When."
+      },
+      {
+        "id": "B1_U20_L06_MC4",
+        "q": "If water ___ to 100 degrees, it boils.",
+        "options": [
+          "will heat",
+          "heats",
+          "heating",
+          "heated"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "heats."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B1_U20_L06_FB1",
+        "sentence": "If you ____ well, you feel better.",
+        "answer": "sleep",
+        "explanation_uz": "sleep."
+      },
+      {
+        "id": "B1_U20_L06_FB2",
+        "sentence": "If I ____ stressed, I go for a run.",
+        "answer": "am",
+        "explanation_uz": "am."
+      },
+      {
+        "id": "B1_U20_L06_FB3",
+        "sentence": "You feel tired ____ you don't sleep.",
+        "answer": "if",
+        "explanation_uz": "if."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B1_U20_L06_SB1",
+        "words": [
+          "If",
+          "you",
+          "don't",
+          "sleep",
+          ",",
+          "you",
+          "feel",
+          "tired",
+          "."
+        ],
+        "answer": "If you don't sleep, you feel tired.",
+        "explanation_uz": "zero"
+      },
+      {
+        "id": "B1_U20_L06_SB2",
+        "words": [
+          "I",
+          "feel",
+          "calm",
+          "if",
+          "I",
+          "exercise",
+          "."
+        ],
+        "answer": "I feel calm if I exercise.",
+        "explanation_uz": "if"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B1_U20_L06_TR1",
+        "direction": "en-uz",
+        "source": "If I drink coffee late, I can't sleep.",
+        "answer": "Kech qahva ichsam, uxlay olmayman."
+      },
+      {
+        "id": "B1_U20_L06_TR2",
+        "direction": "uz-en",
+        "source": "Yaxshi uxlasangiz, o'zingizni yaxshi his qilasiz.",
+        "answer": "If you sleep well, you feel better."
+      }
+    ],
+    "listening_task": {
+      "id": "B1_U20_L06_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B1_U20_L06_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B1_U20_L06_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "If I sleep well, I feel great."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B1_U20_L06_RP1",
+      "scenario": "Doctor",
+      "ai_role": "Doctor",
+      "learner_role": "You",
+      "goal": "Talk about sleep",
+      "useful_expressions": [
+        "If I don't sleep, ...",
+        "If I drink coffee, ...",
+        "When I'm stressed, ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "zero conditional"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B1_U20_L06_RP2",
+      "scenario": "Friend",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Share tips for stress",
+      "useful_expressions": [
+        "If you feel stressed, ...",
+        "When I relax, ...",
+        "If you exercise, ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 sentences",
+        "zero conditional"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "stress",
+      "relax",
+      "worry",
+      "sleepy",
+      "insomnia",
+      "bedtime",
+      "deadline",
+      "pressure",
+      "calm",
+      "tense",
+      "wake up",
+      "fall asleep"
+    ],
+    "main_grammar": "Zero conditional for general truths.",
+    "useful_expressions": [
+      "If you don't sleep, you feel tired.",
+      "If I'm stressed, I walk.",
+      "When I relax, I sleep better."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

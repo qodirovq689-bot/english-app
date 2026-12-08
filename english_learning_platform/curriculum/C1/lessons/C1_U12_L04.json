@@ -1,0 +1,760 @@
+{
+  "lesson_id": "C1_U12_L04",
+  "level": "C1",
+  "unit_id": "C1_U12",
+  "lesson_number": 4,
+  "title_en": "Cause and Effect",
+  "title_uz": "Sabab va oqibat",
+  "duration_minutes": 12,
+  "topic": "cause and effect in academic writing",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: cause and effect in academic writing",
+      "uz": "Grammatikani qo'llash: cause and effect in academic writing"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U12_L03"
+  ],
+  "communication_outcome": "You can talk and write about: cause and effect in academic writing.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U12_L04_V01",
+      "en": "owing to",
+      "ipa": "/ˈəʊɪŋ tuː/",
+      "pronunciation_uz": "ouing tu",
+      "uz": "tufayli",
+      "part_of_speech": "preposition",
+      "level": "C1",
+      "topic": "cause and effect in academic writing",
+      "example_en": "Owing to delays.",
+      "example_uz": "Kechikishlar tufayli.",
+      "collocations": "owing to the fact",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U12_L04_V02",
+      "en": "due to",
+      "ipa": "/djuː tuː/",
+      "pronunciation_uz": "dyu tu",
+      "uz": "sababli",
+      "part_of_speech": "preposition",
+      "level": "C1",
+      "topic": "cause and effect in academic writing",
+      "example_en": "Due to rain.",
+      "example_uz": "Yomg'ir sababli.",
+      "collocations": "due to the fact",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U12_L04_V03",
+      "en": "as a result of",
+      "ipa": "/æz ə rɪˈzʌlt əv/",
+      "pronunciation_uz": "az e rizalt ov",
+      "uz": "natijasida",
+      "part_of_speech": "phrase",
+      "level": "C1",
+      "topic": "cause and effect in academic writing",
+      "example_en": "As a result of this.",
+      "example_uz": "Buning natijasida.",
+      "collocations": "as a direct result",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U12_L04_V04",
+      "en": "lead to",
+      "ipa": "/liːd tuː/",
+      "pronunciation_uz": "liid tu",
+      "uz": "olib kelmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "cause and effect in academic writing",
+      "example_en": "Lead to change.",
+      "example_uz": "O'zgarishga olib kelmoq.",
+      "collocations": "lead to problems",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U12_L04_V05",
+      "en": "stem from",
+      "ipa": "/stem frɒm/",
+      "pronunciation_uz": "stem from",
+      "uz": "kelib chiqmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "cause and effect in academic writing",
+      "example_en": "Stem from poverty.",
+      "example_uz": "Qashshoqlikdan kelib chiqmoq.",
+      "collocations": "stem from the fact",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U12_L04_V06",
+      "en": "contribute",
+      "ipa": "/kənˈtrɪbjuːt/",
+      "pronunciation_uz": "kentribyut",
+      "uz": "hissa qo'shmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "cause and effect in academic writing",
+      "example_en": "Contribute to growth.",
+      "example_uz": "O'sishga hissa qo'shmoq.",
+      "collocations": "contribute to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U12_L04_V07",
+      "en": "consequently",
+      "ipa": "/ˈkɒnsɪkwəntli/",
+      "pronunciation_uz": "konsikventli",
+      "uz": "shunday qilib",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "cause and effect in academic writing",
+      "example_en": "Consequently, it failed.",
+      "example_uz": "Shuning uchun u muvaffaqiyatsiz bo'ldi.",
+      "collocations": "and consequently",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U12_L04_V08",
+      "en": "hence",
+      "ipa": "/hens/",
+      "pronunciation_uz": "hens",
+      "uz": "shuning uchun",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "cause and effect in academic writing",
+      "example_en": "Hence the delay.",
+      "example_uz": "Shuning uchun kechikish.",
+      "collocations": "hence the need",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U12_L04_V09",
+      "en": "thereby",
+      "ipa": "/ˌðeəˈbaɪ/",
+      "pronunciation_uz": "dheebay",
+      "uz": "shu bilan",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "cause and effect in academic writing",
+      "example_en": "Thereby saving money.",
+      "example_uz": "Shu bilan pul tejab.",
+      "collocations": "thereby ensuring",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U12_L04_V10",
+      "en": "trigger",
+      "ipa": "/ˈtrɪɡə/",
+      "pronunciation_uz": "trige",
+      "uz": "qo'zg'atmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "cause and effect in academic writing",
+      "example_en": "Trigger a crisis.",
+      "example_uz": "Inqirozni qo'zg'atmoq.",
+      "collocations": "trigger a response",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U12_L04_V11",
+      "en": "consequence",
+      "ipa": "/ˈkɒnsɪkwəns/",
+      "pronunciation_uz": "konsikvens",
+      "uz": "oqibat",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "cause and effect in academic writing",
+      "example_en": "Serious consequences.",
+      "example_uz": "Jiddiy oqibatlar.",
+      "collocations": "as a consequence",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U12_L04_V12",
+      "en": "factor",
+      "ipa": "/ˈfæktə/",
+      "pronunciation_uz": "fakte",
+      "uz": "omil",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "cause and effect in academic writing",
+      "example_en": "A key factor.",
+      "example_uz": "Asosiy omil.",
+      "collocations": "contributing factor",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A researcher explains a decline to a colleague.",
+    "context_uz": "Tadqiqotchi hamkasbiga pasayishni tushuntiradi.",
+    "speakers": [
+      {
+        "name": "Mia",
+        "role": "researcher"
+      },
+      {
+        "name": "Karl",
+        "role": "colleague"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Mia",
+        "en": "Sales fell owing to a supply shortage.",
+        "uz": "Savdo ta'minot tanqisligi tufayli tushdi."
+      },
+      {
+        "line": 2,
+        "speaker": "Karl",
+        "en": "Was that the only cause?",
+        "uz": "Bu yagona sabab edimi?"
+      },
+      {
+        "line": 3,
+        "speaker": "Mia",
+        "en": "No. Poor timing also contributed to the decline.",
+        "uz": "Yo'q. Yomon vaqt tanlash ham pasayishga hissa qo'shdi."
+      },
+      {
+        "line": 4,
+        "speaker": "Karl",
+        "en": "And the shortage stemmed from what?",
+        "uz": "Tanqislik nimadan kelib chiqdi?"
+      },
+      {
+        "line": 5,
+        "speaker": "Mia",
+        "en": "From the port strike, hence the delays.",
+        "uz": "Port ish tashlashidan, shuning uchun kechikishlar."
+      },
+      {
+        "line": 6,
+        "speaker": "Karl",
+        "en": "Consequently, we lost customers, thereby reducing revenue.",
+        "uz": "Shunday qilib, mijozlarni yo'qotdik va shu bilan daromadni kamaytirdik."
+      }
+    ],
+    "key_expressions": [
+      "Sales fell owing to a supply shortage.",
+      "No. Poor timing also contributed to the decline.",
+      "From the port strike, hence the delays."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Why did sales fall?",
+        "answer": "A shortage."
+      },
+      {
+        "q": "What also contributed?",
+        "answer": "Poor timing."
+      },
+      {
+        "q": "What caused the shortage?",
+        "answer": "A port strike."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G636",
+      "pattern": "expressing cause and effect: due to, owing to, as a result of, give rise to, lead to, stem from, thereby, consequently, hence",
+      "explanation_uz": "Sabab: due to, owing to, stem from, result from. Oqibat: lead to, give rise to, result in, consequently, hence, thereby + -ing. Ehtiyot: contribute to, may lead to — yagona sabab emasligini bildiradi.",
+      "forms": {
+        "positive": "Prices rose owing to shortages.",
+        "negative": "The delay did not result from poor planning.",
+        "question": "What led to the decline?"
+      },
+      "examples": [
+        {
+          "en": "Prices rose owing to shortages.",
+          "uz": "Narxlar tanqislik tufayli oshdi."
+        },
+        {
+          "en": "Poor planning led to delays.",
+          "uz": "Yomon rejalashtirish kechikishlarga olib keldi."
+        },
+        {
+          "en": "Costs fell, thereby increasing profit.",
+          "uz": "Xarajatlar tushdi va shu bilan foydani oshirdi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Prices rose owing shortages.",
+          "correct": "Prices rose owing to shortages.",
+          "note_uz": "to."
+        },
+        {
+          "incorrect": "Planning led delays.",
+          "correct": "Planning led to delays.",
+          "note_uz": "to."
+        },
+        {
+          "incorrect": "Costs fell, thereby increase profit.",
+          "correct": "Costs fell, thereby increasing profit.",
+          "note_uz": "-ing."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "owing / rose / to / prices / shortages",
+          "answer": "prices rose owing to shortages"
+        },
+        {
+          "prompt": "thereby / fell / increasing / costs / profit",
+          "answer": "costs fell thereby increasing profit"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Was that the only cause? And the shortage stemmed from what? Consequently, we lost customers, thereby reducing revenue.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p03_b.zip",
+      "file": "C1_U12_L04_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Sales fell?",
+        "options": [
+          "Due to joy",
+          "By magic",
+          "Owing to shortage",
+          "Never"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "shortage."
+      },
+      {
+        "q": "Also?",
+        "options": [
+          "Luck",
+          "Fashion",
+          "Sunshine",
+          "Poor timing"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "timing."
+      },
+      {
+        "q": "Shortage from?",
+        "options": [
+          "Port strike",
+          "Fire",
+          "Rain",
+          "Law"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "strike."
+      },
+      {
+        "q": "Result?",
+        "options": [
+          "Stopped",
+          "Lost customers",
+          "Grew",
+          "Won"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "lost."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Prices rose owing to shortages.",
+        "uz": "Narxlar tanqislik tufayli oshdi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Sales fell owing to a supply shortage.",
+      "... owing to ...",
+      "... led to ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "Why did sales fall?",
+        "model_answer": "A shortage."
+      },
+      {
+        "q": "What also contributed?",
+        "model_answer": "Poor timing."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: explain causes and effects"
+  },
+  "reading": {
+    "title": "Linking Causes and Effects",
+    "text_en": "Academic writers rarely claim a single cause. They use phrases such as owing to, stem from and result from for causes, lead to and give rise to for effects, and contribute to when a factor is only part of the explanation. Adverbs such as consequently and hence introduce a result, and thereby followed by an -ing form adds a further effect. Careful choice avoids the common error of confusing correlation with cause. Writers should likewise be wary of absolute claims, since a single factor rarely accounts for a complex outcome. Phrases such as is partly responsible for or is closely associated with allow an argument to remain accurate while still taking a position.",
+    "text_uz": "Akademik yozuvchilar kamdan-kam hollarda yagona sababni da'vo qiladi. Sabablar uchun owing to, stem from va result from, oqibatlar uchun lead to va give rise to, omil izohning faqat bir qismi bo'lsa contribute to iboralaridan foydalanadi. Consequently va hence kabi ravishlar natijani kiritadi, thereby dan keyin -ing shakli qo'shimcha oqibatni beradi. Ehtiyotkor tanlov bog'liqlikni sabab bilan adashtirish xatosidan saqlaydi. Yozuvchilar mutlaq da'volardan ham ehtiyot bo'lishi kerak, chunki murakkab natijani odatda bitta omil tushuntirmaydi. Is partly responsible for yoki is closely associated with kabi iboralar dalilni aniq saqlab, shu bilan birga pozitsiya egallashga imkon beradi.",
+    "key_vocabulary": [
+      "single cause",
+      "further effect",
+      "confusing"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Linking causes and effects."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Do academics claim single causes?",
+        "answer": "Rarely."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What does contribute to show?",
+        "answer": "Part of the explanation."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p07.zip",
+      "file": "C1_U12_L04_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 5 sentences about cause and effect.",
+    "model_answer": "Sales fell owing to shortages. Poor timing contributed to the decline. The strike led to delays. Costs fell, thereby increasing profit. Consequently, we lost customers.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "Prices rose owing shortages.",
+      "Planning led delays."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U12_L04_MC1",
+        "q": "Prices rose ___ shortages.",
+        "options": [
+          "because",
+          "since of",
+          "owing to",
+          "so"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "owing to."
+      },
+      {
+        "id": "C1_U12_L04_MC2",
+        "q": "Strikes ___ to delays.",
+        "options": [
+          "leaded",
+          "leading",
+          "lead",
+          "led"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "led to."
+      },
+      {
+        "id": "C1_U12_L04_MC3",
+        "q": "Costs fell, ___ increasing profit.",
+        "options": [
+          "thereby",
+          "therefore to",
+          "hence",
+          "so as"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "thereby -ing."
+      },
+      {
+        "id": "C1_U12_L04_MC4",
+        "q": "___, we lost customers.",
+        "options": [
+          "Because",
+          "Consequently",
+          "Although",
+          "Unless"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "consequently."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U12_L04_FB1",
+        "sentence": "Prices rose ____ to shortages. (owing)",
+        "answer": "owing",
+        "explanation_uz": "owing."
+      },
+      {
+        "id": "C1_U12_L04_FB2",
+        "sentence": "The strike ____ to delays. (led)",
+        "answer": "led",
+        "explanation_uz": "led."
+      },
+      {
+        "id": "C1_U12_L04_FB3",
+        "sentence": "____, we lost customers. (Consequently)",
+        "answer": "Consequently",
+        "explanation_uz": "Consequently."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U12_L04_SB1",
+        "words": [
+          "Prices",
+          "rose",
+          "owing",
+          "to",
+          "shortages",
+          "."
+        ],
+        "answer": "Prices rose owing to shortages.",
+        "explanation_uz": "cause"
+      },
+      {
+        "id": "C1_U12_L04_SB2",
+        "words": [
+          "The",
+          "strike",
+          "led",
+          "to",
+          "delays",
+          "."
+        ],
+        "answer": "The strike led to delays.",
+        "explanation_uz": "effect"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U12_L04_TR1",
+        "direction": "en-uz",
+        "source": "Poor planning led to delays.",
+        "answer": "Yomon rejalashtirish kechikishlarga olib keldi."
+      },
+      {
+        "id": "C1_U12_L04_TR2",
+        "direction": "uz-en",
+        "source": "Narxlar tanqislik tufayli oshdi.",
+        "answer": "Prices rose owing to shortages."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U12_L04_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U12_L04_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U12_L04_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Sales fell owing to shortages."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U12_L04_RP1",
+      "scenario": "Analysis",
+      "ai_role": "Researcher",
+      "learner_role": "You",
+      "goal": "Explain causes",
+      "useful_expressions": [
+        "owing to",
+        "contributed to",
+        "consequently"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "analytic"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U12_L04_RP2",
+      "scenario": "Analysis",
+      "ai_role": "Colleague",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "was that the only cause",
+        "stemmed from",
+        "thereby"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "probing"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "owing to",
+      "due to",
+      "as a result of",
+      "lead to",
+      "stem from",
+      "contribute",
+      "consequently",
+      "hence",
+      "thereby",
+      "trigger",
+      "consequence",
+      "factor"
+    ],
+    "main_grammar": "cause and effect language.",
+    "useful_expressions": [
+      "... owing to ...",
+      "... led to ...",
+      "..., thereby -ing"
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

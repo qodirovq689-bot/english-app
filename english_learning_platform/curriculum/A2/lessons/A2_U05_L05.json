@@ -1,0 +1,752 @@
+{
+  "lesson_id": "A2_U05_L05",
+  "level": "A2",
+  "unit_id": "A2_U05",
+  "lesson_number": 5,
+  "title_en": "Online or in the Shop?",
+  "title_uz": "Onlaynmi yoki do'kondami?",
+  "duration_minutes": 12,
+  "topic": "Shopping online",
+  "learning_objectives": [
+    {
+      "en": "Review and use: shopping online",
+      "uz": "Takrorlash va qo'llash: shopping online"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your A1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "A2_U05_L04"
+  ],
+  "communication_outcome": "You can handle a real-life situation: shopping online.",
+  "vocabulary": [
+    {
+      "vocab_id": "A2_U05_L05_V01",
+      "en": "online",
+      "ipa": "/ˌɒnˈlaɪn/",
+      "pronunciation_uz": "onlayn",
+      "uz": "onlayn",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Shopping online",
+      "example_en": "I shop online.",
+      "example_uz": "Men onlayn xarid qilaman.",
+      "collocations": "online shop",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U05_L05_V02",
+      "en": "delivery",
+      "ipa": "/dɪˈlɪvəri/",
+      "pronunciation_uz": "diliveri",
+      "uz": "yetkazib berish",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Shopping online",
+      "example_en": "Delivery takes two days.",
+      "example_uz": "Yetkazib berish ikki kun oladi.",
+      "collocations": "free delivery",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U05_L05_V03",
+      "en": "website",
+      "ipa": "/ˈwebsaɪt/",
+      "pronunciation_uz": "websayt",
+      "uz": "veb-sayt",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Shopping online",
+      "example_en": "The website is easy.",
+      "example_uz": "Sayt oson.",
+      "collocations": "a shop website",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U05_L05_V04",
+      "en": "order",
+      "ipa": "/ˈɔːdə/",
+      "pronunciation_uz": "oode",
+      "uz": "buyurtma bermoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Shopping online",
+      "example_en": "I ordered shoes online.",
+      "example_uz": "Men onlayn poyabzal buyurtma qildim.",
+      "collocations": "order online",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U05_L05_V05",
+      "en": "review",
+      "ipa": "/rɪˈvjuː/",
+      "pronunciation_uz": "rivyu",
+      "uz": "sharh",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Shopping online",
+      "example_en": "I read the reviews.",
+      "example_uz": "Men sharhlarni o'qidim.",
+      "collocations": "a good review",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U05_L05_V06",
+      "en": "advantage",
+      "ipa": "/ədˈvɑːntɪdʒ/",
+      "pronunciation_uz": "edvaantij",
+      "uz": "afzallik",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Shopping online",
+      "example_en": "One advantage is the price.",
+      "example_uz": "Bir afzallik — narx.",
+      "collocations": "a big advantage",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U05_L05_V07",
+      "en": "disadvantage",
+      "ipa": "/ˌdɪsədˈvɑːntɪdʒ/",
+      "pronunciation_uz": "disedvaantij",
+      "uz": "kamchilik",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Shopping online",
+      "example_en": "A disadvantage is waiting.",
+      "example_uz": "Kamchilik — kutish.",
+      "collocations": "a disadvantage",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U05_L05_V08",
+      "en": "safe",
+      "ipa": "/seɪf/",
+      "pronunciation_uz": "seyf",
+      "uz": "xavfsiz",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "Shopping online",
+      "example_en": "Is it safe to pay online?",
+      "example_uz": "Onlayn to'lash xavfsizmi?",
+      "collocations": "feel safe",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U05_L05_V09",
+      "en": "credit card",
+      "ipa": "/ˈkredɪt kɑːd/",
+      "pronunciation_uz": "kredit kaad",
+      "uz": "kredit karta",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Shopping online",
+      "example_en": "I paid by credit card.",
+      "example_uz": "Kredit karta bilan to'ladim.",
+      "collocations": "a credit card",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U05_L05_V10",
+      "en": "discount",
+      "ipa": "/ˈdɪskaʊnt/",
+      "pronunciation_uz": "diskaunt",
+      "uz": "chegirma",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Shopping online",
+      "example_en": "There's a 20% discount.",
+      "example_uz": "20% chegirma bor.",
+      "collocations": "a big discount",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U05_L05_V11",
+      "en": "save",
+      "ipa": "/seɪv/",
+      "pronunciation_uz": "seyv",
+      "uz": "tejamoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Shopping online",
+      "example_en": "You can save money.",
+      "example_uz": "Pul tejashingiz mumkin.",
+      "collocations": "save time",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U05_L05_V12",
+      "en": "compare",
+      "ipa": "/kəmˈpeə/",
+      "pronunciation_uz": "kempee",
+      "uz": "solishtirmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Shopping online",
+      "example_en": "Compare the prices.",
+      "example_uz": "Narxlarni solishtiring.",
+      "collocations": "compare products",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two students debate online shopping and shops.",
+    "context_uz": "Ikki talaba onlayn xarid va do'konlar haqida bahslashadi.",
+    "speakers": [
+      {
+        "name": "Elena",
+        "role": "student"
+      },
+      {
+        "name": "Rashid",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Elena",
+        "en": "I think online shopping is better than going to shops.",
+        "uz": "Menimcha onlayn xarid do'konga borishdan yaxshiroq."
+      },
+      {
+        "line": 2,
+        "speaker": "Rashid",
+        "en": "Why? Shops are safer, aren't they?",
+        "uz": "Nega? Do'konlar xavfsizroq-ku, shunday emasmi?"
+      },
+      {
+        "line": 3,
+        "speaker": "Elena",
+        "en": "Online is faster and cheaper because there are more discounts.",
+        "uz": "Onlayn tezroq va arzonroq, chunki chegirmalar ko'proq."
+      },
+      {
+        "line": 4,
+        "speaker": "Rashid",
+        "en": "But delivery takes time, so I prefer shops. I can try things on.",
+        "uz": "Lekin yetkazib berish vaqt oladi, shuning uchun do'konlarni afzal ko'raman. Kiyib ko'ra olaman."
+      },
+      {
+        "line": 5,
+        "speaker": "Elena",
+        "en": "True, but I read reviews and compare prices on the website.",
+        "uz": "To'g'ri, lekin men sharhlarni o'qib, saytda narxlarni solishtiraman."
+      },
+      {
+        "line": 6,
+        "speaker": "Rashid",
+        "en": "OK, an advantage of online is price. The disadvantage is waiting.",
+        "uz": "Mayli, onlaynning afzalligi narx. Kamchiligi kutish."
+      }
+    ],
+    "key_expressions": [
+      "Online shopping is better.",
+      "I prefer shops.",
+      "The disadvantage is waiting."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What does Elena like about online?",
+        "answer": "Faster and cheaper."
+      },
+      {
+        "q": "Why does Rashid prefer shops?",
+        "answer": "He can try things on."
+      },
+      {
+        "q": "What is a disadvantage of online?",
+        "answer": "Waiting for delivery."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A2_G037",
+      "pattern": "Comparatives review; the + comparative..., advantages/disadvantages; because / so / but; I prefer ... because ...",
+      "explanation_uz": "Onlayn va do'kon xaridini solishtirish: Online shopping is faster than going to a shop. Shops are better for trying clothes. Afzallik va kamchilik: advantage, disadvantage. Fikr: I think / In my opinion. Sabab: because. Natija: so. Qarama-qarshilik: but.",
+      "forms": {
+        "positive": "Online shopping is faster. I prefer shops because I can try clothes.",
+        "negative": "It isn't as safe as paying cash.",
+        "question": "Which is cheaper? Do you prefer shops or the internet?"
+      },
+      "examples": [
+        {
+          "en": "Online shopping is faster than going to a shop.",
+          "uz": "Onlayn xarid do'konga borishdan tezroq."
+        },
+        {
+          "en": "I prefer shops because I can try things on.",
+          "uz": "Men do'konlarni afzal ko'raman, chunki kiyib ko'ra olaman."
+        },
+        {
+          "en": "Delivery is slower than I expected.",
+          "uz": "Yetkazib berish kutganimdan sekinroq."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Online is more fast.",
+          "correct": "Online is faster.",
+          "note_uz": "Qisqa: -er."
+        },
+        {
+          "incorrect": "I prefer shops because can try.",
+          "correct": "I prefer shops because I can try things on.",
+          "note_uz": "Ega kerak."
+        },
+        {
+          "incorrect": "It's cheaper that shops.",
+          "correct": "It's cheaper than shops.",
+          "note_uz": "than."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "faster / online / is / shopping",
+          "answer": "Online shopping is faster."
+        },
+        {
+          "prompt": "prefer / I / shops / because",
+          "answer": "I prefer shops because ..."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Do you buy things online? B: Yes, it's cheaper than shops and I can compare prices. A: Is it safe? B: I think it's safe if you read reviews. A: I prefer shops because I can see things.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A2_audio_p01.zip",
+      "file": "A2_U05_L05_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Why does B buy online?",
+        "options": [
+          "Closer",
+          "Cheaper and can compare",
+          "Faster",
+          "Safer"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "cheaper."
+      },
+      {
+        "q": "What does B read?",
+        "options": [
+          "Emails",
+          "Ads",
+          "Reviews",
+          "Books"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "reviews."
+      },
+      {
+        "q": "Why does A prefer shops?",
+        "options": [
+          "Cheaper",
+          "Faster",
+          "Delivery",
+          "Can see things"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "see things."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Online shopping is faster than going to a shop.",
+        "uz": "Onlayn xarid do'konga borishdan tezroq."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "I think online shopping is better than going to shops.",
+      "Online shopping is faster.",
+      "I prefer shops because I can try things on."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What does Elena like about online?",
+        "model_answer": "Faster and cheaper."
+      },
+      {
+        "q": "Why does Rashid prefer shops?",
+        "model_answer": "He can try things on."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: discuss online shopping versus shops"
+  },
+  "reading": {
+    "title": "Two Ways to Shop",
+    "text_en": "There are advantages and disadvantages to both ways of shopping. Online shopping is faster and often cheaper, but the delivery can take several days. In a shop you can see and try things, so you are safer from mistakes. I use the internet for books and go to shops for clothes. When I am not sure about the size, I prefer to go to a shop. For small things like books, I order online and wait at home.",
+    "text_uz": "Xarid qilishning ikki usulida ham afzallik va kamchiliklar bor. Onlayn xarid tezroq va ko'pincha arzonroq, lekin yetkazib berish bir necha kun olishi mumkin. Do'konda narsalarni ko'rib, kiyib ko'rasiz, shuning uchun xato qilish xavfi kam. Kitoblar uchun internetdan foydalanaman, kiyim uchun do'konga boraman. O'lchamga ishonchim komil bo'lmasa, do'konga borishni afzal ko'raman. Kitob kabi mayda narsalarni onlayn buyurtma qilib, uyda kutaman.",
+    "key_vocabulary": [
+      "several",
+      "mistakes",
+      "books"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Two ways to shop."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Is online cheaper?",
+        "answer": "Often cheaper."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What does he use the internet for?",
+        "answer": "Books."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A2_reading_v2_p02.zip",
+      "file": "A2_U05_L05_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write your opinion about online shopping (8 sentences).",
+    "model_answer": "In my opinion online shopping is better because it is faster. It is also cheaper, so you save money. The disadvantage is that you can't try things on. Delivery is sometimes slow. I prefer shops for clothes. I buy books online. I always read reviews. I compare prices first.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "Online is more fast.",
+      "I prefer shops because can try."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A2_U05_L05_MC1",
+        "q": "Online is ___ than shops.",
+        "options": [
+          "more fast",
+          "faster",
+          "fast",
+          "fastest"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "faster."
+      },
+      {
+        "id": "A2_U05_L05_MC2",
+        "q": "I prefer shops ___ I can try things on.",
+        "options": [
+          "and then",
+          "so",
+          "because",
+          "but"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "because."
+      },
+      {
+        "id": "A2_U05_L05_MC3",
+        "q": "The ___ is waiting.",
+        "options": [
+          "review",
+          "discount",
+          "advantage",
+          "disadvantage"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "disadvantage."
+      },
+      {
+        "id": "A2_U05_L05_MC4",
+        "q": "I read the ___ first.",
+        "options": [
+          "reviews",
+          "delivers",
+          "orders",
+          "safes"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "reviews."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A2_U05_L05_FB1",
+        "sentence": "Online is ____ than shops.",
+        "answer": "cheaper",
+        "explanation_uz": "cheaper."
+      },
+      {
+        "id": "A2_U05_L05_FB2",
+        "sentence": "I prefer shops ____ I can try.",
+        "answer": "because",
+        "explanation_uz": "because."
+      },
+      {
+        "id": "A2_U05_L05_FB3",
+        "sentence": "A ____ is waiting.",
+        "answer": "disadvantage",
+        "explanation_uz": "disadvantage."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A2_U05_L05_SB1",
+        "words": [
+          "Online",
+          "shopping",
+          "is",
+          "faster",
+          "."
+        ],
+        "answer": "Online shopping is faster.",
+        "explanation_uz": "adjective-er"
+      },
+      {
+        "id": "A2_U05_L05_SB2",
+        "words": [
+          "I",
+          "prefer",
+          "shops",
+          "because",
+          "I",
+          "can",
+          "try",
+          "things",
+          "on",
+          "."
+        ],
+        "answer": "I prefer shops because I can try things on.",
+        "explanation_uz": "because + clause"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A2_U05_L05_TR1",
+        "direction": "en-uz",
+        "source": "Online shopping is faster.",
+        "answer": "Onlayn xarid tezroq."
+      },
+      {
+        "id": "A2_U05_L05_TR2",
+        "direction": "uz-en",
+        "source": "Men sharhlarni o'qiyman.",
+        "answer": "I read the reviews."
+      }
+    ],
+    "listening_task": {
+      "id": "A2_U05_L05_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "A2_U05_L05_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "A2_U05_L05_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "In my opinion online shopping is better because it is faster."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A2_U05_L05_RP1",
+      "scenario": "Debate",
+      "ai_role": "Classmate",
+      "learner_role": "You",
+      "goal": "Give opinions",
+      "useful_expressions": [
+        "I think online is ...",
+        "I prefer ... because ...",
+        "One advantage is ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "gave opinion",
+        "gave reasons"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A2_U05_L05_RP2",
+      "scenario": "Compare",
+      "ai_role": "Classmate",
+      "learner_role": "You",
+      "goal": "Compare two ways",
+      "useful_expressions": [
+        "Online is cheaper than ...",
+        "The disadvantage is ...",
+        "But ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "used comparative",
+        "named a disadvantage"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "online",
+      "delivery",
+      "website",
+      "order",
+      "review",
+      "advantage",
+      "disadvantage",
+      "safe",
+      "credit card",
+      "discount",
+      "save",
+      "compare"
+    ],
+    "main_grammar": "Advantages and disadvantages; comparatives; because / so / but.",
+    "useful_expressions": [
+      "Online shopping is faster.",
+      "I prefer shops because I can try things on.",
+      "The disadvantage is waiting."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

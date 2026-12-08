@@ -1,0 +1,719 @@
+{
+  "lesson_id": "A1_U17_L01",
+  "level": "A1",
+  "unit_id": "A1_U17",
+  "lesson_number": 1,
+  "title_en": "What Do You Do?",
+  "title_uz": "Siz nima ish qilasiz?",
+  "duration_minutes": 12,
+  "topic": "Jobs",
+  "learning_objectives": [
+    {
+      "en": "Name common jobs",
+      "uz": "Keng tarqalgan kasblarni nomlash"
+    },
+    {
+      "en": "Ask and answer What do you do?",
+      "uz": "What do you do? ga savol berish va javob berish"
+    },
+    {
+      "en": "Use a/an with jobs",
+      "uz": "Kasblar bilan a/an ishlatish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U16_L08"
+  ],
+  "communication_outcome": "You can say what your job is and ask about others' jobs.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U17_L01_V01",
+      "en": "teacher",
+      "ipa": "/ˈtiːtʃə/",
+      "pronunciation_uz": "tiiche",
+      "uz": "o'qituvchi",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Jobs",
+      "example_en": "My mother is a teacher.",
+      "example_uz": "Onam o'qituvchi.",
+      "collocations": "a good teacher",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U17_L01_V02",
+      "en": "doctor",
+      "ipa": "/ˈdɒktə/",
+      "pronunciation_uz": "dokte",
+      "uz": "shifokor",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Jobs",
+      "example_en": "He is a doctor.",
+      "example_uz": "U shifokor.",
+      "collocations": "see a doctor",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U17_L01_V03",
+      "en": "nurse",
+      "ipa": "/nɜːs/",
+      "pronunciation_uz": "nees",
+      "uz": "hamshira",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Jobs",
+      "example_en": "She is a nurse.",
+      "example_uz": "U hamshira.",
+      "collocations": "a kind nurse",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U17_L01_V04",
+      "en": "engineer",
+      "ipa": "/ˌendʒɪˈnɪə/",
+      "pronunciation_uz": "endjiniye",
+      "uz": "muhandis",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Jobs",
+      "example_en": "My brother is an engineer.",
+      "example_uz": "Akam muhandis.",
+      "collocations": "a young engineer",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U17_L01_V05",
+      "en": "driver",
+      "ipa": "/ˈdraɪvə/",
+      "pronunciation_uz": "drayve",
+      "uz": "haydovchi",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Jobs",
+      "example_en": "He is a bus driver.",
+      "example_uz": "U avtobus haydovchisi.",
+      "collocations": "a taxi driver",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U17_L01_V06",
+      "en": "cook",
+      "ipa": "/kʊk/",
+      "pronunciation_uz": "kuk",
+      "uz": "oshpaz",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Jobs",
+      "example_en": "The cook makes plov.",
+      "example_uz": "Oshpaz osh pishiradi.",
+      "collocations": "a good cook",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U17_L01_V07",
+      "en": "farmer",
+      "ipa": "/ˈfɑːmə/",
+      "pronunciation_uz": "faame",
+      "uz": "fermer",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Jobs",
+      "example_en": "My grandfather is a farmer.",
+      "example_uz": "Bobom fermer.",
+      "collocations": "a farmer's field",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U17_L01_V08",
+      "en": "shop assistant",
+      "ipa": "/ʃɒp əˈsɪstənt/",
+      "pronunciation_uz": "shop esistent",
+      "uz": "sotuvchi",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Jobs",
+      "example_en": "She is a shop assistant.",
+      "example_uz": "U sotuvchi.",
+      "collocations": "a shop assistant",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U17_L01_V09",
+      "en": "policeman",
+      "ipa": "/pəˈliːsmən/",
+      "pronunciation_uz": "poliisman",
+      "uz": "politsiyachi",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Jobs",
+      "example_en": "The policeman helps us.",
+      "example_uz": "Politsiyachi bizga yordam beradi.",
+      "collocations": "a policeman",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U17_L01_V10",
+      "en": "student",
+      "ipa": "/ˈstjuːdnt/",
+      "pronunciation_uz": "styuudnt",
+      "uz": "talaba, o'quvchi",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Jobs",
+      "example_en": "I am a student.",
+      "example_uz": "Men talabaman.",
+      "collocations": "a university student",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two people meet at a party and ask about jobs.",
+    "context_uz": "Ikki kishi ziyofatda uchrashib, kasblari haqida so'rashmoqda.",
+    "speakers": [
+      {
+        "name": "Said",
+        "role": "guest"
+      },
+      {
+        "name": "Zamira",
+        "role": "guest"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Said",
+        "en": "Nice to meet you. What do you do?",
+        "uz": "Tanishganimdan xursandman. Siz nima ish qilasiz?"
+      },
+      {
+        "line": 2,
+        "speaker": "Zamira",
+        "en": "I'm a nurse. And you?",
+        "uz": "Men hamshiraman. Siz-chi?"
+      },
+      {
+        "line": 3,
+        "speaker": "Said",
+        "en": "I'm an engineer. My wife is a teacher.",
+        "uz": "Men muhandisman. Xotinim o'qituvchi."
+      },
+      {
+        "line": 4,
+        "speaker": "Zamira",
+        "en": "That's interesting. Is your brother a teacher too?",
+        "uz": "Qiziq. Akangiz ham o'qituvchimi?"
+      },
+      {
+        "line": 5,
+        "speaker": "Said",
+        "en": "No, he isn't. He's a doctor.",
+        "uz": "Yo'q. U shifokor."
+      },
+      {
+        "line": 6,
+        "speaker": "Zamira",
+        "en": "My father is a farmer and my mother is a cook.",
+        "uz": "Dadam fermer, onam oshpaz."
+      }
+    ],
+    "key_expressions": [
+      "What do you do?",
+      "I'm a nurse.",
+      "My father is a farmer."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is Zamira's job?",
+        "answer": "She is a nurse."
+      },
+      {
+        "q": "What is Said's job?",
+        "answer": "He is an engineer."
+      },
+      {
+        "q": "What is Said's brother?",
+        "answer": "A doctor."
+      }
+    ],
+    "shadowing_task": "Say: I'm a nurse. What do you do?"
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G129",
+      "pattern": "What do you do? I'm a/an + job. He/She is a/an + job.",
+      "explanation_uz": "Kasbni so'rash: What do you do? (Nima ish qilasiz?). Javob: I'm a teacher. 'a' undosh bilan boshlangan so'zlardan oldin (a teacher, a doctor), 'an' unli bilan (an engineer, an architect). Boshqa odam: He is a doctor. She is a nurse. 'My father is a farmer'. Kasb: 'He works as a driver' deyish ham mumkin.",
+      "forms": {
+        "positive": "I'm a teacher. She is a nurse.",
+        "negative": "He isn't a doctor.",
+        "question": "What do you do? Is she a teacher?"
+      },
+      "examples": [
+        {
+          "en": "I'm an engineer.",
+          "uz": "Men muhandisman."
+        },
+        {
+          "en": "She isn't a doctor.",
+          "uz": "U shifokor emas."
+        },
+        {
+          "en": "What does he do?",
+          "uz": "U nima ish qiladi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I am teacher.",
+          "correct": "I am a teacher.",
+          "note_uz": "a kerak."
+        },
+        {
+          "incorrect": "He is a engineer.",
+          "correct": "He is an engineer.",
+          "note_uz": "unli - an."
+        },
+        {
+          "incorrect": "What you do?",
+          "correct": "What do you do?",
+          "note_uz": "do kerak."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "I / be / nurse",
+          "answer": "I am a nurse."
+        },
+        {
+          "prompt": "what / do / you / do",
+          "answer": "What do you do?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: What does your father do? B: He's a driver. A: And your mother? B: She's a shop assistant. A: What do you do? B: I'm a student.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U17_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What is B's father?",
+        "options": [
+          "A driver",
+          "A doctor",
+          "A cook",
+          "A teacher"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "a driver."
+      },
+      {
+        "q": "What is B's mother?",
+        "options": [
+          "A nurse",
+          "A shop assistant",
+          "A teacher",
+          "A cook"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "a shop assistant."
+      },
+      {
+        "q": "What is B?",
+        "options": [
+          "A nurse",
+          "An engineer",
+          "A student",
+          "A driver"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "a student."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "What does your father do?",
+        "uz": "Dadangiz nima ish qiladi?"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "What do you do?",
+      "I'm a doctor.",
+      "She's a nurse.",
+      "He's an engineer.",
+      "My mother is a teacher."
+    ],
+    "pronunciation_focus": "'engineer' - en-ji-NI-ye. 'doctor' - DOK-te. 'nurse' - nees.",
+    "question_answer": [
+      {
+        "q": "What do you do?",
+        "model_answer": "I'm a student."
+      },
+      {
+        "q": "What does your mother do?",
+        "model_answer": "She's a teacher."
+      }
+    ],
+    "sentence_construction": [
+      "Name 8 jobs.",
+      "Say the job of 4 people."
+    ],
+    "short_monologue": "Say the jobs of 6 family members.",
+    "ai_tutor_conversation": "The AI tutor asks What do you do? and about your family. Answer."
+  },
+  "reading": {
+    "title": "Family Jobs",
+    "text_en": "My family has many different jobs. My father is a driver. My mother is a teacher. My uncle is a doctor and my aunt is a nurse. My grandfather is a farmer. My brother is an engineer. I am a student, but I want to be a doctor.",
+    "text_uz": "Oilamda turli kasblar bor. Dadam haydovchi. Onam o'qituvchi. Amakim shifokor, xolam hamshira. Bobom fermer. Akam muhandis. Men o'quvchiman, lekin shifokor bo'lishni xohlayman.",
+    "key_vocabulary": [
+      "different",
+      "want to be",
+      "uncle"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "The jobs in a family."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What is the father?",
+        "answer": "A driver."
+      },
+      {
+        "q": "What does the writer want to be?",
+        "answer": "A doctor."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Who is the farmer?",
+        "answer": "The grandfather."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U17_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Oila a'zolaringizning kasblari haqida 6 gap yozing.",
+    "model_answer": "My father is a driver. My mother is a teacher. My brother is an engineer. My uncle is a doctor. My aunt is a nurse. I am a student.",
+    "assessment_criteria": [
+      "Uses a/an",
+      "6 sentences"
+    ],
+    "common_mistakes": [
+      "I am teacher",
+      "a engineer"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U17_L01_MC1",
+        "q": "I ___ a teacher.",
+        "options": [
+          "am",
+          "be",
+          "are",
+          "is"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "I am."
+      },
+      {
+        "id": "A1_U17_L01_MC2",
+        "q": "He is ___ engineer.",
+        "options": [
+          "a",
+          "an",
+          "-",
+          "the"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "an engineer."
+      },
+      {
+        "id": "A1_U17_L01_MC3",
+        "q": "What ___ you do?",
+        "options": [
+          "does",
+          "is",
+          "do",
+          "are"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "What do you do?"
+      },
+      {
+        "id": "A1_U17_L01_MC4",
+        "q": "She ___ a nurse.",
+        "options": [
+          "are",
+          "am",
+          "do",
+          "is"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "She is."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U17_L01_FB1",
+        "sentence": "I'm ____ doctor.",
+        "answer": "a",
+        "explanation_uz": "a doctor."
+      },
+      {
+        "id": "A1_U17_L01_FB2",
+        "sentence": "She is ____ engineer.",
+        "answer": "an",
+        "explanation_uz": "an engineer."
+      },
+      {
+        "id": "A1_U17_L01_FB3",
+        "sentence": "What ____ you do?",
+        "answer": "do",
+        "explanation_uz": "do."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U17_L01_SB1",
+        "words": [
+          "I",
+          "am",
+          "a",
+          "nurse",
+          "."
+        ],
+        "answer": "I am a nurse.",
+        "explanation_uz": "I am a + job."
+      },
+      {
+        "id": "A1_U17_L01_SB2",
+        "words": [
+          "What",
+          "do",
+          "you",
+          "do",
+          "?"
+        ],
+        "answer": "What do you do?",
+        "explanation_uz": "What do you do?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U17_L01_TR1",
+        "direction": "en-uz",
+        "source": "I'm an engineer.",
+        "answer": "Men muhandisman."
+      },
+      {
+        "id": "A1_U17_L01_TR2",
+        "direction": "uz-en",
+        "source": "U shifokor.",
+        "answer": "He is a doctor."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U17_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va kasblarni toping."
+    },
+    "speaking_task": {
+      "id": "A1_U17_L01_ST1",
+      "instruction_uz": "Kasbingizni ayting."
+    },
+    "writing_task": {
+      "id": "A1_U17_L01_WT1",
+      "instruction_uz": "Oilangiz kasblarini yozing.",
+      "model_answer": "My father is a driver. My mother is a teacher. I am a student."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U17_L01_RP1",
+      "scenario": "Party",
+      "ai_role": "Guest",
+      "learner_role": "You",
+      "goal": "Ask about jobs",
+      "useful_expressions": [
+        "What do you do?",
+        "I'm a/an ...",
+        "And you?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 1 question",
+        "gave own job"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U17_L01_RP2",
+      "scenario": "Family",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Tell about family jobs",
+      "useful_expressions": [
+        "My father is a ...",
+        "My mother is a ...",
+        "I'm a ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 sentences",
+        "used a/an"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "teacher",
+      "doctor",
+      "nurse",
+      "engineer",
+      "driver",
+      "cook",
+      "farmer",
+      "shop assistant",
+      "policeman",
+      "student"
+    ],
+    "main_grammar": "What do you do? I'm a/an + job. He/She is a/an + job.",
+    "useful_expressions": [
+      "What do you do?",
+      "I'm a nurse.",
+      "He is an engineer."
+    ],
+    "checklist": [
+      "I know 10 jobs",
+      "I use a/an",
+      "I can ask What do you do?"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Ask 3 people What do you do?",
+    "Write family jobs."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

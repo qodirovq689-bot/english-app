@@ -1,0 +1,748 @@
+{
+  "lesson_id": "A2_U07_L06",
+  "level": "A2",
+  "unit_id": "A2_U07",
+  "lesson_number": 6,
+  "title_en": "If It Rains, We'll Stay",
+  "title_uz": "Yomg'ir yog'sa, uyda qolamiz",
+  "duration_minutes": 12,
+  "topic": "If + will (first conditional)",
+  "learning_objectives": [
+    {
+      "en": "Review and use: if + will (first conditional)",
+      "uz": "Takrorlash va qo'llash: if + will (first conditional)"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your A1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "A2_U07_L05"
+  ],
+  "communication_outcome": "You can handle a real-life situation: if + will (first conditional).",
+  "vocabulary": [
+    {
+      "vocab_id": "A2_U07_L06_V01",
+      "en": "if",
+      "ipa": "/ɪf/",
+      "pronunciation_uz": "if",
+      "uz": "agar",
+      "part_of_speech": "conjunction",
+      "level": "A2",
+      "topic": "If + will (first conditional)",
+      "example_en": "If it rains, I'll stay.",
+      "example_uz": "Yomg'ir yog'sa, qolaman.",
+      "collocations": "what if",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U07_L06_V02",
+      "en": "unless",
+      "ipa": "/ənˈles/",
+      "pronunciation_uz": "anles",
+      "uz": "agar ... bo'lmasa",
+      "part_of_speech": "conjunction",
+      "level": "A2",
+      "topic": "If + will (first conditional)",
+      "example_en": "Unless you hurry, you'll be late.",
+      "example_uz": "Shoshilmasangiz, kech qolasiz.",
+      "collocations": "unless you",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U07_L06_V03",
+      "en": "when",
+      "ipa": "/wen/",
+      "pronunciation_uz": "wen",
+      "uz": "qachonki",
+      "part_of_speech": "conjunction",
+      "level": "A2",
+      "topic": "If + will (first conditional)",
+      "example_en": "When I arrive, I'll call.",
+      "example_uz": "Yetib borganimda qo'ng'iroq qilaman.",
+      "collocations": "when I get home",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U07_L06_V04",
+      "en": "pass",
+      "ipa": "/pɑːs/",
+      "pronunciation_uz": "paas",
+      "uz": "topshirmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "If + will (first conditional)",
+      "example_en": "I'll pass the exam.",
+      "example_uz": "Imtihondan o'taman.",
+      "collocations": "pass a test",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U07_L06_V05",
+      "en": "fail",
+      "ipa": "/feɪl/",
+      "pronunciation_uz": "feyl",
+      "uz": "yiqilmoq (imtihonda)",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "If + will (first conditional)",
+      "example_en": "You'll fail if you don't study.",
+      "example_uz": "O'qimasangiz, yiqilasiz.",
+      "collocations": "fail an exam",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U07_L06_V06",
+      "en": "hurry",
+      "ipa": "/ˈhʌri/",
+      "pronunciation_uz": "hari",
+      "uz": "shoshilmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "If + will (first conditional)",
+      "example_en": "Hurry up!",
+      "example_uz": "Shoshiling!",
+      "collocations": "hurry up",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U07_L06_V07",
+      "en": "catch",
+      "ipa": "/kætʃ/",
+      "pronunciation_uz": "kech",
+      "uz": "ulgurmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "If + will (first conditional)",
+      "example_en": "I'll catch the train.",
+      "example_uz": "Poyezdga ulguraman.",
+      "collocations": "catch a bus",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U07_L06_V08",
+      "en": "miss",
+      "ipa": "/mɪs/",
+      "pronunciation_uz": "mis",
+      "uz": "o'tkazib yubormoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "If + will (first conditional)",
+      "example_en": "If I miss it, I'll take a taxi.",
+      "example_uz": "O'tkazib yuborsam, taksiga o'tiraman.",
+      "collocations": "miss a flight",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U07_L06_V09",
+      "en": "stay",
+      "ipa": "/steɪ/",
+      "pronunciation_uz": "stey",
+      "uz": "qolmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "If + will (first conditional)",
+      "example_en": "We'll stay at home.",
+      "example_uz": "Uyda qolamiz.",
+      "collocations": "stay in",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U07_L06_V10",
+      "en": "ill",
+      "ipa": "/ɪl/",
+      "pronunciation_uz": "il",
+      "uz": "kasal",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "If + will (first conditional)",
+      "example_en": "If you're ill, stay home.",
+      "example_uz": "Kasal bo'lsangiz, uyda qoling.",
+      "collocations": "feel ill",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U07_L06_V11",
+      "en": "traffic",
+      "ipa": "/ˈtræfɪk/",
+      "pronunciation_uz": "trefik",
+      "uz": "tirbandlik",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "If + will (first conditional)",
+      "example_en": "If there's traffic, I'll be late.",
+      "example_uz": "Tirbandlik bo'lsa, kech qolaman.",
+      "collocations": "heavy traffic",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U07_L06_V12",
+      "en": "worry",
+      "ipa": "/ˈwʌri/",
+      "pronunciation_uz": "wari",
+      "uz": "xavotir olmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "If + will (first conditional)",
+      "example_en": "Don't worry.",
+      "example_uz": "Xavotir olmang.",
+      "collocations": "worry about",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two friends plan a trip and discuss 'what if' situations.",
+    "context_uz": "Ikki do'st safarni rejalashtirib, 'agar' vaziyatlarini muhokama qiladi.",
+    "speakers": [
+      {
+        "name": "Sara",
+        "role": "friend"
+      },
+      {
+        "name": "Dan",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Sara",
+        "en": "What will we do if it rains on Saturday?",
+        "uz": "Shanba kuni yomg'ir yog'sa, nima qilamiz?"
+      },
+      {
+        "line": 2,
+        "speaker": "Dan",
+        "en": "If it rains, we'll visit the museum instead.",
+        "uz": "Yomg'ir yog'sa, uning o'rniga muzeyga boramiz."
+      },
+      {
+        "line": 3,
+        "speaker": "Sara",
+        "en": "And if there's heavy traffic?",
+        "uz": "Qattiq tirbandlik bo'lsa-chi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Dan",
+        "en": "If there's traffic, we'll be late. Unless we leave early, we'll miss the start.",
+        "uz": "Tirbandlik bo'lsa, kech qolamiz. Erta chiqmasak, boshlanishini o'tkazib yuboramiz."
+      },
+      {
+        "line": 5,
+        "speaker": "Sara",
+        "en": "Then let's leave at seven. If we leave at seven, we'll arrive on time.",
+        "uz": "Unda ettida chiqaylik. Ettida chiqsak, vaqtida yetamiz."
+      },
+      {
+        "line": 6,
+        "speaker": "Dan",
+        "en": "Good. If you call me when you wake up, I won't be late.",
+        "uz": "Yaxshi. Uyg'onganingizda menga qo'ng'iroq qilsangiz, kech qolmayman."
+      }
+    ],
+    "key_expressions": [
+      "What will we do if it rains?",
+      "If there's traffic, we'll be late.",
+      "Unless we leave early, we'll miss it."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What if it rains?",
+        "answer": "They'll visit the museum."
+      },
+      {
+        "q": "When will they leave?",
+        "answer": "At seven."
+      },
+      {
+        "q": "What does Sara do when she wakes up?",
+        "answer": "Calls Dan."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A2_G054",
+      "pattern": "If + Present Simple, will + verb; when / unless; What will you do if ...?",
+      "explanation_uz": "Birinchi shart: if + hozirgi oddiy, will + fe'l. If it rains, we'll stay at home. If you study, you'll pass. If bo'lakda will ishlatilmaydi (if it will rain - noto'g'ri). Savol: What will you do if you miss the bus? Unless = if not: Unless you hurry, you'll be late.",
+      "forms": {
+        "positive": "If it rains, we'll stay at home.",
+        "negative": "If you don't hurry, you won't catch the train.",
+        "question": "What will you do if it rains?"
+      },
+      "examples": [
+        {
+          "en": "If it rains, we'll stay at home.",
+          "uz": "Yomg'ir yog'sa, uyda qolamiz."
+        },
+        {
+          "en": "If you study, you'll pass the exam.",
+          "uz": "O'qisangiz, imtihondan o'tasiz."
+        },
+        {
+          "en": "What will you do if you miss the bus?",
+          "uz": "Avtobusdan qolsangiz nima qilasiz?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "If it will rain, I'll stay.",
+          "correct": "If it rains, I'll stay.",
+          "note_uz": "if dan keyin will yo'q."
+        },
+        {
+          "incorrect": "If I will see her, I'll tell her.",
+          "correct": "If I see her, I'll tell her.",
+          "note_uz": "if + Present Simple."
+        },
+        {
+          "incorrect": "If you don't hurry, you will late.",
+          "correct": "If you don't hurry, you'll be late.",
+          "note_uz": "be late."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "rains / if / stay / it / we'll",
+          "answer": "If it rains, we'll stay."
+        },
+        {
+          "prompt": "you / hurry / if / don't / late / be / you'll",
+          "answer": "If you don't hurry, you'll be late."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: What will you do if you fail the exam? B: If I fail, I'll try again. A: And if you pass? B: If I pass, I'll go on holiday. A: Study hard, then!",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A2_audio_p02_b.zip",
+      "file": "A2_U07_L06_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "If B fails?",
+        "options": [
+          "Move",
+          "Give up",
+          "Cry",
+          "Try again"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "try again."
+      },
+      {
+        "q": "If B passes?",
+        "options": [
+          "Go on holiday",
+          "Sleep",
+          "Study",
+          "Work"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "holiday."
+      },
+      {
+        "q": "A's advice?",
+        "options": [
+          "Sleep",
+          "Study hard",
+          "Wait",
+          "Relax"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "study hard."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "If it rains, we'll stay at home.",
+        "uz": "Yomg'ir yog'sa, uyda qolamiz."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "What will we do if it rains on Saturday?",
+      "If it rains, we'll stay.",
+      "What will you do if ...?"
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What if it rains?",
+        "model_answer": "They'll visit the museum."
+      },
+      {
+        "q": "When will they leave?",
+        "model_answer": "At seven."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: talk about possible future situations"
+  },
+  "reading": {
+    "title": "What If?",
+    "text_en": "Life is full of what-ifs. If I study hard, I'll pass my exams. If I pass, I'll go to university. Unless I save money, I won't be able to pay for it. If I get a good job, I'll help my family. I think everything will be fine if I keep working. If I have some free time, I will also learn to drive. When I finish my studies, I will visit my relatives in other cities. It will not be easy, but I believe my plans will come true.",
+    "text_uz": "Hayot 'agar'larga to'la. Qattiq o'qisam, imtihonlardan o'taman. O'tsam, universitetga kiraman. Pul yig'masam, uning pulini to'lay olmayman. Yaxshi ish topsam, oilamga yordam beraman. Ishlashda davom etsam, hammasi yaxshi bo'ladi, deb o'ylayman. Bo'sh vaqtim bo'lsa, mashina haydashni ham o'rganaman. O'qishni tugatganimda, boshqa shaharlardagi qarindoshlarimnikiga boraman. Bu oson bo'lmaydi, lekin rejalarim amalga oshadi, deb ishonaman.",
+    "key_vocabulary": [
+      "exam",
+      "able",
+      "fine"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "What-ifs."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What will he do if he studies hard?",
+        "answer": "Pass his exams."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What if he gets a good job?",
+        "answer": "Help his family."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A2_reading_v2_p03.zip",
+      "file": "A2_U07_L06_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 6 sentences with if + will about your plans.",
+    "model_answer": "If I finish early, I'll call you. If it rains, I'll stay at home. If I save money, I'll buy a bike. Unless I hurry, I'll be late. If I pass, I'll celebrate. If you need help, I'll help you.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "If it will rain, I'll stay.",
+      "If I will see her, I'll tell her."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A2_U07_L06_MC1",
+        "q": "If it ___, we'll stay.",
+        "options": [
+          "will rain",
+          "is raining",
+          "rain to",
+          "rains"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "rains."
+      },
+      {
+        "id": "A2_U07_L06_MC2",
+        "q": "If you study, you ___ pass.",
+        "options": [
+          "'ll",
+          "are",
+          "do",
+          "did"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "you'll."
+      },
+      {
+        "id": "A2_U07_L06_MC3",
+        "q": "___ you hurry, you'll be late.",
+        "options": [
+          "If",
+          "Unless",
+          "Although",
+          "When of"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Unless."
+      },
+      {
+        "id": "A2_U07_L06_MC4",
+        "q": "What ___ you do if you miss it?",
+        "options": [
+          "did",
+          "do",
+          "will",
+          "are"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "will."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A2_U07_L06_FB1",
+        "sentence": "If it ____, I'll stay.",
+        "answer": "rains",
+        "explanation_uz": "rains."
+      },
+      {
+        "id": "A2_U07_L06_FB2",
+        "sentence": "If you study, you ____ pass.",
+        "answer": "'ll",
+        "explanation_uz": "'ll."
+      },
+      {
+        "id": "A2_U07_L06_FB3",
+        "sentence": "____ you hurry, you'll be late.",
+        "answer": "Unless",
+        "explanation_uz": "Unless."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A2_U07_L06_SB1",
+        "words": [
+          "If",
+          "it",
+          "rains",
+          "we'll",
+          "stay",
+          "."
+        ],
+        "answer": "If it rains we'll stay.",
+        "explanation_uz": "if + Present, will"
+      },
+      {
+        "id": "A2_U07_L06_SB2",
+        "words": [
+          "What",
+          "will",
+          "you",
+          "do",
+          "?"
+        ],
+        "answer": "What will you do?",
+        "explanation_uz": "What will you do?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A2_U07_L06_TR1",
+        "direction": "en-uz",
+        "source": "If you study, you'll pass.",
+        "answer": "O'qisangiz, o'tasiz."
+      },
+      {
+        "id": "A2_U07_L06_TR2",
+        "direction": "uz-en",
+        "source": "Yomg'ir yog'sa, uyda qolamiz.",
+        "answer": "If it rains, we'll stay at home."
+      }
+    ],
+    "listening_task": {
+      "id": "A2_U07_L06_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "A2_U07_L06_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "A2_U07_L06_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "If I finish early, I'll call you."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A2_U07_L06_RP1",
+      "scenario": "What if",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Discuss possibilities",
+      "useful_expressions": [
+        "What will you do if ...?",
+        "If it ..., I'll ...",
+        "Unless ..., ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 2 questions",
+        "used if + will"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A2_U07_L06_RP2",
+      "scenario": "Plans",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Make conditional plans",
+      "useful_expressions": [
+        "If I ..., I'll ...",
+        "When I ..., I'll ...",
+        "Don't worry."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "gave 3 conditions",
+        "used when/unless"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "if",
+      "unless",
+      "when",
+      "pass",
+      "fail",
+      "hurry",
+      "catch",
+      "miss",
+      "stay",
+      "ill",
+      "traffic",
+      "worry"
+    ],
+    "main_grammar": "If + Present Simple, will + verb; unless; when.",
+    "useful_expressions": [
+      "If it rains, we'll stay.",
+      "What will you do if ...?",
+      "Unless you hurry, you'll be late."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

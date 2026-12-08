@@ -1,0 +1,762 @@
+{
+  "lesson_id": "C1_U17_L07",
+  "level": "C1",
+  "unit_id": "C1_U17",
+  "lesson_number": 7,
+  "title_en": "Writing: Opinion Essay",
+  "title_uz": "Yozish: Fikr essesi",
+  "duration_minutes": 12,
+  "topic": "writing: an opinion essay",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: writing: an opinion essay",
+      "uz": "Grammatikani qo'llash: writing: an opinion essay"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U17_L06"
+  ],
+  "communication_outcome": "You can talk and write about: writing: an opinion essay.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U17_L07_V01",
+      "en": "firmly",
+      "ipa": "/ˈfɜːmli/",
+      "pronunciation_uz": "feemli",
+      "uz": "qat'iy",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "writing: an opinion essay",
+      "example_en": "Firmly believe.",
+      "example_uz": "Qat'iy ishonmoq.",
+      "collocations": "firmly convinced",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U17_L07_V02",
+      "en": "deny",
+      "ipa": "/dɪˈnaɪ/",
+      "pronunciation_uz": "dinay",
+      "uz": "inkor etmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "writing: an opinion essay",
+      "example_en": "Hard to deny.",
+      "example_uz": "Inkor etish qiyin.",
+      "collocations": "deny the claim",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U17_L07_V03",
+      "en": "on balance",
+      "ipa": "/ɒn ˈbæləns/",
+      "pronunciation_uz": "on balens",
+      "uz": "umuman olganda",
+      "part_of_speech": "phrase",
+      "level": "C1",
+      "topic": "writing: an opinion essay",
+      "example_en": "On balance, yes.",
+      "example_uz": "Umuman, ha.",
+      "collocations": "on balance",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U17_L07_V04",
+      "en": "outweigh",
+      "ipa": "/ˌaʊtˈweɪ/",
+      "pronunciation_uz": "autvey",
+      "uz": "ustun kelmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "writing: an opinion essay",
+      "example_en": "Benefits outweigh risks.",
+      "example_uz": "Foyda xavfdan ustun.",
+      "collocations": "far outweigh",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U17_L07_V05",
+      "en": "undeniable",
+      "ipa": "/ˌʌndɪˈnaɪəbl/",
+      "pronunciation_uz": "andinayebl",
+      "uz": "inkor qilib bo'lmas",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "writing: an opinion essay",
+      "example_en": "An undeniable fact.",
+      "example_uz": "Inkor qilib bo'lmas fakt.",
+      "collocations": "undeniable truth",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U17_L07_V06",
+      "en": "conversely",
+      "ipa": "/ˈkɒnvɜːsli/",
+      "pronunciation_uz": "konveesli",
+      "uz": "aksincha",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "writing: an opinion essay",
+      "example_en": "Conversely, some argue.",
+      "example_uz": "Aksincha, ba'zilar bahslashadi.",
+      "collocations": "and conversely",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U17_L07_V07",
+      "en": "advocate",
+      "ipa": "/ˈædvəkeɪt/",
+      "pronunciation_uz": "advekeyt",
+      "uz": "himoya qilmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "writing: an opinion essay",
+      "example_en": "Advocate change.",
+      "example_uz": "O'zgarishni himoya qilmoq.",
+      "collocations": "advocate for",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U17_L07_V08",
+      "en": "pressing",
+      "ipa": "/ˈpresɪŋ/",
+      "pronunciation_uz": "presing",
+      "uz": "dolzarb",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "writing: an opinion essay",
+      "example_en": "A pressing issue.",
+      "example_uz": "Dolzarb masala.",
+      "collocations": "pressing concern",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U17_L07_V09",
+      "en": "moreover",
+      "ipa": "/mɔːrˈəʊvə/",
+      "pronunciation_uz": "moorouve",
+      "uz": "bundan tashqari",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "writing: an opinion essay",
+      "example_en": "Moreover, it saves money.",
+      "example_uz": "Bundan tashqari, pul tejaydi.",
+      "collocations": "and moreover",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U17_L07_V10",
+      "en": "urge",
+      "ipa": "/ɜːdʒ/",
+      "pronunciation_uz": "eej",
+      "uz": "undamoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "writing: an opinion essay",
+      "example_en": "Urge action.",
+      "example_uz": "Harakatga undamoq.",
+      "collocations": "urge readers to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U17_L07_V11",
+      "en": "conviction",
+      "ipa": "/kənˈvɪkʃn/",
+      "pronunciation_uz": "kenvikshn",
+      "uz": "ishonch",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "writing: an opinion essay",
+      "example_en": "Speak with conviction.",
+      "example_uz": "Ishonch bilan gapiring.",
+      "collocations": "firm conviction",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U17_L07_V12",
+      "en": "persuade",
+      "ipa": "/pəˈsweɪd/",
+      "pronunciation_uz": "peysweyd",
+      "uz": "ishontirmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "writing: an opinion essay",
+      "example_en": "Persuade readers.",
+      "example_uz": "O'quvchilarni ishontirmoq.",
+      "collocations": "persuade to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A tutor coaches a student on an essay's conclusion.",
+    "context_uz": "Repetitor talabaga esse yakuni bo'yicha maslahat beradi.",
+    "speakers": [
+      {
+        "name": "Tutor",
+        "role": "tutor"
+      },
+      {
+        "name": "Sora",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Sora",
+        "en": "My conclusion just repeats the introduction.",
+        "uz": "Yakunim kirishni shunchaki takrorlaydi."
+      },
+      {
+        "line": 2,
+        "speaker": "Tutor",
+        "en": "Instead, restate your thesis: I firmly believe that companies must be held accountable.",
+        "uz": "Buning o'rniga tezisni qayta ayting: I firmly believe that companies must be held accountable."
+      },
+      {
+        "line": 3,
+        "speaker": "Sora",
+        "en": "And admit regulation has costs?",
+        "uz": "Va tartibga solishning xarajatlari borligini tan olaymi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Tutor",
+        "en": "Yes. It is hard to deny the costs, but on balance the benefits outweigh them.",
+        "uz": "Ha. Xarajatlarni inkor etish qiyin, lekin umuman foyda ustun."
+      },
+      {
+        "line": 5,
+        "speaker": "Sora",
+        "en": "Then a call to action?",
+        "uz": "Keyin harakatga chaqiriq?"
+      },
+      {
+        "line": 6,
+        "speaker": "Tutor",
+        "en": "Urge readers to demand transparency.",
+        "uz": "O'quvchilarni shaffoflikni talab qilishga undang."
+      }
+    ],
+    "key_expressions": [
+      "My conclusion just repeats the introduction.",
+      "And admit regulation has costs?",
+      "Then a call to action?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is the problem?",
+        "answer": "The conclusion repeats."
+      },
+      {
+        "q": "What is restated?",
+        "answer": "The thesis."
+      },
+      {
+        "q": "What is urged?",
+        "answer": "Transparency."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G679",
+      "pattern": "structure of an opinion essay: hook, thesis, body paragraphs with counterargument, conclusion with call to action; firm yet measured stance",
+      "explanation_uz": "Esse tuzilmasi: ilgak, tezis, 2-3 asosiy paragraf (dalil + qarshi dalil), xulosa va harakatga chaqiriq. Pozitsiya qat'iy lekin o'rinli: I firmly believe, it is hard to deny, on balance.",
+      "forms": {
+        "positive": "I firmly believe that companies must be held accountable.",
+        "negative": "It is hard to deny that regulation has costs.",
+        "question": "On balance, do the benefits outweigh the risks?"
+      },
+      "examples": [
+        {
+          "en": "I firmly believe that companies must be held accountable.",
+          "uz": "Men kompaniyalar javobgarlikka tortilishi kerakligiga qat'iy ishonaman."
+        },
+        {
+          "en": "It is hard to deny that regulation has costs.",
+          "uz": "Tartibga solishning xarajatlari borligini inkor etish qiyin."
+        },
+        {
+          "en": "On balance, the benefits outweigh the risks.",
+          "uz": "Umuman olganda, foyda xavfdan ustun."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I firm believe.",
+          "correct": "I firmly believe.",
+          "note_uz": "ravish."
+        },
+        {
+          "incorrect": "Hard deny that.",
+          "correct": "It is hard to deny that.",
+          "note_uz": "it is."
+        },
+        {
+          "incorrect": "On the balance.",
+          "correct": "On balance.",
+          "note_uz": "the yo'q."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "believe / firmly / I / that",
+          "answer": "i firmly believe that"
+        },
+        {
+          "prompt": "balance / on / benefits / the / outweigh",
+          "answer": "on balance the benefits outweigh"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Instead, restate your thesis: I firmly believe that companies must be held accountable. Yes. It is hard to deny the costs, but on balance the benefits outweigh them. Urge readers to demand transparency.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p04_b.zip",
+      "file": "C1_U17_L07_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Problem?",
+        "options": [
+          "Repeats intro",
+          "Too short",
+          "Typos",
+          "No title"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "repeats."
+      },
+      {
+        "q": "Admit?",
+        "options": [
+          "Nothing",
+          "Costs",
+          "Fame",
+          "Age"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "costs."
+      },
+      {
+        "q": "On balance?",
+        "options": [
+          "Costs win",
+          "None",
+          "Benefits outweigh",
+          "Tie"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "benefits."
+      },
+      {
+        "q": "End?",
+        "options": [
+          "Gap",
+          "Quote",
+          "Joke",
+          "Call to action"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "call."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "I firmly believe that companies must be held accountable.",
+        "uz": "Men kompaniyalar javobgarlikka tortilishi kerakligiga qat'iy ishonaman."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "My conclusion just repeats the introduction.",
+      "I firmly believe ...",
+      "It is hard to deny ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What is the problem?",
+        "model_answer": "The conclusion repeats."
+      },
+      {
+        "q": "What is restated?",
+        "model_answer": "The thesis."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: write an opinion essay"
+  },
+  "reading": {
+    "title": "Arguing with Conviction",
+    "text_en": "An opinion essay combines conviction with fairness. The thesis states a firm position, body paragraphs support it with evidence and answer the strongest counterargument, and the conclusion restates the thesis in fresh words before urging action. Phrases such as it is hard to deny and on balance show that the writer has weighed the other side, which makes the stance more credible than unqualified assertion. A memorable closing image or a forward-looking question can leave the reader with something to think about long after the final line. Above all, the writer should treat opponents with respect, because an argument that dismisses other views unfairly rarely persuades anyone who was not already convinced.",
+    "text_uz": "Fikr essesi ishonchni adolat bilan birlashtiradi. Tezis qat'iy pozitsiyani bildiradi, asosiy paragraflar uni dalil bilan qo'llab-quvvatlaydi va eng kuchli qarshi dalilga javob beradi, yakun esa tezisni yangi so'zlar bilan qayta aytib, harakatga undaydi. It is hard to deny va on balance kabi iboralar yozuvchi boshqa tomonni tortganini ko'rsatadi, bu pozitsiyani shartsiz da'vodan ko'ra ishonchliroq qiladi. Esda qolarli yakuniy obraz yoki kelajakka qaratilgan savol o'quvchiga oxirgi satrdan keyin ham o'ylash uchun narsa qoldirishi mumkin. Eng muhimi, yozuvchi raqiblarga hurmat bilan munosabatda bo'lishi kerak, chunki boshqa qarashlarni nohaq rad etadigan dalil allaqachon ishonmagan odamni kamdan-kam ishontiradi.",
+    "key_vocabulary": [
+      "fairness",
+      "fresh",
+      "unqualified"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Arguing with conviction."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does an opinion essay combine?",
+        "answer": "Conviction with fairness."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What does the conclusion do?",
+        "answer": "Restates the thesis and urges action."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p11.zip",
+      "file": "C1_U17_L07_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write a 6-sentence opinion paragraph with a counterargument.",
+    "model_answer": "I firmly believe that companies must be held accountable. It is hard to deny that regulation has costs. However, the benefits are greater. Moreover, transparency builds trust. On balance, regulation is justified. I urge readers to demand it.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "I firm believe.",
+      "Hard deny that."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U17_L07_MC1",
+        "q": "I ___ believe it.",
+        "options": [
+          "firmly",
+          "firm",
+          "firmness",
+          "firmed"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "firmly."
+      },
+      {
+        "id": "C1_U17_L07_MC2",
+        "q": "It is hard to ___ the costs.",
+        "options": [
+          "denies",
+          "deny",
+          "denying",
+          "denial"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "deny."
+      },
+      {
+        "id": "C1_U17_L07_MC3",
+        "q": "___ balance, it is justified.",
+        "options": [
+          "By",
+          "In",
+          "On",
+          "At"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "on balance."
+      },
+      {
+        "id": "C1_U17_L07_MC4",
+        "q": "I ___ readers to act.",
+        "options": [
+          "urged to",
+          "urges",
+          "urging",
+          "urge"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "urge."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U17_L07_FB1",
+        "sentence": "I ____ believe it. (firmly)",
+        "answer": "firmly",
+        "explanation_uz": "firmly."
+      },
+      {
+        "id": "C1_U17_L07_FB2",
+        "sentence": "It is hard to ____ it. (deny)",
+        "answer": "deny",
+        "explanation_uz": "deny."
+      },
+      {
+        "id": "C1_U17_L07_FB3",
+        "sentence": "____ balance, it is justified. (On)",
+        "answer": "On",
+        "explanation_uz": "On."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U17_L07_SB1",
+        "words": [
+          "I",
+          "firmly",
+          "believe",
+          "that",
+          "it",
+          "is",
+          "right",
+          "."
+        ],
+        "answer": "I firmly believe that it is right.",
+        "explanation_uz": "thesis"
+      },
+      {
+        "id": "C1_U17_L07_SB2",
+        "words": [
+          "On",
+          "balance",
+          "it",
+          "is",
+          "justified",
+          "."
+        ],
+        "answer": "On balance it is justified.",
+        "explanation_uz": "conclusion"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U17_L07_TR1",
+        "direction": "en-uz",
+        "source": "On balance, the benefits outweigh the risks.",
+        "answer": "Umuman olganda, foyda xavfdan ustun."
+      },
+      {
+        "id": "C1_U17_L07_TR2",
+        "direction": "uz-en",
+        "source": "Men qat'iy ishonaman.",
+        "answer": "I firmly believe."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U17_L07_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U17_L07_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U17_L07_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "I firmly believe that companies must be held accountable."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U17_L07_RP1",
+      "scenario": "Essay",
+      "ai_role": "Tutor",
+      "learner_role": "You",
+      "goal": "Coach a conclusion",
+      "useful_expressions": [
+        "restate the thesis",
+        "on balance",
+        "call to action"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "guiding"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U17_L07_RP2",
+      "scenario": "Essay",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I will admit",
+        "hard to deny",
+        "urge readers"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "eager"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "firmly",
+      "deny",
+      "on balance",
+      "outweigh",
+      "undeniable",
+      "conversely",
+      "advocate",
+      "pressing",
+      "moreover",
+      "urge",
+      "conviction",
+      "persuade"
+    ],
+    "main_grammar": "opinion essay structure.",
+    "useful_expressions": [
+      "I firmly believe ...",
+      "It is hard to deny ...",
+      "On balance, ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

@@ -1,0 +1,752 @@
+{
+  "lesson_id": "B1_U17_L02",
+  "level": "B1",
+  "unit_id": "B1_U17",
+  "lesson_number": 2,
+  "title_en": "Despite the Rain",
+  "title_uz": "Yomg'irga qaramay",
+  "duration_minutes": 12,
+  "topic": "Despite and in spite of",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: despite and in spite of",
+      "uz": "Grammatikani qo'llash: despite and in spite of"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B1_U17_L01"
+  ],
+  "communication_outcome": "You can talk and write about: despite and in spite of.",
+  "vocabulary": [
+    {
+      "vocab_id": "B1_U17_L02_V01",
+      "en": "despite",
+      "ipa": "/dɪˈspaɪt/",
+      "pronunciation_uz": "dispayt",
+      "uz": "...ga qaramay",
+      "part_of_speech": "preposition",
+      "level": "B1",
+      "topic": "Despite and in spite of",
+      "example_en": "Despite the cold, I swam.",
+      "example_uz": "Sovuqqa qaramay suzdim.",
+      "collocations": "despite the fact",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U17_L02_V02",
+      "en": "in spite of",
+      "ipa": "/ɪn ˈspaɪt əv/",
+      "pronunciation_uz": "in spayt ev",
+      "uz": "...ga qaramay",
+      "part_of_speech": "preposition",
+      "level": "B1",
+      "topic": "Despite and in spite of",
+      "example_en": "In spite of the noise, I slept.",
+      "example_uz": "Shovqinga qaramay uxladim.",
+      "collocations": "in spite of",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U17_L02_V03",
+      "en": "the fact that",
+      "ipa": "/ðə fækt ðæt/",
+      "pronunciation_uz": "dhe fakt dhat",
+      "uz": "gap",
+      "part_of_speech": "phrase",
+      "level": "B1",
+      "topic": "Despite and in spite of",
+      "example_en": "Despite the fact that he is young, he is wise.",
+      "example_uz": "Yosh bo'lishiga qaramay u dono.",
+      "collocations": "despite the fact that",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U17_L02_V04",
+      "en": "difficulty",
+      "ipa": "/ˈdɪfɪkəlti/",
+      "pronunciation_uz": "difikelti",
+      "uz": "qiyinchilik",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Despite and in spite of",
+      "example_en": "In spite of difficulties, we won.",
+      "example_uz": "Qiyinchiliklarga qaramay yutdik.",
+      "collocations": "with difficulty",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U17_L02_V05",
+      "en": "delay",
+      "ipa": "/dɪˈleɪ/",
+      "pronunciation_uz": "dileyi",
+      "uz": "kechikish",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Despite and in spite of",
+      "example_en": "Despite the delay, we arrived.",
+      "example_uz": "Kechikishga qaramay yetib keldik.",
+      "collocations": "a long delay",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U17_L02_V06",
+      "en": "injury",
+      "ipa": "/ˈɪndʒəri/",
+      "pronunciation_uz": "indjeri",
+      "uz": "jarohat",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Despite and in spite of",
+      "example_en": "Despite his injury, he played.",
+      "example_uz": "Jarohatiga qaramay o'ynadi.",
+      "collocations": "a serious injury",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U17_L02_V07",
+      "en": "illness",
+      "ipa": "/ˈɪlnəs/",
+      "pronunciation_uz": "ilnes",
+      "uz": "kasallik",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Despite and in spite of",
+      "example_en": "Despite her illness, she worked.",
+      "example_uz": "Kasalligiga qaramay ishladi.",
+      "collocations": "a long illness",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U17_L02_V08",
+      "en": "opposition",
+      "ipa": "/ˌɒpəˈzɪʃn/",
+      "pronunciation_uz": "opezishn",
+      "uz": "qarshilik",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Despite and in spite of",
+      "example_en": "Despite the opposition, he won.",
+      "example_uz": "Qarshilikka qaramay yutdi.",
+      "collocations": "strong opposition",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U17_L02_V09",
+      "en": "weather",
+      "ipa": "/ˈweðə/",
+      "pronunciation_uz": "wedhe",
+      "uz": "ob-havo",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Despite and in spite of",
+      "example_en": "Despite the weather, we left.",
+      "example_uz": "Ob-havoga qaramay yo'lga chiqdik.",
+      "collocations": "bad weather",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U17_L02_V10",
+      "en": "traffic",
+      "ipa": "/ˈtræfɪk/",
+      "pronunciation_uz": "trafik",
+      "uz": "tirbandlik",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Despite and in spite of",
+      "example_en": "Despite the traffic, I was on time.",
+      "example_uz": "Tirbandlikka qaramay o'z vaqtida keldim.",
+      "collocations": "heavy traffic",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U17_L02_V11",
+      "en": "cost",
+      "ipa": "/kɒst/",
+      "pronunciation_uz": "kost",
+      "uz": "narx",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Despite and in spite of",
+      "example_en": "Despite the cost, we bought it.",
+      "example_uz": "Narxiga qaramay sotib oldik.",
+      "collocations": "a high cost",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U17_L02_V12",
+      "en": "attempt",
+      "ipa": "/əˈtempt/",
+      "pronunciation_uz": "atempt",
+      "uz": "urinish",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Despite and in spite of",
+      "example_en": "Despite many attempts, he failed.",
+      "example_uz": "Ko'p urinishga qaramay u yiqildi.",
+      "collocations": "a failed attempt",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A manager and a staff member discuss a successful project.",
+    "context_uz": "Menejer va xodim muvaffaqiyatli loyihani muhokama qiladi.",
+    "speakers": [
+      {
+        "name": "Manager",
+        "role": "manager"
+      },
+      {
+        "name": "Staff",
+        "role": "staff member"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Manager",
+        "en": "Congratulations on finishing the project. Despite the tight deadline, you made it.",
+        "uz": "Loyihani tugatganingiz bilan tabriklayman. Qisqa muddatga qaramay, uddaladingiz."
+      },
+      {
+        "line": 2,
+        "speaker": "Staff",
+        "en": "Thank you. In spite of the delay at the start, we stayed positive.",
+        "uz": "Rahmat. Boshidagi kechikishga qaramay, ijobiy qoldik."
+      },
+      {
+        "line": 3,
+        "speaker": "Manager",
+        "en": "I heard the printer broke down.",
+        "uz": "Printer buzilgan deb eshitdim."
+      },
+      {
+        "line": 4,
+        "speaker": "Staff",
+        "en": "Yes, but despite having no printer, we finished all the documents.",
+        "uz": "Ha, lekin printersiz ham hamma hujjatni tayyorladik."
+      },
+      {
+        "line": 5,
+        "speaker": "Manager",
+        "en": "And Sam worked despite his injury?",
+        "uz": "Sem jarohatiga qaramay ishladimi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Staff",
+        "en": "In spite of his hurt arm, he came every day. Despite the fact that he could rest at home.",
+        "uz": "Qo'li og'riganiga qaramay har kuni keldi. Uyda dam olishi mumkin bo'lsa ham."
+      }
+    ],
+    "key_expressions": [
+      "Despite the tight deadline, you made it.",
+      "In spite of the delay, we stayed positive.",
+      "Despite having no printer, we finished."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What was tight?",
+        "answer": "The deadline."
+      },
+      {
+        "q": "What broke?",
+        "answer": "The printer."
+      },
+      {
+        "q": "Who worked with an injury?",
+        "answer": "Sam."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B1_G290",
+      "pattern": "despite / in spite of + noun / -ing",
+      "explanation_uz": "Despite/in spite of + ot yoki V-ing (to'liq gap emas). Despite the rain, we went out. In spite of being tired, he worked. Despite the fact that + gap. Although + gap bilan solishtirish: Although it rained = Despite the rain. 'Despite of' xato (despite - of yo'q).",
+      "forms": {
+        "positive": "Despite the rain, we went out.",
+        "negative": "In spite of not feeling well, he came.",
+        "question": "Did he come in spite of the rain?"
+      },
+      "examples": [
+        {
+          "en": "Despite the rain, we went out.",
+          "uz": "Yomg'irga qaramay, tashqariga chiqdik."
+        },
+        {
+          "en": "In spite of being tired, he worked.",
+          "uz": "Charchaganiga qaramay, u ishladi."
+        },
+        {
+          "en": "Despite the fact that it was late, she called.",
+          "uz": "Kech bo'lishiga qaramay, u qo'ng'iroq qildi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Despite of the rain, we went.",
+          "correct": "Despite the rain, we went.",
+          "note_uz": "despite of xato."
+        },
+        {
+          "incorrect": "Despite it was late, she came.",
+          "correct": "Despite the fact that it was late, she came.",
+          "note_uz": "fact that."
+        },
+        {
+          "incorrect": "In spite being tired, he worked.",
+          "correct": "In spite of being tired, he worked.",
+          "note_uz": "in spite of."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "the rain / we / despite / went out",
+          "answer": "Despite the rain, we went out."
+        },
+        {
+          "prompt": "tired / of / he / in spite / being / worked",
+          "answer": "In spite of being tired, he worked."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Despite the rain, the match continued. B: In spite of the cold? A: Yes, despite everything, 5,000 fans stayed. B: Amazing!",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B1_audio_p04_b.zip",
+      "file": "B1_U17_L02_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Match?",
+        "options": [
+          "Stopped",
+          "Continued",
+          "Was moved",
+          "Cancelled"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "continued."
+      },
+      {
+        "q": "Fans?",
+        "options": [
+          "500",
+          "5",
+          "5,000",
+          "50"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "5,000."
+      },
+      {
+        "q": "B says?",
+        "options": [
+          "Late",
+          "Boring",
+          "Sad",
+          "Amazing"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "amazing."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Despite the rain, we went out.",
+        "uz": "Yomg'irga qaramay, tashqariga chiqdik."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Congratulations on finishing the project. Despite the tight deadline, you made it.",
+      "Despite the rain, we went out.",
+      "In spite of being tired, he worked."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What was tight?",
+        "model_answer": "The deadline."
+      },
+      {
+        "q": "What broke?",
+        "model_answer": "The printer."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: use despite correctly"
+  },
+  "reading": {
+    "title": "Never Give Up",
+    "text_en": "Despite coming from a poor family, Maria became a doctor. In spite of working two jobs, she studied at night. Despite the fact that many people told her it was impossible, she never gave up. Today she helps patients in a village clinic. Her story proves that determination can overcome difficulties. Her neighbours often brought her food and books because they admired her courage. Even on the hardest days, she reminded herself why she had started. Now young people in the village look up to her, and she encourages them to believe in their own dreams and to keep working, whatever people may say.",
+    "text_uz": "Kambag'al oiladan chiqqaniga qaramay, Mariya shifokor bo'ldi. Ikki joyda ishlashiga qaramay, kechasi o'qidi. Ko'pchilik buni mumkin emas deganiga qaramay, u hech qachon taslim bo'lmadi. Bugun u qishloq klinikasida bemorlarga yordam beradi. Uning hikoyasi qat'iyat qiyinchiliklarni yenga olishini isbotlaydi. Qo'shnilari uning jasoratiga qoyil qolib, unga ko'pincha ovqat va kitob olib kelishardi. Eng og'ir kunlarda ham u nega boshlaganini o'ziga eslatib turardi. Hozir qishloqdagi yoshlar unga havas bilan qaraydi va u ularni o'z orzulariga ishonishga hamda odamlar nima desa ham ishlashda davom etishga undaydi.",
+    "key_vocabulary": [
+      "overcome",
+      "proves",
+      "patients"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Never Give Up"
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Poor family.",
+        "answer": "Two jobs."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Never gave up.",
+        "answer": "Overcome."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B1_reading_v2_p09.zip",
+      "file": "B1_U17_L02_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 6 sentences using despite and in spite of.",
+    "model_answer": "Despite the rain, we had a picnic. In spite of being ill, he went to work. Despite the high price, I bought it. In spite of the traffic, we arrived on time. Despite studying hard, she failed. Despite the fact that it was late, they kept talking.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "Despite of the rain, we went.",
+      "Despite it was late, she came."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B1_U17_L02_MC1",
+        "q": "___ the rain, we went out.",
+        "options": [
+          "Although",
+          "Despite",
+          "However",
+          "Even though"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Despite."
+      },
+      {
+        "id": "B1_U17_L02_MC2",
+        "q": "In spite ___ being tired, he worked.",
+        "options": [
+          "to",
+          "for",
+          "of",
+          "by"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "of."
+      },
+      {
+        "id": "B1_U17_L02_MC3",
+        "q": "Despite the ___ that it was late, she called.",
+        "options": [
+          "thing",
+          "reason",
+          "thought",
+          "fact"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "fact."
+      },
+      {
+        "id": "B1_U17_L02_MC4",
+        "q": "___ he was tired, he worked.",
+        "options": [
+          "Although",
+          "In spite of",
+          "Because of",
+          "Despite"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Although."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B1_U17_L02_FB1",
+        "sentence": "____ the rain, we went out.",
+        "answer": "Despite",
+        "explanation_uz": "Despite."
+      },
+      {
+        "id": "B1_U17_L02_FB2",
+        "sentence": "In spite ____ the noise, I slept.",
+        "answer": "of",
+        "explanation_uz": "of."
+      },
+      {
+        "id": "B1_U17_L02_FB3",
+        "sentence": "Despite ____ tired, he worked.",
+        "answer": "being",
+        "explanation_uz": "being."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B1_U17_L02_SB1",
+        "words": [
+          "Despite",
+          "the",
+          "rain",
+          "we",
+          "went",
+          "out",
+          "."
+        ],
+        "answer": "Despite the rain, we went out.",
+        "explanation_uz": "despite + noun"
+      },
+      {
+        "id": "B1_U17_L02_SB2",
+        "words": [
+          "In",
+          "spite",
+          "of",
+          "being",
+          "tired",
+          "he",
+          "worked",
+          "."
+        ],
+        "answer": "In spite of being tired, he worked.",
+        "explanation_uz": "in spite of + -ing"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B1_U17_L02_TR1",
+        "direction": "en-uz",
+        "source": "Despite the cost, we bought it.",
+        "answer": "Narxiga qaramay sotib oldik."
+      },
+      {
+        "id": "B1_U17_L02_TR2",
+        "direction": "uz-en",
+        "source": "Kasalligiga qaramay ishladi.",
+        "answer": "Despite her illness, she worked."
+      }
+    ],
+    "listening_task": {
+      "id": "B1_U17_L02_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B1_U17_L02_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B1_U17_L02_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Despite the rain, we had a picnic."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B1_U17_L02_RP1",
+      "scenario": "Work",
+      "ai_role": "Colleague",
+      "learner_role": "You",
+      "goal": "Describe overcoming problems",
+      "useful_expressions": [
+        "Despite ..., ...",
+        "In spite of ..., ...",
+        "Despite the fact that ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "despite"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B1_U17_L02_RP2",
+      "scenario": "Chat",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Share a story",
+      "useful_expressions": [
+        "Despite ...ing, ...",
+        "In spite of the ..., ...",
+        "It was hard, but ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 sentences",
+        "contrast"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "despite",
+      "in spite of",
+      "the fact that",
+      "difficulty",
+      "delay",
+      "injury",
+      "illness",
+      "opposition",
+      "weather",
+      "traffic",
+      "cost",
+      "attempt"
+    ],
+    "main_grammar": "despite / in spite of + noun or -ing.",
+    "useful_expressions": [
+      "Despite the rain, we went out.",
+      "In spite of being tired, he worked.",
+      "Despite the fact that it was late."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

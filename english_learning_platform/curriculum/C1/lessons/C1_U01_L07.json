@@ -1,0 +1,795 @@
+{
+  "lesson_id": "C1_U01_L07",
+  "level": "C1",
+  "unit_id": "C1_U01",
+  "lesson_number": 7,
+  "title_en": "Analytical Writing",
+  "title_uz": "Tahliliy yozuv",
+  "duration_minutes": 12,
+  "topic": "writing an analytical paragraph",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: writing an analytical paragraph",
+      "uz": "Grammatikani qo'llash: writing an analytical paragraph"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U01_L06"
+  ],
+  "communication_outcome": "You can talk and write about: writing an analytical paragraph.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U01_L07_V01",
+      "en": "topic sentence",
+      "ipa": "/ˈtɒpɪk ˈsentəns/",
+      "pronunciation_uz": "topik sentens",
+      "uz": "mavzu gap",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "writing an analytical paragraph",
+      "example_en": "Begin with a topic sentence.",
+      "example_uz": "Mavzu gap bilan boshlang.",
+      "collocations": "clear topic sentence",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U01_L07_V02",
+      "en": "evidence",
+      "ipa": "/ˈevɪdəns/",
+      "pronunciation_uz": "evidens",
+      "uz": "dalil",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "writing an analytical paragraph",
+      "example_en": "Cite evidence.",
+      "example_uz": "Dalil keltiring.",
+      "collocations": "compelling evidence",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U01_L07_V03",
+      "en": "analysis",
+      "ipa": "/əˈnæləsɪs/",
+      "pronunciation_uz": "enelesis",
+      "uz": "tahlil",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "writing an analytical paragraph",
+      "example_en": "Detailed analysis.",
+      "example_uz": "Batafsil tahlil.",
+      "collocations": "in-depth analysis",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U01_L07_V04",
+      "en": "suggest",
+      "ipa": "/səˈdʒest/",
+      "pronunciation_uz": "sedjest",
+      "uz": "ko'rsatmoq, ishora qilmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "writing an analytical paragraph",
+      "example_en": "The data suggest a shift.",
+      "example_uz": "Ma'lumotlar o'zgarishni ko'rsatadi.",
+      "collocations": "strongly suggest",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U01_L07_V05",
+      "en": "reveal",
+      "ipa": "/rɪˈviːl/",
+      "pronunciation_uz": "riviil",
+      "uz": "oshkor qilmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "writing an analytical paragraph",
+      "example_en": "Reveal a pattern.",
+      "example_uz": "Qonuniyatni oshkor qiling.",
+      "collocations": "reveal trends",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U01_L07_V06",
+      "en": "causation",
+      "ipa": "/kɔːˈzeɪʃn/",
+      "pronunciation_uz": "koozeyshn",
+      "uz": "sababiyat",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "writing an analytical paragraph",
+      "example_en": "Correlation is not causation.",
+      "example_uz": "Korrelyatsiya sababiyat emas.",
+      "collocations": "imply causation",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U01_L07_V07",
+      "en": "correlation",
+      "ipa": "/ˌkɒrəˈleɪʃn/",
+      "pronunciation_uz": "koreleysn",
+      "uz": "korrelyatsiya",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "writing an analytical paragraph",
+      "example_en": "A strong correlation.",
+      "example_uz": "Kuchli korrelyatsiya.",
+      "collocations": "positive correlation",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U01_L07_V08",
+      "en": "cohesion",
+      "ipa": "/kəʊˈhiːʒn/",
+      "pronunciation_uz": "kouhiizhn",
+      "uz": "uyg'unlik",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "writing an analytical paragraph",
+      "example_en": "Textual cohesion.",
+      "example_uz": "Matn uyg'unligi.",
+      "collocations": "lexical cohesion",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U01_L07_V09",
+      "en": "substantiate",
+      "ipa": "/səbˈstænʃieɪt/",
+      "pronunciation_uz": "sebstenshieyt",
+      "uz": "asoslamoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "writing an analytical paragraph",
+      "example_en": "Substantiate a claim.",
+      "example_uz": "Da'voni asoslang.",
+      "collocations": "fully substantiate",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U01_L07_V10",
+      "en": "elaborate",
+      "ipa": "/ɪˈlæbəreɪt/",
+      "pronunciation_uz": "ilabereyt",
+      "uz": "batafsil yoritmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "writing an analytical paragraph",
+      "example_en": "Elaborate on the point.",
+      "example_uz": "Fikrni yoriting.",
+      "collocations": "elaborate on",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U01_L07_V11",
+      "en": "conclusive",
+      "ipa": "/kənˈkluːsɪv/",
+      "pronunciation_uz": "kenkluusiv",
+      "uz": "hal qiluvchi",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "writing an analytical paragraph",
+      "example_en": "Conclusive proof.",
+      "example_uz": "Hal qiluvchi dalil.",
+      "collocations": "far from conclusive",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U01_L07_V12",
+      "en": "implication",
+      "ipa": "/ˌɪmplɪˈkeɪʃn/",
+      "pronunciation_uz": "implikeyshn",
+      "uz": "oqibat, ishora",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "writing an analytical paragraph",
+      "example_en": "The implications are clear.",
+      "example_uz": "Oqibatlar aniq.",
+      "collocations": "far-reaching implications",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U01_L07_V13",
+      "en": "significant",
+      "ipa": "/sɪɡˈnɪfɪkənt/",
+      "pronunciation_uz": "signifikent",
+      "uz": "ahamiyatli",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "writing an analytical paragraph",
+      "example_en": "A significant finding.",
+      "example_uz": "Muhim topilma.",
+      "collocations": "statistically significant",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U01_L07_V14",
+      "en": "link",
+      "ipa": "/lɪŋk/",
+      "pronunciation_uz": "link",
+      "uz": "bog'lamoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "writing an analytical paragraph",
+      "example_en": "Link ideas.",
+      "example_uz": "G'oyalarni bog'lang.",
+      "collocations": "closely link",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A tutor reviews a student's paragraph.",
+    "context_uz": "Repetitor talabaning paragrafini ko'rib chiqadi.",
+    "speakers": [
+      {
+        "name": "Tutor",
+        "role": "tutor"
+      },
+      {
+        "name": "Sam",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Tutor",
+        "en": "Your topic sentence is clear, but the evidence needs analysis.",
+        "uz": "Mavzu gapingiz aniq, ammo dalilni tahlil qilish kerak."
+      },
+      {
+        "line": 2,
+        "speaker": "Sam",
+        "en": "What should I say after quoting the figures?",
+        "uz": "Raqamlarni keltirgach nima deyishim kerak?"
+      },
+      {
+        "line": 3,
+        "speaker": "Tutor",
+        "en": "Explain what they suggest, for instance, this suggests that demand is shifting.",
+        "uz": "Ular nimani ko'rsatishini tushuntiring, masalan, this suggests that demand is shifting."
+      },
+      {
+        "line": 4,
+        "speaker": "Sam",
+        "en": "And if the data are not conclusive?",
+        "uz": "Ma'lumotlar hal qiluvchi bo'lmasa-chi?"
+      },
+      {
+        "line": 5,
+        "speaker": "Tutor",
+        "en": "Hedge carefully, and avoid implying causation from mere correlation.",
+        "uz": "Ehtiyotkor yozing va oddiy korrelyatsiyadan sababiyatni chiqarmang."
+      },
+      {
+        "line": 6,
+        "speaker": "Sam",
+        "en": "Then I link the point back to my argument.",
+        "uz": "Keyin fikrni dalilimga bog'layman."
+      }
+    ],
+    "key_expressions": [
+      "Your topic sentence is clear, but the evidence needs analysis.",
+      "Explain what they suggest, for instance, this suggests that demand is shifting.",
+      "Hedge carefully, and avoid implying causation from mere correlation."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is clear?",
+        "answer": "The topic sentence."
+      },
+      {
+        "q": "What needs analysis?",
+        "answer": "The evidence."
+      },
+      {
+        "q": "What should Sam avoid?",
+        "answer": "Implying causation."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G551",
+      "pattern": "paragraph structure: topic sentence, evidence, analysis, link; signalling and cohesion",
+      "explanation_uz": "Paragraf: mavzu gap (topic sentence) -> dalil -> tahlil -> bog'lanish. Tahlil iboralari: this suggests that, this reveals, this is significant because, as a result. Kogeziya: this trend, such measures, the latter.",
+      "forms": {
+        "positive": "This suggests that demand is shifting.",
+        "negative": "This does not necessarily imply causation.",
+        "question": "Why is this significant?"
+      },
+      "examples": [
+        {
+          "en": "This suggests that demand is shifting.",
+          "uz": "Bu talab o'zgarayotganini ko'rsatadi."
+        },
+        {
+          "en": "Such measures, however, are rarely sufficient.",
+          "uz": "Biroq bunday choralar kamdan-kam yetarli."
+        },
+        {
+          "en": "The latter proved more effective.",
+          "uz": "Ikkinchisi samaraliroq bo'ldi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "This suggest demand shift.",
+          "correct": "This suggests that demand is shifting.",
+          "note_uz": "to'liq."
+        },
+        {
+          "incorrect": "The later proved better.",
+          "correct": "The latter proved better.",
+          "note_uz": "latter."
+        },
+        {
+          "incorrect": "Such measure are rare.",
+          "correct": "Such measures are rare.",
+          "note_uz": "ko'plik."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "suggests / this / shifting / demand / is",
+          "answer": "this suggests demand is shifting"
+        },
+        {
+          "prompt": "latter / the / effective / proved",
+          "answer": "the latter proved effective"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "What should I say after quoting the figures? And if the data are not conclusive? Then I link the point back to my argument.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p01_a.zip",
+      "file": "C1_U01_L07_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Clear?",
+        "options": [
+          "Font",
+          "Topic sentence",
+          "Title only",
+          "Margin"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "topic."
+      },
+      {
+        "q": "Needs?",
+        "options": [
+          "Length only",
+          "Colour",
+          "Analysis",
+          "Pictures"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "analysis."
+      },
+      {
+        "q": "Avoid?",
+        "options": [
+          "Commas",
+          "Paragraphs",
+          "Facts",
+          "Causation claims"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "causation."
+      },
+      {
+        "q": "Finally?",
+        "options": [
+          "Link back",
+          "Hide",
+          "Delete",
+          "Stop"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "link."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "This suggests that demand is shifting.",
+        "uz": "Bu talab o'zgarayotganini ko'rsatadi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Your topic sentence is clear, but the evidence needs analysis.",
+      "This suggests that ...",
+      "Such ... are ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What is clear?",
+        "model_answer": "The topic sentence."
+      },
+      {
+        "q": "What needs analysis?",
+        "model_answer": "The evidence."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: write a cohesive analytical paragraph"
+  },
+  "reading": {
+    "title": "Building a Paragraph",
+    "text_en": "A strong analytical paragraph does more than report facts. It opens with a clear topic sentence, supplies relevant evidence and then analyses what that evidence reveals. Phrases such as this suggests that or this is significant because turn data into argument. Writers should avoid implying causation where only correlation exists, and they should substantiate claims rather than merely assert them. Finally, a linking sentence ties the paragraph to the wider thesis, ensuring cohesion across the essay. A closing sentence should then draw the threads together and point towards the wider significance of the argument. Without this final step, even a well-evidenced paragraph can seem merely descriptive rather than genuinely analytical.",
+    "text_uz": "Kuchli tahliliy paragraf faktlarni hisobot qilishdan ko'prog'ini qiladi. U aniq mavzu gap bilan boshlanadi, tegishli dalil keltiradi va keyin bu dalil nimani ochib berishini tahlil qiladi. This suggests that yoki this is significant because kabi iboralar ma'lumotni dalilga aylantiradi. Faqat korrelyatsiya bor joyda sababiyatga ishora qilmaslik va da'volarni shunchaki aytmay, asoslash kerak. Nihoyat, bog'lovchi gap paragrafni umumiy tezisga bog'lab, esse bo'ylab uyg'unlikni ta'minlaydi. Yakuniy gap keyin iplarni birlashtirishi va dalilning kengroq ahamiyatiga ishora qilishi kerak. Bu so'nggi qadamsiz, yaxshi asoslangan xatboshi ham chinakam tahliliy emas, balki shunchaki tavsifiy bo'lib ko'rinishi mumkin.",
+    "key_vocabulary": [
+      "topic sentence",
+      "substantiate",
+      "cohesion"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Building a paragraph."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does a strong paragraph do?",
+        "answer": "Analyses the evidence."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What should writers avoid?",
+        "answer": "Implying causation."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p01.zip",
+      "file": "C1_U01_L07_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write an analytical paragraph (5 sentences) about food prices.",
+    "model_answer": "Food prices have risen sharply. According to recent data, they increased by eight percent. This suggests that supply pressures are mounting. However, this does not necessarily imply a long-term trend. Such evidence therefore supports cautious policy.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "This suggest demand shift.",
+      "The later proved better."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U01_L07_MC1",
+        "q": "This ___ that demand is shifting.",
+        "options": [
+          "suggesting",
+          "suggests",
+          "suggested to",
+          "suggest"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "suggests."
+      },
+      {
+        "id": "C1_U01_L07_MC2",
+        "q": "The ___ proved more effective.",
+        "options": [
+          "last",
+          "later",
+          "latter",
+          "lately"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "latter."
+      },
+      {
+        "id": "C1_U01_L07_MC3",
+        "q": "Correlation does not imply ___.",
+        "options": [
+          "causing",
+          "cause to",
+          "causal to",
+          "causation"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "causation."
+      },
+      {
+        "id": "C1_U01_L07_MC4",
+        "q": "This is significant ___ it reveals a trend.",
+        "options": [
+          "because",
+          "because of",
+          "due",
+          "so"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "because + clause."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U01_L07_FB1",
+        "sentence": "This ____ that demand is shifting. (suggest)",
+        "answer": "suggests",
+        "explanation_uz": "suggests."
+      },
+      {
+        "id": "C1_U01_L07_FB2",
+        "sentence": "The ____ proved more effective. (latter)",
+        "answer": "latter",
+        "explanation_uz": "latter."
+      },
+      {
+        "id": "C1_U01_L07_FB3",
+        "sentence": "Correlation is not ____. (causation)",
+        "answer": "causation",
+        "explanation_uz": "causation."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U01_L07_SB1",
+        "words": [
+          "This",
+          "suggests",
+          "that",
+          "demand",
+          "is",
+          "shifting",
+          "."
+        ],
+        "answer": "This suggests that demand is shifting.",
+        "explanation_uz": "analysis"
+      },
+      {
+        "id": "C1_U01_L07_SB2",
+        "words": [
+          "Such",
+          "measures",
+          "are",
+          "rarely",
+          "sufficient",
+          "."
+        ],
+        "answer": "Such measures are rarely sufficient.",
+        "explanation_uz": "cohesion"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U01_L07_TR1",
+        "direction": "en-uz",
+        "source": "This does not necessarily imply causation.",
+        "answer": "Bu albatta sababiyatni anglatmaydi."
+      },
+      {
+        "id": "C1_U01_L07_TR2",
+        "direction": "uz-en",
+        "source": "Bu ma'lumot talab o'zgarayotganini ko'rsatadi.",
+        "answer": "This suggests that demand is shifting."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U01_L07_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U01_L07_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U01_L07_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Food prices have risen sharply."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U01_L07_RP1",
+      "scenario": "Tutorial",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Defend a paragraph",
+      "useful_expressions": [
+        "this suggests",
+        "this is significant",
+        "such evidence"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "analytical"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U01_L07_RP2",
+      "scenario": "Tutorial",
+      "ai_role": "Tutor",
+      "learner_role": "You",
+      "goal": "Give feedback",
+      "useful_expressions": [
+        "your evidence",
+        "avoid implying",
+        "link back"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "constructive"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "topic sentence",
+      "evidence",
+      "analysis",
+      "suggest",
+      "reveal",
+      "causation",
+      "correlation",
+      "cohesion",
+      "substantiate",
+      "elaborate",
+      "conclusive",
+      "implication",
+      "significant",
+      "link"
+    ],
+    "main_grammar": "analytical paragraph writing.",
+    "useful_expressions": [
+      "This suggests that ...",
+      "Such ... are ...",
+      "This is significant because ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

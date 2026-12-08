@@ -1,0 +1,738 @@
+{
+  "lesson_id": "A1_U01_L06",
+  "level": "A1",
+  "unit_id": "A1_U01",
+  "lesson_number": 6,
+  "title_en": "Are You...? I'm Not... (to be)",
+  "title_uz": "Siz...misiz? Men ... emasman (to be)",
+  "duration_minutes": 12,
+  "topic": "Negatives and Questions with to be",
+  "learning_objectives": [
+    {
+      "en": "Make negative sentences with to be",
+      "uz": "'to be' bilan inkor gaplar tuzish"
+    },
+    {
+      "en": "Ask yes/no questions with to be",
+      "uz": "'to be' bilan ha/yo'q savollarini berish"
+    },
+    {
+      "en": "Give short answers",
+      "uz": "Qisqa javob berish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U01_L05"
+  ],
+  "communication_outcome": "You can say what is not true and ask and answer yes/no questions with to be.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U01_L06_V01",
+      "en": "yes",
+      "ipa": "/jes/",
+      "pronunciation_uz": "yes",
+      "uz": "ha",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Negatives and Questions with to be",
+      "example_en": "Yes, I am.",
+      "example_uz": "Ha, men shundayman.",
+      "collocations": "yes please",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L06_V02",
+      "en": "no",
+      "ipa": "/nəʊ/",
+      "pronunciation_uz": "nou",
+      "uz": "yo'q",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Negatives and Questions with to be",
+      "example_en": "No, I'm not.",
+      "example_uz": "Yo'q, men emasman.",
+      "collocations": "no problem",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L06_V03",
+      "en": "not",
+      "ipa": "/nɒt/",
+      "pronunciation_uz": "not",
+      "uz": "emas",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Negatives and Questions with to be",
+      "example_en": "I am not tired.",
+      "example_uz": "Men charchamaganman.",
+      "collocations": "not at all",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L06_V04",
+      "en": "tired",
+      "ipa": "/ˈtaɪəd/",
+      "pronunciation_uz": "tayed",
+      "uz": "charchagan",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Negatives and Questions with to be",
+      "example_en": "I'm tired today.",
+      "example_uz": "Bugun charchaganman.",
+      "collocations": "very tired",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L06_V05",
+      "en": "happy",
+      "ipa": "/ˈhæpi/",
+      "pronunciation_uz": "xepi",
+      "uz": "xursand",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Negatives and Questions with to be",
+      "example_en": "She is happy.",
+      "example_uz": "U xursand.",
+      "collocations": "happy birthday",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L06_V06",
+      "en": "late",
+      "ipa": "/leɪt/",
+      "pronunciation_uz": "leyt",
+      "uz": "kech, kechikkan",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Negatives and Questions with to be",
+      "example_en": "He is late for class.",
+      "example_uz": "U darsga kechikdi.",
+      "collocations": "be late",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L06_V07",
+      "en": "hungry",
+      "ipa": "/ˈhʌŋɡri/",
+      "pronunciation_uz": "xangri",
+      "uz": "och",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Negatives and Questions with to be",
+      "example_en": "Are you hungry?",
+      "example_uz": "Ochmisiz?",
+      "collocations": "very hungry",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L06_V08",
+      "en": "ready",
+      "ipa": "/ˈredi/",
+      "pronunciation_uz": "redi",
+      "uz": "tayyor",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Negatives and Questions with to be",
+      "example_en": "I am ready.",
+      "example_uz": "Men tayyorman.",
+      "collocations": "ready for class",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L06_V09",
+      "en": "busy",
+      "ipa": "/ˈbɪzi/",
+      "pronunciation_uz": "bizi",
+      "uz": "band",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Negatives and Questions with to be",
+      "example_en": "We are busy.",
+      "example_uz": "Biz bandmiz.",
+      "collocations": "very busy",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L06_V10",
+      "en": "here",
+      "ipa": "/hɪə/",
+      "pronunciation_uz": "xie",
+      "uz": "bu yerda",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Negatives and Questions with to be",
+      "example_en": "I'm here.",
+      "example_uz": "Men shu yerdaman.",
+      "collocations": "come here",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U01_L06_V11",
+      "en": "fine",
+      "ipa": "/faɪn/",
+      "pronunciation_uz": "fayn",
+      "uz": "yaxshi",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Negatives and Questions with to be",
+      "example_en": "I'm fine, thanks.",
+      "example_uz": "Yaxshiman, rahmat.",
+      "collocations": "I'm fine",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two classmates meet before an English lesson.",
+    "context_uz": "Ikki sinfdosh ingliz tili darsi oldidan uchrashadi.",
+    "speakers": [
+      {
+        "name": "Madina",
+        "role": "student"
+      },
+      {
+        "name": "Tom",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Madina",
+        "en": "Hi, Tom. Are you ready for class?",
+        "uz": "Salom, Tom. Darsga tayyormisiz?"
+      },
+      {
+        "line": 2,
+        "speaker": "Tom",
+        "en": "No, I'm not. I'm tired.",
+        "uz": "Yo'q, tayyor emasman. Charchaganman."
+      },
+      {
+        "line": 3,
+        "speaker": "Madina",
+        "en": "Are you hungry?",
+        "uz": "Ochmisiz?"
+      },
+      {
+        "line": 4,
+        "speaker": "Tom",
+        "en": "Yes, I am!",
+        "uz": "Ha, ochman!"
+      },
+      {
+        "line": 5,
+        "speaker": "Madina",
+        "en": "Is the teacher here?",
+        "uz": "O'qituvchi shu yerdami?"
+      },
+      {
+        "line": 6,
+        "speaker": "Tom",
+        "en": "No, she isn't. She's late.",
+        "uz": "Yo'q. U kechikdi."
+      },
+      {
+        "line": 7,
+        "speaker": "Madina",
+        "en": "Good. We aren't late!",
+        "uz": "Yaxshi. Biz kechikmadik!"
+      }
+    ],
+    "key_expressions": [
+      "Are you ...?",
+      "Yes, I am. / No, I'm not.",
+      "Is she ...?",
+      "No, she isn't."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Is Tom ready?",
+        "answer": "No, he isn't."
+      },
+      {
+        "q": "Is Tom hungry?",
+        "answer": "Yes, he is."
+      },
+      {
+        "q": "Is the teacher here?",
+        "answer": "No, she isn't."
+      }
+    ],
+    "shadowing_task": "Repeat the dialogue. Change the adjectives (tired, hungry) to your own feelings."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G006",
+      "pattern": "to be: negative (not) and questions (inversion)",
+      "explanation_uz": "Inkor: am not (I'm not), is not (isn't), are not (aren't). Savol: fe'l gapning boshiga chiqadi: You are ready. -> Are you ready? Qisqa javob: Yes, I am. / No, I'm not. Qisqa javobda fe'l takrorlanadi, 'Yes, I'm' deb bo'lmaydi. 'amn't' mavjud emas.",
+      "forms": {
+        "positive": "I am ready. / She is late.",
+        "negative": "I'm not ready. / She isn't late. / We aren't busy.",
+        "question": "Are you ready? - Yes, I am. / No, I'm not. Is she late? - Yes, she is. / No, she isn't."
+      },
+      "examples": [
+        {
+          "en": "I am not tired.",
+          "uz": "Men charchamaganman."
+        },
+        {
+          "en": "Is he happy?",
+          "uz": "U xursandmi?"
+        },
+        {
+          "en": "They aren't here.",
+          "uz": "Ular bu yerda emas."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I amn't hungry.",
+          "correct": "I'm not hungry.",
+          "note_uz": "'amn't' shakli yo'q; 'I'm not' deyiladi."
+        },
+        {
+          "incorrect": "Yes, I'm.",
+          "correct": "Yes, I am.",
+          "note_uz": "Qisqa tasdiq javobda qisqartma ishlatilmaydi."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Complete: She ___ late. (negative)",
+          "answer": "isn't"
+        },
+        {
+          "prompt": "Complete: ___ you hungry?",
+          "answer": "Are"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Mother",
+        "accent": "British"
+      },
+      {
+        "name": "Boy",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Mother: Are you ready for school, Sam? Sam: No, I'm not. Mother: Are you hungry? Sam: Yes, I am. Mother: Is your bag here? Sam: No, it isn't. It's in my room. Mother: Quick, we are late!",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U01_L06_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Is Sam ready?",
+        "options": [
+          "Maybe",
+          "He doesn't say",
+          "No, he isn't",
+          "Yes, he is"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "'No, I'm not.'"
+      },
+      {
+        "q": "Is Sam hungry?",
+        "options": [
+          "No",
+          "He is tired",
+          "A little",
+          "Yes"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "'Yes, I am.'"
+      },
+      {
+        "q": "Where is the bag?",
+        "options": [
+          "In his room",
+          "At school",
+          "Here",
+          "In the car"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "'It's in my room.'"
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Quick!",
+        "uz": "Tezroq!"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "I'm not tired.",
+      "She isn't here.",
+      "We aren't late.",
+      "Are you ready?",
+      "Yes, I am. / No, I'm not."
+    ],
+    "pronunciation_focus": "'isn't' /ˈɪznt/ - 'iz-nt'. 'aren't' /ɑːnt/ - 'aant'. Tovush 'r' ingliz tilida deyarli aytilmaydi.",
+    "question_answer": [
+      {
+        "q": "Are you tired?",
+        "model_answer": "Yes, I am. / No, I'm not."
+      },
+      {
+        "q": "Is your teacher here?",
+        "model_answer": "Yes, she is. / No, he isn't."
+      }
+    ],
+    "sentence_construction": [
+      "Say 3 things you are not.",
+      "Ask your partner 3 yes/no questions with Are you...?"
+    ],
+    "short_monologue": "Say: I'm ... I'm not ... My friend isn't ...",
+    "ai_tutor_conversation": "The AI tutor asks you five yes/no questions with 'Are you...?'. Answer with short answers."
+  },
+  "reading": {
+    "title": "A Busy Morning",
+    "text_en": "It is Monday morning. Lola is not ready. She is late. Her brother is ready. He isn't late. Their mother is in the kitchen. She is busy. The children are hungry, but breakfast isn't ready. Lola is sad. Her mother is not angry. She is happy and gives them bread and milk.",
+    "text_uz": "Dushanba ertalab. Lola tayyor emas. U kechikdi. Akasi tayyor. U kechikmagan. Onalari oshxonada. U band. Bolalar och, lekin nonushta hali tayyor emas. Lola xafa. Onasi jahldor emas. U xursand va ularga non va sut beradi.",
+    "key_vocabulary": [
+      "ready",
+      "late",
+      "busy",
+      "hungry"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A busy Monday morning in a family."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Who is not ready?",
+        "answer": "Lola."
+      },
+      {
+        "q": "Where is the mother?",
+        "answer": "In the kitchen."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Why are the children hungry?",
+        "answer": "Because breakfast isn't ready."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_reading_v2_p01.zip",
+      "file": "A1_U01_L06_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "O'zingiz haqingizda 4 jumla yozing: 2 ta tasdiq va 2 ta inkor ('I'm ...', 'I'm not ...').",
+    "model_answer": "I'm a student. I'm happy today. I'm not tired. I'm not late.",
+    "assessment_criteria": [
+      "2 positive + 2 negative",
+      "Uses 'm not / isn't / aren't correctly",
+      "Capital letters"
+    ],
+    "common_mistakes": [
+      "Using 'amn't'",
+      "Omitting 'not'"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U01_L06_MC1",
+        "q": "She ___ late. (not)",
+        "options": [
+          "amn't",
+          "don't",
+          "isn't",
+          "aren't"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "She + isn't."
+      },
+      {
+        "id": "A1_U01_L06_MC2",
+        "q": "___ you hungry?",
+        "options": [
+          "Do",
+          "Is",
+          "Am",
+          "Are"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "you + Are."
+      },
+      {
+        "id": "A1_U01_L06_MC3",
+        "q": "Is he a doctor? - No, ___.",
+        "options": [
+          "he isn't",
+          "he aren't",
+          "he not",
+          "he's not is"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "No, he isn't."
+      },
+      {
+        "id": "A1_U01_L06_MC4",
+        "q": "Which is correct?",
+        "options": [
+          "I not tired.",
+          "I'm not tired.",
+          "I amn't tired.",
+          "I isn't tired."
+        ],
+        "correct_index": 1,
+        "explanation_uz": "I'm not tired."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U01_L06_FB1",
+        "sentence": "We ____ late. (negative)",
+        "answer": "aren't",
+        "explanation_uz": "we + aren't."
+      },
+      {
+        "id": "A1_U01_L06_FB2",
+        "sentence": "____ she happy? - Yes, she is.",
+        "answer": "Is",
+        "explanation_uz": "Savol: Is she ...?"
+      },
+      {
+        "id": "A1_U01_L06_FB3",
+        "sentence": "Are you ready? - No, I ____.",
+        "answer": "'m not",
+        "explanation_uz": "No, I'm not. (I am not)"
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U01_L06_SB1",
+        "words": [
+          "you",
+          "Are",
+          "ready",
+          "?"
+        ],
+        "answer": "Are you ready?",
+        "explanation_uz": "Savol: Are + you + ready."
+      },
+      {
+        "id": "A1_U01_L06_SB2",
+        "words": [
+          "isn't",
+          "He",
+          "here"
+        ],
+        "answer": "He isn't here",
+        "explanation_uz": "Subyekt + isn't + joy."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U01_L06_TR1",
+        "direction": "en-uz",
+        "source": "They aren't busy.",
+        "answer": "Ular band emas."
+      },
+      {
+        "id": "A1_U01_L06_TR2",
+        "direction": "uz-en",
+        "source": "U kechikdimi?",
+        "answer": "Is he late?"
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U01_L06_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va Samning javoblarini toping."
+    },
+    "speaking_task": {
+      "id": "A1_U01_L06_ST1",
+      "instruction_uz": "5 ta ha/yo'q savoliga qisqa javob bering."
+    },
+    "writing_task": {
+      "id": "A1_U01_L06_WT1",
+      "instruction_uz": "4 jumla: 2 tasdiq, 2 inkor.",
+      "model_answer": "I am happy. We are friends. I'm not late. He isn't here."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U01_L06_RP1",
+      "scenario": "Checking if friends are ready to leave",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Ask yes/no questions and answer",
+      "useful_expressions": [
+        "Are you ready?",
+        "Is he here?",
+        "Yes, I am.",
+        "No, he isn't."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Asks 2 questions",
+        "Gives short answers"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U01_L06_RP2",
+      "scenario": "Hospital reception",
+      "ai_role": "Nurse",
+      "learner_role": "Patient",
+      "goal": "Answer yes/no questions about how you feel",
+      "useful_expressions": [
+        "Are you tired?",
+        "Yes, I am.",
+        "No, I'm not."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Answers with short answers",
+        "Uses 'm not"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "yes",
+      "no",
+      "not",
+      "tired",
+      "happy",
+      "late",
+      "hungry",
+      "ready",
+      "busy",
+      "here",
+      "fine"
+    ],
+    "main_grammar": "to be: am not/isn't/aren't; Are you...? Yes, I am.",
+    "useful_expressions": [
+      "I'm not ...",
+      "He isn't ...",
+      "We aren't ...",
+      "Are you ...? Yes, I am."
+    ],
+    "checklist": [
+      "I can make negatives",
+      "I can ask yes/no questions",
+      "I use short answers"
+    ]
+  },
+  "homework": [
+    "Write 6 sentences: 3 negative, 3 questions.",
+    "Ask a family member 5 yes/no questions in English."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

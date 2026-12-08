@@ -1,0 +1,85 @@
+{
+  "project_name": "English Learning Platform (A1-C1)",
+  "workspace_root": "D:\\Phone Link",
+  "source_content_root": "D:\\Phone Link\\english_learning_platform",
+  "source_preserved_untouched": true,
+  "updated_utc": "2026-12-07T12:57:00Z",
+  "status": "content_verified_and_backend_ready_apk_toolchain_pending",
+  "completed_tasks": [
+    {
+      "id": "T1_inventory",
+      "title": "Workspace inventory and source discovery",
+      "summary": "Located english_learning_platform/ (A1-C1 full dataset) and english_learning_platform_progress.zip without altering existing files.",
+      "completed": true
+    },
+    {
+      "id": "T2_content_verification",
+      "title": "A1-C1 lesson, assessment, and audio completeness audit",
+      "summary": "Verified 5 levels, 108 units, 864 lessons, 10,560 vocabulary items, 864 grammar topics, 9,504 exercises, 1,728 roleplays, 114 assessments, and 1,728 MP3 audio files across 115 ZIP archives with 0 issues.",
+      "outputs": [
+        "scripts/verify_content.py",
+        "reports/content_completeness_report.md",
+        "reports/content_audit_summary.json"
+      ],
+      "completed": true
+    },
+    {
+      "id": "T3_directory_structure",
+      "title": "Create required D:\\Phone Link project directories",
+      "summary": "Created content/, lib/, database/, assets/, scripts/, tests/, docs/, reports/, release/ inside D:\\Phone Link.",
+      "completed": true
+    },
+    {
+      "id": "T4_database_and_assets",
+      "title": "Build SQLite database and prepare assets",
+      "summary": "Imported entire A1-C1 dataset into database/english_learning.db (14.09 MB) with foreign-key integrity and learner progress/SRS schema; generated app icons, CEFR level badges, audio_index.json, and content/content_catalog.json.",
+      "outputs": [
+        "scripts/build_database.py",
+        "database/english_learning.db",
+        "scripts/prepare_assets.py",
+        "assets/icons/app_icon.png",
+        "assets/icons/app_icon.svg",
+        "assets/images/badge_A1.png",
+        "assets/images/badge_A2.png",
+        "assets/images/badge_B1.png",
+        "assets/images/badge_B2.png",
+        "assets/images/badge_C1.png",
+        "assets/audio/audio_index.json",
+        "content/content_catalog.json"
+      ],
+      "completed": true
+    },
+    {
+      "id": "T5_tests_and_docs",
+      "title": "Create automated integrity tests and technical docs",
+      "summary": "All 5 unittest integrity checks pass (0.032s); documented architecture, database schema, and APK toolchain requirements.",
+      "outputs": [
+        "tests/test_platform_integrity.py",
+        "docs/ARCHITECTURE.md",
+        "docs/DATABASE_SCHEMA.md",
+        "docs/APK_BUILD_REQUIREMENTS.md"
+      ],
+      "completed": true
+    }
+  ],
+  "environment_blockers": [
+    "Android APK compilation toolchain is not installed on this Windows host (missing: flutter, dart, java/javac JDK 17, Android SDK/ANDROID_HOME, gradle, node/npm). pip.exe is also blocked by Windows Application Control policy."
+  ],
+  "next_tasks": [
+    {
+      "id": "T6_choose_framework_and_install_sdk",
+      "title": "Confirm mobile app framework (Flutter vs Kotlin Android) and install JDK + Android SDK (or Flutter SDK)",
+      "status": "pending_user_decision"
+    },
+    {
+      "id": "T7_implement_app_source",
+      "title": "Implement full mobile app UI and offline learning engine in lib/ backed by database/english_learning.db and assets/",
+      "status": "pending"
+    },
+    {
+      "id": "T8_extract_audio_and_build_apk",
+      "title": "Unpack 1,728 MP3 files via scripts/prepare_assets.py --extract-audio, run app tests, and compile release APK to D:\\Phone Link\\release\\",
+      "status": "pending"
+    }
+  ]
+}

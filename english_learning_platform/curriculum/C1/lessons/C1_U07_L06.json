@@ -1,0 +1,797 @@
+{
+  "lesson_id": "C1_U07_L06",
+  "level": "C1",
+  "unit_id": "C1_U07",
+  "lesson_number": 6,
+  "title_en": "Reading: Cohesion Analysis",
+  "title_uz": "O'qish: uyg'unlik tahlili",
+  "duration_minutes": 12,
+  "topic": "reading: analysing cohesion in a text",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: reading: analysing cohesion in a text",
+      "uz": "Grammatikani qo'llash: reading: analysing cohesion in a text"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U07_L05"
+  ],
+  "communication_outcome": "You can talk and write about: reading: analysing cohesion in a text.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U07_L06_V01",
+      "en": "cohesion",
+      "ipa": "/kəʊˈhiːʒn/",
+      "pronunciation_uz": "kouhiizhn",
+      "uz": "uyg'unlik",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reading: analysing cohesion in a text",
+      "example_en": "Textual cohesion.",
+      "example_uz": "Matn uyg'unligi.",
+      "collocations": "lexical cohesion",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U07_L06_V02",
+      "en": "coherence",
+      "ipa": "/kəʊˈhɪərəns/",
+      "pronunciation_uz": "kouhiərəns",
+      "uz": "izchillik",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reading: analysing cohesion in a text",
+      "example_en": "Logical coherence.",
+      "example_uz": "Mantiqiy izchillik.",
+      "collocations": "achieve coherence",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U07_L06_V03",
+      "en": "lexical chain",
+      "ipa": "/ˈleksɪkl tʃeɪn/",
+      "pronunciation_uz": "leksikl chein",
+      "uz": "leksik zanjir",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reading: analysing cohesion in a text",
+      "example_en": "Trace a lexical chain.",
+      "example_uz": "Leksik zanjirni kuzating.",
+      "collocations": "build a lexical chain",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U07_L06_V04",
+      "en": "theme",
+      "ipa": "/θiːm/",
+      "pronunciation_uz": "thiim",
+      "uz": "tema, mavzu",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reading: analysing cohesion in a text",
+      "example_en": "The theme of a sentence.",
+      "example_uz": "Gap temasi.",
+      "collocations": "central theme",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U07_L06_V05",
+      "en": "progression",
+      "ipa": "/prəˈɡreʃn/",
+      "pronunciation_uz": "pregreshn",
+      "uz": "rivojlanish",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reading: analysing cohesion in a text",
+      "example_en": "Thematic progression.",
+      "example_uz": "Tematik rivojlanish.",
+      "collocations": "logical progression",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U07_L06_V06",
+      "en": "link",
+      "ipa": "/lɪŋk/",
+      "pronunciation_uz": "link",
+      "uz": "bog'lamoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "reading: analysing cohesion in a text",
+      "example_en": "Link the ideas.",
+      "example_uz": "G'oyalarni bog'lang.",
+      "collocations": "closely link",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U07_L06_V07",
+      "en": "anaphora",
+      "ipa": "/əˈnæfərə/",
+      "pronunciation_uz": "enefere",
+      "uz": "anafora",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reading: analysing cohesion in a text",
+      "example_en": "Use anaphora.",
+      "example_uz": "Anaforadan foydalaning.",
+      "collocations": "anaphora and cataphora",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U07_L06_V08",
+      "en": "conjunction",
+      "ipa": "/kənˈdʒʌŋkʃn/",
+      "pronunciation_uz": "kendjankshn",
+      "uz": "bog'lovchi",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reading: analysing cohesion in a text",
+      "example_en": "A subordinating conjunction.",
+      "example_uz": "Tobe bog'lovchi.",
+      "collocations": "coordinating conjunction",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U07_L06_V09",
+      "en": "trace",
+      "ipa": "/treɪs/",
+      "pronunciation_uz": "treys",
+      "uz": "kuzatmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "reading: analysing cohesion in a text",
+      "example_en": "Trace the argument.",
+      "example_uz": "Argumentni kuzating.",
+      "collocations": "trace back",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U07_L06_V10",
+      "en": "underlying",
+      "ipa": "/ˌʌndəˈlaɪɪŋ/",
+      "pronunciation_uz": "andelaying",
+      "uz": "asosiy",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "reading: analysing cohesion in a text",
+      "example_en": "The underlying structure.",
+      "example_uz": "Asosiy tuzilma.",
+      "collocations": "underlying logic",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U07_L06_V11",
+      "en": "fragmented",
+      "ipa": "/ˈfræɡmentɪd/",
+      "pronunciation_uz": "fregmentid",
+      "uz": "bo'lakli",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "reading: analysing cohesion in a text",
+      "example_en": "A fragmented text.",
+      "example_uz": "Bo'lakli matn.",
+      "collocations": "highly fragmented",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U07_L06_V12",
+      "en": "seamless",
+      "ipa": "/ˈsiːmləs/",
+      "pronunciation_uz": "siimles",
+      "uz": "uzluksiz",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "reading: analysing cohesion in a text",
+      "example_en": "A seamless transition.",
+      "example_uz": "Uzluksiz o'tish.",
+      "collocations": "seamless flow",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U07_L06_V13",
+      "en": "rhetorical",
+      "ipa": "/rɪˈtɒrɪkl/",
+      "pronunciation_uz": "ritorikl",
+      "uz": "ritorik",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "reading: analysing cohesion in a text",
+      "example_en": "A rhetorical move.",
+      "example_uz": "Ritorik qadam.",
+      "collocations": "rhetorical effect",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U07_L06_V14",
+      "en": "annotate",
+      "ipa": "/ˈænəteɪt/",
+      "pronunciation_uz": "enəteyt",
+      "uz": "izohlamoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "reading: analysing cohesion in a text",
+      "example_en": "Annotate the text.",
+      "example_uz": "Matnni izohlang.",
+      "collocations": "annotate carefully",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Students annotate a paragraph.",
+    "context_uz": "Talabalar paragrafni izohlaydi.",
+    "speakers": [
+      {
+        "name": "Ola",
+        "role": "student"
+      },
+      {
+        "name": "Piet",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Ola",
+        "en": "Let's trace the lexical chain: reform, change, such measures.",
+        "uz": "Leksik zanjirni kuzatamiz: reform, change, such measures."
+      },
+      {
+        "line": 2,
+        "speaker": "Piet",
+        "en": "Yes, 'such measures' points back to the earlier proposals.",
+        "uz": "Ha, 'such measures' oldingi takliflarga ishora qiladi."
+      },
+      {
+        "line": 3,
+        "speaker": "Ola",
+        "en": "And 'however' signals the shift to criticism.",
+        "uz": "Va 'however' tanqidga o'tishni bildiradi."
+      },
+      {
+        "line": 4,
+        "speaker": "Piet",
+        "en": "Thematic progression helps too: the new information becomes the next theme.",
+        "uz": "Tematik rivojlanish ham yordam beradi: yangi ma'lumot keyingi temaga aylanadi."
+      },
+      {
+        "line": 5,
+        "speaker": "Ola",
+        "en": "So the paragraph is cohesive, though not entirely coherent.",
+        "uz": "Demak, paragraf uyg'un, ammo to'liq izchil emas."
+      },
+      {
+        "line": 6,
+        "speaker": "Piet",
+        "en": "Right. The links are there, but the logic jumps.",
+        "uz": "To'g'ri. Bog'lanishlar bor, lekin mantiq sakraydi."
+      }
+    ],
+    "key_expressions": [
+      "Let's trace the lexical chain: reform, change, such measures.",
+      "And 'however' signals the shift to criticism.",
+      "So the paragraph is cohesive, though not entirely coherent."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What links the terms?",
+        "answer": "A lexical chain."
+      },
+      {
+        "q": "What does however signal?",
+        "answer": "Shift to criticism."
+      },
+      {
+        "q": "Is it coherent?",
+        "answer": "Not entirely."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G598",
+      "pattern": "analysing how a text is held together: lexical chains, reference, conjunction, thematic progression",
+      "explanation_uz": "Uyg'unlik tahlili: leksik zanjir (takrorlanuvchi/yaqin so'zlar), ishora (this, such), bog'lovchilar (however, thus), tematik rivojlanish (oldingi gapning rhemasi keyingi gapning themasi). O'qiganda: nima nimaga bog'lanadi?",
+      "forms": {
+        "positive": "Each sentence builds on the previous one.",
+        "negative": "The paragraph does not lack cohesion.",
+        "question": "How is the text held together?"
+      },
+      "examples": [
+        {
+          "en": "Each sentence builds on the previous one.",
+          "uz": "Har bir gap oldingisiga tayanadi."
+        },
+        {
+          "en": "A lexical chain links the key terms.",
+          "uz": "Leksik zanjir asosiy atamalarni bog'laydi."
+        },
+        {
+          "en": "The conjunction signals contrast.",
+          "uz": "Bog'lovchi qarama-qarshilikni bildiradi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Each sentence build on the previous.",
+          "correct": "Each sentence builds on the previous one.",
+          "note_uz": "builds."
+        },
+        {
+          "incorrect": "Lexical chain link terms.",
+          "correct": "A lexical chain links terms.",
+          "note_uz": "links."
+        },
+        {
+          "incorrect": "The conjunction signal contrast.",
+          "correct": "The conjunction signals contrast.",
+          "note_uz": "signals."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "builds / sentence / each / on / previous",
+          "answer": "each sentence builds on previous"
+        },
+        {
+          "prompt": "chain / links / lexical / a / terms",
+          "answer": "a lexical chain links terms"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Yes, 'such measures' points back to the earlier proposals. Thematic progression helps too: the new information becomes the next theme. Right. The links are there, but the logic jumps.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p02_b.zip",
+      "file": "C1_U07_L06_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Chain?",
+        "options": [
+          "A, B, C",
+          "Song",
+          "Map",
+          "Reform, change, such measures"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "chain."
+      },
+      {
+        "q": "However?",
+        "options": [
+          "Shift",
+          "Title",
+          "End",
+          "Repeat"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "shift."
+      },
+      {
+        "q": "Logic?",
+        "options": [
+          "Flows",
+          "Jumps",
+          "Perfect",
+          "Absent"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "jumps."
+      },
+      {
+        "q": "Paragraph?",
+        "options": [
+          "Short",
+          "Empty",
+          "Cohesive not coherent",
+          "Perfect"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "cohesive."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Each sentence builds on the previous one.",
+        "uz": "Har bir gap oldingisiga tayanadi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Let's trace the lexical chain: reform, change, such measures.",
+      "A lexical chain links ...",
+      "... refers back to ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What links the terms?",
+        "model_answer": "A lexical chain."
+      },
+      {
+        "q": "What does however signal?",
+        "model_answer": "Shift to criticism."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: analyse how texts cohere"
+  },
+  "reading": {
+    "title": "Cohesion and Coherence",
+    "text_en": "Cohesion refers to the grammatical and lexical ties that bind a text: reference, conjunction, substitution and lexical chains. Coherence, by contrast, concerns whether the ideas make logical sense together. A paragraph may contain abundant cohesive devices and yet remain incoherent if its logic jumps, whereas a coherent text can be loosely cohesive. Analysing thematic progression reveals how new information in one sentence becomes the starting point of the next. For this reason, writers who rely only on connectors such as however and therefore may produce text that sounds organised yet says little. Genuine coherence requires that each claim follows from the previous one and contributes to a larger purpose. Editing, in this sense, is largely a matter of testing the logic of the argument.",
+    "text_uz": "Uyg'unlik matnni bog'laydigan grammatik va leksik aloqalarni anglatadi: ishora, bog'lovchi, almashtirish va leksik zanjirlar. Izchillik esa g'oyalar birgalikda mantiqiy ma'noga ega ekanligiga tegishli. Paragraf ko'p uyg'unlashtiruvchi vositaga ega bo'lsa ham, mantiq sakrasa izchil bo'lmasligi mumkin, izchil matn esa kam uyg'un bo'lishi mumkin. Tematik rivojlanishni tahlil qilish bir gapdagi yangi ma'lumot keyingi gapning boshlanish nuqtasiga qanday aylanishini ochadi. Shu sababli faqat however va therefore kabi bog'lovchilarga tayanadigan yozuvchilar tartibli eshitiladigan, lekin kam narsa aytadigan matn yaratishi mumkin. Haqiqiy izchillik har bir da'vo avvalgisidan kelib chiqishi va kattaroq maqsadga xizmat qilishini talab qiladi. Bu ma'noda tahrirlash asosan dalil mantig'ini sinashdan iborat.",
+    "key_vocabulary": [
+      "bind",
+      "abundant",
+      "starting point"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Cohesion and coherence."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What is cohesion?",
+        "answer": "Ties that bind a text."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What is coherence?",
+        "answer": "Logical sense of ideas."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p05.zip",
+      "file": "C1_U07_L06_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Analyse a paragraph's cohesion in 5 sentences.",
+    "model_answer": "A lexical chain links the key terms. Such measures refers back to earlier proposals. However signals contrast. Thematic progression is clear. The logic, though, jumps.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "Each sentence build on the previous.",
+      "Lexical chain link terms."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U07_L06_MC1",
+        "q": "A lexical ___ links key terms.",
+        "options": [
+          "ring",
+          "link of",
+          "line",
+          "chain"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "chain."
+      },
+      {
+        "id": "C1_U07_L06_MC2",
+        "q": "'Such measures' ___ back.",
+        "options": [
+          "refers",
+          "reference to",
+          "referring",
+          "refer"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "refers."
+      },
+      {
+        "id": "C1_U07_L06_MC3",
+        "q": "Cohesion is about ___ ties.",
+        "options": [
+          "text to",
+          "textual",
+          "textless",
+          "texture"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "textual."
+      },
+      {
+        "id": "C1_U07_L06_MC4",
+        "q": "Coherence concerns ___.",
+        "options": [
+          "titles",
+          "fonts",
+          "logic",
+          "pages"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "logic."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U07_L06_FB1",
+        "sentence": "A lexical ____ links terms. (chain)",
+        "answer": "chain",
+        "explanation_uz": "chain."
+      },
+      {
+        "id": "C1_U07_L06_FB2",
+        "sentence": "'Such measures' ____ back. (refer)",
+        "answer": "refers",
+        "explanation_uz": "refers."
+      },
+      {
+        "id": "C1_U07_L06_FB3",
+        "sentence": "Coherence concerns ____. (logic)",
+        "answer": "logic",
+        "explanation_uz": "logic."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U07_L06_SB1",
+        "words": [
+          "A",
+          "lexical",
+          "chain",
+          "links",
+          "the",
+          "key",
+          "terms",
+          "."
+        ],
+        "answer": "A lexical chain links the key terms.",
+        "explanation_uz": "chain"
+      },
+      {
+        "id": "C1_U07_L06_SB2",
+        "words": [
+          "However",
+          "signals",
+          "a",
+          "shift",
+          "to",
+          "criticism",
+          "."
+        ],
+        "answer": "However signals a shift to criticism.",
+        "explanation_uz": "conjunction"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U07_L06_TR1",
+        "direction": "en-uz",
+        "source": "Cohesion binds a text together.",
+        "answer": "Uyg'unlik matnni bog'laydi."
+      },
+      {
+        "id": "C1_U07_L06_TR2",
+        "direction": "uz-en",
+        "source": "Mantiq sakraydi.",
+        "answer": "The logic jumps."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U07_L06_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U07_L06_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U07_L06_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "A lexical chain links the key terms."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U07_L06_RP1",
+      "scenario": "Study group",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Analyse a text",
+      "useful_expressions": [
+        "a lexical chain",
+        "refers back",
+        "thematic progression"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "analytical"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U07_L06_RP2",
+      "scenario": "Study group",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Evaluate",
+      "useful_expressions": [
+        "cohesive but not coherent",
+        "the logic",
+        "the links"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "critical"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "cohesion",
+      "coherence",
+      "lexical chain",
+      "theme",
+      "progression",
+      "link",
+      "anaphora",
+      "conjunction",
+      "trace",
+      "underlying",
+      "fragmented",
+      "seamless",
+      "rhetorical",
+      "annotate"
+    ],
+    "main_grammar": "analysing cohesion and coherence.",
+    "useful_expressions": [
+      "A lexical chain links ...",
+      "... refers back to ...",
+      "The logic jumps."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

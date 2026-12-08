@@ -1,0 +1,783 @@
+{
+  "lesson_id": "B2_U03_L03",
+  "level": "B2",
+  "unit_id": "B2_U03",
+  "lesson_number": 3,
+  "title_en": "I Should Have Listened",
+  "title_uz": "Tinglashim kerak edi",
+  "duration_minutes": 12,
+  "topic": "should have, ought to have, shouldn't have",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: should have, ought to have, shouldn't have",
+      "uz": "Grammatikani qo'llash: should have, ought to have, shouldn't have"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B2 skills",
+      "uz": "B2 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B2_U03_L02"
+  ],
+  "communication_outcome": "You can talk and write about: should have, ought to have, shouldn't have.",
+  "vocabulary": [
+    {
+      "vocab_id": "B2_U03_L03_V01",
+      "en": "blame",
+      "ipa": "/bleɪm/",
+      "pronunciation_uz": "bleym",
+      "uz": "ayblamoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "should have, ought to have, shouldn't have",
+      "example_en": "Don't blame yourself.",
+      "example_uz": "O'zingizni ayblamang.",
+      "collocations": "blame someone for",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U03_L03_V02",
+      "en": "guilty",
+      "ipa": "/ˈɡɪlti/",
+      "pronunciation_uz": "gilti",
+      "uz": "aybdor",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "should have, ought to have, shouldn't have",
+      "example_en": "I feel guilty.",
+      "example_uz": "O'zimni aybdor his qilaman.",
+      "collocations": "feel guilty",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U03_L03_V03",
+      "en": "apologise",
+      "ipa": "/əˈpɒlədʒaɪz/",
+      "pronunciation_uz": "epoledjayz",
+      "uz": "uzr so'ramoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "should have, ought to have, shouldn't have",
+      "example_en": "I should apologise.",
+      "example_uz": "Uzr so'rashim kerak.",
+      "collocations": "apologise to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U03_L03_V04",
+      "en": "overreact",
+      "ipa": "/ˌəʊvəriˈækt/",
+      "pronunciation_uz": "ouveriakt",
+      "uz": "haddan ortiq reaksiya qilmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "should have, ought to have, shouldn't have",
+      "example_en": "I overreacted.",
+      "example_uz": "Haddan ortiq reaksiya qildim.",
+      "collocations": "overreact to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U03_L03_V05",
+      "en": "mistake",
+      "ipa": "/mɪˈsteɪk/",
+      "pronunciation_uz": "misteyk",
+      "uz": "xato",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "should have, ought to have, shouldn't have",
+      "example_en": "A big mistake.",
+      "example_uz": "Katta xato.",
+      "collocations": "learn from mistakes",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U03_L03_V06",
+      "en": "rash",
+      "ipa": "/ræʃ/",
+      "pronunciation_uz": "resh",
+      "uz": "shoshqaloq",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "should have, ought to have, shouldn't have",
+      "example_en": "A rash decision.",
+      "example_uz": "Shoshqaloq qaror.",
+      "collocations": "rash behaviour",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U03_L03_V07",
+      "en": "careless",
+      "ipa": "/ˈkeələs/",
+      "pronunciation_uz": "keeles",
+      "uz": "beparvo",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "should have, ought to have, shouldn't have",
+      "example_en": "A careless error.",
+      "example_uz": "Beparvo xato.",
+      "collocations": "careless driving",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U03_L03_V08",
+      "en": "neglect",
+      "ipa": "/nɪˈɡlekt/",
+      "pronunciation_uz": "niglekt",
+      "uz": "e'tiborsiz qoldirmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "should have, ought to have, shouldn't have",
+      "example_en": "I neglected my health.",
+      "example_uz": "Salomatligimga e'tibor bermadim.",
+      "collocations": "neglect duties",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U03_L03_V09",
+      "en": "pointless",
+      "ipa": "/ˈpɔɪntləs/",
+      "pronunciation_uz": "pointles",
+      "uz": "bema'ni",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "should have, ought to have, shouldn't have",
+      "example_en": "A pointless argument.",
+      "example_uz": "Bema'ni tortishuv.",
+      "collocations": "pointless to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U03_L03_V10",
+      "en": "reconsider",
+      "ipa": "/ˌriːkənˈsɪdə/",
+      "pronunciation_uz": "riikensidə",
+      "uz": "qayta o'ylamoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "should have, ought to have, shouldn't have",
+      "example_en": "Reconsider your decision.",
+      "example_uz": "Qaroringizni qayta o'ylang.",
+      "collocations": "reconsider an offer",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U03_L03_V11",
+      "en": "hindsight",
+      "ipa": "/ˈhaɪndsaɪt/",
+      "pronunciation_uz": "haindsayt",
+      "uz": "keyinchalik anglash",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "should have, ought to have, shouldn't have",
+      "example_en": "With hindsight, it was wrong.",
+      "example_uz": "Keyin qarasak, bu noto'g'ri edi.",
+      "collocations": "in hindsight",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U03_L03_V12",
+      "en": "misjudge",
+      "ipa": "/ˌmɪsˈdʒʌdʒ/",
+      "pronunciation_uz": "misdjadj",
+      "uz": "noto'g'ri baholamoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "should have, ought to have, shouldn't have",
+      "example_en": "I misjudged him.",
+      "example_uz": "Uni noto'g'ri baholadim.",
+      "collocations": "misjudge a situation",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U03_L03_V13",
+      "en": "wasteful",
+      "ipa": "/ˈweɪstfl/",
+      "pronunciation_uz": "weystfl",
+      "uz": "isrofgarchilik",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "should have, ought to have, shouldn't have",
+      "example_en": "A wasteful habit.",
+      "example_uz": "Isrofgarchilik odati.",
+      "collocations": "wasteful spending",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U03_L03_V14",
+      "en": "make up",
+      "ipa": "/meɪk ʌp/",
+      "pronunciation_uz": "meyk ap",
+      "uz": "yarashmoq",
+      "part_of_speech": "phrasal verb",
+      "level": "B2",
+      "topic": "should have, ought to have, shouldn't have",
+      "example_en": "We made up.",
+      "example_uz": "Biz yarashdik.",
+      "collocations": "make up with",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two siblings talk after an argument.",
+    "context_uz": "Aka-uka janjaldan keyin gaplashadi.",
+    "speakers": [
+      {
+        "name": "Kai",
+        "role": "brother"
+      },
+      {
+        "name": "Rin",
+        "role": "sister"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Kai",
+        "en": "I shouldn't have shouted at you last night. I overreacted.",
+        "uz": "Kecha sizga baqirmasligim kerak edi. Haddan ortiq reaksiya qildim."
+      },
+      {
+        "line": 2,
+        "speaker": "Rin",
+        "en": "And I should have listened instead of walking out.",
+        "uz": "Men ham chiqib ketmasdan tinglashim kerak edi."
+      },
+      {
+        "line": 3,
+        "speaker": "Kai",
+        "en": "I ought to have apologised straight away.",
+        "uz": "Darrov uzr so'rashim kerak edi."
+      },
+      {
+        "line": 4,
+        "speaker": "Rin",
+        "en": "We needn't have argued about something so pointless.",
+        "uz": "Bunday bema'ni narsa uchun tortishishimiz shart emas edi."
+      },
+      {
+        "line": 5,
+        "speaker": "Kai",
+        "en": "In hindsight, it was a rash reaction. Should I have called you in the morning?",
+        "uz": "Keyin qarasam, bu shoshqaloq reaksiya edi. Ertalab qo'ng'iroq qilishim kerakmidi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Rin",
+        "en": "Don't blame yourself. Let's make up.",
+        "uz": "O'zingizni ayblamang. Yarashaylik."
+      }
+    ],
+    "key_expressions": [
+      "I shouldn't have shouted at you.",
+      "I ought to have apologised.",
+      "We needn't have argued."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What shouldn't Kai have done?",
+        "answer": "Shouted."
+      },
+      {
+        "q": "What should Rin have done?",
+        "answer": "Listened."
+      },
+      {
+        "q": "What do they decide?",
+        "answer": "To make up."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B2_G371",
+      "pattern": "criticism and regret: should have / ought to have / shouldn't have + V3; needn't have",
+      "explanation_uz": "Pushaymonlik/tanqid o'tmish haqida: should have + V3 (qilish kerak edi, lekin qilmadim): I should have called. shouldn't have + V3 (qilmasligim kerak edi): I shouldn't have shouted. ought to have + V3 = should have. needn't have + V3: qilgan edim, lekin kerak emas edi: We needn't have hurried. Savol: Should I have told him? 'If only' bilan: If only I had called!",
+      "forms": {
+        "positive": "I should have called her.",
+        "negative": "You shouldn't have said that.",
+        "question": "Should we have waited?"
+      },
+      "examples": [
+        {
+          "en": "I should have called her.",
+          "uz": "Unga qo'ng'iroq qilishim kerak edi."
+        },
+        {
+          "en": "You shouldn't have said that.",
+          "uz": "Buni aytmasligingiz kerak edi."
+        },
+        {
+          "en": "We needn't have hurried.",
+          "uz": "Shoshilishimiz shart emas edi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I should called her.",
+          "correct": "I should have called her.",
+          "note_uz": "should have + V3."
+        },
+        {
+          "incorrect": "You shouldn't to said that.",
+          "correct": "You shouldn't have said that.",
+          "note_uz": "shouldn't have."
+        },
+        {
+          "incorrect": "We needn't hurried.",
+          "correct": "We needn't have hurried.",
+          "note_uz": "needn't have."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "called / have / I / should / her",
+          "answer": "I should have called her"
+        },
+        {
+          "prompt": "said / have / shouldn't / you / that",
+          "answer": "You shouldn't have said that"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: I should have taken the umbrella. B: You needn't have worried; it stopped raining. A: I shouldn't have left my coat. B: In hindsight, true.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B2_audio_p01_b.zip",
+      "file": "B2_U03_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "A forgot?",
+        "options": [
+          "Phone",
+          "Bag",
+          "Keys",
+          "Umbrella"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "umbrella."
+      },
+      {
+        "q": "Rain?",
+        "options": [
+          "Stopped",
+          "Wind",
+          "Heavy",
+          "Snow"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "stopped."
+      },
+      {
+        "q": "B says?",
+        "options": [
+          "Why",
+          "In hindsight true",
+          "No",
+          "Never"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "hindsight."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "I should have called her.",
+        "uz": "Unga qo'ng'iroq qilishim kerak edi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "I shouldn't have shouted at you last night. I overreacted.",
+      "I should have called.",
+      "You shouldn't have said that."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What shouldn't Kai have done?",
+        "model_answer": "Shouted."
+      },
+      {
+        "q": "What should Rin have done?",
+        "model_answer": "Listened."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: express regret and criticism"
+  },
+  "reading": {
+    "title": "Learning from Mistakes",
+    "text_en": "Everyone makes mistakes, and with hindsight we often know what we should have done. I should have studied more for my exams. I shouldn't have ignored my teacher's advice. I ought to have started my project earlier, and I needn't have panicked at the end. Feeling guilty is natural, but it is more useful to ask, 'What can I do differently next time?' Mistakes are painful only if we refuse to learn from them. Next time I will make a clear weekly plan and ask for help before the problem becomes serious. If I had known then what I know now, I would have saved myself a great deal of stress. Still, the experience has taught me patience, and I am determined to use it wisely.",
+    "text_uz": "Hamma xato qiladi va keyinchalik nima qilish kerakligini ko'pincha bilamiz. Imtihonlarga ko'proq tayyorlanishim kerak edi. O'qituvchimning maslahatiga e'tibor bermasligim kerak edi. Loyihamni ertaroq boshlashim kerak edi va oxirida vahimaga tushishim shart emas edi. Aybdorlikni his qilish tabiiy, lekin 'Keyingi safar nimani boshqacha qila olaman?' deb so'rash foydaliroq. Xatolar faqat ulardan o'rganishni rad etsak og'riqli. Keyingi safar aniq haftalik reja tuzaman va muammo jiddiylashishidan oldin yordam so'rayman. Agar o'shanda hozir bilganlarimni bilganimda, o'zimni katta stressdan qutqargan bo'lardim. Shunday bo'lsa ham, bu tajriba menga sabr o'rgatdi va men undan oqilona foydalanishga qat'iy qarorman.",
+    "key_vocabulary": [
+      "panicked",
+      "painful",
+      "refuse"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Learning from mistakes."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What should the writer have done?",
+        "answer": "Studied more."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What is more useful than feeling guilty?",
+        "answer": "Asking what to do differently."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B2_reading_v2_p02.zip",
+      "file": "B2_U03_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 6 sentences about things you should/shouldn't have done.",
+    "model_answer": "I should have studied more. I shouldn't have stayed up so late. I ought to have called my friend. I needn't have worried. I shouldn't have eaten so much. I should have saved money.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "I should called her.",
+      "You shouldn't to said that."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B2_U03_L03_MC1",
+        "q": "I ___ have called her.",
+        "options": [
+          "must",
+          "ought",
+          "should to",
+          "should"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "should have."
+      },
+      {
+        "id": "B2_U03_L03_MC2",
+        "q": "You ___ have said that.",
+        "options": [
+          "shouldn't",
+          "mustn't to",
+          "don't",
+          "hadn't"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "shouldn't have."
+      },
+      {
+        "id": "B2_U03_L03_MC3",
+        "q": "I ought ___ have apologised.",
+        "options": [
+          "for",
+          "to",
+          "that",
+          "of"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "ought to have."
+      },
+      {
+        "id": "B2_U03_L03_MC4",
+        "q": "We needn't ___ hurried.",
+        "options": [
+          "had",
+          "to",
+          "have",
+          "has"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "needn't have."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B2_U03_L03_FB1",
+        "sentence": "I should ____ called her.",
+        "answer": "have",
+        "explanation_uz": "have."
+      },
+      {
+        "id": "B2_U03_L03_FB2",
+        "sentence": "You ____ have said that.",
+        "answer": "shouldn't",
+        "explanation_uz": "shouldn't."
+      },
+      {
+        "id": "B2_U03_L03_FB3",
+        "sentence": "We needn't ____ hurried.",
+        "answer": "have",
+        "explanation_uz": "have."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B2_U03_L03_SB1",
+        "words": [
+          "I",
+          "should",
+          "have",
+          "called",
+          "her",
+          "."
+        ],
+        "answer": "I should have called her.",
+        "explanation_uz": "should have"
+      },
+      {
+        "id": "B2_U03_L03_SB2",
+        "words": [
+          "You",
+          "shouldn't",
+          "have",
+          "said",
+          "that",
+          "."
+        ],
+        "answer": "You shouldn't have said that.",
+        "explanation_uz": "shouldn't have"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B2_U03_L03_TR1",
+        "direction": "en-uz",
+        "source": "I ought to have apologised.",
+        "answer": "Uzr so'rashim kerak edi."
+      },
+      {
+        "id": "B2_U03_L03_TR2",
+        "direction": "uz-en",
+        "source": "Shoshilishimiz shart emas edi.",
+        "answer": "We needn't have hurried."
+      }
+    ],
+    "listening_task": {
+      "id": "B2_U03_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B2_U03_L03_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B2_U03_L03_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "I should have studied more."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B2_U03_L03_RP1",
+      "scenario": "Home",
+      "ai_role": "Sibling",
+      "learner_role": "You",
+      "goal": "Talk after an argument",
+      "useful_expressions": [
+        "I shouldn't have ...",
+        "I ought to have ...",
+        "We needn't have ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "regret"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B2_U03_L03_RP2",
+      "scenario": "Class",
+      "ai_role": "Teacher",
+      "learner_role": "You",
+      "goal": "Reflect on a mistake",
+      "useful_expressions": [
+        "I should have ...",
+        "In hindsight, ...",
+        "Next time, ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "regret"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "blame",
+      "guilty",
+      "apologise",
+      "overreact",
+      "mistake",
+      "rash",
+      "careless",
+      "neglect",
+      "pointless",
+      "reconsider",
+      "hindsight",
+      "misjudge",
+      "wasteful",
+      "make up"
+    ],
+    "main_grammar": "should/ought to have + V3.",
+    "useful_expressions": [
+      "I should have called.",
+      "You shouldn't have said that.",
+      "We needn't have hurried."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

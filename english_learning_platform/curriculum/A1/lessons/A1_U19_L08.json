@@ -1,0 +1,723 @@
+{
+  "lesson_id": "A1_U19_L08",
+  "level": "A1",
+  "unit_id": "A1_U19",
+  "lesson_number": 8,
+  "title_en": "My Weekend Plan",
+  "title_uz": "Mening dam olish kuni rejam",
+  "duration_minutes": 12,
+  "topic": "Unit review: weekend project",
+  "learning_objectives": [
+    {
+      "en": "Review plans, invitations and arrangements",
+      "uz": "Rejalar, takliflar va kelishuvlarni takrorlash"
+    },
+    {
+      "en": "Write and present a weekend plan",
+      "uz": "Dam olish kuni rejasini yozish va taqdim etish"
+    },
+    {
+      "en": "Invite a friend to join",
+      "uz": "Do'stni qo'shilishga taklif qilish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U19_L07"
+  ],
+  "communication_outcome": "You can plan and talk about a weekend in detail.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U19_L08_V01",
+      "en": "schedule",
+      "ipa": "/ˈʃedjuːl/",
+      "pronunciation_uz": "shedyuul",
+      "uz": "jadval",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit review: weekend project",
+      "example_en": "This is my schedule.",
+      "example_uz": "Bu mening jadvalim.",
+      "collocations": "a weekend schedule",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U19_L08_V02",
+      "en": "busy",
+      "ipa": "/ˈbɪzi/",
+      "pronunciation_uz": "bizi",
+      "uz": "band",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Unit review: weekend project",
+      "example_en": "I have a busy weekend.",
+      "example_uz": "Mening band dam olish kunlarim bor.",
+      "collocations": "a busy day",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U19_L08_V03",
+      "en": "relaxing",
+      "ipa": "/rɪˈlæksɪŋ/",
+      "pronunciation_uz": "rilaksing",
+      "uz": "dam beruvchi",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Unit review: weekend project",
+      "example_en": "It's a relaxing day.",
+      "example_uz": "Bu dam beruvchi kun.",
+      "collocations": "a relaxing weekend",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U19_L08_V04",
+      "en": "exciting",
+      "ipa": "/ɪkˈsaɪtɪŋ/",
+      "pronunciation_uz": "iksayting",
+      "uz": "hayajonli",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Unit review: weekend project",
+      "example_en": "It's an exciting plan.",
+      "example_uz": "Bu hayajonli reja.",
+      "collocations": "an exciting trip",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U19_L08_V05",
+      "en": "first",
+      "ipa": "/fɜːst/",
+      "pronunciation_uz": "feest",
+      "uz": "avval",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Unit review: weekend project",
+      "example_en": "First, I'm going to swim.",
+      "example_uz": "Avval suzmoqchiman.",
+      "collocations": "first of all",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U19_L08_V06",
+      "en": "then",
+      "ipa": "/ðen/",
+      "pronunciation_uz": "dhen",
+      "uz": "keyin",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Unit review: weekend project",
+      "example_en": "Then I'm meeting friends.",
+      "example_uz": "Keyin do'stlar bilan uchrashaman.",
+      "collocations": "and then",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U19_L08_V07",
+      "en": "after that",
+      "ipa": "/ˈɑːftə ðæt/",
+      "pronunciation_uz": "aafte dhet",
+      "uz": "shundan keyin",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Unit review: weekend project",
+      "example_en": "After that we're having lunch.",
+      "example_uz": "Shundan keyin tushlik qilamiz.",
+      "collocations": "after that",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U19_L08_V08",
+      "en": "finally",
+      "ipa": "/ˈfaɪnəli/",
+      "pronunciation_uz": "faynali",
+      "uz": "oxirida",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Unit review: weekend project",
+      "example_en": "Finally, we're going home.",
+      "example_uz": "Oxirida uyga ketamiz.",
+      "collocations": "finally",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U19_L08_V09",
+      "en": "join",
+      "ipa": "/dʒɔɪn/",
+      "pronunciation_uz": "joyn",
+      "uz": "qo'shilmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Unit review: weekend project",
+      "example_en": "Join us!",
+      "example_uz": "Bizga qo'shiling!",
+      "collocations": "join in",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U19_L08_V10",
+      "en": "enjoy",
+      "ipa": "/ɪnˈdʒɔɪ/",
+      "pronunciation_uz": "indjoy",
+      "uz": "zavq olmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Unit review: weekend project",
+      "example_en": "Enjoy your weekend!",
+      "example_uz": "Dam olish kuningiz maroqli o'tsin!",
+      "collocations": "enjoy yourself",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A student presents her weekend plan to the class.",
+    "context_uz": "O'quvchi dam olish kuni rejasini sinfga taqdim etmoqda.",
+    "speakers": [
+      {
+        "name": "Teacher",
+        "role": "teacher"
+      },
+      {
+        "name": "Gulnoza",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Teacher",
+        "en": "Gulnoza, tell us your plan for the weekend.",
+        "uz": "Gulnoza, dam olish kuni rejangni ayt."
+      },
+      {
+        "line": 2,
+        "speaker": "Gulnoza",
+        "en": "First, I'm going to swim on Saturday morning.",
+        "uz": "Avval shanba kuni ertalab suzmoqchiman."
+      },
+      {
+        "line": 3,
+        "speaker": "Teacher",
+        "en": "And then?",
+        "uz": "Keyin-chi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Gulnoza",
+        "en": "Then I'm meeting my friends for lunch at one.",
+        "uz": "Keyin birda do'stlarim bilan tushlik qilaman."
+      },
+      {
+        "line": 5,
+        "speaker": "Teacher",
+        "en": "What about Sunday?",
+        "uz": "Yakshanba-chi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Gulnoza",
+        "en": "I'm going to relax. Would you like to join me?",
+        "uz": "Dam olmoqchiman. Menga qo'shilishni xohlaysizmi?"
+      }
+    ],
+    "key_expressions": [
+      "First, I'm going to swim.",
+      "Then I'm meeting my friends.",
+      "Would you like to join me?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is Gulnoza going to do first?",
+        "answer": "Swim on Saturday morning."
+      },
+      {
+        "q": "What is she doing at one?",
+        "answer": "Meeting friends for lunch."
+      },
+      {
+        "q": "What does she ask the teacher?",
+        "answer": "Would you like to join me?"
+      }
+    ],
+    "shadowing_task": "Say: First I'm going to swim. Then I'm meeting my friends."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G152",
+      "pattern": "Review: going to, Present Continuous for plans, Let's / Would you like to, need to, linkers.",
+      "explanation_uz": "Birlik takrori: 1) I'm going to + fe'l (reja). 2) I'm meeting my friends at one (kelishuv). 3) Would you like to come? I'd love to. Sorry, I can't. 4) Let's go! How about ...? Shall we ...? 5) What time shall we meet? I'll text you. 6) We need to take ... 7) first, then, after that, finally. Xatolar: I going to, I'll to, Let's to go, need take.",
+      "forms": {
+        "positive": "First I'm going to swim. Then I'm meeting friends.",
+        "negative": "I'm not going to work on Sunday.",
+        "question": "What are you doing at the weekend? Would you like to join me?"
+      },
+      "examples": [
+        {
+          "en": "After that we're having lunch.",
+          "uz": "Shundan keyin tushlik qilamiz."
+        },
+        {
+          "en": "Finally, I'm going home.",
+          "uz": "Oxirida uyga ketaman."
+        },
+        {
+          "en": "Enjoy your weekend!",
+          "uz": "Dam olish kuningiz maroqli o'tsin!"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I going to swim.",
+          "correct": "I'm going to swim.",
+          "note_uz": "am kerak."
+        },
+        {
+          "incorrect": "Let's to go.",
+          "correct": "Let's go.",
+          "note_uz": "Let's + fe'l."
+        },
+        {
+          "incorrect": "We need take.",
+          "correct": "We need to take.",
+          "note_uz": "need to."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "first / I / going / swim",
+          "answer": "First I am going to swim."
+        },
+        {
+          "prompt": "would / you / like / join / me",
+          "answer": "Would you like to join me?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: What are your plans for the weekend? B: First, I'm going to visit my aunt. Then I'm meeting friends at the cinema. After that, we're having dinner. A: That sounds great. Would you like to go out on Sunday? B: Sorry, I'm busy.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U19_L08_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What is B doing first?",
+        "options": [
+          "Going to the cinema",
+          "Visiting his aunt",
+          "Having dinner",
+          "Swimming"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "visiting his aunt."
+      },
+      {
+        "q": "What is B doing after the cinema?",
+        "options": [
+          "Shopping",
+          "Studying",
+          "Having dinner",
+          "Going home"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "having dinner."
+      },
+      {
+        "q": "Is B free on Sunday?",
+        "options": [
+          "Yes",
+          "Maybe",
+          "Only evening",
+          "No, he's busy"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "busy."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "plans",
+        "uz": "rejalar"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "I'm going to swim.",
+      "I'm meeting friends.",
+      "Would you like to join me?",
+      "Let's go.",
+      "First, then, after that, finally."
+    ],
+    "pronunciation_focus": "'schedule' - SHE-dyuul. 'exciting' - ik-SAY-ting. 'relaxing' - ri-LEK-sing.",
+    "question_answer": [
+      {
+        "q": "What are you going to do?",
+        "model_answer": "First I'm going to swim."
+      },
+      {
+        "q": "Would you like to join me?",
+        "model_answer": "I'd love to."
+      }
+    ],
+    "sentence_construction": [
+      "Present your weekend plan (8 sentences).",
+      "Invite a classmate."
+    ],
+    "short_monologue": "Present your plan with linkers and invite a classmate to join.",
+    "ai_tutor_conversation": "The AI tutor asks about your plans. Answer and invite it to join."
+  },
+  "reading": {
+    "title": "A Busy Weekend",
+    "text_en": "My weekend is busy and exciting. First, I'm going to swim on Saturday morning. Then I'm meeting my friends for lunch. After that, we're going to the cinema. On Sunday I'm going to relax and visit my grandmother. Would you like to join me? Finally, I'm going to prepare for school.",
+    "text_uz": "Mening dam olish kunlarim band va hayajonli. Avval shanba kuni ertalab suzmoqchiman. Keyin do'stlarim bilan tushlik qilaman. Shundan keyin kinoga boramiz. Yakshanba kuni dam olib, buvimnikiga bormoqchiman. Menga qo'shilishni xohlaysizmi? Oxirida maktabga tayyorlanmoqchiman.",
+    "key_vocabulary": [
+      "prepare",
+      "relax",
+      "cinema"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A weekend plan."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What is the writer going to do first?",
+        "answer": "Swim."
+      },
+      {
+        "q": "What does he do on Sunday?",
+        "answer": "Relaxes and visits his grandmother."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What does he ask the reader?",
+        "answer": "Would you like to join me?"
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U19_L08_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Dam olish kuni rejangizni yozing (8 gap, first/then/after that/finally).",
+    "model_answer": "First, I'm going to swim. Then I'm meeting my friends. After that, we're having lunch. In the afternoon I'm going to the cinema. In the evening I'm cooking dinner. On Sunday I'm visiting my aunt. Would you like to join me? Finally, I'm going to relax.",
+    "assessment_criteria": [
+      "8 sentences",
+      "Uses linkers and going to"
+    ],
+    "common_mistakes": [
+      "I going to",
+      "Let's to"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U19_L08_MC1",
+        "q": "First, I ___ going to swim.",
+        "options": [
+          "is",
+          "am",
+          "are",
+          "do"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "I am."
+      },
+      {
+        "id": "A1_U19_L08_MC2",
+        "q": "___ you like to join me?",
+        "options": [
+          "Do",
+          "Are",
+          "Would",
+          "Will"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Would you like."
+      },
+      {
+        "id": "A1_U19_L08_MC3",
+        "q": "We need ___ take water.",
+        "options": [
+          "at",
+          "-",
+          "for",
+          "to"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "need to."
+      },
+      {
+        "id": "A1_U19_L08_MC4",
+        "q": "Let's ___ to the park.",
+        "options": [
+          "go",
+          "to go",
+          "goes",
+          "going"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Let's go."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U19_L08_FB1",
+        "sentence": "First, I ____ going to swim.",
+        "answer": "am",
+        "explanation_uz": "I am."
+      },
+      {
+        "id": "A1_U19_L08_FB2",
+        "sentence": "____ you like to come?",
+        "answer": "Would",
+        "explanation_uz": "Would."
+      },
+      {
+        "id": "A1_U19_L08_FB3",
+        "sentence": "We need ____ take water.",
+        "answer": "to",
+        "explanation_uz": "need to."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U19_L08_SB1",
+        "words": [
+          "First",
+          "I",
+          "am",
+          "going",
+          "to",
+          "swim",
+          "."
+        ],
+        "answer": "First I am going to swim.",
+        "explanation_uz": "First, ... going to."
+      },
+      {
+        "id": "A1_U19_L08_SB2",
+        "words": [
+          "Would",
+          "you",
+          "like",
+          "to",
+          "join",
+          "me",
+          "?"
+        ],
+        "answer": "Would you like to join me?",
+        "explanation_uz": "Would you like to ...?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U19_L08_TR1",
+        "direction": "en-uz",
+        "source": "First, I'm going to swim.",
+        "answer": "Avval suzmoqchiman."
+      },
+      {
+        "id": "A1_U19_L08_TR2",
+        "direction": "uz-en",
+        "source": "Menga qo'shilishni xohlaysizmi?",
+        "answer": "Would you like to join me?"
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U19_L08_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va rejani toping."
+    },
+    "speaking_task": {
+      "id": "A1_U19_L08_ST1",
+      "instruction_uz": "Dam olish kuni rejangizni taqdim eting."
+    },
+    "writing_task": {
+      "id": "A1_U19_L08_WT1",
+      "instruction_uz": "Reja yozing.",
+      "model_answer": "First I'm going to swim. Then I'm meeting my friends. Would you like to join me?"
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U19_L08_RP1",
+      "scenario": "Plan",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Present your weekend",
+      "useful_expressions": [
+        "First, I'm going to ...",
+        "Then ...",
+        "Would you like to join me?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "said 4 steps",
+        "invited"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U19_L08_RP2",
+      "scenario": "Invitation",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Respond and arrange",
+      "useful_expressions": [
+        "I'd love to.",
+        "What time shall we meet?",
+        "See you!"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "agreed",
+        "set time"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "schedule",
+      "busy",
+      "relaxing",
+      "exciting",
+      "first",
+      "then",
+      "after that",
+      "finally",
+      "join",
+      "enjoy"
+    ],
+    "main_grammar": "Review: going to, Present Continuous plans, invitations, suggestions, need to, linkers.",
+    "useful_expressions": [
+      "I'm going to swim.",
+      "Would you like to join me?",
+      "Let's meet at six."
+    ],
+    "checklist": [
+      "I can talk about plans",
+      "I can invite and answer",
+      "I can make arrangements"
+    ]
+  },
+  "homework": [
+    "Review all Unit 19 words.",
+    "Write your real weekend plan.",
+    "Invite a friend to join."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

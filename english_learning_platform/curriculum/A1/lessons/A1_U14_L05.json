@@ -1,0 +1,719 @@
+{
+  "lesson_id": "A1_U14_L05",
+  "level": "A1",
+  "unit_id": "A1_U14",
+  "lesson_number": 5,
+  "title_en": "Look for the Big Tree",
+  "title_uz": "Katta daraxtni qidiring",
+  "duration_minutes": 12,
+  "topic": "Giving directions with landmarks",
+  "learning_objectives": [
+    {
+      "en": "Use landmarks in directions",
+      "uz": "Mo'ljal joylardan foydalanish"
+    },
+    {
+      "en": "Use You can see / You will see",
+      "uz": "You can see / You will see ishlatish"
+    },
+    {
+      "en": "Use until / at the end of",
+      "uz": "until / at the end of ishlatish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U14_L04"
+  ],
+  "communication_outcome": "You can give clear directions with landmarks.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U14_L05_V01",
+      "en": "landmark",
+      "ipa": "/ˈlændmɑːk/",
+      "pronunciation_uz": "lendmaak",
+      "uz": "mo'ljal",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Giving directions with landmarks",
+      "example_en": "The tower is a landmark.",
+      "example_uz": "Minora mo'ljal.",
+      "collocations": "a famous landmark",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L05_V02",
+      "en": "tower",
+      "ipa": "/ˈtaʊə/",
+      "pronunciation_uz": "taue",
+      "uz": "minora",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Giving directions with landmarks",
+      "example_en": "You can see the tower.",
+      "example_uz": "Minorani ko'rasiz.",
+      "collocations": "a tall tower",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L05_V03",
+      "en": "bridge",
+      "ipa": "/brɪdʒ/",
+      "pronunciation_uz": "brij",
+      "uz": "ko'prik",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Giving directions with landmarks",
+      "example_en": "Cross the bridge.",
+      "example_uz": "Ko'prikdan o'ting.",
+      "collocations": "an old bridge",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L05_V04",
+      "en": "traffic lights",
+      "ipa": "/ˈtræfɪk laɪts/",
+      "pronunciation_uz": "trefik layts",
+      "uz": "svetofor",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Giving directions with landmarks",
+      "example_en": "Turn left at the traffic lights.",
+      "example_uz": "Svetoforda chapga buriling.",
+      "collocations": "at the lights",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L05_V05",
+      "en": "roundabout",
+      "ipa": "/ˈraʊndəbaʊt/",
+      "pronunciation_uz": "raundebaut",
+      "uz": "aylana",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Giving directions with landmarks",
+      "example_en": "Go round the roundabout.",
+      "example_uz": "Aylanadan o'ting.",
+      "collocations": "at the roundabout",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L05_V06",
+      "en": "until",
+      "ipa": "/ənˈtɪl/",
+      "pronunciation_uz": "entil",
+      "uz": "...gacha",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Giving directions with landmarks",
+      "example_en": "Go straight until the bank.",
+      "example_uz": "Bankgacha to'g'ri boring.",
+      "collocations": "wait until",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L05_V07",
+      "en": "at the end of",
+      "ipa": "/æt ði end əv/",
+      "pronunciation_uz": "et dhi end ev",
+      "uz": "oxirida",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Giving directions with landmarks",
+      "example_en": "The shop is at the end of the street.",
+      "example_uz": "Do'kon ko'chaning oxirida.",
+      "collocations": "at the end of",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L05_V08",
+      "en": "see",
+      "ipa": "/siː/",
+      "pronunciation_uz": "sii",
+      "uz": "ko'rmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Giving directions with landmarks",
+      "example_en": "You can see a big tree.",
+      "example_uz": "Katta daraxtni ko'rasiz.",
+      "collocations": "you can see",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L05_V09",
+      "en": "pass",
+      "ipa": "/pɑːs/",
+      "pronunciation_uz": "paas",
+      "uz": "yonidan o'tmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Giving directions with landmarks",
+      "example_en": "Pass the bank.",
+      "example_uz": "Bankning yonidan o'ting.",
+      "collocations": "pass the shop",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L05_V10",
+      "en": "easy",
+      "ipa": "/ˈiːzi/",
+      "pronunciation_uz": "iizi",
+      "uz": "oson",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Giving directions with landmarks",
+      "example_en": "It's easy to find.",
+      "example_uz": "Topish oson.",
+      "collocations": "an easy way",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A girl explains how to get to her house.",
+    "context_uz": "Qiz uyiga qanday kelishni tushuntirmoqda.",
+    "speakers": [
+      {
+        "name": "Zarina",
+        "role": "girl"
+      },
+      {
+        "name": "Friend",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Friend",
+        "en": "How do I get to your house, Zarina?",
+        "uz": "Zarina, sizning uyingizga qanday boraman?"
+      },
+      {
+        "line": 2,
+        "speaker": "Zarina",
+        "en": "Go straight until the traffic lights.",
+        "uz": "Svetoforgacha to'g'ri boring."
+      },
+      {
+        "line": 3,
+        "speaker": "Friend",
+        "en": "And then?",
+        "uz": "Keyin-chi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Zarina",
+        "en": "Turn right. Pass the bank and cross the bridge.",
+        "uz": "O'ngga buriling. Bankning yonidan o'ting va ko'prikdan o'ting."
+      },
+      {
+        "line": 5,
+        "speaker": "Friend",
+        "en": "How do I find your house?",
+        "uz": "Uyingizni qanday topaman?"
+      },
+      {
+        "line": 6,
+        "speaker": "Zarina",
+        "en": "It's at the end of the street. You can see a big tree.",
+        "uz": "U ko'chaning oxirida. Katta daraxtni ko'rasiz."
+      }
+    ],
+    "key_expressions": [
+      "Go straight until the traffic lights.",
+      "Pass the bank.",
+      "It's at the end of the street."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Where do you turn right?",
+        "answer": "At the traffic lights."
+      },
+      {
+        "q": "What do you cross?",
+        "answer": "The bridge."
+      },
+      {
+        "q": "What can you see near the house?",
+        "answer": "A big tree."
+      }
+    ],
+    "shadowing_task": "Say: Go straight until the traffic lights."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G109",
+      "pattern": "Go straight until ... / Pass ... / at the end of ... / You can see ...",
+      "explanation_uz": "Mo'ljallar bilan yo'l ko'rsatish: Go straight until the bank (bankgacha). Pass the shop (do'kon yonidan o'ting). At the end of the street (ko'cha oxirida). You can see a tower (minora ko'rinadi). Ketma-ketlik: First, then, after that, finally. 'until' dan keyin joy yoki mo'ljal keladi.",
+      "forms": {
+        "positive": "Go straight until the traffic lights.",
+        "negative": "Don't turn left at the bridge.",
+        "question": "How do I find your house?"
+      },
+      "examples": [
+        {
+          "en": "Pass the bank.",
+          "uz": "Bankning yonidan o'ting."
+        },
+        {
+          "en": "It's at the end of the road.",
+          "uz": "U yo'lning oxirida."
+        },
+        {
+          "en": "You can see a tower.",
+          "uz": "Minorani ko'rasiz."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "until at the bank",
+          "correct": "until the bank",
+          "note_uz": "until + joy."
+        },
+        {
+          "incorrect": "in the end of the street",
+          "correct": "at the end of the street",
+          "note_uz": "at the end of."
+        },
+        {
+          "incorrect": "Pass to the bank.",
+          "correct": "Pass the bank.",
+          "note_uz": "pass dan keyin to yo'q."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "go / straight / until / lights",
+          "answer": "Go straight until the lights."
+        },
+        {
+          "prompt": "pass / the / bank",
+          "answer": "Pass the bank."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: How can I get to the museum? B: Go straight until the traffic lights. Turn left and pass the bank. Cross the bridge. The museum is at the end of the street. You can see a big tower.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U14_L05_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What do you do at the traffic lights?",
+        "options": [
+          "Go straight",
+          "Turn left",
+          "Turn right",
+          "Stop"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "turn left."
+      },
+      {
+        "q": "What do you cross?",
+        "options": [
+          "A park",
+          "A river only",
+          "A bridge",
+          "A road"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "a bridge."
+      },
+      {
+        "q": "What can you see?",
+        "options": [
+          "A bank",
+          "A tree",
+          "A bus",
+          "A big tower"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "a big tower."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "museum",
+        "uz": "muzey"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Go straight until the lights.",
+      "Pass the bank.",
+      "Cross the bridge.",
+      "At the end of the street.",
+      "You can see a tower."
+    ],
+    "pronunciation_focus": "'bridge' - brij. 'tower' - TAU-e. 'roundabout' - RAUND-e-baut.",
+    "question_answer": [
+      {
+        "q": "How do I get to your house?",
+        "model_answer": "Go straight until the lights, then turn right."
+      },
+      {
+        "q": "What can I see there?",
+        "model_answer": "A big tree."
+      }
+    ],
+    "sentence_construction": [
+      "Give directions with 3 landmarks.",
+      "Follow a friend's directions."
+    ],
+    "short_monologue": "Explain how to get from school to your home (8 sentences).",
+    "ai_tutor_conversation": "The AI tutor wants to visit you. Give it directions with landmarks."
+  },
+  "reading": {
+    "title": "Visit Me!",
+    "text_en": "Please visit me on Saturday. It's easy to find my house. Go straight until the traffic lights. Turn right, pass the bank and cross the bridge. My house is at the end of the street. You can see a big tree in front of it. Call me if you are lost.",
+    "text_uz": "Shanba kuni mehmonga keling. Uyimni topish oson. Svetoforgacha to'g'ri boring. O'ngga buriling, bankning yonidan o'ting va ko'prikdan o'ting. Uyim ko'chaning oxirida. Uning oldida katta daraxt ko'rinadi. Adashsangiz, menga qo'ng'iroq qiling.",
+    "key_vocabulary": [
+      "visit",
+      "call",
+      "easy"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "How to get to a house."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Where do you turn right?",
+        "answer": "At the traffic lights."
+      },
+      {
+        "q": "What is in front of the house?",
+        "answer": "A big tree."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What should you do if you are lost?",
+        "answer": "Call."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U14_L05_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Uyingizga yo'l ko'rsatmasini yozing (mo'ljallar bilan).",
+    "model_answer": "Go straight until the school. Turn left. Pass the shop and cross the bridge. My house is at the end of the street. You can see a big tree.",
+    "assessment_criteria": [
+      "Uses landmarks",
+      "Clear order"
+    ],
+    "common_mistakes": [
+      "until at",
+      "in the end of"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U14_L05_MC1",
+        "q": "Go straight ___ the lights.",
+        "options": [
+          "to until",
+          "until",
+          "at",
+          "in"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "until."
+      },
+      {
+        "id": "A1_U14_L05_MC2",
+        "q": "___ the bank.",
+        "options": [
+          "Passing",
+          "Passes",
+          "Pass",
+          "To pass"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Pass."
+      },
+      {
+        "id": "A1_U14_L05_MC3",
+        "q": "It's ___ the end of the street.",
+        "options": [
+          "in",
+          "on",
+          "to",
+          "at"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "at the end of."
+      },
+      {
+        "id": "A1_U14_L05_MC4",
+        "q": "You can ___ a tower.",
+        "options": [
+          "see",
+          "seeing",
+          "sees",
+          "look"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "see."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U14_L05_FB1",
+        "sentence": "Go straight ____ the lights.",
+        "answer": "until",
+        "explanation_uz": "until."
+      },
+      {
+        "id": "A1_U14_L05_FB2",
+        "sentence": "It's at the ____ of the street.",
+        "answer": "end",
+        "explanation_uz": "at the end of."
+      },
+      {
+        "id": "A1_U14_L05_FB3",
+        "sentence": "____ the bank.",
+        "answer": "Pass",
+        "explanation_uz": "Pass."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U14_L05_SB1",
+        "words": [
+          "Go",
+          "straight",
+          "until",
+          "the",
+          "bank",
+          "."
+        ],
+        "answer": "Go straight until the bank.",
+        "explanation_uz": "until + joy."
+      },
+      {
+        "id": "A1_U14_L05_SB2",
+        "words": [
+          "Cross",
+          "the",
+          "bridge",
+          "."
+        ],
+        "answer": "Cross the bridge.",
+        "explanation_uz": "Cross."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U14_L05_TR1",
+        "direction": "en-uz",
+        "source": "Pass the bank.",
+        "answer": "Bankning yonidan o'ting."
+      },
+      {
+        "id": "A1_U14_L05_TR2",
+        "direction": "uz-en",
+        "source": "Ko'chaning oxirida.",
+        "answer": "At the end of the street."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U14_L05_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va mo'ljallarni toping."
+    },
+    "speaking_task": {
+      "id": "A1_U14_L05_ST1",
+      "instruction_uz": "Uyingizga yo'l ko'rsating."
+    },
+    "writing_task": {
+      "id": "A1_U14_L05_WT1",
+      "instruction_uz": "Yo'l tavsifini yozing.",
+      "model_answer": "Go straight until the bank. Turn left. My house is at the end."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U14_L05_RP1",
+      "scenario": "Visit",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Explain the way to your house",
+      "useful_expressions": [
+        "Go straight until ...",
+        "Pass ...",
+        "You can see ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 steps",
+        "1 landmark"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U14_L05_RP2",
+      "scenario": "Tour",
+      "ai_role": "Guide",
+      "learner_role": "You",
+      "goal": "Give directions to a museum",
+      "useful_expressions": [
+        "Go until ...",
+        "Cross ...",
+        "It's at the end of ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "gave clear steps",
+        "used until"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "landmark",
+      "tower",
+      "bridge",
+      "traffic lights",
+      "roundabout",
+      "until",
+      "at the end of",
+      "see",
+      "pass",
+      "easy"
+    ],
+    "main_grammar": "until, pass, cross, at the end of, You can see ...",
+    "useful_expressions": [
+      "Go straight until the lights.",
+      "Pass the bank.",
+      "It's at the end of the street."
+    ],
+    "checklist": [
+      "I can use landmarks",
+      "I can use until",
+      "I can give 4-step directions"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Give directions to your home.",
+    "Write directions for a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

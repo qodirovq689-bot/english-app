@@ -1,0 +1,763 @@
+{
+  "lesson_id": "C1_U12_L01",
+  "level": "C1",
+  "unit_id": "C1_U12",
+  "lesson_number": 1,
+  "title_en": "Thesis and Topic Sentences",
+  "title_uz": "Tezis va mavzu gap",
+  "duration_minutes": 12,
+  "topic": "thesis statements and topic sentences",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: thesis statements and topic sentences",
+      "uz": "Grammatikani qo'llash: thesis statements and topic sentences"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U11_L08"
+  ],
+  "communication_outcome": "You can talk and write about: thesis statements and topic sentences.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U12_L01_V01",
+      "en": "thesis",
+      "ipa": "/ˈθiːsɪs/",
+      "pronunciation_uz": "thiisis",
+      "uz": "tezis",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "thesis statements and topic sentences",
+      "example_en": "A clear thesis.",
+      "example_uz": "Aniq tezis.",
+      "collocations": "thesis statement",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U12_L01_V02",
+      "en": "argument",
+      "ipa": "/ˈɑːɡjumənt/",
+      "pronunciation_uz": "aagyument",
+      "uz": "dalil, bahs",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "thesis statements and topic sentences",
+      "example_en": "A strong argument.",
+      "example_uz": "Kuchli dalil.",
+      "collocations": "make an argument",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U12_L01_V03",
+      "en": "debatable",
+      "ipa": "/dɪˈbeɪtəbl/",
+      "pronunciation_uz": "dibeytebl",
+      "uz": "bahsli",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "thesis statements and topic sentences",
+      "example_en": "A debatable claim.",
+      "example_uz": "Bahsli da'vo.",
+      "collocations": "highly debatable",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U12_L01_V04",
+      "en": "claim",
+      "ipa": "/kleɪm/",
+      "pronunciation_uz": "kleym",
+      "uz": "da'vo",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "thesis statements and topic sentences",
+      "example_en": "Support a claim.",
+      "example_uz": "Da'voni qo'llab-quvvatlamoq.",
+      "collocations": "make a claim",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U12_L01_V05",
+      "en": "outweigh",
+      "ipa": "/ˌaʊtˈweɪ/",
+      "pronunciation_uz": "autvey",
+      "uz": "ustun bo'lmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "thesis statements and topic sentences",
+      "example_en": "Benefits outweigh costs.",
+      "example_uz": "Foyda xarajatdan ustun.",
+      "collocations": "far outweigh",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U12_L01_V06",
+      "en": "concession",
+      "ipa": "/kənˈseʃn/",
+      "pronunciation_uz": "kenseshn",
+      "uz": "yon berish",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "thesis statements and topic sentences",
+      "example_en": "Make a concession.",
+      "example_uz": "Yon bermoq.",
+      "collocations": "a concession to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U12_L01_V07",
+      "en": "paragraph",
+      "ipa": "/ˈpærəɡrɑːf/",
+      "pronunciation_uz": "paregraaf",
+      "uz": "paragraf",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "thesis statements and topic sentences",
+      "example_en": "A topic paragraph.",
+      "example_uz": "Mavzu paragrafi.",
+      "collocations": "opening paragraph",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U12_L01_V08",
+      "en": "position",
+      "ipa": "/pəˈzɪʃn/",
+      "pronunciation_uz": "pezishn",
+      "uz": "pozitsiya",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "thesis statements and topic sentences",
+      "example_en": "State a position.",
+      "example_uz": "Pozitsiyani bayon qilmoq.",
+      "collocations": "take a position",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U12_L01_V09",
+      "en": "rationale",
+      "ipa": "/ˌræʃəˈnɑːl/",
+      "pronunciation_uz": "rashenaal",
+      "uz": "asos",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "thesis statements and topic sentences",
+      "example_en": "The rationale.",
+      "example_uz": "Asos.",
+      "collocations": "underlying rationale",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U12_L01_V10",
+      "en": "thesis-driven",
+      "ipa": "/ˈθiːsɪs ˈdrɪvn/",
+      "pronunciation_uz": "thiisis drivn",
+      "uz": "tezisga asoslangan",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "thesis statements and topic sentences",
+      "example_en": "A thesis-driven essay.",
+      "example_uz": "Tezisga asoslangan esse.",
+      "collocations": "thesis-driven approach",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U12_L01_V11",
+      "en": "scope",
+      "ipa": "/skəʊp/",
+      "pronunciation_uz": "skoup",
+      "uz": "qamrov",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "thesis statements and topic sentences",
+      "example_en": "Narrow the scope.",
+      "example_uz": "Qamrovni toraytirmoq.",
+      "collocations": "limit the scope",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U12_L01_V12",
+      "en": "specific",
+      "ipa": "/spəˈsɪfɪk/",
+      "pronunciation_uz": "spesifik",
+      "uz": "aniq",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "thesis statements and topic sentences",
+      "example_en": "A specific claim.",
+      "example_uz": "Aniq da'vo.",
+      "collocations": "highly specific",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A tutor helps a student sharpen a thesis.",
+    "context_uz": "Repetitor talabaga tezisni aniqlashtirishga yordam beradi.",
+    "speakers": [
+      {
+        "name": "Tutor",
+        "role": "tutor"
+      },
+      {
+        "name": "Ola",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Ola",
+        "en": "My thesis: Remote work is common today.",
+        "uz": "Tezisim: Masofaviy ish bugun keng tarqalgan."
+      },
+      {
+        "line": 2,
+        "speaker": "Tutor",
+        "en": "That is a fact, not an argument. No one can disagree.",
+        "uz": "Bu fakt, bahs emas. Hech kim e'tiroz qilmaydi."
+      },
+      {
+        "line": 3,
+        "speaker": "Ola",
+        "en": "Although remote work saves time, it weakens teamwork?",
+        "uz": "Although remote work saves time, it weakens teamwork?"
+      },
+      {
+        "line": 4,
+        "speaker": "Tutor",
+        "en": "Much better. It is debatable and specific.",
+        "uz": "Ancha yaxshi. U bahsli va aniq."
+      },
+      {
+        "line": 5,
+        "speaker": "Ola",
+        "en": "Then each topic sentence supports one reason.",
+        "uz": "Unda har bir mavzu gap bitta sababni qo'llaydi."
+      },
+      {
+        "line": 6,
+        "speaker": "Tutor",
+        "en": "Exactly. Link them back to the thesis.",
+        "uz": "Aynan. Ularni tezisga bog'lang."
+      }
+    ],
+    "key_expressions": [
+      "My thesis: Remote work is common today.",
+      "Although remote work saves time, it weakens teamwork?",
+      "Then each topic sentence supports one reason."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What was wrong?",
+        "answer": "It was only a fact."
+      },
+      {
+        "q": "What is the new thesis?",
+        "answer": "Weakens teamwork."
+      },
+      {
+        "q": "What do topic sentences do?",
+        "answer": "Support one reason."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G633",
+      "pattern": "writing a debatable thesis statement and linking topic sentences to it: although/while + concession, main claim, reasons",
+      "explanation_uz": "Tezis — bahsli, aniq, bitta gapdagi pozitsiya: Although X, Y because Z. Mavzu gap paragraf g'oyasini beradi va tezisga bog'lanadi. Faktni emas, pozitsiyani yozing.",
+      "forms": {
+        "positive": "Although remote work saves time, it weakens teamwork.",
+        "negative": "This essay does not simply describe the problem.",
+        "question": "Is the thesis specific enough to argue?"
+      },
+      "examples": [
+        {
+          "en": "Although remote work saves time, it weakens teamwork.",
+          "uz": "Masofaviy ish vaqtni tejasa-da, jamoaviylikni susaytiradi."
+        },
+        {
+          "en": "This paragraph argues that costs outweigh benefits.",
+          "uz": "Bu paragraf xarajatlar foydadan ustun ekanini isbotlaydi."
+        },
+        {
+          "en": "The first reason concerns productivity.",
+          "uz": "Birinchi sabab unumdorlikka oid."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Remote work is common.",
+          "correct": "Although remote work is common, it harms teamwork.",
+          "note_uz": "tezis bahsli emas."
+        },
+        {
+          "incorrect": "Although it saves time but it harms.",
+          "correct": "Although it saves time, it harms teamwork.",
+          "note_uz": "but ortiqcha."
+        },
+        {
+          "incorrect": "This paragraph argue that.",
+          "correct": "This paragraph argues that.",
+          "note_uz": "argues."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "although / saves / it / time / harms / teamwork",
+          "answer": "although it saves time it harms teamwork"
+        },
+        {
+          "prompt": "argues / paragraph / this / that",
+          "answer": "this paragraph argues that"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "That is a fact, not an argument. No one can disagree. Much better. It is debatable and specific. Exactly. Link them back to the thesis.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p03_b.zip",
+      "file": "C1_U12_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Old thesis?",
+        "options": [
+          "A quote",
+          "A fact",
+          "A title",
+          "An argument"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "fact."
+      },
+      {
+        "q": "New thesis?",
+        "options": [
+          "Obvious",
+          "Boring",
+          "Debatable",
+          "Empty"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "debatable."
+      },
+      {
+        "q": "Topic sentence?",
+        "options": [
+          "All",
+          "Three",
+          "None",
+          "One reason"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "one."
+      },
+      {
+        "q": "Link to?",
+        "options": [
+          "Thesis",
+          "Title",
+          "Date",
+          "Name"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "thesis."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Although remote work saves time, it weakens teamwork.",
+        "uz": "Masofaviy ish vaqtni tejasa-da, jamoaviylikni susaytiradi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "My thesis: Remote work is common today.",
+      "Although ..., ...",
+      "This paragraph argues ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What was wrong?",
+        "model_answer": "It was only a fact."
+      },
+      {
+        "q": "What is the new thesis?",
+        "model_answer": "Weakens teamwork."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: write a thesis"
+  },
+  "reading": {
+    "title": "Building the Thesis",
+    "text_en": "A thesis is the central claim of an essay and must be debatable, specific and supported by reasons. A common formula acknowledges the opposing view and then states the position: although remote work saves time, it weakens teamwork. Each topic sentence in the body then introduces one reason and echoes the thesis. A statement of fact, such as remote work is common, gives the reader nothing to evaluate. A weak thesis, by contrast, merely announces a topic or states a widely accepted fact, which leaves the essay without direction. Before drafting, it is therefore worth testing your claim by asking whether a thoughtful reader could reasonably disagree with it and whether you can support it with convincing evidence.",
+    "text_uz": "Tezis — essening markaziy da'vosi va u bahsli, aniq hamda sabablar bilan qo'llab-quvvatlangan bo'lishi kerak. Keng tarqalgan formula qarama-qarshi fikrni tan oladi, so'ng pozitsiyani bayon qiladi: although remote work saves time, it weakens teamwork. Asosiy qismdagi har bir mavzu gap bitta sababni kiritadi va tezisni takrorlaydi. Remote work is common kabi fakt bayoni o'quvchiga baholash uchun hech narsa bermaydi. Zaif tezis esa shunchaki mavzuni e'lon qiladi yoki keng qabul qilingan faktni bayon etadi va bu essega yo'nalish bermaydi. Shuning uchun qoralamadan oldin da'vongizni sinab ko'rish foydali, ya'ni fikrli o'quvchi unga asosli ravishda e'tiroz bildira oladimi va uni ishonarli dalillar bilan qo'llab-quvvatlay olasizmi, deb so'rang.",
+    "key_vocabulary": [
+      "debatable",
+      "echoes",
+      "evaluate"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Building the thesis."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What must a thesis be?",
+        "answer": "Debatable, specific and supported."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What does each topic sentence introduce?",
+        "answer": "One reason."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p07.zip",
+      "file": "C1_U12_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write a debatable thesis and 2 topic sentences on a topic you choose.",
+    "model_answer": "Although online study saves money, it weakens motivation. The first reason concerns discipline. The second reason concerns isolation.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "Remote work is common.",
+      "Although it saves time but it harms."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U12_L01_MC1",
+        "q": "___ it saves time, it harms teamwork.",
+        "options": [
+          "Despite of",
+          "Although",
+          "Because",
+          "Unless"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "concession."
+      },
+      {
+        "id": "C1_U12_L01_MC2",
+        "q": "A thesis must be ___.",
+        "options": [
+          "a quote",
+          "obvious",
+          "debatable",
+          "a fact"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "debatable."
+      },
+      {
+        "id": "C1_U12_L01_MC3",
+        "q": "This paragraph ___ that costs rise.",
+        "options": [
+          "argue",
+          "argued to",
+          "arguing",
+          "argues"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "argues."
+      },
+      {
+        "id": "C1_U12_L01_MC4",
+        "q": "Benefits ___ the costs.",
+        "options": [
+          "outweigh",
+          "outweighing",
+          "outweighs to",
+          "weigh out"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "outweigh."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U12_L01_FB1",
+        "sentence": "____ it saves time, it harms. (Although)",
+        "answer": "Although",
+        "explanation_uz": "Although."
+      },
+      {
+        "id": "C1_U12_L01_FB2",
+        "sentence": "A thesis is ____. (debatable)",
+        "answer": "debatable",
+        "explanation_uz": "debatable."
+      },
+      {
+        "id": "C1_U12_L01_FB3",
+        "sentence": "This paragraph ____ that costs rise. (argues)",
+        "answer": "argues",
+        "explanation_uz": "argues."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U12_L01_SB1",
+        "words": [
+          "Although",
+          "it",
+          "saves",
+          "time",
+          "it",
+          "harms",
+          "teamwork",
+          "."
+        ],
+        "answer": "Although it saves time it harms teamwork.",
+        "explanation_uz": "thesis"
+      },
+      {
+        "id": "C1_U12_L01_SB2",
+        "words": [
+          "This",
+          "paragraph",
+          "argues",
+          "that",
+          "costs",
+          "rise",
+          "."
+        ],
+        "answer": "This paragraph argues that costs rise.",
+        "explanation_uz": "topic"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U12_L01_TR1",
+        "direction": "en-uz",
+        "source": "Although remote work saves time, it weakens teamwork.",
+        "answer": "Masofaviy ish vaqtni tejasa-da, jamoaviylikni susaytiradi."
+      },
+      {
+        "id": "C1_U12_L01_TR2",
+        "direction": "uz-en",
+        "source": "Bu paragraf xarajatlar foydadan ustun ekanini isbotlaydi.",
+        "answer": "This paragraph argues that costs outweigh benefits."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U12_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U12_L01_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U12_L01_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Although online study saves money, it weakens motivation."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U12_L01_RP1",
+      "scenario": "Tutorial",
+      "ai_role": "Tutor",
+      "learner_role": "You",
+      "goal": "Sharpen a thesis",
+      "useful_expressions": [
+        "debatable",
+        "although",
+        "topic sentence"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "guiding"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U12_L01_RP2",
+      "scenario": "Tutorial",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "my thesis",
+        "I will revise",
+        "supports one reason"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "keen"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "thesis",
+      "argument",
+      "debatable",
+      "claim",
+      "outweigh",
+      "concession",
+      "paragraph",
+      "position",
+      "rationale",
+      "thesis-driven",
+      "scope",
+      "specific"
+    ],
+    "main_grammar": "thesis statements and topic sentences.",
+    "useful_expressions": [
+      "Although ..., ...",
+      "This paragraph argues ...",
+      "The first reason ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

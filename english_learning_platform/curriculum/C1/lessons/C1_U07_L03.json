@@ -1,0 +1,792 @@
+{
+  "lesson_id": "C1_U07_L03",
+  "level": "C1",
+  "unit_id": "C1_U07",
+  "lesson_number": 3,
+  "title_en": "Reference and Substitution",
+  "title_uz": "Ishora va almashtirish",
+  "duration_minutes": 12,
+  "topic": "reference and substitution for cohesion",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: reference and substitution for cohesion",
+      "uz": "Grammatikani qo'llash: reference and substitution for cohesion"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U07_L02"
+  ],
+  "communication_outcome": "You can talk and write about: reference and substitution for cohesion.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U07_L03_V01",
+      "en": "the former",
+      "ipa": "/ðə ˈfɔːmə/",
+      "pronunciation_uz": "dhe foome",
+      "uz": "birinchisi",
+      "part_of_speech": "phrase",
+      "level": "C1",
+      "topic": "reference and substitution for cohesion",
+      "example_en": "The former is better.",
+      "example_uz": "Birinchisi yaxshiroq.",
+      "collocations": "the former option",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U07_L03_V02",
+      "en": "the latter",
+      "ipa": "/ðə ˈlætə/",
+      "pronunciation_uz": "dhe lete",
+      "uz": "ikkinchisi",
+      "part_of_speech": "phrase",
+      "level": "C1",
+      "topic": "reference and substitution for cohesion",
+      "example_en": "The latter is cheaper.",
+      "example_uz": "Ikkinchisi arzonroq.",
+      "collocations": "the latter case",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U07_L03_V03",
+      "en": "respectively",
+      "ipa": "/rɪˈspektɪvli/",
+      "pronunciation_uz": "rispektivli",
+      "uz": "mos ravishda",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "reference and substitution for cohesion",
+      "example_en": "Two and three respectively.",
+      "example_uz": "Mos ravishda ikki va uch.",
+      "collocations": "respectively",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U07_L03_V04",
+      "en": "aforementioned",
+      "ipa": "/əˌfɔːˈmenʃənd/",
+      "pronunciation_uz": "efoomenshənd",
+      "uz": "yuqorida aytilgan",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "reference and substitution for cohesion",
+      "example_en": "The aforementioned clause.",
+      "example_uz": "Yuqorida aytilgan band.",
+      "collocations": "the aforementioned",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U07_L03_V05",
+      "en": "said",
+      "ipa": "/sed/",
+      "pronunciation_uz": "sed",
+      "uz": "ma'lum (hujjatda)",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "reference and substitution for cohesion",
+      "example_en": "The said party.",
+      "example_uz": "Aytib o'tilgan tomon.",
+      "collocations": "said agreement",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U07_L03_V06",
+      "en": "likewise",
+      "ipa": "/ˈlaɪkwaɪz/",
+      "pronunciation_uz": "laykwayz",
+      "uz": "xuddi shunday",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "reference and substitution for cohesion",
+      "example_en": "Likewise, we agree.",
+      "example_uz": "Xuddi shunday, kelishamiz.",
+      "collocations": "and likewise",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U07_L03_V07",
+      "en": "hereafter",
+      "ipa": "/ˌhɪərˈɑːftə/",
+      "pronunciation_uz": "hiərafte",
+      "uz": "bundan keyin",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "reference and substitution for cohesion",
+      "example_en": "Referred to hereafter.",
+      "example_uz": "Bundan keyin ... deb ataladi.",
+      "collocations": "hereafter referred",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U07_L03_V08",
+      "en": "variant",
+      "ipa": "/ˈveəriənt/",
+      "pronunciation_uz": "veəriənt",
+      "uz": "variant",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reference and substitution for cohesion",
+      "example_en": "A variant of the plan.",
+      "example_uz": "Rejaning varianti.",
+      "collocations": "minor variant",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U07_L03_V09",
+      "en": "substitute",
+      "ipa": "/ˈsʌbstɪtjuːt/",
+      "pronunciation_uz": "sabstityuut",
+      "uz": "almashtirmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "reference and substitution for cohesion",
+      "example_en": "Substitute a word.",
+      "example_uz": "So'zni almashtiring.",
+      "collocations": "substitute for",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U07_L03_V10",
+      "en": "repetition",
+      "ipa": "/ˌrepɪˈtɪʃn/",
+      "pronunciation_uz": "repitishn",
+      "uz": "takror",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reference and substitution for cohesion",
+      "example_en": "Avoid repetition.",
+      "example_uz": "Takrordan saqlaning.",
+      "collocations": "needless repetition",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U07_L03_V11",
+      "en": "anaphoric",
+      "ipa": "/ˌænəˈfɒrɪk/",
+      "pronunciation_uz": "enefərik",
+      "uz": "anaforik",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "reference and substitution for cohesion",
+      "example_en": "Anaphoric reference.",
+      "example_uz": "Anaforik ishora.",
+      "collocations": "anaphoric link",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U07_L03_V12",
+      "en": "ambiguity",
+      "ipa": "/ˌæmbɪˈɡjuːəti/",
+      "pronunciation_uz": "embigyuuəti",
+      "uz": "noaniqlik",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reference and substitution for cohesion",
+      "example_en": "Avoid ambiguity.",
+      "example_uz": "Noaniqlikdan saqlaning.",
+      "collocations": "deliberate ambiguity",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U07_L03_V13",
+      "en": "pronoun",
+      "ipa": "/ˈprəʊnaʊn/",
+      "pronunciation_uz": "prounaun",
+      "uz": "olmosh",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "reference and substitution for cohesion",
+      "example_en": "A personal pronoun.",
+      "example_uz": "Shaxs olmoshi.",
+      "collocations": "relative pronoun",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U07_L03_V14",
+      "en": "cohere",
+      "ipa": "/kəʊˈhɪə/",
+      "pronunciation_uz": "kouhiə",
+      "uz": "uyg'unlashmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "reference and substitution for cohesion",
+      "example_en": "Ideas cohere.",
+      "example_uz": "G'oyalar uyg'unlashadi.",
+      "collocations": "cohere well",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "An editor reviews a report for cohesion.",
+    "context_uz": "Muharrir hisobotni uyg'unlik jihatidan ko'rib chiqadi.",
+    "speakers": [
+      {
+        "name": "Editor",
+        "role": "editor"
+      },
+      {
+        "name": "Author",
+        "role": "author"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Editor",
+        "en": "You repeat 'the second option' five times.",
+        "uz": "Siz 'ikkinchi variant'ni besh marta takrorlabsiz."
+      },
+      {
+        "line": 2,
+        "speaker": "Author",
+        "en": "What can I use instead?",
+        "uz": "Uning o'rniga nima ishlatsam bo'ladi?"
+      },
+      {
+        "line": 3,
+        "speaker": "Editor",
+        "en": "Introduce two options, then refer to them as the former and the latter.",
+        "uz": "Ikki variantni kiriting, so'ng ularni the former va the latter deb ataysiz."
+      },
+      {
+        "line": 4,
+        "speaker": "Author",
+        "en": "And for actions, such as signing?",
+        "uz": "Imzolash kabi harakatlar uchun-chi?"
+      },
+      {
+        "line": 5,
+        "speaker": "Editor",
+        "en": "Write 'they agreed to sign and did so promptly' to avoid repetition.",
+        "uz": "Takrordan qochish uchun 'they agreed to sign and did so promptly' deb yozing."
+      },
+      {
+        "line": 6,
+        "speaker": "Author",
+        "en": "Such changes make the text cohere much better.",
+        "uz": "Bunday o'zgarishlar matnni ancha uyg'un qiladi."
+      }
+    ],
+    "key_expressions": [
+      "You repeat 'the second option' five times.",
+      "Introduce two options, then refer to them as the former and the latter.",
+      "Write 'they agreed to sign and did so promptly' to avoid repetition."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is repeated?",
+        "answer": "The second option."
+      },
+      {
+        "q": "What replaces it?",
+        "answer": "The latter."
+      },
+      {
+        "q": "What replaces 'sign'?",
+        "answer": "Do so."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G595",
+      "pattern": "cohesive reference (this, that, the former/latter, such, the same) and substitution/ellipsis (do so, one, so, not)",
+      "explanation_uz": "Kogeziya: this/that (oldingi fikrga), the former/the latter, such (shunday), the same. Almashtirish: do so (harakatni), one/ones, so/not (I think so/not). Maqsad: takrorni oldini olish, matnni bog'lash.",
+      "forms": {
+        "positive": "Both options are viable; the latter is cheaper.",
+        "negative": "I hope not.",
+        "question": "Did they agree to do so?"
+      },
+      "examples": [
+        {
+          "en": "Both options are viable; the latter is cheaper.",
+          "uz": "Ikkala variant ham mumkin; ikkinchisi arzonroq."
+        },
+        {
+          "en": "They agreed to sign and did so promptly.",
+          "uz": "Ular imzolashga kelishdi va tezda shunday qilishdi."
+        },
+        {
+          "en": "Such measures are rarely effective.",
+          "uz": "Bunday choralar kamdan-kam samarali."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "The later is cheaper.",
+          "correct": "The latter is cheaper.",
+          "note_uz": "latter."
+        },
+        {
+          "incorrect": "They did it so promptly signing.",
+          "correct": "They did so promptly.",
+          "note_uz": "do so."
+        },
+        {
+          "incorrect": "I think not so.",
+          "correct": "I think so.",
+          "note_uz": "so."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "latter / the / cheaper / is",
+          "answer": "the latter is cheaper"
+        },
+        {
+          "prompt": "did / so / they / promptly",
+          "answer": "they did so promptly"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "What can I use instead? And for actions, such as signing? Such changes make the text cohere much better.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p02_b.zip",
+      "file": "C1_U07_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Repeated?",
+        "options": [
+          "Second option",
+          "Name",
+          "Date",
+          "Title"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "second option."
+      },
+      {
+        "q": "Replace with?",
+        "options": [
+          "It",
+          "The latter",
+          "Option",
+          "Thing"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "latter."
+      },
+      {
+        "q": "Action?",
+        "options": [
+          "Doing",
+          "Did it",
+          "Did so",
+          "Did so it"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "did so."
+      },
+      {
+        "q": "Result?",
+        "options": [
+          "Noise",
+          "Length",
+          "Less",
+          "Better cohesion"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "cohere."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Both options are viable; the latter is cheaper.",
+        "uz": "Ikkala variant ham mumkin; ikkinchisi arzonroq."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "You repeat 'the second option' five times.",
+      "The former ..., the latter ...",
+      "..., and did so ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What is repeated?",
+        "model_answer": "The second option."
+      },
+      {
+        "q": "What replaces it?",
+        "model_answer": "The latter."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: build cohesion with reference"
+  },
+  "reading": {
+    "title": "Cohesive Devices",
+    "text_en": "Cohesion depends on devices that tie sentences together. Reference words such as this, such and the same point backwards, while the former and the latter distinguish between two previously mentioned items. Substitution avoids repetition: they agreed to sign and did so promptly; I hoped he would come, and he did. In legal texts, the aforementioned and said create precise reference. Ambiguity arises when a pronoun has more than one possible antecedent. Linking adverbials such as consequently and nevertheless further guide the reader by signalling how one idea relates to the next. A skilful writer varies these devices so that the text flows smoothly without sounding mechanical. When cohesion fails, even accurate content can seem disjointed and difficult to follow.",
+    "text_uz": "Uyg'unlik gaplarni bog'laydigan vositalarga bog'liq. This, such va the same kabi ishora so'zlari orqaga yo'naltiradi, the former va the latter esa oldin tilga olingan ikki narsani farqlaydi. Almashtirish takrorni oldini oladi: they agreed to sign and did so promptly; I hoped he would come, and he did. Huquqiy matnlarda the aforementioned va said aniq ishora yaratadi. Olmoshning bir nechta mumkin bo'lgan antetsedenti bo'lsa, noaniqlik paydo bo'ladi. Consequently va nevertheless kabi bog'lovchi ravishlar bir fikr keyingisi bilan qanday bog'langanini ko'rsatib, o'quvchini yana yo'naltiradi. Mohir yozuvchi matn mexanik eshitilmasdan ravon oqishi uchun bu vositalarni xilma-xil ishlatadi. Uyg'unlik buzilsa, hatto aniq mazmun ham uzuq-yuluq va kuzatish qiyin bo'lib ko'rinishi mumkin.",
+    "key_vocabulary": [
+      "tie",
+      "point backwards",
+      "antecedent"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Cohesive devices."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What do reference words do?",
+        "answer": "Point backwards."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What does substitution avoid?",
+        "answer": "Repetition."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p04.zip",
+      "file": "C1_U07_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 5 sentences using reference and substitution.",
+    "model_answer": "Both options are viable; the former is cheaper. They agreed to sign and did so. Such measures are rare. I think so. I hope not.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "The later is cheaper.",
+      "They did it so promptly signing."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U07_L03_MC1",
+        "q": "The ___ is cheaper (second option).",
+        "options": [
+          "latter",
+          "former",
+          "last",
+          "later"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "latter."
+      },
+      {
+        "id": "C1_U07_L03_MC2",
+        "q": "They agreed to sign and did ___.",
+        "options": [
+          "thus it",
+          "so",
+          "that",
+          "it so"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "do so."
+      },
+      {
+        "id": "C1_U07_L03_MC3",
+        "q": "___ measures are rarely effective.",
+        "options": [
+          "Latter",
+          "Former",
+          "Such",
+          "Same"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "such."
+      },
+      {
+        "id": "C1_U07_L03_MC4",
+        "q": "Will it rain? I hope ___.",
+        "options": [
+          "no",
+          "never so",
+          "none",
+          "not"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "not."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U07_L03_FB1",
+        "sentence": "The ____ is cheaper (second option). (latter)",
+        "answer": "latter",
+        "explanation_uz": "latter."
+      },
+      {
+        "id": "C1_U07_L03_FB2",
+        "sentence": "They agreed and did ____. (so)",
+        "answer": "so",
+        "explanation_uz": "so."
+      },
+      {
+        "id": "C1_U07_L03_FB3",
+        "sentence": "____ measures are rare. (such)",
+        "answer": "Such",
+        "explanation_uz": "Such."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U07_L03_SB1",
+        "words": [
+          "The",
+          "latter",
+          "is",
+          "cheaper",
+          "."
+        ],
+        "answer": "The latter is cheaper.",
+        "explanation_uz": "latter"
+      },
+      {
+        "id": "C1_U07_L03_SB2",
+        "words": [
+          "They",
+          "did",
+          "so",
+          "promptly",
+          "."
+        ],
+        "answer": "They did so promptly.",
+        "explanation_uz": "do so"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U07_L03_TR1",
+        "direction": "en-uz",
+        "source": "Both options are viable; the latter is cheaper.",
+        "answer": "Ikkala variant mumkin; ikkinchisi arzonroq."
+      },
+      {
+        "id": "C1_U07_L03_TR2",
+        "direction": "uz-en",
+        "source": "Ular imzolashga kelishdi va tezda shunday qilishdi.",
+        "answer": "They agreed to sign and did so promptly."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U07_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U07_L03_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U07_L03_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Both options are viable; the former is cheaper."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U07_L03_RP1",
+      "scenario": "Editing",
+      "ai_role": "Editor",
+      "learner_role": "You",
+      "goal": "Improve cohesion",
+      "useful_expressions": [
+        "the former",
+        "the latter",
+        "did so"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U07_L03_RP2",
+      "scenario": "Editing",
+      "ai_role": "Author",
+      "learner_role": "You",
+      "goal": "Revise",
+      "useful_expressions": [
+        "such",
+        "the same",
+        "I think so"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "concise"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "the former",
+      "the latter",
+      "respectively",
+      "aforementioned",
+      "said",
+      "likewise",
+      "hereafter",
+      "variant",
+      "substitute",
+      "repetition",
+      "anaphoric",
+      "ambiguity",
+      "pronoun",
+      "cohere"
+    ],
+    "main_grammar": "reference and substitution.",
+    "useful_expressions": [
+      "The former ..., the latter ...",
+      "..., and did so ...",
+      "Such ... are ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

@@ -1,0 +1,796 @@
+{
+  "lesson_id": "C1_U01_L03",
+  "level": "C1",
+  "unit_id": "C1_U01",
+  "lesson_number": 3,
+  "title_en": "Economic Data",
+  "title_uz": "Iqtisodiy ma'lumotlar",
+  "duration_minutes": 12,
+  "topic": "describing economic data with precision",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: describing economic data with precision",
+      "uz": "Grammatikani qo'llash: describing economic data with precision"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U01_L02"
+  ],
+  "communication_outcome": "You can talk and write about: describing economic data with precision.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U01_L03_V01",
+      "en": "surge",
+      "ipa": "/sɜːdʒ/",
+      "pronunciation_uz": "seedj",
+      "uz": "keskin o'sish",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "describing economic data with precision",
+      "example_en": "A surge in demand.",
+      "example_uz": "Talabning keskin o'sishi.",
+      "collocations": "sudden surge",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U01_L03_V02",
+      "en": "plummet",
+      "ipa": "/ˈplʌmɪt/",
+      "pronunciation_uz": "plamit",
+      "uz": "qulab tushmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "describing economic data with precision",
+      "example_en": "Prices plummeted.",
+      "example_uz": "Narxlar qulab tushdi.",
+      "collocations": "plummet sharply",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U01_L03_V03",
+      "en": "soar",
+      "ipa": "/sɔː/",
+      "pronunciation_uz": "soo",
+      "uz": "uchib ketmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "describing economic data with precision",
+      "example_en": "Costs soared.",
+      "example_uz": "Xarajatlar oshib ketdi.",
+      "collocations": "soar dramatically",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U01_L03_V04",
+      "en": "level off",
+      "ipa": "/ˈlevl ɒf/",
+      "pronunciation_uz": "level of",
+      "uz": "barqarorlashmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "describing economic data with precision",
+      "example_en": "Growth levelled off.",
+      "example_uz": "O'sish barqarorlashdi.",
+      "collocations": "level off at",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U01_L03_V05",
+      "en": "marginal",
+      "ipa": "/ˈmɑːdʒɪnl/",
+      "pronunciation_uz": "maadjinl",
+      "uz": "ozgina",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "describing economic data with precision",
+      "example_en": "A marginal gain.",
+      "example_uz": "Ozgina o'sish.",
+      "collocations": "marginal increase",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U01_L03_V06",
+      "en": "substantial",
+      "ipa": "/səbˈstænʃl/",
+      "pronunciation_uz": "sebstenshl",
+      "uz": "sezilarli",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "describing economic data with precision",
+      "example_en": "Substantial growth.",
+      "example_uz": "Sezilarli o'sish.",
+      "collocations": "substantial rise",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U01_L03_V07",
+      "en": "fivefold",
+      "ipa": "/ˈfaɪvfəʊld/",
+      "pronunciation_uz": "fayvfould",
+      "uz": "besh barobar",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "describing economic data with precision",
+      "example_en": "A fivefold increase.",
+      "example_uz": "Besh barobar oshish.",
+      "collocations": "fivefold rise",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U01_L03_V08",
+      "en": "proportion",
+      "ipa": "/prəˈpɔːʃn/",
+      "pronunciation_uz": "prepooshn",
+      "uz": "nisbat",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "describing economic data with precision",
+      "example_en": "A large proportion.",
+      "example_uz": "Katta nisbat.",
+      "collocations": "in proportion to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U01_L03_V09",
+      "en": "fluctuation",
+      "ipa": "/ˌflʌktʃuˈeɪʃn/",
+      "pronunciation_uz": "flaktchueyshn",
+      "uz": "tebranish",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "describing economic data with precision",
+      "example_en": "Seasonal fluctuation.",
+      "example_uz": "Mavsumiy tebranish.",
+      "collocations": "wide fluctuation",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U01_L03_V10",
+      "en": "downturn",
+      "ipa": "/ˈdaʊntɜːn/",
+      "pronunciation_uz": "dauntern",
+      "uz": "pasayish davri",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "describing economic data with precision",
+      "example_en": "An economic downturn.",
+      "example_uz": "Iqtisodiy pasayish.",
+      "collocations": "sharp downturn",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U01_L03_V11",
+      "en": "rebound",
+      "ipa": "/rɪˈbaʊnd/",
+      "pronunciation_uz": "ribaund",
+      "uz": "tiklanmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "describing economic data with precision",
+      "example_en": "Markets rebounded.",
+      "example_uz": "Bozorlar tiklandi.",
+      "collocations": "rebound strongly",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U01_L03_V12",
+      "en": "approximately",
+      "ipa": "/əˈprɒksɪmətli/",
+      "pronunciation_uz": "eproksimetli",
+      "uz": "taxminan",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "describing economic data with precision",
+      "example_en": "Approximately ten percent.",
+      "example_uz": "Taxminan o'n foiz.",
+      "collocations": "approximately equal",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U01_L03_V13",
+      "en": "in excess of",
+      "ipa": "/ɪn ɪkˈses əv/",
+      "pronunciation_uz": "in ikses ev",
+      "uz": "...dan ortiq",
+      "part_of_speech": "phrase",
+      "level": "C1",
+      "topic": "describing economic data with precision",
+      "example_en": "In excess of a million.",
+      "example_uz": "Bir milliondan ortiq.",
+      "collocations": "well in excess of",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U01_L03_V14",
+      "en": "stagnate",
+      "ipa": "/stæɡˈneɪt/",
+      "pronunciation_uz": "stegneyt",
+      "uz": "turg'unlashmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "describing economic data with precision",
+      "example_en": "Wages stagnated.",
+      "example_uz": "Maoshlar turg'unlashdi.",
+      "collocations": "stagnate for years",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two economists describe a chart.",
+    "context_uz": "Ikki iqtisodchi grafikni tasvirlaydi.",
+    "speakers": [
+      {
+        "name": "Mara",
+        "role": "economist"
+      },
+      {
+        "name": "Ben",
+        "role": "economist"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Mara",
+        "en": "Food prices rose by roughly eight percent last year.",
+        "uz": "O'tgan yili oziq-ovqat narxlari taxminan sakkiz foizga oshdi."
+      },
+      {
+        "line": 2,
+        "speaker": "Ben",
+        "en": "And exports plummeted to just under half their previous level.",
+        "uz": "Eksport avvalgi darajaning deyarli yarmigacha qulab tushdi."
+      },
+      {
+        "line": 3,
+        "speaker": "Mara",
+        "en": "Yet there was a marginal rebound in the final quarter.",
+        "uz": "Biroq oxirgi chorakda ozgina tiklanish bo'ldi."
+      },
+      {
+        "line": 4,
+        "speaker": "Ben",
+        "en": "Costs, however, soared, in excess of twenty percent.",
+        "uz": "Biroq xarajatlar yigirma foizdan ortiq oshib ketdi."
+      },
+      {
+        "line": 5,
+        "speaker": "Mara",
+        "en": "The lion's share of the burden fell on low-income households.",
+        "uz": "Yukning asosiy qismi kam daromadli xonadonlarga tushdi."
+      },
+      {
+        "line": 6,
+        "speaker": "Ben",
+        "en": "Growth is expected to level off rather than recover fully.",
+        "uz": "O'sish to'liq tiklanishdan ko'ra barqarorlashishi kutilmoqda."
+      }
+    ],
+    "key_expressions": [
+      "Food prices rose by roughly eight percent last year.",
+      "Yet there was a marginal rebound in the final quarter.",
+      "The lion's share of the burden fell on low-income households."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "How much did prices rise?",
+        "answer": "Eight percent."
+      },
+      {
+        "q": "What happened to exports?",
+        "answer": "They plummeted."
+      },
+      {
+        "q": "Who bore the burden?",
+        "answer": "Low-income households."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G547",
+      "pattern": "precise quantification and trend language: roughly, upwards of, a marginal decline, a sharp surge; approximation and proportion",
+      "explanation_uz": "Aniq miqdor: roughly/approximately, upwards of, just under, in excess of. Trend: a marginal/steady/sharp rise, plummet, soar, level off. Nisbat: a fivefold increase, one in three, the lion's share. Fe'l+predlog: rise by (miqdor), rise to (daraja).",
+      "forms": {
+        "positive": "Prices rose by roughly eight percent.",
+        "negative": "Output did not recover until spring.",
+        "question": "By how much did exports decline?"
+      },
+      "examples": [
+        {
+          "en": "Prices rose by roughly eight percent.",
+          "uz": "Narxlar taxminan sakkiz foizga oshdi."
+        },
+        {
+          "en": "Exports plummeted to just under half.",
+          "uz": "Eksport deyarli yarmigacha qulab tushdi."
+        },
+        {
+          "en": "The lion's share of profits went to retailers.",
+          "uz": "Foydaning asosiy qismi chakana sotuvchilarga ketdi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Prices rose to eight percent.",
+          "correct": "Prices rose by eight percent.",
+          "note_uz": "by."
+        },
+        {
+          "incorrect": "Exports soared at 20%.",
+          "correct": "Exports soared by 20%.",
+          "note_uz": "by."
+        },
+        {
+          "incorrect": "A marginal decline of",
+          "correct": "A marginal decline in",
+          "note_uz": "in."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "rose / prices / roughly / by / eight",
+          "answer": "prices rose by roughly eight"
+        },
+        {
+          "prompt": "share / lion's / the / of",
+          "answer": "the lion's share of"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "And exports plummeted to just under half their previous level. Costs, however, soared, in excess of twenty percent. Growth is expected to level off rather than recover fully.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p01_a.zip",
+      "file": "C1_U01_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Prices?",
+        "options": [
+          "Rose 8 percent",
+          "Fell 8 percent",
+          "Same",
+          "Doubled"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "rose."
+      },
+      {
+        "q": "Exports?",
+        "options": [
+          "Vanished",
+          "Plummeted",
+          "Same",
+          "Soared"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "plummeted."
+      },
+      {
+        "q": "Burden?",
+        "options": [
+          "None",
+          "Pilots",
+          "Low-income",
+          "Rich"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "low-income."
+      },
+      {
+        "q": "Growth?",
+        "options": [
+          "Explode",
+          "Stop at once",
+          "Triple",
+          "Level off"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "level off."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Prices rose by roughly eight percent.",
+        "uz": "Narxlar taxminan sakkiz foizga oshdi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Food prices rose by roughly eight percent last year.",
+      "... rose by roughly ...",
+      "... plummeted to ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "How much did prices rise?",
+        "model_answer": "Eight percent."
+      },
+      {
+        "q": "What happened to exports?",
+        "model_answer": "They plummeted."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: describe data precisely"
+  },
+  "reading": {
+    "title": "Reading the Numbers",
+    "text_en": "Economic reporting demands precision. Last year, food prices rose by roughly eight percent, while exports plummeted to just under half of previous levels. A marginal rebound in the final quarter did little to offset a substantial downturn. Costs soared in excess of twenty percent, and the lion's share of the burden fell on low-income households. Analysts expect growth to level off rather than recover fully, though forecasts remain subject to considerable fluctuation. Economists therefore caution against reading too much into a single quarter, since temporary shifts can easily distort the broader picture. It remains to be seen whether government intervention will be sufficient to cushion the most vulnerable families against further increases.",
+    "text_uz": "Iqtisodiy hisobotlar aniqlikni talab qiladi. O'tgan yili oziq-ovqat narxlari taxminan sakkiz foizga oshdi, eksport esa avvalgi darajaning deyarli yarmigacha qulab tushdi. Oxirgi chorakdagi ozgina tiklanish sezilarli pasayishni qoplay olmadi. Xarajatlar yigirma foizdan ortiq oshib ketdi va yukning asosiy qismi kam daromadli xonadonlarga tushdi. Tahlilchilar o'sish to'liq tiklanishdan ko'ra barqarorlashishini kutmoqda, garchi prognozlar sezilarli tebranishga bog'liq bo'lsa-da. Shuning uchun iqtisodchilar bitta chorakdan haddan tashqari xulosa chiqarishdan ogohlantiradi, chunki vaqtinchalik o'zgarishlar umumiy manzarani osonlikcha buzishi mumkin. Hukumat aralashuvi eng zaif oilalarni keyingi o'sishlardan himoya qilishga yetarli bo'ladimi yoki yo'qmi, hali ko'rish kerak.",
+    "key_vocabulary": [
+      "precision",
+      "offset",
+      "fluctuation"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Reading numbers."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does reporting demand?",
+        "answer": "Precision."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Who bore the burden?",
+        "answer": "Low-income households."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p01.zip",
+      "file": "C1_U01_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Describe a chart in 5 sentences with precise quantification.",
+    "model_answer": "Prices rose by roughly eight percent. Exports plummeted to just under half. There was a marginal rebound. Costs soared in excess of twenty percent. Growth is likely to level off.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "Prices rose to eight percent.",
+      "Exports soared at 20%."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U01_L03_MC1",
+        "q": "Prices rose ___ eight percent.",
+        "options": [
+          "by",
+          "at",
+          "to",
+          "with"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "by."
+      },
+      {
+        "id": "C1_U01_L03_MC2",
+        "q": "Exports plummeted ___ half.",
+        "options": [
+          "by just under to",
+          "to just under",
+          "at",
+          "for"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "to."
+      },
+      {
+        "id": "C1_U01_L03_MC3",
+        "q": "A ___ rebound occurred.",
+        "options": [
+          "marginally",
+          "margin",
+          "marginal",
+          "marginality"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "adj."
+      },
+      {
+        "id": "C1_U01_L03_MC4",
+        "q": "Costs soared ___ excess of 20%.",
+        "options": [
+          "at",
+          "on",
+          "by",
+          "in"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "in excess of."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U01_L03_FB1",
+        "sentence": "Prices rose ____ eight percent. (by)",
+        "answer": "by",
+        "explanation_uz": "by."
+      },
+      {
+        "id": "C1_U01_L03_FB2",
+        "sentence": "Costs soared in ____ of twenty percent. (excess)",
+        "answer": "excess",
+        "explanation_uz": "excess."
+      },
+      {
+        "id": "C1_U01_L03_FB3",
+        "sentence": "Growth is likely to level ____. (off)",
+        "answer": "off",
+        "explanation_uz": "off."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U01_L03_SB1",
+        "words": [
+          "Prices",
+          "rose",
+          "by",
+          "roughly",
+          "eight",
+          "percent",
+          "."
+        ],
+        "answer": "Prices rose by roughly eight percent.",
+        "explanation_uz": "by"
+      },
+      {
+        "id": "C1_U01_L03_SB2",
+        "words": [
+          "Exports",
+          "plummeted",
+          "to",
+          "just",
+          "under",
+          "half",
+          "."
+        ],
+        "answer": "Exports plummeted to just under half.",
+        "explanation_uz": "to"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U01_L03_TR1",
+        "direction": "en-uz",
+        "source": "The lion's share fell on low-income households.",
+        "answer": "Asosiy qism kam daromadli xonadonlarga tushdi."
+      },
+      {
+        "id": "C1_U01_L03_TR2",
+        "direction": "uz-en",
+        "source": "Narxlar taxminan sakkiz foizga oshdi.",
+        "answer": "Prices rose by roughly eight percent."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U01_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U01_L03_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U01_L03_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Prices rose by roughly eight percent."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U01_L03_RP1",
+      "scenario": "Briefing",
+      "ai_role": "Economist",
+      "learner_role": "You",
+      "goal": "Describe a chart",
+      "useful_expressions": [
+        "rose by",
+        "plummeted to",
+        "in excess of"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "precise"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U01_L03_RP2",
+      "scenario": "Interview",
+      "ai_role": "Journalist",
+      "learner_role": "You",
+      "goal": "Question the data",
+      "useful_expressions": [
+        "by how much",
+        "to what extent",
+        "marginal"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 questions",
+        "probing"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "surge",
+      "plummet",
+      "soar",
+      "level off",
+      "marginal",
+      "substantial",
+      "fivefold",
+      "proportion",
+      "fluctuation",
+      "downturn",
+      "rebound",
+      "approximately",
+      "in excess of",
+      "stagnate"
+    ],
+    "main_grammar": "precise data description.",
+    "useful_expressions": [
+      "... rose by roughly ...",
+      "... plummeted to ...",
+      "... in excess of ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

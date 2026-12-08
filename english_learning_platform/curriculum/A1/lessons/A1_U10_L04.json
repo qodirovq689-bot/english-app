@@ -1,0 +1,732 @@
+{
+  "lesson_id": "A1_U10_L04",
+  "level": "A1",
+  "unit_id": "A1_U10",
+  "lesson_number": 4,
+  "title_en": "How Much Are the Apples?",
+  "title_uz": "Olmalar qancha?",
+  "duration_minutes": 12,
+  "topic": "Asking and saying prices of food",
+  "learning_objectives": [
+    {
+      "en": "Ask the price of food",
+      "uz": "Ovqat narxini so'rash"
+    },
+    {
+      "en": "Use a kilo of",
+      "uz": "a kilo of ishlatish"
+    },
+    {
+      "en": "Compare cheap and expensive",
+      "uz": "Arzon va qimmatni solishtirish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U10_L03"
+  ],
+  "communication_outcome": "You can ask the price of food at a market.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U10_L04_V01",
+      "en": "kilo",
+      "ipa": "/ˈkiːləʊ/",
+      "pronunciation_uz": "kiilou",
+      "uz": "kilo",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Asking and saying prices of food",
+      "example_en": "A kilo of apples, please.",
+      "example_uz": "Bir kilo olma, iltimos.",
+      "collocations": "a kilo of rice",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L04_V02",
+      "en": "apple",
+      "ipa": "/ˈæpl/",
+      "pronunciation_uz": "apl",
+      "uz": "olma",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Asking and saying prices of food",
+      "example_en": "The apples are two dollars.",
+      "example_uz": "Olmalar ikki dollar.",
+      "collocations": "a red apple",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L04_V03",
+      "en": "tomato",
+      "ipa": "/təˈmɑːtəʊ/",
+      "pronunciation_uz": "temaatou",
+      "uz": "pomidor",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Asking and saying prices of food",
+      "example_en": "Tomatoes are cheap.",
+      "example_uz": "Pomidorlar arzon.",
+      "collocations": "fresh tomatoes",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L04_V04",
+      "en": "potato",
+      "ipa": "/pəˈteɪtəʊ/",
+      "pronunciation_uz": "peteytou",
+      "uz": "kartoshka",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Asking and saying prices of food",
+      "example_en": "A kilo of potatoes.",
+      "example_uz": "Bir kilo kartoshka.",
+      "collocations": "boiled potatoes",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L04_V05",
+      "en": "rice",
+      "ipa": "/raɪs/",
+      "pronunciation_uz": "rays",
+      "uz": "guruch",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Asking and saying prices of food",
+      "example_en": "Rice is two dollars a kilo.",
+      "example_uz": "Guruch kilosi ikki dollar.",
+      "collocations": "a bag of rice",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L04_V06",
+      "en": "bread",
+      "ipa": "/bred/",
+      "pronunciation_uz": "bred",
+      "uz": "non",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Asking and saying prices of food",
+      "example_en": "The bread is fresh.",
+      "example_uz": "Non yangi.",
+      "collocations": "fresh bread",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L04_V07",
+      "en": "milk",
+      "ipa": "/mɪlk/",
+      "pronunciation_uz": "milk",
+      "uz": "sut",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Asking and saying prices of food",
+      "example_en": "A litre of milk, please.",
+      "example_uz": "Bir litr sut, iltimos.",
+      "collocations": "a litre of milk",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L04_V08",
+      "en": "fresh",
+      "ipa": "/freʃ/",
+      "pronunciation_uz": "fresh",
+      "uz": "yangi, toza",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Asking and saying prices of food",
+      "example_en": "These apples are fresh.",
+      "example_uz": "Bu olmalar yangi.",
+      "collocations": "fresh bread",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L04_V09",
+      "en": "market",
+      "ipa": "/ˈmɑːkɪt/",
+      "pronunciation_uz": "maakit",
+      "uz": "bozor",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Asking and saying prices of food",
+      "example_en": "I go to the market on Sunday.",
+      "example_uz": "Men yakshanba bozorga boraman.",
+      "collocations": "a fruit market",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U10_L04_V10",
+      "en": "per",
+      "ipa": "/pɜː/",
+      "pronunciation_uz": "pee",
+      "uz": "har (bir)",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Asking and saying prices of food",
+      "example_en": "Two dollars per kilo.",
+      "example_uz": "Har kilosi ikki dollar.",
+      "collocations": "per day",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A woman buys vegetables at a market.",
+    "context_uz": "Ayol bozorda sabzavot sotib olmoqda.",
+    "speakers": [
+      {
+        "name": "Customer",
+        "role": "buyer"
+      },
+      {
+        "name": "Seller",
+        "role": "market seller"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Customer",
+        "en": "Good morning. How much are the apples?",
+        "uz": "Xayrli tong. Olmalar qancha?"
+      },
+      {
+        "line": 2,
+        "speaker": "Seller",
+        "en": "Two dollars a kilo. They're very fresh.",
+        "uz": "Kilosi ikki dollar. Ular juda yangi."
+      },
+      {
+        "line": 3,
+        "speaker": "Customer",
+        "en": "And the tomatoes?",
+        "uz": "Pomidorlar-chi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Seller",
+        "en": "One dollar fifty per kilo.",
+        "uz": "Kilosi bir dollar ellik sent."
+      },
+      {
+        "line": 5,
+        "speaker": "Customer",
+        "en": "I'll take two kilos of apples and a kilo of tomatoes.",
+        "uz": "Ikki kilo olma va bir kilo pomidor olaman."
+      },
+      {
+        "line": 6,
+        "speaker": "Seller",
+        "en": "That's five dollars fifty.",
+        "uz": "Jami besh dollar ellik sent."
+      },
+      {
+        "line": 7,
+        "speaker": "Customer",
+        "en": "Here you are. Do you have potatoes?",
+        "uz": "Marhamat. Kartoshka bormi?"
+      },
+      {
+        "line": 8,
+        "speaker": "Seller",
+        "en": "Yes, one dollar per kilo.",
+        "uz": "Ha, kilosi bir dollar."
+      }
+    ],
+    "key_expressions": [
+      "How much are the apples?",
+      "Two dollars a kilo.",
+      "I'll take two kilos."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "How much are the apples?",
+        "answer": "Two dollars a kilo."
+      },
+      {
+        "q": "How much is a kilo of tomatoes?",
+        "answer": "One dollar fifty."
+      },
+      {
+        "q": "What is the total?",
+        "answer": "Five dollars fifty."
+      }
+    ],
+    "shadowing_task": "Say: I'll take two kilos of apples."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G076",
+      "pattern": "a kilo of + noun; per kilo; How much is/are ...? (uncountable: is; plural: are)",
+      "explanation_uz": "Ovqat narxi: How much are the apples? (ko'plik - are) / How much is the rice? (sanalmaydi - is). O'lchov: a kilo of apples, two kilos of rice, a litre of milk, a loaf of bread. Narx: two dollars a kilo / per kilo. Olish: I'll take two kilos. Sifat: fresh, cheap, expensive. Solishtirish: The tomatoes are cheaper than the apples (A2 da batafsil).",
+      "forms": {
+        "positive": "I'll take a kilo of rice.",
+        "negative": "The bread isn't fresh. It isn't cheap.",
+        "question": "How much is the rice? How much are the apples?"
+      },
+      "examples": [
+        {
+          "en": "How much is the milk?",
+          "uz": "Sut qancha?"
+        },
+        {
+          "en": "How much are the tomatoes?",
+          "uz": "Pomidorlar qancha?"
+        },
+        {
+          "en": "Two kilos of potatoes, please.",
+          "uz": "Ikki kilo kartoshka, iltimos."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "How much are the milk?",
+          "correct": "How much is the milk?",
+          "note_uz": "milk - sanalmaydi, is."
+        },
+        {
+          "incorrect": "A kilo apples.",
+          "correct": "A kilo of apples.",
+          "note_uz": "kilo + of."
+        },
+        {
+          "incorrect": "Two kilo of rice.",
+          "correct": "Two kilos of rice.",
+          "note_uz": "2+ - kilos."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "rice (is/are)",
+          "answer": "How much is the rice?"
+        },
+        {
+          "prompt": "apples (is/are)",
+          "answer": "How much are the apples?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: How much is the bread? B: One dollar. A: And how much is the milk? B: It's two dollars a litre. A: I'll take one bread and two litres of milk. B: That's five dollars.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U10_L04_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "How much is the bread?",
+        "options": [
+          "2 dollars",
+          "5 dollars",
+          "3 dollars",
+          "1 dollar"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Bread 1."
+      },
+      {
+        "q": "How much is a litre of milk?",
+        "options": [
+          "2 dollars",
+          "1 dollar",
+          "3 dollars",
+          "5 dollars"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "2."
+      },
+      {
+        "q": "What is the total?",
+        "options": [
+          "3 dollars",
+          "5 dollars",
+          "4 dollars",
+          "6 dollars"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "1 + 2×2 = 5."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "That's five dollars",
+        "uz": "Jami besh dollar"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "How much are the apples?",
+      "A kilo of rice.",
+      "Two dollars a kilo.",
+      "Is it fresh?",
+      "I'll take two kilos."
+    ],
+    "pronunciation_focus": "'tomato' - te-MAA-tou. 'potato' - pe-TEY-tou. 'kilo' - KII-lou.",
+    "question_answer": [
+      {
+        "q": "How much is a kilo of rice?",
+        "model_answer": "It's two dollars."
+      },
+      {
+        "q": "What do you buy at the market?",
+        "model_answer": "Apples and bread."
+      }
+    ],
+    "sentence_construction": [
+      "Ask the price of 3 foods.",
+      "Say what you'll take."
+    ],
+    "short_monologue": "Act out a market conversation (6 lines).",
+    "ai_tutor_conversation": "The AI tutor is a market seller. Ask the price and buy 3 things."
+  },
+  "reading": {
+    "title": "Saturday at the Market",
+    "text_en": "On Saturday Malika goes to the market. The apples are two dollars a kilo and the tomatoes are one dollar fifty a kilo. She buys two kilos of apples and a kilo of tomatoes. She also buys fresh bread and a litre of milk. She pays ten dollars and the seller gives her change.",
+    "text_uz": "Shanba kuni Malika bozorga boradi. Olmalar kilosi ikki dollar, pomidorlar kilosi bir dollar ellik sent. U ikki kilo olma va bir kilo pomidor sotib oladi. U yana yangi non va bir litr sut oladi. U o'n dollar to'laydi va sotuvchi unga qaytim beradi.",
+    "key_vocabulary": [
+      "also",
+      "pays",
+      "fresh"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Shopping at a market."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "How much are the apples?",
+        "answer": "Two dollars a kilo."
+      },
+      {
+        "q": "What does she pay?",
+        "answer": "Ten dollars."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Does she get change?",
+        "answer": "Yes, she does."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U10_L04_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Bozorda nima sotib olasiz? 5 gap yozing.",
+    "model_answer": "I go to the market on Sunday. I buy two kilos of apples and a kilo of rice. The apples are two dollars a kilo. The rice is three dollars a kilo. I pay with a ten-dollar note.",
+    "assessment_criteria": [
+      "Uses a kilo of",
+      "Uses is/are correctly"
+    ],
+    "common_mistakes": [
+      "a kilo apples",
+      "How much are the milk"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U10_L04_MC1",
+        "q": "How much ___ the rice?",
+        "options": [
+          "am",
+          "are",
+          "do",
+          "is"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "rice - sanalmaydi."
+      },
+      {
+        "id": "A1_U10_L04_MC2",
+        "q": "How much ___ the apples?",
+        "options": [
+          "are",
+          "do",
+          "be",
+          "is"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "apples - ko'plik."
+      },
+      {
+        "id": "A1_U10_L04_MC3",
+        "q": "A kilo ___ rice.",
+        "options": [
+          "from",
+          "of",
+          "for",
+          "with"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "a kilo of."
+      },
+      {
+        "id": "A1_U10_L04_MC4",
+        "q": "Two ___ of apples.",
+        "options": [
+          "kilos's",
+          "a kilo",
+          "kilos",
+          "kilo"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "two kilos."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U10_L04_FB1",
+        "sentence": "A kilo ____ tomatoes.",
+        "answer": "of",
+        "explanation_uz": "kilo of."
+      },
+      {
+        "id": "A1_U10_L04_FB2",
+        "sentence": "Two dollars ____ kilo.",
+        "answer": "a",
+        "explanation_uz": "a kilo."
+      },
+      {
+        "id": "A1_U10_L04_FB3",
+        "sentence": "How much ____ the milk?",
+        "answer": "is",
+        "explanation_uz": "sanalmaydi."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U10_L04_SB1",
+        "words": [
+          "of",
+          "a",
+          "kilo",
+          "apples",
+          "."
+        ],
+        "answer": "A kilo of apples.",
+        "explanation_uz": "a kilo of + ot."
+      },
+      {
+        "id": "A1_U10_L04_SB2",
+        "words": [
+          "How",
+          "the",
+          "are",
+          "apples",
+          "much",
+          "?"
+        ],
+        "answer": "How much are the apples?",
+        "explanation_uz": "How much + are."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U10_L04_TR1",
+        "direction": "en-uz",
+        "source": "I'll take two kilos of rice.",
+        "answer": "Men ikki kilo guruch olaman."
+      },
+      {
+        "id": "A1_U10_L04_TR2",
+        "direction": "uz-en",
+        "source": "Non yangi.",
+        "answer": "The bread is fresh."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U10_L04_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va narxlarni yozing."
+    },
+    "speaking_task": {
+      "id": "A1_U10_L04_ST1",
+      "instruction_uz": "Bozorda sotuvchi bilan gaplashing."
+    },
+    "writing_task": {
+      "id": "A1_U10_L04_WT1",
+      "instruction_uz": "Bozor dialogi yozing.",
+      "model_answer": "A: How much are the apples? B: Two dollars a kilo. A: I'll take two kilos."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U10_L04_RP1",
+      "scenario": "Market",
+      "ai_role": "Seller",
+      "learner_role": "You",
+      "goal": "Buy 3 foods",
+      "useful_expressions": [
+        "How much is/are ...?",
+        "a kilo of ...",
+        "I'll take ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 prices",
+        "total"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U10_L04_RP2",
+      "scenario": "Bakery",
+      "ai_role": "Baker",
+      "learner_role": "You",
+      "goal": "Buy bread and milk",
+      "useful_expressions": [
+        "Is it fresh?",
+        "How much is ...?",
+        "Thank you"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked price",
+        "paid"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "kilo",
+      "apple",
+      "tomato",
+      "potato",
+      "rice",
+      "bread",
+      "milk",
+      "fresh",
+      "market",
+      "per"
+    ],
+    "main_grammar": "a kilo of; How much is/are; per kilo.",
+    "useful_expressions": [
+      "How much are the apples?",
+      "A kilo of rice.",
+      "Two dollars a kilo."
+    ],
+    "checklist": [
+      "I can ask food prices",
+      "I can use a kilo of",
+      "I can pay at a market"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write a market shopping list with prices.",
+    "Say 8 food prices out loud."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

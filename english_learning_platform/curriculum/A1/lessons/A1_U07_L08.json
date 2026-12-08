@@ -1,0 +1,733 @@
+{
+  "lesson_id": "A1_U07_L08",
+  "level": "A1",
+  "unit_id": "A1_U07",
+  "lesson_number": 8,
+  "title_en": "My Home: Review and Real Life",
+  "title_uz": "Mening uyim: takrorlash va hayotiy topshiriq",
+  "duration_minutes": 12,
+  "topic": "Unit review: my home",
+  "learning_objectives": [
+    {
+      "en": "Review there is / there are and prepositions",
+      "uz": "there is / there are va predloglarni takrorlash"
+    },
+    {
+      "en": "Describe a home in a paragraph",
+      "uz": "Uyni bir abzasda tasvirlash"
+    },
+    {
+      "en": "Ask about a home to rent",
+      "uz": "Ijaraga uy haqida so'rash"
+    }
+  ],
+  "prerequisites": [
+    "A1_U07_L07"
+  ],
+  "communication_outcome": "You can describe a home and ask about one.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U07_L08_V01",
+      "en": "bedroom",
+      "ipa": "/ˈbedruːm/",
+      "pronunciation_uz": "bedruum",
+      "uz": "yotoqxona",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit review: my home",
+      "example_en": "There is a bed in the bedroom.",
+      "example_uz": "Yotoqxonada krovat bor.",
+      "collocations": "my bedroom",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L08_V02",
+      "en": "kitchen",
+      "ipa": "/ˈkɪtʃɪn/",
+      "pronunciation_uz": "kichin",
+      "uz": "oshxona",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit review: my home",
+      "example_en": "The kitchen is next to the living room.",
+      "example_uz": "Oshxona mehmonxona yonida.",
+      "collocations": "a kitchen",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L08_V03",
+      "en": "sofa",
+      "ipa": "/ˈsəʊfə/",
+      "pronunciation_uz": "soufe",
+      "uz": "divan",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit review: my home",
+      "example_en": "The sofa is comfortable.",
+      "example_uz": "Divan qulay.",
+      "collocations": "a sofa",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L08_V04",
+      "en": "garden",
+      "ipa": "/ˈɡɑːdn/",
+      "pronunciation_uz": "gaadn",
+      "uz": "bog'",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit review: my home",
+      "example_en": "There is a garden behind the house.",
+      "example_uz": "Uyning orqasida bog' bor.",
+      "collocations": "a garden",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L08_V05",
+      "en": "rent",
+      "ipa": "/rent/",
+      "pronunciation_uz": "rent",
+      "uz": "ijara",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit review: my home",
+      "example_en": "How much is the rent?",
+      "example_uz": "Ijara haqi qancha?",
+      "collocations": "the rent",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L08_V06",
+      "en": "near",
+      "ipa": "/nɪə/",
+      "pronunciation_uz": "nie",
+      "uz": "yaqin",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Unit review: my home",
+      "example_en": "The park is near my flat.",
+      "example_uz": "Park kvartiram yaqinida.",
+      "collocations": "near the park",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L08_V07",
+      "en": "quiet",
+      "ipa": "/ˈkwaɪət/",
+      "pronunciation_uz": "kwayet",
+      "uz": "tinch",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Unit review: my home",
+      "example_en": "It's a quiet street.",
+      "example_uz": "Bu tinch ko'cha.",
+      "collocations": "a quiet street",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L08_V08",
+      "en": "furniture",
+      "ipa": "/ˈfɜːnɪtʃə/",
+      "pronunciation_uz": "fenice",
+      "uz": "mebel",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit review: my home",
+      "example_en": "There is new furniture.",
+      "example_uz": "Yangi mebel bor.",
+      "collocations": "new furniture",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L08_V09",
+      "en": "under",
+      "ipa": "/ˈʌndə/",
+      "pronunciation_uz": "ande",
+      "uz": "tagida",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "Unit review: my home",
+      "example_en": "The cat is under the table.",
+      "example_uz": "Mushuk stol tagida.",
+      "collocations": "under the bed",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U07_L08_V10",
+      "en": "lift",
+      "ipa": "/lɪft/",
+      "pronunciation_uz": "lift",
+      "uz": "lift",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit review: my home",
+      "example_en": "There is a lift.",
+      "example_uz": "Lift bor.",
+      "collocations": "a lift",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A visitor asks about a family's home.",
+    "context_uz": "Mehmon oilaning uyi haqida so'ramoqda.",
+    "speakers": [
+      {
+        "name": "Visitor",
+        "role": "visitor"
+      },
+      {
+        "name": "Hana",
+        "role": "host"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Visitor",
+        "en": "Hana, tell me about your home.",
+        "uz": "Hana, uyingiz haqida ayting."
+      },
+      {
+        "line": 2,
+        "speaker": "Hana",
+        "en": "I live in a flat near the park. It's small but bright.",
+        "uz": "Men park yaqinidagi kvartirada yashayman. U kichik, lekin yorug'."
+      },
+      {
+        "line": 3,
+        "speaker": "Visitor",
+        "en": "How many rooms are there?",
+        "uz": "Nechta xona bor?"
+      },
+      {
+        "line": 4,
+        "speaker": "Hana",
+        "en": "There are three rooms and a kitchen.",
+        "uz": "Uchta xona va oshxona bor."
+      },
+      {
+        "line": 5,
+        "speaker": "Visitor",
+        "en": "What's in the living room?",
+        "uz": "Mehmonxonada nima bor?"
+      },
+      {
+        "line": 6,
+        "speaker": "Hana",
+        "en": "There is a sofa and there are two chairs.",
+        "uz": "Divan va ikkita stul bor."
+      },
+      {
+        "line": 7,
+        "speaker": "Visitor",
+        "en": "Is there a garden?",
+        "uz": "Bog' bormi?"
+      },
+      {
+        "line": 8,
+        "speaker": "Hana",
+        "en": "No, there isn't, but there is a lift.",
+        "uz": "Yo'q, lekin lift bor."
+      }
+    ],
+    "key_expressions": [
+      "Tell me about your home.",
+      "There are three rooms.",
+      "Is there a garden?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Where does Hana live?",
+        "answer": "In a flat near the park."
+      },
+      {
+        "q": "How many rooms are there?",
+        "answer": "Three rooms and a kitchen."
+      },
+      {
+        "q": "Is there a garden?",
+        "answer": "No, there isn't."
+      }
+    ],
+    "shadowing_task": "Say a full description of your home."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G056",
+      "pattern": "Review: there is / there are, prepositions, adjectives, this/these.",
+      "explanation_uz": "Takrorlash: Birlik - There is a sofa. Ko'plik - There are two chairs. Savol - Is there ...? / Are there any ...? Joylashuv: in, on, under, next to, behind, between, in front of. Sifat: a small bright flat. Ko'rsatish: this/that/these/those. Soni: How many rooms are there? Narx: How much is the rent?",
+      "forms": {
+        "positive": "There is a sofa.",
+        "negative": "There aren't any chairs.",
+        "question": "Is there a garden?"
+      },
+      "examples": [
+        {
+          "en": "There is a sofa in the room.",
+          "uz": "Xonada divan bor."
+        },
+        {
+          "en": "There aren't any chairs.",
+          "uz": "Stullar yo'q."
+        },
+        {
+          "en": "Is there a lift?",
+          "uz": "Lift bormi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "There is two chairs.",
+          "correct": "There are two chairs.",
+          "note_uz": "Ko'plik - are."
+        },
+        {
+          "incorrect": "It is a flat small.",
+          "correct": "It is a small flat.",
+          "note_uz": "Sifat otdan oldin."
+        },
+        {
+          "incorrect": "Where are the bag?",
+          "correct": "Where is the bag?",
+          "note_uz": "birlik - is."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Say: 2 chairs",
+          "answer": "There are two chairs."
+        },
+        {
+          "prompt": "Ask: garden",
+          "answer": "Is there a garden?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Hana: I live in a flat. There are three rooms. There is a big window in the living room. There is a sofa under the window. There aren't any chairs in the bedroom. The flat is near a park and there is a small shop on the corner.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U07_L08_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "How many rooms are there?",
+        "options": [
+          "four",
+          "three",
+          "five",
+          "two"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Uchta."
+      },
+      {
+        "q": "Where is the sofa?",
+        "options": [
+          "next to the door",
+          "on the table",
+          "under the window",
+          "in the kitchen"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Deraza tagida."
+      },
+      {
+        "q": "What is on the corner?",
+        "options": [
+          "a park",
+          "a bank",
+          "a school",
+          "a small shop"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Kichik do'kon."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "window",
+        "uz": "deraza"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "There is a sofa.",
+      "There are three rooms.",
+      "Is there a garden?",
+      "It's next to the park.",
+      "How much is the rent?"
+    ],
+    "pronunciation_focus": "Takrorlash: 'bedroom' - BED-ruum; 'furniture' - FE-ni-che; 'comfortable' - KAMF-te-bl.",
+    "question_answer": [
+      {
+        "q": "Is there a garden?",
+        "model_answer": "No, there isn't."
+      },
+      {
+        "q": "How many rooms are there?",
+        "model_answer": "There are three."
+      }
+    ],
+    "sentence_construction": [
+      "Describe your whole home aloud.",
+      "Ask 5 questions about a home."
+    ],
+    "short_monologue": "Write a paragraph about your home (8 sentences).",
+    "ai_tutor_conversation": "The AI tutor is a visitor. Describe your home and answer its questions."
+  },
+  "reading": {
+    "title": "Hana's Home",
+    "text_en": "Hana lives in a small flat near a park. There are three rooms and a kitchen. The living room is bright and there is a comfortable sofa under the window. There aren't any chairs in the bedroom, but there is a big wardrobe. There is a lift in the building. The street is quiet. Hana loves her home.",
+    "text_uz": "Hana park yaqinidagi kichik kvartirada yashaydi. Uchta xona va oshxona bor. Mehmonxona yorug' va deraza tagida qulay divan bor. Yotoqxonada stul yo'q, lekin katta shkaf bor. Binoda lift bor. Ko'cha tinch. Hana uyini yaxshi ko'radi.",
+    "key_vocabulary": [
+      "near",
+      "bright",
+      "loves"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Hana's flat."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Where is the sofa?",
+        "answer": "Under the window."
+      },
+      {
+        "q": "Is the street noisy?",
+        "answer": "No, it's quiet."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Does Hana like her home?",
+        "answer": "Yes, she does."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U07_L08_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Uyingiz haqida 8 ta gapdan iborat abzas yozing.",
+    "model_answer": "I live in a small flat. There are three rooms. There is a sofa in the living room. There are two chairs. There isn't a garden. The park is near my flat. The street is quiet. I like my home.",
+    "assessment_criteria": [
+      "Uses there is/are",
+      "Uses prepositions",
+      "Uses adjectives"
+    ],
+    "common_mistakes": [
+      "There is two",
+      "a flat small"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U07_L08_MC1",
+        "q": "There ___ three rooms.",
+        "options": [
+          "is",
+          "are",
+          "be",
+          "am"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "ko'plik - are."
+      },
+      {
+        "id": "A1_U07_L08_MC2",
+        "q": "___ there a garden?",
+        "options": [
+          "Does",
+          "Are",
+          "Is",
+          "Do"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Is there?"
+      },
+      {
+        "id": "A1_U07_L08_MC3",
+        "q": "The cat is ___ the table.",
+        "options": [
+          "in front",
+          "between of",
+          "next",
+          "under"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "stol tagida."
+      },
+      {
+        "id": "A1_U07_L08_MC4",
+        "q": "It's a ___ flat.",
+        "options": [
+          "bright",
+          "brightly",
+          "a bright",
+          "brights"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "sifat + ot."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U07_L08_FB1",
+        "sentence": "There ____ a sofa.",
+        "answer": "is",
+        "explanation_uz": "birlik - is."
+      },
+      {
+        "id": "A1_U07_L08_FB2",
+        "sentence": "There ____ two chairs.",
+        "answer": "are",
+        "explanation_uz": "ko'plik - are."
+      },
+      {
+        "id": "A1_U07_L08_FB3",
+        "sentence": "The lamp is ____ the sofa. (yonida)",
+        "answer": "next to",
+        "explanation_uz": "yonida - next to."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U07_L08_SB1",
+        "words": [
+          "is",
+          "There",
+          "a",
+          "garden",
+          "."
+        ],
+        "answer": "There is a garden.",
+        "explanation_uz": "There is + a + ot."
+      },
+      {
+        "id": "A1_U07_L08_SB2",
+        "words": [
+          "rooms",
+          "How",
+          "many",
+          "are",
+          "there",
+          "?"
+        ],
+        "answer": "How many rooms are there?",
+        "explanation_uz": "How many + ot + are there?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U07_L08_TR1",
+        "direction": "en-uz",
+        "source": "There are three rooms and a kitchen.",
+        "answer": "Uchta xona va oshxona bor."
+      },
+      {
+        "id": "A1_U07_L08_TR2",
+        "direction": "uz-en",
+        "source": "Bog' bormi?",
+        "answer": "Is there a garden?"
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U07_L08_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va uy tavsifini yozing."
+    },
+    "speaking_task": {
+      "id": "A1_U07_L08_ST1",
+      "instruction_uz": "Uyingiz haqida to'liq ayting."
+    },
+    "writing_task": {
+      "id": "A1_U07_L08_WT1",
+      "instruction_uz": "Uyni tasvirlang.",
+      "model_answer": "I live in a small flat. There are three rooms. There is a sofa in the living room. There isn't a garden."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U07_L08_RP1",
+      "scenario": "Describe your home",
+      "ai_role": "Visitor",
+      "learner_role": "You",
+      "goal": "Say 8 sentences about your home",
+      "useful_expressions": [
+        "There is ...",
+        "There are ...",
+        "It's near ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "8 sentences",
+        "Correct grammar"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U07_L08_RP2",
+      "scenario": "Rent a flat",
+      "ai_role": "Landlord",
+      "learner_role": "You",
+      "goal": "Ask 5 questions about a flat",
+      "useful_expressions": [
+        "How many rooms ...?",
+        "How much is the rent?",
+        "Is there a lift?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 questions",
+        "Polite"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "bedroom",
+      "kitchen",
+      "sofa",
+      "garden",
+      "rent",
+      "near",
+      "quiet",
+      "furniture",
+      "under",
+      "lift"
+    ],
+    "main_grammar": "Unit review: there is / are, predloglar, sifatlar, this/these, How many / much.",
+    "useful_expressions": [
+      "There is ...",
+      "There are ...",
+      "Is there ...?"
+    ],
+    "checklist": [
+      "I can describe my home",
+      "I can say where things are",
+      "I can ask about a flat"
+    ]
+  },
+  "homework": [
+    "Review all Unit 7 words.",
+    "Write a paragraph about your dream home.",
+    "Describe a home to a friend in English."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-05"
+  },
+  "content_version": "0.1.0"
+}

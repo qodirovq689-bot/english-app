@@ -1,0 +1,720 @@
+{
+  "lesson_id": "A1_U18_L03",
+  "level": "A1",
+  "unit_id": "A1_U18",
+  "lesson_number": 3,
+  "title_en": "What's the Matter?",
+  "title_uz": "Nima bo'ldi?",
+  "duration_minutes": 12,
+  "topic": "At the doctor's",
+  "learning_objectives": [
+    {
+      "en": "Have a simple conversation with a doctor",
+      "uz": "Shifokor bilan oddiy suhbat o'tkazish"
+    },
+    {
+      "en": "Answer doctor's questions",
+      "uz": "Shifokor savollariga javob berish"
+    },
+    {
+      "en": "Understand simple instructions",
+      "uz": "Oddiy ko'rsatmalarni tushunish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U18_L02"
+  ],
+  "communication_outcome": "You can describe your problem to a doctor.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U18_L03_V01",
+      "en": "doctor",
+      "ipa": "/ˈdɒktə/",
+      "pronunciation_uz": "dokte",
+      "uz": "shifokor",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "At the doctor's",
+      "example_en": "I see a doctor.",
+      "example_uz": "Men shifokorga boraman.",
+      "collocations": "see a doctor",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L03_V02",
+      "en": "appointment",
+      "ipa": "/əˈpɔɪntmənt/",
+      "pronunciation_uz": "epoyntment",
+      "uz": "qabul vaqti",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "At the doctor's",
+      "example_en": "I have an appointment.",
+      "example_uz": "Mening qabulga yozilganim bor.",
+      "collocations": "make an appointment",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L03_V03",
+      "en": "examine",
+      "ipa": "/ɪɡˈzæmɪn/",
+      "pronunciation_uz": "igzemin",
+      "uz": "tekshirmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "At the doctor's",
+      "example_en": "The doctor examines me.",
+      "example_uz": "Shifokor meni tekshiradi.",
+      "collocations": "examine a patient",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L03_V04",
+      "en": "temperature",
+      "ipa": "/ˈtemprətʃə/",
+      "pronunciation_uz": "temprecha",
+      "uz": "harorat",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "At the doctor's",
+      "example_en": "Take your temperature.",
+      "example_uz": "Haroratingizni o'lchang.",
+      "collocations": "a high temperature",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L03_V05",
+      "en": "prescription",
+      "ipa": "/prɪˈskrɪpʃn/",
+      "pronunciation_uz": "priskripshn",
+      "uz": "retsept",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "At the doctor's",
+      "example_en": "Here is your prescription.",
+      "example_uz": "Mana retseptingiz.",
+      "collocations": "get a prescription",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L03_V06",
+      "en": "medicine",
+      "ipa": "/ˈmedsn/",
+      "pronunciation_uz": "medsn",
+      "uz": "dori",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "At the doctor's",
+      "example_en": "Take this medicine.",
+      "example_uz": "Bu dorini iching.",
+      "collocations": "take medicine",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L03_V07",
+      "en": "symptom",
+      "ipa": "/ˈsɪmptəm/",
+      "pronunciation_uz": "simptem",
+      "uz": "belgi",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "At the doctor's",
+      "example_en": "What are your symptoms?",
+      "example_uz": "Belgilaringiz qanday?",
+      "collocations": "a symptom",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L03_V08",
+      "en": "sit down",
+      "ipa": "/sɪt daʊn/",
+      "pronunciation_uz": "sit daun",
+      "uz": "o'tiring",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "At the doctor's",
+      "example_en": "Please sit down.",
+      "example_uz": "Iltimos, o'tiring.",
+      "collocations": "sit down",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L03_V09",
+      "en": "how long",
+      "ipa": "/haʊ lɒŋ/",
+      "pronunciation_uz": "xau long",
+      "uz": "qancha vaqt",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "At the doctor's",
+      "example_en": "How long do you have it?",
+      "example_uz": "Qancha vaqtdan beri bor?",
+      "collocations": "how long",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U18_L03_V10",
+      "en": "since",
+      "ipa": "/sɪns/",
+      "pronunciation_uz": "sins",
+      "uz": "...dan beri",
+      "part_of_speech": "preposition",
+      "level": "A1",
+      "topic": "At the doctor's",
+      "example_en": "I have a cough since Monday.",
+      "example_uz": "Dushanbadan beri yo'talim bor.",
+      "collocations": "since Monday",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A patient visits a doctor.",
+    "context_uz": "Bemor shifokorga bormoqda.",
+    "speakers": [
+      {
+        "name": "Doctor",
+        "role": "doctor"
+      },
+      {
+        "name": "Patient",
+        "role": "patient"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Doctor",
+        "en": "Good morning. Please sit down. What's the matter?",
+        "uz": "Xayrli tong. Iltimos, o'tiring. Nima bo'ldi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Patient",
+        "en": "I have a headache and a sore throat.",
+        "uz": "Boshim og'riyapti va tomog'im og'riyapti."
+      },
+      {
+        "line": 3,
+        "speaker": "Doctor",
+        "en": "How long do you have them?",
+        "uz": "Qancha vaqtdan beri?"
+      },
+      {
+        "line": 4,
+        "speaker": "Patient",
+        "en": "Since Monday. I also have a cough.",
+        "uz": "Dushanbadan beri. Yo'talim ham bor."
+      },
+      {
+        "line": 5,
+        "speaker": "Doctor",
+        "en": "Let me take your temperature. You have a slight fever.",
+        "uz": "Haroratingizni o'lchay. Sizda biroz isitma bor."
+      },
+      {
+        "line": 6,
+        "speaker": "Doctor",
+        "en": "Take this medicine twice a day and rest.",
+        "uz": "Bu dorini kuniga ikki marta iching va dam oling."
+      }
+    ],
+    "key_expressions": [
+      "What's the matter?",
+      "How long do you have them?",
+      "Take this medicine twice a day."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is the patient's problem?",
+        "answer": "A headache and a sore throat."
+      },
+      {
+        "q": "Since when?",
+        "answer": "Since Monday."
+      },
+      {
+        "q": "What does the doctor say?",
+        "answer": "Take medicine twice a day and rest."
+      }
+    ],
+    "shadowing_task": "Say: I have a headache. I have it since Monday."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G139",
+      "pattern": "How long ...? since + day; Take + medicine; imperative advice. May I ...?",
+      "explanation_uz": "Shifokorda: What's the matter? How long do you have it? Since Monday (dushanbadan beri). Doktor ko'rsatmalari buyruq mayli bilan: Sit down. Take this medicine twice a day. Rest. Drink water. Bemor: I have a ...; My ... hurts. 'twice a day' - kuniga ikki marta; 'three times a day' - kuniga uch marta. 'a slight fever' - biroz isitma.",
+      "forms": {
+        "positive": "Take this medicine twice a day. Drink water.",
+        "negative": "Don't go to work.",
+        "question": "What's the matter? How long do you have it?"
+      },
+      "examples": [
+        {
+          "en": "Please sit down.",
+          "uz": "Iltimos, o'tiring."
+        },
+        {
+          "en": "Take this medicine.",
+          "uz": "Bu dorini iching."
+        },
+        {
+          "en": "Don't go to school.",
+          "uz": "Maktabga bormang."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I have it from Monday.",
+          "correct": "I have it since Monday.",
+          "note_uz": "since."
+        },
+        {
+          "incorrect": "You take medicine.",
+          "correct": "Take medicine.",
+          "note_uz": "buyruqda ega yo'q."
+        },
+        {
+          "incorrect": "Take three time a day.",
+          "correct": "Take it three times a day.",
+          "note_uz": "times."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "take / medicine / twice / day",
+          "answer": "Take medicine twice a day."
+        },
+        {
+          "prompt": "how long / you / have / it",
+          "answer": "How long do you have it?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Good afternoon. What's the matter? B: My stomach hurts. A: How long? B: Since last night. A: Don't eat heavy food. Drink water and take this medicine three times a day.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U18_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What hurts?",
+        "options": [
+          "Her leg",
+          "Her stomach",
+          "Her head",
+          "Her back"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "her stomach."
+      },
+      {
+        "q": "Since when?",
+        "options": [
+          "This morning",
+          "Monday",
+          "Last night",
+          "Last week"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "last night."
+      },
+      {
+        "q": "How often take medicine?",
+        "options": [
+          "Once a day",
+          "Twice a day",
+          "Never",
+          "Three times a day"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "three times a day."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "heavy food",
+        "uz": "og'ir ovqat"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "What's the matter?",
+      "How long?",
+      "Since Monday.",
+      "Take this medicine.",
+      "Drink water."
+    ],
+    "pronunciation_focus": "'appointment' - e-POYNT-ment. 'prescription' - pri-SKRIP-shn. 'medicine' - MED-sn.",
+    "question_answer": [
+      {
+        "q": "What's the matter?",
+        "model_answer": "I have a headache."
+      },
+      {
+        "q": "How long?",
+        "model_answer": "Since yesterday."
+      }
+    ],
+    "sentence_construction": [
+      "Role-play a doctor visit.",
+      "Say 5 doctor's instructions."
+    ],
+    "short_monologue": "Role-play: you are a patient, then the doctor (10 lines).",
+    "ai_tutor_conversation": "The AI tutor is the doctor. Describe your problem and listen to advice."
+  },
+  "reading": {
+    "title": "Seeing the Doctor",
+    "text_en": "Sevara has a bad cough and a fever. She makes an appointment with the doctor. The doctor examines her and takes her temperature. He says, 'You have a cold. Take this medicine three times a day and stay at home. Drink hot tea.' Sevara thanks him and goes home.",
+    "text_uz": "Sevaraning qattiq yo'tali va isitmasi bor. U shifokorga qabulga yoziladi. Shifokor uni tekshiradi va haroratini o'lchaydi. U aytadi: 'Siz shamollagansiz. Bu dorini kuniga uch marta iching va uyda qoling. Issiq choy iching.' Sevara minnatdorchilik bildiradi va uyga ketadi.",
+    "key_vocabulary": [
+      "examines",
+      "thanks",
+      "bad cough"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A visit to the doctor."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does Sevara have?",
+        "answer": "A cough and a fever."
+      },
+      {
+        "q": "How often take the medicine?",
+        "answer": "Three times a day."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What should she drink?",
+        "answer": "Hot tea."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U18_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Shifokorga borish haqida 8 qatorli dialog yozing.",
+    "model_answer": "Doctor: What's the matter? Patient: I have a headache. Doctor: How long? Patient: Since Monday. Doctor: Take this medicine twice a day. Patient: Thank you. Doctor: Rest and drink water.",
+    "assessment_criteria": [
+      "Uses doctor phrases",
+      "Dialogue is clear"
+    ],
+    "common_mistakes": [
+      "from Monday",
+      "three time"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U18_L03_MC1",
+        "q": "I have it ___ Monday.",
+        "options": [
+          "from",
+          "since",
+          "for to",
+          "at"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "since Monday."
+      },
+      {
+        "id": "A1_U18_L03_MC2",
+        "q": "___ this medicine.",
+        "options": [
+          "Takes",
+          "Taking",
+          "Take",
+          "To take"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Take."
+      },
+      {
+        "id": "A1_U18_L03_MC3",
+        "q": "Take it ___ times a day.",
+        "options": [
+          "thirty",
+          "3rd",
+          "third",
+          "three"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "three times."
+      },
+      {
+        "id": "A1_U18_L03_MC4",
+        "q": "What's the ___?",
+        "options": [
+          "matter",
+          "wrong is",
+          "trouble",
+          "problem is"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "What's the matter?"
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U18_L03_FB1",
+        "sentence": "I have it ____ Monday.",
+        "answer": "since",
+        "explanation_uz": "since."
+      },
+      {
+        "id": "A1_U18_L03_FB2",
+        "sentence": "____ this medicine.",
+        "answer": "Take",
+        "explanation_uz": "Take."
+      },
+      {
+        "id": "A1_U18_L03_FB3",
+        "sentence": "How ____ do you have it?",
+        "answer": "long",
+        "explanation_uz": "How long."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U18_L03_SB1",
+        "words": [
+          "Take",
+          "this",
+          "medicine",
+          "."
+        ],
+        "answer": "Take this medicine.",
+        "explanation_uz": "Take + ot."
+      },
+      {
+        "id": "A1_U18_L03_SB2",
+        "words": [
+          "How",
+          "long",
+          "do",
+          "you",
+          "have",
+          "it",
+          "?"
+        ],
+        "answer": "How long do you have it?",
+        "explanation_uz": "How long ...?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U18_L03_TR1",
+        "direction": "en-uz",
+        "source": "Please sit down.",
+        "answer": "Iltimos, o'tiring."
+      },
+      {
+        "id": "A1_U18_L03_TR2",
+        "direction": "uz-en",
+        "source": "Bu dorini iching.",
+        "answer": "Take this medicine."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U18_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va shifokor ko'rsatmalarini toping."
+    },
+    "speaking_task": {
+      "id": "A1_U18_L03_ST1",
+      "instruction_uz": "Shifokorga muammoingizni ayting."
+    },
+    "writing_task": {
+      "id": "A1_U18_L03_WT1",
+      "instruction_uz": "Shifokor suhbatini yozing.",
+      "model_answer": "Doctor: What's the matter? Patient: I have a headache."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U18_L03_RP1",
+      "scenario": "Doctor",
+      "ai_role": "Doctor",
+      "learner_role": "You",
+      "goal": "Describe your problem",
+      "useful_expressions": [
+        "I have a ...",
+        "Since ...",
+        "My ... hurts."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "said problem",
+        "said how long"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U18_L03_RP2",
+      "scenario": "Advice",
+      "ai_role": "Patient",
+      "learner_role": "You",
+      "goal": "Give advice as a doctor",
+      "useful_expressions": [
+        "Take ...",
+        "Drink ...",
+        "Don't ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "gave 3 pieces of advice",
+        "used imperative"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "doctor",
+      "appointment",
+      "examine",
+      "temperature",
+      "prescription",
+      "medicine",
+      "symptom",
+      "sit down",
+      "how long",
+      "since"
+    ],
+    "main_grammar": "What's the matter? How long? since + day. Take/Drink/Rest. Don't ...",
+    "useful_expressions": [
+      "What's the matter?",
+      "I have it since Monday.",
+      "Take this medicine twice a day."
+    ],
+    "checklist": [
+      "I can describe my problem",
+      "I understand doctor's advice",
+      "I use since correctly"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Role-play with a friend.",
+    "Write a doctor's dialogue."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

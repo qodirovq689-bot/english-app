@@ -1,0 +1,782 @@
+{
+  "lesson_id": "B2_U14_L04",
+  "level": "B2",
+  "unit_id": "B2_U14",
+  "lesson_number": 4,
+  "title_en": "Privacy in a Digital World",
+  "title_uz": "Raqamli dunyoda maxfiylik",
+  "duration_minutes": 12,
+  "topic": "technology vocabulary: privacy, surveillance, data and collocations",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: technology vocabulary: privacy, surveillance, data and collocations",
+      "uz": "Grammatikani qo'llash: technology vocabulary: privacy, surveillance, data and collocations"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B2 skills",
+      "uz": "B2 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B2_U14_L03"
+  ],
+  "communication_outcome": "You can talk and write about: technology vocabulary: privacy, surveillance, data and collocations.",
+  "vocabulary": [
+    {
+      "vocab_id": "B2_U14_L04_V01",
+      "en": "privacy",
+      "ipa": "/ˈprɪvəsi/",
+      "pronunciation_uz": "privesi",
+      "uz": "maxfiylik",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "technology vocabulary: privacy, surveillance, data and collocations",
+      "example_en": "Protect your privacy.",
+      "example_uz": "Maxfiyligingizni asrang.",
+      "collocations": "invade privacy",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U14_L04_V02",
+      "en": "surveillance",
+      "ipa": "/səˈveɪləns/",
+      "pronunciation_uz": "severlens",
+      "uz": "kuzatuv",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "technology vocabulary: privacy, surveillance, data and collocations",
+      "example_en": "Mass surveillance.",
+      "example_uz": "Ommaviy kuzatuv.",
+      "collocations": "under surveillance",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U14_L04_V03",
+      "en": "data breach",
+      "ipa": "/ˈdeɪtə briːtʃ/",
+      "pronunciation_uz": "deyte briich",
+      "uz": "ma'lumot sizib chiqishi",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "technology vocabulary: privacy, surveillance, data and collocations",
+      "example_en": "A major data breach.",
+      "example_uz": "Katta ma'lumot sizib chiqishi.",
+      "collocations": "suffer a data breach",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U14_L04_V04",
+      "en": "consent",
+      "ipa": "/kənˈsent/",
+      "pronunciation_uz": "kensent",
+      "uz": "rozilik",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "technology vocabulary: privacy, surveillance, data and collocations",
+      "example_en": "Give consent.",
+      "example_uz": "Rozilik bering.",
+      "collocations": "informed consent",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U14_L04_V05",
+      "en": "track",
+      "ipa": "/træk/",
+      "pronunciation_uz": "trek",
+      "uz": "kuzatib bormoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "technology vocabulary: privacy, surveillance, data and collocations",
+      "example_en": "Track users online.",
+      "example_uz": "Foydalanuvchilarni kuzating.",
+      "collocations": "track movements",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U14_L04_V06",
+      "en": "personal data",
+      "ipa": "/ˈpɜːsənl ˈdeɪtə/",
+      "pronunciation_uz": "pesenl deyte",
+      "uz": "shaxsiy ma'lumot",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "technology vocabulary: privacy, surveillance, data and collocations",
+      "example_en": "Protect personal data.",
+      "example_uz": "Shaxsiy ma'lumotni himoyalang.",
+      "collocations": "store personal data",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U14_L04_V07",
+      "en": "encrypt",
+      "ipa": "/ɪnˈkrɪpt/",
+      "pronunciation_uz": "inkript",
+      "uz": "shifrlamoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "technology vocabulary: privacy, surveillance, data and collocations",
+      "example_en": "Encrypt messages.",
+      "example_uz": "Xabarlarni shifrlang.",
+      "collocations": "fully encrypted",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U14_L04_V08",
+      "en": "threat",
+      "ipa": "/θret/",
+      "pronunciation_uz": "thret",
+      "uz": "tahdid",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "technology vocabulary: privacy, surveillance, data and collocations",
+      "example_en": "A serious threat.",
+      "example_uz": "Jiddiy tahdid.",
+      "collocations": "pose a threat",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U14_L04_V09",
+      "en": "risk",
+      "ipa": "/rɪsk/",
+      "pronunciation_uz": "risk",
+      "uz": "xavf",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "technology vocabulary: privacy, surveillance, data and collocations",
+      "example_en": "Run a risk.",
+      "example_uz": "Xavf ostiga oling.",
+      "collocations": "security risk",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U14_L04_V10",
+      "en": "hacker",
+      "ipa": "/ˈhækə/",
+      "pronunciation_uz": "hake",
+      "uz": "xaker",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "technology vocabulary: privacy, surveillance, data and collocations",
+      "example_en": "A skilled hacker.",
+      "example_uz": "Mohir xaker.",
+      "collocations": "ethical hacker",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U14_L04_V11",
+      "en": "regulate",
+      "ipa": "/ˈregjuleɪt/",
+      "pronunciation_uz": "regyuleyt",
+      "uz": "tartibga solmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "technology vocabulary: privacy, surveillance, data and collocations",
+      "example_en": "Regulate tech firms.",
+      "example_uz": "Texnologiya firmalarini tartibga soling.",
+      "collocations": "strictly regulated",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U14_L04_V12",
+      "en": "recognition",
+      "ipa": "/ˌrekəgˈnɪʃn/",
+      "pronunciation_uz": "rekegnishn",
+      "uz": "tanish",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "technology vocabulary: privacy, surveillance, data and collocations",
+      "example_en": "Facial recognition.",
+      "example_uz": "Yuzni tanish.",
+      "collocations": "voice recognition",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U14_L04_V13",
+      "en": "concern",
+      "ipa": "/kənˈsɜːn/",
+      "pronunciation_uz": "kensern",
+      "uz": "xavotir",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "technology vocabulary: privacy, surveillance, data and collocations",
+      "example_en": "Raise concerns.",
+      "example_uz": "Xavotir uyg'oting.",
+      "collocations": "growing concern",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U14_L04_V14",
+      "en": "safeguard",
+      "ipa": "/ˈseɪfgɑːd/",
+      "pronunciation_uz": "seyfgaad",
+      "uz": "himoya qilmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "technology vocabulary: privacy, surveillance, data and collocations",
+      "example_en": "Safeguard your data.",
+      "example_uz": "Ma'lumotingizni himoyalang.",
+      "collocations": "safeguard against",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two friends talk about online privacy.",
+    "context_uz": "Ikki do'st onlayn maxfiylik haqida gaplashadi.",
+    "speakers": [
+      {
+        "name": "Ivy",
+        "role": "friend"
+      },
+      {
+        "name": "Max",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Ivy",
+        "en": "Did you read about the data breach at that company?",
+        "uz": "Bu kompaniyadagi ma'lumot sizib chiqishi haqida o'qidingmi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Max",
+        "en": "Yes. It raises serious concerns about privacy.",
+        "uz": "Ha. Bu maxfiylik haqida jiddiy xavotir uyg'otadi."
+      },
+      {
+        "line": 3,
+        "speaker": "Ivy",
+        "en": "They collected personal data without proper consent.",
+        "uz": "Ular shaxsiy ma'lumotni to'g'ri rozilik olmay to'plashgan."
+      },
+      {
+        "line": 4,
+        "speaker": "Max",
+        "en": "Governments should regulate this more strictly.",
+        "uz": "Hukumatlar buni qattiqroq tartibga solishi kerak."
+      },
+      {
+        "line": 5,
+        "speaker": "Ivy",
+        "en": "But surveillance also helps to fight crime.",
+        "uz": "Lekin kuzatuv jinoyatga qarshi kurashga ham yordam beradi."
+      },
+      {
+        "line": 6,
+        "speaker": "Max",
+        "en": "True, so we need to strike a balance.",
+        "uz": "To'g'ri, shuning uchun muvozanat topishimiz kerak."
+      }
+    ],
+    "key_expressions": [
+      "Did you read about the data breach at that company?",
+      "They collected personal data without proper consent.",
+      "But surveillance also helps to fight crime."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What happened?",
+        "answer": "A data breach."
+      },
+      {
+        "q": "What was missing?",
+        "answer": "Consent."
+      },
+      {
+        "q": "What must we strike?",
+        "answer": "A balance."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B2_G460",
+      "pattern": "technology collocations: protect privacy, collect data, invade privacy, raise concerns, strike a balance",
+      "explanation_uz": "Texnologiya kollokatsiyalari: collect/store/share data; protect/invade privacy; breach security; raise concerns; track users; give consent; strike a balance between X and Y; Yetakchi fe'l + ot: run a risk, pose a threat, weigh the pros and cons. So'z birikmalari: data breach, privacy settings, online tracking, facial recognition, personal information.",
+      "forms": {
+        "positive": "Companies collect personal data.",
+        "negative": "They don't protect our privacy.",
+        "question": "Who has access to my data?"
+      },
+      "examples": [
+        {
+          "en": "Companies collect personal data.",
+          "uz": "Kompaniyalar shaxsiy ma'lumot to'playdi."
+        },
+        {
+          "en": "Cameras can invade our privacy.",
+          "uz": "Kameralar maxfiyligimizni buzishi mumkin."
+        },
+        {
+          "en": "We must strike a balance.",
+          "uz": "Muvozanat topishimiz kerak."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "They make a data.",
+          "correct": "They collect data.",
+          "note_uz": "collect."
+        },
+        {
+          "incorrect": "He invaded my private.",
+          "correct": "He invaded my privacy.",
+          "note_uz": "privacy."
+        },
+        {
+          "incorrect": "They stroke a balance.",
+          "correct": "They struck a balance.",
+          "note_uz": "strike-struck."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "collect / companies / personal / data",
+          "answer": "companies collect personal data"
+        },
+        {
+          "prompt": "a / strike / must / we / balance",
+          "answer": "we must strike a balance"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Yes. It raises serious concerns about privacy. Governments should regulate this more strictly. True, so we need to strike a balance.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B2_audio_p04_b.zip",
+      "file": "B2_U14_L04_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What raised concerns?",
+        "options": [
+          "A match",
+          "A data breach",
+          "A party",
+          "A storm"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "breach."
+      },
+      {
+        "q": "What should governments do?",
+        "options": [
+          "Sell it",
+          "Hide it",
+          "Regulate more",
+          "Ignore it"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "regulate."
+      },
+      {
+        "q": "Surveillance helps to?",
+        "options": [
+          "Sing songs",
+          "Cook food",
+          "Grow trees",
+          "Fight crime"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "crime."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Companies collect personal data.",
+        "uz": "Kompaniyalar shaxsiy ma'lumot to'playdi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Did you read about the data breach at that company?",
+      "Companies collect ...",
+      "It raises concerns about ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What happened?",
+        "model_answer": "A data breach."
+      },
+      {
+        "q": "What was missing?",
+        "model_answer": "Consent."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: discuss privacy using correct collocations"
+  },
+  "reading": {
+    "title": "Who Owns Your Data?",
+    "text_en": "Every time we use an app, we leave a trail of personal data. Companies collect it, store it and often share it, sometimes without clear consent. This practice raises serious concerns about privacy and security, especially after major data breaches. Supporters of surveillance argue that tracking and facial recognition help to fight crime. Critics reply that they pose a threat to individual freedom. Most experts agree that governments must regulate the technology and that users should safeguard their own data. Some people are therefore choosing to read privacy settings more carefully and to delete accounts they no longer use. In the end, the debate is about finding a sensible balance between convenience and personal control.",
+    "text_uz": "Ilovadan har safar foydalanganimizda shaxsiy ma'lumot izini qoldiramiz. Kompaniyalar uni to'playdi, saqlaydi va ko'pincha, ba'zan aniq rozilik olmay, ulashadi. Bu amaliyot, ayniqsa yirik ma'lumot sizib chiqishlaridan keyin, maxfiylik va xavfsizlik haqida jiddiy xavotir uyg'otadi. Kuzatuv tarafdorlari tracking va yuzni tanish jinoyatga qarshi kurashga yordam beradi deydi. Tanqidchilar esa ular shaxs erkinligiga tahdid solishini aytadi. Ko'p mutaxassislar hukumatlar texnologiyani tartibga solishi va foydalanuvchilar o'z ma'lumotini himoya qilishi kerakligiga rozi. Shuning uchun ba'zilar maxfiylik sozlamalarini diqqatliroq o'qib, endi foydalanmaydigan hisoblarini o'chirishni tanlamoqda. Oxir-oqibat, bahs qulaylik va shaxsiy nazorat o'rtasida oqilona muvozanat topish haqida.",
+    "key_vocabulary": [
+      "consent",
+      "threat",
+      "safeguard"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Digital privacy."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What do we leave?",
+        "answer": "A trail of personal data."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What must governments do?",
+        "answer": "Regulate the technology."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B2_reading_v2_p05.zip",
+      "file": "B2_U14_L04_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 5 sentences about privacy and technology using collocations.",
+    "model_answer": "Companies collect personal data. Hackers pose a threat. We must protect our privacy. Governments should regulate tech firms. We need to strike a balance.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "They make a data.",
+      "He invaded my private."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B2_U14_L04_MC1",
+        "q": "Companies ___ personal data.",
+        "options": [
+          "make",
+          "collect",
+          "do",
+          "take"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "collect."
+      },
+      {
+        "id": "B2_U14_L04_MC2",
+        "q": "Hackers ___ a threat.",
+        "options": [
+          "make",
+          "give",
+          "pose",
+          "do"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "pose."
+      },
+      {
+        "id": "B2_U14_L04_MC3",
+        "q": "We must ___ a balance.",
+        "options": [
+          "hit",
+          "push",
+          "make",
+          "strike"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "strike."
+      },
+      {
+        "id": "B2_U14_L04_MC4",
+        "q": "This ___ concerns.",
+        "options": [
+          "raises",
+          "does",
+          "holds",
+          "lifts"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "raises."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B2_U14_L04_FB1",
+        "sentence": "They ____ personal data.",
+        "answer": "collect",
+        "explanation_uz": "collect."
+      },
+      {
+        "id": "B2_U14_L04_FB2",
+        "sentence": "It ____ serious concerns.",
+        "answer": "raises",
+        "explanation_uz": "raises."
+      },
+      {
+        "id": "B2_U14_L04_FB3",
+        "sentence": "We must ____ a balance.",
+        "answer": "strike",
+        "explanation_uz": "strike."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B2_U14_L04_SB1",
+        "words": [
+          "Companies",
+          "collect",
+          "personal",
+          "data",
+          "."
+        ],
+        "answer": "Companies collect personal data.",
+        "explanation_uz": "collect data"
+      },
+      {
+        "id": "B2_U14_L04_SB2",
+        "words": [
+          "We",
+          "must",
+          "strike",
+          "a",
+          "balance",
+          "."
+        ],
+        "answer": "We must strike a balance.",
+        "explanation_uz": "strike a balance"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B2_U14_L04_TR1",
+        "direction": "en-uz",
+        "source": "Companies collect personal data.",
+        "answer": "Kompaniyalar shaxsiy ma'lumot to'playdi."
+      },
+      {
+        "id": "B2_U14_L04_TR2",
+        "direction": "uz-en",
+        "source": "Hukumatlar buni tartibga solishi kerak.",
+        "answer": "Governments should regulate this."
+      }
+    ],
+    "listening_task": {
+      "id": "B2_U14_L04_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B2_U14_L04_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B2_U14_L04_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Companies collect personal data."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B2_U14_L04_RP1",
+      "scenario": "Cafe",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Talk about privacy",
+      "useful_expressions": [
+        "collect data",
+        "raise concerns",
+        "strike a balance"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "collocations"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B2_U14_L04_RP2",
+      "scenario": "Debate",
+      "ai_role": "Speaker",
+      "learner_role": "You",
+      "goal": "Argue about surveillance",
+      "useful_expressions": [
+        "pose a threat",
+        "safeguard",
+        "regulate"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "balanced"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "privacy",
+      "surveillance",
+      "data breach",
+      "consent",
+      "track",
+      "personal data",
+      "encrypt",
+      "threat",
+      "risk",
+      "hacker",
+      "regulate",
+      "recognition",
+      "concern",
+      "safeguard"
+    ],
+    "main_grammar": "technology and privacy collocations.",
+    "useful_expressions": [
+      "Companies collect ...",
+      "It raises concerns about ...",
+      "We must strike a balance between ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

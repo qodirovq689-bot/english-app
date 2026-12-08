@@ -1,0 +1,748 @@
+{
+  "lesson_id": "A2_U11_L02",
+  "level": "A2",
+  "unit_id": "A2_U11",
+  "lesson_number": 2,
+  "title_en": "What Did You Study?",
+  "title_uz": "Nimani o'qidingiz?",
+  "duration_minutes": 12,
+  "topic": "Past Simple Wh- questions",
+  "learning_objectives": [
+    {
+      "en": "Review and use: past simple wh- questions",
+      "uz": "Takrorlash va qo'llash: past simple wh- questions"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your A1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "A2_U11_L01"
+  ],
+  "communication_outcome": "You can handle a real-life situation: past simple wh- questions.",
+  "vocabulary": [
+    {
+      "vocab_id": "A2_U11_L02_V01",
+      "en": "university",
+      "ipa": "/ˌjuːnɪˈvɜːsəti/",
+      "pronunciation_uz": "yuniversiti",
+      "uz": "universitet",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Past Simple Wh- questions",
+      "example_en": "I went to university.",
+      "example_uz": "Universitetda o'qidim.",
+      "collocations": "at university",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U11_L02_V02",
+      "en": "degree",
+      "ipa": "/dɪˈgriː/",
+      "pronunciation_uz": "digrii",
+      "uz": "daraja, diplom",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Past Simple Wh- questions",
+      "example_en": "I have a degree in law.",
+      "example_uz": "Huquqshunoslik bo'yicha diplomim bor.",
+      "collocations": "a degree in",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U11_L02_V03",
+      "en": "course",
+      "ipa": "/kɔːs/",
+      "pronunciation_uz": "koos",
+      "uz": "kurs",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Past Simple Wh- questions",
+      "example_en": "I took a course.",
+      "example_uz": "Kursda o'qidim.",
+      "collocations": "a language course",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U11_L02_V04",
+      "en": "choose",
+      "ipa": "/tʃuːz/",
+      "pronunciation_uz": "chuuz",
+      "uz": "tanlamoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Past Simple Wh- questions",
+      "example_en": "Why did you choose it?",
+      "example_uz": "Nega uni tanladingiz?",
+      "collocations": "choose a subject",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U11_L02_V05",
+      "en": "graduate",
+      "ipa": "/ˈgrædʒueɪt/",
+      "pronunciation_uz": "grejueyt",
+      "uz": "bitirmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Past Simple Wh- questions",
+      "example_en": "I graduated in 2020.",
+      "example_uz": "2020-yilda bitirdim.",
+      "collocations": "graduate from",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U11_L02_V06",
+      "en": "finish",
+      "ipa": "/ˈfɪnɪʃ/",
+      "pronunciation_uz": "finish",
+      "uz": "tugatmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Past Simple Wh- questions",
+      "example_en": "When did you finish?",
+      "example_uz": "Qachon tugatdingiz?",
+      "collocations": "finish school",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U11_L02_V07",
+      "en": "lecture",
+      "ipa": "/ˈlektʃə/",
+      "pronunciation_uz": "lekche",
+      "uz": "ma'ruza",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Past Simple Wh- questions",
+      "example_en": "I went to a lecture.",
+      "example_uz": "Ma'ruzaga bordim.",
+      "collocations": "a long lecture",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U11_L02_V08",
+      "en": "student",
+      "ipa": "/ˈstjuːdnt/",
+      "pronunciation_uz": "styudnt",
+      "uz": "talaba",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Past Simple Wh- questions",
+      "example_en": "I was a student.",
+      "example_uz": "Men talaba edim.",
+      "collocations": "a university student",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U11_L02_V09",
+      "en": "law",
+      "ipa": "/lɔː/",
+      "pronunciation_uz": "loo",
+      "uz": "huquq",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Past Simple Wh- questions",
+      "example_en": "She studied law.",
+      "example_uz": "U huquq o'qidi.",
+      "collocations": "law school",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U11_L02_V10",
+      "en": "medicine",
+      "ipa": "/ˈmedsn/",
+      "pronunciation_uz": "medsn",
+      "uz": "tibbiyot",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Past Simple Wh- questions",
+      "example_en": "He studied medicine.",
+      "example_uz": "U tibbiyot o'qidi.",
+      "collocations": "study medicine",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U11_L02_V11",
+      "en": "engineering",
+      "ipa": "/ˌendʒɪˈnɪərɪŋ/",
+      "pronunciation_uz": "endjiniering",
+      "uz": "muhandislik",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Past Simple Wh- questions",
+      "example_en": "I studied engineering.",
+      "example_uz": "Muhandislik o'qidim.",
+      "collocations": "an engineering degree",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U11_L02_V12",
+      "en": "campus",
+      "ipa": "/ˈkæmpəs/",
+      "pronunciation_uz": "kempes",
+      "uz": "kampus",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Past Simple Wh- questions",
+      "example_en": "The campus was big.",
+      "example_uz": "Kampus katta edi.",
+      "collocations": "on campus",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A recruiter asks a candidate about education.",
+    "context_uz": "Rekruter nomzoddan ta'limi haqida so'raydi.",
+    "speakers": [
+      {
+        "name": "Recruiter",
+        "role": "interviewer"
+      },
+      {
+        "name": "Dilya",
+        "role": "candidate"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Recruiter",
+        "en": "What did you study at university, Dilya?",
+        "uz": "Universitetda nimani o'qidingiz, Dilya?"
+      },
+      {
+        "line": 2,
+        "speaker": "Dilya",
+        "en": "I studied engineering. I graduated in 2021.",
+        "uz": "Muhandislik o'qidim. 2021-yilda bitirdim."
+      },
+      {
+        "line": 3,
+        "speaker": "Recruiter",
+        "en": "Why did you choose engineering?",
+        "uz": "Nega muhandislikni tanladingiz?"
+      },
+      {
+        "line": 4,
+        "speaker": "Dilya",
+        "en": "I always liked maths and building things.",
+        "uz": "Doim matematika va narsalar qurishni yoqtirardim."
+      },
+      {
+        "line": 5,
+        "speaker": "Recruiter",
+        "en": "Where did you study, and who taught you?",
+        "uz": "Qayerda o'qidingiz va sizga kim dars berdi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Dilya",
+        "en": "I went to Tashkent Technical University. A professor taught me design.",
+        "uz": "Toshkent texnika universitetida o'qidim. Bir professor menga dizayn o'rgatdi."
+      }
+    ],
+    "key_expressions": [
+      "What did you study?",
+      "Why did you choose it?",
+      "I graduated in 2021."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What did Dilya study?",
+        "answer": "Engineering."
+      },
+      {
+        "q": "When did she graduate?",
+        "answer": "In 2021."
+      },
+      {
+        "q": "Where did she study?",
+        "answer": "Tashkent Technical University."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A2_G082",
+      "pattern": "Wh- + did + subject + base verb: What did you study? Where did you go? When did you finish?",
+      "explanation_uz": "Wh- savollar: What did you study? Where did you go to school? When did you finish? Why did you choose it? How did you get there? Who did you meet? Tuzilma: savol so'zi + did + ega + asosiy fe'l. Who ega bo'lsa did kerak emas: Who taught you? (Kim o'rgatdi?).",
+      "forms": {
+        "positive": "I studied law at university.",
+        "negative": "I didn't study medicine.",
+        "question": "What did you study? Where did you go? Why did you choose it?"
+      },
+      "examples": [
+        {
+          "en": "What did you study?",
+          "uz": "Nimani o'qidingiz?"
+        },
+        {
+          "en": "Where did you go to university?",
+          "uz": "Universitetda qayerda o'qidingiz?"
+        },
+        {
+          "en": "Why did you choose it?",
+          "uz": "Nega uni tanladingiz?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "What you studied?",
+          "correct": "What did you study?",
+          "note_uz": "did + ega + fe'l."
+        },
+        {
+          "incorrect": "Where did you went?",
+          "correct": "Where did you go?",
+          "note_uz": "did dan keyin asosiy shakl."
+        },
+        {
+          "incorrect": "Who did teach you?",
+          "correct": "Who taught you?",
+          "note_uz": "Who ega bo'lsa did yo'q."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "study / what / you / did",
+          "answer": "What did you study?"
+        },
+        {
+          "prompt": "go / where / did / you",
+          "answer": "Where did you go?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Where did you go to university? B: In Samarkand. A: What did you study? B: Medicine. A: How long did you study? B: Six years. A: And what did you do after that? B: I worked in a hospital.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A2_audio_p03.zip",
+      "file": "A2_U11_L02_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "City?",
+        "options": [
+          "Namangan",
+          "Bukhara",
+          "Tashkent",
+          "Samarkand"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Samarkand."
+      },
+      {
+        "q": "Subject?",
+        "options": [
+          "Medicine",
+          "Art",
+          "Maths",
+          "Law"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "medicine."
+      },
+      {
+        "q": "Years?",
+        "options": [
+          "Three",
+          "Six",
+          "Four",
+          "Two"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "six."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "What did you study?",
+        "uz": "Nimani o'qidingiz?"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "What did you study at university, Dilya?",
+      "What did you study?",
+      "Where did you go?"
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What did Dilya study?",
+        "model_answer": "Engineering."
+      },
+      {
+        "q": "When did she graduate?",
+        "model_answer": "In 2021."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: ask and answer Wh- questions about education"
+  },
+  "reading": {
+    "title": "My University Years",
+    "text_en": "I studied economics at a big university. I chose it because I wanted a good job. I went to lectures every day and studied in the library. I made many friends on campus. I graduated three years ago and then found a job in a bank. My favourite subject was finance, and my teacher was very strict but fair. I worked hard before every exam and I never missed a lesson. Now I sometimes visit the university and remember those happy years.",
+    "text_uz": "Men katta universitetda iqtisodiyot o'qidim. Uni yaxshi ish xohlaganim uchun tanladim. Har kuni ma'ruzalarga bordim va kutubxonada o'qidim. Kampusda ko'p do'st orttirdim. Uch yil oldin bitirdim va bankda ish topdim. Eng yoqtirgan fanim moliya edi va o'qituvchim juda qattiqqo'l, lekin adolatli edi. Har bir imtihondan oldin qattiq tayyorlandim va birorta darsni qoldirmadim. Hozir ba'zan universitetga borib, o'sha baxtli yillarni eslayman.",
+    "key_vocabulary": [
+      "economics",
+      "wanted",
+      "found"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "University years."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What did he study?",
+        "answer": "Economics."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Where did he work after?",
+        "answer": "In a bank."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A2_reading_v2_p05.zip",
+      "file": "A2_U11_L02_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write about your education using Wh- questions as a guide (7 sentences).",
+    "model_answer": "I went to school in my city. I studied English and maths. I chose English because I like languages. I finished school in 2018. Then I went to college. I made many friends. I graduated last year.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "What you studied?",
+      "Where did you went?"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A2_U11_L02_MC1",
+        "q": "What ___ you study?",
+        "options": [
+          "are",
+          "were",
+          "do",
+          "did"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "did."
+      },
+      {
+        "id": "A2_U11_L02_MC2",
+        "q": "Where ___ you go?",
+        "options": [
+          "did",
+          "are",
+          "does",
+          "do"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "did."
+      },
+      {
+        "id": "A2_U11_L02_MC3",
+        "q": "Why did you ___ it?",
+        "options": [
+          "chosen",
+          "choose",
+          "choosing",
+          "chose"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "choose."
+      },
+      {
+        "id": "A2_U11_L02_MC4",
+        "q": "Who ___ you?",
+        "options": [
+          "teached",
+          "teach",
+          "taught",
+          "did teach"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "taught."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A2_U11_L02_FB1",
+        "sentence": "What ____ you study?",
+        "answer": "did",
+        "explanation_uz": "did."
+      },
+      {
+        "id": "A2_U11_L02_FB2",
+        "sentence": "Where did you ____?",
+        "answer": "go",
+        "explanation_uz": "go."
+      },
+      {
+        "id": "A2_U11_L02_FB3",
+        "sentence": "When ____ you finish?",
+        "answer": "did",
+        "explanation_uz": "did."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A2_U11_L02_SB1",
+        "words": [
+          "What",
+          "did",
+          "you",
+          "study",
+          "?"
+        ],
+        "answer": "What did you study?",
+        "explanation_uz": "Wh + did + subject + verb"
+      },
+      {
+        "id": "A2_U11_L02_SB2",
+        "words": [
+          "Why",
+          "did",
+          "you",
+          "choose",
+          "it",
+          "?"
+        ],
+        "answer": "Why did you choose it?",
+        "explanation_uz": "Why did"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A2_U11_L02_TR1",
+        "direction": "en-uz",
+        "source": "Where did you go?",
+        "answer": "Qayerga bordingiz?"
+      },
+      {
+        "id": "A2_U11_L02_TR2",
+        "direction": "uz-en",
+        "source": "Nimani o'qidingiz?",
+        "answer": "What did you study?"
+      }
+    ],
+    "listening_task": {
+      "id": "A2_U11_L02_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "A2_U11_L02_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "A2_U11_L02_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "I went to school in my city."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A2_U11_L02_RP1",
+      "scenario": "Interview",
+      "ai_role": "Interviewer",
+      "learner_role": "You",
+      "goal": "Describe your education",
+      "useful_expressions": [
+        "I studied ...",
+        "I graduated in ...",
+        "I chose ... because ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "gave 3 facts",
+        "used past simple"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A2_U11_L02_RP2",
+      "scenario": "Chat",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Ask about university",
+      "useful_expressions": [
+        "What did you study?",
+        "Where did you go?",
+        "Why did you choose it?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 3 questions",
+        "answered"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "university",
+      "degree",
+      "course",
+      "choose",
+      "graduate",
+      "finish",
+      "lecture",
+      "student",
+      "law",
+      "medicine",
+      "engineering",
+      "campus"
+    ],
+    "main_grammar": "Past Simple Wh- questions about education.",
+    "useful_expressions": [
+      "What did you study?",
+      "Where did you go?",
+      "Why did you choose it?"
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

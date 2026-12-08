@@ -1,0 +1,795 @@
+{
+  "lesson_id": "C1_U03_L05",
+  "level": "C1",
+  "unit_id": "C1_U03",
+  "lesson_number": 5,
+  "title_en": "Other Inversions",
+  "title_uz": "Boshqa inversiyalar",
+  "duration_minutes": 12,
+  "topic": "inversion with comparatives, as and neither/nor",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: inversion with comparatives, as and neither/nor",
+      "uz": "Grammatikani qo'llash: inversion with comparatives, as and neither/nor"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U03_L04"
+  ],
+  "communication_outcome": "You can talk and write about: inversion with comparatives, as and neither/nor.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U03_L05_V01",
+      "en": "castle",
+      "ipa": "/ˈkɑːsl/",
+      "pronunciation_uz": "kaasl",
+      "uz": "qal'a",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "inversion with comparatives, as and neither/nor",
+      "example_en": "An ancient castle.",
+      "example_uz": "Qadimiy qal'a.",
+      "collocations": "medieval castle",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U03_L05_V02",
+      "en": "wages",
+      "ipa": "/ˈweɪdʒɪz/",
+      "pronunciation_uz": "weydjiz",
+      "uz": "maosh",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "inversion with comparatives, as and neither/nor",
+      "example_en": "Rising wages.",
+      "example_uz": "Oshayotgan maoshlar.",
+      "collocations": "stagnant wages",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U03_L05_V03",
+      "en": "inflation",
+      "ipa": "/ɪnˈfleɪʃn/",
+      "pronunciation_uz": "infleyshn",
+      "uz": "inflyatsiya",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "inversion with comparatives, as and neither/nor",
+      "example_en": "Rising inflation.",
+      "example_uz": "Oshayotgan inflyatsiya.",
+      "collocations": "soaring inflation",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U03_L05_V04",
+      "en": "likewise",
+      "ipa": "/ˈlaɪkwaɪz/",
+      "pronunciation_uz": "laykwayz",
+      "uz": "xuddi shunday",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "inversion with comparatives, as and neither/nor",
+      "example_en": "Likewise, costs rose.",
+      "example_uz": "Xuddi shunday, xarajatlar oshdi.",
+      "collocations": "and likewise",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U03_L05_V05",
+      "en": "parallel",
+      "ipa": "/ˈpærəlel/",
+      "pronunciation_uz": "perelel",
+      "uz": "parallel",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "inversion with comparatives, as and neither/nor",
+      "example_en": "A parallel trend.",
+      "example_uz": "Parallel tendensiya.",
+      "collocations": "draw parallels",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U03_L05_V06",
+      "en": "echo",
+      "ipa": "/ˈekəʊ/",
+      "pronunciation_uz": "ekou",
+      "uz": "aks-sado bermoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "inversion with comparatives, as and neither/nor",
+      "example_en": "Echo the findings.",
+      "example_uz": "Topilmalarni takrorlang.",
+      "collocations": "echo concerns",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U03_L05_V07",
+      "en": "mirror",
+      "ipa": "/ˈmɪrə/",
+      "pronunciation_uz": "mire",
+      "uz": "aks ettirmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "inversion with comparatives, as and neither/nor",
+      "example_en": "Mirror the trend.",
+      "example_uz": "Tendensiyani aks ettiring.",
+      "collocations": "closely mirror",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U03_L05_V08",
+      "en": "adjacent",
+      "ipa": "/əˈdʒeɪsnt/",
+      "pronunciation_uz": "edjeysnt",
+      "uz": "qo'shni",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "inversion with comparatives, as and neither/nor",
+      "example_en": "Adjacent buildings.",
+      "example_uz": "Qo'shni binolar.",
+      "collocations": "adjacent to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U03_L05_V09",
+      "en": "emerge",
+      "ipa": "/ɪˈmɜːdʒ/",
+      "pronunciation_uz": "imeedj",
+      "uz": "paydo bo'lmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "inversion with comparatives, as and neither/nor",
+      "example_en": "A pattern emerges.",
+      "example_uz": "Qonuniyat paydo bo'ladi.",
+      "collocations": "emerge from",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U03_L05_V10",
+      "en": "loom",
+      "ipa": "/luːm/",
+      "pronunciation_uz": "luum",
+      "uz": "ko'rinmoq (xavf)",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "inversion with comparatives, as and neither/nor",
+      "example_en": "A crisis looms.",
+      "example_uz": "Inqiroz yaqinlashmoqda.",
+      "collocations": "loom large",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U03_L05_V11",
+      "en": "beneath",
+      "ipa": "/bɪˈniːθ/",
+      "pronunciation_uz": "biniith",
+      "uz": "ostida",
+      "part_of_speech": "preposition",
+      "level": "C1",
+      "topic": "inversion with comparatives, as and neither/nor",
+      "example_en": "Beneath the surface.",
+      "example_uz": "Sirt ostida.",
+      "collocations": "just beneath",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U03_L05_V12",
+      "en": "lurk",
+      "ipa": "/lɜːk/",
+      "pronunciation_uz": "leek",
+      "uz": "pistirma bo'lmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "inversion with comparatives, as and neither/nor",
+      "example_en": "Danger lurks.",
+      "example_uz": "Xavf pistirmada.",
+      "collocations": "lurk beneath",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U03_L05_V13",
+      "en": "ancient",
+      "ipa": "/ˈeɪnʃnt/",
+      "pronunciation_uz": "eynshnt",
+      "uz": "qadimiy",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "inversion with comparatives, as and neither/nor",
+      "example_en": "Ancient ruins.",
+      "example_uz": "Qadimiy xarobalar.",
+      "collocations": "ancient history",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U03_L05_V14",
+      "en": "symmetry",
+      "ipa": "/ˈsɪmətri/",
+      "pronunciation_uz": "simetri",
+      "uz": "simmetriya",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "inversion with comparatives, as and neither/nor",
+      "example_en": "Perfect symmetry.",
+      "example_uz": "Mukammal simmetriya.",
+      "collocations": "striking symmetry",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two historians compare past and present.",
+    "context_uz": "Ikki tarixchi o'tmish va hozirni solishtiradi.",
+    "speakers": [
+      {
+        "name": "Hugo",
+        "role": "historian"
+      },
+      {
+        "name": "Dina",
+        "role": "historian"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Hugo",
+        "en": "Prices rose sharply in the 1970s, as did unemployment.",
+        "uz": "1970-yillarda narxlar keskin oshdi, ishsizlik ham."
+      },
+      {
+        "line": 2,
+        "speaker": "Dina",
+        "en": "And today inflation is soaring, and so are wages.",
+        "uz": "Bugun inflyatsiya o'syapti, maoshlar ham."
+      },
+      {
+        "line": 3,
+        "speaker": "Hugo",
+        "en": "The government hasn't intervened, nor has the bank.",
+        "uz": "Hukumat aralashmadi, bank ham aralashmadi."
+      },
+      {
+        "line": 4,
+        "speaker": "Dina",
+        "en": "Neither has the public shown much patience.",
+        "uz": "Jamoatchilik ham sabr ko'rsatmadi."
+      },
+      {
+        "line": 5,
+        "speaker": "Hugo",
+        "en": "On the horizon looms another crisis.",
+        "uz": "Ufqda yana bir inqiroz ko'rinmoqda."
+      },
+      {
+        "line": 6,
+        "speaker": "Dina",
+        "en": "Here comes the evidence: beneath the surface lurks the same pattern.",
+        "uz": "Mana dalil: sirt ostida xuddi shu qonuniyat yashirinib yotibdi."
+      }
+    ],
+    "key_expressions": [
+      "Prices rose sharply in the 1970s, as did unemployment.",
+      "The government hasn't intervened, nor has the bank.",
+      "On the horizon looms another crisis."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What rose in the 1970s?",
+        "answer": "Prices and unemployment."
+      },
+      {
+        "q": "Who hasn't intervened?",
+        "answer": "Government and bank."
+      },
+      {
+        "q": "What looms?",
+        "answer": "Another crisis."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G565",
+      "pattern": "inversion after as/than (as did..., than does...), neither/nor/so + auxiliary, and locative inversion (Here comes..., On the hill stood...)",
+      "explanation_uz": "As + yordamchi + S (as did Mary), than + yordamchi + S (more than did...). Neither/nor/so + yordamchi + S: So do I, Neither can he. Joy inversiyasi: Here comes the bus, On the hill stood a castle, Beside her sat a cat.",
+      "forms": {
+        "positive": "Prices rose, as did wages.",
+        "negative": "Neither has she called, nor has he written.",
+        "question": "Does so do I mean the same as me too?"
+      },
+      "examples": [
+        {
+          "en": "Prices rose, as did wages.",
+          "uz": "Narxlar oshdi, maoshlar ham."
+        },
+        {
+          "en": "Neither has she called, nor has he written.",
+          "uz": "Na u qo'ng'iroq qildi, na u yozdi."
+        },
+        {
+          "en": "On the hill stood an ancient castle.",
+          "uz": "Tepalikda qadimiy qal'a turardi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Prices rose, as wages did.",
+          "correct": "Prices rose, as did wages.",
+          "note_uz": "inversiya."
+        },
+        {
+          "incorrect": "So I do.",
+          "correct": "So do I.",
+          "note_uz": "tartib."
+        },
+        {
+          "incorrect": "Neither she has called.",
+          "correct": "Neither has she called.",
+          "note_uz": "has she."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "rose / prices / did / wages / as",
+          "answer": "prices rose as did wages"
+        },
+        {
+          "prompt": "stood / hill / the / on / castle / a",
+          "answer": "on the hill stood a castle"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "And today inflation is soaring, and so are wages. Neither has the public shown much patience. Here comes the evidence: beneath the surface lurks the same pattern.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p01_b.zip",
+      "file": "C1_U03_L05_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "1970s?",
+        "options": [
+          "Taxes ended",
+          "Prices rose",
+          "Prices fell",
+          "Nothing"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "rose."
+      },
+      {
+        "q": "Today?",
+        "options": [
+          "Deflation",
+          "Boom",
+          "Inflation soaring",
+          "Calm"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "soaring."
+      },
+      {
+        "q": "Not intervened?",
+        "options": [
+          "Poets",
+          "Pilots",
+          "Fans",
+          "Government"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "government."
+      },
+      {
+        "q": "Looms?",
+        "options": [
+          "Crisis",
+          "Prize",
+          "Party",
+          "Holiday"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "crisis."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Prices rose, as did wages.",
+        "uz": "Narxlar oshdi, maoshlar ham."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Prices rose sharply in the 1970s, as did unemployment.",
+      "..., as did ...",
+      "So do I. / Neither can he."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What rose in the 1970s?",
+        "model_answer": "Prices and unemployment."
+      },
+      {
+        "q": "Who hasn't intervened?",
+        "model_answer": "Government and bank."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: use varied inversion"
+  },
+  "reading": {
+    "title": "History Echoes",
+    "text_en": "History seldom repeats itself exactly, yet patterns recur. Prices soared in the 1970s, as did unemployment; today inflation is rising, and so are wages. Neither the government nor the central bank has acted decisively, nor has public patience held. On the horizon looms another downturn. Such parallels do not prove causation, but they invite scrutiny of what lurks beneath the surface of seemingly new events. Whether the coming years will follow the same course is far from certain, since circumstances differ in important respects. Rarely do historical analogies provide a reliable forecast, but seldom do they fail to illuminate the choices that lie ahead.",
+    "text_uz": "Tarix kamdan-kam aynan takrorlanadi, ammo qonuniyatlar qaytadi. 1970-yillarda narxlar oshdi, ishsizlik ham; bugun inflyatsiya oshmoqda, maoshlar ham. Na hukumat, na markaziy bank qat'iy harakat qildi, jamoatchilik sabri ham saqlanmadi. Ufqda yana bir pasayish ko'rinmoqda. Bunday o'xshashliklar sababiyatni isbotlamaydi, ammo ular yangidek ko'ringan voqealar sirti ostida nima yashiringanini tekshirishga undaydi. Kelgusi yillar xuddi shu yo'ldan borishi aniq emas, chunki sharoitlar muhim jihatlarda farq qiladi. Tarixiy o'xshatishlar kamdan-kam ishonchli prognoz beradi, lekin oldimizdagi tanlovlarni yoritishda ham kamdan-kam muvaffaqiyatsiz bo'ladi.",
+    "key_vocabulary": [
+      "recur",
+      "parallels",
+      "decisively"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "History echoes."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What recurs?",
+        "answer": "Patterns."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What looms?",
+        "answer": "Another downturn."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p02.zip",
+      "file": "C1_U03_L05_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 5 sentences with inversion after as, so, neither/nor and locative inversion.",
+    "model_answer": "Prices rose, as did wages. Costs rose, and so did stress. Neither has she called, nor has he written. On the hill stood a castle. Here comes the bus.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "Prices rose, as wages did.",
+      "So I do."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U03_L05_MC1",
+        "q": "Prices rose, as ___ wages.",
+        "options": [
+          "was",
+          "did",
+          "wages did",
+          "had to"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "as did."
+      },
+      {
+        "id": "C1_U03_L05_MC2",
+        "q": "I'm tired. So ___ I.",
+        "options": [
+          "have",
+          "do",
+          "am",
+          "can"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "so am I."
+      },
+      {
+        "id": "C1_U03_L05_MC3",
+        "q": "She hasn't called, nor ___ he.",
+        "options": [
+          "is",
+          "have to",
+          "did",
+          "has"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "nor has he."
+      },
+      {
+        "id": "C1_U03_L05_MC4",
+        "q": "On the hill ___ a castle.",
+        "options": [
+          "stood",
+          "stands to",
+          "did stand",
+          "was stand"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "stood."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U03_L05_FB1",
+        "sentence": "Prices rose, as ____ wages. (do)",
+        "answer": "did",
+        "explanation_uz": "did."
+      },
+      {
+        "id": "C1_U03_L05_FB2",
+        "sentence": "Neither ____ she called. (have)",
+        "answer": "has",
+        "explanation_uz": "has."
+      },
+      {
+        "id": "C1_U03_L05_FB3",
+        "sentence": "On the hill ____ a castle. (stand)",
+        "answer": "stood",
+        "explanation_uz": "stood."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U03_L05_SB1",
+        "words": [
+          "Prices",
+          "rose",
+          "as",
+          "did",
+          "wages",
+          "."
+        ],
+        "answer": "Prices rose, as did wages.",
+        "explanation_uz": "as did"
+      },
+      {
+        "id": "C1_U03_L05_SB2",
+        "words": [
+          "On",
+          "the",
+          "hill",
+          "stood",
+          "a",
+          "castle",
+          "."
+        ],
+        "answer": "On the hill stood a castle.",
+        "explanation_uz": "locative"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U03_L05_TR1",
+        "direction": "en-uz",
+        "source": "Neither has she called, nor has he written.",
+        "answer": "Na u qo'ng'iroq qildi, na u yozdi."
+      },
+      {
+        "id": "C1_U03_L05_TR2",
+        "direction": "uz-en",
+        "source": "Narxlar oshdi, maoshlar ham.",
+        "answer": "Prices rose, as did wages."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U03_L05_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U03_L05_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U03_L05_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Prices rose, as did wages."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U03_L05_RP1",
+      "scenario": "Lecture",
+      "ai_role": "Historian",
+      "learner_role": "You",
+      "goal": "Compare eras",
+      "useful_expressions": [
+        "as did",
+        "neither",
+        "on the horizon looms"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "academic"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U03_L05_RP2",
+      "scenario": "Lecture",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Ask a question",
+      "useful_expressions": [
+        "so do",
+        "nor has",
+        "here comes"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 questions",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "castle",
+      "wages",
+      "inflation",
+      "likewise",
+      "parallel",
+      "echo",
+      "mirror",
+      "adjacent",
+      "emerge",
+      "loom",
+      "beneath",
+      "lurk",
+      "ancient",
+      "symmetry"
+    ],
+    "main_grammar": "as/so/neither inversion and locative inversion.",
+    "useful_expressions": [
+      "..., as did ...",
+      "So do I. / Neither can he.",
+      "On the hill stood ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

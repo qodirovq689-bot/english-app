@@ -1,0 +1,793 @@
+{
+  "lesson_id": "C1_U08_L01",
+  "level": "C1",
+  "unit_id": "C1_U08",
+  "lesson_number": 1,
+  "title_en": "Degrees of Certainty",
+  "title_uz": "Ishonch darajalari",
+  "duration_minutes": 12,
+  "topic": "epistemic modals: degrees of certainty",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: epistemic modals: degrees of certainty",
+      "uz": "Grammatikani qo'llash: epistemic modals: degrees of certainty"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U07_L08"
+  ],
+  "communication_outcome": "You can talk and write about: epistemic modals: degrees of certainty.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U08_L01_V01",
+      "en": "deduce",
+      "ipa": "/dɪˈdjuːs/",
+      "pronunciation_uz": "didyuus",
+      "uz": "xulosa chiqarmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "epistemic modals: degrees of certainty",
+      "example_en": "Deduce the cause.",
+      "example_uz": "Sababni xulosa qiling.",
+      "collocations": "logically deduce",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U08_L01_V02",
+      "en": "probable",
+      "ipa": "/ˈprɒbəbl/",
+      "pronunciation_uz": "probebl",
+      "uz": "ehtimolli",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "epistemic modals: degrees of certainty",
+      "example_en": "Highly probable.",
+      "example_uz": "Juda ehtimolli.",
+      "collocations": "most probable",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U08_L01_V03",
+      "en": "conceivably",
+      "ipa": "/kənˈsiːvəbli/",
+      "pronunciation_uz": "kensiivebli",
+      "uz": "tasavvur qilish mumkinki",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "epistemic modals: degrees of certainty",
+      "example_en": "Conceivably, it failed.",
+      "example_uz": "Mumkinki, u muvaffaqiyatsiz bo'ldi.",
+      "collocations": "conceivably true",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U08_L01_V04",
+      "en": "presumably",
+      "ipa": "/prɪˈzjuːməbli/",
+      "pronunciation_uz": "prizyuumebli",
+      "uz": "taxminan",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "epistemic modals: degrees of certainty",
+      "example_en": "Presumably, he left.",
+      "example_uz": "Taxminan, u ketdi.",
+      "collocations": "presumably so",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U08_L01_V05",
+      "en": "evidently",
+      "ipa": "/ˈevɪdəntli/",
+      "pronunciation_uz": "evidentli",
+      "uz": "ravshanki",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "epistemic modals: degrees of certainty",
+      "example_en": "Evidently, it worked.",
+      "example_uz": "Ravshanki, ishladi.",
+      "collocations": "quite evidently",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U08_L01_V06",
+      "en": "inevitably",
+      "ipa": "/ɪnˈevɪtəbli/",
+      "pronunciation_uz": "inevitebli",
+      "uz": "muqarrar",
+      "part_of_speech": "adverb",
+      "level": "C1",
+      "topic": "epistemic modals: degrees of certainty",
+      "example_en": "Inevitably, costs rose.",
+      "example_uz": "Muqarrar xarajatlar oshdi.",
+      "collocations": "almost inevitably",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U08_L01_V07",
+      "en": "plausible",
+      "ipa": "/ˈplɔːzəbl/",
+      "pronunciation_uz": "ploozebl",
+      "uz": "ishonarli",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "epistemic modals: degrees of certainty",
+      "example_en": "A plausible account.",
+      "example_uz": "Ishonarli bayon.",
+      "collocations": "perfectly plausible",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U08_L01_V08",
+      "en": "implausible",
+      "ipa": "/ɪmˈplɔːzəbl/",
+      "pronunciation_uz": "imploozəzebl",
+      "uz": "ishonarsiz",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "epistemic modals: degrees of certainty",
+      "example_en": "An implausible excuse.",
+      "example_uz": "Ishonarsiz bahona.",
+      "collocations": "highly implausible",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U08_L01_V09",
+      "en": "clue",
+      "ipa": "/kluː/",
+      "pronunciation_uz": "kluu",
+      "uz": "dalil, ishora",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "epistemic modals: degrees of certainty",
+      "example_en": "A vital clue.",
+      "example_uz": "Muhim dalil.",
+      "collocations": "provide a clue",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U08_L01_V10",
+      "en": "suspect",
+      "ipa": "/səˈspekt/",
+      "pronunciation_uz": "sespekt",
+      "uz": "gumon qilmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "epistemic modals: degrees of certainty",
+      "example_en": "Strongly suspect.",
+      "example_uz": "Qattiq gumon qilmoq.",
+      "collocations": "suspect foul play",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U08_L01_V11",
+      "en": "conclusive",
+      "ipa": "/kənˈkluːsɪv/",
+      "pronunciation_uz": "kenkluusiv",
+      "uz": "hal qiluvchi",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "epistemic modals: degrees of certainty",
+      "example_en": "Conclusive evidence.",
+      "example_uz": "Hal qiluvchi dalil.",
+      "collocations": "far from conclusive",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U08_L01_V12",
+      "en": "circumstantial",
+      "ipa": "/ˌsɜːkəmˈstænʃl/",
+      "pronunciation_uz": "seekemstenshl",
+      "uz": "bilvosita",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "epistemic modals: degrees of certainty",
+      "example_en": "Circumstantial evidence.",
+      "example_uz": "Bilvosita dalil.",
+      "collocations": "merely circumstantial",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U08_L01_V13",
+      "en": "investigate",
+      "ipa": "/ɪnˈvestɪɡeɪt/",
+      "pronunciation_uz": "investigeyt",
+      "uz": "tekshirmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "epistemic modals: degrees of certainty",
+      "example_en": "Investigate the case.",
+      "example_uz": "Ishni tekshiring.",
+      "collocations": "thoroughly investigate",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U08_L01_V14",
+      "en": "rule out",
+      "ipa": "/ruːl aʊt/",
+      "pronunciation_uz": "ruul aut",
+      "uz": "inkor etmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "epistemic modals: degrees of certainty",
+      "example_en": "Rule out the theory.",
+      "example_uz": "Nazariyani rad eting.",
+      "collocations": "rule out entirely",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two detectives piece together a case.",
+    "context_uz": "Ikki tergovchi ishni birlashtiradi.",
+    "speakers": [
+      {
+        "name": "Hale",
+        "role": "detective"
+      },
+      {
+        "name": "Voss",
+        "role": "detective"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Hale",
+        "en": "The window is open, so the thief must have come in that way.",
+        "uz": "Deraza ochiq, demak o'g'ri shu yerdan kirgan bo'lsa kerak."
+      },
+      {
+        "line": 2,
+        "speaker": "Voss",
+        "en": "He can't have been alone; the safe is far too heavy.",
+        "uz": "U yolg'iz bo'lishi mumkin emas; seyf juda og'ir."
+      },
+      {
+        "line": 3,
+        "speaker": "Hale",
+        "en": "Someone inside might have helped him.",
+        "uz": "Ichkaridan kimdir unga yordam bergan bo'lishi mumkin."
+      },
+      {
+        "line": 4,
+        "speaker": "Voss",
+        "en": "It may well be an insider, though that is only circumstantial.",
+        "uz": "Ichkaridagi odam bo'lishi mumkin, garchi bu bilvosita dalil bo'lsa-da."
+      },
+      {
+        "line": 5,
+        "speaker": "Hale",
+        "en": "The guard should have noticed, shouldn't he?",
+        "uz": "Qorovul sezishi kerak edi, shunday emasmi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Voss",
+        "en": "Unless he was sleeping. That'll be our next question.",
+        "uz": "Agar uxlamagan bo'lsa. Bu bizning keyingi savolimiz."
+      }
+    ],
+    "key_expressions": [
+      "The window is open, so the thief must have come in that way.",
+      "Someone inside might have helped him.",
+      "The guard should have noticed, shouldn't he?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "How did the thief enter?",
+        "answer": "Through the window."
+      },
+      {
+        "q": "Was he alone?",
+        "answer": "No."
+      },
+      {
+        "q": "What is circumstantial?",
+        "answer": "Insider theory."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G601",
+      "pattern": "epistemic modals for deduction: must/can't/couldn't (certainty), may/might/could (possibility), should/ought to (expectation), will/would (assumption); with perfect and continuous forms",
+      "explanation_uz": "Xulosa: must have (juda ishonchli), can't have (imkonsiz), may/might/could have (ehtimol), should have (kutilgan), will/would (taxmin: That'll be the postman). Davomli: must be working. Might well, may well — ehtimol kuchaytiriladi.",
+      "forms": {
+        "positive": "She must have left already.",
+        "negative": "He can't have known about it.",
+        "question": "Could they have been delayed?"
+      },
+      "examples": [
+        {
+          "en": "She must have left already.",
+          "uz": "U allaqachon ketgan bo'lsa kerak."
+        },
+        {
+          "en": "He can't have known about the plan.",
+          "uz": "U reja haqida bilgan bo'lishi mumkin emas."
+        },
+        {
+          "en": "They may well be working late.",
+          "uz": "Ular kech ishlayotgan bo'lishi mumkin."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "She must left already.",
+          "correct": "She must have left already.",
+          "note_uz": "have."
+        },
+        {
+          "incorrect": "He can't knew it.",
+          "correct": "He can't have known it.",
+          "note_uz": "have known."
+        },
+        {
+          "incorrect": "They might to be late.",
+          "correct": "They might be late.",
+          "note_uz": "to yo'q."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "must / left / have / she / already",
+          "answer": "she must have left already"
+        },
+        {
+          "prompt": "known / can't / he / have / it",
+          "answer": "he can't have known it"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "He can't have been alone; the safe is far too heavy. It may well be an insider, though that is only circumstantial. Unless he was sleeping. That'll be our next question.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p02_b.zip",
+      "file": "C1_U08_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Entry?",
+        "options": [
+          "Roof",
+          "Window",
+          "Door",
+          "Tunnel"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "window."
+      },
+      {
+        "q": "Alone?",
+        "options": [
+          "Unknown",
+          "Maybe",
+          "No",
+          "Yes"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "can't have."
+      },
+      {
+        "q": "Evidence?",
+        "options": [
+          "Conclusive",
+          "Absent",
+          "Perfect",
+          "Circumstantial"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "circumstantial."
+      },
+      {
+        "q": "Next question?",
+        "options": [
+          "The guard",
+          "The date",
+          "The weather",
+          "The price"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "guard."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "She must have left already.",
+        "uz": "U allaqachon ketgan bo'lsa kerak."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "The window is open, so the thief must have come in that way.",
+      "She must have ...",
+      "He can't have ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "How did the thief enter?",
+        "model_answer": "Through the window."
+      },
+      {
+        "q": "Was he alone?",
+        "model_answer": "No."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: express degrees of certainty"
+  },
+  "reading": {
+    "title": "Reasoning with Modals",
+    "text_en": "Modal verbs express how certain a speaker is. Must have indicates near-certainty based on evidence, whereas can't have expresses near-certain impossibility. May, might and could signal possibility, and may well or might well strengthen it. Should and ought to express expectation, and will or would convey confident assumption: that will be the postman. Continuous and perfect forms locate the speculation in time, as in he must be working or she may have left. Past forms refine the picture further, since may have gone suggests an unresolved possibility about earlier events, whereas should have gone usually expresses criticism or regret. Attending to such distinctions allows a speaker to signal precisely how much confidence the evidence deserves.",
+    "text_uz": "Modal fe'llar so'zlovchi qanchalik ishonchli ekanini ifodalaydi. Must have dalilga asoslangan yaqin ishonchni, can't have esa yaqin aniq imkonsizlikni bildiradi. May, might va could imkoniyatni bildiradi, may well yoki might well uni kuchaytiradi. Should va ought to kutishni, will yoki would esa ishonchli taxminni ifodalaydi: that will be the postman. Davomli va perfect shakllar taxminni vaqtga joylashtiradi, masalan, he must be working yoki she may have left. O'tgan zamon shakllari tasvirni yanada aniqlashtiradi, chunki may have gone avvalgi voqealar haqida hal bo'lmagan ehtimolni bildiradi, should have gone esa odatda tanqid yoki afsusni ifodalaydi. Bunday farqlarga e'tibor berish so'zlovchiga dalil qanchalik ishonchga loyiqligini aniq ko'rsatishga imkon beradi.",
+    "key_vocabulary": [
+      "near-certainty",
+      "expectation",
+      "locate"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Reasoning with modals."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does must have indicate?",
+        "answer": "Near-certainty."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What does can't have express?",
+        "answer": "Impossibility."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p05.zip",
+      "file": "C1_U08_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 5 deductions using modals of certainty.",
+    "model_answer": "She must have left. He can't have known. They might be late. It may well be true. That will be the postman.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "She must left already.",
+      "He can't knew it."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U08_L01_MC1",
+        "q": "She ___ have left already.",
+        "options": [
+          "need",
+          "must",
+          "can",
+          "shall"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "must have."
+      },
+      {
+        "id": "C1_U08_L01_MC2",
+        "q": "He ___ have known; he was away.",
+        "options": [
+          "shan't",
+          "needn't",
+          "can't",
+          "mustn't"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "can't have."
+      },
+      {
+        "id": "C1_U08_L01_MC3",
+        "q": "They ___ well be late.",
+        "options": [
+          "shall",
+          "must",
+          "need",
+          "may"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "may well."
+      },
+      {
+        "id": "C1_U08_L01_MC4",
+        "q": "That ___ be the postman.",
+        "options": [
+          "will",
+          "shall",
+          "could",
+          "can"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "will."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U08_L01_FB1",
+        "sentence": "She ____ have left already. (must)",
+        "answer": "must",
+        "explanation_uz": "must."
+      },
+      {
+        "id": "C1_U08_L01_FB2",
+        "sentence": "He ____ have known. (can't)",
+        "answer": "can't",
+        "explanation_uz": "can't."
+      },
+      {
+        "id": "C1_U08_L01_FB3",
+        "sentence": "They may ____ be late. (well)",
+        "answer": "well",
+        "explanation_uz": "well."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U08_L01_SB1",
+        "words": [
+          "She",
+          "must",
+          "have",
+          "left",
+          "already",
+          "."
+        ],
+        "answer": "She must have left already.",
+        "explanation_uz": "certainty"
+      },
+      {
+        "id": "C1_U08_L01_SB2",
+        "words": [
+          "He",
+          "can't",
+          "have",
+          "known",
+          "."
+        ],
+        "answer": "He can't have known.",
+        "explanation_uz": "impossibility"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U08_L01_TR1",
+        "direction": "en-uz",
+        "source": "She must have left already.",
+        "answer": "U allaqachon ketgan bo'lsa kerak."
+      },
+      {
+        "id": "C1_U08_L01_TR2",
+        "direction": "uz-en",
+        "source": "U bilgan bo'lishi mumkin emas.",
+        "answer": "He can't have known."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U08_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U08_L01_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U08_L01_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "She must have left."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U08_L01_RP1",
+      "scenario": "Case",
+      "ai_role": "Detective",
+      "learner_role": "You",
+      "goal": "Deduce",
+      "useful_expressions": [
+        "must have",
+        "can't have",
+        "might have"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "logical"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U08_L01_RP2",
+      "scenario": "Case",
+      "ai_role": "Colleague",
+      "learner_role": "You",
+      "goal": "Question",
+      "useful_expressions": [
+        "could it",
+        "should have",
+        "unless"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "probing"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "deduce",
+      "probable",
+      "conceivably",
+      "presumably",
+      "evidently",
+      "inevitably",
+      "plausible",
+      "implausible",
+      "clue",
+      "suspect",
+      "conclusive",
+      "circumstantial",
+      "investigate",
+      "rule out"
+    ],
+    "main_grammar": "epistemic modals.",
+    "useful_expressions": [
+      "She must have ...",
+      "He can't have ...",
+      "It may well be ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

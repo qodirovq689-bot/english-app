@@ -1,0 +1,41 @@
+name: english_learning_app
+description: Offline-first A1-C1 English learning Android app for Uzbek-speaking learners (864 lessons, 108 units).
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_riverpod: ^2.6.1
+  sqflite: ^2.4.1
+  path: ^1.9.0
+  path_provider: ^2.1.5
+  just_audio: ^0.9.42
+  flutter_tts: ^4.2.0
+  speech_to_text: ^7.0.0
+  flutter_secure_storage: ^9.2.2
+  http: ^1.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  sqflite_common_ffi: ^2.3.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - database/english_learning.db
+    - assets/icons/
+    - assets/images/
+    - assets/audio/audio_index.json
+    - assets/audio/mp3/A1/
+    - assets/audio/mp3/A2/
+    - assets/audio/mp3/B1/
+    - assets/audio/mp3/B2/
+    - assets/audio/mp3/C1/
+    - content/content_catalog.json

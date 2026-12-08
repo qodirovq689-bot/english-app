@@ -1,0 +1,731 @@
+{
+  "lesson_id": "A1_U12_L05",
+  "level": "A1",
+  "unit_id": "A1_U12",
+  "lesson_number": 5,
+  "title_en": "Where Does He Play?",
+  "title_uz": "U qayerda o'ynaydi?",
+  "duration_minutes": 12,
+  "topic": "Sports and where we do them",
+  "learning_objectives": [
+    {
+      "en": "Name sports and places",
+      "uz": "Sport turlari va joylarini nomlash"
+    },
+    {
+      "en": "Ask Where/What/When does he ...?",
+      "uz": "Where/What/When does he ...? deb so'rash"
+    },
+    {
+      "en": "Use at, in and on for places and times",
+      "uz": "Joy va vaqt uchun at, in, on ishlatish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U12_L04"
+  ],
+  "communication_outcome": "You can ask and answer where, when and what questions about sports.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U12_L05_V01",
+      "en": "sport",
+      "ipa": "/spɔːt/",
+      "pronunciation_uz": "spoot",
+      "uz": "sport",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Sports and where we do them",
+      "example_en": "My favourite sport is swimming.",
+      "example_uz": "Mening sevimli sportim - suzish.",
+      "collocations": "play sport",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L05_V02",
+      "en": "stadium",
+      "ipa": "/ˈsteɪdiəm/",
+      "pronunciation_uz": "steydiem",
+      "uz": "stadion",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Sports and where we do them",
+      "example_en": "The stadium is big.",
+      "example_uz": "Stadion katta.",
+      "collocations": "a football stadium",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L05_V03",
+      "en": "pool",
+      "ipa": "/puːl/",
+      "pronunciation_uz": "puul",
+      "uz": "basseyn",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Sports and where we do them",
+      "example_en": "He swims in the pool.",
+      "example_uz": "U basseynda suzadi.",
+      "collocations": "a swimming pool",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L05_V04",
+      "en": "gym",
+      "ipa": "/dʒɪm/",
+      "pronunciation_uz": "jim",
+      "uz": "sport zali",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Sports and where we do them",
+      "example_en": "She goes to the gym.",
+      "example_uz": "U sport zaliga boradi.",
+      "collocations": "go to the gym",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L05_V05",
+      "en": "team",
+      "ipa": "/tiːm/",
+      "pronunciation_uz": "tiim",
+      "uz": "jamoa",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Sports and where we do them",
+      "example_en": "He plays in a team.",
+      "example_uz": "U jamoada o'ynaydi.",
+      "collocations": "a football team",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L05_V06",
+      "en": "match",
+      "ipa": "/mætʃ/",
+      "pronunciation_uz": "mech",
+      "uz": "o'yin, musobaqa",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Sports and where we do them",
+      "example_en": "The match is on Sunday.",
+      "example_uz": "O'yin yakshanba kuni.",
+      "collocations": "watch a match",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L05_V07",
+      "en": "train",
+      "ipa": "/treɪn/",
+      "pronunciation_uz": "treyn",
+      "uz": "mashq qilmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Sports and where we do them",
+      "example_en": "They train three times a week.",
+      "example_uz": "Ular haftasiga uch marta mashq qiladi.",
+      "collocations": "train hard",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L05_V08",
+      "en": "coach",
+      "ipa": "/kəʊtʃ/",
+      "pronunciation_uz": "kouch",
+      "uz": "murabbiy",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Sports and where we do them",
+      "example_en": "The coach is kind.",
+      "example_uz": "Murabbiy mehribon.",
+      "collocations": "a good coach",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L05_V09",
+      "en": "win",
+      "ipa": "/wɪn/",
+      "pronunciation_uz": "vin",
+      "uz": "yutmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Sports and where we do them",
+      "example_en": "Our team often wins.",
+      "example_uz": "Jamoamiz tez-tez yutadi.",
+      "collocations": "win a match",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L05_V10",
+      "en": "when",
+      "ipa": "/wen/",
+      "pronunciation_uz": "ven",
+      "uz": "qachon",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Sports and where we do them",
+      "example_en": "When does he train?",
+      "example_uz": "U qachon mashq qiladi?",
+      "collocations": "when and where",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A reporter asks a boy about his sport.",
+    "context_uz": "Muxbir bolakaydan sporti haqida so'ramoqda.",
+    "speakers": [
+      {
+        "name": "Reporter",
+        "role": "reporter"
+      },
+      {
+        "name": "Sherzod",
+        "role": "boy"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Reporter",
+        "en": "What sport does your brother play?",
+        "uz": "Akang qaysi sportni o'ynaydi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Sherzod",
+        "en": "He plays football.",
+        "uz": "U futbol o'ynaydi."
+      },
+      {
+        "line": 3,
+        "speaker": "Reporter",
+        "en": "Where does he play?",
+        "uz": "U qayerda o'ynaydi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Sherzod",
+        "en": "He plays at the city stadium.",
+        "uz": "U shahar stadionida o'ynaydi."
+      },
+      {
+        "line": 5,
+        "speaker": "Reporter",
+        "en": "When does he train?",
+        "uz": "U qachon mashq qiladi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Sherzod",
+        "en": "He trains on Tuesday and Thursday.",
+        "uz": "U seshanba va payshanba kunlari mashq qiladi."
+      },
+      {
+        "line": 7,
+        "speaker": "Reporter",
+        "en": "Does his team win?",
+        "uz": "Jamoasi yutadimi?"
+      },
+      {
+        "line": 8,
+        "speaker": "Sherzod",
+        "en": "Yes, it often wins!",
+        "uz": "Ha, tez-tez yutadi!"
+      }
+    ],
+    "key_expressions": [
+      "What sport does he play?",
+      "Where does he play?",
+      "He trains on Tuesday."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What sport does the brother play?",
+        "answer": "Football."
+      },
+      {
+        "q": "Where does he play?",
+        "answer": "At the city stadium."
+      },
+      {
+        "q": "When does he train?",
+        "answer": "On Tuesday and Thursday."
+      }
+    ],
+    "shadowing_task": "Say: Where does he play?"
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G093",
+      "pattern": "Wh-word + does + he/she/it + verb? (What does he play? Where does she train?)",
+      "explanation_uz": "Wh-savol: so'roq so'z + does + ega + asosiy fe'l. What does he play? Where does she swim? When does he train? Fe'lga -s qo'shilmaydi. Joy va vaqt: on + kun (on Tuesday), at + aniq joy (at the stadium), in + yopiq joy yoki shahar (in the pool, in Tashkent). Javobda fe'l ega bilan -s oladi: He plays football.",
+      "forms": {
+        "positive": "He plays at the stadium.",
+        "negative": "He doesn't train on Monday.",
+        "question": "Where does he play? When does he train?"
+      },
+      "examples": [
+        {
+          "en": "What sport does she play?",
+          "uz": "U qaysi sportni o'ynaydi?"
+        },
+        {
+          "en": "Where does he train?",
+          "uz": "U qayerda mashq qiladi?"
+        },
+        {
+          "en": "When does the match start?",
+          "uz": "O'yin qachon boshlanadi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Where he plays?",
+          "correct": "Where does he play?",
+          "note_uz": "does kerak."
+        },
+        {
+          "incorrect": "Where does he plays?",
+          "correct": "Where does he play?",
+          "note_uz": "does dan keyin -s yo'q."
+        },
+        {
+          "incorrect": "He plays in the stadium.",
+          "correct": "He plays at the stadium.",
+          "note_uz": "stadium - at."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "where / does / she / swim",
+          "answer": "Where does she swim?"
+        },
+        {
+          "prompt": "when / he / does / train",
+          "answer": "When does he train?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: What sport does Dilshod play? B: He plays basketball. A: Where does he train? B: He trains in the gym at school. A: When does he train? B: On Monday and Friday at five.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U12_L05_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What sport does Dilshod play?",
+        "options": [
+          "Football",
+          "Basketball",
+          "Tennis",
+          "Chess"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "basketball."
+      },
+      {
+        "q": "Where does he train?",
+        "options": [
+          "At the stadium",
+          "In the pool",
+          "In the school gym",
+          "At home"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "in the gym at school."
+      },
+      {
+        "q": "When does he train?",
+        "options": [
+          "On Tuesday",
+          "Every day",
+          "On Sunday",
+          "On Monday and Friday"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Monday and Friday."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "basketball",
+        "uz": "basketbol"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "What sport does he play?",
+      "Where does he train?",
+      "When does she play?",
+      "He plays at the stadium.",
+      "She swims in the pool."
+    ],
+    "pronunciation_focus": "'where' - ves. 'stadium' - STEY-di-em. 'match' - mech.",
+    "question_answer": [
+      {
+        "q": "What sport does your friend play?",
+        "model_answer": "He plays tennis."
+      },
+      {
+        "q": "Where does he play?",
+        "model_answer": "At the sports club."
+      }
+    ],
+    "sentence_construction": [
+      "Ask 3 Wh- questions about a sport.",
+      "Answer with at, in or on."
+    ],
+    "short_monologue": "Describe a friend's sport: what, where and when (5 sentences).",
+    "ai_tutor_conversation": "The AI tutor asks Where/When/What questions about your sport."
+  },
+  "reading": {
+    "title": "Saturday Match",
+    "text_en": "Our school team plays football every Saturday. The match is at the city stadium at ten o'clock. The coach trains the team on Tuesday and Thursday. Our team often wins. After the match, we eat pizza and talk about the game.",
+    "text_uz": "Maktab jamoamiz har shanba futbol o'ynaydi. O'yin soat o'nda shahar stadionida bo'ladi. Murabbiy jamoani seshanba va payshanba kunlari mashq qildiradi. Jamoamiz tez-tez yutadi. O'yindan keyin pitsa yeymiz va o'yin haqida gaplashamiz.",
+    "key_vocabulary": [
+      "after",
+      "pizza",
+      "game"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A school football team."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Where is the match?",
+        "answer": "At the city stadium."
+      },
+      {
+        "q": "When does the coach train the team?",
+        "answer": "On Tuesday and Thursday."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What do they do after the match?",
+        "answer": "They eat pizza and talk."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U12_L05_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Sevimli sport turingiz haqida 5 gap yozing: nima, qayerda, qachon.",
+    "model_answer": "My brother plays basketball. He plays in the school gym. He trains on Monday and Friday. He trains at five o'clock. His team often wins.",
+    "assessment_criteria": [
+      "Uses What/Where/When",
+      "Uses at/in/on correctly"
+    ],
+    "common_mistakes": [
+      "Where he plays",
+      "in the stadium"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U12_L05_MC1",
+        "q": "Where ___ he play?",
+        "options": [
+          "is",
+          "does",
+          "do",
+          "are"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "he - does."
+      },
+      {
+        "id": "A1_U12_L05_MC2",
+        "q": "When does she ___?",
+        "options": [
+          "trains",
+          "training",
+          "train",
+          "trained"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "does + asosiy fe'l."
+      },
+      {
+        "id": "A1_U12_L05_MC3",
+        "q": "He trains ___ Tuesday.",
+        "options": [
+          "in",
+          "at",
+          "to",
+          "on"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "on + kun."
+      },
+      {
+        "id": "A1_U12_L05_MC4",
+        "q": "She swims ___ the pool.",
+        "options": [
+          "in",
+          "at the",
+          "on",
+          "to"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "in the pool."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U12_L05_FB1",
+        "sentence": "What sport ____ he play?",
+        "answer": "does",
+        "explanation_uz": "he - does."
+      },
+      {
+        "id": "A1_U12_L05_FB2",
+        "sentence": "He plays ____ the stadium.",
+        "answer": "at",
+        "explanation_uz": "at the stadium."
+      },
+      {
+        "id": "A1_U12_L05_FB3",
+        "sentence": "She trains ____ Monday.",
+        "answer": "on",
+        "explanation_uz": "on + kun."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U12_L05_SB1",
+        "words": [
+          "Where",
+          "does",
+          "he",
+          "play",
+          "?"
+        ],
+        "answer": "Where does he play?",
+        "explanation_uz": "Where does he play?"
+      },
+      {
+        "id": "A1_U12_L05_SB2",
+        "words": [
+          "She",
+          "trains",
+          "on",
+          "Friday",
+          "."
+        ],
+        "answer": "She trains on Friday.",
+        "explanation_uz": "on + kun."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U12_L05_TR1",
+        "direction": "en-uz",
+        "source": "Where does he train?",
+        "answer": "U qayerda mashq qiladi?"
+      },
+      {
+        "id": "A1_U12_L05_TR2",
+        "direction": "uz-en",
+        "source": "U qachon o'ynaydi?",
+        "answer": "When does he play?"
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U12_L05_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va sport, joy va vaqtni toping."
+    },
+    "speaking_task": {
+      "id": "A1_U12_L05_ST1",
+      "instruction_uz": "Sport haqida savollar bering."
+    },
+    "writing_task": {
+      "id": "A1_U12_L05_WT1",
+      "instruction_uz": "Do'stingiz sporti haqida yozing.",
+      "model_answer": "My friend plays tennis. He plays at the sports club. He trains on Wednesday."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U12_L05_RP1",
+      "scenario": "Sports interview",
+      "ai_role": "Reporter",
+      "learner_role": "You",
+      "goal": "Answer questions about your sport",
+      "useful_expressions": [
+        "What sport do you play?",
+        "Where do you play?",
+        "When do you train?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "answered 3 questions",
+        "used at/on"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U12_L05_RP2",
+      "scenario": "Club",
+      "ai_role": "Club teacher",
+      "learner_role": "You",
+      "goal": "Ask about a club",
+      "useful_expressions": [
+        "What sport does ... play?",
+        "Where does ... train?",
+        "When does ... train?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 3 questions",
+        "used does correctly"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "sport",
+      "stadium",
+      "pool",
+      "gym",
+      "team",
+      "match",
+      "train",
+      "coach",
+      "win",
+      "when"
+    ],
+    "main_grammar": "What/Where/When + does + he/she + verb? on Tuesday, at the stadium, in the pool.",
+    "useful_expressions": [
+      "What sport does he play?",
+      "Where does he train?",
+      "He trains on Tuesday."
+    ],
+    "checklist": [
+      "I can ask Wh- questions with does",
+      "I can use at/in/on",
+      "I can name 8 sports words"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write 5 questions about a sport.",
+    "Answer them in full sentences."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

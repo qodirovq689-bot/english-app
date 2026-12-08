@@ -1,0 +1,720 @@
+{
+  "lesson_id": "A1_U17_L03",
+  "level": "A1",
+  "unit_id": "A1_U17",
+  "lesson_number": 3,
+  "title_en": "What Time Does He Start Work?",
+  "title_uz": "U ishni soat nechada boshlaydi?",
+  "duration_minutes": 12,
+  "topic": "Work routine",
+  "learning_objectives": [
+    {
+      "en": "Ask and say work start and end times",
+      "uz": "Ishning boshlanish va tugash vaqtini so'rash va aytish"
+    },
+    {
+      "en": "Use What time does ...?",
+      "uz": "What time does ...? ishlatish"
+    },
+    {
+      "en": "Describe a work day",
+      "uz": "Ish kunini tasvirlash"
+    }
+  ],
+  "prerequisites": [
+    "A1_U17_L02"
+  ],
+  "communication_outcome": "You can talk about a work day and times.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U17_L03_V01",
+      "en": "start",
+      "ipa": "/stɑːt/",
+      "pronunciation_uz": "staat",
+      "uz": "boshlamoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Work routine",
+      "example_en": "I start work at eight.",
+      "example_uz": "Men ishni sakkizda boshlayman.",
+      "collocations": "start at nine",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U17_L03_V02",
+      "en": "finish",
+      "ipa": "/ˈfɪnɪʃ/",
+      "pronunciation_uz": "finish",
+      "uz": "tugatmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Work routine",
+      "example_en": "I finish at five.",
+      "example_uz": "Men beshda tugataman.",
+      "collocations": "finish work",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U17_L03_V03",
+      "en": "lunch",
+      "ipa": "/lʌntʃ/",
+      "pronunciation_uz": "lanch",
+      "uz": "tushlik",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work routine",
+      "example_en": "We have lunch at noon.",
+      "example_uz": "Biz tushda tushlik qilamiz.",
+      "collocations": "have lunch",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U17_L03_V04",
+      "en": "break",
+      "ipa": "/breɪk/",
+      "pronunciation_uz": "breyk",
+      "uz": "tanaffus",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work routine",
+      "example_en": "We have a break at ten.",
+      "example_uz": "O'nda tanaffusimiz bor.",
+      "collocations": "a coffee break",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U17_L03_V05",
+      "en": "meeting",
+      "ipa": "/ˈmiːtɪŋ/",
+      "pronunciation_uz": "miiting",
+      "uz": "yig'ilish",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work routine",
+      "example_en": "There is a meeting at two.",
+      "example_uz": "Soat ikkida yig'ilish bor.",
+      "collocations": "have a meeting",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U17_L03_V06",
+      "en": "late",
+      "ipa": "/leɪt/",
+      "pronunciation_uz": "leyt",
+      "uz": "kech",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Work routine",
+      "example_en": "He is never late.",
+      "example_uz": "U hech qachon kech qolmaydi.",
+      "collocations": "work late",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U17_L03_V07",
+      "en": "early",
+      "ipa": "/ˈɜːli/",
+      "pronunciation_uz": "eeli",
+      "uz": "erta",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Work routine",
+      "example_en": "She gets up early.",
+      "example_uz": "U erta turadi.",
+      "collocations": "start early",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U17_L03_V08",
+      "en": "shift",
+      "ipa": "/ʃɪft/",
+      "pronunciation_uz": "shift",
+      "uz": "smena",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work routine",
+      "example_en": "He works the night shift.",
+      "example_uz": "U tungi smenada ishlaydi.",
+      "collocations": "day shift",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U17_L03_V09",
+      "en": "busy",
+      "ipa": "/ˈbɪzi/",
+      "pronunciation_uz": "bizi",
+      "uz": "band",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Work routine",
+      "example_en": "I'm very busy today.",
+      "example_uz": "Men bugun juda bandman.",
+      "collocations": "a busy day",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U17_L03_V10",
+      "en": "home",
+      "ipa": "/həʊm/",
+      "pronunciation_uz": "houm",
+      "uz": "uy",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Work routine",
+      "example_en": "I go home at six.",
+      "example_uz": "Men oltida uyga ketaman.",
+      "collocations": "go home",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two colleagues talk about the work day.",
+    "context_uz": "Ikki hamkasb ish kuni haqida gaplashmoqda.",
+    "speakers": [
+      {
+        "name": "Rustam",
+        "role": "colleague"
+      },
+      {
+        "name": "Feruza",
+        "role": "colleague"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Rustam",
+        "en": "What time do you start work, Feruza?",
+        "uz": "Feruza, ishni soat nechada boshlaysan?"
+      },
+      {
+        "line": 2,
+        "speaker": "Feruza",
+        "en": "I start at eight. What about you?",
+        "uz": "Sakkizda boshlayman. Sen-chi?"
+      },
+      {
+        "line": 3,
+        "speaker": "Rustam",
+        "en": "I start at nine and finish at six.",
+        "uz": "Men to'qqizda boshlayman va oltida tugataman."
+      },
+      {
+        "line": 4,
+        "speaker": "Feruza",
+        "en": "What time do you have lunch?",
+        "uz": "Tushlikni soat nechada qilasan?"
+      },
+      {
+        "line": 5,
+        "speaker": "Rustam",
+        "en": "At one o'clock. We have a break at eleven too.",
+        "uz": "Soat birda. O'n birda ham tanaffus bor."
+      },
+      {
+        "line": 6,
+        "speaker": "Feruza",
+        "en": "Today is busy. We have a meeting at three.",
+        "uz": "Bugun band. Soat uchda yig'ilish bor."
+      }
+    ],
+    "key_expressions": [
+      "What time do you start?",
+      "I finish at six.",
+      "We have a meeting at three."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What time does Rustam start?",
+        "answer": "At nine."
+      },
+      {
+        "q": "What time does he finish?",
+        "answer": "At six."
+      },
+      {
+        "q": "When is the meeting?",
+        "answer": "At three."
+      }
+    ],
+    "shadowing_task": "Say: I start work at nine and finish at six."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G131",
+      "pattern": "What time do/does + subject + start/finish/have ...? at + time.",
+      "explanation_uz": "Vaqt savoli: What time do you start work? (I, you, we, they) What time does he finish? (he/she/it - does + asosiy fe'l). Javob: at eight o'clock / at half past nine. Ish kuni: start work, have a break, have lunch, finish work, go home. 'have' - tushlik, tanaffus uchun: have lunch, have a break, have a meeting.",
+      "forms": {
+        "positive": "I start work at eight.",
+        "negative": "He doesn't finish at five.",
+        "question": "What time does she start? What time do you finish?"
+      },
+      "examples": [
+        {
+          "en": "What time do you finish?",
+          "uz": "Soat nechada tugatasiz?"
+        },
+        {
+          "en": "She starts at nine.",
+          "uz": "U to'qqizda boshlaydi."
+        },
+        {
+          "en": "We have lunch at one.",
+          "uz": "Biz birda tushlik qilamiz."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "What time he starts?",
+          "correct": "What time does he start?",
+          "note_uz": "does + asosiy fe'l."
+        },
+        {
+          "incorrect": "She finish at six.",
+          "correct": "She finishes at six.",
+          "note_uz": "she - finishes."
+        },
+        {
+          "incorrect": "I start in eight.",
+          "correct": "I start at eight.",
+          "note_uz": "vaqt bilan at."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "what time / do / you / start",
+          "answer": "What time do you start?"
+        },
+        {
+          "prompt": "she / finish / at / six",
+          "answer": "She finishes at six."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: What time does your father start work? B: He starts at seven. A: When does he finish? B: He finishes at four. A: Does he have lunch at work? B: Yes, he has lunch at twelve.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U17_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What time does B's father start?",
+        "options": [
+          "At seven",
+          "At nine",
+          "At six",
+          "At eight"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "at seven."
+      },
+      {
+        "q": "When does he finish?",
+        "options": [
+          "At five",
+          "At four",
+          "At three",
+          "At six"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "at four."
+      },
+      {
+        "q": "When does he have lunch?",
+        "options": [
+          "At one",
+          "At two",
+          "At twelve",
+          "At eleven"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "at twelve."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "o'clock",
+        "uz": "soat (aniq)"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "What time do you start?",
+      "I finish at six.",
+      "She has lunch at one.",
+      "We have a meeting.",
+      "I go home at five."
+    ],
+    "pronunciation_focus": "'finish' - FI-nish. 'meeting' - MII-ting. 'shift' - shift.",
+    "question_answer": [
+      {
+        "q": "What time do you start work?",
+        "model_answer": "At eight."
+      },
+      {
+        "q": "What time does your mother finish?",
+        "model_answer": "At four."
+      }
+    ],
+    "sentence_construction": [
+      "Say a work day with times.",
+      "Ask 3 What time questions."
+    ],
+    "short_monologue": "Describe a work day with 6 times (8 sentences).",
+    "ai_tutor_conversation": "The AI tutor asks What time do you start/finish? Answer."
+  },
+  "reading": {
+    "title": "A Busy Day",
+    "text_en": "Rustam has a busy day. He starts work at nine. At eleven he has a break. He has lunch at one. At three he has a meeting with his boss. He finishes work at six and goes home. He is very tired, but happy.",
+    "text_uz": "Rustamning band kuni. U ishni to'qqizda boshlaydi. O'n birda tanaffus qiladi. Birda tushlik qiladi. Uchda boshlig'i bilan yig'ilishi bor. Ishni oltida tugatib, uyga ketadi. U juda charchagan, lekin xursand.",
+    "key_vocabulary": [
+      "boss",
+      "tired",
+      "happy"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Rustam's work day."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What time does he start?",
+        "answer": "At nine."
+      },
+      {
+        "q": "When is the meeting?",
+        "answer": "At three."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "How does he feel at the end?",
+        "answer": "Tired but happy."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p04.zip",
+      "file": "A1_U17_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Ish kuningiz haqida 8 gap yozing (vaqtlar bilan).",
+    "model_answer": "I start work at eight. I have a break at ten. I have lunch at twelve. I have a meeting at two. I finish at five. I go home at six. I have dinner at seven. I sleep at eleven.",
+    "assessment_criteria": [
+      "8 sentences",
+      "Uses times"
+    ],
+    "common_mistakes": [
+      "What time he starts",
+      "She finish"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U17_L03_MC1",
+        "q": "What time ___ you start?",
+        "options": [
+          "do",
+          "are",
+          "is",
+          "does"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "you - do."
+      },
+      {
+        "id": "A1_U17_L03_MC2",
+        "q": "What time ___ she finish?",
+        "options": [
+          "are",
+          "does",
+          "is",
+          "do"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "she - does."
+      },
+      {
+        "id": "A1_U17_L03_MC3",
+        "q": "He ___ at six.",
+        "options": [
+          "finishing",
+          "finish",
+          "finishes",
+          "finishs"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "he finishes."
+      },
+      {
+        "id": "A1_U17_L03_MC4",
+        "q": "I start ___ eight.",
+        "options": [
+          "in",
+          "on",
+          "by",
+          "at"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "at eight."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U17_L03_FB1",
+        "sentence": "What time ____ he start?",
+        "answer": "does",
+        "explanation_uz": "he - does."
+      },
+      {
+        "id": "A1_U17_L03_FB2",
+        "sentence": "She ____ at five.",
+        "answer": "finishes",
+        "explanation_uz": "she finishes."
+      },
+      {
+        "id": "A1_U17_L03_FB3",
+        "sentence": "I start ____ eight.",
+        "answer": "at",
+        "explanation_uz": "at eight."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U17_L03_SB1",
+        "words": [
+          "What",
+          "time",
+          "do",
+          "you",
+          "start",
+          "?"
+        ],
+        "answer": "What time do you start?",
+        "explanation_uz": "What time do you ...?"
+      },
+      {
+        "id": "A1_U17_L03_SB2",
+        "words": [
+          "She",
+          "finishes",
+          "at",
+          "six",
+          "."
+        ],
+        "answer": "She finishes at six.",
+        "explanation_uz": "she finishes."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U17_L03_TR1",
+        "direction": "en-uz",
+        "source": "I start work at eight.",
+        "answer": "Men ishni sakkizda boshlayman."
+      },
+      {
+        "id": "A1_U17_L03_TR2",
+        "direction": "uz-en",
+        "source": "U oltida tugatadi.",
+        "answer": "He finishes at six."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U17_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va ish vaqtlarini toping."
+    },
+    "speaking_task": {
+      "id": "A1_U17_L03_ST1",
+      "instruction_uz": "Ish kuningizni ayting."
+    },
+    "writing_task": {
+      "id": "A1_U17_L03_WT1",
+      "instruction_uz": "Ish kuningizni yozing.",
+      "model_answer": "I start at eight. I finish at five. I have lunch at twelve."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U17_L03_RP1",
+      "scenario": "Colleagues",
+      "ai_role": "Colleague",
+      "learner_role": "You",
+      "goal": "Talk about work times",
+      "useful_expressions": [
+        "What time do you start?",
+        "I start at ...",
+        "I finish at ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 2 questions",
+        "said 3 times"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U17_L03_RP2",
+      "scenario": "Family",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Describe a parent's work day",
+      "useful_expressions": [
+        "He/She starts at ...",
+        "He/She finishes at ...",
+        "He/She has lunch at ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 times",
+        "used -es"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "start",
+      "finish",
+      "lunch",
+      "break",
+      "meeting",
+      "late",
+      "early",
+      "shift",
+      "busy",
+      "home"
+    ],
+    "main_grammar": "What time do/does ... start/finish? at + time. have lunch/a break/a meeting.",
+    "useful_expressions": [
+      "What time do you start?",
+      "I finish at six.",
+      "She has lunch at one."
+    ],
+    "checklist": [
+      "I can say start and finish times",
+      "I use What time questions",
+      "I can describe a work day"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Ask 3 people their work times.",
+    "Write your work/school day."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

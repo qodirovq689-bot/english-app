@@ -1,0 +1,752 @@
+{
+  "lesson_id": "B1_U03_L06",
+  "level": "B1",
+  "unit_id": "B1_U03",
+  "lesson_number": 6,
+  "title_en": "Settling In",
+  "title_uz": "Moslashib borish",
+  "duration_minutes": 12,
+  "topic": "Relationships and moving",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: relationships and moving",
+      "uz": "Grammatikani qo'llash: relationships and moving"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B1_U03_L05"
+  ],
+  "communication_outcome": "You can talk and write about: relationships and moving.",
+  "vocabulary": [
+    {
+      "vocab_id": "B1_U03_L06_V01",
+      "en": "neighbourhood",
+      "ipa": "/ˈneɪbəhʊd/",
+      "pronunciation_uz": "neybehud",
+      "uz": "mahalla",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Relationships and moving",
+      "example_en": "It's a quiet neighbourhood.",
+      "example_uz": "Bu sokin mahalla.",
+      "collocations": "a safe neighbourhood",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L06_V02",
+      "en": "rent",
+      "ipa": "/rent/",
+      "pronunciation_uz": "rent",
+      "uz": "ijara",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Relationships and moving",
+      "example_en": "The rent is high.",
+      "example_uz": "Ijara narxi baland.",
+      "collocations": "pay the rent",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L06_V03",
+      "en": "landlord",
+      "ipa": "/ˈlændlɔːd/",
+      "pronunciation_uz": "lendlood",
+      "uz": "uy egasi",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Relationships and moving",
+      "example_en": "My landlord is kind.",
+      "example_uz": "Uy egam mehribon.",
+      "collocations": "a good landlord",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L06_V04",
+      "en": "flatmate",
+      "ipa": "/ˈflætmeɪt/",
+      "pronunciation_uz": "fletmeyt",
+      "uz": "xonadosh",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Relationships and moving",
+      "example_en": "I have been living with a flatmate.",
+      "example_uz": "Men xonadosh bilan yashayapman.",
+      "collocations": "a new flatmate",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L06_V05",
+      "en": "get used to",
+      "ipa": "/ɡet juːst tuː/",
+      "pronunciation_uz": "get yuust tuu",
+      "uz": "ko'nikmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Relationships and moving",
+      "example_en": "I am getting used to it.",
+      "example_uz": "Men unga ko'nikyapman.",
+      "collocations": "get used to noise",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L06_V06",
+      "en": "unpack",
+      "ipa": "/ˌʌnˈpæk/",
+      "pronunciation_uz": "anpek",
+      "uz": "yuk ochmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Relationships and moving",
+      "example_en": "I haven't unpacked yet.",
+      "example_uz": "Men hali yukni ochmadim.",
+      "collocations": "unpack boxes",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L06_V07",
+      "en": "homesick",
+      "ipa": "/ˈhəʊmsɪk/",
+      "pronunciation_uz": "houmsik",
+      "uz": "uyni sog'ingan",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Relationships and moving",
+      "example_en": "I have been feeling homesick.",
+      "example_uz": "Men uyni sog'inyapman.",
+      "collocations": "feel homesick",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L06_V08",
+      "en": "local",
+      "ipa": "/ˈləʊkl/",
+      "pronunciation_uz": "loukl",
+      "uz": "mahalliy",
+      "part_of_speech": "adjective",
+      "level": "B1",
+      "topic": "Relationships and moving",
+      "example_en": "I have met local people.",
+      "example_uz": "Men mahalliy odamlar bilan tanishdim.",
+      "collocations": "local shops",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L06_V09",
+      "en": "commute",
+      "ipa": "/kəˈmjuːt/",
+      "pronunciation_uz": "kemyuut",
+      "uz": "ishga qatnash",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Relationships and moving",
+      "example_en": "My commute is long.",
+      "example_uz": "Mening ishga yo'lim uzoq.",
+      "collocations": "a long commute",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L06_V10",
+      "en": "lease",
+      "ipa": "/liːs/",
+      "pronunciation_uz": "liis",
+      "uz": "ijara shartnomasi",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Relationships and moving",
+      "example_en": "I have signed a lease.",
+      "example_uz": "Men ijara shartnomasini imzoladim.",
+      "collocations": "sign a lease",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L06_V11",
+      "en": "furniture",
+      "ipa": "/ˈfɜːnɪtʃə/",
+      "pronunciation_uz": "fonicha",
+      "uz": "mebel",
+      "part_of_speech": "noun",
+      "level": "B1",
+      "topic": "Relationships and moving",
+      "example_en": "We have been buying furniture.",
+      "example_uz": "Biz mebel sotib olyapmiz.",
+      "collocations": "new furniture",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B1_U03_L06_V12",
+      "en": "settle in",
+      "ipa": "/ˈsetl ɪn/",
+      "pronunciation_uz": "setl in",
+      "uz": "joylashib olmoq",
+      "part_of_speech": "verb",
+      "level": "B1",
+      "topic": "Relationships and moving",
+      "example_en": "We have settled in well.",
+      "example_uz": "Biz yaxshi joylashib oldik.",
+      "collocations": "settle in quickly",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A new resident talks to a neighbour about moving in.",
+    "context_uz": "Yangi yashovchi qo'shni bilan ko'chib kelgani haqida gaplashadi.",
+    "speakers": [
+      {
+        "name": "Neighbour",
+        "role": "neighbour"
+      },
+      {
+        "name": "Hana",
+        "role": "new resident"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Neighbour",
+        "en": "Hello! Are you the new tenant? How long have you been here?",
+        "uz": "Salom! Siz yangi ijarachimisiz? Qancha vaqtdan beri shu yerdasiz?"
+      },
+      {
+        "line": 2,
+        "speaker": "Hana",
+        "en": "Hi, yes. I have been living here for two weeks.",
+        "uz": "Salom, ha. Ikki haftadan beri shu yerda yashayman."
+      },
+      {
+        "line": 3,
+        "speaker": "Neighbour",
+        "en": "How are you getting on? Have you unpacked yet?",
+        "uz": "Qalaysiz? Yukni ochdingizmi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Hana",
+        "en": "Nearly. I have been unpacking every evening, but I haven't found my kettle yet.",
+        "uz": "Deyarli. Har kechqurun ochyapman, lekin choynakni hali topmadim."
+      },
+      {
+        "line": 5,
+        "speaker": "Neighbour",
+        "en": "Welcome to the neighbourhood. The shop on the corner has been open since 1990.",
+        "uz": "Mahallaga xush kelibsiz. Burchakdagi do'kon 1990-yildan beri ochiq."
+      },
+      {
+        "line": 6,
+        "speaker": "Hana",
+        "en": "Thank you! I am still getting used to the long commute, though.",
+        "uz": "Rahmat! Lekin hali ishga uzoq yo'lga ko'nikib ketmadim."
+      }
+    ],
+    "key_expressions": [
+      "How long have you been here?",
+      "I have been living here for two weeks.",
+      "I am still getting used to the commute."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "How long has Hana lived there?",
+        "answer": "Two weeks."
+      },
+      {
+        "q": "What can't she find?",
+        "answer": "Her kettle."
+      },
+      {
+        "q": "Since when is the shop open?",
+        "answer": "1990."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B1_G182",
+      "pattern": "PPC and PP with for / since in life situations",
+      "explanation_uz": "Hayotiy vaziyatlar: I have been living here since March. We have been looking for a flat for weeks. They have been together for ten years (holat - PP). Yangi vaziyatga moslashish: I am still getting used to ...",
+      "forms": {
+        "positive": "I have been living here since March.",
+        "negative": "We haven't been getting on well.",
+        "question": "How long have you been looking for a flat?"
+      },
+      "examples": [
+        {
+          "en": "I have been living here since March.",
+          "uz": "Men martdan beri shu yerda yashayapman."
+        },
+        {
+          "en": "We have been looking for a flat for weeks.",
+          "uz": "Biz haftalardan beri kvartira qidiryapmiz."
+        },
+        {
+          "en": "I am still getting used to the noise.",
+          "uz": "Men hali shovqinga ko'nikyapman."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I live here since March.",
+          "correct": "I have been living here since March.",
+          "note_uz": "davomiylik."
+        },
+        {
+          "incorrect": "We are looking for weeks.",
+          "correct": "We have been looking for weeks.",
+          "note_uz": "for + PPC."
+        },
+        {
+          "incorrect": "I have been having a flat.",
+          "correct": "I have a flat.",
+          "note_uz": "have - holat fe'li."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "looking / been / for / we've / a / flat",
+          "answer": "We've been looking for a flat."
+        },
+        {
+          "prompt": "living / since / I've / been / March / here",
+          "answer": "I've been living here since March."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: How long have you been looking for a flat? B: For about a month. A: Have you seen any? B: Yes, five, but the rent has been too high in every one.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B1_audio_p01_b.zip",
+      "file": "B1_U03_L06_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Looking?",
+        "options": [
+          "A year",
+          "A month",
+          "A day",
+          "Two weeks"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "a month."
+      },
+      {
+        "q": "Flats seen?",
+        "options": [
+          "Two",
+          "None",
+          "Five",
+          "Ten"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "five."
+      },
+      {
+        "q": "Problem?",
+        "options": [
+          "Distance",
+          "Size",
+          "Noise",
+          "High rent"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "rent."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "I have been living here since March.",
+        "uz": "Men martdan beri shu yerda yashayapman."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Hello! Are you the new tenant? How long have you been here?",
+      "I have been living here since March.",
+      "We have been looking for a flat."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "How long has Hana lived there?",
+        "model_answer": "Two weeks."
+      },
+      {
+        "q": "What can't she find?",
+        "model_answer": "Her kettle."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: describe settling into a new place"
+  },
+  "reading": {
+    "title": "A New City",
+    "text_en": "Six months ago I moved to a big city for work. At first I felt homesick and I hadn't met anyone. Since then I have been joining local clubs and I have been exploring the neighbourhood on foot. I have found a lovely café and I have made two good friends there. I am still getting used to the noise, but I feel I have settled in. Last weekend I even invited my new friends to my flat for dinner, which would have felt impossible in my first month. I have also started to learn the names of the streets without using my phone. I am sure that in another six months this city will feel like home.",
+    "text_uz": "Olti oy oldin ish uchun katta shaharga ko'chdim. Avval uyni sog'indim va hech kim bilan tanishmagandim. O'shandan beri mahalliy klublarga qo'shilyapman va mahallani piyoda kashf qilyapman. Ajoyib kafe topdim va u yerda ikkita yaxshi do'st orttirdim. Hali shovqinga ko'nikyapman, lekin joylashib olganimni his qilyapman. O'tgan dam olish kunlari yangi do'stlarimni kechki ovqatga kvartiramga taklif ham qildim, bu birinchi oyimda mumkin bo'lmagan narsadek tuyulardi. Ko'cha nomlarini telefonsiz ham o'rgana boshladim. Yana olti oydan keyin bu shahar menga o'z uyimdek tuyuladi, deb aminman.",
+    "key_vocabulary": [
+      "explore",
+      "on foot",
+      "noise"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A New City"
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Six months.",
+        "answer": "Homesick."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Clubs.",
+        "answer": "Noise."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B1_reading_v2_p02.zip",
+      "file": "B1_U03_L06_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 8 sentences about a time you moved or started something new. Use PPC and PP.",
+    "model_answer": "I moved to Tashkent two years ago. I have been living in a small flat since then. I have been studying English in the evenings. I have made some good friends. I haven't found a better job yet. I have been saving money for a bigger flat. I have been getting used to the traffic. I think I have settled in.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "I live here since March.",
+      "We are looking for weeks."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B1_U03_L06_MC1",
+        "q": "I have been ___ here since March.",
+        "options": [
+          "live",
+          "living",
+          "lived",
+          "lives"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "living."
+      },
+      {
+        "id": "B1_U03_L06_MC2",
+        "q": "We have been looking ___ weeks.",
+        "options": [
+          "since",
+          "from",
+          "for",
+          "ago"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "for."
+      },
+      {
+        "id": "B1_U03_L06_MC3",
+        "q": "I haven't ___ yet.",
+        "options": [
+          "been unpack",
+          "unpack",
+          "unpacking",
+          "unpacked"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "unpacked."
+      },
+      {
+        "id": "B1_U03_L06_MC4",
+        "q": "I am getting used ___ the noise.",
+        "options": [
+          "to",
+          "for",
+          "of",
+          "at"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "to."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B1_U03_L06_FB1",
+        "sentence": "I have been ____ here for a month.",
+        "answer": "living",
+        "explanation_uz": "living."
+      },
+      {
+        "id": "B1_U03_L06_FB2",
+        "sentence": "We have been ____ furniture.",
+        "answer": "buying",
+        "explanation_uz": "buying."
+      },
+      {
+        "id": "B1_U03_L06_FB3",
+        "sentence": "I haven't ____ yet.",
+        "answer": "unpacked",
+        "explanation_uz": "unpacked."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B1_U03_L06_SB1",
+        "words": [
+          "I",
+          "have",
+          "been",
+          "living",
+          "here",
+          "since",
+          "March",
+          "."
+        ],
+        "answer": "I have been living here since March.",
+        "explanation_uz": "since"
+      },
+      {
+        "id": "B1_U03_L06_SB2",
+        "words": [
+          "We",
+          "have",
+          "been",
+          "looking",
+          "for",
+          "weeks",
+          "."
+        ],
+        "answer": "We have been looking for weeks.",
+        "explanation_uz": "for"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B1_U03_L06_TR1",
+        "direction": "en-uz",
+        "source": "I have been feeling homesick.",
+        "answer": "Men uyni sog'inyapman."
+      },
+      {
+        "id": "B1_U03_L06_TR2",
+        "direction": "uz-en",
+        "source": "Men hali ko'nikyapman.",
+        "answer": "I am still getting used to it."
+      }
+    ],
+    "listening_task": {
+      "id": "B1_U03_L06_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B1_U03_L06_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B1_U03_L06_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "I moved to Tashkent two years ago."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B1_U03_L06_RP1",
+      "scenario": "Street",
+      "ai_role": "Neighbour",
+      "learner_role": "You",
+      "goal": "Introduce yourself",
+      "useful_expressions": [
+        "I have been living here ...",
+        "I haven't ... yet",
+        "Where is ...?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "gave duration",
+        "asked a question"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B1_U03_L06_RP2",
+      "scenario": "Phone",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Describe settling in",
+      "useful_expressions": [
+        "I have been -ing ...",
+        "I have met ...",
+        "I feel ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 details",
+        "natural tone"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "neighbourhood",
+      "rent",
+      "landlord",
+      "flatmate",
+      "get used to",
+      "unpack",
+      "homesick",
+      "local",
+      "commute",
+      "lease",
+      "furniture",
+      "settle in"
+    ],
+    "main_grammar": "PPC and PP for life situations with for/since.",
+    "useful_expressions": [
+      "I have been living here since March.",
+      "We have been looking for a flat.",
+      "I am getting used to it."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

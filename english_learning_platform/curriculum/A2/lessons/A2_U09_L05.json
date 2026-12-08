@@ -1,0 +1,749 @@
+{
+  "lesson_id": "A2_U09_L05",
+  "level": "A2",
+  "unit_id": "A2_U09",
+  "lesson_number": 5,
+  "title_en": "Eat Well, Sleep Well",
+  "title_uz": "Yaxshi ovqatlaning, yaxshi uxlang",
+  "duration_minutes": 12,
+  "topic": "A healthy lifestyle",
+  "learning_objectives": [
+    {
+      "en": "Review and use: a healthy lifestyle",
+      "uz": "Takrorlash va qo'llash: a healthy lifestyle"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your A1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "A2_U09_L04"
+  ],
+  "communication_outcome": "You can handle a real-life situation: a healthy lifestyle.",
+  "vocabulary": [
+    {
+      "vocab_id": "A2_U09_L05_V01",
+      "en": "healthy",
+      "ipa": "/ˈhelθi/",
+      "pronunciation_uz": "helthi",
+      "uz": "sog'lom",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "A healthy lifestyle",
+      "example_en": "A healthy diet.",
+      "example_uz": "Sog'lom ovqatlanish.",
+      "collocations": "stay healthy",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U09_L05_V02",
+      "en": "exercise",
+      "ipa": "/ˈeksəsaɪz/",
+      "pronunciation_uz": "eksesayz",
+      "uz": "mashq qilmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "A healthy lifestyle",
+      "example_en": "I exercise daily.",
+      "example_uz": "Men har kuni mashq qilaman.",
+      "collocations": "do exercise",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U09_L05_V03",
+      "en": "diet",
+      "ipa": "/ˈdaɪət/",
+      "pronunciation_uz": "dayet",
+      "uz": "ovqatlanish tartibi",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "A healthy lifestyle",
+      "example_en": "A balanced diet.",
+      "example_uz": "Muvozanatli ovqatlanish.",
+      "collocations": "a healthy diet",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U09_L05_V04",
+      "en": "vegetables",
+      "ipa": "/ˈvedʒtəblz/",
+      "pronunciation_uz": "vedjtebolz",
+      "uz": "sabzavotlar",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "A healthy lifestyle",
+      "example_en": "Eat more vegetables.",
+      "example_uz": "Ko'proq sabzavot yeng.",
+      "collocations": "fresh vegetables",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U09_L05_V05",
+      "en": "skip",
+      "ipa": "/skɪp/",
+      "pronunciation_uz": "skip",
+      "uz": "o'tkazib yubormoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "A healthy lifestyle",
+      "example_en": "Don't skip breakfast.",
+      "example_uz": "Nonushtani o'tkazib yubormang.",
+      "collocations": "skip a meal",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U09_L05_V06",
+      "en": "energy",
+      "ipa": "/ˈenədʒi/",
+      "pronunciation_uz": "enedji",
+      "uz": "energiya",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "A healthy lifestyle",
+      "example_en": "Breakfast gives you energy.",
+      "example_uz": "Nonushta energiya beradi.",
+      "collocations": "lots of energy",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U09_L05_V07",
+      "en": "important",
+      "ipa": "/ɪmˈpɔːtnt/",
+      "pronunciation_uz": "impootnt",
+      "uz": "muhim",
+      "part_of_speech": "adjective",
+      "level": "A2",
+      "topic": "A healthy lifestyle",
+      "example_en": "It's important to rest.",
+      "example_uz": "Dam olish muhim.",
+      "collocations": "very important",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U09_L05_V08",
+      "en": "walk",
+      "ipa": "/wɔːk/",
+      "pronunciation_uz": "wook",
+      "uz": "piyoda yurmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "A healthy lifestyle",
+      "example_en": "Walk for half an hour.",
+      "example_uz": "Yarim soat piyoda yuring.",
+      "collocations": "go for a walk",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U09_L05_V09",
+      "en": "fizzy drinks",
+      "ipa": "/ˈfɪzi drɪŋks/",
+      "pronunciation_uz": "fizi dringks",
+      "uz": "gazli ichimliklar",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "A healthy lifestyle",
+      "example_en": "Fizzy drinks are bad for you.",
+      "example_uz": "Gazli ichimliklar zararli.",
+      "collocations": "avoid fizzy drinks",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U09_L05_V10",
+      "en": "sugar",
+      "ipa": "/ˈʃʊɡə/",
+      "pronunciation_uz": "shuge",
+      "uz": "shakar",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "A healthy lifestyle",
+      "example_en": "Too much sugar is bad.",
+      "example_uz": "Juda ko'p shakar zararli.",
+      "collocations": "sugar-free",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U09_L05_V11",
+      "en": "balance",
+      "ipa": "/ˈbæləns/",
+      "pronunciation_uz": "belens",
+      "uz": "muvozanat",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "A healthy lifestyle",
+      "example_en": "Keep a good balance.",
+      "example_uz": "Yaxshi muvozanatni saqlang.",
+      "collocations": "a balanced diet",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U09_L05_V12",
+      "en": "habit",
+      "ipa": "/ˈhæbɪt/",
+      "pronunciation_uz": "hebit",
+      "uz": "odat",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "A healthy lifestyle",
+      "example_en": "It's a good habit.",
+      "example_uz": "Bu yaxshi odat.",
+      "collocations": "change a habit",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A nurse talks to a patient about a healthy lifestyle.",
+    "context_uz": "Hamshira bemor bilan sog'lom hayot tarzi haqida gaplashadi.",
+    "speakers": [
+      {
+        "name": "Nurse",
+        "role": "nurse"
+      },
+      {
+        "name": "Patient",
+        "role": "patient"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Nurse",
+        "en": "It's important to eat a healthy diet. Do you skip breakfast?",
+        "uz": "Sog'lom ovqatlanish muhim. Nonushtani o'tkazib yuborasizmi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Patient",
+        "en": "Sometimes. I don't have much time in the morning.",
+        "uz": "Ba'zan. Ertalab vaqtim ko'p emas."
+      },
+      {
+        "line": 3,
+        "speaker": "Nurse",
+        "en": "You shouldn't skip breakfast. It gives you energy. And fizzy drinks aren't good for you.",
+        "uz": "Nonushtani o'tkazmasligingiz kerak. U energiya beradi. Gazli ichimliklar esa zararli."
+      },
+      {
+        "line": 4,
+        "speaker": "Patient",
+        "en": "I know. I drink too much of them. How often should I exercise?",
+        "uz": "Bilaman. Ularni juda ko'p ichaman. Qanchalik tez-tez mashq qilishim kerak?"
+      },
+      {
+        "line": 5,
+        "speaker": "Nurse",
+        "en": "Three times a week for half an hour. Walking is good for you.",
+        "uz": "Haftada uch marta yarim soatdan. Piyoda yurish foydali."
+      },
+      {
+        "line": 6,
+        "speaker": "Patient",
+        "en": "That's easy! I'll start this week.",
+        "uz": "Bu oson! Shu haftadan boshlayman."
+      }
+    ],
+    "key_expressions": [
+      "It's important to eat well.",
+      "You shouldn't skip breakfast.",
+      "Walking is good for you."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What shouldn't the patient skip?",
+        "answer": "Breakfast."
+      },
+      {
+        "q": "What is bad for him?",
+        "answer": "Fizzy drinks."
+      },
+      {
+        "q": "How often should he exercise?",
+        "answer": "Three times a week."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A2_G069",
+      "pattern": "should / shouldn't / have to / it's important to / it's good for you; frequency; imperatives",
+      "explanation_uz": "Sog'lom hayot: You should eat more vegetables. It's important to sleep eight hours. Exercise is good for you. Don't skip breakfast. Aniq vaqt: three times a week. Sabab: because it gives you energy. Tuzilish: It's important + to + fe'l. Good for you / bad for you.",
+      "forms": {
+        "positive": "It's important to sleep well. Fruit is good for you.",
+        "negative": "Don't skip breakfast. Fast food isn't good for you.",
+        "question": "How often do you exercise? Is it good for you?"
+      },
+      "examples": [
+        {
+          "en": "It's important to sleep eight hours.",
+          "uz": "Sakkiz soat uxlash muhim."
+        },
+        {
+          "en": "Fruit is good for you.",
+          "uz": "Meva siz uchun foydali."
+        },
+        {
+          "en": "Don't skip breakfast.",
+          "uz": "Nonushtani o'tkazib yubormang."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "It's important sleep well.",
+          "correct": "It's important to sleep well.",
+          "note_uz": "important + to."
+        },
+        {
+          "incorrect": "Fruit is good to you.",
+          "correct": "Fruit is good for you.",
+          "note_uz": "good for."
+        },
+        {
+          "incorrect": "You should to exercise.",
+          "correct": "You should exercise.",
+          "note_uz": "should + fe'l."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "important / is / it / sleep / to / well",
+          "answer": "It's important to sleep well."
+        },
+        {
+          "prompt": "good / fruit / for / is / you",
+          "answer": "Fruit is good for you."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Is it important to drink water? B: Yes, you should drink two litres a day. A: And exercise? B: Walk for thirty minutes. A: Is sugar bad? B: Too much sugar is bad for you.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A2_audio_p02_c.zip",
+      "file": "A2_U09_L05_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Water?",
+        "options": [
+          "2 litres",
+          "Half",
+          "4 litres",
+          "1 litre"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "two."
+      },
+      {
+        "q": "Exercise?",
+        "options": [
+          "Swim",
+          "Walk 30 min",
+          "No",
+          "Run 1 hour"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "thirty."
+      },
+      {
+        "q": "Sugar?",
+        "options": [
+          "Good",
+          "Neutral",
+          "Bad in excess",
+          "Necessary"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "too much bad."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "It's important to sleep eight hours.",
+        "uz": "Sakkiz soat uxlash muhim."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "It's important to eat a healthy diet. Do you skip breakfast?",
+      "It's important to sleep well.",
+      "Fruit is good for you."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What shouldn't the patient skip?",
+        "model_answer": "Breakfast."
+      },
+      {
+        "q": "What is bad for him?",
+        "model_answer": "Fizzy drinks."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: give advice on a healthy lifestyle"
+  },
+  "reading": {
+    "title": "Healthy Habits",
+    "text_en": "I'm trying to change my habits. I eat a lot of vegetables and I walk to work. I don't drink fizzy drinks any more. It's important to sleep eight hours, so I go to bed early. I feel much better, and I have more energy. Next month I want to start yoga on Saturdays. My family is happy about my new habits, and my mother is trying some of them too.",
+    "text_uz": "Odatlarimni o'zgartirishga harakat qilyapman. Ko'p sabzavot yeyman va ishga piyoda boraman. Endi gazli ichimliklar ichmayman. Sakkiz soat uxlash muhim, shuning uchun erta yotaman. O'zimni ancha yaxshi his qilyapman va energiyam ko'proq. Kelasi oy shanba kunlari yoga bilan shug'ullanmoqchiman. Oilam yangi odatlarimdan xursand va onam ularning ba'zilarini sinab ko'ryapti.",
+    "key_vocabulary": [
+      "trying",
+      "any more",
+      "early"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Healthy habits."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does he eat?",
+        "answer": "Vegetables."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "How does he feel?",
+        "answer": "Much better."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A2_reading_v2_p04.zip",
+      "file": "A2_U09_L05_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write healthy lifestyle advice for a friend (6 sentences).",
+    "model_answer": "You should eat more fruit. It's important to sleep well. Don't skip breakfast. Exercise three times a week. Fizzy drinks aren't good for you. Walking is good for you.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "It's important sleep well.",
+      "Fruit is good to you."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A2_U09_L05_MC1",
+        "q": "It's important ___ sleep well.",
+        "options": [
+          "to",
+          "for",
+          "of",
+          "that"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "to."
+      },
+      {
+        "id": "A2_U09_L05_MC2",
+        "q": "Fruit is good ___ you.",
+        "options": [
+          "at",
+          "for",
+          "of",
+          "to"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "for."
+      },
+      {
+        "id": "A2_U09_L05_MC3",
+        "q": "Don't ___ breakfast.",
+        "options": [
+          "skipping",
+          "skipped",
+          "skip",
+          "to skip"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "skip."
+      },
+      {
+        "id": "A2_U09_L05_MC4",
+        "q": "Exercise ___ a week.",
+        "options": [
+          "third",
+          "thrice of",
+          "three time",
+          "three times"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "three times."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A2_U09_L05_FB1",
+        "sentence": "It's important ____ sleep.",
+        "answer": "to",
+        "explanation_uz": "to."
+      },
+      {
+        "id": "A2_U09_L05_FB2",
+        "sentence": "Fruit is good ____ you.",
+        "answer": "for",
+        "explanation_uz": "for."
+      },
+      {
+        "id": "A2_U09_L05_FB3",
+        "sentence": "Don't ____ breakfast.",
+        "answer": "skip",
+        "explanation_uz": "skip."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A2_U09_L05_SB1",
+        "words": [
+          "It's",
+          "important",
+          "to",
+          "sleep",
+          "well",
+          "."
+        ],
+        "answer": "It's important to sleep well.",
+        "explanation_uz": "important + to"
+      },
+      {
+        "id": "A2_U09_L05_SB2",
+        "words": [
+          "Fruit",
+          "is",
+          "good",
+          "for",
+          "you",
+          "."
+        ],
+        "answer": "Fruit is good for you.",
+        "explanation_uz": "good for"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A2_U09_L05_TR1",
+        "direction": "en-uz",
+        "source": "Don't skip breakfast.",
+        "answer": "Nonushtani o'tkazib yubormang."
+      },
+      {
+        "id": "A2_U09_L05_TR2",
+        "direction": "uz-en",
+        "source": "Sakkiz soat uxlash muhim.",
+        "answer": "It's important to sleep eight hours."
+      }
+    ],
+    "listening_task": {
+      "id": "A2_U09_L05_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "A2_U09_L05_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "A2_U09_L05_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "You should eat more fruit."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A2_U09_L05_RP1",
+      "scenario": "Health",
+      "ai_role": "Nurse",
+      "learner_role": "You",
+      "goal": "Give lifestyle advice",
+      "useful_expressions": [
+        "You should ...",
+        "It's important to ...",
+        "... is good for you."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "gave 3 tips",
+        "used structures"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A2_U09_L05_RP2",
+      "scenario": "Habits",
+      "ai_role": "Patient",
+      "learner_role": "You",
+      "goal": "Describe your habits",
+      "useful_expressions": [
+        "I eat ...",
+        "I exercise ... a week.",
+        "I don't ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "gave frequency",
+        "gave details"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "healthy",
+      "exercise",
+      "diet",
+      "vegetables",
+      "skip",
+      "energy",
+      "important",
+      "walk",
+      "fizzy drinks",
+      "sugar",
+      "balance",
+      "habit"
+    ],
+    "main_grammar": "it's important to ...; good for you; should; frequency.",
+    "useful_expressions": [
+      "It's important to sleep well.",
+      "Fruit is good for you.",
+      "Don't skip breakfast."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

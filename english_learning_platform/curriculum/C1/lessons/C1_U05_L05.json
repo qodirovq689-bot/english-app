@@ -1,0 +1,796 @@
+{
+  "lesson_id": "C1_U05_L05",
+  "level": "C1",
+  "unit_id": "C1_U05",
+  "lesson_number": 5,
+  "title_en": "Formal That-Clauses",
+  "title_uz": "Rasmiy that-gaplar",
+  "duration_minutes": 12,
+  "topic": "formal that-clauses and nominal structures",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: formal that-clauses and nominal structures",
+      "uz": "Grammatikani qo'llash: formal that-clauses and nominal structures"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U05_L04"
+  ],
+  "communication_outcome": "You can talk and write about: formal that-clauses and nominal structures.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U05_L05_V01",
+      "en": "proposal",
+      "ipa": "/prəˈpəʊzl/",
+      "pronunciation_uz": "prepouzl",
+      "uz": "taklif",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "formal that-clauses and nominal structures",
+      "example_en": "Reject the proposal.",
+      "example_uz": "Taklifni rad eting.",
+      "collocations": "formal proposal",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L05_V02",
+      "en": "requirement",
+      "ipa": "/rɪˈkwaɪəmənt/",
+      "pronunciation_uz": "rikwaymənt",
+      "uz": "talab",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "formal that-clauses and nominal structures",
+      "example_en": "A legal requirement.",
+      "example_uz": "Qonuniy talab.",
+      "collocations": "meet a requirement",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L05_V03",
+      "en": "desirable",
+      "ipa": "/dɪˈzaɪərəbl/",
+      "pronunciation_uz": "dizayerebl",
+      "uz": "maqbul",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "formal that-clauses and nominal structures",
+      "example_en": "Highly desirable.",
+      "example_uz": "Juda maqbul.",
+      "collocations": "highly desirable",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L05_V04",
+      "en": "advisable",
+      "ipa": "/ədˈvaɪzəbl/",
+      "pronunciation_uz": "edvayzebl",
+      "uz": "ma'qul",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "formal that-clauses and nominal structures",
+      "example_en": "It is advisable to...",
+      "example_uz": "... ma'qul.",
+      "collocations": "strongly advisable",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L05_V05",
+      "en": "preferable",
+      "ipa": "/ˈprefrəbl/",
+      "pronunciation_uz": "prefrebl",
+      "uz": "afzal",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "formal that-clauses and nominal structures",
+      "example_en": "Preferable to the alternative.",
+      "example_uz": "Muqobildan afzal.",
+      "collocations": "far preferable",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L05_V06",
+      "en": "inform",
+      "ipa": "/ɪnˈfɔːm/",
+      "pronunciation_uz": "infoom",
+      "uz": "xabardor qilmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "formal that-clauses and nominal structures",
+      "example_en": "Inform the board.",
+      "example_uz": "Kengashni xabardor qiling.",
+      "collocations": "formally inform",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L05_V07",
+      "en": "tax",
+      "ipa": "/tæks/",
+      "pronunciation_uz": "teks",
+      "uz": "soliq",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "formal that-clauses and nominal structures",
+      "example_en": "Cut taxes.",
+      "example_uz": "Soliqlarni kamaytiring.",
+      "collocations": "impose a tax",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L05_V08",
+      "en": "regulate",
+      "ipa": "/ˈreɡjuleɪt/",
+      "pronunciation_uz": "regyuleyt",
+      "uz": "tartibga solmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "formal that-clauses and nominal structures",
+      "example_en": "Regulate trade.",
+      "example_uz": "Savdoni tartibga soling.",
+      "collocations": "tightly regulate",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L05_V09",
+      "en": "clause",
+      "ipa": "/klɔːz/",
+      "pronunciation_uz": "klooz",
+      "uz": "band",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "formal that-clauses and nominal structures",
+      "example_en": "A subordinate clause.",
+      "example_uz": "Tobe gap.",
+      "collocations": "contract clause",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L05_V10",
+      "en": "endorse",
+      "ipa": "/ɪnˈdɔːs/",
+      "pronunciation_uz": "indoos",
+      "uz": "ma'qullamoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "formal that-clauses and nominal structures",
+      "example_en": "Endorse a plan.",
+      "example_uz": "Rejani ma'qullang.",
+      "collocations": "wholeheartedly endorse",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L05_V11",
+      "en": "revise",
+      "ipa": "/rɪˈvaɪz/",
+      "pronunciation_uz": "rivayz",
+      "uz": "qayta ko'rib chiqmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "formal that-clauses and nominal structures",
+      "example_en": "Revise the policy.",
+      "example_uz": "Siyosatni qayta ko'ring.",
+      "collocations": "revise upwards",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L05_V12",
+      "en": "implement",
+      "ipa": "/ˈɪmplɪment/",
+      "pronunciation_uz": "implement",
+      "uz": "amalga oshirmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "formal that-clauses and nominal structures",
+      "example_en": "Implement changes.",
+      "example_uz": "O'zgarishlarni amalga oshiring.",
+      "collocations": "fully implement",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L05_V13",
+      "en": "ambiguous",
+      "ipa": "/æmˈbɪɡjuəs/",
+      "pronunciation_uz": "embigyuəs",
+      "uz": "noaniq",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "formal that-clauses and nominal structures",
+      "example_en": "An ambiguous clause.",
+      "example_uz": "Noaniq band.",
+      "collocations": "deliberately ambiguous",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L05_V14",
+      "en": "disclosure",
+      "ipa": "/dɪsˈkləʊʒə/",
+      "pronunciation_uz": "disklouzhe",
+      "uz": "oshkor qilish",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "formal that-clauses and nominal structures",
+      "example_en": "Full disclosure.",
+      "example_uz": "To'liq oshkor qilish.",
+      "collocations": "public disclosure",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two lawyers review a draft policy.",
+    "context_uz": "Ikki yurist siyosat loyihasini ko'rib chiqadi.",
+    "speakers": [
+      {
+        "name": "Ada",
+        "role": "lawyer"
+      },
+      {
+        "name": "Ben",
+        "role": "lawyer"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Ada",
+        "en": "The proposal that fees be disclosed is welcome.",
+        "uz": "To'lovlar oshkor qilinsin degan taklif ijobiy."
+      },
+      {
+        "line": 2,
+        "speaker": "Ben",
+        "en": "It is advisable that staff be informed first.",
+        "uz": "Avval xodimlarni xabardor qilgan ma'qul."
+      },
+      {
+        "line": 3,
+        "speaker": "Ada",
+        "en": "The requirement that every contract be signed twice seems excessive.",
+        "uz": "Har bir shartnoma ikki marta imzolansin degan talab ortiqcha ko'rinadi."
+      },
+      {
+        "line": 4,
+        "speaker": "Ben",
+        "en": "Whether the board endorses it is unclear.",
+        "uz": "Kengash buni ma'qullashi noaniq."
+      },
+      {
+        "line": 5,
+        "speaker": "Ada",
+        "en": "That the clause is ambiguous worries me.",
+        "uz": "Bandning noaniqligi meni tashvishga soladi."
+      },
+      {
+        "line": 6,
+        "speaker": "Ben",
+        "en": "Then it is desirable that it be revised before it is implemented.",
+        "uz": "Unda amalga oshirilishidan oldin qayta ko'rilishi maqbul."
+      }
+    ],
+    "key_expressions": [
+      "The proposal that fees be disclosed is welcome.",
+      "The requirement that every contract be signed twice seems excessive.",
+      "That the clause is ambiguous worries me."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What proposal is welcome?",
+        "answer": "Fee disclosure."
+      },
+      {
+        "q": "Who should be informed first?",
+        "answer": "Staff."
+      },
+      {
+        "q": "What worries Ada?",
+        "answer": "Ambiguity."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G581",
+      "pattern": "that-clauses after nouns and adjectives of necessity (the requirement that, the suggestion that, it is desirable that); nominal clauses as subject",
+      "explanation_uz": "Ot + that: the proposal that he resign, the demand that taxes be cut, the fact that... Sifat + that: It is desirable/preferable/advisable that he be informed. Subyekt that-gap: That prices rose surprised no one. What/Whether-gap: Whether he agrees is unclear.",
+      "forms": {
+        "positive": "The demand that taxes be cut grew louder.",
+        "negative": "Whether he agrees is not yet clear.",
+        "question": "Is it advisable that she be informed?"
+      },
+      "examples": [
+        {
+          "en": "The demand that taxes be cut grew louder.",
+          "uz": "Soliqlar kamaytirilsin degan talab kuchaydi."
+        },
+        {
+          "en": "That prices rose surprised no one.",
+          "uz": "Narxlar oshgani hech kimni hayratga solmadi."
+        },
+        {
+          "en": "It is advisable that she be informed.",
+          "uz": "Unga xabar berilgani ma'qul."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "The demand that taxes are cut",
+          "correct": "The demand that taxes be cut",
+          "note_uz": "be."
+        },
+        {
+          "incorrect": "That prices rose surprise no one.",
+          "correct": "That prices rose surprised no one.",
+          "note_uz": "surprised."
+        },
+        {
+          "incorrect": "Whether he agrees are unclear.",
+          "correct": "Whether he agrees is unclear.",
+          "note_uz": "is."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "demand / the / taxes / that / be / cut",
+          "answer": "the demand that taxes be cut"
+        },
+        {
+          "prompt": "agrees / whether / he / is / unclear",
+          "answer": "whether he agrees is unclear"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "It is advisable that staff be informed first. Whether the board endorses it is unclear. Then it is desirable that it be revised before it is implemented.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p02_a.zip",
+      "file": "C1_U05_L05_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Welcome?",
+        "options": [
+          "Closure",
+          "Disclosure",
+          "Delay",
+          "Secrecy"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "disclosed."
+      },
+      {
+        "q": "Informed first?",
+        "options": [
+          "Pets",
+          "Rivals",
+          "Staff",
+          "Press"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "staff."
+      },
+      {
+        "q": "Clause?",
+        "options": [
+          "Funny",
+          "Short",
+          "Perfect",
+          "Ambiguous"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "ambiguous."
+      },
+      {
+        "q": "Revise?",
+        "options": [
+          "Before implementing",
+          "Later",
+          "Never",
+          "After"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "before."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "The demand that taxes be cut grew louder.",
+        "uz": "Soliqlar kamaytirilsin degan talab kuchaydi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "The proposal that fees be disclosed is welcome.",
+      "The demand that ... be ...",
+      "It is advisable that ... be ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What proposal is welcome?",
+        "model_answer": "Fee disclosure."
+      },
+      {
+        "q": "Who should be informed first?",
+        "model_answer": "Staff."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: draft formal requirements"
+  },
+  "reading": {
+    "title": "Drafting Formal Clauses",
+    "text_en": "Formal documents rely on nominal that-clauses to state requirements precisely. The requirement that every claim be documented, the recommendation that fees be reviewed, and the demand that disclosure be public all employ the subjunctive. As subjects, that-clauses and whether-clauses carry weight but can seem heavy: that the clause is ambiguous is a concern is often rephrased as it is a concern that the clause is ambiguous. Skilled drafters balance precision with readability. Whether a clause is mandatory or merely advisory should be evident from its wording alone. For this reason, careful drafters avoid ambiguity, and they ensure that each obligation be expressed in terms that no reasonable reader could misinterpret.",
+    "text_uz": "Rasmiy hujjatlar talablarni aniq bildirish uchun nominal that-gaplarga tayanadi. Har bir da'vo hujjatlashtirilsin degan talab, to'lovlar ko'rib chiqilsin degan tavsiya va oshkor qilish ommaviy bo'lsin degan talab subjunktivdan foydalanadi. Subyekt sifatida that va whether gaplari og'irlik beradi, ammo og'ir ko'rinishi mumkin: that the clause is ambiguous is a concern ko'pincha it is a concern that the clause is ambiguous deb qayta yoziladi. Mohir loyihachilar aniqlik va o'qilishlikni muvozanatlaydi. Band majburiymi yoki shunchaki tavsiyaviymi, buni uning ifodasidanoq bilish mumkin bo'lishi kerak. Shu sababli ehtiyotkor tuzuvchilar noaniqlikdan qochadi va har bir majburiyat hech bir oqilona o'quvchi noto'g'ri tushunmaydigan tarzda ifodalanishini ta'minlaydi.",
+    "key_vocabulary": [
+      "nominal",
+      "drafters",
+      "readability"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Drafting formal clauses."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What do documents rely on?",
+        "answer": "Nominal that-clauses."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What do skilled drafters balance?",
+        "answer": "Precision and readability."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p03.zip",
+      "file": "C1_U05_L05_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 5 sentences using formal that-clauses.",
+    "model_answer": "The proposal that fees be disclosed was approved. It is advisable that staff be informed. That prices rose surprised no one. Whether he agrees is unclear. The requirement that forms be signed is strict.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "The demand that taxes are cut",
+      "That prices rose surprise no one."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U05_L05_MC1",
+        "q": "The demand that taxes ___ cut grew.",
+        "options": [
+          "were",
+          "be",
+          "are",
+          "being"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "be."
+      },
+      {
+        "id": "C1_U05_L05_MC2",
+        "q": "It is advisable that she ___ informed.",
+        "options": [
+          "is",
+          "was",
+          "be",
+          "being"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "be."
+      },
+      {
+        "id": "C1_U05_L05_MC3",
+        "q": "___ prices rose surprised no one.",
+        "options": [
+          "What",
+          "Which",
+          "Who",
+          "That"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "that."
+      },
+      {
+        "id": "C1_U05_L05_MC4",
+        "q": "Whether he agrees ___ unclear.",
+        "options": [
+          "is",
+          "do",
+          "are",
+          "have"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "is."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U05_L05_FB1",
+        "sentence": "The demand that taxes ____ cut. (be)",
+        "answer": "be",
+        "explanation_uz": "be."
+      },
+      {
+        "id": "C1_U05_L05_FB2",
+        "sentence": "It is advisable that she ____ informed. (be)",
+        "answer": "be",
+        "explanation_uz": "be."
+      },
+      {
+        "id": "C1_U05_L05_FB3",
+        "sentence": "____ he agrees is unclear. (whether)",
+        "answer": "Whether",
+        "explanation_uz": "Whether."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U05_L05_SB1",
+        "words": [
+          "The",
+          "demand",
+          "that",
+          "taxes",
+          "be",
+          "cut",
+          "grew",
+          "."
+        ],
+        "answer": "The demand that taxes be cut grew.",
+        "explanation_uz": "noun + that"
+      },
+      {
+        "id": "C1_U05_L05_SB2",
+        "words": [
+          "Whether",
+          "he",
+          "agrees",
+          "is",
+          "unclear",
+          "."
+        ],
+        "answer": "Whether he agrees is unclear.",
+        "explanation_uz": "whether"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U05_L05_TR1",
+        "direction": "en-uz",
+        "source": "It is advisable that staff be informed.",
+        "answer": "Xodimlarni xabardor qilgan ma'qul."
+      },
+      {
+        "id": "C1_U05_L05_TR2",
+        "direction": "uz-en",
+        "source": "Soliqlar kamaytirilsin degan talab kuchaydi.",
+        "answer": "The demand that taxes be cut grew louder."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U05_L05_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U05_L05_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U05_L05_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "The proposal that fees be disclosed was approved."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U05_L05_RP1",
+      "scenario": "Review",
+      "ai_role": "Lawyer",
+      "learner_role": "You",
+      "goal": "Critique a draft",
+      "useful_expressions": [
+        "the requirement that",
+        "it is advisable that",
+        "whether"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U05_L05_RP2",
+      "scenario": "Review",
+      "ai_role": "Colleague",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "that ... worries me",
+        "it is desirable",
+        "revised"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "proposal",
+      "requirement",
+      "desirable",
+      "advisable",
+      "preferable",
+      "inform",
+      "tax",
+      "regulate",
+      "clause",
+      "endorse",
+      "revise",
+      "implement",
+      "ambiguous",
+      "disclosure"
+    ],
+    "main_grammar": "formal that-clauses.",
+    "useful_expressions": [
+      "The demand that ... be ...",
+      "It is advisable that ... be ...",
+      "Whether ... is ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

@@ -1,0 +1,732 @@
+{
+  "lesson_id": "A1_U08_L01",
+  "level": "A1",
+  "unit_id": "A1_U08",
+  "lesson_number": 1,
+  "title_en": "My Bedroom",
+  "title_uz": "Mening yotoqxonam",
+  "duration_minutes": 12,
+  "topic": "Bedroom furniture",
+  "learning_objectives": [
+    {
+      "en": "Name furniture in a bedroom",
+      "uz": "Yotoqxonadagi jihozlarni nomlash"
+    },
+    {
+      "en": "Use have got / has got for possessions",
+      "uz": "Egalik uchun have got / has got ishlatish"
+    },
+    {
+      "en": "Ask and answer Have you got...?",
+      "uz": "Have you got...? savoliga savol berish va javob qaytarish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U07_L08"
+  ],
+  "communication_outcome": "You can describe the furniture you have in your room.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U08_L01_V01",
+      "en": "bed",
+      "ipa": "/bed/",
+      "pronunciation_uz": "bed",
+      "uz": "krovat",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Bedroom furniture",
+      "example_en": "I have got a big bed.",
+      "example_uz": "Mening katta krovatim bor.",
+      "collocations": "a single bed",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L01_V02",
+      "en": "wardrobe",
+      "ipa": "/ˈwɔːdrəʊb/",
+      "pronunciation_uz": "vodroub",
+      "uz": "kiyim shkafi",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Bedroom furniture",
+      "example_en": "The wardrobe is next to the door.",
+      "example_uz": "Kiyim shkafi eshik yonida.",
+      "collocations": "a wooden wardrobe",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L01_V03",
+      "en": "desk",
+      "ipa": "/desk/",
+      "pronunciation_uz": "desk",
+      "uz": "ish stoli",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Bedroom furniture",
+      "example_en": "She has got a small desk.",
+      "example_uz": "Uning kichkina ish stoli bor.",
+      "collocations": "a study desk",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L01_V04",
+      "en": "chair",
+      "ipa": "/tʃeə/",
+      "pronunciation_uz": "chee",
+      "uz": "stul",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Bedroom furniture",
+      "example_en": "There is a chair at my desk.",
+      "example_uz": "Ish stolimda stul bor.",
+      "collocations": "a comfortable chair",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L01_V05",
+      "en": "lamp",
+      "ipa": "/læmp/",
+      "pronunciation_uz": "lemp",
+      "uz": "chiroq",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Bedroom furniture",
+      "example_en": "I turn on the lamp at night.",
+      "example_uz": "Men kechqurun chiroqni yoqaman.",
+      "collocations": "a desk lamp",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L01_V06",
+      "en": "shelf",
+      "ipa": "/ʃelf/",
+      "pronunciation_uz": "shelf",
+      "uz": "javon",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Bedroom furniture",
+      "example_en": "My books are on the shelf.",
+      "example_uz": "Kitoblarim javonda.",
+      "collocations": "a book shelf",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L01_V07",
+      "en": "carpet",
+      "ipa": "/ˈkɑːpɪt/",
+      "pronunciation_uz": "kaapit",
+      "uz": "gilam",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Bedroom furniture",
+      "example_en": "We have got a red carpet.",
+      "example_uz": "Bizda qizil gilam bor.",
+      "collocations": "a soft carpet",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L01_V08",
+      "en": "curtain",
+      "ipa": "/ˈkɜːtn/",
+      "pronunciation_uz": "keetn",
+      "uz": "parda",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Bedroom furniture",
+      "example_en": "The curtains are blue.",
+      "example_uz": "Pardalar ko'k.",
+      "collocations": "open the curtains",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L01_V09",
+      "en": "sofa",
+      "ipa": "/ˈsəʊfə/",
+      "pronunciation_uz": "soufe",
+      "uz": "divan",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Bedroom furniture",
+      "example_en": "They have got a new sofa.",
+      "example_uz": "Ularning yangi divani bor.",
+      "collocations": "a leather sofa",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L01_V10",
+      "en": "pillow",
+      "ipa": "/ˈpɪləʊ/",
+      "pronunciation_uz": "pilou",
+      "uz": "yostiq",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Bedroom furniture",
+      "example_en": "I need a soft pillow.",
+      "example_uz": "Menga yumshoq yostiq kerak.",
+      "collocations": "a soft pillow",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Kate shows her bedroom to Ben on a video call.",
+    "context_uz": "Keyt yotoqxonasini Benga video qo'ng'iroqda ko'rsatmoqda.",
+    "speakers": [
+      {
+        "name": "Kate",
+        "role": "shows her room"
+      },
+      {
+        "name": "Ben",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Ben",
+        "en": "Hi Kate! Is this your bedroom?",
+        "uz": "Salom Keyt! Bu sening yotoqxonangmi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Kate",
+        "en": "Yes, it is. I've got a bed and a desk.",
+        "uz": "Ha. Mening krovatim va ish stolim bor."
+      },
+      {
+        "line": 3,
+        "speaker": "Ben",
+        "en": "Have you got a wardrobe?",
+        "uz": "Kiyim shkafing bormi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Kate",
+        "en": "Yes, I have. It's behind the door.",
+        "uz": "Ha, bor. U eshik orqasida."
+      },
+      {
+        "line": 5,
+        "speaker": "Ben",
+        "en": "Has your room got a carpet?",
+        "uz": "Xonangda gilam bormi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Kate",
+        "en": "No, it hasn't, but it's got big curtains.",
+        "uz": "Yo'q, yo'q, lekin katta pardalari bor."
+      },
+      {
+        "line": 7,
+        "speaker": "Ben",
+        "en": "Have you got a sofa?",
+        "uz": "Divaning bormi?"
+      },
+      {
+        "line": 8,
+        "speaker": "Kate",
+        "en": "No, I haven't. I've got a chair and a lamp.",
+        "uz": "Yo'q. Mening stulim va chiroqim bor."
+      }
+    ],
+    "key_expressions": [
+      "Have you got a wardrobe?",
+      "Yes, I have.",
+      "No, it hasn't."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What has Kate got in her room?",
+        "answer": "A bed and a desk."
+      },
+      {
+        "q": "Has Kate got a sofa?",
+        "answer": "No, she hasn't."
+      },
+      {
+        "q": "Has the room got a carpet?",
+        "answer": "No, it hasn't."
+      }
+    ],
+    "shadowing_task": "Say: I've got a bed. I haven't got a sofa."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G057",
+      "pattern": "I/you/we/they have got; he/she/it has got. Negative: haven't/hasn't got. Question: Have/Has ... got?",
+      "explanation_uz": "Egalikni bildirish uchun 'have got' ishlatiladi: I've got a bed (Menda krovat bor). He/She/It bilan 'has got': She's got a desk. Inkor: I haven't got a sofa. He hasn't got a lamp. Savol: Have you got a wardrobe? Has she got a desk? Qisqa javob: Yes, I have. / No, she hasn't. Eslatma: 'got' har doim qoladi, 'Have you a desk?' emas.",
+      "forms": {
+        "positive": "I've got a desk. She's got a lamp.",
+        "negative": "I haven't got a sofa. He hasn't got a carpet.",
+        "question": "Have you got a desk? Has she got a lamp?"
+      },
+      "examples": [
+        {
+          "en": "I've got a big bed.",
+          "uz": "Mening katta krovatim bor."
+        },
+        {
+          "en": "She has got two chairs.",
+          "uz": "Uning ikkita stuli bor."
+        },
+        {
+          "en": "Have you got a lamp?",
+          "uz": "Chiroqing bormi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "She have got a desk.",
+          "correct": "She has got a desk.",
+          "note_uz": "he/she/it bilan has ishlatiladi."
+        },
+        {
+          "incorrect": "Have you a lamp?",
+          "correct": "Have you got a lamp?",
+          "note_uz": "'got' ni tashlab ketmang."
+        },
+        {
+          "incorrect": "He hasn't got a sofas.",
+          "correct": "He hasn't got a sofa.",
+          "note_uz": "a dan keyin birlik ot keladi."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "I / a desk (positive)",
+          "answer": "I've got a desk."
+        },
+        {
+          "prompt": "she / a sofa (negative)",
+          "answer": "She hasn't got a sofa."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Kate: This is my room. I've got a bed and a desk. Ben: Have you got a wardrobe? Kate: Yes, I have. Ben: Has your room got a carpet? Kate: No, it hasn't. It's got big curtains.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U08_L01_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What has Kate got?",
+        "options": [
+          "a bed and a desk",
+          "a carpet",
+          "a wardrobe only",
+          "a sofa"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Keyt: bed va desk."
+      },
+      {
+        "q": "Has the room got a carpet?",
+        "options": [
+          "Yes, it has",
+          "No, it hasn't",
+          "No, it isn't",
+          "Yes, it is"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Gilam yo'q."
+      },
+      {
+        "q": "What has the room got?",
+        "options": [
+          "a sofa",
+          "a bike",
+          "big curtains",
+          "a lamp only"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Katta pardalari bor."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "got",
+        "uz": "bor (have got)"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "I've got a bed.",
+      "I haven't got a sofa.",
+      "Has she got a lamp?",
+      "Yes, she has.",
+      "No, she hasn't."
+    ],
+    "pronunciation_focus": "'wardrobe' - ikki bo'g'in: WAR-drobe, urg'u birinchi bo'g'inda. 'I've' - aiv (qisqa).",
+    "question_answer": [
+      {
+        "q": "Have you got a desk?",
+        "model_answer": "Yes, I have."
+      },
+      {
+        "q": "Has your room got a carpet?",
+        "model_answer": "No, it hasn't."
+      }
+    ],
+    "sentence_construction": [
+      "Make three sentences with I've got.",
+      "Make two sentences with I haven't got."
+    ],
+    "short_monologue": "Tell your partner what you've got in your room.",
+    "ai_tutor_conversation": "The AI tutor is Ben. Tell him what furniture you have got in your room."
+  },
+  "reading": {
+    "title": "Kate's Room",
+    "text_en": "This is Kate's bedroom. It is small, but it is nice. Kate has got a bed, a desk and a chair. She has got a lamp and a shelf, too. Her books are on the shelf. The room has not got a sofa and it has not got a carpet, but it has got big blue curtains. Kate likes her room.",
+    "text_uz": "Bu Keytning yotoqxonasi. U kichkina, lekin yoqimli. Keytning krovati, ish stoli va stuli bor. Uning chiroq va javoni ham bor. Kitoblari javonda. Xonada divan ham, gilam ham yo'q, lekin katta ko'k pardalari bor. Keyt xonasini yaxshi ko'radi.",
+    "key_vocabulary": [
+      "small",
+      "nice",
+      "books"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Kate's bedroom."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What has the room got?",
+        "answer": "Big blue curtains."
+      },
+      {
+        "q": "Where are the books?",
+        "answer": "On the shelf."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Does Kate like her room?",
+        "answer": "Yes, she does."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U08_L01_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Xonangizda nima borligini 6 ta gapda yozing.",
+    "model_answer": "I've got a bed and a desk. I've got a lamp. I haven't got a sofa. My room has got a shelf. It hasn't got a carpet. I like my room.",
+    "assessment_criteria": [
+      "Uses have got / has got",
+      "Uses negative forms"
+    ],
+    "common_mistakes": [
+      "She have got",
+      "Have you a lamp?"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U08_L01_MC1",
+        "q": "She ___ got a desk.",
+        "options": [
+          "has",
+          "have",
+          "does",
+          "is"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "she bilan has got."
+      },
+      {
+        "id": "A1_U08_L01_MC2",
+        "q": "I ___ got a sofa.",
+        "options": [
+          "don't",
+          "haven't",
+          "isn't",
+          "hasn't"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "I bilan haven't got."
+      },
+      {
+        "id": "A1_U08_L01_MC3",
+        "q": "___ you got a lamp?",
+        "options": [
+          "Are",
+          "Has",
+          "Have",
+          "Do"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "you bilan Have."
+      },
+      {
+        "id": "A1_U08_L01_MC4",
+        "q": "It ___ got a carpet.",
+        "options": [
+          "isn't",
+          "haven't",
+          "aren't",
+          "hasn't"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "it bilan hasn't got."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U08_L01_FB1",
+        "sentence": "I ____ got a wardrobe. (+)",
+        "answer": "have",
+        "explanation_uz": "I bilan have got."
+      },
+      {
+        "id": "A1_U08_L01_FB2",
+        "sentence": "She ____ got a sofa. (-)",
+        "answer": "hasn't",
+        "explanation_uz": "she bilan hasn't got."
+      },
+      {
+        "id": "A1_U08_L01_FB3",
+        "sentence": "____ he got a desk?",
+        "answer": "Has",
+        "explanation_uz": "he bilan Has."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U08_L01_SB1",
+        "words": [
+          "got",
+          "I've",
+          "a",
+          "desk",
+          "."
+        ],
+        "answer": "I've got a desk.",
+        "explanation_uz": "I've + got + ot."
+      },
+      {
+        "id": "A1_U08_L01_SB2",
+        "words": [
+          "Has",
+          "got",
+          "she",
+          "a",
+          "lamp",
+          "?"
+        ],
+        "answer": "Has she got a lamp?",
+        "explanation_uz": "Has + ega + got."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U08_L01_TR1",
+        "direction": "en-uz",
+        "source": "I've got a big bed.",
+        "answer": "Mening katta krovatim bor."
+      },
+      {
+        "id": "A1_U08_L01_TR2",
+        "direction": "uz-en",
+        "source": "Uning ish stoli yo'q.",
+        "answer": "She hasn't got a desk."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U08_L01_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va xonadagi jihozlarni belgilang."
+    },
+    "speaking_task": {
+      "id": "A1_U08_L01_ST1",
+      "instruction_uz": "Xonangizdagi 5 ta narsani ayting."
+    },
+    "writing_task": {
+      "id": "A1_U08_L01_WT1",
+      "instruction_uz": "Xonangiz haqida yozing.",
+      "model_answer": "I've got a bed, a desk and a chair. I haven't got a sofa. I've got a lamp."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U08_L01_RP1",
+      "scenario": "My bedroom",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Tell what you've got",
+      "useful_expressions": [
+        "I've got ...",
+        "I haven't got ...",
+        "Have you got ...?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "correct have/has"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U08_L01_RP2",
+      "scenario": "Room game",
+      "ai_role": "Teacher",
+      "learner_role": "You",
+      "goal": "Ask 3 questions",
+      "useful_expressions": [
+        "Have you got ...?",
+        "Yes, I have.",
+        "No, I haven't."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 questions",
+        "short answers"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "bed",
+      "wardrobe",
+      "desk",
+      "chair",
+      "lamp",
+      "shelf",
+      "carpet",
+      "curtain",
+      "sofa",
+      "pillow"
+    ],
+    "main_grammar": "have got: I/you/we/they have got, he/she/it has got.",
+    "useful_expressions": [
+      "I've got ...",
+      "I haven't got ...",
+      "Have you got ...?"
+    ],
+    "checklist": [
+      "I can name furniture",
+      "I can use have/has got",
+      "I can ask Have you got...?"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write 8 sentences about your room with have got.",
+    "Ask a friend three Have you got...? questions."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

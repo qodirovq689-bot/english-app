@@ -1,0 +1,750 @@
+{
+  "lesson_id": "A2_U18_L02",
+  "level": "A2",
+  "unit_id": "A2_U18",
+  "lesson_number": 2,
+  "title_en": "I'd Like to Open an Account",
+  "title_uz": "Hisob ochmoqchiman",
+  "duration_minutes": 12,
+  "topic": "Opening a bank account",
+  "learning_objectives": [
+    {
+      "en": "Review and use: opening a bank account",
+      "uz": "Takrorlash va qo'llash: opening a bank account"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your A1 skills",
+      "uz": "A1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "A2_U18_L01"
+  ],
+  "communication_outcome": "You can handle a real-life situation: opening a bank account.",
+  "vocabulary": [
+    {
+      "vocab_id": "A2_U18_L02_V01",
+      "en": "bank",
+      "ipa": "/bæŋk/",
+      "pronunciation_uz": "benk",
+      "uz": "bank",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Opening a bank account",
+      "example_en": "I go to the bank.",
+      "example_uz": "Bankka boraman.",
+      "collocations": "a local bank",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L02_V02",
+      "en": "account",
+      "ipa": "/əˈkaʊnt/",
+      "pronunciation_uz": "ekaunt",
+      "uz": "hisob raqami",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Opening a bank account",
+      "example_en": "I have a savings account.",
+      "example_uz": "Jamg'arma hisobim bor.",
+      "collocations": "open an account",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L02_V03",
+      "en": "savings",
+      "ipa": "/ˈseɪvɪŋz/",
+      "pronunciation_uz": "seyvingz",
+      "uz": "jamg'arma",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Opening a bank account",
+      "example_en": "I keep my savings in the bank.",
+      "example_uz": "Jamg'armamni bankda saqlayman.",
+      "collocations": "a savings account",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L02_V04",
+      "en": "current account",
+      "ipa": "/ˈkʌrənt əˈkaʊnt/",
+      "pronunciation_uz": "karent ekaunt",
+      "uz": "joriy hisob",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Opening a bank account",
+      "example_en": "I have a current account.",
+      "example_uz": "Joriy hisobim bor.",
+      "collocations": "a current account",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L02_V05",
+      "en": "balance",
+      "ipa": "/ˈbæləns/",
+      "pronunciation_uz": "beleens",
+      "uz": "qoldiq",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Opening a bank account",
+      "example_en": "Check your balance.",
+      "example_uz": "Qoldiqni tekshiring.",
+      "collocations": "an account balance",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L02_V06",
+      "en": "deposit",
+      "ipa": "/dɪˈpɒzɪt/",
+      "pronunciation_uz": "dipozit",
+      "uz": "pul qo'yish",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Opening a bank account",
+      "example_en": "I deposit money weekly.",
+      "example_uz": "Haftada pul qo'yaman.",
+      "collocations": "deposit cash",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L02_V07",
+      "en": "withdraw",
+      "ipa": "/wɪðˈdrɔː/",
+      "pronunciation_uz": "widhdroo",
+      "uz": "yechmoq",
+      "part_of_speech": "verb",
+      "level": "A2",
+      "topic": "Opening a bank account",
+      "example_en": "I withdrew fifty dollars.",
+      "example_uz": "Ellik dollar yechdim.",
+      "collocations": "withdraw cash",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L02_V08",
+      "en": "ID",
+      "ipa": "/ˌaɪ ˈdiː/",
+      "pronunciation_uz": "ay dii",
+      "uz": "shaxsiy hujjat",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Opening a bank account",
+      "example_en": "Please show your ID.",
+      "example_uz": "Hujjatingizni ko'rsating.",
+      "collocations": "a photo ID",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L02_V09",
+      "en": "fee",
+      "ipa": "/fiː/",
+      "pronunciation_uz": "fii",
+      "uz": "to'lov",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Opening a bank account",
+      "example_en": "There's a small fee.",
+      "example_uz": "Kichik to'lov bor.",
+      "collocations": "a monthly fee",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L02_V10",
+      "en": "interest",
+      "ipa": "/ˈɪntrəst/",
+      "pronunciation_uz": "intrest",
+      "uz": "foiz",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Opening a bank account",
+      "example_en": "The interest is low.",
+      "example_uz": "Foiz past.",
+      "collocations": "earn interest",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L02_V11",
+      "en": "signature",
+      "ipa": "/ˈsɪgnətʃə/",
+      "pronunciation_uz": "signeche",
+      "uz": "imzo",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Opening a bank account",
+      "example_en": "I need your signature.",
+      "example_uz": "Imzoyingiz kerak.",
+      "collocations": "a signature",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A2_U18_L02_V12",
+      "en": "statement",
+      "ipa": "/ˈsteɪtmənt/",
+      "pronunciation_uz": "steytment",
+      "uz": "ko'chirma",
+      "part_of_speech": "noun",
+      "level": "A2",
+      "topic": "Opening a bank account",
+      "example_en": "A bank statement.",
+      "example_uz": "Bank ko'chirmasi.",
+      "collocations": "a monthly statement",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A customer opens an account at a bank.",
+    "context_uz": "Mijoz bankda hisob ochadi.",
+    "speakers": [
+      {
+        "name": "Clerk",
+        "role": "bank clerk"
+      },
+      {
+        "name": "Dana",
+        "role": "customer"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Dana",
+        "en": "Good morning. I'd like to open a bank account, please.",
+        "uz": "Xayrli tong. Bank hisobi ochmoqchiman, iltimos."
+      },
+      {
+        "line": 2,
+        "speaker": "Clerk",
+        "en": "Of course. What type of account would you like?",
+        "uz": "Albatta. Qanday hisob xohlaysiz?"
+      },
+      {
+        "line": 3,
+        "speaker": "Dana",
+        "en": "A current account, because I'm starting a new job, so I need a place for my salary.",
+        "uz": "Joriy hisob, chunki yangi ishni boshlayapman, shuning uchun maoshim uchun joy kerak."
+      },
+      {
+        "line": 4,
+        "speaker": "Clerk",
+        "en": "OK. Could I see your ID? You also need to fill in this form.",
+        "uz": "Yaxshi. Hujjatingizni ko'rsam bo'ladimi? Yana mana bu anketani to'ldirishingiz kerak."
+      },
+      {
+        "line": 5,
+        "speaker": "Dana",
+        "en": "Is there a monthly fee?",
+        "uz": "Oylik to'lov bormi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Clerk",
+        "en": "No, there isn't. We'll send your card in a week.",
+        "uz": "Yo'q. Kartangizni bir haftada yuboramiz."
+      }
+    ],
+    "key_expressions": [
+      "I'd like to open an account.",
+      "Could I see your ID?",
+      "Is there a monthly fee?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Which account does Dana want?",
+        "answer": "A current account."
+      },
+      {
+        "q": "Why?",
+        "answer": "For her salary."
+      },
+      {
+        "q": "Is there a fee?",
+        "answer": "No."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A2_G138",
+      "pattern": "Bank language: I'd like to open an account; Could I see your ID? You need to fill in a form; because/so for reasons.",
+      "explanation_uz": "Bank hisobi: I'd like to open a savings account. Could I see your ID? You need to fill in this form. We'll send you a card in a week. Sabab: I want an account because I'm starting a job, so I need a place for my salary. Savol: What documents do I need? Is there a monthly fee?",
+      "forms": {
+        "positive": "I'd like to open an account. You need an ID.",
+        "negative": "There isn't a monthly fee.",
+        "question": "What documents do I need? Is there a fee?"
+      },
+      "examples": [
+        {
+          "en": "I'd like to open a bank account.",
+          "uz": "Bank hisobi ochmoqchiman."
+        },
+        {
+          "en": "You need to fill in this form.",
+          "uz": "Mana bu anketani to'ldirishingiz kerak."
+        },
+        {
+          "en": "Is there a monthly fee?",
+          "uz": "Oylik to'lov bormi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I want open an account.",
+          "correct": "I'd like to open an account.",
+          "note_uz": "would like to + fe'l."
+        },
+        {
+          "incorrect": "You need fill in.",
+          "correct": "You need to fill in.",
+          "note_uz": "need to + fe'l."
+        },
+        {
+          "incorrect": "I need an account because so I get a job.",
+          "correct": "I need an account because I'm starting a job.",
+          "note_uz": "because va so birga emas."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "open / I'd / account / an / to / like",
+          "answer": "I'd like to open an account."
+        },
+        {
+          "prompt": "form / need / this / to / fill / in / you",
+          "answer": "You need to fill in this form."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: I'd like to deposit some money. B: How much? A: Five hundred dollars. B: Please sign here. A: Could I have a receipt? B: Of course.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A2_audio_p04_b.zip",
+      "file": "A2_U18_L02_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Action?",
+        "options": [
+          "Borrow",
+          "Close",
+          "Deposit",
+          "Withdraw"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "deposit."
+      },
+      {
+        "q": "Amount?",
+        "options": [
+          "$50",
+          "$5",
+          "$5000",
+          "$500"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "five hundred."
+      },
+      {
+        "q": "Also?",
+        "options": [
+          "Receipt",
+          "Card",
+          "Loan",
+          "Pen"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "receipt."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "I'd like to open a bank account.",
+        "uz": "Bank hisobi ochmoqchiman."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Good morning. I'd like to open a bank account, please.",
+      "I'd like to open an account.",
+      "Could I see your ID?"
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "Which account does Dana want?",
+        "model_answer": "A current account."
+      },
+      {
+        "q": "Why?",
+        "model_answer": "For her salary."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: open a bank account"
+  },
+  "reading": {
+    "title": "Account Information",
+    "text_en": "With our Smart Saver account you earn interest on your savings. You can open it online or at any branch. You need an ID and proof of address. There is no monthly fee. You can deposit and withdraw money at any time. We'll send you a card in five days. You can check your balance with our mobile app at any time. Our friendly staff are ready to answer any questions you have. Open your account today and start saving for your future.",
+    "text_uz": "Smart Saver hisobi bilan jamg'armangizdan foiz olasiz. Uni onlayn yoki istalgan filialda ochishingiz mumkin. Hujjat va yashash joyi tasdig'i kerak. Oylik to'lov yo'q. Istalgan vaqtda pul qo'yish va yechish mumkin. Kartangizni besh kunda yuboramiz. Hisobingizdagi qoldiqni istalgan vaqtda mobil ilovamiz orqali tekshirishingiz mumkin. Xushmuomala xodimlarimiz har qanday savolingizga javob berishga tayyor. Hisobingizni bugun oching va kelajagingiz uchun jamg'arishni boshlang.",
+    "key_vocabulary": [
+      "proof",
+      "branch",
+      "any time"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Account information."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What do you earn?",
+        "answer": "Interest."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Is there a monthly fee?",
+        "answer": "No."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A2_reading_v2_p08.zip",
+      "file": "A2_U18_L02_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write a conversation to open a bank account (8 lines).",
+    "model_answer": "Clerk: How can I help? Customer: I'd like to open an account. Clerk: What type? Customer: A savings account. Clerk: Could I see your ID? Customer: Here you are. Clerk: Please sign here. Customer: Thank you.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "I want open an account.",
+      "You need fill in."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A2_U18_L02_MC1",
+        "q": "I'd like ___ open an account.",
+        "options": [
+          "-",
+          "at",
+          "to",
+          "for"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "to."
+      },
+      {
+        "id": "A2_U18_L02_MC2",
+        "q": "You need ___ fill in this form.",
+        "options": [
+          "for",
+          "at",
+          "-",
+          "to"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "to."
+      },
+      {
+        "id": "A2_U18_L02_MC3",
+        "q": "Could I see your ___?",
+        "options": [
+          "ID",
+          "IDs",
+          "identity's",
+          "I.D.s"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "ID."
+      },
+      {
+        "id": "A2_U18_L02_MC4",
+        "q": "Is there a monthly ___?",
+        "options": [
+          "feeing",
+          "fee",
+          "feed",
+          "fees"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "fee."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A2_U18_L02_FB1",
+        "sentence": "I'd like ____ open an account.",
+        "answer": "to",
+        "explanation_uz": "to."
+      },
+      {
+        "id": "A2_U18_L02_FB2",
+        "sentence": "You need ____ fill in a form.",
+        "answer": "to",
+        "explanation_uz": "to."
+      },
+      {
+        "id": "A2_U18_L02_FB3",
+        "sentence": "Is there a ____?",
+        "answer": "fee",
+        "explanation_uz": "fee."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A2_U18_L02_SB1",
+        "words": [
+          "I'd",
+          "like",
+          "to",
+          "open",
+          "an",
+          "account",
+          "."
+        ],
+        "answer": "I'd like to open an account.",
+        "explanation_uz": "I'd like to + verb"
+      },
+      {
+        "id": "A2_U18_L02_SB2",
+        "words": [
+          "Could",
+          "I",
+          "see",
+          "your",
+          "ID",
+          "?"
+        ],
+        "answer": "Could I see your ID?",
+        "explanation_uz": "Could I see"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A2_U18_L02_TR1",
+        "direction": "en-uz",
+        "source": "I'd like to deposit money.",
+        "answer": "Pul qo'ymoqchiman."
+      },
+      {
+        "id": "A2_U18_L02_TR2",
+        "direction": "uz-en",
+        "source": "Qoldiqni tekshirdim.",
+        "answer": "I checked the balance."
+      }
+    ],
+    "listening_task": {
+      "id": "A2_U18_L02_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "A2_U18_L02_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "A2_U18_L02_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Clerk: How can I help? Customer: I'd like to open an account."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A2_U18_L02_RP1",
+      "scenario": "Bank",
+      "ai_role": "Customer",
+      "learner_role": "You",
+      "goal": "Open an account",
+      "useful_expressions": [
+        "I'd like to ...",
+        "I need it because ...",
+        "Is there a ...?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "gave reason",
+        "asked about fee"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A2_U18_L02_RP2",
+      "scenario": "Clerk",
+      "ai_role": "Clerk",
+      "learner_role": "You",
+      "goal": "Help a customer",
+      "useful_expressions": [
+        "Could I see ...?",
+        "You need to ...",
+        "We'll send ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked for ID",
+        "explained steps"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "bank",
+      "account",
+      "savings",
+      "current account",
+      "balance",
+      "deposit",
+      "withdraw",
+      "ID",
+      "fee",
+      "interest",
+      "signature",
+      "statement"
+    ],
+    "main_grammar": "opening a bank account.",
+    "useful_expressions": [
+      "I'd like to open an account.",
+      "Could I see your ID?",
+      "Is there a monthly fee?"
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

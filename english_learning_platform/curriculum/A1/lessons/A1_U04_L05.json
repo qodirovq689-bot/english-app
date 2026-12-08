@@ -1,0 +1,736 @@
+{
+  "lesson_id": "A1_U04_L05",
+  "level": "A1",
+  "unit_id": "A1_U04",
+  "lesson_number": 5,
+  "title_en": "What Time Do You...? My Schedule",
+  "title_uz": "Soat nechada...? Mening jadvalim",
+  "duration_minutes": 12,
+  "topic": "Daily schedule questions",
+  "learning_objectives": [
+    {
+      "en": "Ask What time do you ...?",
+      "uz": "What time do you ...? deb so'rash"
+    },
+    {
+      "en": "Answer with at + time",
+      "uz": "at + vaqt bilan javob berish"
+    },
+    {
+      "en": "Talk about a daily schedule",
+      "uz": "Kundalik jadval haqida gapirish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U04_L04"
+  ],
+  "communication_outcome": "You can ask and answer about when people do daily activities.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U04_L05_V01",
+      "en": "get up",
+      "ipa": "/ˌget ˈʌp/",
+      "pronunciation_uz": "get ap",
+      "uz": "turmoq",
+      "part_of_speech": "phrasal verb",
+      "level": "A1",
+      "topic": "Daily schedule questions",
+      "example_en": "I get up at six.",
+      "example_uz": "Men oltida turaman.",
+      "collocations": "get up early",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L05_V02",
+      "en": "have breakfast",
+      "ipa": "/hæv ˈbrekfəst/",
+      "pronunciation_uz": "hev brekfest",
+      "uz": "nonushta qilmoq",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Daily schedule questions",
+      "example_en": "I have breakfast at seven.",
+      "example_uz": "Men yettida nonushta qilaman.",
+      "collocations": "have breakfast",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L05_V03",
+      "en": "start work",
+      "ipa": "/stɑːt ˈwɜːk/",
+      "pronunciation_uz": "staat vook",
+      "uz": "ishni boshlamoq",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Daily schedule questions",
+      "example_en": "I start work at nine.",
+      "example_uz": "Men ishni to'qqizda boshlayman.",
+      "collocations": "start work late",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L05_V04",
+      "en": "have lunch",
+      "ipa": "/hæv ˈlʌntʃ/",
+      "pronunciation_uz": "hev lanch",
+      "uz": "tushlik qilmoq",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Daily schedule questions",
+      "example_en": "We have lunch at one.",
+      "example_uz": "Biz birda tushlik qilamiz.",
+      "collocations": "have lunch",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L05_V05",
+      "en": "finish work",
+      "ipa": "/ˈfɪnɪʃ ˈwɜːk/",
+      "pronunciation_uz": "finish vook",
+      "uz": "ishni tugatmoq",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Daily schedule questions",
+      "example_en": "I finish work at five.",
+      "example_uz": "Men ishni beshda tugataman.",
+      "collocations": "finish work early",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L05_V06",
+      "en": "go home",
+      "ipa": "/ɡəʊ ˈhəʊm/",
+      "pronunciation_uz": "gou houm",
+      "uz": "uyga ketmoq",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Daily schedule questions",
+      "example_en": "They go home at six.",
+      "example_uz": "Ular oltida uyga ketadi.",
+      "collocations": "go home late",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L05_V07",
+      "en": "have dinner",
+      "ipa": "/hæv ˈdɪnə/",
+      "pronunciation_uz": "hev dine",
+      "uz": "kechki ovqat qilmoq",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Daily schedule questions",
+      "example_en": "We have dinner at eight.",
+      "example_uz": "Biz sakkizda kechki ovqat qilamiz.",
+      "collocations": "have dinner",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L05_V08",
+      "en": "go to bed",
+      "ipa": "/ɡəʊ tə ˈbed/",
+      "pronunciation_uz": "gou te bed",
+      "uz": "uxlashga yotmoq",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Daily schedule questions",
+      "example_en": "I go to bed at eleven.",
+      "example_uz": "Men o'n birda uxlashga yotaman.",
+      "collocations": "go to bed early",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L05_V09",
+      "en": "every day",
+      "ipa": "/ˈevri deɪ/",
+      "pronunciation_uz": "evri dey",
+      "uz": "har kuni",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Daily schedule questions",
+      "example_en": "I study every day.",
+      "example_uz": "Men har kuni o'qiyman.",
+      "collocations": "every day",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U04_L05_V10",
+      "en": "schedule",
+      "ipa": "/ˈʃedjuːl/",
+      "pronunciation_uz": "shedyuul",
+      "uz": "jadval",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Daily schedule questions",
+      "example_en": "My schedule is busy.",
+      "example_uz": "Mening jadvalim band.",
+      "collocations": "a daily schedule",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A journalist interviews a baker about his day.",
+    "context_uz": "Jurnalist novvoyning kuni haqida intervyu olmoqda.",
+    "speakers": [
+      {
+        "name": "Journalist",
+        "role": "reporter"
+      },
+      {
+        "name": "Farhod",
+        "role": "baker"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Journalist",
+        "en": "What time do you get up, Farhod?",
+        "uz": "Farhod, soat nechada turasiz?"
+      },
+      {
+        "line": 2,
+        "speaker": "Farhod",
+        "en": "I get up at three o'clock in the morning.",
+        "uz": "Ertalab soat uchda turaman."
+      },
+      {
+        "line": 3,
+        "speaker": "Journalist",
+        "en": "Three o'clock! What time do you start work?",
+        "uz": "Uchda! Ishni soat nechada boshlaysiz?"
+      },
+      {
+        "line": 4,
+        "speaker": "Farhod",
+        "en": "I start work at four. The bakery opens at seven.",
+        "uz": "To'rtda. Novvoyxona yettida ochiladi."
+      },
+      {
+        "line": 5,
+        "speaker": "Journalist",
+        "en": "What time do you have lunch?",
+        "uz": "Tushlikni soat nechada qilasiz?"
+      },
+      {
+        "line": 6,
+        "speaker": "Farhod",
+        "en": "I have lunch at eleven. I finish work at one.",
+        "uz": "O'n birda. Ishni birda tugataman."
+      },
+      {
+        "line": 7,
+        "speaker": "Journalist",
+        "en": "And what time do you go to bed?",
+        "uz": "Soat nechada uxlaysiz?"
+      },
+      {
+        "line": 8,
+        "speaker": "Farhod",
+        "en": "I go to bed at eight in the evening.",
+        "uz": "Kechqurun sakkizda yotaman."
+      }
+    ],
+    "key_expressions": [
+      "What time do you ...?",
+      "I get up at ...",
+      "I finish work at ..."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What time does Farhod get up?",
+        "answer": "At three o'clock."
+      },
+      {
+        "q": "When does the bakery open?",
+        "answer": "At seven."
+      },
+      {
+        "q": "What time does he go to bed?",
+        "answer": "At eight in the evening."
+      }
+    ],
+    "shadowing_task": "Say: What time do you ...? I ... at ..."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G029",
+      "pattern": "What time do/does + subject + verb? — Subject + verb + at + time.",
+      "explanation_uz": "Kundalik ish vaqtini so'rash: What time do you get up? I, you, we, they bilan 'do', he, she, it bilan 'does' ishlatiladi: What time does she start work? Javob: I get up at six. / She starts work at nine. 'does' dan keyin asosiy fe'l o'zgarmaydi (start, 'starts' emas). He/she/it uchun javobda fe'lga -s qo'shiladi: she gets up, he starts, she has (have emas!). Vaqt oldidan 'at' keladi.",
+      "forms": {
+        "positive": "I get up at six.",
+        "negative": "He doesn't get up at six.",
+        "question": "What time do you get up?"
+      },
+      "examples": [
+        {
+          "en": "What time do you have lunch?",
+          "uz": "Tushlikni soat nechada qilasiz?"
+        },
+        {
+          "en": "She starts work at nine.",
+          "uz": "U ishni to'qqizda boshlaydi."
+        },
+        {
+          "en": "What time does he go home?",
+          "uz": "U soat nechada uyga ketadi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "What time you get up?",
+          "correct": "What time do you get up?",
+          "note_uz": "Savolda 'do/does' kerak."
+        },
+        {
+          "incorrect": "What time does she gets up?",
+          "correct": "What time does she get up?",
+          "note_uz": "'does' dan keyin fe'l o'zgarmaydi."
+        },
+        {
+          "incorrect": "She have lunch at one.",
+          "correct": "She has lunch at one.",
+          "note_uz": "he/she/it: have -> has."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Make a question: you / go to bed",
+          "answer": "What time do you go to bed?"
+        },
+        {
+          "prompt": "Make a question: she / finish work",
+          "answer": "What time does she finish work?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Helen",
+        "accent": "British"
+      },
+      {
+        "name": "Ali",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Helen: What time do you get up, Ali? Ali: I get up at half past six. Helen: And when do you start work? Ali: I start at eight o'clock. I have lunch at quarter past twelve. Helen: What time do you finish? Ali: I finish at five. I go home and have dinner at seven. Helen: What time do you go to bed? Ali: At about half past ten.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U04_L05_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What time does Ali get up?",
+        "options": [
+          "6:30",
+          "8:00",
+          "7:30",
+          "6:00"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Half past six."
+      },
+      {
+        "q": "When does he have lunch?",
+        "options": [
+          "12:45",
+          "12:15",
+          "11:15",
+          "1:15"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Quarter past twelve."
+      },
+      {
+        "q": "What time does he go to bed?",
+        "options": [
+          "10:00",
+          "9:30",
+          "10:30",
+          "11:30"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Half past ten."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "about",
+        "uz": "taxminan"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "What time do you get up?",
+      "I start work at nine.",
+      "What time does she have lunch?",
+      "He goes home at six.",
+      "We go to bed at eleven."
+    ],
+    "pronunciation_focus": "'does' - 'daz'. 'What time do you' tez aytilganda 'wot-TAYM-de-yu'. 'has' - 'hez'.",
+    "question_answer": [
+      {
+        "q": "What time do you get up?",
+        "model_answer": "I get up at ..."
+      },
+      {
+        "q": "What time do you go to bed?",
+        "model_answer": "I go to bed at ..."
+      }
+    ],
+    "sentence_construction": [
+      "Ask a friend 4 questions with What time ...?",
+      "Answer for your own day."
+    ],
+    "short_monologue": "Tell your whole day from get up to go to bed (8 sentences).",
+    "ai_tutor_conversation": "The AI tutor asks What time do you ...? about your day."
+  },
+  "reading": {
+    "title": "A Nurse's Day",
+    "text_en": "Maria is a nurse. She gets up at five o'clock. She has breakfast at half past five and goes to work at six. She starts work at seven. She has lunch at twelve. She finishes work at four in the afternoon. In the evening she has dinner at six and watches TV. She goes to bed at ten. At the weekend she gets up late.",
+    "text_uz": "Mariya hamshira. U beshda turadi. Besh yarimda nonushta qilib, oltida ishga ketadi. Ishni yettida boshlaydi. Tushlikni o'n ikkida qiladi. Ishni kunduzi to'rtda tugatadi. Kechqurun oltida kechki ovqat qilib, televizor ko'radi. O'nda yotadi. Dam olish kunlari kech turadi.",
+    "key_vocabulary": [
+      "nurse",
+      "starts work",
+      "finishes work",
+      "late"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Maria's daily schedule."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What time does Maria start work?",
+        "answer": "At seven."
+      },
+      {
+        "q": "When does she go to bed?",
+        "answer": "At ten."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Does Maria get up early on weekdays?",
+        "answer": "Yes, she does."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U04_L05_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Do'stingizning kuni haqida 6 jumla yozing (he/she bilan: gets up, has, starts).",
+    "model_answer": "My friend Ali gets up at seven. He has breakfast at half past seven. He starts work at nine. He has lunch at one. He finishes work at five. He goes to bed at eleven.",
+    "assessment_criteria": [
+      "Uses -s with he/she",
+      "Uses at + time",
+      "6 sentences"
+    ],
+    "common_mistakes": [
+      "He get up",
+      "She have lunch"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U04_L05_MC1",
+        "q": "What time ___ you get up?",
+        "options": [
+          "do",
+          "are",
+          "does",
+          "is"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "you + do."
+      },
+      {
+        "id": "A1_U04_L05_MC2",
+        "q": "What time ___ she start work?",
+        "options": [
+          "is",
+          "does",
+          "do",
+          "are"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "she + does."
+      },
+      {
+        "id": "A1_U04_L05_MC3",
+        "q": "She ___ lunch at one.",
+        "options": [
+          "is",
+          "haves",
+          "has",
+          "have"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "she + has."
+      },
+      {
+        "id": "A1_U04_L05_MC4",
+        "q": "He ___ home at six.",
+        "options": [
+          "go",
+          "going",
+          "gos",
+          "goes"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "he + goes."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U04_L05_FB1",
+        "sentence": "What time ____ he get up?",
+        "answer": "does",
+        "explanation_uz": "he + does."
+      },
+      {
+        "id": "A1_U04_L05_FB2",
+        "sentence": "She ____ work at nine. (start)",
+        "answer": "starts",
+        "explanation_uz": "she + starts."
+      },
+      {
+        "id": "A1_U04_L05_FB3",
+        "sentence": "I go to bed ____ eleven.",
+        "answer": "at",
+        "explanation_uz": "at + vaqt."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U04_L05_SB1",
+        "words": [
+          "time",
+          "What",
+          "you",
+          "do",
+          "get",
+          "up",
+          "?"
+        ],
+        "answer": "What time do you get up?",
+        "explanation_uz": "What time do you + fe'l?"
+      },
+      {
+        "id": "A1_U04_L05_SB2",
+        "words": [
+          "work",
+          "starts",
+          "She",
+          "at",
+          "nine",
+          "."
+        ],
+        "answer": "She starts work at nine.",
+        "explanation_uz": "she + starts + work + at + vaqt."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U04_L05_TR1",
+        "direction": "en-uz",
+        "source": "What time does he have lunch?",
+        "answer": "U tushlikni soat nechada qiladi?"
+      },
+      {
+        "id": "A1_U04_L05_TR2",
+        "direction": "uz-en",
+        "source": "Men ishni beshda tugataman.",
+        "answer": "I finish work at five."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U04_L05_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va Alining kun tartibini yozing."
+    },
+    "speaking_task": {
+      "id": "A1_U04_L05_ST1",
+      "instruction_uz": "Hamkasbingizdan kun tartibini so'rang."
+    },
+    "writing_task": {
+      "id": "A1_U04_L05_WT1",
+      "instruction_uz": "Kun tartibingiz haqida 6 jumla yozing.",
+      "model_answer": "I get up at seven. I have breakfast at half past seven. I start work at nine. I have lunch at one. I go home at five. I go to bed at eleven."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U04_L05_RP1",
+      "scenario": "Interview about a typical day",
+      "ai_role": "Interviewer",
+      "learner_role": "You",
+      "goal": "Answer questions about your daily schedule",
+      "useful_expressions": [
+        "I get up at ...",
+        "I start work at ...",
+        "I go to bed at ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 times with at",
+        "Uses correct verbs"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U04_L05_RP2",
+      "scenario": "New roommate",
+      "ai_role": "Roommate",
+      "learner_role": "You",
+      "goal": "Compare your daily schedules",
+      "useful_expressions": [
+        "What time do you ...?",
+        "I usually ... at ...",
+        "Me too."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Asks 2 questions",
+        "Answers 2 questions"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "get up",
+      "have breakfast",
+      "start work",
+      "have lunch",
+      "finish work",
+      "go home",
+      "have dinner",
+      "go to bed",
+      "every day",
+      "schedule"
+    ],
+    "main_grammar": "What time do/does + subject + verb? + at + time; he/she/it -s.",
+    "useful_expressions": [
+      "What time do you ...?",
+      "I get up at ...",
+      "She has lunch at ..."
+    ],
+    "checklist": [
+      "I can ask What time ...?",
+      "I can answer with at",
+      "I can say my daily schedule"
+    ]
+  },
+  "homework": [
+    "Review 10 words with the schedule.",
+    "Write your schedule in 8 sentences.",
+    "Interview a family member about their day."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-05"
+  },
+  "content_version": "0.1.0"
+}

@@ -1,0 +1,733 @@
+{
+  "lesson_id": "A1_U08_L07",
+  "level": "A1",
+  "unit_id": "A1_U08",
+  "lesson_number": 7,
+  "title_en": "My Favourite Room",
+  "title_uz": "Mening sevimli xonam",
+  "duration_minutes": 12,
+  "topic": "Describing a favourite room",
+  "learning_objectives": [
+    {
+      "en": "Describe a room in detail",
+      "uz": "Xonani batafsil tasvirlash"
+    },
+    {
+      "en": "Link ideas with and, but, because",
+      "uz": "Fikrlarni and, but, because bilan bog'lash"
+    },
+    {
+      "en": "Give reasons for liking a place",
+      "uz": "Joyni yoqtirish sabablarini aytish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U08_L06"
+  ],
+  "communication_outcome": "You can describe your favourite room and say why you like it.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U08_L07_V01",
+      "en": "favourite",
+      "ipa": "/ˈfeɪvərɪt/",
+      "pronunciation_uz": "feyverit",
+      "uz": "sevimli",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Describing a favourite room",
+      "example_en": "My favourite room is the kitchen.",
+      "example_uz": "Mening sevimli xonam oshxona.",
+      "collocations": "a favourite place",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L07_V02",
+      "en": "quiet",
+      "ipa": "/ˈkwaɪət/",
+      "pronunciation_uz": "kvayet",
+      "uz": "sokin",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Describing a favourite room",
+      "example_en": "My room is quiet.",
+      "example_uz": "Mening xonam sokin.",
+      "collocations": "a quiet room",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L07_V03",
+      "en": "bright",
+      "ipa": "/braɪt/",
+      "pronunciation_uz": "brayt",
+      "uz": "yorug'",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Describing a favourite room",
+      "example_en": "The room is bright.",
+      "example_uz": "Xona yorug'.",
+      "collocations": "a bright room",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L07_V04",
+      "en": "cosy",
+      "ipa": "/ˈkəʊzi/",
+      "pronunciation_uz": "kouzi",
+      "uz": "shinam",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Describing a favourite room",
+      "example_en": "The living room is cosy.",
+      "example_uz": "Mehmonxona shinam.",
+      "collocations": "a cosy room",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L07_V05",
+      "en": "tidy",
+      "ipa": "/ˈtaɪdi/",
+      "pronunciation_uz": "taydi",
+      "uz": "ozoda",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Describing a favourite room",
+      "example_en": "Her room is tidy.",
+      "example_uz": "Uning xonasi ozoda.",
+      "collocations": "a tidy desk",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L07_V06",
+      "en": "noisy",
+      "ipa": "/ˈnɔɪzi/",
+      "pronunciation_uz": "noyzi",
+      "uz": "shovqinli",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Describing a favourite room",
+      "example_en": "The street is noisy.",
+      "example_uz": "Ko'cha shovqinli.",
+      "collocations": "a noisy room",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L07_V07",
+      "en": "space",
+      "ipa": "/speɪs/",
+      "pronunciation_uz": "speys",
+      "uz": "joy / bo'sh joy",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Describing a favourite room",
+      "example_en": "There is a lot of space.",
+      "example_uz": "Joy ko'p.",
+      "collocations": "a lot of space",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L07_V08",
+      "en": "because",
+      "ipa": "/bɪˈkɒz/",
+      "pronunciation_uz": "bikoz",
+      "uz": "chunki",
+      "part_of_speech": "conjunction",
+      "level": "A1",
+      "topic": "Describing a favourite room",
+      "example_en": "I like it because it's bright.",
+      "example_uz": "Menga yoqadi, chunki u yorug'.",
+      "collocations": "because of",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L07_V09",
+      "en": "but",
+      "ipa": "/bʌt/",
+      "pronunciation_uz": "bat",
+      "uz": "lekin",
+      "part_of_speech": "conjunction",
+      "level": "A1",
+      "topic": "Describing a favourite room",
+      "example_en": "It's small but cosy.",
+      "example_uz": "U kichkina, lekin shinam.",
+      "collocations": "small but nice",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U08_L07_V10",
+      "en": "relax",
+      "ipa": "/rɪˈlæks/",
+      "pronunciation_uz": "rilaks",
+      "uz": "dam olmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Describing a favourite room",
+      "example_en": "I relax in my room.",
+      "example_uz": "Men xonamda dam olaman.",
+      "collocations": "relax at home",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A student describes his favourite room.",
+    "context_uz": "Talaba sevimli xonasini tasvirlamoqda.",
+    "speakers": [
+      {
+        "name": "Teacher",
+        "role": "asks"
+      },
+      {
+        "name": "Jon",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Teacher",
+        "en": "Jon, what is your favourite room?",
+        "uz": "Jon, sevimli xonang qaysi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Jon",
+        "en": "My bedroom. I like it very much.",
+        "uz": "Yotoqxonam. U menga juda yoqadi."
+      },
+      {
+        "line": 3,
+        "speaker": "Teacher",
+        "en": "Why do you like it?",
+        "uz": "Nega yoqadi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Jon",
+        "en": "Because it's quiet and bright.",
+        "uz": "Chunki u sokin va yorug'."
+      },
+      {
+        "line": 5,
+        "speaker": "Teacher",
+        "en": "What's in your room?",
+        "uz": "Xonangda nima bor?"
+      },
+      {
+        "line": 6,
+        "speaker": "Jon",
+        "en": "A bed, a desk and a big window.",
+        "uz": "Krovat, ish stoli va katta deraza."
+      },
+      {
+        "line": 7,
+        "speaker": "Teacher",
+        "en": "Is it big?",
+        "uz": "U kattami?"
+      },
+      {
+        "line": 8,
+        "speaker": "Jon",
+        "en": "No, it's small but cosy.",
+        "uz": "Yo'q, kichkina, lekin shinam."
+      }
+    ],
+    "key_expressions": [
+      "What is your favourite room?",
+      "Because it's quiet.",
+      "Small but cosy."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is Jon's favourite room?",
+        "answer": "His bedroom."
+      },
+      {
+        "q": "Why does he like it?",
+        "answer": "It's quiet and bright."
+      },
+      {
+        "q": "Is the room big?",
+        "answer": "No, it's small but cosy."
+      }
+    ],
+    "shadowing_task": "Say: My room is small but cosy."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G063",
+      "pattern": "and (qo'shish), but (qarama-qarshi), because (sabab). I like it because it's quiet.",
+      "explanation_uz": "'and' - qo'shadi: It's bright and quiet. 'but' - qarama-qarshilik: It's small but cosy. 'because' - sabab: I like it because it's bright. 'Why do you like it?' - 'Because ...' Savolga javobda 'Because' bilan boshlash mumkin. Vergul odatda kerak emas. Because dan keyin to'liq gap keladi: because it is quiet.",
+      "forms": {
+        "positive": "It's small but cosy. I like it because it's quiet.",
+        "negative": "It isn't big, but it's tidy.",
+        "question": "Why do you like it?"
+      },
+      "examples": [
+        {
+          "en": "My room is quiet and bright.",
+          "uz": "Xonam sokin va yorug'."
+        },
+        {
+          "en": "It's small but cosy.",
+          "uz": "U kichkina, lekin shinam."
+        },
+        {
+          "en": "I like it because it's quiet.",
+          "uz": "Menga yoqadi, chunki u sokin."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I like it because quiet.",
+          "correct": "I like it because it's quiet.",
+          "note_uz": "because + to'liq gap."
+        },
+        {
+          "incorrect": "It's small and cosy but.",
+          "correct": "It's small but cosy.",
+          "note_uz": "but ikki fikr o'rtasida."
+        },
+        {
+          "incorrect": "Because I like it.",
+          "correct": "I like it because it's cosy.",
+          "note_uz": "Sababni aytganda gap bor."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "room / small / cosy",
+          "answer": "My room is small but cosy."
+        },
+        {
+          "prompt": "I like it / quiet",
+          "answer": "I like it because it's quiet."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Jon: My favourite room is my bedroom. It is small but cosy. It is quiet and bright because it has a big window. I read and relax there. I like it because it is tidy.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U08_L07_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What is Jon's favourite room?",
+        "options": [
+          "the living room",
+          "his bedroom",
+          "the kitchen",
+          "the bathroom"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Yotoqxona."
+      },
+      {
+        "q": "Why is it bright?",
+        "options": [
+          "It is new",
+          "It is white",
+          "It has a big window",
+          "It has a lamp"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Katta deraza bor."
+      },
+      {
+        "q": "What does Jon do there?",
+        "options": [
+          "cooks",
+          "plays football",
+          "sleeps all day",
+          "reads and relaxes"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "O'qiydi va dam oladi."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "window",
+        "uz": "deraza"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "It's small but cosy.",
+      "I like it because it's quiet.",
+      "Why do you like it?",
+      "It's bright and tidy.",
+      "I relax there."
+    ],
+    "pronunciation_focus": "'because' - bi-KOZ. 'quiet' - KVAY-et (ikki bo'g'in).",
+    "question_answer": [
+      {
+        "q": "Why do you like your room?",
+        "model_answer": "Because it's quiet."
+      },
+      {
+        "q": "Is it big or small?",
+        "model_answer": "It's small but cosy."
+      }
+    ],
+    "sentence_construction": [
+      "Say three words about your room.",
+      "Say why you like it."
+    ],
+    "short_monologue": "Describe your favourite room and give two reasons.",
+    "ai_tutor_conversation": "The AI tutor wants to know your favourite room. Describe it and explain why you like it."
+  },
+  "reading": {
+    "title": "My Favourite Room",
+    "text_en": "My favourite room is my bedroom. It is small but cosy. It has a bed, a desk, a lamp and a big window, so it is bright. It is quiet because the street is far away. I read and relax there in the evening. I like my room because it is tidy and mine.",
+    "text_uz": "Mening sevimli xonam yotoqxonam. U kichkina, lekin shinam. Unda krovat, ish stoli, chiroq va katta deraza bor, shuning uchun u yorug'. Ko'cha uzoqda bo'lgani uchun u sokin. Men u yerda kechqurun kitob o'qiyman va dam olaman. Xonam menga yoqadi, chunki u ozoda va meniki.",
+    "key_vocabulary": [
+      "evening",
+      "far",
+      "bedroom"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "The writer's favourite room."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What is in the room?",
+        "answer": "A bed, a desk, a lamp and a window."
+      },
+      {
+        "q": "Why is the room quiet?",
+        "answer": "The street is far away."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Does the writer like the room?",
+        "answer": "Yes, very much."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U08_L07_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Sevimli xonangizni tasvirlab yozing va sababini ayting.",
+    "model_answer": "My favourite room is the kitchen. It is big and bright. I like it because my family eats there. It is not quiet, but it is warm. I love it.",
+    "assessment_criteria": [
+      "Uses and/but/because",
+      "Gives reasons"
+    ],
+    "common_mistakes": [
+      "because quiet",
+      "small and cosy but"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U08_L07_MC1",
+        "q": "I like it ___ it's quiet.",
+        "options": [
+          "and",
+          "because",
+          "but",
+          "so"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "sabab - because."
+      },
+      {
+        "id": "A1_U08_L07_MC2",
+        "q": "It's small ___ cosy.",
+        "options": [
+          "or",
+          "because",
+          "but",
+          "so"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "qarama-qarshilik - but."
+      },
+      {
+        "id": "A1_U08_L07_MC3",
+        "q": "It's bright ___ quiet.",
+        "options": [
+          "but",
+          "so",
+          "because",
+          "and"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "qo'shish - and."
+      },
+      {
+        "id": "A1_U08_L07_MC4",
+        "q": "___ do you like it?",
+        "options": [
+          "Why",
+          "Where",
+          "Who",
+          "When"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Why - nega."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U08_L07_FB1",
+        "sentence": "It's small ____ cosy. (lekin)",
+        "answer": "but",
+        "explanation_uz": "but."
+      },
+      {
+        "id": "A1_U08_L07_FB2",
+        "sentence": "I like it ____ it's quiet. (chunki)",
+        "answer": "because",
+        "explanation_uz": "because."
+      },
+      {
+        "id": "A1_U08_L07_FB3",
+        "sentence": "It's big ____ bright. (va)",
+        "answer": "and",
+        "explanation_uz": "and."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U08_L07_SB1",
+        "words": [
+          "but",
+          "small",
+          "It's",
+          "cosy",
+          "."
+        ],
+        "answer": "It's small but cosy.",
+        "explanation_uz": "It's + sifat + but + sifat."
+      },
+      {
+        "id": "A1_U08_L07_SB2",
+        "words": [
+          "because",
+          "I",
+          "it's",
+          "like",
+          "quiet",
+          "it",
+          "."
+        ],
+        "answer": "I like it because it's quiet.",
+        "explanation_uz": "I like it + because + gap."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U08_L07_TR1",
+        "direction": "en-uz",
+        "source": "I like it because it's bright.",
+        "answer": "Menga yoqadi, chunki u yorug'."
+      },
+      {
+        "id": "A1_U08_L07_TR2",
+        "direction": "uz-en",
+        "source": "U kichkina, lekin shinam.",
+        "answer": "It's small but cosy."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U08_L07_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va sabablarni yozing."
+    },
+    "speaking_task": {
+      "id": "A1_U08_L07_ST1",
+      "instruction_uz": "Sevimli xonangiz haqida 5 gap ayting."
+    },
+    "writing_task": {
+      "id": "A1_U08_L07_WT1",
+      "instruction_uz": "Sevimli xonani yozing.",
+      "model_answer": "My favourite room is my bedroom. It is small but cosy. I like it because it is quiet."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U08_L07_RP1",
+      "scenario": "My favourite room",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Describe and give reasons",
+      "useful_expressions": [
+        "My favourite room is ...",
+        "I like it because ...",
+        "It's ... but ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 reasons",
+        "used because"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U08_L07_RP2",
+      "scenario": "Room interview",
+      "ai_role": "Interviewer",
+      "learner_role": "You",
+      "goal": "Answer 3 questions",
+      "useful_expressions": [
+        "Why do you like it?",
+        "What is in it?",
+        "Is it big?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 answers",
+        "used and/but"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "favourite",
+      "quiet",
+      "bright",
+      "cosy",
+      "tidy",
+      "noisy",
+      "space",
+      "because",
+      "but",
+      "relax"
+    ],
+    "main_grammar": "and (qo'shish), but (qarama-qarshi), because (sabab).",
+    "useful_expressions": [
+      "It's small but cosy.",
+      "I like it because ...",
+      "Why do you like it?"
+    ],
+    "checklist": [
+      "I can use and/but/because",
+      "I can describe a room",
+      "I can give reasons"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write a paragraph (8 sentences) about your favourite room.",
+    "Tell a friend why you like a place."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

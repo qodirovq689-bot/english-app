@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "VocabularyItem",
+  "type": "object",
+  "required": ["vocab_id", "en", "ipa", "pronunciation_uz", "uz", "example_en", "example_uz"],
+  "properties": {
+    "vocab_id": { "type": "string" },
+    "en": { "type": "string" },
+    "ipa": { "type": "string" },
+    "pronunciation_uz": { "type": "string" },
+    "uz": { "type": "string" },
+    "part_of_speech": { "type": "string" },
+    "level": { "type": "string", "enum": ["A1", "A2", "B1", "B2", "C1"] },
+    "topic": { "type": "string" },
+    "example_en": { "type": "string" },
+    "example_uz": { "type": "string" },
+    "collocations": { "type": "string" },
+    "difficulty": { "type": "integer", "minimum": 1 }
+  }
+}

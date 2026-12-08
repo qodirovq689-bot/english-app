@@ -1,0 +1,721 @@
+{
+  "lesson_id": "A1_U14_L04",
+  "level": "A1",
+  "unit_id": "A1_U14",
+  "lesson_number": 4,
+  "title_en": "How Do I Get to the Station?",
+  "title_uz": "Bekatga qanday boraman?",
+  "duration_minutes": 12,
+  "topic": "Asking the way politely",
+  "learning_objectives": [
+    {
+      "en": "Ask for directions politely",
+      "uz": "Yo'lni muloyim so'rash"
+    },
+    {
+      "en": "Use How do I get to ...? / Is it far?",
+      "uz": "How do I get to ...? / Is it far? ishlatish"
+    },
+    {
+      "en": "Use distance and time expressions",
+      "uz": "Masofa va vaqt iboralarini ishlatish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U14_L03"
+  ],
+  "communication_outcome": "You can ask the way and understand time and distance.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U14_L04_V01",
+      "en": "station",
+      "ipa": "/ˈsteɪʃn/",
+      "pronunciation_uz": "steyshn",
+      "uz": "vokzal, bekat",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Asking the way politely",
+      "example_en": "The station is far.",
+      "example_uz": "Vokzal uzoq.",
+      "collocations": "a train station",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L04_V02",
+      "en": "how",
+      "ipa": "/haʊ/",
+      "pronunciation_uz": "xau",
+      "uz": "qanday",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Asking the way politely",
+      "example_en": "How do I get to the park?",
+      "example_uz": "Bog'ga qanday boraman?",
+      "collocations": "how far",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L04_V03",
+      "en": "far",
+      "ipa": "/fɑː/",
+      "pronunciation_uz": "faa",
+      "uz": "uzoq",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Asking the way politely",
+      "example_en": "Is it far from here?",
+      "example_uz": "Bu yerdan uzoqmi?",
+      "collocations": "far away",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L04_V04",
+      "en": "minute",
+      "ipa": "/ˈmɪnɪt/",
+      "pronunciation_uz": "minit",
+      "uz": "daqiqa",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Asking the way politely",
+      "example_en": "It's five minutes away.",
+      "example_uz": "Besh daqiqalik yo'l.",
+      "collocations": "ten minutes",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L04_V05",
+      "en": "walk",
+      "ipa": "/wɔːk/",
+      "pronunciation_uz": "vook",
+      "uz": "piyoda yurmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Asking the way politely",
+      "example_en": "I walk to school.",
+      "example_uz": "Men maktabga piyoda boraman.",
+      "collocations": "walk home",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L04_V06",
+      "en": "long way",
+      "ipa": "/lɒŋ weɪ/",
+      "pronunciation_uz": "long vey",
+      "uz": "uzoq yo'l",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Asking the way politely",
+      "example_en": "It's a long way.",
+      "example_uz": "Bu uzoq yo'l.",
+      "collocations": "a long way",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L04_V07",
+      "en": "lost",
+      "ipa": "/lɒst/",
+      "pronunciation_uz": "lost",
+      "uz": "adashgan",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Asking the way politely",
+      "example_en": "I'm lost.",
+      "example_uz": "Men adashib qoldim.",
+      "collocations": "get lost",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L04_V08",
+      "en": "sorry",
+      "ipa": "/ˈsɒri/",
+      "pronunciation_uz": "sori",
+      "uz": "kechirasiz",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Asking the way politely",
+      "example_en": "Sorry, I don't know.",
+      "example_uz": "Kechirasiz, bilmayman.",
+      "collocations": "I'm sorry",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L04_V09",
+      "en": "ask",
+      "ipa": "/ɑːsk/",
+      "pronunciation_uz": "aask",
+      "uz": "so'ramoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Asking the way politely",
+      "example_en": "Ask the policeman.",
+      "example_uz": "Politsiyachidan so'rang.",
+      "collocations": "ask a question",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U14_L04_V10",
+      "en": "thanks",
+      "ipa": "/θæŋks/",
+      "pronunciation_uz": "thenks",
+      "uz": "rahmat",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Asking the way politely",
+      "example_en": "Thanks a lot.",
+      "example_uz": "Katta rahmat.",
+      "collocations": "thanks for help",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A tourist is lost and asks a woman for help.",
+    "context_uz": "Sayyoh adashib qolgan va ayoldan yordam so'ramoqda.",
+    "speakers": [
+      {
+        "name": "Tourist",
+        "role": "tourist"
+      },
+      {
+        "name": "Woman",
+        "role": "local"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Tourist",
+        "en": "Excuse me. I'm lost. How do I get to the station?",
+        "uz": "Kechirasiz. Men adashdim. Vokzalga qanday boraman?"
+      },
+      {
+        "line": 2,
+        "speaker": "Woman",
+        "en": "Go straight and turn right at the bank.",
+        "uz": "To'g'ri boring va bankda o'ngga buriling."
+      },
+      {
+        "line": 3,
+        "speaker": "Tourist",
+        "en": "Is it far?",
+        "uz": "Uzoqmi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Woman",
+        "en": "No, it's ten minutes on foot.",
+        "uz": "Yo'q, piyoda o'n daqiqa."
+      },
+      {
+        "line": 5,
+        "speaker": "Tourist",
+        "en": "Can I take a bus?",
+        "uz": "Avtobusda borsam bo'ladimi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Woman",
+        "en": "Yes, but walking is faster. Don't worry!",
+        "uz": "Ha, lekin piyoda tezroq. Xavotir olmang!"
+      }
+    ],
+    "key_expressions": [
+      "I'm lost.",
+      "How do I get to ...?",
+      "It's ten minutes on foot."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Where does the tourist want to go?",
+        "answer": "To the station."
+      },
+      {
+        "q": "Is it far?",
+        "answer": "No, ten minutes on foot."
+      },
+      {
+        "q": "What does the woman say about walking?",
+        "answer": "It is faster."
+      }
+    ],
+    "shadowing_task": "Say: Excuse me, how do I get to the station?"
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G108",
+      "pattern": "How do I get to + place? Is it far? It's + number + minutes (on foot / by bus).",
+      "explanation_uz": "Yo'l so'rash: How do I get to the station? / Excuse me, where is ...? Uzoqmi? Is it far? Javob: It's near. / It's about ten minutes on foot. / It's a long way. 'on foot' - piyoda, 'by bus' - avtobusda. Muloyim so'z: Excuse me (murojaat), Sorry (kechirasiz), Thank you very much (katta rahmat).",
+      "forms": {
+        "positive": "It's ten minutes on foot.",
+        "negative": "It isn't far.",
+        "question": "How do I get to the station? Is it far?"
+      },
+      "examples": [
+        {
+          "en": "How do I get to the market?",
+          "uz": "Bozorga qanday boraman?"
+        },
+        {
+          "en": "It's five minutes by bus.",
+          "uz": "Avtobusda besh daqiqa."
+        },
+        {
+          "en": "It isn't far.",
+          "uz": "U uzoq emas."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "How I get to the bank?",
+          "correct": "How do I get to the bank?",
+          "note_uz": "do kerak."
+        },
+        {
+          "incorrect": "It's ten minutes by foot.",
+          "correct": "It's ten minutes on foot.",
+          "note_uz": "on foot."
+        },
+        {
+          "incorrect": "Is far it?",
+          "correct": "Is it far?",
+          "note_uz": "Is it far?"
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "how / do / I / get / station",
+          "answer": "How do I get to the station?"
+        },
+        {
+          "prompt": "it / is / far",
+          "answer": "Is it far?"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Excuse me, how do I get to the hospital? B: It's a long way. Take bus number five. A: How long is it? B: About fifteen minutes. A: Thanks!",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U14_L04_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "How can A get to the hospital?",
+        "options": [
+          "By taxi",
+          "On foot",
+          "By car",
+          "By bus number five"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "bus number five."
+      },
+      {
+        "q": "How long is it?",
+        "options": [
+          "About fifteen minutes",
+          "Five minutes",
+          "One hour",
+          "Two hours"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "fifteen minutes."
+      },
+      {
+        "q": "Is the hospital near?",
+        "options": [
+          "Yes",
+          "No, it's a long way",
+          "Next door",
+          "Very near"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "a long way."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Take bus number five",
+        "uz": "Beshinchi avtobusga o'ting"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "I'm lost.",
+      "How do I get to the station?",
+      "Is it far?",
+      "Ten minutes on foot.",
+      "Thanks a lot."
+    ],
+    "pronunciation_focus": "'station' - STEY-shn. 'minute' - MI-nit. 'lost' - lost.",
+    "question_answer": [
+      {
+        "q": "How do I get to the library?",
+        "model_answer": "Go straight and turn left."
+      },
+      {
+        "q": "Is it far?",
+        "model_answer": "No, it's five minutes."
+      }
+    ],
+    "sentence_construction": [
+      "Ask 3 ways to places.",
+      "Answer with minutes."
+    ],
+    "short_monologue": "Role-play: you are lost and ask a stranger (8 lines).",
+    "ai_tutor_conversation": "The AI tutor is a local. You are lost: ask how to get to the station."
+  },
+  "reading": {
+    "title": "Lost in Town",
+    "text_en": "Sam is a tourist and he is lost. He can't find the station. He asks a woman, 'Excuse me, how do I get to the station?' She says, 'Go straight and turn right at the bank. It's ten minutes on foot.' Sam says, 'Thank you very much!' and walks to the station.",
+    "text_uz": "Sem sayyoh va u adashib qoldi. U vokzalni topa olmayapti. U ayoldan so'raydi: 'Kechirasiz, vokzalga qanday boraman?' Ayol aytadi: 'To'g'ri boring va bankda o'ngga buriling. Piyoda o'n daqiqa.' Sem: 'Katta rahmat!' deydi va vokzalga piyoda boradi.",
+    "key_vocabulary": [
+      "tourist",
+      "find",
+      "walks"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A tourist who is lost."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does Sam ask?",
+        "answer": "How to get to the station."
+      },
+      {
+        "q": "How long is the walk?",
+        "answer": "Ten minutes."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Is Sam polite?",
+        "answer": "Yes, he says Excuse me and Thank you."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U14_L04_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Adashgan odam va yo'lovchi o'rtasida 8 qatorli dialog yozing.",
+    "model_answer": "A: Excuse me. How do I get to the bank? B: Go straight. A: Is it far? B: No, it's five minutes. A: Thank you. B: You're welcome.",
+    "assessment_criteria": [
+      "Uses polite phrases",
+      "Dialogue is clear"
+    ],
+    "common_mistakes": [
+      "How I get",
+      "by foot"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U14_L04_MC1",
+        "q": "How ___ I get to the station?",
+        "options": [
+          "can to",
+          "does",
+          "am",
+          "do"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "How do I."
+      },
+      {
+        "id": "A1_U14_L04_MC2",
+        "q": "It's ten minutes ___ foot.",
+        "options": [
+          "on",
+          "in",
+          "at",
+          "by"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "on foot."
+      },
+      {
+        "id": "A1_U14_L04_MC3",
+        "q": "___ it far?",
+        "options": [
+          "Does",
+          "Is",
+          "Do",
+          "Are"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Is it far?"
+      },
+      {
+        "id": "A1_U14_L04_MC4",
+        "q": "It's five minutes ___ bus.",
+        "options": [
+          "in",
+          "on",
+          "by",
+          "with"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "by bus."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U14_L04_FB1",
+        "sentence": "How ____ I get to the park?",
+        "answer": "do",
+        "explanation_uz": "How do I."
+      },
+      {
+        "id": "A1_U14_L04_FB2",
+        "sentence": "It's ten minutes ____ foot.",
+        "answer": "on",
+        "explanation_uz": "on foot."
+      },
+      {
+        "id": "A1_U14_L04_FB3",
+        "sentence": "____ it far?",
+        "answer": "Is",
+        "explanation_uz": "Is it far?"
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U14_L04_SB1",
+        "words": [
+          "How",
+          "do",
+          "I",
+          "get",
+          "to",
+          "the",
+          "station",
+          "?"
+        ],
+        "answer": "How do I get to the station?",
+        "explanation_uz": "How do I get to ...?"
+      },
+      {
+        "id": "A1_U14_L04_SB2",
+        "words": [
+          "Is",
+          "it",
+          "far",
+          "?"
+        ],
+        "answer": "Is it far?",
+        "explanation_uz": "Is it far?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U14_L04_TR1",
+        "direction": "en-uz",
+        "source": "I'm lost.",
+        "answer": "Men adashib qoldim."
+      },
+      {
+        "id": "A1_U14_L04_TR2",
+        "direction": "uz-en",
+        "source": "Uzoqmi?",
+        "answer": "Is it far?"
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U14_L04_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va yo'l va vaqtni toping."
+    },
+    "speaking_task": {
+      "id": "A1_U14_L04_ST1",
+      "instruction_uz": "Yo'lni so'rang."
+    },
+    "writing_task": {
+      "id": "A1_U14_L04_WT1",
+      "instruction_uz": "Yo'l so'rash dialogi yozing.",
+      "model_answer": "A: Excuse me, how do I get to the park? B: Go straight. It's five minutes."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U14_L04_RP1",
+      "scenario": "Lost",
+      "ai_role": "Local",
+      "learner_role": "You",
+      "goal": "Ask the way",
+      "useful_expressions": [
+        "Excuse me, how do I get to ...?",
+        "Is it far?",
+        "Thank you!"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "asked 2 questions",
+        "polite"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U14_L04_RP2",
+      "scenario": "Directions",
+      "ai_role": "Tourist",
+      "learner_role": "You",
+      "goal": "Give directions",
+      "useful_expressions": [
+        "Go straight ...",
+        "It's ... minutes on foot.",
+        "You're welcome!"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "gave 3 steps",
+        "said time"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "station",
+      "how",
+      "far",
+      "minute",
+      "walk",
+      "long way",
+      "lost",
+      "sorry",
+      "ask",
+      "thanks"
+    ],
+    "main_grammar": "How do I get to ...? Is it far? It's ... minutes on foot/by bus.",
+    "useful_expressions": [
+      "How do I get to the station?",
+      "Is it far?",
+      "It's ten minutes on foot."
+    ],
+    "checklist": [
+      "I can ask the way",
+      "I can say distance in minutes",
+      "I use polite phrases"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Role-play with a friend.",
+    "Write a dialogue."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

@@ -1,0 +1,731 @@
+{
+  "lesson_id": "A1_U12_L03",
+  "level": "A1",
+  "unit_id": "A1_U12",
+  "lesson_number": 3,
+  "title_en": "He Doesn't Like Cooking",
+  "title_uz": "U ovqat pishirishni yoqtirmaydi",
+  "duration_minutes": 12,
+  "topic": "doesn't",
+  "learning_objectives": [
+    {
+      "en": "Make negative sentences with doesn't",
+      "uz": "doesn't bilan inkor gap tuzish"
+    },
+    {
+      "en": "Keep the verb without -s after doesn't",
+      "uz": "doesn't dan keyin fe'lni -s siz qoldirish"
+    },
+    {
+      "en": "Contrast likes and dislikes",
+      "uz": "Yoqtirish va yoqtirmaslikni solishtirish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U12_L02"
+  ],
+  "communication_outcome": "You can say what other people do not do or like.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U12_L03_V01",
+      "en": "doesn't",
+      "ipa": "/ˈdʌznt/",
+      "pronunciation_uz": "daznt",
+      "uz": "qilmaydi",
+      "part_of_speech": "auxiliary",
+      "level": "A1",
+      "topic": "doesn't",
+      "example_en": "He doesn't play tennis.",
+      "example_uz": "U tennis o'ynamaydi.",
+      "collocations": "doesn't like",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L03_V02",
+      "en": "dislike",
+      "ipa": "/dɪsˈlaɪk/",
+      "pronunciation_uz": "disslayk",
+      "uz": "yoqtirmaslik",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "doesn't",
+      "example_en": "She dislikes noisy places.",
+      "example_uz": "U shovqinli joylarni yoqtirmaydi.",
+      "collocations": "dislike noise",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L03_V03",
+      "en": "boring",
+      "ipa": "/ˈbɔːrɪŋ/",
+      "pronunciation_uz": "boring",
+      "uz": "zerikarli",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "doesn't",
+      "example_en": "The film is boring.",
+      "example_uz": "Film zerikarli.",
+      "collocations": "a boring film",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L03_V04",
+      "en": "interesting",
+      "ipa": "/ˈɪntrəstɪŋ/",
+      "pronunciation_uz": "intresting",
+      "uz": "qiziqarli",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "doesn't",
+      "example_en": "The book is interesting.",
+      "example_uz": "Kitob qiziqarli.",
+      "collocations": "an interesting story",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L03_V05",
+      "en": "tennis",
+      "ipa": "/ˈtenɪs/",
+      "pronunciation_uz": "tenis",
+      "uz": "tennis",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "doesn't",
+      "example_en": "My uncle plays tennis.",
+      "example_uz": "Amakim tennis o'ynaydi.",
+      "collocations": "play tennis",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L03_V06",
+      "en": "run",
+      "ipa": "/rʌn/",
+      "pronunciation_uz": "ran",
+      "uz": "yugurmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "doesn't",
+      "example_en": "She runs in the park.",
+      "example_uz": "U bog'da yuguradi.",
+      "collocations": "run every day",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L03_V07",
+      "en": "sing",
+      "ipa": "/sɪŋ/",
+      "pronunciation_uz": "sing",
+      "uz": "qo'shiq aytmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "doesn't",
+      "example_en": "He sings in the shower.",
+      "example_uz": "U dushda qo'shiq aytadi.",
+      "collocations": "sing a song",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L03_V08",
+      "en": "dance",
+      "ipa": "/dɑːns/",
+      "pronunciation_uz": "daans",
+      "uz": "raqsga tushmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "doesn't",
+      "example_en": "They dance at parties.",
+      "example_uz": "Ular ziyofatlarda raqsga tushadi.",
+      "collocations": "dance well",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L03_V09",
+      "en": "quiet",
+      "ipa": "/ˈkwaɪət/",
+      "pronunciation_uz": "kvayet",
+      "uz": "sokin",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "doesn't",
+      "example_en": "He is a quiet boy.",
+      "example_uz": "U sokin bola.",
+      "collocations": "a quiet place",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U12_L03_V10",
+      "en": "but",
+      "ipa": "/bʌt/",
+      "pronunciation_uz": "bat",
+      "uz": "lekin",
+      "part_of_speech": "conjunction",
+      "level": "A1",
+      "topic": "doesn't",
+      "example_en": "I like tea but he doesn't.",
+      "example_uz": "Menga choy yoqadi, lekin unga yoqmaydi.",
+      "collocations": "but not",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two friends compare their brothers.",
+    "context_uz": "Ikki do'st akalarini solishtirmoqda.",
+    "speakers": [
+      {
+        "name": "Dilnoza",
+        "role": "friend"
+      },
+      {
+        "name": "Sardor",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Dilnoza",
+        "en": "Does your brother play tennis?",
+        "uz": "Akang tennis o'ynaydimi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Sardor",
+        "en": "No, he doesn't. He doesn't like sport.",
+        "uz": "Yo'q. U sportni yoqtirmaydi."
+      },
+      {
+        "line": 3,
+        "speaker": "Dilnoza",
+        "en": "What does he like?",
+        "uz": "U nimani yoqtiradi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Sardor",
+        "en": "He likes music. He sings and plays the guitar.",
+        "uz": "U musiqani yoqtiradi. Qo'shiq aytadi va gitara chaladi."
+      },
+      {
+        "line": 5,
+        "speaker": "Dilnoza",
+        "en": "My brother doesn't sing, but he dances.",
+        "uz": "Akam qo'shiq aytmaydi, lekin raqsga tushadi."
+      },
+      {
+        "line": 6,
+        "speaker": "Sardor",
+        "en": "Does he dance well?",
+        "uz": "U yaxshi raqsga tushadimi?"
+      },
+      {
+        "line": 7,
+        "speaker": "Dilnoza",
+        "en": "Yes, he does. He doesn't stop!",
+        "uz": "Ha. U to'xtamaydi!"
+      },
+      {
+        "line": 8,
+        "speaker": "Sardor",
+        "en": "Ha ha, that's great!",
+        "uz": "Ha-ha, bu zo'r!"
+      }
+    ],
+    "key_expressions": [
+      "He doesn't like sport.",
+      "He sings and plays the guitar.",
+      "Does he dance well?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Does Sardor's brother play tennis?",
+        "answer": "No, he doesn't."
+      },
+      {
+        "q": "What does he like?",
+        "answer": "Music."
+      },
+      {
+        "q": "Does Dilnoza's brother sing?",
+        "answer": "No, he doesn't. He dances."
+      }
+    ],
+    "shadowing_task": "Say: He doesn't like sport."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G091",
+      "pattern": "He/She/It + doesn't + verb. (verb without -s)",
+      "explanation_uz": "He/she/it bilan inkor: doesn't + fe'l (asosiy shakl). 'does' allaqachon -s ni olgan, shuning uchun fe'l o'zgarmaydi: He doesn't play (He doesn't plays emas). I/you/we/they bilan: don't. Qisqartma: does not = doesn't. Solishtirish uchun 'but' (lekin) ishlating: He likes tea but he doesn't like coffee.",
+      "forms": {
+        "positive": "He plays tennis.",
+        "negative": "He doesn't play tennis.",
+        "question": "(keyingi darsda: Does he play tennis?)"
+      },
+      "examples": [
+        {
+          "en": "She doesn't like cooking.",
+          "uz": "U ovqat pishirishni yoqtirmaydi."
+        },
+        {
+          "en": "He doesn't sing.",
+          "uz": "U qo'shiq aytmaydi."
+        },
+        {
+          "en": "My sister doesn't watch TV.",
+          "uz": "Singlim televizor ko'rmaydi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "He doesn't plays.",
+          "correct": "He doesn't play.",
+          "note_uz": "doesn't dan keyin fe'lga -s qo'shilmaydi."
+        },
+        {
+          "incorrect": "She don't like tea.",
+          "correct": "She doesn't like tea.",
+          "note_uz": "she - doesn't."
+        },
+        {
+          "incorrect": "He no like sport.",
+          "correct": "He doesn't like sport.",
+          "note_uz": "'no' emas, doesn't."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "she / not / run",
+          "answer": "She doesn't run."
+        },
+        {
+          "prompt": "he / not / like / tea",
+          "answer": "He doesn't like tea."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Does Ali like football? B: No, he doesn't. He likes chess. A: Does he watch TV? B: No, he doesn't watch TV. He reads books. A: He is a quiet boy!",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U12_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What does Ali like?",
+        "options": [
+          "Chess",
+          "TV",
+          "Football",
+          "Running"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "He likes chess."
+      },
+      {
+        "q": "Does Ali watch TV?",
+        "options": [
+          "Sometimes",
+          "No",
+          "Every day",
+          "Yes"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "He doesn't watch TV."
+      },
+      {
+        "q": "What kind of boy is he?",
+        "options": [
+          "Noisy",
+          "Boring",
+          "Quiet",
+          "Rich"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "a quiet boy."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "quiet boy",
+        "uz": "sokin bola"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "He doesn't like sport.",
+      "She doesn't sing.",
+      "He doesn't watch TV.",
+      "She doesn't run.",
+      "It doesn't work."
+    ],
+    "pronunciation_focus": "'doesn't' - DA-znt, 'o' qisqa 'a' kabi. 'quiet' - KVAY-et. 'boring' - BOR-ing.",
+    "question_answer": [
+      {
+        "q": "Does your brother play tennis?",
+        "model_answer": "No, he doesn't."
+      },
+      {
+        "q": "What doesn't your sister like?",
+        "model_answer": "She doesn't like cooking."
+      }
+    ],
+    "sentence_construction": [
+      "Say 4 things your family doesn't do.",
+      "Change He plays to He doesn't play."
+    ],
+    "short_monologue": "Say what a person doesn't like and what he likes (5 sentences).",
+    "ai_tutor_conversation": "The AI tutor asks about a friend. Say two things he or she doesn't do."
+  },
+  "reading": {
+    "title": "Different Brothers",
+    "text_en": "I have two brothers. Karim likes sport. He plays football and tennis. He doesn't watch TV. Anvar is quiet. He doesn't play sport, but he reads and draws. He doesn't like noise. They are different, but I like them both.",
+    "text_uz": "Mening ikki akam bor. Karim sportni yoqtiradi. U futbol va tennis o'ynaydi. U televizor ko'rmaydi. Anvar sokin. U sport o'ynamaydi, lekin kitob o'qiydi va rasm chizadi. U shovqinni yoqtirmaydi. Ular har xil, lekin men ikkalasini ham yaxshi ko'raman.",
+    "key_vocabulary": [
+      "different",
+      "noise",
+      "both"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Two brothers."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does Karim play?",
+        "answer": "Football and tennis."
+      },
+      {
+        "q": "What doesn't Anvar do?",
+        "answer": "He doesn't play sport."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Does Anvar like noise?",
+        "answer": "No, he doesn't."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U12_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Oila a'zosi nimani yoqtirmasligi haqida 5 gap yozing.",
+    "model_answer": "My sister doesn't like cooking. She doesn't watch TV. She likes books. She doesn't play football. She reads every day.",
+    "assessment_criteria": [
+      "Uses doesn't + verb",
+      "Has 5 sentences"
+    ],
+    "common_mistakes": [
+      "doesn't plays",
+      "she don't"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U12_L03_MC1",
+        "q": "He ___ play tennis.",
+        "options": [
+          "doesn't",
+          "not",
+          "isn't",
+          "don't"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "he - doesn't."
+      },
+      {
+        "id": "A1_U12_L03_MC2",
+        "q": "She doesn't ___ TV.",
+        "options": [
+          "watches",
+          "watch",
+          "watched",
+          "watching"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "doesn't + asosiy fe'l."
+      },
+      {
+        "id": "A1_U12_L03_MC3",
+        "q": "They ___ like noise.",
+        "options": [
+          "isn't",
+          "doesn't",
+          "don't",
+          "aren't"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "they - don't."
+      },
+      {
+        "id": "A1_U12_L03_MC4",
+        "q": "It ___ work.",
+        "options": [
+          "isn't",
+          "not",
+          "don't",
+          "doesn't"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "it - doesn't."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U12_L03_FB1",
+        "sentence": "He ____ like cooking.",
+        "answer": "doesn't",
+        "explanation_uz": "he - doesn't."
+      },
+      {
+        "id": "A1_U12_L03_FB2",
+        "sentence": "She doesn't ____ football.",
+        "answer": "play",
+        "explanation_uz": "fe'l -s siz."
+      },
+      {
+        "id": "A1_U12_L03_FB3",
+        "sentence": "My brother doesn't ____ tea.",
+        "answer": "like",
+        "explanation_uz": "doesn't + like."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U12_L03_SB1",
+        "words": [
+          "He",
+          "doesn't",
+          "play",
+          "tennis",
+          "."
+        ],
+        "answer": "He doesn't play tennis.",
+        "explanation_uz": "He doesn't + play."
+      },
+      {
+        "id": "A1_U12_L03_SB2",
+        "words": [
+          "She",
+          "doesn't",
+          "like",
+          "noise",
+          "."
+        ],
+        "answer": "She doesn't like noise.",
+        "explanation_uz": "She doesn't + like."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U12_L03_TR1",
+        "direction": "en-uz",
+        "source": "He doesn't sing.",
+        "answer": "U qo'shiq aytmaydi."
+      },
+      {
+        "id": "A1_U12_L03_TR2",
+        "direction": "uz-en",
+        "source": "U televizor ko'rmaydi.",
+        "answer": "She doesn't watch TV."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U12_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va kim nimani yoqtirmasligini toping."
+    },
+    "speaking_task": {
+      "id": "A1_U12_L03_ST1",
+      "instruction_uz": "Yoqtirmaydigan narsalaringizni ayting."
+    },
+    "writing_task": {
+      "id": "A1_U12_L03_WT1",
+      "instruction_uz": "Do'stingiz nima qilmasligini yozing.",
+      "model_answer": "My friend doesn't play football. He doesn't watch TV. He reads books."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U12_L03_RP1",
+      "scenario": "Compare",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Compare two people",
+      "useful_expressions": [
+        "He likes ... but he doesn't ...",
+        "She doesn't ...",
+        "What about you?"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "used doesn't",
+        "used but"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U12_L03_RP2",
+      "scenario": "Quiet boy",
+      "ai_role": "Teacher",
+      "learner_role": "You",
+      "goal": "Describe a quiet friend",
+      "useful_expressions": [
+        "He doesn't ...",
+        "He likes ...",
+        "He is quiet."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 sentences",
+        "doesn't + verb correct"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "doesn't",
+      "dislike",
+      "boring",
+      "interesting",
+      "tennis",
+      "run",
+      "sing",
+      "dance",
+      "quiet",
+      "but"
+    ],
+    "main_grammar": "He/she/it + doesn't + verb (no -s). I/you/we/they + don't.",
+    "useful_expressions": [
+      "He doesn't sing.",
+      "She doesn't play tennis.",
+      "He likes tea but he doesn't like coffee."
+    ],
+    "checklist": [
+      "I can use doesn't",
+      "I keep the verb without -s",
+      "I can use but"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write 6 sentences with doesn't.",
+    "Compare two people with but."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

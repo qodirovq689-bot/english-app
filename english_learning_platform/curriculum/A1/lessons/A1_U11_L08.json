@@ -1,0 +1,734 @@
+{
+  "lesson_id": "A1_U11_L08",
+  "level": "A1",
+  "unit_id": "A1_U11",
+  "lesson_number": 8,
+  "title_en": "Describe Your Best Friend",
+  "title_uz": "Eng yaxshi do'stingizni tasvirlang",
+  "duration_minutes": 12,
+  "topic": "Unit review: describe a person",
+  "learning_objectives": [
+    {
+      "en": "Review adjectives, have/has and be",
+      "uz": "Sifatlar, have/has va be ni takrorlash"
+    },
+    {
+      "en": "Describe a person fully",
+      "uz": "Odamni to'liq tasvirlash"
+    },
+    {
+      "en": "Understand a missing-person description",
+      "uz": "Yo'qolgan odam tasvirini tushunish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U11_L07"
+  ],
+  "communication_outcome": "You can describe a person's looks, clothes and character.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U11_L08_V01",
+      "en": "describe",
+      "ipa": "/dɪˈskraɪb/",
+      "pronunciation_uz": "diskrayb",
+      "uz": "tasvirlamoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Unit review: describe a person",
+      "example_en": "Can you describe him?",
+      "example_uz": "Uni tasvirlay olasizmi?",
+      "collocations": "describe a person",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U11_L08_V02",
+      "en": "description",
+      "ipa": "/dɪˈskrɪpʃn/",
+      "pronunciation_uz": "diskripshn",
+      "uz": "tasvir",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit review: describe a person",
+      "example_en": "Please give a description.",
+      "example_uz": "Iltimos, tasvir bering.",
+      "collocations": "a short description",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U11_L08_V03",
+      "en": "missing",
+      "ipa": "/ˈmɪsɪŋ/",
+      "pronunciation_uz": "mising",
+      "uz": "yo'qolgan",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Unit review: describe a person",
+      "example_en": "My dog is missing.",
+      "example_uz": "Itim yo'qolgan.",
+      "collocations": "a missing child",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U11_L08_V04",
+      "en": "police",
+      "ipa": "/pəˈliːs/",
+      "pronunciation_uz": "peliis",
+      "uz": "politsiya",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit review: describe a person",
+      "example_en": "Call the police.",
+      "example_uz": "Politsiyaga qo'ng'iroq qiling.",
+      "collocations": "a police officer",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U11_L08_V05",
+      "en": "last",
+      "ipa": "/lɑːst/",
+      "pronunciation_uz": "laast",
+      "uz": "oxirgi",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Unit review: describe a person",
+      "example_en": "Where was he last seen?",
+      "example_uz": "U oxirgi marta qayerda ko'rilgan?",
+      "collocations": "last night",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U11_L08_V06",
+      "en": "height",
+      "ipa": "/haɪt/",
+      "pronunciation_uz": "hayt",
+      "uz": "bo'y",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit review: describe a person",
+      "example_en": "What is his height?",
+      "example_uz": "Uning bo'yi qancha?",
+      "collocations": "average height",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U11_L08_V07",
+      "en": "medium",
+      "ipa": "/ˈmiːdiəm/",
+      "pronunciation_uz": "miidiem",
+      "uz": "o'rtacha",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Unit review: describe a person",
+      "example_en": "He is of medium height.",
+      "example_uz": "U o'rtacha bo'yli.",
+      "collocations": "medium size",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U11_L08_V08",
+      "en": "scar",
+      "ipa": "/skɑː/",
+      "pronunciation_uz": "skaa",
+      "uz": "chandiq",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit review: describe a person",
+      "example_en": "He has a small scar.",
+      "example_uz": "Uning kichik chandig'i bor.",
+      "collocations": "a small scar",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U11_L08_V09",
+      "en": "friend",
+      "ipa": "/frend/",
+      "pronunciation_uz": "frend",
+      "uz": "do'st",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit review: describe a person",
+      "example_en": "He is my best friend.",
+      "example_uz": "U mening eng yaxshi do'stim.",
+      "collocations": "best friend",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U11_L08_V10",
+      "en": "appearance",
+      "ipa": "/əˈpɪərəns/",
+      "pronunciation_uz": "epiirens",
+      "uz": "tashqi ko'rinish",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Unit review: describe a person",
+      "example_en": "His appearance is neat.",
+      "example_uz": "Uning tashqi ko'rinishi ozoda.",
+      "collocations": "a neat appearance",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A woman describes her missing brother to a police officer.",
+    "context_uz": "Ayol politsiyachiga yo'qolgan akasini tasvirlamoqda.",
+    "speakers": [
+      {
+        "name": "Officer",
+        "role": "police officer"
+      },
+      {
+        "name": "Mrs Karimova",
+        "role": "sister"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Officer",
+        "en": "Can you describe your brother?",
+        "uz": "Akangizni tasvirlay olasizmi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Mrs Karimova",
+        "en": "He is twenty-five years old. He is tall and slim.",
+        "uz": "U yigirma besh yoshda. U novcha va ozg'in."
+      },
+      {
+        "line": 3,
+        "speaker": "Officer",
+        "en": "What colour is his hair?",
+        "uz": "Uning sochi qanday rang?"
+      },
+      {
+        "line": 4,
+        "speaker": "Mrs Karimova",
+        "en": "He has short black hair and brown eyes.",
+        "uz": "Uning qisqa qora sochi va jigarrang ko'zlari bor."
+      },
+      {
+        "line": 5,
+        "speaker": "Officer",
+        "en": "What is he wearing?",
+        "uz": "U nima kiygan?"
+      },
+      {
+        "line": 6,
+        "speaker": "Mrs Karimova",
+        "en": "He is wearing a blue jacket, white shirt and jeans.",
+        "uz": "U ko'k kurtka, oq ko'ylak va jinsi kiygan."
+      },
+      {
+        "line": 7,
+        "speaker": "Officer",
+        "en": "Has he got any special marks?",
+        "uz": "Uning alohida belgilari bormi?"
+      },
+      {
+        "line": 8,
+        "speaker": "Mrs Karimova",
+        "en": "Yes, he has got a small scar on his chin.",
+        "uz": "Ha, iyagida kichik chandig'i bor."
+      }
+    ],
+    "key_expressions": [
+      "Can you describe him?",
+      "He is tall and slim.",
+      "He has got a small scar."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "How old is the brother?",
+        "answer": "Twenty-five."
+      },
+      {
+        "q": "What is he wearing?",
+        "answer": "A blue jacket, a white shirt and jeans."
+      },
+      {
+        "q": "What special mark has he got?",
+        "answer": "A small scar on his chin."
+      }
+    ],
+    "shadowing_task": "Say: He is tall and slim. He has short black hair and brown eyes."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G088",
+      "pattern": "Review: be + adjective, have/has (got), wearing, comparatives.",
+      "explanation_uz": "Takrorlash: 1) Ko'rinish: He is tall. 2) Soch/ko'z: He has (got) black hair. 3) Kiyim: He is wearing a blue jacket. 4) Xarakter: He is kind and funny. 5) Yosh: He is twenty-five (years old). 6) Solishtirish: He is taller than me. Tartib: yosh - bo'y - soch/ko'z - kiyim - xarakter. Eslang: she/he + has; I/you/we/they + have.",
+      "forms": {
+        "positive": "He is tall. He has black hair. He is wearing jeans.",
+        "negative": "He isn't old. He hasn't got a beard.",
+        "question": "What does he look like? What is he wearing?"
+      },
+      "examples": [
+        {
+          "en": "She is twenty and she has long hair.",
+          "uz": "U yigirma yoshda va uning sochi uzun."
+        },
+        {
+          "en": "He is wearing a hat and glasses.",
+          "uz": "U shlyapa kiygan va ko'zoynak taqqan."
+        },
+        {
+          "en": "My friend is kind, but a bit shy.",
+          "uz": "Do'stim mehribon, lekin biroz uyatchan."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "She have blue eyes.",
+          "correct": "She has blue eyes.",
+          "note_uz": "she - has."
+        },
+        {
+          "incorrect": "He is wear a coat.",
+          "correct": "He is wearing a coat.",
+          "note_uz": "is + wearing."
+        },
+        {
+          "incorrect": "I have twenty years.",
+          "correct": "I am twenty years old.",
+          "note_uz": "Yosh - be bilan."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "tall / slim / short hair",
+          "answer": "He is tall and slim. He has short hair."
+        },
+        {
+          "prompt": "jeans / white shirt",
+          "answer": "He is wearing jeans and a white shirt."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Attention please. A boy is missing. His name is Sardor. He is twelve years old. He is short and slim. He has short brown hair and blue eyes. He is wearing a green jacket and black jeans. He has a red bag. Please call the police.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U11_L08_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "How old is Sardor?",
+        "options": [
+          "12",
+          "2",
+          "20",
+          "21"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "12."
+      },
+      {
+        "q": "What colour is his jacket?",
+        "options": [
+          "Blue",
+          "Green",
+          "Black",
+          "Red"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "green jacket."
+      },
+      {
+        "q": "What does he have with him?",
+        "options": [
+          "A scarf",
+          "A black hat",
+          "A red bag",
+          "Glasses"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "red bag."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Attention please",
+        "uz": "Diqqat, iltimos"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "He is tall and slim.",
+      "She has long hair.",
+      "He is wearing a coat.",
+      "She is kind and funny.",
+      "He is twenty-five years old."
+    ],
+    "pronunciation_focus": "'describe' - dis-KRAYB. 'description' - dis-KRIP-shn. 'height' - hayt; yozilishi h-e-i-g-h-t (oxirida -th emas, -t).",
+    "question_answer": [
+      {
+        "q": "What does your friend look like?",
+        "model_answer": "He is tall and has short black hair."
+      },
+      {
+        "q": "What is she wearing?",
+        "model_answer": "She is wearing a white dress."
+      }
+    ],
+    "sentence_construction": [
+      "Describe a person in 6 sentences.",
+      "Describe a missing person to the police."
+    ],
+    "short_monologue": "Describe your best friend fully (7 sentences).",
+    "ai_tutor_conversation": "The AI tutor is a police officer. Describe a missing person."
+  },
+  "reading": {
+    "title": "Missing Person",
+    "text_en": "The police are looking for a missing boy. His name is Sardor and he is twelve years old. He is short and slim, and he has short brown hair and blue eyes. He is a quiet and shy boy. He is probably wearing a green jacket and black jeans. He has got a red bag. If you see him, please call the police.",
+    "text_uz": "Politsiya yo'qolgan bolani qidirmoqda. Uning ismi Sardor va u o'n ikki yoshda. U pakana va ozg'in, qisqa jigarrang sochi va ko'k ko'zlari bor. U jim va uyatchan bola. Ehtimol, u yashil kurtka va qora jinsi kiygan. Uning qizil sumkasi bor. Agar uni ko'rsangiz, iltimos, politsiyaga qo'ng'iroq qiling.",
+    "key_vocabulary": [
+      "looking for",
+      "yesterday",
+      "quiet"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "A missing boy."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "How old is Sardor?",
+        "answer": "Twelve."
+      },
+      {
+        "q": "What is his bag like?",
+        "answer": "It is red."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What should you do if you see him?",
+        "answer": "Call the police."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p03.zip",
+      "file": "A1_U11_L08_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Eng yaxshi do'stingizni to'liq tasvirlang (7 gap).",
+    "model_answer": "My best friend is Aziz. He is fifteen years old. He is tall and slim. He has short black hair and brown eyes. Today he is wearing blue jeans and a grey shirt. He is kind, funny and clever.",
+    "assessment_criteria": [
+      "Looks, clothes and character included",
+      "Grammar correct"
+    ],
+    "common_mistakes": [
+      "She have",
+      "He is wear"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U11_L08_MC1",
+        "q": "He ___ brown eyes.",
+        "options": [
+          "has",
+          "have",
+          "does",
+          "is"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "he - has."
+      },
+      {
+        "id": "A1_U11_L08_MC2",
+        "q": "She ___ wearing a hat.",
+        "options": [
+          "does",
+          "is",
+          "wears",
+          "has"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "is wearing."
+      },
+      {
+        "id": "A1_U11_L08_MC3",
+        "q": "I ___ sixteen years old.",
+        "options": [
+          "do",
+          "has",
+          "am",
+          "have"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "yosh - am."
+      },
+      {
+        "id": "A1_U11_L08_MC4",
+        "q": "What does he ___ like?",
+        "options": [
+          "looks",
+          "see",
+          "looking",
+          "look"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "What does he look like?"
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U11_L08_FB1",
+        "sentence": "She ____ long hair.",
+        "answer": "has",
+        "explanation_uz": "she - has."
+      },
+      {
+        "id": "A1_U11_L08_FB2",
+        "sentence": "He is ____ a blue coat.",
+        "answer": "wearing",
+        "explanation_uz": "is wearing."
+      },
+      {
+        "id": "A1_U11_L08_FB3",
+        "sentence": "I ____ fifteen years old.",
+        "answer": "am",
+        "explanation_uz": "I am."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U11_L08_SB1",
+        "words": [
+          "tall",
+          "is",
+          "He",
+          "slim",
+          "and",
+          "."
+        ],
+        "answer": "He is tall and slim.",
+        "explanation_uz": "He is + sifat + and + sifat."
+      },
+      {
+        "id": "A1_U11_L08_SB2",
+        "words": [
+          "wearing",
+          "What",
+          "is",
+          "she",
+          "?"
+        ],
+        "answer": "What is she wearing?",
+        "explanation_uz": "What is she wearing?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U11_L08_TR1",
+        "direction": "en-uz",
+        "source": "He has got short brown hair.",
+        "answer": "Uning qisqa jigarrang sochi bor."
+      },
+      {
+        "id": "A1_U11_L08_TR2",
+        "direction": "uz-en",
+        "source": "U novcha va ozg'in.",
+        "answer": "He is tall and slim."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U11_L08_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va yo'qolgan odamni toping."
+    },
+    "speaking_task": {
+      "id": "A1_U11_L08_ST1",
+      "instruction_uz": "Eng yaxshi do'stingiz haqida gapiring."
+    },
+    "writing_task": {
+      "id": "A1_U11_L08_WT1",
+      "instruction_uz": "Do'stingizni to'liq tasvirlang.",
+      "model_answer": "My friend is fifteen. He is tall and slim. He has black hair. He is kind and funny."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U11_L08_RP1",
+      "scenario": "Police",
+      "ai_role": "Police officer",
+      "learner_role": "You",
+      "goal": "Describe a missing person",
+      "useful_expressions": [
+        "He is ... years old.",
+        "He has ...",
+        "He is wearing ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "age",
+        "looks",
+        "clothes"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U11_L08_RP2",
+      "scenario": "My friend",
+      "ai_role": "Teacher",
+      "learner_role": "You",
+      "goal": "Describe your best friend",
+      "useful_expressions": [
+        "My friend is ...",
+        "He/She has ...",
+        "He/She is kind ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "looks",
+        "clothes",
+        "character"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "describe",
+      "description",
+      "missing",
+      "police",
+      "last",
+      "height",
+      "medium",
+      "scar",
+      "friend",
+      "appearance"
+    ],
+    "main_grammar": "Unit review: be + adjective, has/have got, wearing, comparatives.",
+    "useful_expressions": [
+      "He is tall and slim.",
+      "She has long hair.",
+      "He is wearing jeans."
+    ],
+    "checklist": [
+      "I can describe looks",
+      "I can describe clothes",
+      "I can describe character"
+    ]
+  },
+  "homework": [
+    "Review all Unit 11 words.",
+    "Write a full description of a family member.",
+    "Say a 1-minute description of your best friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

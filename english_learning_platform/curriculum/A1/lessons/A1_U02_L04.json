@@ -1,0 +1,727 @@
+{
+  "lesson_id": "A1_U02_L04",
+  "level": "A1",
+  "unit_id": "A1_U02",
+  "lesson_number": 4,
+  "title_en": "Ali's Sister: Possessive 's",
+  "title_uz": "Alining opasi: egalik 's",
+  "duration_minutes": 12,
+  "topic": "Family",
+  "learning_objectives": [
+    {
+      "en": "Use 's to show who something belongs to",
+      "uz": "Narsa kimniki ekanini 's bilan ko'rsatish"
+    },
+    {
+      "en": "Ask and answer 'Whose ... is this?'",
+      "uz": "'Whose ... is this?' savoliga so'rash va javob berish"
+    },
+    {
+      "en": "Tell the difference between 's = is and 's = possessive",
+      "uz": "'s = is va egalik 's farqini bilish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U02_L03"
+  ],
+  "communication_outcome": "You can say whose things are using 's and ask 'Whose is this?'.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U02_L04_V01",
+      "en": "whose",
+      "ipa": "/huːz/",
+      "pronunciation_uz": "huz",
+      "uz": "kimning",
+      "part_of_speech": "determiner",
+      "level": "A1",
+      "topic": "Family",
+      "example_en": "Whose bag is this?",
+      "example_uz": "Bu kimning sumkasi?",
+      "collocations": "whose book",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U02_L04_V02",
+      "en": "bag",
+      "ipa": "/bæɡ/",
+      "pronunciation_uz": "beg",
+      "uz": "sumka",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Family",
+      "example_en": "This is Ali's bag.",
+      "example_uz": "Bu Alining sumkasi.",
+      "collocations": "a school bag",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U02_L04_V03",
+      "en": "book",
+      "ipa": "/bʊk/",
+      "pronunciation_uz": "buk",
+      "uz": "kitob",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Family",
+      "example_en": "That is Dilya's book.",
+      "example_uz": "Anavi Dilyaning kitobi.",
+      "collocations": "an English book",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U02_L04_V04",
+      "en": "phone",
+      "ipa": "/fəʊn/",
+      "pronunciation_uz": "foun",
+      "uz": "telefon",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Family",
+      "example_en": "Is this your phone?",
+      "example_uz": "Bu sizning telefoningizmi?",
+      "collocations": "a mobile phone",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U02_L04_V05",
+      "en": "pen",
+      "ipa": "/pen/",
+      "pronunciation_uz": "pen",
+      "uz": "ruchka",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Family",
+      "example_en": "This is my brother's pen.",
+      "example_uz": "Bu akamning ruchkasi.",
+      "collocations": "a blue pen",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U02_L04_V06",
+      "en": "car",
+      "ipa": "/kɑː/",
+      "pronunciation_uz": "kaa",
+      "uz": "mashina",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Family",
+      "example_en": "That is my father's car.",
+      "example_uz": "Anavi otamning mashinasi.",
+      "collocations": "a new car",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U02_L04_V07",
+      "en": "key",
+      "ipa": "/kiː/",
+      "pronunciation_uz": "ki",
+      "uz": "kalit",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Family",
+      "example_en": "Whose key is this?",
+      "example_uz": "Bu kimning kaliti?",
+      "collocations": "house key",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U02_L04_V08",
+      "en": "name",
+      "ipa": "/neɪm/",
+      "pronunciation_uz": "neym",
+      "uz": "ism",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Family",
+      "example_en": "What is your sister's name?",
+      "example_uz": "Opangizning ismi nima?",
+      "collocations": "first name",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U02_L04_V09",
+      "en": "friend's",
+      "ipa": "/frendz/",
+      "pronunciation_uz": "frendz",
+      "uz": "do'stning",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Family",
+      "example_en": "This is my friend's phone.",
+      "example_uz": "Bu mening do'stimning telefoni.",
+      "collocations": "my friend's house",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U02_L04_V10",
+      "en": "teacher",
+      "ipa": "/ˈtiːtʃə/",
+      "pronunciation_uz": "tiicha",
+      "uz": "o'qituvchi",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Family",
+      "example_en": "This is the teacher's pen.",
+      "example_uz": "Bu o'qituvchining ruchkasi.",
+      "collocations": "English teacher",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "After class, a teacher finds things on a desk.",
+    "context_uz": "Darsdan keyin o'qituvchi stol ustida narsalarni topdi.",
+    "speakers": [
+      {
+        "name": "Teacher",
+        "role": "teacher"
+      },
+      {
+        "name": "Ali",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Teacher",
+        "en": "Whose bag is this?",
+        "uz": "Bu kimning sumkasi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Ali",
+        "en": "It is Dilya's bag.",
+        "uz": "Bu Dilyaning sumkasi."
+      },
+      {
+        "line": 3,
+        "speaker": "Teacher",
+        "en": "And whose phone is this?",
+        "uz": "Bu telefon kimniki?"
+      },
+      {
+        "line": 4,
+        "speaker": "Ali",
+        "en": "It is my brother's phone. He is in the next class.",
+        "uz": "Bu akamning telefoni. U keyingi sinfda."
+      },
+      {
+        "line": 5,
+        "speaker": "Teacher",
+        "en": "Is this your pen?",
+        "uz": "Bu sizning ruchkangizmi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Ali",
+        "en": "No, it is the teacher's pen. It is your pen!",
+        "uz": "Yo'q, bu o'qituvchining ruchkasi. Bu sizning ruchkangiz!"
+      },
+      {
+        "line": 7,
+        "speaker": "Teacher",
+        "en": "Oh, yes! Thank you, Ali.",
+        "uz": "Ha, to'g'ri! Rahmat, Ali."
+      }
+    ],
+    "key_expressions": [
+      "Whose ... is this?",
+      "It is ...'s",
+      "Is this your ...?",
+      "Thank you"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "Whose bag is it?",
+        "answer": "It is Dilya's bag."
+      },
+      {
+        "q": "Whose phone is it?",
+        "answer": "It is Ali's brother's phone."
+      },
+      {
+        "q": "Whose pen is it?",
+        "answer": "It is the teacher's pen."
+      }
+    ],
+    "shadowing_task": "Pick up three things in your room and say whose they are: 'It is my ...'s ...'"
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G012",
+      "pattern": "noun + 's (possessive); Whose ...?",
+      "explanation_uz": "Egalik 's: egasi + 's + narsa: Ali's bag (Alining sumkasi). Savol: Whose bag is this? - kimning sumkasi? Javob: It is Ali's. Diqqat: 's ikki xil ma'noda keladi: (1) is - He's a doctor (U shifokor); (2) egalik - Ali's bag (Alining sumkasi). Egalikda 's dan keyin ot keladi; 'is' ma'nosida esa sifat yoki kasb keladi.",
+      "forms": {
+        "positive": "This is Ali's bag. It is my sister's book.",
+        "negative": "It isn't Ali's phone.",
+        "question": "Whose key is this? Is this Dilya's pen?"
+      },
+      "examples": [
+        {
+          "en": "This is Ali's bag.",
+          "uz": "Bu Alining sumkasi."
+        },
+        {
+          "en": "Whose phone is this?",
+          "uz": "Bu kimning telefoni?"
+        },
+        {
+          "en": "It is my father's car.",
+          "uz": "Bu otamning mashinasi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "This is bag of Ali.",
+          "correct": "This is Ali's bag.",
+          "note_uz": "Inglizchada 'ning' ma'nosi 's bilan beriladi."
+        },
+        {
+          "incorrect": "Who bag is this?",
+          "correct": "Whose bag is this?",
+          "note_uz": "Egalikni so'rashda whose ishlatiladi."
+        },
+        {
+          "incorrect": "Ali bag is here.",
+          "correct": "Ali's bag is here.",
+          "note_uz": "'s ni unutmang."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Complete: This is ___ bag. (Dilya)",
+          "answer": "Dilya's"
+        },
+        {
+          "prompt": "Complete: ___ pen is this?",
+          "answer": "Whose"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Sam",
+        "accent": "British"
+      },
+      {
+        "name": "Lucy",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Sam: Whose phone is this, Lucy? Lucy: It is my brother's phone. Sam: And whose keys are these? Lucy: They are my mother's keys. Sam: Is this your bag? Lucy: No, it is Anna's bag.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U02_L04_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Whose phone is it?",
+        "options": [
+          "Lucy's mother's",
+          "Anna's",
+          "Lucy's brother's",
+          "Sam's"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "It is my brother's phone."
+      },
+      {
+        "q": "Whose keys are they?",
+        "options": [
+          "Sam's",
+          "Lucy's",
+          "Anna's",
+          "Lucy's mother's"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "They are my mother's keys."
+      },
+      {
+        "q": "Whose bag is it?",
+        "options": [
+          "Anna's",
+          "Sam's",
+          "Lucy's mother's",
+          "Lucy's"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "It is Anna's bag."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Whose phone is this?",
+        "uz": "Bu kimning telefoni?"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Whose bag is this?",
+      "It is Ali's bag.",
+      "This is my sister's phone.",
+      "Is this your pen?",
+      "It is my father's car."
+    ],
+    "pronunciation_focus": "'s tovushi: Ali's /ˈæliz/, Dilya's /ˈdɪljəz/, Tom's /tɒmz/ - 's oxiri ovozli yoki ovozsiz bo'lishi mumkin.",
+    "question_answer": [
+      {
+        "q": "Whose book is this? (Ali)",
+        "model_answer": "It is Ali's book."
+      },
+      {
+        "q": "Is this your phone?",
+        "model_answer": "Yes, it is. / No, it is ...'s."
+      }
+    ],
+    "sentence_construction": [
+      "Make a sentence with 'my brother's phone'.",
+      "Ask 'Whose ... is this?' about a bag."
+    ],
+    "short_monologue": "Say three sentences about things that belong to your family.",
+    "ai_tutor_conversation": "The AI tutor finds lost things. Say whose each one is using 's."
+  },
+  "reading": {
+    "title": "Lost and Found",
+    "text_en": "There is a bag, a phone and a key in the classroom. The bag is Dilya's. The phone is Ali's brother's. The key is the teacher's. The students take their things and say thank you. Now the classroom is clean.",
+    "text_uz": "Sinfda sumka, telefon va kalit bor. Sumka Dilyaniki. Telefon Alining akasiniki. Kalit o'qituvchiniki. O'quvchilar narsalarini olib, rahmat aytishadi. Endi sinf toza.",
+    "key_vocabulary": [
+      "bag",
+      "phone",
+      "key",
+      "classroom"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Lost things in a classroom."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "Whose bag is it?",
+        "answer": "Dilya's."
+      },
+      {
+        "q": "Whose key is it?",
+        "answer": "The teacher's."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Is the classroom clean now?",
+        "answer": "Yes, it is."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U02_L04_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Oila a'zolaringizning narsalari haqida 4 jumla yozing: This is my ...'s ...",
+    "model_answer": "This is my mother's bag. This is my father's car. This is my brother's phone. This is my sister's book.",
+    "assessment_criteria": [
+      "Uses 's correctly",
+      "Capital letters",
+      "Full stops"
+    ],
+    "common_mistakes": [
+      "Ali bag",
+      "bag of Ali"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U02_L04_MC1",
+        "q": "This is ___ bag.",
+        "options": [
+          "Ali",
+          "Ali is",
+          "Ali's",
+          "Alis"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Egalik: Ali's."
+      },
+      {
+        "id": "A1_U02_L04_MC2",
+        "q": "___ key is this?",
+        "options": [
+          "What",
+          "Who",
+          "Where",
+          "Whose"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Whose - kimning."
+      },
+      {
+        "id": "A1_U02_L04_MC3",
+        "q": "'Otamning mashinasi':",
+        "options": [
+          "my father's car",
+          "car my father's",
+          "my father car",
+          "my car father"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "my father's car."
+      },
+      {
+        "id": "A1_U02_L04_MC4",
+        "q": "Which sentence is correct?",
+        "options": [
+          "This is bag Dilya.",
+          "This is Dilya's bag.",
+          "This Dilya's is bag.",
+          "This is Dilyas bag."
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Dilya's bag."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U02_L04_FB1",
+        "sentence": "This is my sister____ phone.",
+        "answer": "'s",
+        "explanation_uz": "'s - egalik."
+      },
+      {
+        "id": "A1_U02_L04_FB2",
+        "sentence": "____ pen is this?",
+        "answer": "Whose",
+        "explanation_uz": "Kimning - whose."
+      },
+      {
+        "id": "A1_U02_L04_FB3",
+        "sentence": "It is my father____ car.",
+        "answer": "'s",
+        "explanation_uz": "'s - egalik."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U02_L04_SB1",
+        "words": [
+          "Ali's",
+          "is",
+          "This",
+          "bag"
+        ],
+        "answer": "This is Ali's bag",
+        "explanation_uz": "Tartib: This is + egasi's + narsa."
+      },
+      {
+        "id": "A1_U02_L04_SB2",
+        "words": [
+          "is",
+          "Whose",
+          "this",
+          "book",
+          "?"
+        ],
+        "answer": "Whose book is this?",
+        "explanation_uz": "Savol: Whose + ot + is this?"
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U02_L04_TR1",
+        "direction": "en-uz",
+        "source": "Whose bag is this?",
+        "answer": "Bu kimning sumkasi?"
+      },
+      {
+        "id": "A1_U02_L04_TR2",
+        "direction": "uz-en",
+        "source": "Bu Alining ruchkasi.",
+        "answer": "This is Ali's pen."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U02_L04_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va kimning narsasi ekanini yozing."
+    },
+    "speaking_task": {
+      "id": "A1_U02_L04_ST1",
+      "instruction_uz": "Xonangizdagi 3 narsa kimniki ekanini ayting."
+    },
+    "writing_task": {
+      "id": "A1_U02_L04_WT1",
+      "instruction_uz": "4 jumlada oilangiz narsalarini yozing.",
+      "model_answer": "This is my mother's bag. This is my brother's phone. It is my father's car. This is my pen."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U02_L04_RP1",
+      "scenario": "Lost property office",
+      "ai_role": "Office worker",
+      "learner_role": "You",
+      "goal": "Say whose things are",
+      "useful_expressions": [
+        "Whose ... is this?",
+        "It is ...'s",
+        "It is my ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Asks whose",
+        "Answers with 's"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U02_L04_RP2",
+      "scenario": "At a friend's house",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Ask about things in the room",
+      "useful_expressions": [
+        "Whose ... is this?",
+        "Is this your ...?",
+        "It is my ...'s"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Asks 2 questions",
+        "Uses 's 2 times"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "whose",
+      "bag",
+      "book",
+      "phone",
+      "pen",
+      "car",
+      "key",
+      "name",
+      "friend's",
+      "teacher"
+    ],
+    "main_grammar": "noun + 's (possessive); Whose ...?",
+    "useful_expressions": [
+      "Whose ... is this?",
+      "It is ...'s",
+      "This is my ...'s ..."
+    ],
+    "checklist": [
+      "I can use 's for belongs to",
+      "I can ask Whose ...?",
+      "I know 's = is and 's = possessive"
+    ]
+  },
+  "homework": [
+    "Review 10 words with the schedule.",
+    "Write 4 sentences with 's about your family.",
+    "Ask 3 people at home 'Whose ... is this?'."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-05"
+  },
+  "content_version": "0.1.0"
+}

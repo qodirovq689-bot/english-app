@@ -1,0 +1,7686 @@
+{
+  "level": "C1",
+  "count": 320,
+  "items": [
+    {
+      "roleplay_id": "C1_U01_L01_RP1",
+      "lesson_id": "C1_U01_L01",
+      "level": "C1",
+      "scenario": "Briefing",
+      "ai_role": "Analyst",
+      "learner_role": "You",
+      "goal": "Analyse the sector",
+      "useful_expressions": [
+        "appears to",
+        "tend to",
+        "accounting for"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "hedged"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U01_L01_RP2",
+      "lesson_id": "C1_U01_L01",
+      "level": "C1",
+      "scenario": "Panel",
+      "ai_role": "Economist",
+      "learner_role": "You",
+      "goal": "Question regulation",
+      "useful_expressions": [
+        "to what extent",
+        "arguably",
+        "viable"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "critical"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U01_L02_RP1",
+      "lesson_id": "C1_U01_L02",
+      "level": "C1",
+      "scenario": "Seminar",
+      "ai_role": "Scholar",
+      "learner_role": "You",
+      "goal": "Analyse a tradition",
+      "useful_expressions": [
+        "central to",
+        "embodies",
+        "of particular interest"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "analytical"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U01_L02_RP2",
+      "lesson_id": "C1_U01_L02",
+      "level": "C1",
+      "scenario": "Seminar",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Question authenticity",
+      "useful_expressions": [
+        "arguably",
+        "who defines",
+        "erosion or"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "critical"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U01_L03_RP1",
+      "lesson_id": "C1_U01_L03",
+      "level": "C1",
+      "scenario": "Briefing",
+      "ai_role": "Economist",
+      "learner_role": "You",
+      "goal": "Describe a chart",
+      "useful_expressions": [
+        "rose by",
+        "plummeted to",
+        "in excess of"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "precise"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U01_L03_RP2",
+      "lesson_id": "C1_U01_L03",
+      "level": "C1",
+      "scenario": "Interview",
+      "ai_role": "Journalist",
+      "learner_role": "You",
+      "goal": "Question the data",
+      "useful_expressions": [
+        "by how much",
+        "to what extent",
+        "marginal"
+      ],
+      "completion_criteria": [
+        "4 questions",
+        "probing"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U01_L04_RP1",
+      "lesson_id": "C1_U01_L04",
+      "level": "C1",
+      "scenario": "Debate",
+      "ai_role": "Economist",
+      "learner_role": "You",
+      "goal": "Argue for free trade",
+      "useful_expressions": [
+        "albeit",
+        "granted that",
+        "notwithstanding"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "concessive"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U01_L04_RP2",
+      "lesson_id": "C1_U01_L04",
+      "level": "C1",
+      "scenario": "Debate",
+      "ai_role": "Critic",
+      "learner_role": "You",
+      "goal": "Argue against",
+      "useful_expressions": [
+        "contend that",
+        "undermine",
+        "be that as it may"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "persuasive"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U01_L05_RP1",
+      "lesson_id": "C1_U01_L05",
+      "level": "C1",
+      "scenario": "Seminar",
+      "ai_role": "Professor",
+      "learner_role": "You",
+      "goal": "Explain the issue",
+      "useful_expressions": [
+        "it is widely acknowledged",
+        "the depletion of",
+        "reliance on"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U01_L05_RP2",
+      "lesson_id": "C1_U01_L05",
+      "level": "C1",
+      "scenario": "Seminar",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Challenge the view",
+      "useful_expressions": [
+        "to what extent",
+        "arguably",
+        "adoption"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "critical"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U01_L06_RP1",
+      "lesson_id": "C1_U01_L06",
+      "level": "C1",
+      "scenario": "Book club",
+      "ai_role": "Reader",
+      "learner_role": "You",
+      "goal": "Analyse the stance",
+      "useful_expressions": [
+        "the author seems",
+        "implies",
+        "to some extent"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "analytical"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U01_L06_RP2",
+      "lesson_id": "C1_U01_L06",
+      "level": "C1",
+      "scenario": "Book club",
+      "ai_role": "Reader",
+      "learner_role": "You",
+      "goal": "Challenge the reading",
+      "useful_expressions": [
+        "arguably",
+        "I'd contend",
+        "however"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "critical"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U01_L07_RP1",
+      "lesson_id": "C1_U01_L07",
+      "level": "C1",
+      "scenario": "Tutorial",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Defend a paragraph",
+      "useful_expressions": [
+        "this suggests",
+        "this is significant",
+        "such evidence"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "analytical"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U01_L07_RP2",
+      "lesson_id": "C1_U01_L07",
+      "level": "C1",
+      "scenario": "Tutorial",
+      "ai_role": "Tutor",
+      "learner_role": "You",
+      "goal": "Give feedback",
+      "useful_expressions": [
+        "your evidence",
+        "avoid implying",
+        "link back"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "constructive"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U01_L08_RP1",
+      "lesson_id": "C1_U01_L08",
+      "level": "C1",
+      "scenario": "Seminar",
+      "ai_role": "Analyst",
+      "learner_role": "You",
+      "goal": "Summarise the unit",
+      "useful_expressions": [
+        "central to",
+        "albeit",
+        "appears to"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "analytical"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U01_L08_RP2",
+      "lesson_id": "C1_U01_L08",
+      "level": "C1",
+      "scenario": "Seminar",
+      "ai_role": "Chair",
+      "learner_role": "You",
+      "goal": "Probe the summary",
+      "useful_expressions": [
+        "to what extent",
+        "arguably",
+        "what evidence"
+      ],
+      "completion_criteria": [
+        "4 questions",
+        "critical"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U02_L01_RP1",
+      "lesson_id": "C1_U02_L01",
+      "level": "C1",
+      "scenario": "Workshop",
+      "ai_role": "Writer",
+      "learner_role": "You",
+      "goal": "Revise a paragraph",
+      "useful_expressions": [
+        "murmured",
+        "trudged",
+        "glared"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "vivid"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U02_L01_RP2",
+      "lesson_id": "C1_U02_L01",
+      "level": "C1",
+      "scenario": "Workshop",
+      "ai_role": "Editor",
+      "learner_role": "You",
+      "goal": "Suggest verbs",
+      "useful_expressions": [
+        "why not",
+        "more precise",
+        "connotation"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "helpful"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U02_L02_RP1",
+      "lesson_id": "C1_U02_L02",
+      "level": "C1",
+      "scenario": "Editing",
+      "ai_role": "Editor",
+      "learner_role": "You",
+      "goal": "Query word choice",
+      "useful_expressions": [
+        "connotation",
+        "more accurate",
+        "pejorative"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "precise"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U02_L02_RP2",
+      "lesson_id": "C1_U02_L02",
+      "level": "C1",
+      "scenario": "Editing",
+      "ai_role": "Writer",
+      "learner_role": "You",
+      "goal": "Defend a choice",
+      "useful_expressions": [
+        "I intended",
+        "neutral",
+        "flattering"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "reasoned"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U02_L03_RP1",
+      "lesson_id": "C1_U02_L03",
+      "level": "C1",
+      "scenario": "Training",
+      "ai_role": "Trainee",
+      "learner_role": "You",
+      "goal": "Practise collocations",
+      "useful_expressions": [
+        "reach a consensus",
+        "inflict damage",
+        "wield influence"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "natural"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U02_L03_RP2",
+      "lesson_id": "C1_U02_L03",
+      "level": "C1",
+      "scenario": "Training",
+      "ai_role": "Trainer",
+      "learner_role": "You",
+      "goal": "Correct errors",
+      "useful_expressions": [
+        "better is",
+        "sounds more natural",
+        "collocation"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U02_L04_RP1",
+      "lesson_id": "C1_U02_L04",
+      "level": "C1",
+      "scenario": "Class",
+      "ai_role": "Teacher",
+      "learner_role": "You",
+      "goal": "Clarify distinctions",
+      "useful_expressions": [
+        "affect",
+        "imply",
+        "historic"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "accurate"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U02_L04_RP2",
+      "lesson_id": "C1_U02_L04",
+      "level": "C1",
+      "scenario": "Class",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Check understanding",
+      "useful_expressions": [
+        "so does",
+        "does that mean",
+        "for example"
+      ],
+      "completion_criteria": [
+        "4 questions",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U02_L05_RP1",
+      "lesson_id": "C1_U02_L05",
+      "level": "C1",
+      "scenario": "Conversation",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Describe a bad day",
+      "useful_expressions": [
+        "utterly",
+        "bitterly",
+        "absolutely"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "natural"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U02_L05_RP2",
+      "lesson_id": "C1_U02_L05",
+      "level": "C1",
+      "scenario": "Conversation",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "React with sympathy",
+      "useful_expressions": [
+        "highly unlikely",
+        "deeply",
+        "painfully"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "warm"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U02_L06_RP1",
+      "lesson_id": "C1_U02_L06",
+      "level": "C1",
+      "scenario": "Newsroom",
+      "ai_role": "Journalist",
+      "learner_role": "You",
+      "goal": "Decode a statement",
+      "useful_expressions": [
+        "euphemism for",
+        "vague",
+        "transparent"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "critical"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U02_L06_RP2",
+      "lesson_id": "C1_U02_L06",
+      "level": "C1",
+      "scenario": "Newsroom",
+      "ai_role": "Editor",
+      "learner_role": "You",
+      "goal": "Rewrite plainly",
+      "useful_expressions": [
+        "in plain terms",
+        "means",
+        "scrutiny"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U02_L07_RP1",
+      "lesson_id": "C1_U02_L07",
+      "level": "C1",
+      "scenario": "Chat",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Joke with irony",
+      "useful_expressions": [
+        "brilliantly",
+        "a bit of a problem",
+        "not exactly"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "witty"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U02_L07_RP2",
+      "lesson_id": "C1_U02_L07",
+      "level": "C1",
+      "scenario": "Chat",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Clarify tone",
+      "useful_expressions": [
+        "were you being",
+        "I meant",
+        "literally"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "friendly"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U02_L08_RP1",
+      "lesson_id": "C1_U02_L08",
+      "level": "C1",
+      "scenario": "Review",
+      "ai_role": "Learner",
+      "learner_role": "You",
+      "goal": "Summarise the unit",
+      "useful_expressions": [
+        "trudged",
+        "assertive",
+        "reached a consensus"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "precise"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U02_L08_RP2",
+      "lesson_id": "C1_U02_L08",
+      "level": "C1",
+      "scenario": "Review",
+      "ai_role": "Tutor",
+      "learner_role": "You",
+      "goal": "Quiz the learner",
+      "useful_expressions": [
+        "what is the difference",
+        "why is",
+        "give an example"
+      ],
+      "completion_criteria": [
+        "4 questions",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U03_L01_RP1",
+      "lesson_id": "C1_U03_L01",
+      "level": "C1",
+      "scenario": "Speech",
+      "ai_role": "Director",
+      "learner_role": "You",
+      "goal": "Praise the team",
+      "useful_expressions": [
+        "never have I",
+        "rarely does",
+        "seldom had"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U03_L01_RP2",
+      "lesson_id": "C1_U03_L01",
+      "level": "C1",
+      "scenario": "Speech",
+      "ai_role": "Employee",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "nowhere",
+        "hardly",
+        "never grow complacent"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "polite"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U03_L02_RP1",
+      "lesson_id": "C1_U03_L02",
+      "level": "C1",
+      "scenario": "Interview",
+      "ai_role": "Reporter",
+      "learner_role": "You",
+      "goal": "Ask about events",
+      "useful_expressions": [
+        "not only",
+        "no sooner",
+        "hardly"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U03_L02_RP2",
+      "lesson_id": "C1_U03_L02",
+      "level": "C1",
+      "scenario": "Interview",
+      "ai_role": "Official",
+      "learner_role": "You",
+      "goal": "Explain events",
+      "useful_expressions": [
+        "not until",
+        "no sooner",
+        "not only"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "precise"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U03_L03_RP1",
+      "lesson_id": "C1_U03_L03",
+      "level": "C1",
+      "scenario": "Briefing",
+      "ai_role": "Officer",
+      "learner_role": "You",
+      "goal": "Give strict rules",
+      "useful_expressions": [
+        "under no circumstances",
+        "on no account",
+        "only after"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "firm"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U03_L03_RP2",
+      "lesson_id": "C1_U03_L03",
+      "level": "C1",
+      "scenario": "Briefing",
+      "ai_role": "Newcomer",
+      "learner_role": "You",
+      "goal": "Ask for reasons",
+      "useful_expressions": [
+        "why",
+        "little did I",
+        "only after"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "polite"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U03_L04_RP1",
+      "lesson_id": "C1_U03_L04",
+      "level": "C1",
+      "scenario": "Debrief",
+      "ai_role": "Chief",
+      "learner_role": "You",
+      "goal": "Reflect on a storm",
+      "useful_expressions": [
+        "had we",
+        "so severe was",
+        "such was"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U03_L04_RP2",
+      "lesson_id": "C1_U03_L04",
+      "level": "C1",
+      "scenario": "Debrief",
+      "ai_role": "Medic",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "were it not for",
+        "should",
+        "resolve"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U03_L05_RP1",
+      "lesson_id": "C1_U03_L05",
+      "level": "C1",
+      "scenario": "Lecture",
+      "ai_role": "Historian",
+      "learner_role": "You",
+      "goal": "Compare eras",
+      "useful_expressions": [
+        "as did",
+        "neither",
+        "on the horizon looms"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "academic"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U03_L05_RP2",
+      "lesson_id": "C1_U03_L05",
+      "level": "C1",
+      "scenario": "Lecture",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Ask a question",
+      "useful_expressions": [
+        "so do",
+        "nor has",
+        "here comes"
+      ],
+      "completion_criteria": [
+        "4 questions",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U03_L06_RP1",
+      "lesson_id": "C1_U03_L06",
+      "level": "C1",
+      "scenario": "Seminar",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Analyse a speech",
+      "useful_expressions": [
+        "rarely has",
+        "lends a cadence",
+        "foregrounds"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "analytical"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U03_L06_RP2",
+      "lesson_id": "C1_U03_L06",
+      "level": "C1",
+      "scenario": "Seminar",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Challenge the effect",
+      "useful_expressions": [
+        "overused",
+        "theatrical",
+        "warranted"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "critical"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U03_L07_RP1",
+      "lesson_id": "C1_U03_L07",
+      "level": "C1",
+      "scenario": "Coaching",
+      "ai_role": "Coach",
+      "learner_role": "You",
+      "goal": "Advise on style",
+      "useful_expressions": [
+        "variety",
+        "reserve",
+        "overuse"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "helpful"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U03_L07_RP2",
+      "lesson_id": "C1_U03_L07",
+      "level": "C1",
+      "scenario": "Coaching",
+      "ai_role": "Applicant",
+      "learner_role": "You",
+      "goal": "Revise a letter",
+      "useful_expressions": [
+        "not only am I",
+        "rarely do I",
+        "should you"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U03_L08_RP1",
+      "lesson_id": "C1_U03_L08",
+      "level": "C1",
+      "scenario": "Story",
+      "ai_role": "Climber",
+      "learner_role": "You",
+      "goal": "Tell the story",
+      "useful_expressions": [
+        "never have I",
+        "no sooner had",
+        "little did we know"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "dramatic"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U03_L08_RP2",
+      "lesson_id": "C1_U03_L08",
+      "level": "C1",
+      "scenario": "Story",
+      "ai_role": "Listener",
+      "learner_role": "You",
+      "goal": "React",
+      "useful_expressions": [
+        "only after",
+        "had you",
+        "not only"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "engaged"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U04_L01_RP1",
+      "lesson_id": "C1_U04_L01",
+      "level": "C1",
+      "scenario": "Analysis",
+      "ai_role": "Analyst",
+      "learner_role": "You",
+      "goal": "Correct a misconception",
+      "useful_expressions": [
+        "it wasn't",
+        "it was",
+        "that"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U04_L01_RP2",
+      "lesson_id": "C1_U04_L01",
+      "level": "C1",
+      "scenario": "Analysis",
+      "ai_role": "Colleague",
+      "learner_role": "You",
+      "goal": "Ask for details",
+      "useful_expressions": [
+        "who was it",
+        "when was it",
+        "why was it"
+      ],
+      "completion_criteria": [
+        "4 questions",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U04_L02_RP1",
+      "lesson_id": "C1_U04_L02",
+      "level": "C1",
+      "scenario": "Clarification",
+      "ai_role": "Manager",
+      "learner_role": "You",
+      "goal": "Clarify needs",
+      "useful_expressions": [
+        "what I need is",
+        "all I want is",
+        "what confused me"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U04_L02_RP2",
+      "lesson_id": "C1_U04_L02",
+      "level": "C1",
+      "scenario": "Clarification",
+      "ai_role": "Employee",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "what I meant was",
+        "what I'll do is",
+        "exactly"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "polite"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U04_L03_RP1",
+      "lesson_id": "C1_U04_L03",
+      "level": "C1",
+      "scenario": "Exit interview",
+      "ai_role": "HR",
+      "learner_role": "You",
+      "goal": "Ask about reasons",
+      "useful_expressions": [
+        "the reason",
+        "what matters",
+        "the person who"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "polite"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U04_L03_RP2",
+      "lesson_id": "C1_U04_L03",
+      "level": "C1",
+      "scenario": "Exit interview",
+      "ai_role": "Employee",
+      "learner_role": "You",
+      "goal": "Explain",
+      "useful_expressions": [
+        "is what",
+        "the reason I",
+        "the place where"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "honest"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U04_L04_RP1",
+      "lesson_id": "C1_U04_L04",
+      "level": "C1",
+      "scenario": "Seminar",
+      "ai_role": "Historian",
+      "learner_role": "You",
+      "goal": "Explain causes",
+      "useful_expressions": [
+        "it was not until",
+        "but for",
+        "it was only after"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "academic"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U04_L04_RP2",
+      "lesson_id": "C1_U04_L04",
+      "level": "C1",
+      "scenario": "Seminar",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Ask who deserves credit",
+      "useful_expressions": [
+        "who deserves",
+        "but for",
+        "if it hadn't been"
+      ],
+      "completion_criteria": [
+        "4 questions",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U04_L05_RP1",
+      "lesson_id": "C1_U04_L05",
+      "level": "C1",
+      "scenario": "Committee",
+      "ai_role": "Auditor",
+      "learner_role": "You",
+      "goal": "Report findings",
+      "useful_expressions": [
+        "there remains",
+        "of greater concern",
+        "also worth noting"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U04_L05_RP2",
+      "lesson_id": "C1_U04_L05",
+      "level": "C1",
+      "scenario": "Committee",
+      "ai_role": "Chair",
+      "learner_role": "You",
+      "goal": "Probe",
+      "useful_expressions": [
+        "is there",
+        "what concerns",
+        "how"
+      ],
+      "completion_criteria": [
+        "4 questions",
+        "probing"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U04_L06_RP1",
+      "lesson_id": "C1_U04_L06",
+      "level": "C1",
+      "scenario": "Seminar",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Analyse an editorial",
+      "useful_expressions": [
+        "it is ... that",
+        "foregrounds",
+        "dismisses"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "critical"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U04_L06_RP2",
+      "lesson_id": "C1_U04_L06",
+      "level": "C1",
+      "scenario": "Seminar",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Challenge the argument",
+      "useful_expressions": [
+        "arguably",
+        "thin evidence",
+        "who benefits"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "critical"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U04_L07_RP1",
+      "lesson_id": "C1_U04_L07",
+      "level": "C1",
+      "scenario": "Speech",
+      "ai_role": "Candidate",
+      "learner_role": "You",
+      "goal": "Deliver the speech",
+      "useful_expressions": [
+        "what we need is",
+        "it is not",
+        "we will"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "inspiring"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U04_L07_RP2",
+      "lesson_id": "C1_U04_L07",
+      "level": "C1",
+      "scenario": "Coaching",
+      "ai_role": "Coach",
+      "learner_role": "You",
+      "goal": "Give feedback",
+      "useful_expressions": [
+        "your hook",
+        "your cleft",
+        "anaphora"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "helpful"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U04_L08_RP1",
+      "lesson_id": "C1_U04_L08",
+      "level": "C1",
+      "scenario": "Review",
+      "ai_role": "Coach",
+      "learner_role": "You",
+      "goal": "Explain the season",
+      "useful_expressions": [
+        "it was ... that",
+        "what we lacked",
+        "but for"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "analytical"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U04_L08_RP2",
+      "lesson_id": "C1_U04_L08",
+      "level": "C1",
+      "scenario": "Review",
+      "ai_role": "Coach",
+      "learner_role": "You",
+      "goal": "Discuss the future",
+      "useful_expressions": [
+        "there remains",
+        "of greater importance",
+        "what we need"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "forward-looking"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U05_L01_RP1",
+      "lesson_id": "C1_U05_L01",
+      "level": "C1",
+      "scenario": "Meeting",
+      "ai_role": "Chair",
+      "learner_role": "You",
+      "goal": "Set requirements",
+      "useful_expressions": [
+        "I insist that",
+        "it is essential that",
+        "we recommend that"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U05_L01_RP2",
+      "lesson_id": "C1_U05_L01",
+      "level": "C1",
+      "scenario": "Meeting",
+      "ai_role": "Member",
+      "learner_role": "You",
+      "goal": "Propose",
+      "useful_expressions": [
+        "I propose that",
+        "be waived",
+        "it is imperative"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U05_L02_RP1",
+      "lesson_id": "C1_U05_L02",
+      "level": "C1",
+      "scenario": "Chat",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Express regret",
+      "useful_expressions": [
+        "I wish I had",
+        "if only",
+        "it's high time"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "natural"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U05_L02_RP2",
+      "lesson_id": "C1_U05_L02",
+      "level": "C1",
+      "scenario": "Chat",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Comfort",
+      "useful_expressions": [
+        "if I were you",
+        "I'd rather",
+        "suppose"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "kind"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U05_L03_RP1",
+      "lesson_id": "C1_U05_L03",
+      "level": "C1",
+      "scenario": "Meeting",
+      "ai_role": "Chair",
+      "learner_role": "You",
+      "goal": "Close with authority",
+      "useful_expressions": [
+        "come what may",
+        "be that as it may",
+        "so be it"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U05_L03_RP2",
+      "lesson_id": "C1_U05_L03",
+      "level": "C1",
+      "scenario": "Meeting",
+      "ai_role": "Director",
+      "learner_role": "You",
+      "goal": "Object politely",
+      "useful_expressions": [
+        "far be it from me",
+        "suffice it to say",
+        "heaven forbid"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "polite"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U05_L04_RP1",
+      "lesson_id": "C1_U05_L04",
+      "level": "C1",
+      "scenario": "Newsroom",
+      "ai_role": "Reporter",
+      "learner_role": "You",
+      "goal": "Report a story",
+      "useful_expressions": [
+        "is believed to",
+        "is said to",
+        "is alleged"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "careful"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U05_L04_RP2",
+      "lesson_id": "C1_U05_L04",
+      "level": "C1",
+      "scenario": "Newsroom",
+      "ai_role": "Editor",
+      "learner_role": "You",
+      "goal": "Check sources",
+      "useful_expressions": [
+        "is it confirmed",
+        "attribute",
+        "reportedly"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "strict"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U05_L05_RP1",
+      "lesson_id": "C1_U05_L05",
+      "level": "C1",
+      "scenario": "Review",
+      "ai_role": "Lawyer",
+      "learner_role": "You",
+      "goal": "Critique a draft",
+      "useful_expressions": [
+        "the requirement that",
+        "it is advisable that",
+        "whether"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U05_L05_RP2",
+      "lesson_id": "C1_U05_L05",
+      "level": "C1",
+      "scenario": "Review",
+      "ai_role": "Colleague",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "that ... worries me",
+        "it is desirable",
+        "revised"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U05_L06_RP1",
+      "lesson_id": "C1_U05_L06",
+      "level": "C1",
+      "scenario": "Council",
+      "ai_role": "Resident",
+      "learner_role": "You",
+      "goal": "Ask about a notice",
+      "useful_expressions": [
+        "is it prohibited",
+        "am I entitled",
+        "what if"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "polite"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U05_L06_RP2",
+      "lesson_id": "C1_U05_L06",
+      "level": "C1",
+      "scenario": "Council",
+      "ai_role": "Officer",
+      "learner_role": "You",
+      "goal": "Explain rules",
+      "useful_expressions": [
+        "shall",
+        "subject to",
+        "within"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U05_L07_RP1",
+      "lesson_id": "C1_U05_L07",
+      "level": "C1",
+      "scenario": "Drafting",
+      "ai_role": "Author",
+      "learner_role": "You",
+      "goal": "Outline a proposal",
+      "useful_expressions": [
+        "the aim of",
+        "it is recommended that",
+        "it is anticipated"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U05_L07_RP2",
+      "lesson_id": "C1_U05_L07",
+      "level": "C1",
+      "scenario": "Drafting",
+      "ai_role": "Mentor",
+      "learner_role": "You",
+      "goal": "Give feedback",
+      "useful_expressions": [
+        "your timeline",
+        "stakeholders",
+        "more concise"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "helpful"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U05_L08_RP1",
+      "lesson_id": "C1_U05_L08",
+      "level": "C1",
+      "scenario": "Review",
+      "ai_role": "Learner",
+      "learner_role": "You",
+      "goal": "Explain the grammar",
+      "useful_expressions": [
+        "the mandative subjunctive",
+        "I wish I had",
+        "impersonal passive"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "accurate"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U05_L08_RP2",
+      "lesson_id": "C1_U05_L08",
+      "level": "C1",
+      "scenario": "Review",
+      "ai_role": "Tutor",
+      "learner_role": "You",
+      "goal": "Quiz",
+      "useful_expressions": [
+        "complete",
+        "what is the form",
+        "why"
+      ],
+      "completion_criteria": [
+        "4 questions",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U06_L01_RP1",
+      "lesson_id": "C1_U06_L01",
+      "level": "C1",
+      "scenario": "Introduction",
+      "ai_role": "Professor",
+      "learner_role": "You",
+      "goal": "Introduce the team",
+      "useful_expressions": [
+        "with whom",
+        "several of whom",
+        "the extent to which"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U06_L01_RP2",
+      "lesson_id": "C1_U06_L01",
+      "level": "C1",
+      "scenario": "Introduction",
+      "ai_role": "Guest",
+      "learner_role": "You",
+      "goal": "Ask questions",
+      "useful_expressions": [
+        "to what extent",
+        "which",
+        "whose"
+      ],
+      "completion_criteria": [
+        "4 questions",
+        "polite"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U06_L02_RP1",
+      "lesson_id": "C1_U06_L02",
+      "level": "C1",
+      "scenario": "Review",
+      "ai_role": "Manager",
+      "learner_role": "You",
+      "goal": "Question a decision",
+      "useful_expressions": [
+        "having been",
+        "not having",
+        "overwhelmed by"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "firm"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U06_L02_RP2",
+      "lesson_id": "C1_U06_L02",
+      "level": "C1",
+      "scenario": "Review",
+      "ai_role": "Analyst",
+      "learner_role": "You",
+      "goal": "Explain",
+      "useful_expressions": [
+        "while waiting",
+        "once complete",
+        "having learned"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "honest"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U06_L03_RP1",
+      "lesson_id": "C1_U06_L03",
+      "level": "C1",
+      "scenario": "Briefing",
+      "ai_role": "Economist",
+      "learner_role": "You",
+      "goal": "Describe the outlook",
+      "useful_expressions": [
+        "with prices rising",
+        "all things considered",
+        "the budget agreed"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U06_L03_RP2",
+      "lesson_id": "C1_U06_L03",
+      "level": "C1",
+      "scenario": "Briefing",
+      "ai_role": "Colleague",
+      "learner_role": "You",
+      "goal": "React",
+      "useful_expressions": [
+        "notwithstanding",
+        "weather permitting",
+        "with wages"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U06_L04_RP1",
+      "lesson_id": "C1_U06_L04",
+      "level": "C1",
+      "scenario": "Editing",
+      "ai_role": "Editor",
+      "learner_role": "You",
+      "goal": "Simplify a sentence",
+      "useful_expressions": [
+        "nested clauses",
+        "the main clause",
+        "split"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U06_L04_RP2",
+      "lesson_id": "C1_U06_L04",
+      "level": "C1",
+      "scenario": "Editing",
+      "ai_role": "Writer",
+      "learner_role": "You",
+      "goal": "Defend a sentence",
+      "useful_expressions": [
+        "I wonder whether",
+        "it remains unclear",
+        "do you know"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "reasoned"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U06_L05_RP1",
+      "lesson_id": "C1_U06_L05",
+      "level": "C1",
+      "scenario": "Case review",
+      "ai_role": "Lawyer",
+      "learner_role": "You",
+      "goal": "Discuss the client",
+      "useful_expressions": [
+        "much as",
+        "however hard",
+        "stubborn though"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U06_L05_RP2",
+      "lesson_id": "C1_U06_L05",
+      "level": "C1",
+      "scenario": "Case review",
+      "ai_role": "Partner",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "whatever",
+        "try as we might",
+        "regardless of"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U06_L06_RP1",
+      "lesson_id": "C1_U06_L06",
+      "level": "C1",
+      "scenario": "Study group",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Dissect a sentence",
+      "useful_expressions": [
+        "the main verb",
+        "antecedent",
+        "between commas"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "analytical"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U06_L06_RP2",
+      "lesson_id": "C1_U06_L06",
+      "level": "C1",
+      "scenario": "Study group",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Evaluate the claim",
+      "useful_expressions": [
+        "tentative",
+        "robust",
+        "caveat"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "critical"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U06_L07_RP1",
+      "lesson_id": "C1_U06_L07",
+      "level": "C1",
+      "scenario": "Tutorial",
+      "ai_role": "Tutor",
+      "learner_role": "You",
+      "goal": "Advise on flow",
+      "useful_expressions": [
+        "choppy",
+        "combine",
+        "vary"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "helpful"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U06_L07_RP2",
+      "lesson_id": "C1_U06_L07",
+      "level": "C1",
+      "scenario": "Tutorial",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Revise",
+      "useful_expressions": [
+        "though",
+        "which",
+        "having"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "fluent"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U06_L08_RP1",
+      "lesson_id": "C1_U06_L08",
+      "level": "C1",
+      "scenario": "Review",
+      "ai_role": "Learner",
+      "learner_role": "You",
+      "goal": "Combine sentences",
+      "useful_expressions": [
+        "with whom",
+        "having been",
+        "small though"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "accurate"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U06_L08_RP2",
+      "lesson_id": "C1_U06_L08",
+      "level": "C1",
+      "scenario": "Review",
+      "ai_role": "Tutor",
+      "learner_role": "You",
+      "goal": "Quiz",
+      "useful_expressions": [
+        "combine",
+        "what is the structure",
+        "why"
+      ],
+      "completion_criteria": [
+        "4 questions",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U07_L01_RP1",
+      "lesson_id": "C1_U07_L01",
+      "level": "C1",
+      "scenario": "Review",
+      "ai_role": "Reviewer",
+      "learner_role": "You",
+      "goal": "Evaluate a proposal",
+      "useful_expressions": [
+        "furthermore",
+        "admittedly",
+        "nonetheless"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U07_L01_RP2",
+      "lesson_id": "C1_U07_L01",
+      "level": "C1",
+      "scenario": "Review",
+      "ai_role": "Author",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "conversely",
+        "on the contrary",
+        "whereas"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U07_L02_RP1",
+      "lesson_id": "C1_U07_L02",
+      "level": "C1",
+      "scenario": "Interview",
+      "ai_role": "Journalist",
+      "learner_role": "You",
+      "goal": "Probe causes",
+      "useful_expressions": [
+        "owing to",
+        "given that",
+        "hence"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "probing"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U07_L02_RP2",
+      "lesson_id": "C1_U07_L02",
+      "level": "C1",
+      "scenario": "Interview",
+      "ai_role": "Minister",
+      "learner_role": "You",
+      "goal": "Explain",
+      "useful_expressions": [
+        "thereby",
+        "accordingly",
+        "consequently"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U07_L03_RP1",
+      "lesson_id": "C1_U07_L03",
+      "level": "C1",
+      "scenario": "Editing",
+      "ai_role": "Editor",
+      "learner_role": "You",
+      "goal": "Improve cohesion",
+      "useful_expressions": [
+        "the former",
+        "the latter",
+        "did so"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U07_L03_RP2",
+      "lesson_id": "C1_U07_L03",
+      "level": "C1",
+      "scenario": "Editing",
+      "ai_role": "Author",
+      "learner_role": "You",
+      "goal": "Revise",
+      "useful_expressions": [
+        "such",
+        "the same",
+        "I think so"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "concise"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U07_L04_RP1",
+      "lesson_id": "C1_U07_L04",
+      "level": "C1",
+      "scenario": "Chat",
+      "ai_role": "Colleague",
+      "learner_role": "You",
+      "goal": "Debrief a meeting",
+      "useful_expressions": [
+        "to be fair",
+        "mind you",
+        "if anything"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "natural"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U07_L04_RP2",
+      "lesson_id": "C1_U07_L04",
+      "level": "C1",
+      "scenario": "Chat",
+      "ai_role": "Colleague",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I mean",
+        "come to think of it",
+        "for what it's worth"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "friendly"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U07_L05_RP1",
+      "lesson_id": "C1_U07_L05",
+      "level": "C1",
+      "scenario": "Supervision",
+      "ai_role": "Supervisor",
+      "learner_role": "You",
+      "goal": "Advise on structure",
+      "useful_expressions": [
+        "this essay will",
+        "turning to",
+        "to recap"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "helpful"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U07_L05_RP2",
+      "lesson_id": "C1_U07_L05",
+      "level": "C1",
+      "scenario": "Supervision",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Plan",
+      "useful_expressions": [
+        "as noted above",
+        "it follows that",
+        "with regard to"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U07_L06_RP1",
+      "lesson_id": "C1_U07_L06",
+      "level": "C1",
+      "scenario": "Study group",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Analyse a text",
+      "useful_expressions": [
+        "a lexical chain",
+        "refers back",
+        "thematic progression"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "analytical"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U07_L06_RP2",
+      "lesson_id": "C1_U07_L06",
+      "level": "C1",
+      "scenario": "Study group",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Evaluate",
+      "useful_expressions": [
+        "cohesive but not coherent",
+        "the logic",
+        "the links"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "critical"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U07_L07_RP1",
+      "lesson_id": "C1_U07_L07",
+      "level": "C1",
+      "scenario": "Tutorial",
+      "ai_role": "Tutor",
+      "learner_role": "You",
+      "goal": "Advise on linking",
+      "useful_expressions": [
+        "transition",
+        "paraphrase",
+        "synthesise"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "helpful"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U07_L07_RP2",
+      "lesson_id": "C1_U07_L07",
+      "level": "C1",
+      "scenario": "Tutorial",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Plan an essay",
+      "useful_expressions": [
+        "having considered",
+        "while",
+        "these findings"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U07_L08_RP1",
+      "lesson_id": "C1_U07_L08",
+      "level": "C1",
+      "scenario": "Review",
+      "ai_role": "Learner",
+      "learner_role": "You",
+      "goal": "Explain markers",
+      "useful_expressions": [
+        "furthermore",
+        "thereby",
+        "the latter"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "accurate"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U07_L08_RP2",
+      "lesson_id": "C1_U07_L08",
+      "level": "C1",
+      "scenario": "Review",
+      "ai_role": "Learner",
+      "learner_role": "You",
+      "goal": "Quiz a partner",
+      "useful_expressions": [
+        "which marker",
+        "what is the difference",
+        "why"
+      ],
+      "completion_criteria": [
+        "4 questions",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U08_L01_RP1",
+      "lesson_id": "C1_U08_L01",
+      "level": "C1",
+      "scenario": "Case",
+      "ai_role": "Detective",
+      "learner_role": "You",
+      "goal": "Deduce",
+      "useful_expressions": [
+        "must have",
+        "can't have",
+        "might have"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "logical"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U08_L01_RP2",
+      "lesson_id": "C1_U08_L01",
+      "level": "C1",
+      "scenario": "Case",
+      "ai_role": "Colleague",
+      "learner_role": "You",
+      "goal": "Question",
+      "useful_expressions": [
+        "could it",
+        "should have",
+        "unless"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "probing"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U08_L02_RP1",
+      "lesson_id": "C1_U08_L02",
+      "level": "C1",
+      "scenario": "Briefing",
+      "ai_role": "Officer",
+      "learner_role": "You",
+      "goal": "Explain rules",
+      "useful_expressions": [
+        "you are obliged to",
+        "you don't have to",
+        "mustn't"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U08_L02_RP2",
+      "lesson_id": "C1_U08_L02",
+      "level": "C1",
+      "scenario": "Briefing",
+      "ai_role": "Staff",
+      "learner_role": "You",
+      "goal": "Ask",
+      "useful_expressions": [
+        "must I",
+        "am I permitted",
+        "do we have to"
+      ],
+      "completion_criteria": [
+        "4 questions",
+        "polite"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U08_L03_RP1",
+      "lesson_id": "C1_U08_L03",
+      "level": "C1",
+      "scenario": "Review",
+      "ai_role": "Manager",
+      "learner_role": "You",
+      "goal": "Reflect on failure",
+      "useful_expressions": [
+        "should have",
+        "could have",
+        "needn't have"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "honest"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U08_L03_RP2",
+      "lesson_id": "C1_U08_L03",
+      "level": "C1",
+      "scenario": "Review",
+      "ai_role": "Team lead",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I ought to have",
+        "I shouldn't have",
+        "with hindsight"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "candid"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U08_L04_RP1",
+      "lesson_id": "C1_U08_L04",
+      "level": "C1",
+      "scenario": "Chat",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Reminisce",
+      "useful_expressions": [
+        "we would",
+        "I used to",
+        "she will"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "warm"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U08_L04_RP2",
+      "lesson_id": "C1_U08_L04",
+      "level": "C1",
+      "scenario": "Chat",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "do you remember",
+        "you used to",
+        "some habits"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "fond"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U08_L05_RP1",
+      "lesson_id": "C1_U08_L05",
+      "level": "C1",
+      "scenario": "Advice",
+      "ai_role": "Adviser",
+      "learner_role": "You",
+      "goal": "Warn a friend",
+      "useful_expressions": [
+        "you had better",
+        "it is liable to",
+        "you are bound to"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "firm"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U08_L05_RP2",
+      "lesson_id": "C1_U08_L05",
+      "level": "C1",
+      "scenario": "Advice",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I suppose",
+        "I had better",
+        "it is likely to"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "polite"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U08_L06_RP1",
+      "lesson_id": "C1_U08_L06",
+      "level": "C1",
+      "scenario": "Newsroom",
+      "ai_role": "Editor",
+      "learner_role": "You",
+      "goal": "Rewrite a claim",
+      "useful_expressions": [
+        "is believed to",
+        "reportedly",
+        "is not yet confirmed"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "careful"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U08_L06_RP2",
+      "lesson_id": "C1_U08_L06",
+      "level": "C1",
+      "scenario": "Newsroom",
+      "ai_role": "Reporter",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "our source",
+        "we cannot verify",
+        "I will rephrase"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "professional"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U08_L07_RP1",
+      "lesson_id": "C1_U08_L07",
+      "level": "C1",
+      "scenario": "Tutorial",
+      "ai_role": "Tutor",
+      "learner_role": "You",
+      "goal": "Review a paragraph",
+      "useful_expressions": [
+        "may well have",
+        "a caveat",
+        "you could add"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "helpful"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U08_L07_RP2",
+      "lesson_id": "C1_U08_L07",
+      "level": "C1",
+      "scenario": "Tutorial",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I see",
+        "I will add",
+        "that is clearer"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "open"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U08_L08_RP1",
+      "lesson_id": "C1_U08_L08",
+      "level": "C1",
+      "scenario": "Review",
+      "ai_role": "Manager",
+      "learner_role": "You",
+      "goal": "Lead a review",
+      "useful_expressions": [
+        "must have",
+        "should have",
+        "we had better"
+      ],
+      "completion_criteria": [
+        "6 sentences",
+        "constructive"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U08_L08_RP2",
+      "lesson_id": "C1_U08_L08",
+      "level": "C1",
+      "scenario": "Review",
+      "ai_role": "Analyst",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I agree",
+        "we would often",
+        "bound to"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "candid"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U09_L01_RP1",
+      "lesson_id": "C1_U09_L01",
+      "level": "C1",
+      "scenario": "Draft",
+      "ai_role": "Researcher",
+      "learner_role": "You",
+      "goal": "Defend a draft",
+      "useful_expressions": [
+        "appear to",
+        "the data suggest",
+        "largely"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "cautious"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U09_L01_RP2",
+      "lesson_id": "C1_U09_L01",
+      "level": "C1",
+      "scenario": "Draft",
+      "ai_role": "Supervisor",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "that is better",
+        "avoid prove",
+        "arguably"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "guiding"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U09_L02_RP1",
+      "lesson_id": "C1_U09_L02",
+      "level": "C1",
+      "scenario": "Budget",
+      "ai_role": "Planner",
+      "learner_role": "You",
+      "goal": "Estimate costs",
+      "useful_expressions": [
+        "roughly",
+        "in the region of",
+        "give or take"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "approximate"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U09_L02_RP2",
+      "lesson_id": "C1_U09_L02",
+      "level": "C1",
+      "scenario": "Budget",
+      "ai_role": "Colleague",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "that sounds right",
+        "more or less",
+        "let's round"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "agreeable"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U09_L03_RP1",
+      "lesson_id": "C1_U09_L03",
+      "level": "C1",
+      "scenario": "Essay",
+      "ai_role": "Coach",
+      "learner_role": "You",
+      "goal": "Revise an opening",
+      "useful_expressions": [
+        "it could be argued",
+        "it would seem",
+        "there appears to be"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "objective"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U09_L03_RP2",
+      "lesson_id": "C1_U09_L03",
+      "level": "C1",
+      "scenario": "Essay",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I see",
+        "that sounds better",
+        "let me rewrite"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "eager"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U09_L04_RP1",
+      "lesson_id": "C1_U09_L04",
+      "level": "C1",
+      "scenario": "Debate",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Qualify a claim",
+      "useful_expressions": [
+        "to some extent",
+        "by and large",
+        "there are exceptions"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "balanced"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U09_L04_RP2",
+      "lesson_id": "C1_U09_L04",
+      "level": "C1",
+      "scenario": "Debate",
+      "ai_role": "Peer",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I accept that",
+        "in most cases",
+        "that adds nuance"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "fair"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U09_L05_RP1",
+      "lesson_id": "C1_U09_L05",
+      "level": "C1",
+      "scenario": "Meeting",
+      "ai_role": "Colleague",
+      "learner_role": "You",
+      "goal": "Disagree politely",
+      "useful_expressions": [
+        "I see your point",
+        "I'm not sure I'd",
+        "I'm inclined to"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "tactful"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U09_L05_RP2",
+      "lesson_id": "C1_U09_L05",
+      "level": "C1",
+      "scenario": "Meeting",
+      "ai_role": "Manager",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "that's fair",
+        "let's compromise",
+        "valid point"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "open"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U09_L06_RP1",
+      "lesson_id": "C1_U09_L06",
+      "level": "C1",
+      "scenario": "Seminar",
+      "ai_role": "Lecturer",
+      "learner_role": "You",
+      "goal": "Analyse an abstract",
+      "useful_expressions": [
+        "the findings suggest",
+        "the sample was",
+        "further research"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "critical"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U09_L06_RP2",
+      "lesson_id": "C1_U09_L06",
+      "level": "C1",
+      "scenario": "Seminar",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I notice",
+        "this hedge",
+        "that limits"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "curious"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U09_L07_RP1",
+      "lesson_id": "C1_U09_L07",
+      "level": "C1",
+      "scenario": "Tutorial",
+      "ai_role": "Tutor",
+      "learner_role": "You",
+      "goal": "Refine a claim",
+      "useful_expressions": [
+        "proportionate to",
+        "over-claiming",
+        "one hedge"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "guiding"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U09_L07_RP2",
+      "lesson_id": "C1_U09_L07",
+      "level": "C1",
+      "scenario": "Tutorial",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I understand",
+        "I will revise",
+        "suggests instead"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "willing"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U09_L08_RP1",
+      "lesson_id": "C1_U09_L08",
+      "level": "C1",
+      "scenario": "Committee",
+      "ai_role": "Analyst",
+      "learner_role": "You",
+      "goal": "Present findings",
+      "useful_expressions": [
+        "the data suggest",
+        "roughly",
+        "by and large"
+      ],
+      "completion_criteria": [
+        "6 sentences",
+        "calibrated"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U09_L08_RP2",
+      "lesson_id": "C1_U09_L08",
+      "level": "C1",
+      "scenario": "Committee",
+      "ai_role": "Member",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I see your point",
+        "could it be argued",
+        "I'm inclined to"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "probing"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U10_L01_RP1",
+      "lesson_id": "C1_U10_L01",
+      "level": "C1",
+      "scenario": "Office",
+      "ai_role": "Assistant",
+      "learner_role": "You",
+      "goal": "Rewrite for a client",
+      "useful_expressions": [
+        "we shall",
+        "regarding",
+        "we would be grateful"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U10_L01_RP2",
+      "lesson_id": "C1_U10_L01",
+      "level": "C1",
+      "scenario": "Office",
+      "ai_role": "Manager",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "better",
+        "too casual",
+        "keep it warm"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "guiding"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U10_L02_RP1",
+      "lesson_id": "C1_U10_L02",
+      "level": "C1",
+      "scenario": "Legal",
+      "ai_role": "Lawyer",
+      "learner_role": "You",
+      "goal": "Edit a draft",
+      "useful_expressions": [
+        "ascertain",
+        "postpone",
+        "investigate"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U10_L02_RP2",
+      "lesson_id": "C1_U10_L02",
+      "level": "C1",
+      "scenario": "Legal",
+      "ai_role": "Clerk",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I will change",
+        "instead of",
+        "that reads better"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "careful"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U10_L03_RP1",
+      "lesson_id": "C1_U10_L03",
+      "level": "C1",
+      "scenario": "Editing",
+      "ai_role": "Editor",
+      "learner_role": "You",
+      "goal": "Teach nominalisation",
+      "useful_expressions": [
+        "the failure of",
+        "the growth of",
+        "density"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "instructive"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U10_L03_RP2",
+      "lesson_id": "C1_U10_L03",
+      "level": "C1",
+      "scenario": "Editing",
+      "ai_role": "Writer",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I see",
+        "that packs",
+        "too heavy"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "reflective"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U10_L04_RP1",
+      "lesson_id": "C1_U10_L04",
+      "level": "C1",
+      "scenario": "Legal",
+      "ai_role": "Officer",
+      "learner_role": "You",
+      "goal": "Draft a notice",
+      "useful_expressions": [
+        "it is essential that",
+        "should you require",
+        "had we known"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U10_L04_RP2",
+      "lesson_id": "C1_U10_L04",
+      "level": "C1",
+      "scenario": "Legal",
+      "ai_role": "Assistant",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I understand",
+        "the subjunctive",
+        "I will revise"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "precise"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U10_L05_RP1",
+      "lesson_id": "C1_U10_L05",
+      "level": "C1",
+      "scenario": "Workplace",
+      "ai_role": "Staff member",
+      "learner_role": "You",
+      "goal": "Ask politely",
+      "useful_expressions": [
+        "I was wondering",
+        "would it be possible",
+        "I'd appreciate it if"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "courteous"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U10_L05_RP2",
+      "lesson_id": "C1_U10_L05",
+      "level": "C1",
+      "scenario": "Workplace",
+      "ai_role": "Director",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "that is fine",
+        "could you send",
+        "I won't impose"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "warm"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U10_L06_RP1",
+      "lesson_id": "C1_U10_L06",
+      "level": "C1",
+      "scenario": "Training",
+      "ai_role": "Trainer",
+      "learner_role": "You",
+      "goal": "Analyse emails",
+      "useful_expressions": [
+        "informal",
+        "neutral",
+        "formal"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "analytic"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U10_L06_RP2",
+      "lesson_id": "C1_U10_L06",
+      "level": "C1",
+      "scenario": "Training",
+      "ai_role": "Trainee",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I notice",
+        "this sign-off",
+        "that marks"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "observant"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U10_L07_RP1",
+      "lesson_id": "C1_U10_L07",
+      "level": "C1",
+      "scenario": "Editing",
+      "ai_role": "Writer",
+      "learner_role": "You",
+      "goal": "Adapt a summary",
+      "useful_expressions": [
+        "for specialists",
+        "for the public",
+        "engaging"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "adaptive"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U10_L07_RP2",
+      "lesson_id": "C1_U10_L07",
+      "level": "C1",
+      "scenario": "Editing",
+      "ai_role": "Editor",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "do not oversimplify",
+        "that works",
+        "add an example"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "guiding"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U10_L08_RP1",
+      "lesson_id": "C1_U10_L08",
+      "level": "C1",
+      "scenario": "Review",
+      "ai_role": "Team lead",
+      "learner_role": "You",
+      "goal": "Review a letter",
+      "useful_expressions": [
+        "inconsistent",
+        "nominalise",
+        "should you require"
+      ],
+      "completion_criteria": [
+        "6 sentences",
+        "constructive"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U10_L08_RP2",
+      "lesson_id": "C1_U10_L08",
+      "level": "C1",
+      "scenario": "Review",
+      "ai_role": "Writer",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I will switch",
+        "polish",
+        "revise the tone"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "cooperative"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U11_L01_RP1",
+      "lesson_id": "C1_U11_L01",
+      "level": "C1",
+      "scenario": "Tutorial",
+      "ai_role": "Tutor",
+      "learner_role": "You",
+      "goal": "Trim repetition",
+      "useful_expressions": [
+        "omit the subject",
+        "has stands for",
+        "recoverable"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U11_L01_RP2",
+      "lesson_id": "C1_U11_L01",
+      "level": "C1",
+      "scenario": "Tutorial",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I see",
+        "that is shorter",
+        "let me try"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "keen"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U11_L02_RP1",
+      "lesson_id": "C1_U11_L02",
+      "level": "C1",
+      "scenario": "Planning",
+      "ai_role": "Coordinator",
+      "learner_role": "You",
+      "goal": "Discuss choices",
+      "useful_expressions": [
+        "I think so",
+        "I hope not",
+        "the larger one"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "natural"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U11_L02_RP2",
+      "lesson_id": "C1_U11_L02",
+      "level": "C1",
+      "scenario": "Planning",
+      "ai_role": "Organiser",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "presumably so",
+        "do so",
+        "the ones"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "relaxed"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U11_L03_RP1",
+      "lesson_id": "C1_U11_L03",
+      "level": "C1",
+      "scenario": "Invitation",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Decline an invitation",
+      "useful_expressions": [
+        "I'd love to",
+        "I'm afraid I can't",
+        "I didn't want to"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "friendly"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U11_L03_RP2",
+      "lesson_id": "C1_U11_L03",
+      "level": "C1",
+      "scenario": "Invitation",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "next time",
+        "I understand",
+        "more than I do"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "warm"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U11_L04_RP1",
+      "lesson_id": "C1_U11_L04",
+      "level": "C1",
+      "scenario": "Editing",
+      "ai_role": "Editor",
+      "learner_role": "You",
+      "goal": "Improve cohesion",
+      "useful_expressions": [
+        "the former",
+        "this limits",
+        "respectively"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U11_L04_RP2",
+      "lesson_id": "C1_U11_L04",
+      "level": "C1",
+      "scenario": "Editing",
+      "ai_role": "Author",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I will link",
+        "avoid vague references",
+        "that flows better"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "agreeable"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U11_L05_RP1",
+      "lesson_id": "C1_U11_L05",
+      "level": "C1",
+      "scenario": "Hallway",
+      "ai_role": "Coworker",
+      "learner_role": "You",
+      "goal": "Chat briefly",
+      "useful_expressions": [
+        "got a minute",
+        "sounds good",
+        "can't make it"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "casual"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U11_L05_RP2",
+      "lesson_id": "C1_U11_L05",
+      "level": "C1",
+      "scenario": "Hallway",
+      "ai_role": "Coworker",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "will do",
+        "see you",
+        "five"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "relaxed"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U11_L06_RP1",
+      "lesson_id": "C1_U11_L06",
+      "level": "C1",
+      "scenario": "Class",
+      "ai_role": "Teacher",
+      "learner_role": "You",
+      "goal": "Analyse a text",
+      "useful_expressions": [
+        "ellipsis",
+        "substitution",
+        "reference"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "analytic"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U11_L06_RP2",
+      "lesson_id": "C1_U11_L06",
+      "level": "C1",
+      "scenario": "Class",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I can see",
+        "this refers to",
+        "that is omitted"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "attentive"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U11_L07_RP1",
+      "lesson_id": "C1_U11_L07",
+      "level": "C1",
+      "scenario": "Revision",
+      "ai_role": "Tutor",
+      "learner_role": "You",
+      "goal": "Guide a revision",
+      "useful_expressions": [
+        "trim",
+        "the former",
+        "clear antecedent"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "guiding"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U11_L07_RP2",
+      "lesson_id": "C1_U11_L07",
+      "level": "C1",
+      "scenario": "Revision",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I will revise",
+        "ellipsis here",
+        "proofread"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "eager"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U11_L08_RP1",
+      "lesson_id": "C1_U11_L08",
+      "level": "C1",
+      "scenario": "Review",
+      "ai_role": "Teacher",
+      "learner_role": "You",
+      "goal": "Review cohesion",
+      "useful_expressions": [
+        "ellipsis",
+        "substitution",
+        "reference"
+      ],
+      "completion_criteria": [
+        "6 sentences",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U11_L08_RP2",
+      "lesson_id": "C1_U11_L08",
+      "level": "C1",
+      "scenario": "Review",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I understand",
+        "for example",
+        "this refers to"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "confident"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U12_L01_RP1",
+      "lesson_id": "C1_U12_L01",
+      "level": "C1",
+      "scenario": "Tutorial",
+      "ai_role": "Tutor",
+      "learner_role": "You",
+      "goal": "Sharpen a thesis",
+      "useful_expressions": [
+        "debatable",
+        "although",
+        "topic sentence"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "guiding"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U12_L01_RP2",
+      "lesson_id": "C1_U12_L01",
+      "level": "C1",
+      "scenario": "Tutorial",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "my thesis",
+        "I will revise",
+        "supports one reason"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "keen"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U12_L02_RP1",
+      "lesson_id": "C1_U12_L02",
+      "level": "C1",
+      "scenario": "Seminar",
+      "ai_role": "Lecturer",
+      "learner_role": "You",
+      "goal": "Explain word choice",
+      "useful_expressions": [
+        "undermine",
+        "derive from",
+        "give rise to"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "precise"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U12_L02_RP2",
+      "lesson_id": "C1_U12_L02",
+      "level": "C1",
+      "scenario": "Seminar",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I see",
+        "instead of",
+        "that is sharper"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "reflective"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U12_L03_RP1",
+      "lesson_id": "C1_U12_L03",
+      "level": "C1",
+      "scenario": "Library",
+      "ai_role": "Librarian",
+      "learner_role": "You",
+      "goal": "Teach citing",
+      "useful_expressions": [
+        "maintains that",
+        "claims that",
+        "concedes that"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "helpful"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U12_L03_RP2",
+      "lesson_id": "C1_U12_L03",
+      "level": "C1",
+      "scenario": "Library",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I understand",
+        "I will cite",
+        "the right verb"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "careful"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U12_L04_RP1",
+      "lesson_id": "C1_U12_L04",
+      "level": "C1",
+      "scenario": "Analysis",
+      "ai_role": "Researcher",
+      "learner_role": "You",
+      "goal": "Explain causes",
+      "useful_expressions": [
+        "owing to",
+        "contributed to",
+        "consequently"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "analytic"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U12_L04_RP2",
+      "lesson_id": "C1_U12_L04",
+      "level": "C1",
+      "scenario": "Analysis",
+      "ai_role": "Colleague",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "was that the only cause",
+        "stemmed from",
+        "thereby"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "probing"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U12_L05_RP1",
+      "lesson_id": "C1_U12_L05",
+      "level": "C1",
+      "scenario": "Debate",
+      "ai_role": "Coach",
+      "learner_role": "You",
+      "goal": "Prepare a rebuttal",
+      "useful_expressions": [
+        "granted that",
+        "whereas",
+        "nonetheless"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "persuasive"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U12_L05_RP2",
+      "lesson_id": "C1_U12_L05",
+      "level": "C1",
+      "scenario": "Debate",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "admittedly",
+        "albeit",
+        "on balance"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "fair"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U12_L06_RP1",
+      "lesson_id": "C1_U12_L06",
+      "level": "C1",
+      "scenario": "Library",
+      "ai_role": "Librarian",
+      "learner_role": "You",
+      "goal": "Explain article structure",
+      "useful_expressions": [
+        "abstract",
+        "signposting",
+        "discussion"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "instructive"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U12_L06_RP2",
+      "lesson_id": "C1_U12_L06",
+      "level": "C1",
+      "scenario": "Library",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I will begin",
+        "the methodology",
+        "that helps"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "grateful"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U12_L07_RP1",
+      "lesson_id": "C1_U12_L07",
+      "level": "C1",
+      "scenario": "Writing",
+      "ai_role": "Tutor",
+      "learner_role": "You",
+      "goal": "Review a paragraph",
+      "useful_expressions": [
+        "evidence",
+        "analysis",
+        "counterargument"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "structured"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U12_L07_RP2",
+      "lesson_id": "C1_U12_L07",
+      "level": "C1",
+      "scenario": "Writing",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I will explain",
+        "critics may argue",
+        "link back"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "willing"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U12_L08_RP1",
+      "lesson_id": "C1_U12_L08",
+      "level": "C1",
+      "scenario": "Peer review",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Review an essay",
+      "useful_expressions": [
+        "thesis",
+        "evidence",
+        "concession"
+      ],
+      "completion_criteria": [
+        "6 sentences",
+        "constructive"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U12_L08_RP2",
+      "lesson_id": "C1_U12_L08",
+      "level": "C1",
+      "scenario": "Peer review",
+      "ai_role": "Writer",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "thank you",
+        "I will add",
+        "link back"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "open"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U13_L01_RP1",
+      "lesson_id": "C1_U13_L01",
+      "level": "C1",
+      "scenario": "Tutorial",
+      "ai_role": "Tutor",
+      "learner_role": "You",
+      "goal": "Teach summarising",
+      "useful_expressions": [
+        "main idea",
+        "omit",
+        "own words"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U13_L01_RP2",
+      "lesson_id": "C1_U13_L01",
+      "level": "C1",
+      "scenario": "Tutorial",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "the article argues",
+        "goes on to",
+        "overall"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "attentive"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U13_L02_RP1",
+      "lesson_id": "C1_U13_L02",
+      "level": "C1",
+      "scenario": "Data",
+      "ai_role": "Analyst",
+      "learner_role": "You",
+      "goal": "Describe a chart",
+      "useful_expressions": [
+        "rose steadily",
+        "peaked at",
+        "levelled off"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "precise"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U13_L02_RP2",
+      "lesson_id": "C1_U13_L02",
+      "level": "C1",
+      "scenario": "Data",
+      "ai_role": "Colleague",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "rebounded",
+        "the overall trend",
+        "fluctuated"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "analytic"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U13_L03_RP1",
+      "lesson_id": "C1_U13_L03",
+      "level": "C1",
+      "scenario": "Interview",
+      "ai_role": "Journalist",
+      "learner_role": "You",
+      "goal": "Ask about numbers",
+      "useful_expressions": [
+        "a third of",
+        "one in five",
+        "the vast majority"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "curious"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U13_L03_RP2",
+      "lesson_id": "C1_U13_L03",
+      "level": "C1",
+      "scenario": "Interview",
+      "ai_role": "Researcher",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "roughly",
+        "twice as many",
+        "per cent"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "precise"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U13_L04_RP1",
+      "lesson_id": "C1_U13_L04",
+      "level": "C1",
+      "scenario": "Research",
+      "ai_role": "Supervisor",
+      "learner_role": "You",
+      "goal": "Review methods",
+      "useful_expressions": [
+        "were selected",
+        "were collected",
+        "in order to"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "exact"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U13_L04_RP2",
+      "lesson_id": "C1_U13_L04",
+      "level": "C1",
+      "scenario": "Research",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I will revise",
+        "consent",
+        "initially"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "careful"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U13_L05_RP1",
+      "lesson_id": "C1_U13_L05",
+      "level": "C1",
+      "scenario": "Supervision",
+      "ai_role": "Supervisor",
+      "learner_role": "You",
+      "goal": "Guide a limitations paragraph",
+      "useful_expressions": [
+        "a key limitation",
+        "it should be noted",
+        "future studies could"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "honest"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U13_L05_RP2",
+      "lesson_id": "C1_U13_L05",
+      "level": "C1",
+      "scenario": "Supervision",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I will admit",
+        "with caution",
+        "longitudinal"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "open"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U13_L06_RP1",
+      "lesson_id": "C1_U13_L06",
+      "level": "C1",
+      "scenario": "Library",
+      "ai_role": "Librarian",
+      "learner_role": "You",
+      "goal": "Explain a review",
+      "useful_expressions": [
+        "a growing body",
+        "little consensus",
+        "a gap"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "helpful"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U13_L06_RP2",
+      "lesson_id": "C1_U13_L06",
+      "level": "C1",
+      "scenario": "Library",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I see",
+        "the gap",
+        "older adults"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "eager"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U13_L07_RP1",
+      "lesson_id": "C1_U13_L07",
+      "level": "C1",
+      "scenario": "Writing",
+      "ai_role": "Tutor",
+      "learner_role": "You",
+      "goal": "Check a summary",
+      "useful_expressions": [
+        "aims to",
+        "surveyed",
+        "conclude that"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "precise"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U13_L07_RP2",
+      "lesson_id": "C1_U13_L07",
+      "level": "C1",
+      "scenario": "Writing",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I will paraphrase",
+        "word limit",
+        "an implication"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "cooperative"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U13_L08_RP1",
+      "lesson_id": "C1_U13_L08",
+      "level": "C1",
+      "scenario": "Briefing",
+      "ai_role": "Analyst",
+      "learner_role": "You",
+      "goal": "Brief a manager",
+      "useful_expressions": [
+        "the study aims",
+        "a third",
+        "a key limitation"
+      ],
+      "completion_criteria": [
+        "6 sentences",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U13_L08_RP2",
+      "lesson_id": "C1_U13_L08",
+      "level": "C1",
+      "scenario": "Briefing",
+      "ai_role": "Manager",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "what does it mean",
+        "how reliable",
+        "next steps"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "practical"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U14_L01_RP1",
+      "lesson_id": "C1_U14_L01",
+      "level": "C1",
+      "scenario": "Rehearsal",
+      "ai_role": "Coach",
+      "learner_role": "You",
+      "goal": "Coach an opening",
+      "useful_expressions": [
+        "a hook",
+        "my aim today",
+        "housekeeping"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "encouraging"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U14_L01_RP2",
+      "lesson_id": "C1_U14_L01",
+      "level": "C1",
+      "scenario": "Rehearsal",
+      "ai_role": "Presenter",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I will begin",
+        "an overview",
+        "questions at the end"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "prepared"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U14_L02_RP1",
+      "lesson_id": "C1_U14_L02",
+      "level": "C1",
+      "scenario": "Mentoring",
+      "ai_role": "Mentor",
+      "learner_role": "You",
+      "goal": "Coach signposting",
+      "useful_expressions": [
+        "turning now to",
+        "as I mentioned",
+        "to sum up"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "guiding"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U14_L02_RP2",
+      "lesson_id": "C1_U14_L02",
+      "level": "C1",
+      "scenario": "Mentoring",
+      "ai_role": "Presenter",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I will signal",
+        "return to",
+        "recap"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "willing"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U14_L03_RP1",
+      "lesson_id": "C1_U14_L03",
+      "level": "C1",
+      "scenario": "Client meeting",
+      "ai_role": "Presenter",
+      "learner_role": "You",
+      "goal": "Explain a chart",
+      "useful_expressions": [
+        "as you can see",
+        "the vertical axis",
+        "notably"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U14_L03_RP2",
+      "lesson_id": "C1_U14_L03",
+      "level": "C1",
+      "scenario": "Client meeting",
+      "ai_role": "Client",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "what does",
+        "could you explain",
+        "that is clear"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "curious"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U14_L04_RP1",
+      "lesson_id": "C1_U14_L04",
+      "level": "C1",
+      "scenario": "Coaching",
+      "ai_role": "Coach",
+      "learner_role": "You",
+      "goal": "Tune a closing",
+      "useful_expressions": [
+        "the rule of three",
+        "a contrast",
+        "a pause"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "energising"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U14_L04_RP2",
+      "lesson_id": "C1_U14_L04",
+      "level": "C1",
+      "scenario": "Coaching",
+      "ai_role": "Speaker",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I will try",
+        "rhetorical question",
+        "that resonates"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "eager"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U14_L05_RP1",
+      "lesson_id": "C1_U14_L05",
+      "level": "C1",
+      "scenario": "Q&A",
+      "ai_role": "Panel member",
+      "learner_role": "You",
+      "goal": "Challenge a presenter",
+      "useful_expressions": [
+        "how can you justify",
+        "I'm not convinced",
+        "what about"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "challenging"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U14_L05_RP2",
+      "lesson_id": "C1_U14_L05",
+      "level": "C1",
+      "scenario": "Q&A",
+      "ai_role": "Presenter",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "if I understand",
+        "I take your point",
+        "I'll follow up"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "composed"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U14_L06_RP1",
+      "lesson_id": "C1_U14_L06",
+      "level": "C1",
+      "scenario": "Class",
+      "ai_role": "Teacher",
+      "learner_role": "You",
+      "goal": "Guide an analysis",
+      "useful_expressions": [
+        "rhetorical question",
+        "ethos",
+        "a tone shift"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "analytic"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U14_L06_RP2",
+      "lesson_id": "C1_U14_L06",
+      "level": "C1",
+      "scenario": "Class",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I notice",
+        "this builds",
+        "the strongest appeal"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "thoughtful"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U14_L07_RP1",
+      "lesson_id": "C1_U14_L07",
+      "level": "C1",
+      "scenario": "Coaching",
+      "ai_role": "Coach",
+      "learner_role": "You",
+      "goal": "Edit spoken notes",
+      "useful_expressions": [
+        "short sentences",
+        "a cue",
+        "rehearse aloud"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "practical"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U14_L07_RP2",
+      "lesson_id": "C1_U14_L07",
+      "level": "C1",
+      "scenario": "Coaching",
+      "ai_role": "Speaker",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I will shorten",
+        "conversational",
+        "note cards"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "willing"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U14_L08_RP1",
+      "lesson_id": "C1_U14_L08",
+      "level": "C1",
+      "scenario": "Rehearsal",
+      "ai_role": "Colleague",
+      "learner_role": "You",
+      "goal": "Give feedback",
+      "useful_expressions": [
+        "the opening",
+        "signposts",
+        "the rule of three"
+      ],
+      "completion_criteria": [
+        "6 sentences",
+        "constructive"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U14_L08_RP2",
+      "lesson_id": "C1_U14_L08",
+      "level": "C1",
+      "scenario": "Rehearsal",
+      "ai_role": "Presenter",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "thank you",
+        "I will improve",
+        "questions calmly"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "receptive"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U15_L01_RP1",
+      "lesson_id": "C1_U15_L01",
+      "level": "C1",
+      "scenario": "Email",
+      "ai_role": "Manager",
+      "learner_role": "You",
+      "goal": "Review an email",
+      "useful_expressions": [
+        "subject line",
+        "I am writing to",
+        "yours sincerely"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "guiding"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U15_L01_RP2",
+      "lesson_id": "C1_U15_L01",
+      "level": "C1",
+      "scenario": "Email",
+      "ai_role": "Junior",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I will change",
+        "attach",
+        "look forward"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "grateful"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U15_L02_RP1",
+      "lesson_id": "C1_U15_L02",
+      "level": "C1",
+      "scenario": "Complaint",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Advise on a complaint",
+      "useful_expressions": [
+        "state the facts",
+        "I wish to express",
+        "a deadline"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "practical"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U15_L02_RP2",
+      "lesson_id": "C1_U15_L02",
+      "level": "C1",
+      "scenario": "Complaint",
+      "ai_role": "Customer",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I will include",
+        "refund",
+        "failing this"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "firm"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U15_L03_RP1",
+      "lesson_id": "C1_U15_L03",
+      "level": "C1",
+      "scenario": "HR",
+      "ai_role": "Manager",
+      "learner_role": "You",
+      "goal": "Plan a refusal",
+      "useful_expressions": [
+        "a buffer",
+        "we regret to inform",
+        "an alternative"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "diplomatic"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U15_L03_RP2",
+      "lesson_id": "C1_U15_L03",
+      "level": "C1",
+      "scenario": "HR",
+      "ai_role": "HR officer",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "warm close",
+        "every success",
+        "on file"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "supportive"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U15_L04_RP1",
+      "lesson_id": "C1_U15_L04",
+      "level": "C1",
+      "scenario": "Invoices",
+      "ai_role": "Mentor",
+      "learner_role": "You",
+      "goal": "Coach a reminder",
+      "useful_expressions": [
+        "following up",
+        "outstanding",
+        "by Friday"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "guiding"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U15_L04_RP2",
+      "lesson_id": "C1_U15_L04",
+      "level": "C1",
+      "scenario": "Invoices",
+      "ai_role": "Freelancer",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I will write",
+        "a gentle reminder",
+        "escalate"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "careful"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U15_L05_RP1",
+      "lesson_id": "C1_U15_L05",
+      "level": "C1",
+      "scenario": "Careers",
+      "ai_role": "Adviser",
+      "learner_role": "You",
+      "goal": "Review a cover letter",
+      "useful_expressions": [
+        "evidence",
+        "tailor",
+        "welcome the opportunity"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "coaching"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U15_L05_RP2",
+      "lesson_id": "C1_U15_L05",
+      "level": "C1",
+      "scenario": "Careers",
+      "ai_role": "Applicant",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I will add",
+        "20 per cent",
+        "contribute"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "motivated"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U15_L06_RP1",
+      "lesson_id": "C1_U15_L06",
+      "level": "C1",
+      "scenario": "Office",
+      "ai_role": "Colleague",
+      "learner_role": "You",
+      "goal": "Discuss a harsh email",
+      "useful_expressions": [
+        "sounds curt",
+        "implies",
+        "could you possibly"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "candid"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U15_L06_RP2",
+      "lesson_id": "C1_U15_L06",
+      "level": "C1",
+      "scenario": "Office",
+      "ai_role": "Colleague",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I see",
+        "soften",
+        "many thanks"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "reflective"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U15_L07_RP1",
+      "lesson_id": "C1_U15_L07",
+      "level": "C1",
+      "scenario": "Meeting",
+      "ai_role": "Lead",
+      "learner_role": "You",
+      "goal": "Dictate minutes",
+      "useful_expressions": [
+        "it was agreed",
+        "will send",
+        "adjourned"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "neutral"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U15_L07_RP2",
+      "lesson_id": "C1_U15_L07",
+      "level": "C1",
+      "scenario": "Meeting",
+      "ai_role": "Assistant",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I will circulate",
+        "action points",
+        "next meeting"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "efficient"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U15_L08_RP1",
+      "lesson_id": "C1_U15_L08",
+      "level": "C1",
+      "scenario": "Mentoring",
+      "ai_role": "Mentor",
+      "learner_role": "You",
+      "goal": "Review correspondence",
+      "useful_expressions": [
+        "conventions",
+        "tone",
+        "proofread"
+      ],
+      "completion_criteria": [
+        "6 sentences",
+        "guiding"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U15_L08_RP2",
+      "lesson_id": "C1_U15_L08",
+      "level": "C1",
+      "scenario": "Mentoring",
+      "ai_role": "Trainee",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I will",
+        "reputation",
+        "consistent"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "eager"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U16_L01_RP1",
+      "lesson_id": "C1_U16_L01",
+      "level": "C1",
+      "scenario": "Film",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Evaluate a film",
+      "useful_expressions": [
+        "remarkably",
+        "somewhat",
+        "arguably"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "balanced"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U16_L01_RP2",
+      "lesson_id": "C1_U16_L01",
+      "level": "C1",
+      "scenario": "Film",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I agree",
+        "however",
+        "overrated"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "friendly"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U16_L02_RP1",
+      "lesson_id": "C1_U16_L02",
+      "level": "C1",
+      "scenario": "Blog",
+      "ai_role": "Editor",
+      "learner_role": "You",
+      "goal": "Plan a review",
+      "useful_expressions": [
+        "follows",
+        "explores",
+        "falls short of"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "editorial"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U16_L02_RP2",
+      "lesson_id": "C1_U16_L02",
+      "level": "C1",
+      "scenario": "Blog",
+      "ai_role": "Blogger",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "no spoilers",
+        "verdict",
+        "recommend"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "willing"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U16_L03_RP1",
+      "lesson_id": "C1_U16_L03",
+      "level": "C1",
+      "scenario": "Design",
+      "ai_role": "Mentor",
+      "learner_role": "You",
+      "goal": "Give balanced feedback",
+      "useful_expressions": [
+        "while",
+        "that said",
+        "it could be improved"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "fair"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U16_L03_RP2",
+      "lesson_id": "C1_U16_L03",
+      "level": "C1",
+      "scenario": "Design",
+      "ai_role": "Designer",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I admit",
+        "that is helpful",
+        "I will add"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "open"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U16_L04_RP1",
+      "lesson_id": "C1_U16_L04",
+      "level": "C1",
+      "scenario": "Class",
+      "ai_role": "Teacher",
+      "learner_role": "You",
+      "goal": "Analyse an argument",
+      "useful_expressions": [
+        "premise",
+        "fallacy",
+        "anecdotal"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "analytic"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U16_L04_RP2",
+      "lesson_id": "C1_U16_L04",
+      "level": "C1",
+      "scenario": "Class",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I notice",
+        "this does not follow",
+        "a slippery slope"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "critical"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U16_L05_RP1",
+      "lesson_id": "C1_U16_L05",
+      "level": "C1",
+      "scenario": "Shop",
+      "ai_role": "Seller",
+      "learner_role": "You",
+      "goal": "Recommend a book",
+      "useful_expressions": [
+        "highly recommend",
+        "provided that",
+        "steer clear"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "persuasive"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U16_L05_RP2",
+      "lesson_id": "C1_U16_L05",
+      "level": "C1",
+      "scenario": "Shop",
+      "ai_role": "Customer",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I'm looking for",
+        "is it accessible",
+        "reviews"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "curious"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U16_L06_RP1",
+      "lesson_id": "C1_U16_L06",
+      "level": "C1",
+      "scenario": "Class",
+      "ai_role": "Teacher",
+      "learner_role": "You",
+      "goal": "Analyse a review",
+      "useful_expressions": [
+        "stance",
+        "loaded language",
+        "evidence"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "analytic"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U16_L06_RP2",
+      "lesson_id": "C1_U16_L06",
+      "level": "C1",
+      "scenario": "Class",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I notice",
+        "this suggests",
+        "credibility"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "thoughtful"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U16_L07_RP1",
+      "lesson_id": "C1_U16_L07",
+      "level": "C1",
+      "scenario": "Editing",
+      "ai_role": "Editor",
+      "learner_role": "You",
+      "goal": "Coach a review",
+      "useful_expressions": [
+        "spoiler-free",
+        "succeeds in",
+        "a verdict"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "editorial"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U16_L07_RP2",
+      "lesson_id": "C1_U16_L07",
+      "level": "C1",
+      "scenario": "Editing",
+      "ai_role": "Reviewer",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I will cut",
+        "restrained",
+        "four stars"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "willing"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U16_L08_RP1",
+      "lesson_id": "C1_U16_L08",
+      "level": "C1",
+      "scenario": "Critics",
+      "ai_role": "Critic",
+      "learner_role": "You",
+      "goal": "Compare reviews",
+      "useful_expressions": [
+        "remarkably",
+        "while",
+        "steer clear"
+      ],
+      "completion_criteria": [
+        "6 sentences",
+        "balanced"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U16_L08_RP2",
+      "lesson_id": "C1_U16_L08",
+      "level": "C1",
+      "scenario": "Critics",
+      "ai_role": "Critic",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "fair point",
+        "does not follow",
+        "I would recommend"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "candid"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U17_L01_RP1",
+      "lesson_id": "C1_U17_L01",
+      "level": "C1",
+      "scenario": "Compliance",
+      "ai_role": "Officer",
+      "learner_role": "You",
+      "goal": "Explain ethics terms",
+      "useful_expressions": [
+        "integrity",
+        "conflict of interest",
+        "whistleblower"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U17_L01_RP2",
+      "lesson_id": "C1_U17_L01",
+      "level": "C1",
+      "scenario": "Compliance",
+      "ai_role": "Employee",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I understand",
+        "what counts as",
+        "accountability"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "attentive"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U17_L02_RP1",
+      "lesson_id": "C1_U17_L02",
+      "level": "C1",
+      "scenario": "Ethics class",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Discuss a dilemma",
+      "useful_expressions": [
+        "if I were",
+        "what if",
+        "I wish I had"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "reflective"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U17_L02_RP2",
+      "lesson_id": "C1_U17_L02",
+      "level": "C1",
+      "scenario": "Ethics class",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I'd rather",
+        "if you had",
+        "clear conscience"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "thoughtful"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U17_L03_RP1",
+      "lesson_id": "C1_U17_L03",
+      "level": "C1",
+      "scenario": "Law",
+      "ai_role": "Lawyer",
+      "learner_role": "You",
+      "goal": "Explain duties",
+      "useful_expressions": [
+        "entitled to",
+        "duty-bound",
+        "liable for"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "precise"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U17_L03_RP2",
+      "lesson_id": "C1_U17_L03",
+      "level": "C1",
+      "scenario": "Law",
+      "ai_role": "Owner",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "am I entitled",
+        "who is answerable",
+        "I understand"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "concerned"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U17_L04_RP1",
+      "lesson_id": "C1_U17_L04",
+      "level": "C1",
+      "scenario": "Panel",
+      "ai_role": "Panellist",
+      "learner_role": "You",
+      "goal": "Debate AI ethics",
+      "useful_expressions": [
+        "raises concerns",
+        "may inadvertently",
+        "safeguards"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "balanced"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U17_L04_RP2",
+      "lesson_id": "C1_U17_L04",
+      "level": "C1",
+      "scenario": "Panel",
+      "ai_role": "Panellist",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "yet",
+        "provided that",
+        "accountable"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "measured"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U17_L05_RP1",
+      "lesson_id": "C1_U17_L05",
+      "level": "C1",
+      "scenario": "Interview",
+      "ai_role": "Journalist",
+      "learner_role": "You",
+      "goal": "Question a company",
+      "useful_expressions": [
+        "to what extent",
+        "greenwashing",
+        "at the expense of"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "probing"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U17_L05_RP2",
+      "lesson_id": "C1_U17_L05",
+      "level": "C1",
+      "scenario": "Interview",
+      "ai_role": "Spokesperson",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "we have a duty",
+        "audited figures",
+        "in the long run"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "composed"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U17_L06_RP1",
+      "lesson_id": "C1_U17_L06",
+      "level": "C1",
+      "scenario": "Class",
+      "ai_role": "Teacher",
+      "learner_role": "You",
+      "goal": "Analyse an op-ed",
+      "useful_expressions": [
+        "frames",
+        "emotive",
+        "call to action"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "analytic"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U17_L06_RP2",
+      "lesson_id": "C1_U17_L06",
+      "level": "C1",
+      "scenario": "Class",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "the thesis is",
+        "the author concedes",
+        "implicit"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "engaged"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U17_L07_RP1",
+      "lesson_id": "C1_U17_L07",
+      "level": "C1",
+      "scenario": "Essay",
+      "ai_role": "Tutor",
+      "learner_role": "You",
+      "goal": "Coach a conclusion",
+      "useful_expressions": [
+        "restate the thesis",
+        "on balance",
+        "call to action"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "guiding"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U17_L07_RP2",
+      "lesson_id": "C1_U17_L07",
+      "level": "C1",
+      "scenario": "Essay",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I will admit",
+        "hard to deny",
+        "urge readers"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "eager"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U17_L08_RP1",
+      "lesson_id": "C1_U17_L08",
+      "level": "C1",
+      "scenario": "Seminar",
+      "ai_role": "Chair",
+      "learner_role": "You",
+      "goal": "Summarise a seminar",
+      "useful_expressions": [
+        "integrity",
+        "entitled to",
+        "at the expense of"
+      ],
+      "completion_criteria": [
+        "6 sentences",
+        "summarising"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U17_L08_RP2",
+      "lesson_id": "C1_U17_L08",
+      "level": "C1",
+      "scenario": "Seminar",
+      "ai_role": "Member",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I firmly believe",
+        "if I were",
+        "safeguards"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "engaged"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U18_L01_RP1",
+      "lesson_id": "C1_U18_L01",
+      "level": "C1",
+      "scenario": "Negotiation",
+      "ai_role": "Buyer",
+      "learner_role": "You",
+      "goal": "Open a negotiation",
+      "useful_expressions": [
+        "our priority is",
+        "what matters most",
+        "common ground"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "constructive"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U18_L01_RP2",
+      "lesson_id": "C1_U18_L01",
+      "level": "C1",
+      "scenario": "Negotiation",
+      "ai_role": "Supplier",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "we share",
+        "I suggest",
+        "clarify"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "cooperative"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U18_L02_RP1",
+      "lesson_id": "C1_U18_L02",
+      "level": "C1",
+      "scenario": "Sales",
+      "ai_role": "Manager",
+      "learner_role": "You",
+      "goal": "Make an offer",
+      "useful_expressions": [
+        "provided that",
+        "in return for",
+        "subject to"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "persuasive"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U18_L02_RP2",
+      "lesson_id": "C1_U18_L02",
+      "level": "C1",
+      "scenario": "Sales",
+      "ai_role": "Client",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "would you be willing",
+        "tentatively",
+        "in principle"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "cautious"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U18_L03_RP1",
+      "lesson_id": "C1_U18_L03",
+      "level": "C1",
+      "scenario": "Bargaining",
+      "ai_role": "Buyer",
+      "learner_role": "You",
+      "goal": "Ask for a concession",
+      "useful_expressions": [
+        "could you move",
+        "split the difference",
+        "trade-off"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "firm"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U18_L03_RP2",
+      "lesson_id": "C1_U18_L03",
+      "level": "C1",
+      "scenario": "Bargaining",
+      "ai_role": "Seller",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I can go as far as",
+        "halfway",
+        "in exchange"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "flexible"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U18_L04_RP1",
+      "lesson_id": "C1_U18_L04",
+      "level": "C1",
+      "scenario": "Consulting",
+      "ai_role": "Consultant",
+      "learner_role": "You",
+      "goal": "Handle an objection",
+      "useful_expressions": [
+        "I understand",
+        "what is behind",
+        "let me put it another way"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "reassuring"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U18_L04_RP2",
+      "lesson_id": "C1_U18_L04",
+      "level": "C1",
+      "scenario": "Consulting",
+      "ai_role": "Client",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I'm sceptical",
+        "a valid point",
+        "cost is a deal-breaker"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "guarded"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U18_L05_RP1",
+      "lesson_id": "C1_U18_L05",
+      "level": "C1",
+      "scenario": "Diplomacy",
+      "ai_role": "Envoy",
+      "learner_role": "You",
+      "goal": "Decline politely",
+      "useful_expressions": [
+        "reservations",
+        "not in a position",
+        "revisit"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "tactful"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U18_L05_RP2",
+      "lesson_id": "C1_U18_L05",
+      "level": "C1",
+      "scenario": "Diplomacy",
+      "ai_role": "Minister",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "could you be specific",
+        "next month",
+        "remain open"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "courteous"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U18_L06_RP1",
+      "lesson_id": "C1_U18_L06",
+      "level": "C1",
+      "scenario": "Training",
+      "ai_role": "Trainer",
+      "learner_role": "You",
+      "goal": "Analyse a negotiation",
+      "useful_expressions": [
+        "anchor",
+        "counter-offer",
+        "silence"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "analytic"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U18_L06_RP2",
+      "lesson_id": "C1_U18_L06",
+      "level": "C1",
+      "scenario": "Training",
+      "ai_role": "Trainee",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I notice",
+        "this shifts",
+        "the bottom line"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "observant"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U18_L07_RP1",
+      "lesson_id": "C1_U18_L07",
+      "level": "C1",
+      "scenario": "Contracts",
+      "ai_role": "Manager",
+      "learner_role": "You",
+      "goal": "Draft terms",
+      "useful_expressions": [
+        "will deliver",
+        "shall be made",
+        "may terminate"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "precise"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U18_L07_RP2",
+      "lesson_id": "C1_U18_L07",
+      "level": "C1",
+      "scenario": "Contracts",
+      "ai_role": "Lawyer",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "clause",
+        "notice",
+        "liability"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "exact"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U18_L08_RP1",
+      "lesson_id": "C1_U18_L08",
+      "level": "C1",
+      "scenario": "Debrief",
+      "ai_role": "Coach",
+      "learner_role": "You",
+      "goal": "Debrief a negotiation",
+      "useful_expressions": [
+        "priority",
+        "provided that",
+        "diplomatic"
+      ],
+      "completion_criteria": [
+        "6 sentences",
+        "evaluative"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U18_L08_RP2",
+      "lesson_id": "C1_U18_L08",
+      "level": "C1",
+      "scenario": "Debrief",
+      "ai_role": "Coach",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "I agree",
+        "concession",
+        "outcome"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "collegial"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U19_L01_RP1",
+      "lesson_id": "C1_U19_L01",
+      "level": "C1",
+      "scenario": "Office",
+      "ai_role": "Manager",
+      "learner_role": "You",
+      "goal": "Break the ice",
+      "useful_expressions": [
+        "break the ice",
+        "appropriate",
+        "hit the nail on the head"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "friendly"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U19_L01_RP2",
+      "lesson_id": "C1_U19_L01",
+      "level": "C1",
+      "scenario": "Office",
+      "ai_role": "Colleague",
+      "learner_role": "You",
+      "goal": "Advise on idioms",
+      "useful_expressions": [
+        "tired cliche",
+        "plain phrase",
+        "figurative"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "helpful"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U19_L02_RP1",
+      "lesson_id": "C1_U19_L02",
+      "level": "C1",
+      "scenario": "Friends",
+      "ai_role": "Speaker",
+      "learner_role": "You",
+      "goal": "Give a diplomatic opinion",
+      "useful_expressions": [
+        "not exactly",
+        "could have gone better",
+        "I would not say that"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "tactful"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U19_L02_RP2",
+      "lesson_id": "C1_U19_L02",
+      "level": "C1",
+      "scenario": "Friends",
+      "ai_role": "Listener",
+      "learner_role": "You",
+      "goal": "Infer the meaning",
+      "useful_expressions": [
+        "read between the lines",
+        "tone",
+        "infer"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "curious"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U19_L03_RP1",
+      "lesson_id": "C1_U19_L03",
+      "level": "C1",
+      "scenario": "Lunch",
+      "ai_role": "Speaker",
+      "learner_role": "You",
+      "goal": "Make a pun",
+      "useful_expressions": [
+        "play on words",
+        "no pun intended",
+        "timing"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "playful"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U19_L03_RP2",
+      "lesson_id": "C1_U19_L03",
+      "level": "C1",
+      "scenario": "Lunch",
+      "ai_role": "Listener",
+      "learner_role": "You",
+      "goal": "React",
+      "useful_expressions": [
+        "groan",
+        "witty",
+        "punchline"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "friendly"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U19_L04_RP1",
+      "lesson_id": "C1_U19_L04",
+      "level": "C1",
+      "scenario": "Office",
+      "ai_role": "Manager",
+      "learner_role": "You",
+      "goal": "Give soft feedback",
+      "useful_expressions": [
+        "it seems",
+        "tends to",
+        "to some extent"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "tactful"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U19_L04_RP2",
+      "lesson_id": "C1_U19_L04",
+      "level": "C1",
+      "scenario": "Office",
+      "ai_role": "Analyst",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "arguably",
+        "qualify",
+        "tentative"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "open"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U19_L05_RP1",
+      "lesson_id": "C1_U19_L05",
+      "level": "C1",
+      "scenario": "University",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Write formally",
+      "useful_expressions": [
+        "I would like to enquire",
+        "postpone",
+        "could you possibly"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U19_L05_RP2",
+      "lesson_id": "C1_U19_L05",
+      "level": "C1",
+      "scenario": "University",
+      "ai_role": "Tutor",
+      "learner_role": "You",
+      "goal": "Advise on register",
+      "useful_expressions": [
+        "audience",
+        "courteous",
+        "contractions"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "helpful"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U19_L06_RP1",
+      "lesson_id": "C1_U19_L06",
+      "level": "C1",
+      "scenario": "Book club",
+      "ai_role": "Reader",
+      "learner_role": "You",
+      "goal": "Discuss the column",
+      "useful_expressions": [
+        "send-up",
+        "tongue in cheek",
+        "deadpan"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "amused"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U19_L06_RP2",
+      "lesson_id": "C1_U19_L06",
+      "level": "C1",
+      "scenario": "Book club",
+      "ai_role": "Critic",
+      "learner_role": "You",
+      "goal": "Analyse the target",
+      "useful_expressions": [
+        "jargon",
+        "poke fun at",
+        "absurd"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "thoughtful"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U19_L07_RP1",
+      "lesson_id": "C1_U19_L07",
+      "level": "C1",
+      "scenario": "Friends",
+      "ai_role": "Storyteller",
+      "learner_role": "You",
+      "goal": "Tell the anecdote",
+      "useful_expressions": [
+        "little did I know",
+        "to my horror",
+        "as it turned out"
+      ],
+      "completion_criteria": [
+        "6 sentences",
+        "funny"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U19_L07_RP2",
+      "lesson_id": "C1_U19_L07",
+      "level": "C1",
+      "scenario": "Friends",
+      "ai_role": "Listener",
+      "learner_role": "You",
+      "goal": "React and ask",
+      "useful_expressions": [
+        "suspense",
+        "what happened next",
+        "hilarious"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "amused"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U19_L08_RP1",
+      "lesson_id": "C1_U19_L08",
+      "level": "C1",
+      "scenario": "Review",
+      "ai_role": "Teacher",
+      "learner_role": "You",
+      "goal": "Review the unit",
+      "useful_expressions": [
+        "pragmatics",
+        "nuance",
+        "rapport"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U19_L08_RP2",
+      "lesson_id": "C1_U19_L08",
+      "level": "C1",
+      "scenario": "Review",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Reflect",
+      "useful_expressions": [
+        "interpret",
+        "fluency",
+        "misinterpret"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "honest"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U20_L01_RP1",
+      "lesson_id": "C1_U20_L01",
+      "level": "C1",
+      "scenario": "Seminar",
+      "ai_role": "Supervisor",
+      "learner_role": "You",
+      "goal": "Give feedback",
+      "useful_expressions": [
+        "objective",
+        "cite evidence",
+        "substantiate"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "firm"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U20_L01_RP2",
+      "lesson_id": "C1_U20_L01",
+      "level": "C1",
+      "scenario": "Seminar",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Respond",
+      "useful_expressions": [
+        "moreover",
+        "consequently",
+        "correlation"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "willing"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U20_L02_RP1",
+      "lesson_id": "C1_U20_L02",
+      "level": "C1",
+      "scenario": "Tutorial",
+      "ai_role": "Tutor",
+      "learner_role": "You",
+      "goal": "Coach sentence variety",
+      "useful_expressions": [
+        "inversion",
+        "cleft",
+        "emphasis"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "encouraging"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U20_L02_RP2",
+      "lesson_id": "C1_U20_L02",
+      "level": "C1",
+      "scenario": "Tutorial",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Show progress",
+      "useful_expressions": [
+        "hardly had",
+        "had I known",
+        "having practised"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "proud"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U20_L03_RP1",
+      "lesson_id": "C1_U20_L03",
+      "level": "C1",
+      "scenario": "Editing",
+      "ai_role": "Editor",
+      "learner_role": "You",
+      "goal": "Improve word choice",
+      "useful_expressions": [
+        "precise term",
+        "connotation",
+        "collocation"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "helpful"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U20_L03_RP2",
+      "lesson_id": "C1_U20_L03",
+      "level": "C1",
+      "scenario": "Editing",
+      "ai_role": "Writer",
+      "learner_role": "You",
+      "goal": "Defend choices",
+      "useful_expressions": [
+        "synonym",
+        "nuance",
+        "pejorative"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "thoughtful"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U20_L04_RP1",
+      "lesson_id": "C1_U20_L04",
+      "level": "C1",
+      "scenario": "Panel",
+      "ai_role": "Moderator",
+      "learner_role": "You",
+      "goal": "Run the panel",
+      "useful_expressions": [
+        "stance",
+        "turn-taking",
+        "summarise"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "fair"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U20_L04_RP2",
+      "lesson_id": "C1_U20_L04",
+      "level": "C1",
+      "scenario": "Panel",
+      "ai_role": "Panellist",
+      "learner_role": "You",
+      "goal": "Disagree politely",
+      "useful_expressions": [
+        "push back",
+        "concede",
+        "consensus"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "respectful"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U20_L05_RP1",
+      "lesson_id": "C1_U20_L05",
+      "level": "C1",
+      "scenario": "Study group",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Summarise the article",
+      "useful_expressions": [
+        "thesis",
+        "contends",
+        "upshot"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U20_L05_RP2",
+      "lesson_id": "C1_U20_L05",
+      "level": "C1",
+      "scenario": "Study group",
+      "ai_role": "Critic",
+      "learner_role": "You",
+      "goal": "Evaluate it",
+      "useful_expressions": [
+        "admittedly",
+        "conclusive",
+        "counterargument"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "balanced"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U20_L06_RP1",
+      "lesson_id": "C1_U20_L06",
+      "level": "C1",
+      "scenario": "Office",
+      "ai_role": "Manager",
+      "learner_role": "You",
+      "goal": "Brief the analyst",
+      "useful_expressions": [
+        "executive summary",
+        "impersonal",
+        "recommendation"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "clear"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U20_L06_RP2",
+      "lesson_id": "C1_U20_L06",
+      "level": "C1",
+      "scenario": "Office",
+      "ai_role": "Analyst",
+      "learner_role": "You",
+      "goal": "Present findings",
+      "useful_expressions": [
+        "respondent",
+        "proportion",
+        "indicate"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U20_L07_RP1",
+      "lesson_id": "C1_U20_L07",
+      "level": "C1",
+      "scenario": "Conference",
+      "ai_role": "Coach",
+      "learner_role": "You",
+      "goal": "Coach a speaker",
+      "useful_expressions": [
+        "signpost",
+        "eye contact",
+        "pace"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "supportive"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U20_L07_RP2",
+      "lesson_id": "C1_U20_L07",
+      "level": "C1",
+      "scenario": "Conference",
+      "ai_role": "Speaker",
+      "learner_role": "You",
+      "goal": "Deliver the opening",
+      "useful_expressions": [
+        "I would like to begin by",
+        "outline",
+        "visual aid"
+      ],
+      "completion_criteria": [
+        "5 sentences",
+        "confident"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U20_L08_RP1",
+      "lesson_id": "C1_U20_L08",
+      "level": "C1",
+      "scenario": "Graduation",
+      "ai_role": "Learner",
+      "learner_role": "You",
+      "goal": "Reflect on progress",
+      "useful_expressions": [
+        "milestone",
+        "persevere",
+        "fluent"
+      ],
+      "completion_criteria": [
+        "6 sentences",
+        "proud"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U20_L08_RP2",
+      "lesson_id": "C1_U20_L08",
+      "level": "C1",
+      "scenario": "Graduation",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Congratulate and ask",
+      "useful_expressions": [
+        "pursue",
+        "immerse",
+        "ambition"
+      ],
+      "completion_criteria": [
+        "4 sentences",
+        "warm"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ]
+}

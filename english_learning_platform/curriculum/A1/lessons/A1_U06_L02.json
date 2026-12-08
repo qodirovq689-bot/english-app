@@ -1,0 +1,730 @@
+{
+  "lesson_id": "A1_U06_L02",
+  "level": "A1",
+  "unit_id": "A1_U06",
+  "lesson_number": 2,
+  "title_en": "Small, Medium or Large?",
+  "title_uz": "Kichik, o'rta yoki katta?",
+  "duration_minutes": 12,
+  "topic": "Sizes and kinds of drinks",
+  "learning_objectives": [
+    {
+      "en": "Choose a drink size",
+      "uz": "Ichimlik hajmini tanlash"
+    },
+    {
+      "en": "Choose hot or cold",
+      "uz": "Issiq yoki sovuqni tanlash"
+    },
+    {
+      "en": "Answer What kind? / What size?",
+      "uz": "What kind? / What size? ga javob berish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U06_L01"
+  ],
+  "communication_outcome": "You can choose size and type of a drink.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U06_L02_V01",
+      "en": "small",
+      "ipa": "/smɔːl/",
+      "pronunciation_uz": "smool",
+      "uz": "kichik",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Sizes and kinds of drinks",
+      "example_en": "A small coffee, please.",
+      "example_uz": "Kichik qahva, iltimos.",
+      "collocations": "a small cup",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L02_V02",
+      "en": "medium",
+      "ipa": "/ˈmiːdiəm/",
+      "pronunciation_uz": "miidiem",
+      "uz": "o'rta",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Sizes and kinds of drinks",
+      "example_en": "I'd like a medium tea.",
+      "example_uz": "Menga o'rta choy bo'lsa.",
+      "collocations": "a medium size",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L02_V03",
+      "en": "large",
+      "ipa": "/lɑːdʒ/",
+      "pronunciation_uz": "laadj",
+      "uz": "katta",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Sizes and kinds of drinks",
+      "example_en": "A large juice, please.",
+      "example_uz": "Katta sharbat, iltimos.",
+      "collocations": "a large coffee",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L02_V04",
+      "en": "hot",
+      "ipa": "/hɒt/",
+      "pronunciation_uz": "xot",
+      "uz": "issiq",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Sizes and kinds of drinks",
+      "example_en": "I'd like a hot chocolate.",
+      "example_uz": "Menga issiq shokolad bo'lsa.",
+      "collocations": "hot tea",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L02_V05",
+      "en": "cold",
+      "ipa": "/kəʊld/",
+      "pronunciation_uz": "kould",
+      "uz": "sovuq",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Sizes and kinds of drinks",
+      "example_en": "A cold drink, please.",
+      "example_uz": "Sovuq ichimlik, iltimos.",
+      "collocations": "cold water",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L02_V06",
+      "en": "iced",
+      "ipa": "/aɪst/",
+      "pronunciation_uz": "ayst",
+      "uz": "muzli",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Sizes and kinds of drinks",
+      "example_en": "I'd like an iced coffee.",
+      "example_uz": "Menga muzli qahva bo'lsa.",
+      "collocations": "iced tea",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L02_V07",
+      "en": "with milk",
+      "ipa": "/wɪð mɪlk/",
+      "pronunciation_uz": "wid milk",
+      "uz": "sut bilan",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Sizes and kinds of drinks",
+      "example_en": "Tea with milk, please.",
+      "example_uz": "Sutli choy, iltimos.",
+      "collocations": "coffee with milk",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L02_V08",
+      "en": "without sugar",
+      "ipa": "/wɪðˈaʊt ˈʃʊɡə/",
+      "pronunciation_uz": "widaut shuge",
+      "uz": "shakarsiz",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Sizes and kinds of drinks",
+      "example_en": "Tea without sugar, please.",
+      "example_uz": "Shakarsiz choy, iltimos.",
+      "collocations": "without milk",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L02_V09",
+      "en": "sparkling",
+      "ipa": "/ˈspɑːklɪŋ/",
+      "pronunciation_uz": "spaakling",
+      "uz": "gazli",
+      "part_of_speech": "adjective",
+      "level": "A1",
+      "topic": "Sizes and kinds of drinks",
+      "example_en": "Sparkling water, please.",
+      "example_uz": "Gazli suv, iltimos.",
+      "collocations": "sparkling water",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U06_L02_V10",
+      "en": "size",
+      "ipa": "/saɪz/",
+      "pronunciation_uz": "sayz",
+      "uz": "hajm, o'lcham",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Sizes and kinds of drinks",
+      "example_en": "What size do you want?",
+      "example_uz": "Qaysi hajmni xohlaysiz?",
+      "collocations": "what size",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A customer chooses a drink at a café.",
+    "context_uz": "Mijoz kafede ichimlik tanlamoqda.",
+    "speakers": [
+      {
+        "name": "Barista",
+        "role": "café worker"
+      },
+      {
+        "name": "Tim",
+        "role": "customer"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Barista",
+        "en": "What would you like?",
+        "uz": "Nima xohlaysiz?"
+      },
+      {
+        "line": 2,
+        "speaker": "Tim",
+        "en": "A coffee, please.",
+        "uz": "Qahva, iltimos."
+      },
+      {
+        "line": 3,
+        "speaker": "Barista",
+        "en": "What size? Small, medium or large?",
+        "uz": "Qaysi hajm? Kichik, o'rta yoki katta?"
+      },
+      {
+        "line": 4,
+        "speaker": "Tim",
+        "en": "A large one, please.",
+        "uz": "Kattasi, iltimos."
+      },
+      {
+        "line": 5,
+        "speaker": "Barista",
+        "en": "Hot or iced?",
+        "uz": "Issiqmi yoki muzlimi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Tim",
+        "en": "Iced, please. With milk but without sugar.",
+        "uz": "Muzli, iltimos. Sut bilan, lekin shakarsiz."
+      },
+      {
+        "line": 7,
+        "speaker": "Barista",
+        "en": "One large iced coffee with milk.",
+        "uz": "Bitta katta muzli qahva, sut bilan."
+      },
+      {
+        "line": 8,
+        "speaker": "Tim",
+        "en": "That's right. Thank you.",
+        "uz": "To'g'ri. Rahmat."
+      }
+    ],
+    "key_expressions": [
+      "What size?",
+      "Hot or iced?",
+      "With milk but without sugar."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What size does Tim want?",
+        "answer": "Large."
+      },
+      {
+        "q": "Is Tim's coffee hot?",
+        "answer": "No, it's iced."
+      },
+      {
+        "q": "Does Tim want sugar?",
+        "answer": "No, he doesn't."
+      }
+    ],
+    "shadowing_task": "Say: A large coffee with milk but without sugar."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G042",
+      "pattern": "Adjective + noun: a large coffee, a hot tea; with / without + noun.",
+      "explanation_uz": "Ichimlik hajmi va turini aytishda sifat otdan oldin keladi: a large coffee, a hot tea, an iced coffee (iced - unli tovush, shuning uchun an). Ko'plik yo'q: 'a large coffees' emas. Sifat o'zgarmaydi. 'With' (bilan) va 'without' (siz) qo'shimcha narsalarni bildiradi: with milk, without sugar. Savollar: What size? (hajm), Hot or iced? (tanlov), Large or small?",
+      "forms": {
+        "positive": "I'd like a large coffee.",
+        "negative": "I don't want sugar.",
+        "question": "What size would you like?"
+      },
+      "examples": [
+        {
+          "en": "a small tea",
+          "uz": "kichik choy"
+        },
+        {
+          "en": "a large iced coffee",
+          "uz": "katta muzli qahva"
+        },
+        {
+          "en": "tea with milk",
+          "uz": "sutli choy"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "a coffee large",
+          "correct": "a large coffee",
+          "note_uz": "Sifat otdan oldin."
+        },
+        {
+          "incorrect": "a iced tea",
+          "correct": "an iced tea",
+          "note_uz": "iced - unli tovush."
+        },
+        {
+          "incorrect": "tea with out sugar",
+          "correct": "tea without sugar",
+          "note_uz": "'without' - bitta so'z."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Order: coffee / large / iced",
+          "answer": "a large iced coffee"
+        },
+        {
+          "prompt": "Order: tea / without / sugar",
+          "answer": "tea without sugar"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Barista: What size? Customer: Medium, please. Barista: Hot or cold? Customer: Hot tea with milk. Barista: Sugar? Customer: No sugar, thanks. Barista: One medium hot tea with milk and no sugar. Customer: Yes, that's right.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U06_L02_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "What size is the drink?",
+        "options": [
+          "small",
+          "large",
+          "big",
+          "medium"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "O'rta."
+      },
+      {
+        "q": "Is the tea hot or cold?",
+        "options": [
+          "hot",
+          "sparkling",
+          "iced",
+          "cold"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "Issiq."
+      },
+      {
+        "q": "Does the customer take sugar?",
+        "options": [
+          "Yes",
+          "No",
+          "Two sugars",
+          "A little"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "Shakarsiz."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "that's right",
+        "uz": "to'g'ri"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "A small tea, please.",
+      "A large iced coffee.",
+      "Tea with milk.",
+      "Coffee without sugar.",
+      "Sparkling water, please."
+    ],
+    "pronunciation_focus": "'medium' - 'MII-di-em'. 'without' - 'wi-DAUT'. 'sparkling' - 'SPAA-kling'.",
+    "question_answer": [
+      {
+        "q": "What size would you like?",
+        "model_answer": "A medium one, please."
+      },
+      {
+        "q": "Hot or iced?",
+        "model_answer": "Hot, please."
+      }
+    ],
+    "sentence_construction": [
+      "Order 4 drinks with size and type.",
+      "Practise with/without."
+    ],
+    "short_monologue": "Describe your perfect drink (5 sentences).",
+    "ai_tutor_conversation": "The AI tutor is a barista. Choose size and type."
+  },
+  "reading": {
+    "title": "Three Drinks, Three Tastes",
+    "text_en": "Emma, Tom and Anna are at a café. Emma likes a small hot tea with milk. Tom wants a large iced coffee without sugar. Anna drinks sparkling water because she doesn't like coffee or tea. They share a big piece of cake.",
+    "text_uz": "Emma, Tom va Anna kafeda. Emmaga sutli kichik issiq choy yoqadi. Tom shakarsiz katta muzli qahva xohlaydi. Anna gazli suv ichadi, chunki unga qahva ham, choy ham yoqmaydi. Ular katta tort bo'lagini bo'lishib yeyishadi.",
+    "key_vocabulary": [
+      "share",
+      "sparkling",
+      "because"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Three friends' drinks at a café."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does Tom want?",
+        "answer": "A large iced coffee without sugar."
+      },
+      {
+        "q": "What does Anna drink?",
+        "answer": "Sparkling water."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Does Anna like coffee?",
+        "answer": "No, she doesn't."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p02.zip",
+      "file": "A1_U06_L02_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Sevimli ichimlikingiz haqida (hajm, issiq/sovuq, sut/shakar) 5 jumla yozing.",
+    "model_answer": "I like a medium hot tea. I like it with milk. I don't like sugar. In summer I drink a large iced tea. I love sparkling water.",
+    "assessment_criteria": [
+      "Adjective before noun",
+      "Uses with/without"
+    ],
+    "common_mistakes": [
+      "a coffee large",
+      "a iced tea"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U06_L02_MC1",
+        "q": "I'd like a ___ coffee.",
+        "options": [
+          "coffees",
+          "largest the",
+          "largely",
+          "large"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "sifat + ot."
+      },
+      {
+        "id": "A1_U06_L02_MC2",
+        "q": "Tea ___ sugar, please.",
+        "options": [
+          "without",
+          "no with",
+          "with out",
+          "not"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "without sugar."
+      },
+      {
+        "id": "A1_U06_L02_MC3",
+        "q": "___ iced tea",
+        "options": [
+          "The a",
+          "An",
+          "A",
+          "Some a"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "iced - unli tovush."
+      },
+      {
+        "id": "A1_U06_L02_MC4",
+        "q": "___ size, please?",
+        "options": [
+          "When",
+          "Who",
+          "What",
+          "Where"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "What size?"
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U06_L02_FB1",
+        "sentence": "I'd like a ____ coffee. (katta)",
+        "answer": "large",
+        "explanation_uz": "large - katta."
+      },
+      {
+        "id": "A1_U06_L02_FB2",
+        "sentence": "Tea ____ milk, please.",
+        "answer": "with",
+        "explanation_uz": "with - bilan."
+      },
+      {
+        "id": "A1_U06_L02_FB3",
+        "sentence": "a ____ tea (issiq)",
+        "answer": "hot",
+        "explanation_uz": "hot - issiq."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U06_L02_SB1",
+        "words": [
+          "large",
+          "a",
+          "coffee",
+          "iced",
+          "."
+        ],
+        "answer": "A large iced coffee.",
+        "explanation_uz": "a + sifat + sifat + ot."
+      },
+      {
+        "id": "A1_U06_L02_SB2",
+        "words": [
+          "without",
+          "Tea",
+          "sugar",
+          "."
+        ],
+        "answer": "Tea without sugar.",
+        "explanation_uz": "ot + without + ot."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U06_L02_TR1",
+        "direction": "en-uz",
+        "source": "A large hot tea, please.",
+        "answer": "Katta issiq choy, iltimos."
+      },
+      {
+        "id": "A1_U06_L02_TR2",
+        "direction": "uz-en",
+        "source": "Sutli kichik qahva.",
+        "answer": "A small coffee with milk."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U06_L02_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va ichimlik hajmi va turini yozing."
+    },
+    "speaking_task": {
+      "id": "A1_U06_L02_ST1",
+      "instruction_uz": "3 xil ichimlikni o'lcham bilan buyurtma qiling."
+    },
+    "writing_task": {
+      "id": "A1_U06_L02_WT1",
+      "instruction_uz": "Uch ichimlik buyurtmasini yozing.",
+      "model_answer": "A small hot tea. A medium iced coffee with milk. A large sparkling water."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U06_L02_RP1",
+      "scenario": "Drink order",
+      "ai_role": "Barista",
+      "learner_role": "You",
+      "goal": "Order a drink with size and type",
+      "useful_expressions": [
+        "What size?",
+        "Hot or iced?",
+        "With milk."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Size + type",
+        "Polite"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U06_L02_RP2",
+      "scenario": "For friends",
+      "ai_role": "Barista",
+      "learner_role": "You",
+      "goal": "Order 3 different drinks",
+      "useful_expressions": [
+        "A ... for me.",
+        "And a ... for my friend.",
+        "Without ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "3 drinks",
+        "Uses with/without"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "small",
+      "medium",
+      "large",
+      "hot",
+      "cold",
+      "iced",
+      "with milk",
+      "without sugar",
+      "sparkling",
+      "size"
+    ],
+    "main_grammar": "sifat + ot (a large coffee); with / without + ot.",
+    "useful_expressions": [
+      "What size?",
+      "Hot or iced?",
+      "With milk, without sugar."
+    ],
+    "checklist": [
+      "I can choose size",
+      "I can say hot/cold",
+      "I can use with/without"
+    ]
+  },
+  "homework": [
+    "Review 10 words.",
+    "Write 5 drink orders.",
+    "Order a custom drink at home in English."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-05"
+  },
+  "content_version": "0.1.0"
+}

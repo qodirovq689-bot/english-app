@@ -1,0 +1,797 @@
+{
+  "lesson_id": "C1_U05_L03",
+  "level": "C1",
+  "unit_id": "C1_U05",
+  "lesson_number": 3,
+  "title_en": "Formulaic Subjunctive",
+  "title_uz": "Qotib qolgan subjunktiv",
+  "duration_minutes": 12,
+  "topic": "formulaic subjunctives and fixed expressions",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: formulaic subjunctives and fixed expressions",
+      "uz": "Grammatikani qo'llash: formulaic subjunctives and fixed expressions"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your C1 skills",
+      "uz": "C1 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "C1_U05_L02"
+  ],
+  "communication_outcome": "You can talk and write about: formulaic subjunctives and fixed expressions.",
+  "vocabulary": [
+    {
+      "vocab_id": "C1_U05_L03_V01",
+      "en": "notwithstanding",
+      "ipa": "/ˌnɒtwɪθˈstændɪŋ/",
+      "pronunciation_uz": "notwithstending",
+      "uz": "...ga qaramay",
+      "part_of_speech": "preposition",
+      "level": "C1",
+      "topic": "formulaic subjunctives and fixed expressions",
+      "example_en": "Notwithstanding the cost.",
+      "example_uz": "Xarajatga qaramay.",
+      "collocations": "notwithstanding that",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L03_V02",
+      "en": "forbid",
+      "ipa": "/fəˈbɪd/",
+      "pronunciation_uz": "febid",
+      "uz": "taqiqlamoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "formulaic subjunctives and fixed expressions",
+      "example_en": "Heaven forbid.",
+      "example_uz": "Xudo asrasin.",
+      "collocations": "strictly forbid",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L03_V03",
+      "en": "tolerate",
+      "ipa": "/ˈtɒləreɪt/",
+      "pronunciation_uz": "toləreyt",
+      "uz": "chidamoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "formulaic subjunctives and fixed expressions",
+      "example_en": "Tolerate delays.",
+      "example_uz": "Kechikishlarga chidang.",
+      "collocations": "barely tolerate",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L03_V04",
+      "en": "steadfast",
+      "ipa": "/ˈstedfɑːst/",
+      "pronunciation_uz": "stedfaast",
+      "uz": "qat'iy",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "formulaic subjunctives and fixed expressions",
+      "example_en": "Steadfast support.",
+      "example_uz": "Qat'iy qo'llab-quvvatlash.",
+      "collocations": "steadfast loyalty",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L03_V05",
+      "en": "adversity",
+      "ipa": "/ədˈvɜːsəti/",
+      "pronunciation_uz": "edveeseti",
+      "uz": "qiyinchilik",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "formulaic subjunctives and fixed expressions",
+      "example_en": "Face adversity.",
+      "example_uz": "Qiyinchilikka duch keling.",
+      "collocations": "in the face of adversity",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L03_V06",
+      "en": "prevail",
+      "ipa": "/prɪˈveɪl/",
+      "pronunciation_uz": "priveyl",
+      "uz": "g'alaba qozonmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "formulaic subjunctives and fixed expressions",
+      "example_en": "Justice will prevail.",
+      "example_uz": "Adolat g'alaba qiladi.",
+      "collocations": "prevail over",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L03_V07",
+      "en": "verdict",
+      "ipa": "/ˈvɜːdɪkt/",
+      "pronunciation_uz": "veedikt",
+      "uz": "hukm",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "formulaic subjunctives and fixed expressions",
+      "example_en": "The final verdict.",
+      "example_uz": "Yakuniy hukm.",
+      "collocations": "deliver a verdict",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L03_V08",
+      "en": "resign oneself",
+      "ipa": "/rɪˈzaɪn/",
+      "pronunciation_uz": "rizayn",
+      "uz": "taqdirga ko'nmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "formulaic subjunctives and fixed expressions",
+      "example_en": "Resign oneself to it.",
+      "example_uz": "Bunga ko'ning.",
+      "collocations": "resign oneself to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L03_V09",
+      "en": "concede",
+      "ipa": "/kənˈsiːd/",
+      "pronunciation_uz": "kensiid",
+      "uz": "tan olmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "formulaic subjunctives and fixed expressions",
+      "example_en": "Concede a point.",
+      "example_uz": "Fikrni tan oling.",
+      "collocations": "concede defeat",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L03_V10",
+      "en": "presume",
+      "ipa": "/prɪˈzjuːm/",
+      "pronunciation_uz": "prizyuum",
+      "uz": "jur'at etmoq, taxmin qilmoq",
+      "part_of_speech": "verb",
+      "level": "C1",
+      "topic": "formulaic subjunctives and fixed expressions",
+      "example_en": "I presume to say...",
+      "example_uz": "Aytishga jur'at etaman...",
+      "collocations": "presume too much",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L03_V11",
+      "en": "candid",
+      "ipa": "/ˈkændɪd/",
+      "pronunciation_uz": "kendid",
+      "uz": "ochiq",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "formulaic subjunctives and fixed expressions",
+      "example_en": "A candid answer.",
+      "example_uz": "Ochiq javob.",
+      "collocations": "brutally candid",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L03_V12",
+      "en": "objection",
+      "ipa": "/əbˈdʒekʃn/",
+      "pronunciation_uz": "ebdjekshn",
+      "uz": "e'tiroz",
+      "part_of_speech": "noun",
+      "level": "C1",
+      "topic": "formulaic subjunctives and fixed expressions",
+      "example_en": "Raise an objection.",
+      "example_uz": "E'tiroz bildiring.",
+      "collocations": "sustain an objection",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L03_V13",
+      "en": "unanimous",
+      "ipa": "/juˈnænɪməs/",
+      "pronunciation_uz": "yunenimes",
+      "uz": "yakdil",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "formulaic subjunctives and fixed expressions",
+      "example_en": "A unanimous decision.",
+      "example_uz": "Yakdil qaror.",
+      "collocations": "virtually unanimous",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "C1_U05_L03_V14",
+      "en": "resolute",
+      "ipa": "/ˈrezəluːt/",
+      "pronunciation_uz": "rezəluut",
+      "uz": "qat'iyatli",
+      "part_of_speech": "adjective",
+      "level": "C1",
+      "topic": "formulaic subjunctives and fixed expressions",
+      "example_en": "Remain resolute.",
+      "example_uz": "Qat'iyatli bo'ling.",
+      "collocations": "resolute stance",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A chairman concludes a tense meeting.",
+    "context_uz": "Rais keskin yig'ilishni yakunlaydi.",
+    "speakers": [
+      {
+        "name": "Chair",
+        "role": "chairman"
+      },
+      {
+        "name": "Director",
+        "role": "director"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Director",
+        "en": "Far be it from me to criticise, but the plan is risky.",
+        "uz": "Tanqid qilish menga yarashmaydi, ammo reja xavfli."
+      },
+      {
+        "line": 2,
+        "speaker": "Chair",
+        "en": "Be that as it may, the board has voted.",
+        "uz": "Shunday bo'lsa-da, kengash ovoz berdi."
+      },
+      {
+        "line": 3,
+        "speaker": "Director",
+        "en": "Heaven forbid we should lose the investors.",
+        "uz": "Xudo asrasin, investorlarni yo'qotmaylik."
+      },
+      {
+        "line": 4,
+        "speaker": "Chair",
+        "en": "Come what may, we will honour our commitments.",
+        "uz": "Nima bo'lsa ham, majburiyatlarimizni bajaramiz."
+      },
+      {
+        "line": 5,
+        "speaker": "Director",
+        "en": "Suffice it to say, I remain unconvinced.",
+        "uz": "Aytish kifoya, men hali ishonmadim."
+      },
+      {
+        "line": 6,
+        "speaker": "Chair",
+        "en": "So be it. The decision stands.",
+        "uz": "Mayli. Qaror o'z kuchida."
+      }
+    ],
+    "key_expressions": [
+      "Far be it from me to criticise, but the plan is risky.",
+      "Heaven forbid we should lose the investors.",
+      "Suffice it to say, I remain unconvinced."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is the director's concern?",
+        "answer": "The plan is risky."
+      },
+      {
+        "q": "What stands?",
+        "answer": "The decision."
+      },
+      {
+        "q": "Does the director remain convinced?",
+        "answer": "No."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "C1_G579",
+      "pattern": "formulaic subjunctives: be that as it may, come what may, suffice it to say, so be it, God forbid, long live, far be it from me",
+      "explanation_uz": "Qotgan iboralar: Be that as it may (shunday bo'lsa-da), Come what may (nima bo'lmasin), Suffice it to say (aytish kifoya), So be it (mayli), Far be it from me to... (men kim bo'lib), Heaven forbid. Rasmiy/adabiy.",
+      "forms": {
+        "positive": "Come what may, we will proceed.",
+        "negative": "Far be it from me to criticise.",
+        "question": "Be that as it may, is it fair?"
+      },
+      "examples": [
+        {
+          "en": "Come what may, we will proceed.",
+          "uz": "Nima bo'lsa ham, davom etamiz."
+        },
+        {
+          "en": "Be that as it may, the decision stands.",
+          "uz": "Shunday bo'lsa-da, qaror o'z kuchida."
+        },
+        {
+          "en": "Suffice it to say, the meeting was tense.",
+          "uz": "Aytish kifoya: yig'ilish keskin bo'ldi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Come what might, we proceed.",
+          "correct": "Come what may, we proceed.",
+          "note_uz": "may."
+        },
+        {
+          "incorrect": "Be that as it is, it stands.",
+          "correct": "Be that as it may, it stands.",
+          "note_uz": "may."
+        },
+        {
+          "incorrect": "Far it be from me",
+          "correct": "Far be it from me",
+          "note_uz": "tartib."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "may / what / come / proceed / we",
+          "answer": "come what may we proceed"
+        },
+        {
+          "prompt": "far / me / be / it / from",
+          "answer": "far be it from me"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Be that as it may, the board has voted. Come what may, we will honour our commitments. So be it. The decision stands.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/C1_audio_p01_c.zip",
+      "file": "C1_U05_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Plan?",
+        "options": [
+          "Risky",
+          "Old",
+          "Safe",
+          "Free"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "risky."
+      },
+      {
+        "q": "Chair says?",
+        "options": [
+          "Never",
+          "Come what may",
+          "Wait",
+          "Maybe"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "come what may."
+      },
+      {
+        "q": "Director?",
+        "options": [
+          "Asleep",
+          "Absent",
+          "Unconvinced",
+          "Convinced"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "unconvinced."
+      },
+      {
+        "q": "Outcome?",
+        "options": [
+          "Delayed",
+          "Lost",
+          "Cancelled",
+          "Decision stands"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "stands."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Come what may, we will proceed.",
+        "uz": "Nima bo'lsa ham, davom etamiz."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Far be it from me to criticise, but the plan is risky.",
+      "Come what may, ...",
+      "Be that as it may, ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What is the director's concern?",
+        "model_answer": "The plan is risky."
+      },
+      {
+        "q": "What stands?",
+        "model_answer": "The decision."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: use fixed subjunctive expressions"
+  },
+  "reading": {
+    "title": "Fixed Subjunctive Phrases",
+    "text_en": "Modern English retains a handful of fossilised subjunctives that survive in formal and literary registers. Come what may expresses resolve, be that as it may concedes a point before moving on, and suffice it to say signals that further detail is unnecessary. Far be it from me to is a polite preface to criticism, while heaven forbid expresses horror at a possibility. Although they cannot be generated by general rules, they add authority and nuance to well-chosen contexts. One might also encounter long live the king in ceremonial speech, or so be it when a speaker accepts an outcome with resignation. Learners are advised to recognise these expressions rather than attempt to vary them, since altering their form would sound unnatural. Used sparingly, they lend a measured, almost ceremonial dignity to an argument.",
+    "text_uz": "Zamonaviy ingliz tili rasmiy va adabiy uslublarda saqlanib qolgan bir necha qotgan subjunktivni saqlab qolgan. Come what may qat'iyatni bildiradi, be that as it may fikrni tan olib, davom etadi, suffice it to say esa ortiqcha tafsilot kerak emasligini bildiradi. Far be it from me to tanqidga xushmuomala kirish, heaven forbid esa imkoniyatdan dahshatni ifodalaydi. Ularni umumiy qoidalar bilan hosil qilib bo'lmasa-da, to'g'ri tanlangan kontekstda obro' va nozik ma'no qo'shadi. Marosim nutqlarida long live the king ni ham, so'zlovchi natijani ko'nikib qabul qilganda so'ng so be it ni ham uchratish mumkin. O'rganuvchilarga bu iboralarni o'zgartirishga urinmasdan, faqat tanib olish tavsiya etiladi, chunki shaklini o'zgartirish g'ayritabiiy eshitiladi. Kamdan-kam ishlatilsa, ular dalilga mutanosib, deyarli marosimiy vazminlik beradi.",
+    "key_vocabulary": [
+      "fossilised",
+      "concede",
+      "fixed"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Fixed subjunctive phrases."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does come what may express?",
+        "answer": "Resolve."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What does be that as it may do?",
+        "answer": "Concedes a point."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/C1_reading_v2_p03.zip",
+      "file": "C1_U05_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write 5 sentences with fixed subjunctive expressions.",
+    "model_answer": "Come what may, we will go. Be that as it may, I disagree. Suffice it to say, it failed. Far be it from me to judge. Heaven forbid it should rain.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "Come what might, we proceed.",
+      "Be that as it is, it stands."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "C1_U05_L03_MC1",
+        "q": "Come ___ may, we will go.",
+        "options": [
+          "what",
+          "who",
+          "that",
+          "which"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "what."
+      },
+      {
+        "id": "C1_U05_L03_MC2",
+        "q": "Be that as it ___, I disagree.",
+        "options": [
+          "is",
+          "may",
+          "goes",
+          "might to"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "may."
+      },
+      {
+        "id": "C1_U05_L03_MC3",
+        "q": "Far ___ it from me to judge.",
+        "options": [
+          "been",
+          "was",
+          "be",
+          "is"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "be."
+      },
+      {
+        "id": "C1_U05_L03_MC4",
+        "q": "Suffice it to ___, it failed.",
+        "options": [
+          "says",
+          "saying",
+          "said",
+          "say"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "say."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "C1_U05_L03_FB1",
+        "sentence": "Come what ____, we will go. (may)",
+        "answer": "may",
+        "explanation_uz": "may."
+      },
+      {
+        "id": "C1_U05_L03_FB2",
+        "sentence": "Far ____ it from me. (be)",
+        "answer": "be",
+        "explanation_uz": "be."
+      },
+      {
+        "id": "C1_U05_L03_FB3",
+        "sentence": "Suffice it to ____. (say)",
+        "answer": "say",
+        "explanation_uz": "say."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "C1_U05_L03_SB1",
+        "words": [
+          "Come",
+          "what",
+          "may",
+          "we",
+          "will",
+          "go",
+          "."
+        ],
+        "answer": "Come what may, we will go.",
+        "explanation_uz": "come what may"
+      },
+      {
+        "id": "C1_U05_L03_SB2",
+        "words": [
+          "Be",
+          "that",
+          "as",
+          "it",
+          "may",
+          "I",
+          "disagree",
+          "."
+        ],
+        "answer": "Be that as it may, I disagree.",
+        "explanation_uz": "be that"
+      }
+    ],
+    "translation": [
+      {
+        "id": "C1_U05_L03_TR1",
+        "direction": "en-uz",
+        "source": "Come what may, we will proceed.",
+        "answer": "Nima bo'lsa ham, davom etamiz."
+      },
+      {
+        "id": "C1_U05_L03_TR2",
+        "direction": "uz-en",
+        "source": "Aytish kifoya, yig'ilish keskin bo'ldi.",
+        "answer": "Suffice it to say, the meeting was tense."
+      }
+    ],
+    "listening_task": {
+      "id": "C1_U05_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "C1_U05_L03_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "C1_U05_L03_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Come what may, we will go."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "C1_U05_L03_RP1",
+      "scenario": "Meeting",
+      "ai_role": "Chair",
+      "learner_role": "You",
+      "goal": "Close with authority",
+      "useful_expressions": [
+        "come what may",
+        "be that as it may",
+        "so be it"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "formal"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "C1_U05_L03_RP2",
+      "scenario": "Meeting",
+      "ai_role": "Director",
+      "learner_role": "You",
+      "goal": "Object politely",
+      "useful_expressions": [
+        "far be it from me",
+        "suffice it to say",
+        "heaven forbid"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "polite"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "notwithstanding",
+      "forbid",
+      "tolerate",
+      "steadfast",
+      "adversity",
+      "prevail",
+      "verdict",
+      "resign oneself",
+      "concede",
+      "presume",
+      "candid",
+      "objection",
+      "unanimous",
+      "resolute"
+    ],
+    "main_grammar": "formulaic subjunctives.",
+    "useful_expressions": [
+      "Come what may, ...",
+      "Be that as it may, ...",
+      "Far be it from me to ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

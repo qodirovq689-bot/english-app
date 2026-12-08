@@ -1,0 +1,786 @@
+{
+  "lesson_id": "B2_U13_L06",
+  "level": "B2",
+  "unit_id": "B2_U13",
+  "lesson_number": 6,
+  "title_en": "Reading: Will Robots Take Our Jobs?",
+  "title_uz": "O'qish: robotlar ishimizni olib qo'yadimi?",
+  "duration_minutes": 12,
+  "topic": "reading: a text about predictions and probability",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: reading: a text about predictions and probability",
+      "uz": "Grammatikani qo'llash: reading: a text about predictions and probability"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B2 skills",
+      "uz": "B2 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B2_U13_L05"
+  ],
+  "communication_outcome": "You can talk and write about: reading: a text about predictions and probability.",
+  "vocabulary": [
+    {
+      "vocab_id": "B2_U13_L06_V01",
+      "en": "automation",
+      "ipa": "/ˌɔːtəˈmeɪʃn/",
+      "pronunciation_uz": "ootəmeyshn",
+      "uz": "avtomatlashtirish",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: a text about predictions and probability",
+      "example_en": "Factory automation.",
+      "example_uz": "Zavod avtomatlashtirilishi.",
+      "collocations": "rapid automation",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U13_L06_V02",
+      "en": "robot",
+      "ipa": "/ˈrəʊbɒt/",
+      "pronunciation_uz": "roubot",
+      "uz": "robot",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: a text about predictions and probability",
+      "example_en": "An industrial robot.",
+      "example_uz": "Sanoat roboti.",
+      "collocations": "robot arm",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U13_L06_V03",
+      "en": "replace",
+      "ipa": "/rɪˈpleɪs/",
+      "pronunciation_uz": "ripleys",
+      "uz": "almashtirmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "reading: a text about predictions and probability",
+      "example_en": "Replace workers.",
+      "example_uz": "Ishchilarni almashtiring.",
+      "collocations": "replace with",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U13_L06_V04",
+      "en": "skill",
+      "ipa": "/skɪl/",
+      "pronunciation_uz": "skil",
+      "uz": "mahorat",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: a text about predictions and probability",
+      "example_en": "A new skill.",
+      "example_uz": "Yangi mahorat.",
+      "collocations": "develop a skill",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U13_L06_V05",
+      "en": "retrain",
+      "ipa": "/ˌriːˈtreɪn/",
+      "pronunciation_uz": "riitreyn",
+      "uz": "qayta o'qitmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "reading: a text about predictions and probability",
+      "example_en": "Retrain staff.",
+      "example_uz": "Xodimlarni qayta o'qiting.",
+      "collocations": "retrain for",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U13_L06_V06",
+      "en": "labour",
+      "ipa": "/ˈleɪbə/",
+      "pronunciation_uz": "leybe",
+      "uz": "mehnat",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: a text about predictions and probability",
+      "example_en": "Manual labour.",
+      "example_uz": "Jismoniy mehnat.",
+      "collocations": "labour market",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U13_L06_V07",
+      "en": "efficiency",
+      "ipa": "/ɪˈfɪʃnsi/",
+      "pronunciation_uz": "ifishnsi",
+      "uz": "samaradorlik",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: a text about predictions and probability",
+      "example_en": "Improve efficiency.",
+      "example_uz": "Samaradorlikni oshiring.",
+      "collocations": "increase efficiency",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U13_L06_V08",
+      "en": "productivity",
+      "ipa": "/ˌprɒdʌkˈtɪvəti/",
+      "pronunciation_uz": "prodakitiveti",
+      "uz": "unumdorlik",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: a text about predictions and probability",
+      "example_en": "Raise productivity.",
+      "example_uz": "Unumdorlikni oshiring.",
+      "collocations": "boost productivity",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U13_L06_V09",
+      "en": "unemployment",
+      "ipa": "/ˌʌnɪmˈplɔɪmənt/",
+      "pronunciation_uz": "animploymənt",
+      "uz": "ishsizlik",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: a text about predictions and probability",
+      "example_en": "High unemployment.",
+      "example_uz": "Yuqori ishsizlik.",
+      "collocations": "unemployment rate",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U13_L06_V10",
+      "en": "creativity",
+      "ipa": "/ˌkriːeɪˈtɪvəti/",
+      "pronunciation_uz": "kriieytiveti",
+      "uz": "ijodkorlik",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: a text about predictions and probability",
+      "example_en": "Human creativity.",
+      "example_uz": "Insoniy ijodkorlik.",
+      "collocations": "encourage creativity",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U13_L06_V11",
+      "en": "outlook",
+      "ipa": "/ˈaʊtlʊk/",
+      "pronunciation_uz": "autluk",
+      "uz": "istiqbol",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: a text about predictions and probability",
+      "example_en": "A positive outlook.",
+      "example_uz": "Ijobiy istiqbol.",
+      "collocations": "economic outlook",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U13_L06_V12",
+      "en": "workforce",
+      "ipa": "/ˈwɜːkfɔːs/",
+      "pronunciation_uz": "werkfoos",
+      "uz": "ishchi kuchi",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reading: a text about predictions and probability",
+      "example_en": "A skilled workforce.",
+      "example_uz": "Malakali ishchi kuchi.",
+      "collocations": "the workforce",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U13_L06_V13",
+      "en": "adapt",
+      "ipa": "/əˈdæpt/",
+      "pronunciation_uz": "edapt",
+      "uz": "moslashmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "reading: a text about predictions and probability",
+      "example_en": "Adapt quickly.",
+      "example_uz": "Tez moslashing.",
+      "collocations": "adapt to",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U13_L06_V14",
+      "en": "transform",
+      "ipa": "/trænsˈfɔːm/",
+      "pronunciation_uz": "transfoom",
+      "uz": "o'zgartirmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "reading: a text about predictions and probability",
+      "example_en": "Transform industry.",
+      "example_uz": "Sanoatni o'zgartiring.",
+      "collocations": "transform completely",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two colleagues discuss automation.",
+    "context_uz": "Ikki hamkasb avtomatlashtirishni muhokama qiladi.",
+    "speakers": [
+      {
+        "name": "Tia",
+        "role": "colleague"
+      },
+      {
+        "name": "Ray",
+        "role": "colleague"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Tia",
+        "en": "Robots are likely to replace many routine jobs.",
+        "uz": "Robotlar ko'p odatiy kasblarni almashtirishi ehtimoli bor."
+      },
+      {
+        "line": 2,
+        "speaker": "Ray",
+        "en": "I doubt whether all of them will disappear.",
+        "uz": "Ularning hammasi yo'qolishiga shubha qilaman."
+      },
+      {
+        "line": 3,
+        "speaker": "Tia",
+        "en": "There's no doubt that some will, but new ones may appear.",
+        "uz": "Ba'zilari yo'qolishiga shubha yo'q, lekin yangilari paydo bo'lishi mumkin."
+      },
+      {
+        "line": 4,
+        "speaker": "Ray",
+        "en": "Presumably, workers will need to retrain.",
+        "uz": "Ehtimol, ishchilar qayta o'qishi kerak bo'ladi."
+      },
+      {
+        "line": 5,
+        "speaker": "Tia",
+        "en": "It seems that creativity is hard to automate.",
+        "uz": "Ijodkorlikni avtomatlashtirish qiyin ko'rinadi."
+      },
+      {
+        "line": 6,
+        "speaker": "Ray",
+        "en": "So the outlook might be better than we fear.",
+        "uz": "Demak, istiqbol biz qo'rqqanimizdan yaxshiroq bo'lishi mumkin."
+      }
+    ],
+    "key_expressions": [
+      "Robots are likely to replace routine jobs.",
+      "I doubt whether all jobs will disappear.",
+      "The outlook might be better than we fear."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is likely?",
+        "answer": "Robots replacing routine jobs."
+      },
+      {
+        "q": "What might appear?",
+        "answer": "New jobs."
+      },
+      {
+        "q": "What is hard to automate?",
+        "answer": "Creativity."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B2_G454",
+      "pattern": "speculation and hedging in an argumentative text",
+      "explanation_uz": "Matnda toping: is likely to, may/might, could, there's a good chance, it seems/appears, apparently, presumably, I doubt, there's no doubt, will probably. Muallif qaysi fikrlarda ishonchli, qaysilarida ehtiyotkor ekanini aniqlang. Hedging va certainty iboralarini ajrating.",
+      "forms": {
+        "positive": "Many jobs are likely to change.",
+        "negative": "Few jobs will disappear completely.",
+        "question": "How certain is the writer?"
+      },
+      "examples": [
+        {
+          "en": "Many jobs are likely to change.",
+          "uz": "Ko'p kasblar o'zgarishi mumkin."
+        },
+        {
+          "en": "Robots may replace some workers.",
+          "uz": "Robotlar ba'zi ishchilarni almashtirishi mumkin."
+        },
+        {
+          "en": "It appears that new jobs will appear.",
+          "uz": "Yangi kasblar paydo bo'lishi ko'rinadi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Jobs likely change.",
+          "correct": "Jobs are likely to change.",
+          "note_uz": "are likely to."
+        },
+        {
+          "incorrect": "It appear that.",
+          "correct": "It appears that.",
+          "note_uz": "appears."
+        },
+        {
+          "incorrect": "Robots can replace surely.",
+          "correct": "Robots may replace.",
+          "note_uz": "may."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "likely / are / jobs / change / to",
+          "answer": "jobs are likely to change"
+        },
+        {
+          "prompt": "appears / it / that / new / jobs",
+          "answer": "it appears that new jobs"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: Jobs may change. B: Machines will probably help. A: There's no doubt we'll adapt. B: I suspect it's true.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B2_audio_p04_a.zip",
+      "file": "B2_U13_L06_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Jobs?",
+        "options": [
+          "Double",
+          "May change",
+          "Vanish",
+          "Never change"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "change."
+      },
+      {
+        "q": "Machines will?",
+        "options": [
+          "Fight",
+          "Sing",
+          "Help",
+          "Sleep"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "help."
+      },
+      {
+        "q": "We'll?",
+        "options": [
+          "Quit",
+          "Cry",
+          "Fail",
+          "Adapt"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "adapt."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Many jobs are likely to change.",
+        "uz": "Ko'p kasblar o'zgarishi mumkin."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Robots are likely to replace many routine jobs.",
+      "... is likely to ...",
+      "There's no doubt that ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What is likely?",
+        "model_answer": "Robots replacing routine jobs."
+      },
+      {
+        "q": "What might appear?",
+        "model_answer": "New jobs."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: read and write hedged opinions"
+  },
+  "reading": {
+    "title": "Will Robots Take Our Jobs?",
+    "text_en": "Predictions about automation vary widely. Some experts argue that machines are bound to replace millions of routine jobs within a generation. Others point out that previous technological revolutions created more work than they destroyed, and they suspect that history may repeat itself. There is little doubt that factories will become more automated, and it seems likely that office tasks will follow. However, creativity and human contact appear much harder to replace. Most researchers therefore expect jobs to change rather than vanish. Presumably, retraining will be essential, and governments that invest early are more likely to succeed. The outlook, in short, is uncertain but not hopeless.",
+    "text_uz": "Avtomatlashtirish haqidagi bashoratlar juda xilma-xil. Ba'zi mutaxassislar mashinalar bir avlod ichida millionlab odatiy kasblarni almashtirishi muqarrar deb hisoblaydi. Boshqalari avvalgi texnologik inqiloblar yo'q qilganidan ko'proq ish yaratganini ta'kidlaydi va tarix takrorlanishi mumkin deb gumon qiladi. Zavodlar yanada avtomatlashishiga shubha yo'q va ofis vazifalari ham izidan ketishi ehtimoli bor. Biroq ijodkorlik va insoniy aloqani almashtirish ancha qiyin ko'rinadi. Shuning uchun ko'pchilik tadqiqotchilar kasblar yo'qolishdan ko'ra o'zgarishini kutadi. Ehtimol, qayta o'qitish zarur bo'ladi va erta sarmoya kiritgan hukumatlar muvaffaqiyatga erishish ehtimoli yuqori. Xulosa qilib aytganda, istiqbol noaniq, lekin umidsiz emas.",
+    "key_vocabulary": [
+      "bound",
+      "revolutions",
+      "retraining"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Predictions about automation."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What do experts disagree on?",
+        "answer": "How many jobs will be replaced."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "What is hard to replace?",
+        "answer": "Creativity and human contact."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B2_audio_p04_a.zip",
+      "file": "B2_U13_L06_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write a short opinion paragraph (6 sentences) about technology and the future using hedging.",
+    "model_answer": "Technology is likely to change many jobs. It may create new ones. There's no doubt that learning will matter. It seems that people will adapt. I doubt whether robots will replace teachers. The future might be bright.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "Jobs likely change.",
+      "It appear that."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B2_U13_L06_MC1",
+        "q": "Jobs are ___ to change.",
+        "options": [
+          "likelihood",
+          "likely",
+          "like",
+          "liking"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "likely."
+      },
+      {
+        "id": "B2_U13_L06_MC2",
+        "q": "There's little ___ that it will happen.",
+        "options": [
+          "doubting",
+          "doubts",
+          "doubt",
+          "doubtful"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "doubt."
+      },
+      {
+        "id": "B2_U13_L06_MC3",
+        "q": "It ___ that creativity is hard to replace.",
+        "options": [
+          "appeared",
+          "appear",
+          "appearing",
+          "appears"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "appears."
+      },
+      {
+        "id": "B2_U13_L06_MC4",
+        "q": "Robots ___ replace some workers.",
+        "options": [
+          "may",
+          "will to",
+          "maybe to",
+          "may to"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "may."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B2_U13_L06_FB1",
+        "sentence": "Jobs are ____ to change.",
+        "answer": "likely",
+        "explanation_uz": "likely to."
+      },
+      {
+        "id": "B2_U13_L06_FB2",
+        "sentence": "It ____ that it is hard.",
+        "answer": "seems",
+        "explanation_uz": "seems that."
+      },
+      {
+        "id": "B2_U13_L06_FB3",
+        "sentence": "Machines are ____ to help.",
+        "answer": "bound",
+        "explanation_uz": "bound to."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B2_U13_L06_SB1",
+        "words": [
+          "Jobs",
+          "are",
+          "likely",
+          "to",
+          "change",
+          "."
+        ],
+        "answer": "Jobs are likely to change.",
+        "explanation_uz": "likely"
+      },
+      {
+        "id": "B2_U13_L06_SB2",
+        "words": [
+          "It",
+          "seems",
+          "that",
+          "creativity",
+          "is",
+          "hard",
+          "to",
+          "replace",
+          "."
+        ],
+        "answer": "It seems that creativity is hard to replace.",
+        "explanation_uz": "seems"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B2_U13_L06_TR1",
+        "direction": "en-uz",
+        "source": "Robots may replace some workers.",
+        "answer": "Robotlar ba'zi ishchilarni almashtirishi mumkin."
+      },
+      {
+        "id": "B2_U13_L06_TR2",
+        "direction": "uz-en",
+        "source": "Kasblar o'zgarishi mumkin.",
+        "answer": "Jobs are likely to change."
+      }
+    ],
+    "listening_task": {
+      "id": "B2_U13_L06_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B2_U13_L06_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B2_U13_L06_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "Technology is likely to change many jobs."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B2_U13_L06_RP1",
+      "scenario": "Debate",
+      "ai_role": "Speaker",
+      "learner_role": "You",
+      "goal": "Discuss automation using hedging",
+      "useful_expressions": [
+        "is likely to",
+        "may",
+        "I doubt whether"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "6 sentences",
+        "hedged"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B2_U13_L06_RP2",
+      "scenario": "Class",
+      "ai_role": "Teacher",
+      "learner_role": "You",
+      "goal": "Analyse certainty in the text",
+      "useful_expressions": [
+        "bound to",
+        "seems",
+        "presumably"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "analytical"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "automation",
+      "robot",
+      "replace",
+      "skill",
+      "retrain",
+      "labour",
+      "efficiency",
+      "productivity",
+      "unemployment",
+      "creativity",
+      "outlook",
+      "workforce",
+      "adapt",
+      "transform"
+    ],
+    "main_grammar": "hedging and certainty in a reading text.",
+    "useful_expressions": [
+      "... is likely to ...",
+      "There's no doubt that ...",
+      "It seems that ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

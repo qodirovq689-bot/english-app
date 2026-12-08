@@ -1,0 +1,784 @@
+{
+  "lesson_id": "B2_U07_L02",
+  "level": "B2",
+  "unit_id": "B2_U07",
+  "lesson_number": 2,
+  "title_en": "She Asked Whether I Had Finished",
+  "title_uz": "U tugatganimni so'radi",
+  "duration_minutes": 12,
+  "topic": "reported questions and indirect questions",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: reported questions and indirect questions",
+      "uz": "Grammatikani qo'llash: reported questions and indirect questions"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B2 skills",
+      "uz": "B2 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B2_U07_L01"
+  ],
+  "communication_outcome": "You can talk and write about: reported questions and indirect questions.",
+  "vocabulary": [
+    {
+      "vocab_id": "B2_U07_L02_V01",
+      "en": "enquire",
+      "ipa": "/ɪnˈkwaɪə/",
+      "pronunciation_uz": "inkwayə",
+      "uz": "so'rab bilmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "reported questions and indirect questions",
+      "example_en": "Enquire about prices.",
+      "example_uz": "Narxlarni so'rang.",
+      "collocations": "enquire about",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U07_L02_V02",
+      "en": "wonder",
+      "ipa": "/ˈwʌndə/",
+      "pronunciation_uz": "wande",
+      "uz": "hayron bo'lmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "reported questions and indirect questions",
+      "example_en": "I wonder why.",
+      "example_uz": "Nima uchun ekanligiga hayronman.",
+      "collocations": "wonder whether",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U07_L02_V03",
+      "en": "whether",
+      "ipa": "/ˈweðə/",
+      "pronunciation_uz": "wedhe",
+      "uz": "...mi yoki yo'qmi",
+      "part_of_speech": "conjunction",
+      "level": "B2",
+      "topic": "reported questions and indirect questions",
+      "example_en": "Whether he comes or not.",
+      "example_uz": "U kelsa ham, kelmasa ham.",
+      "collocations": "whether or not",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U07_L02_V04",
+      "en": "interview",
+      "ipa": "/ˈɪntəvjuː/",
+      "pronunciation_uz": "interviu",
+      "uz": "suhbat",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reported questions and indirect questions",
+      "example_en": "A job interview.",
+      "example_uz": "Ish suhbati.",
+      "collocations": "conduct an interview",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U07_L02_V05",
+      "en": "candidate",
+      "ipa": "/ˈkændɪdət/",
+      "pronunciation_uz": "kandidet",
+      "uz": "nomzod",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reported questions and indirect questions",
+      "example_en": "A strong candidate.",
+      "example_uz": "Kuchli nomzod.",
+      "collocations": "shortlisted candidate",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U07_L02_V06",
+      "en": "experience",
+      "ipa": "/ɪkˈspɪəriəns/",
+      "pronunciation_uz": "ikspiiriens",
+      "uz": "tajriba",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reported questions and indirect questions",
+      "example_en": "Work experience.",
+      "example_uz": "Ish tajribasi.",
+      "collocations": "relevant experience",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U07_L02_V07",
+      "en": "salary",
+      "ipa": "/ˈsæləri/",
+      "pronunciation_uz": "saleri",
+      "uz": "maosh",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reported questions and indirect questions",
+      "example_en": "Ask about salary.",
+      "example_uz": "Maosh haqida so'rang.",
+      "collocations": "expected salary",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U07_L02_V08",
+      "en": "relocate",
+      "ipa": "/ˌriːləʊˈkeɪt/",
+      "pronunciation_uz": "riilokeyt",
+      "uz": "ko'chib o'tmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "reported questions and indirect questions",
+      "example_en": "Willing to relocate.",
+      "example_uz": "Ko'chib o'tishga tayyor.",
+      "collocations": "relocate abroad",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U07_L02_V09",
+      "en": "reference",
+      "ipa": "/ˈrefrəns/",
+      "pronunciation_uz": "referens",
+      "uz": "tavsiyanoma",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reported questions and indirect questions",
+      "example_en": "Provide a reference.",
+      "example_uz": "Tavsiyanoma bering.",
+      "collocations": "a character reference",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U07_L02_V10",
+      "en": "available",
+      "ipa": "/əˈveɪləbl/",
+      "pronunciation_uz": "eveylebl",
+      "uz": "mavjud",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "reported questions and indirect questions",
+      "example_en": "When are you available?",
+      "example_uz": "Qachon bo'shsiz?",
+      "collocations": "readily available",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U07_L02_V11",
+      "en": "colleague",
+      "ipa": "/ˈkɒliːɡ/",
+      "pronunciation_uz": "koliig",
+      "uz": "hamkasb",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reported questions and indirect questions",
+      "example_en": "A friendly colleague.",
+      "example_uz": "Do'stona hamkasb.",
+      "collocations": "fellow colleague",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U07_L02_V12",
+      "en": "responsibility",
+      "ipa": "/rɪˌspɒnsəˈbɪləti/",
+      "pronunciation_uz": "rispontsebiliti",
+      "uz": "mas'uliyat",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reported questions and indirect questions",
+      "example_en": "Take responsibility.",
+      "example_uz": "Mas'uliyatni oling.",
+      "collocations": "heavy responsibility",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U07_L02_V13",
+      "en": "strength",
+      "ipa": "/streŋθ/",
+      "pronunciation_uz": "strength",
+      "uz": "kuchli tomon",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "reported questions and indirect questions",
+      "example_en": "A key strength.",
+      "example_uz": "Asosiy kuchli tomon.",
+      "collocations": "strengths and weaknesses",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U07_L02_V14",
+      "en": "polite",
+      "ipa": "/pəˈlaɪt/",
+      "pronunciation_uz": "pelayt",
+      "uz": "muloyim",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "reported questions and indirect questions",
+      "example_en": "A polite question.",
+      "example_uz": "Muloyim savol.",
+      "collocations": "perfectly polite",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A candidate tells a friend about an interview.",
+    "context_uz": "Nomzod do'stiga ish suhbati haqida aytib beradi.",
+    "speakers": [
+      {
+        "name": "Hana",
+        "role": "candidate"
+      },
+      {
+        "name": "Ben",
+        "role": "friend"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Ben",
+        "en": "How was the interview?",
+        "uz": "Suhbat qanday o'tdi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Hana",
+        "en": "Fine. They asked where I had worked and how long I had been there.",
+        "uz": "Yaxshi. Ular qayerda ishlaganimni va u yerda qancha turganimni so'rashdi."
+      },
+      {
+        "line": 3,
+        "speaker": "Ben",
+        "en": "Did they ask if you were willing to relocate?",
+        "uz": "Ko'chib o'tishga tayyormi deb so'rashdimi?"
+      },
+      {
+        "line": 4,
+        "speaker": "Hana",
+        "en": "Yes. I said I would think about it. They also wanted to know whether I had any references.",
+        "uz": "Ha. Men o'ylab ko'rishimni aytdim. Ular tavsiyanomalarim bor-yo'qligini ham bilmoqchi edi."
+      },
+      {
+        "line": 5,
+        "speaker": "Ben",
+        "en": "And did you ask about the salary?",
+        "uz": "Maosh haqida so'radingmi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Hana",
+        "en": "I asked what the package included, and they said they would tell me on Friday.",
+        "uz": "Paketga nimalar kirishini so'radim, ular juma kuni aytishini bildirdi."
+      }
+    ],
+    "key_expressions": [
+      "They asked where I had worked.",
+      "They wanted to know whether I had references.",
+      "I asked what the package included."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What did they ask first?",
+        "answer": "Where she had worked."
+      },
+      {
+        "q": "Did she ask about salary?",
+        "answer": "Yes, about the package."
+      },
+      {
+        "q": "When will they tell her?",
+        "answer": "On Friday."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B2_G402",
+      "pattern": "reported yes/no questions (if/whether), wh-questions with statement word order, indirect questions",
+      "explanation_uz": "Reported question: tartib darak gapdagidek: She asked where I lived (emas: where did I live). Yes/no: She asked if/whether I had finished. Zamon backshift: do/does -> past, did -> past perfect. Savol belgisi yo'q. Indirect: Could you tell me where the station is? I wonder what time it opens. Do you know if he's coming? whether: or not, to-infinitive bilan: I don't know whether to go.",
+      "forms": {
+        "positive": "She asked where I lived.",
+        "negative": "He didn't ask if I was ready.",
+        "question": "Did she ask whether I had finished?"
+      },
+      "examples": [
+        {
+          "en": "She asked where I lived.",
+          "uz": "U qayerda yashashimni so'radi."
+        },
+        {
+          "en": "He asked if I had finished.",
+          "uz": "U tugatganimni so'radi."
+        },
+        {
+          "en": "Could you tell me where the station is?",
+          "uz": "Bekat qayerdaligini ayta olasizmi?"
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "She asked where did I live.",
+          "correct": "She asked where I lived.",
+          "note_uz": "tartib."
+        },
+        {
+          "incorrect": "He asked did I finish.",
+          "correct": "He asked if I had finished.",
+          "note_uz": "if."
+        },
+        {
+          "incorrect": "Do you know where is it?",
+          "correct": "Do you know where it is?",
+          "note_uz": "tartib."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "asked / where / lived / I / she",
+          "answer": "she asked where I lived"
+        },
+        {
+          "prompt": "if / he / asked / ready / was / I",
+          "answer": "he asked if I was ready"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "A: I wonder what time the shop opens. B: Could you check if it's open on Sundays? A: I'll ask whether they deliver. B: Do you know where their website is?",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B2_audio_p02_b.zip",
+      "file": "B2_U07_L02_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "A wonders?",
+        "options": [
+          "Colour",
+          "Opening time",
+          "Size",
+          "Price"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "time."
+      },
+      {
+        "q": "B asks about?",
+        "options": [
+          "Nights",
+          "Holidays",
+          "Sundays",
+          "Mondays"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "Sundays."
+      },
+      {
+        "q": "A will ask?",
+        "options": [
+          "Age",
+          "Name",
+          "Price",
+          "If they deliver"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "deliver."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "She asked where I lived.",
+        "uz": "U qayerda yashashimni so'radi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "How was the interview?",
+      "She asked where ...",
+      "He wanted to know if ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What did they ask first?",
+        "model_answer": "Where she had worked."
+      },
+      {
+        "q": "Did she ask about salary?",
+        "model_answer": "Yes, about the package."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: report and ask questions indirectly"
+  },
+  "reading": {
+    "title": "Asking Indirectly",
+    "text_en": "Reported and indirect questions follow a rule that confuses many learners: the word order is that of a statement. We say 'She asked where I lived,' not 'where did I live.' We add if or whether for yes/no questions and make the usual tense shift: 'Do you work here?' becomes 'She asked if I worked there.' Indirect questions are also useful for politeness. 'Could you tell me where the station is?' sounds more courteous than 'Where is the station?' Practise changing direct questions into indirect ones until the word order feels natural.",
+    "text_uz": "Xabar qilingan va bilvosita savollar ko'pchilikni adashtiradigan qoidaga amal qiladi: so'z tartibi darak gapnikidek bo'ladi. 'U qayerda yashashimni so'radi' deymiz, 'where did I live' emas. Yes/no savollarga if yoki whether qo'shamiz va odatdagi zamon siljishini qilamiz: 'Bu yerda ishlaysizmi?' 'U u yerda ishlaysizmi deb so'radi' ga aylanadi. Bilvosita savollar muloyimlik uchun ham foydali. 'Bekat qayerdaligini ayta olasizmi?' 'Bekat qayerda?' dan xushmuomalaroq eshitiladi. So'z tartibi tabiiy bo'lguncha to'g'ridan-to'g'ri savollarni bilvositaga aylantirishni mashq qiling.",
+    "key_vocabulary": [
+      "confuses",
+      "courteous",
+      "tense"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Reported and indirect questions."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What is the word order?",
+        "answer": "Like a statement."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Why use indirect questions?",
+        "answer": "They sound more polite."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B2_audio_p02_b.zip",
+      "file": "B2_U07_L02_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Turn 6 direct questions into reported or indirect questions.",
+    "model_answer": "She asked where I worked. He wanted to know if I was married. I asked whether the train had left. Could you tell me where the bank is? Do you know what time it starts? I wonder how much it costs.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "She asked where did I live.",
+      "He asked did I finish."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B2_U07_L02_MC1",
+        "q": "She asked where I ___.",
+        "options": [
+          "live did",
+          "lived",
+          "do live",
+          "did live"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "statement order."
+      },
+      {
+        "id": "B2_U07_L02_MC2",
+        "q": "He asked ___ I was ready.",
+        "options": [
+          "do",
+          "what",
+          "if",
+          "that"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "if."
+      },
+      {
+        "id": "B2_U07_L02_MC3",
+        "q": "Do you know where it ___?",
+        "options": [
+          "is it",
+          "does",
+          "it is",
+          "is"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "it is."
+      },
+      {
+        "id": "B2_U07_L02_MC4",
+        "q": "I wonder what time it ___.",
+        "options": [
+          "opens",
+          "open it",
+          "does open",
+          "did open"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "opens."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B2_U07_L02_FB1",
+        "sentence": "She asked ____ I had finished.",
+        "answer": "if",
+        "explanation_uz": "if."
+      },
+      {
+        "id": "B2_U07_L02_FB2",
+        "sentence": "He asked where I ____.",
+        "answer": "lived",
+        "explanation_uz": "lived."
+      },
+      {
+        "id": "B2_U07_L02_FB3",
+        "sentence": "Could you tell me where it ____?",
+        "answer": "is",
+        "explanation_uz": "is."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B2_U07_L02_SB1",
+        "words": [
+          "She",
+          "asked",
+          "where",
+          "I",
+          "lived",
+          "."
+        ],
+        "answer": "She asked where I lived.",
+        "explanation_uz": "where I"
+      },
+      {
+        "id": "B2_U07_L02_SB2",
+        "words": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "it",
+          "is",
+          "?"
+        ],
+        "answer": "Do you know where it is?",
+        "explanation_uz": "where it"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B2_U07_L02_TR1",
+        "direction": "en-uz",
+        "source": "He asked if I had finished.",
+        "answer": "U tugatganimni so'radi."
+      },
+      {
+        "id": "B2_U07_L02_TR2",
+        "direction": "uz-en",
+        "source": "Bekat qayerdaligini ayta olasizmi?",
+        "answer": "Could you tell me where the station is?"
+      }
+    ],
+    "listening_task": {
+      "id": "B2_U07_L02_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B2_U07_L02_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B2_U07_L02_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "She asked where I worked."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B2_U07_L02_RP1",
+      "scenario": "Interview",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Report the questions you were asked",
+      "useful_expressions": [
+        "They asked where ...",
+        "They wanted to know if ...",
+        "I asked whether ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "statement order"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B2_U07_L02_RP2",
+      "scenario": "Station",
+      "ai_role": "Stranger",
+      "learner_role": "You",
+      "goal": "Ask indirectly for directions",
+      "useful_expressions": [
+        "Could you tell me where ...?",
+        "Do you know if ...?",
+        "I wonder whether ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "polite"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "enquire",
+      "wonder",
+      "whether",
+      "interview",
+      "candidate",
+      "experience",
+      "salary",
+      "relocate",
+      "reference",
+      "available",
+      "colleague",
+      "responsibility",
+      "strength",
+      "polite"
+    ],
+    "main_grammar": "reported yes/no and wh- questions; indirect questions.",
+    "useful_expressions": [
+      "She asked where ...",
+      "He wanted to know if ...",
+      "Could you tell me ...?"
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

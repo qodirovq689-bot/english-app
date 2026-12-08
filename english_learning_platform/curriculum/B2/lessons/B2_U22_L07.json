@@ -1,0 +1,783 @@
+{
+  "lesson_id": "B2_U22_L07",
+  "level": "B2",
+  "unit_id": "B2_U22",
+  "lesson_number": 7,
+  "title_en": "Reporting a Study",
+  "title_uz": "Tadqiqotni bayon qilish",
+  "duration_minutes": 12,
+  "topic": "describing studies: aim, method, results and conclusion in academic style",
+  "learning_objectives": [
+    {
+      "en": "Use the grammar to talk about: describing studies: aim, method, results and conclusion in academic style",
+      "uz": "Grammatikani qo'llash: describing studies: aim, method, results and conclusion in academic style"
+    },
+    {
+      "en": "Complete a real-life task in English",
+      "uz": "Hayotiy topshiriqni inglizcha bajarish"
+    },
+    {
+      "en": "Check your B2 skills",
+      "uz": "B2 ko'nikmalarini tekshirish"
+    }
+  ],
+  "prerequisites": [
+    "B2_U22_L06"
+  ],
+  "communication_outcome": "You can talk and write about: describing studies: aim, method, results and conclusion in academic style.",
+  "vocabulary": [
+    {
+      "vocab_id": "B2_U22_L07_V01",
+      "en": "aim",
+      "ipa": "/eɪm/",
+      "pronunciation_uz": "eym",
+      "uz": "maqsad",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "describing studies: aim, method, results and conclusion in academic style",
+      "example_en": "The aim of the study.",
+      "example_uz": "Tadqiqot maqsadi.",
+      "collocations": "main aim",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U22_L07_V02",
+      "en": "participant",
+      "ipa": "/pɑːˈtɪsɪpənt/",
+      "pronunciation_uz": "paatisipent",
+      "uz": "ishtirokchi",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "describing studies: aim, method, results and conclusion in academic style",
+      "example_en": "Sixty participants.",
+      "example_uz": "Oltmish ishtirokchi.",
+      "collocations": "study participant",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U22_L07_V03",
+      "en": "assign",
+      "ipa": "/əˈsaɪn/",
+      "pronunciation_uz": "esayn",
+      "uz": "tayinlamoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "describing studies: aim, method, results and conclusion in academic style",
+      "example_en": "Assign to groups.",
+      "example_uz": "Guruhlarga tayinlang.",
+      "collocations": "randomly assign",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U22_L07_V04",
+      "en": "randomly",
+      "ipa": "/ˈrændəmli/",
+      "pronunciation_uz": "rendemli",
+      "uz": "tasodifiy",
+      "part_of_speech": "adverb",
+      "level": "B2",
+      "topic": "describing studies: aim, method, results and conclusion in academic style",
+      "example_en": "Randomly selected.",
+      "example_uz": "Tasodifiy tanlangan.",
+      "collocations": "randomly chosen",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U22_L07_V05",
+      "en": "collect",
+      "ipa": "/kəˈlekt/",
+      "pronunciation_uz": "kelekt",
+      "uz": "yig'moq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "describing studies: aim, method, results and conclusion in academic style",
+      "example_en": "Collect data.",
+      "example_uz": "Ma'lumot yig'ing.",
+      "collocations": "collect evidence",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U22_L07_V06",
+      "en": "questionnaire",
+      "ipa": "/ˌkwestʃəˈneə/",
+      "pronunciation_uz": "kvestchəne",
+      "uz": "so'rovnoma",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "describing studies: aim, method, results and conclusion in academic style",
+      "example_en": "Complete a questionnaire.",
+      "example_uz": "So'rovnomani to'ldiring.",
+      "collocations": "online questionnaire",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U22_L07_V07",
+      "en": "significant",
+      "ipa": "/sɪgˈnɪfɪkənt/",
+      "pronunciation_uz": "signifikent",
+      "uz": "sezilarli",
+      "part_of_speech": "adjective",
+      "level": "B2",
+      "topic": "describing studies: aim, method, results and conclusion in academic style",
+      "example_en": "A significant result.",
+      "example_uz": "Sezilarli natija.",
+      "collocations": "statistically significant",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U22_L07_V08",
+      "en": "difference",
+      "ipa": "/ˈdɪfrəns/",
+      "pronunciation_uz": "difrens",
+      "uz": "farq",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "describing studies: aim, method, results and conclusion in academic style",
+      "example_en": "A clear difference.",
+      "example_uz": "Aniq farq.",
+      "collocations": "significant difference",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U22_L07_V09",
+      "en": "indicate",
+      "ipa": "/ˈɪndɪkeɪt/",
+      "pronunciation_uz": "indikeyt",
+      "uz": "ko'rsatmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "describing studies: aim, method, results and conclusion in academic style",
+      "example_en": "Results indicate...",
+      "example_uz": "Natijalar ko'rsatadi...",
+      "collocations": "clearly indicate",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U22_L07_V10",
+      "en": "conclude",
+      "ipa": "/kənˈkluːd/",
+      "pronunciation_uz": "kenkluud",
+      "uz": "xulosa qilmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "describing studies: aim, method, results and conclusion in academic style",
+      "example_en": "It can be concluded...",
+      "example_uz": "Xulosa qilish mumkin...",
+      "collocations": "conclude that",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U22_L07_V11",
+      "en": "limitation",
+      "ipa": "/ˌlɪmɪˈteɪʃn/",
+      "pronunciation_uz": "limiteyshn",
+      "uz": "cheklov",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "describing studies: aim, method, results and conclusion in academic style",
+      "example_en": "A study limitation.",
+      "example_uz": "Tadqiqot cheklovi.",
+      "collocations": "acknowledge a limitation",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U22_L07_V12",
+      "en": "variable",
+      "ipa": "/ˈveəriəbl/",
+      "pronunciation_uz": "veeriebl",
+      "uz": "o'zgaruvchi",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "describing studies: aim, method, results and conclusion in academic style",
+      "example_en": "Control a variable.",
+      "example_uz": "O'zgaruvchini nazorat qiling.",
+      "collocations": "key variable",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U22_L07_V13",
+      "en": "hypothesis",
+      "ipa": "/haɪˈpɒθəsɪs/",
+      "pronunciation_uz": "haypothesis",
+      "uz": "gipoteza",
+      "part_of_speech": "noun",
+      "level": "B2",
+      "topic": "describing studies: aim, method, results and conclusion in academic style",
+      "example_en": "Support the hypothesis.",
+      "example_uz": "Gipotezani qo'llab-quvvatlang.",
+      "collocations": "test a hypothesis",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "B2_U22_L07_V14",
+      "en": "generalise",
+      "ipa": "/ˈdʒenrəlaɪz/",
+      "pronunciation_uz": "djenrelayz",
+      "uz": "umumlashtirmoq",
+      "part_of_speech": "verb",
+      "level": "B2",
+      "topic": "describing studies: aim, method, results and conclusion in academic style",
+      "example_en": "Generalise findings.",
+      "example_uz": "Topilmalarni umumlashtiring.",
+      "collocations": "cannot generalise",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "A supervisor reviews a student's study report.",
+    "context_uz": "Rahbar talabaning tadqiqot hisobotini ko'rib chiqadi.",
+    "speakers": [
+      {
+        "name": "Dr Moss",
+        "role": "supervisor"
+      },
+      {
+        "name": "Eli",
+        "role": "student"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Dr Moss",
+        "en": "Your aim is clear: to investigate whether sleep affects memory.",
+        "uz": "Maqsadingiz aniq: uyqu xotiraga ta'sir qiladimi, shuni tekshirish."
+      },
+      {
+        "line": 2,
+        "speaker": "Eli",
+        "en": "Sixty participants were randomly assigned to two groups.",
+        "uz": "Oltmish ishtirokchi tasodifiy ikki guruhga bo'lindi."
+      },
+      {
+        "line": 3,
+        "speaker": "Dr Moss",
+        "en": "Good. Say how data were collected.",
+        "uz": "Yaxshi. Ma'lumot qanday yig'ilganini ayting."
+      },
+      {
+        "line": 4,
+        "speaker": "Eli",
+        "en": "Using a questionnaire and a memory test.",
+        "uz": "So'rovnoma va xotira testidan foydalanib."
+      },
+      {
+        "line": 5,
+        "speaker": "Dr Moss",
+        "en": "And the limitation?",
+        "uz": "Cheklov-chi?"
+      },
+      {
+        "line": 6,
+        "speaker": "Eli",
+        "en": "The sample was small, so findings cannot be generalised. Future research should use more participants.",
+        "uz": "Tanlama kichik, shuning uchun topilmalarni umumlashtirib bo'lmaydi. Kelajakdagi tadqiqot ko'proq ishtirokchidan foydalanishi kerak."
+      }
+    ],
+    "key_expressions": [
+      "Your aim is clear: to investigate whether sleep affects memory.",
+      "Good. Say how data were collected.",
+      "And the limitation?"
+    ],
+    "comprehension_questions": [
+      {
+        "q": "What is the aim?",
+        "answer": "Test sleep and memory."
+      },
+      {
+        "q": "How many participants?",
+        "answer": "Sixty."
+      },
+      {
+        "q": "What is the limitation?",
+        "answer": "Small sample."
+      }
+    ],
+    "shadowing_task": "Shadow the dialogue twice, then say it from memory."
+  },
+  "grammar": [
+    {
+      "grammar_id": "B2_G527",
+      "pattern": "study reporting: The aim of the study was to...; Participants were...; Data were collected by...; The results indicate...; It can be concluded that...; limitations",
+      "explanation_uz": "Tadqiqot bayoni: Maqsad: The aim of this study was to investigate whether... Usul: Participants (n=60) were randomly assigned to...; Data were collected using... Natija: The results indicate/reveal that...; A significant difference was found between... Xulosa: It can be concluded that...; These findings suggest... Cheklov: A limitation of the study is... Takomil: Future research should...",
+      "forms": {
+        "positive": "The aim of the study was to test memory.",
+        "negative": "No significant difference was found.",
+        "question": "How were participants selected?"
+      },
+      "examples": [
+        {
+          "en": "Participants were randomly assigned to two groups.",
+          "uz": "Ishtirokchilar tasodifiy ikki guruhga bo'lindi."
+        },
+        {
+          "en": "A significant difference was found.",
+          "uz": "Sezilarli farq aniqlandi."
+        },
+        {
+          "en": "Future research should use a larger sample.",
+          "uz": "Kelajakdagi tadqiqot kattaroq tanlamadan foydalanishi kerak."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "Participants assigned randomly.",
+          "correct": "Participants were randomly assigned.",
+          "note_uz": "passiv."
+        },
+        {
+          "incorrect": "Data was collected.",
+          "correct": "Data were collected.",
+          "note_uz": "ko'plik (rasmiy)."
+        },
+        {
+          "incorrect": "A significant different found.",
+          "correct": "A significant difference was found.",
+          "note_uz": "ot."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "were / participants / assigned / randomly",
+          "answer": "participants were randomly assigned"
+        },
+        {
+          "prompt": "larger / future / should / research / use / a / sample",
+          "answer": "future research should use a larger sample"
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Speaker A",
+        "accent": "British"
+      },
+      {
+        "name": "Speaker B",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Sixty participants were randomly assigned to two groups. Using a questionnaire and a memory test. The sample was small, so findings cannot be generalised. Future research should use more participants.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/B2_audio_p06_b.zip",
+      "file": "B2_U22_L07_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "Aim?",
+        "options": [
+          "Sport",
+          "Sleep and memory",
+          "Diet",
+          "Noise"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "sleep."
+      },
+      {
+        "q": "Participants?",
+        "options": [
+          "Six",
+          "Six hundred",
+          "Sixty",
+          "Sixteen"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "sixty."
+      },
+      {
+        "q": "Limitation?",
+        "options": [
+          "No aim",
+          "Big sample",
+          "No data",
+          "Small sample"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "small."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "Participants were randomly assigned to two groups.",
+        "uz": "Ishtirokchilar tasodifiy ikki guruhga bo'lindi."
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "Your aim is clear: to investigate whether sleep affects memory.",
+      "The aim of the study was to ...",
+      "Participants were ..."
+    ],
+    "pronunciation_focus": "Stress the important word in each sentence.",
+    "question_answer": [
+      {
+        "q": "What is the aim?",
+        "model_answer": "Test sleep and memory."
+      },
+      {
+        "q": "How many participants?",
+        "model_answer": "Sixty."
+      }
+    ],
+    "sentence_construction": [
+      "Build 4 sentences with the grammar of this lesson."
+    ],
+    "short_monologue": "Speak for 30 seconds about this topic.",
+    "ai_tutor_conversation": "The AI tutor plays the other person. Complete the task: report a study in academic style"
+  },
+  "reading": {
+    "title": "Writing Up a Study",
+    "text_en": "A study report follows a fixed pattern. The aim states the question, for example to investigate whether sleep affects memory. The method describes participants and procedures in the passive: sixty participants were randomly assigned to two groups, and data were collected using a questionnaire. The results section reports findings with neutral verbs such as indicate and reveal, and a significant difference was found. The conclusion interprets them cautiously, acknowledges limitations such as a small sample and suggests directions for future research. The results section then reports what was found, and the discussion explains what the findings mean and what limits they have.",
+    "text_uz": "Tadqiqot hisoboti qat'iy naqshga amal qiladi. Maqsad savolni bildiradi, masalan uyqu xotiraga ta'sir qiladimi, shuni tekshirish. Usul ishtirokchilar va jarayonlarni passivda tasvirlaydi: sixty participants were randomly assigned to two groups va data were collected using a questionnaire. Natijalar bo'limi topilmalarni indicate va reveal kabi betaraf fe'llar bilan bayon qiladi, masalan a significant difference was found. Xulosa ularni ehtiyotkorlik bilan talqin qiladi, kichik tanlama kabi cheklovlarni tan oladi va kelajakdagi tadqiqot yo'nalishlarini taklif qiladi. Keyin natijalar bo'limi nima topilganini bayon qiladi, muhokama esa topilmalar nimani anglatishini va ularning qanday cheklovlari borligini tushuntiradi.",
+    "key_vocabulary": [
+      "pattern",
+      "neutral",
+      "directions"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Writing up a study."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "What does the aim state?",
+        "answer": "The research question."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "How is the method described?",
+        "answer": "In the passive."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/B2_reading_v2_p10.zip",
+      "file": "B2_U22_L07_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "Write a 6-sentence mini-report on an imaginary study: aim, method, result, conclusion, limitation.",
+    "model_answer": "The aim was to test whether music helps study. Forty students were randomly assigned to two groups. Data were collected using a test. A significant difference was found. It can be concluded that music helps. The sample was small.",
+    "assessment_criteria": [
+      "Correct grammar",
+      "Clear and complete",
+      "5 or more sentences"
+    ],
+    "common_mistakes": [
+      "Participants assigned randomly.",
+      "Data was collected."
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "B2_U22_L07_MC1",
+        "q": "The ___ of the study was to test it.",
+        "options": [
+          "aiming",
+          "aim",
+          "aimed",
+          "aims at"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "noun."
+      },
+      {
+        "id": "B2_U22_L07_MC2",
+        "q": "Participants ___ randomly assigned.",
+        "options": [
+          "are",
+          "was",
+          "were",
+          "did"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "passive."
+      },
+      {
+        "id": "B2_U22_L07_MC3",
+        "q": "A significant difference ___ found.",
+        "options": [
+          "had",
+          "is",
+          "were",
+          "was"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "passive."
+      },
+      {
+        "id": "B2_U22_L07_MC4",
+        "q": "Future research ___ use more people.",
+        "options": [
+          "should",
+          "would to",
+          "must to",
+          "shall be"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "should."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "B2_U22_L07_FB1",
+        "sentence": "The ____ of the study was to test sleep.",
+        "answer": "aim",
+        "explanation_uz": "aim."
+      },
+      {
+        "id": "B2_U22_L07_FB2",
+        "sentence": "Participants ____ randomly assigned.",
+        "answer": "were",
+        "explanation_uz": "were."
+      },
+      {
+        "id": "B2_U22_L07_FB3",
+        "sentence": "A significant difference was ____.",
+        "answer": "found",
+        "explanation_uz": "found."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "B2_U22_L07_SB1",
+        "words": [
+          "Participants",
+          "were",
+          "randomly",
+          "assigned",
+          "."
+        ],
+        "answer": "Participants were randomly assigned.",
+        "explanation_uz": "passive"
+      },
+      {
+        "id": "B2_U22_L07_SB2",
+        "words": [
+          "Future",
+          "research",
+          "should",
+          "use",
+          "more",
+          "participants",
+          "."
+        ],
+        "answer": "Future research should use more participants.",
+        "explanation_uz": "should"
+      }
+    ],
+    "translation": [
+      {
+        "id": "B2_U22_L07_TR1",
+        "direction": "en-uz",
+        "source": "Participants were randomly assigned to two groups.",
+        "answer": "Ishtirokchilar tasodifiy ikki guruhga bo'lindi."
+      },
+      {
+        "id": "B2_U22_L07_TR2",
+        "direction": "uz-en",
+        "source": "Sezilarli farq aniqlandi.",
+        "answer": "A significant difference was found."
+      }
+    ],
+    "listening_task": {
+      "id": "B2_U22_L07_LT1",
+      "ref": "listening",
+      "instruction_uz": "Listen and answer the questions."
+    },
+    "speaking_task": {
+      "id": "B2_U22_L07_ST1",
+      "instruction_uz": "Say it aloud in full sentences."
+    },
+    "writing_task": {
+      "id": "B2_U22_L07_WT1",
+      "instruction_uz": "Write 5 sentences.",
+      "model_answer": "The aim was to test whether music helps study."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "B2_U22_L07_RP1",
+      "scenario": "Supervision",
+      "ai_role": "Student",
+      "learner_role": "You",
+      "goal": "Report a study",
+      "useful_expressions": [
+        "the aim was to",
+        "were randomly assigned",
+        "a significant difference"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "5 sentences",
+        "academic"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "B2_U22_L07_RP2",
+      "scenario": "Review",
+      "ai_role": "Supervisor",
+      "learner_role": "You",
+      "goal": "Comment on a study",
+      "useful_expressions": [
+        "limitation",
+        "generalised",
+        "future research"
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "4 sentences",
+        "constructive"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "aim",
+      "participant",
+      "assign",
+      "randomly",
+      "collect",
+      "questionnaire",
+      "significant",
+      "difference",
+      "indicate",
+      "conclude",
+      "limitation",
+      "variable",
+      "hypothesis",
+      "generalise"
+    ],
+    "main_grammar": "reporting a study.",
+    "useful_expressions": [
+      "The aim of the study was to ...",
+      "Participants were ...",
+      "It can be concluded that ..."
+    ],
+    "checklist": [
+      "I can do this task in English",
+      "I can use this grammar",
+      "I can understand the main idea"
+    ]
+  },
+  "homework": [
+    "Review the vocabulary.",
+    "Practise the dialogue aloud.",
+    "Do the task with a friend."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-06"
+  },
+  "content_version": "0.1.0"
+}

@@ -1,0 +1,734 @@
+{
+  "lesson_id": "A1_U03_L03",
+  "level": "A1",
+  "unit_id": "A1_U03",
+  "lesson_number": 3,
+  "title_en": "I don't get up early",
+  "title_uz": "Men erta turmayman",
+  "duration_minutes": 12,
+  "topic": "Negatives",
+  "learning_objectives": [
+    {
+      "en": "Make negative sentences with don't",
+      "uz": "don't bilan inkor gaplar tuzish"
+    },
+    {
+      "en": "Say what you do not do",
+      "uz": "Nimani qilmasligingizni aytish"
+    },
+    {
+      "en": "Contrast with but",
+      "uz": "but bilan qarama-qarshilik hosil qilish"
+    }
+  ],
+  "prerequisites": [
+    "A1_U03_L02"
+  ],
+  "communication_outcome": "You can say what you do and don't do in your day.",
+  "vocabulary": [
+    {
+      "vocab_id": "A1_U03_L03_V01",
+      "en": "late",
+      "ipa": "/leɪt/",
+      "pronunciation_uz": "leyt",
+      "uz": "kech",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Negatives",
+      "example_en": "I don't get up late.",
+      "example_uz": "Men kech turmayman.",
+      "collocations": "get up late",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L03_V02",
+      "en": "early",
+      "ipa": "/ˈɜːli/",
+      "pronunciation_uz": "erli",
+      "uz": "erta",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Negatives",
+      "example_en": "I don't go to bed early.",
+      "example_uz": "Men erta yotmayman.",
+      "collocations": "get up early",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L03_V03",
+      "en": "usually",
+      "ipa": "/ˈjuːʒuəli/",
+      "pronunciation_uz": "yuujuali",
+      "uz": "odatda",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Negatives",
+      "example_en": "I usually have tea.",
+      "example_uz": "Men odatda choy ichaman.",
+      "collocations": "usually at seven",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L03_V04",
+      "en": "never",
+      "ipa": "/ˈnevə/",
+      "pronunciation_uz": "neva",
+      "uz": "hech qachon",
+      "part_of_speech": "adverb",
+      "level": "A1",
+      "topic": "Negatives",
+      "example_en": "I never drink coffee.",
+      "example_uz": "Men hech qachon qahva ichmayman.",
+      "collocations": "never late",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L03_V05",
+      "en": "coffee",
+      "ipa": "/ˈkɒfi/",
+      "pronunciation_uz": "kofi",
+      "uz": "qahva",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Negatives",
+      "example_en": "I don't drink coffee.",
+      "example_uz": "Men qahva ichmayman.",
+      "collocations": "a cup of coffee",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L03_V06",
+      "en": "tea",
+      "ipa": "/tiː/",
+      "pronunciation_uz": "tii",
+      "uz": "choy",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Negatives",
+      "example_en": "I drink tea.",
+      "example_uz": "Men choy ichaman.",
+      "collocations": "green tea",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L03_V07",
+      "en": "drink",
+      "ipa": "/drɪŋk/",
+      "pronunciation_uz": "drink",
+      "uz": "ichmoq",
+      "part_of_speech": "verb",
+      "level": "A1",
+      "topic": "Negatives",
+      "example_en": "I drink water.",
+      "example_uz": "Men suv ichaman.",
+      "collocations": "drink water",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L03_V08",
+      "en": "watch TV",
+      "ipa": "/wɒtʃ ˌtiː ˈviː/",
+      "pronunciation_uz": "voch tii vii",
+      "uz": "televizor ko'rmoq",
+      "part_of_speech": "phrase",
+      "level": "A1",
+      "topic": "Negatives",
+      "example_en": "I don't watch TV in the morning.",
+      "example_uz": "Men ertalab televizor ko'rmayman.",
+      "collocations": "watch TV at night",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L03_V09",
+      "en": "but",
+      "ipa": "/bʌt/",
+      "pronunciation_uz": "bat",
+      "uz": "lekin",
+      "part_of_speech": "conjunction",
+      "level": "A1",
+      "topic": "Negatives",
+      "example_en": "I like tea, but I don't like coffee.",
+      "example_uz": "Men choyni yaxshi ko'raman, lekin qahvani yoqtirmayman.",
+      "collocations": "yes, but",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    },
+    {
+      "vocab_id": "A1_U03_L03_V10",
+      "en": "weekend",
+      "ipa": "/ˌwiːkˈend/",
+      "pronunciation_uz": "viikend",
+      "uz": "dam olish kunlari",
+      "part_of_speech": "noun",
+      "level": "A1",
+      "topic": "Negatives",
+      "example_en": "I don't work at the weekend.",
+      "example_uz": "Men dam olish kunlari ishlamayman.",
+      "collocations": "at the weekend",
+      "difficulty": 1,
+      "review_status": "new",
+      "mastery_score": 0
+    }
+  ],
+  "dialogue": {
+    "context": "Two roommates compare their habits.",
+    "context_uz": "Ikki xonadosh odatlarini solishtirmoqda.",
+    "speakers": [
+      {
+        "name": "Oybek",
+        "role": "roommate"
+      },
+      {
+        "name": "Lisa",
+        "role": "roommate"
+      }
+    ],
+    "lines": [
+      {
+        "line": 1,
+        "speaker": "Lisa",
+        "en": "Oybek, you get up early, right?",
+        "uz": "Oybek, siz erta turasiz, to'g'rimi?"
+      },
+      {
+        "line": 2,
+        "speaker": "Oybek",
+        "en": "Yes, I get up at six. But I don't have breakfast at home.",
+        "uz": "Ha, oltida turaman. Lekin uyda nonushta qilmayman."
+      },
+      {
+        "line": 3,
+        "speaker": "Lisa",
+        "en": "Really? I don't get up early. I get up at nine.",
+        "uz": "Rostdanmi? Men erta turmayman. To'qqizda turaman."
+      },
+      {
+        "line": 4,
+        "speaker": "Oybek",
+        "en": "Do you drink coffee?",
+        "uz": "Qahva ichasizmi?"
+      },
+      {
+        "line": 5,
+        "speaker": "Lisa",
+        "en": "No, I don't drink coffee. I drink tea.",
+        "uz": "Yo'q, qahva ichmayman. Choy ichaman."
+      },
+      {
+        "line": 6,
+        "speaker": "Oybek",
+        "en": "Me too! We don't drink coffee.",
+        "uz": "Men ham! Biz qahva ichmaymiz."
+      },
+      {
+        "line": 7,
+        "speaker": "Lisa",
+        "en": "And we don't watch TV in the morning.",
+        "uz": "Biz ertalab televizor ko'rmaymiz."
+      },
+      {
+        "line": 8,
+        "speaker": "Oybek",
+        "en": "Great, quiet mornings!",
+        "uz": "Ajoyib, tinch ertalablar!"
+      }
+    ],
+    "key_expressions": [
+      "I don't ...",
+      "We don't ...",
+      "I like ..., but I don't ..."
+    ],
+    "comprehension_questions": [
+      {
+        "q": "When does Lisa get up?",
+        "answer": "At nine."
+      },
+      {
+        "q": "Does Lisa drink coffee?",
+        "answer": "No, she doesn't."
+      },
+      {
+        "q": "What do they drink?",
+        "answer": "Tea."
+      }
+    ],
+    "shadowing_task": "Say: I don't get up early. I don't drink coffee."
+  },
+  "grammar": [
+    {
+      "grammar_id": "A1_G019",
+      "pattern": "I/you/we/they + don't + verb: I don't drink coffee.",
+      "explanation_uz": "Inkor gap: ega + don't (do not) + fe'lning oddiy shakli. I don't drink. We don't work. Inkorda asosiy fe'l o'zgarmaydi, 'don't' inkorni bildiradi. 'don't' dan keyin 'to' yoki -ing kerak emas: I don't to drink - xato. Qarama-qarshilik: I like tea, but I don't like coffee.",
+      "forms": {
+        "positive": "I drink tea.",
+        "negative": "I don't drink coffee.",
+        "question": "(keyingi darsda)"
+      },
+      "examples": [
+        {
+          "en": "I don't get up early.",
+          "uz": "Men erta turmayman."
+        },
+        {
+          "en": "We don't watch TV in the morning.",
+          "uz": "Biz ertalab televizor ko'rmaymiz."
+        },
+        {
+          "en": "They don't work at the weekend.",
+          "uz": "Ular dam olish kunlari ishlamaydi."
+        }
+      ],
+      "common_mistakes_uz_learners": [
+        {
+          "incorrect": "I no drink coffee.",
+          "correct": "I don't drink coffee.",
+          "note_uz": "Inkor uchun 'no' emas, 'don't'."
+        },
+        {
+          "incorrect": "I don't drinking coffee.",
+          "correct": "I don't drink coffee.",
+          "note_uz": "don't dan keyin oddiy fe'l."
+        },
+        {
+          "incorrect": "I not like tea.",
+          "correct": "I don't like tea.",
+          "note_uz": "not o'rniga don't."
+        }
+      ],
+      "practice": [
+        {
+          "prompt": "Make negative: I get up early.",
+          "answer": "I don't get up early."
+        },
+        {
+          "prompt": "Make negative: They work at the weekend.",
+          "answer": "They don't work at the weekend."
+        }
+      ]
+    }
+  ],
+  "listening": {
+    "speakers": [
+      {
+        "name": "Amy",
+        "accent": "British"
+      },
+      {
+        "name": "Jack",
+        "accent": "British"
+      }
+    ],
+    "accent": "British English",
+    "script": "Amy: Do you get up early? Jack: No, I don't. I get up at nine. I don't have breakfast. I drink coffee. Amy: I don't drink coffee. I drink tea. Jack: And I don't work at the weekend.",
+    "audio_status": "generated",
+    "audio_generation_instructions": "Synthetic eSpeak NG voices (en-gb male/female), alternating speakers; regenerate with neural voices if desired.",
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U03_L03_dialogue.mp3"
+    },
+    "questions": [
+      {
+        "q": "When does Jack get up?",
+        "options": [
+          "At seven",
+          "At nine",
+          "At six",
+          "At ten"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "I get up at nine."
+      },
+      {
+        "q": "What does Jack drink?",
+        "options": [
+          "Juice",
+          "Tea",
+          "Coffee",
+          "Water"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "I drink coffee."
+      },
+      {
+        "q": "Who doesn't drink coffee?",
+        "options": [
+          "Nobody",
+          "Both",
+          "Jack",
+          "Amy"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "Amy: I don't drink coffee."
+      }
+    ],
+    "difficult_expressions": [
+      {
+        "en": "at the weekend",
+        "uz": "dam olish kunlari"
+      }
+    ]
+  },
+  "speaking": {
+    "repeat_after_me": [
+      "I don't get up early.",
+      "I don't drink coffee.",
+      "We don't work at the weekend.",
+      "They don't watch TV.",
+      "I like tea, but I don't like coffee."
+    ],
+    "pronunciation_focus": "'don't' - 'dount' (uzun 'ou'). 'but' - qisqa 'a'.",
+    "question_answer": [
+      {
+        "q": "Do you get up early?",
+        "model_answer": "Yes, I do. / No, I don't."
+      },
+      {
+        "q": "What don't you drink?",
+        "model_answer": "I don't drink ..."
+      }
+    ],
+    "sentence_construction": [
+      "Say 2 things you don't do in the morning.",
+      "Use but in one sentence."
+    ],
+    "short_monologue": "Say 4 sentences: I ... but I don't ...",
+    "ai_tutor_conversation": "The AI tutor asks about habits. Answer with positive and negative sentences."
+  },
+  "reading": {
+    "title": "Different Habits",
+    "text_en": "My brother and I are very different. I get up early, but he doesn't. I don't drink coffee, but he drinks three cups every day. We don't eat breakfast together. At the weekend we don't go to work. We stay at home and watch TV.",
+    "text_uz": "Akam bilan men juda boshqachamiz. Men erta turaman, lekin u turmaydi. Men qahva ichmayman, lekin u har kuni uch choy chashka qahva ichadi. Biz birga nonushta qilmaymiz. Dam olish kunlari ishga bormaymiz. Uyda qolib televizor ko'ramiz.",
+    "key_vocabulary": [
+      "early",
+      "coffee",
+      "weekend",
+      "watch TV"
+    ],
+    "main_idea_questions": [
+      {
+        "q": "What is the text about?",
+        "answer": "Habits of two brothers."
+      }
+    ],
+    "specific_information_questions": [
+      {
+        "q": "How many cups of coffee does he drink?",
+        "answer": "Three."
+      },
+      {
+        "q": "Do they go to work at the weekend?",
+        "answer": "No, they don't."
+      }
+    ],
+    "inference_questions": [
+      {
+        "q": "Do they have breakfast together?",
+        "answer": "No, they don't."
+      }
+    ],
+    "audio_asset_ref": {
+      "archive": "audio/A1_audio_p01.zip",
+      "file": "A1_U03_L03_reading.mp3"
+    }
+  },
+  "writing": {
+    "task_uz": "O'z odatlaringiz haqida 5 jumla yozing: 3 ta ijobiy, 2 ta inkor.",
+    "model_answer": "I get up at seven. I have tea. I go to work by bus. I don't drink coffee. I don't watch TV in the morning.",
+    "assessment_criteria": [
+      "Uses don't correctly",
+      "Base verb after don't",
+      "Uses but at least once"
+    ],
+    "common_mistakes": [
+      "I no drink",
+      "I don't drinking"
+    ]
+  },
+  "exercises": {
+    "multiple_choice": [
+      {
+        "id": "A1_U03_L03_MC1",
+        "q": "I ___ drink coffee.",
+        "options": [
+          "doesn't",
+          "don't",
+          "no",
+          "not"
+        ],
+        "correct_index": 1,
+        "explanation_uz": "I + don't."
+      },
+      {
+        "id": "A1_U03_L03_MC2",
+        "q": "We ___ work at the weekend.",
+        "options": [
+          "aren't",
+          "not",
+          "don't",
+          "no"
+        ],
+        "correct_index": 2,
+        "explanation_uz": "we + don't + verb."
+      },
+      {
+        "id": "A1_U03_L03_MC3",
+        "q": "They don't ___ TV.",
+        "options": [
+          "watching",
+          "watches",
+          "to watch",
+          "watch"
+        ],
+        "correct_index": 3,
+        "explanation_uz": "don't + base verb."
+      },
+      {
+        "id": "A1_U03_L03_MC4",
+        "q": "I like tea, ___ I don't like coffee.",
+        "options": [
+          "but",
+          "so",
+          "because",
+          "and"
+        ],
+        "correct_index": 0,
+        "explanation_uz": "qarama-qarshilik: but."
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "A1_U03_L03_FB1",
+        "sentence": "I ____ get up early. (negative)",
+        "answer": "don't",
+        "explanation_uz": "I + don't."
+      },
+      {
+        "id": "A1_U03_L03_FB2",
+        "sentence": "We don't ____ coffee. (drink)",
+        "answer": "drink",
+        "explanation_uz": "don't + oddiy fe'l."
+      },
+      {
+        "id": "A1_U03_L03_FB3",
+        "sentence": "They ____ watch TV in the morning. (negative)",
+        "answer": "don't",
+        "explanation_uz": "they + don't."
+      }
+    ],
+    "sentence_building": [
+      {
+        "id": "A1_U03_L03_SB1",
+        "words": [
+          "don't",
+          "I",
+          "early",
+          "get",
+          "up",
+          "."
+        ],
+        "answer": "I don't get up early.",
+        "explanation_uz": "I + don't + fe'l."
+      },
+      {
+        "id": "A1_U03_L03_SB2",
+        "words": [
+          "coffee",
+          "We",
+          "drink",
+          "don't",
+          "."
+        ],
+        "answer": "We don't drink coffee.",
+        "explanation_uz": "We + don't + drink."
+      }
+    ],
+    "translation": [
+      {
+        "id": "A1_U03_L03_TR1",
+        "direction": "en-uz",
+        "source": "I don't drink coffee.",
+        "answer": "Men qahva ichmayman."
+      },
+      {
+        "id": "A1_U03_L03_TR2",
+        "direction": "uz-en",
+        "source": "Biz televizor ko'rmaymiz.",
+        "answer": "We don't watch TV."
+      }
+    ],
+    "listening_task": {
+      "id": "A1_U03_L03_LT1",
+      "ref": "listening",
+      "instruction_uz": "Tinglang va Jek nimani qilmasligini belgilang."
+    },
+    "speaking_task": {
+      "id": "A1_U03_L03_ST1",
+      "instruction_uz": "3 ta inkor gap ayting."
+    },
+    "writing_task": {
+      "id": "A1_U03_L03_WT1",
+      "instruction_uz": "Odatlaringiz haqida 4 jumla yozing, 2 tasi inkor bo'lsin.",
+      "model_answer": "I get up at six. I drink tea. I don't drink coffee. I don't watch TV."
+    }
+  },
+  "ai_roleplays": [
+    {
+      "roleplay_id": "A1_U03_L03_RP1",
+      "scenario": "Sharing a flat",
+      "ai_role": "Roommate",
+      "learner_role": "You",
+      "goal": "Say what you do and don't do in the morning",
+      "useful_expressions": [
+        "I don't ...",
+        "I usually ...",
+        "But I ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "Uses don't",
+        "Uses but"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    },
+    {
+      "roleplay_id": "A1_U03_L03_RP2",
+      "scenario": "Healthy habits chat",
+      "ai_role": "Friend",
+      "learner_role": "You",
+      "goal": "Talk about drinks and food you don't have",
+      "useful_expressions": [
+        "I don't drink ...",
+        "I never ...",
+        "I drink ..."
+      ],
+      "difficulty": "easy",
+      "completion_criteria": [
+        "2 negatives",
+        "1 positive"
+      ],
+      "feedback_rubric": {
+        "communication": "0-3",
+        "accuracy": "0-3",
+        "pronunciation_or_spelling": "0-2",
+        "fluency": "0-2"
+      }
+    }
+  ],
+  "lesson_summary": {
+    "key_vocabulary": [
+      "late",
+      "early",
+      "usually",
+      "never",
+      "coffee",
+      "tea",
+      "drink",
+      "watch TV",
+      "but",
+      "weekend"
+    ],
+    "main_grammar": "I/you/we/they + don't + verb.",
+    "useful_expressions": [
+      "I don't ...",
+      "We don't ...",
+      "I like ..., but I don't ..."
+    ],
+    "checklist": [
+      "I can make negative sentences",
+      "I can use but",
+      "I can use never"
+    ]
+  },
+  "homework": [
+    "Review 10 words with the schedule.",
+    "Write 5 sentences with don't.",
+    "Compare you and a friend: I ... but he/she ..."
+  ],
+  "review_schedule": [
+    {
+      "step": 0,
+      "after": "immediately"
+    },
+    {
+      "step": 1,
+      "after_days": 1
+    },
+    {
+      "step": 2,
+      "after_days": 3
+    },
+    {
+      "step": 3,
+      "after_days": 7
+    },
+    {
+      "step": 4,
+      "after_days": 14
+    },
+    {
+      "step": 5,
+      "after_days": 30
+    }
+  ],
+  "assessment": {
+    "mastery_threshold_percent": 80,
+    "evidence_required": [
+      "pass exercises >=80%",
+      "complete 1 speaking task",
+      "complete 1 writing task"
+    ]
+  },
+  "qa": {
+    "reviews": [
+      {
+        "reviewer": "English Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Uzbek Language Expert",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "CEFR Methodologist",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Instructional Designer",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      },
+      {
+        "reviewer": "Technical Content Architect",
+        "type": "AI review role (not a human expert)",
+        "status": "passed_after_correction"
+      }
+    ],
+    "reviewed_on": "2026-12-05"
+  },
+  "content_version": "0.1.0"
+}
