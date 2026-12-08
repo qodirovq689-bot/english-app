@@ -18,10 +18,27 @@ jobs:
       - name: Install Dart dependencies
         run: flutter pub get
 
-      - name: Analyze and run Flutter tests
+      - name: Analyze Dart code
         run: |
-          flutter analyze --no-fatal-infos --no-fatal-warnings
-          flutter test
+          set +e
+          OUT=$(flutter analyze --no-fatal-infos --no-fatal-warnings 2>&1)
+          RC=$?
+          echo "$OUT"
+          if [ $RC -ne 0 ]; then
+            echo "$OUT" | grep -i "error" | head -n 10 | while IFS= read -r line; do echo "::error::$line"; done
+            exit $RC
+          fi
+
+      - name: Run Flutter tests
+        run: |
+          set +e
+          OUT=$(flutter test -r expanded 2>&1)
+          RC=$?
+          echo "$OUT"
+          if [ $RC -ne 0 ]; then
+            echo "$OUT" | tail -n 25 | while IFS= read -r line; do echo "::error::$line"; done
+            exit $RC
+          fi
 
       - name: Build unsigned iOS app
         run: flutter build ios --release --no-codesign
