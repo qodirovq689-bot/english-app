@@ -26,7 +26,9 @@ jobs:
           RC=$?
           echo "$OUT"
           if [ $RC -ne 0 ]; then
-            echo "$OUT" | grep -E "error •|Error:" | head -n 20 | while IFS= read -r line; do echo "::error::$line"; done
+            ERRS=$(echo "$OUT" | grep -E "error •|Error:|Unexpected|Expected" | head -n 25 | tr '\n' '|' | cut -c1-3500)
+            if [ -z "$ERRS" ]; then ERRS=$(echo "$OUT" | tail -n 30 | tr '\n' '|' | cut -c1-3500); fi
+            echo "::error::ANALYZE_FAIL: $ERRS"
             exit $RC
           fi
 
@@ -37,12 +39,23 @@ jobs:
           RC=$?
           echo "$OUT"
           if [ $RC -ne 0 ]; then
-            echo "$OUT" | tail -n 25 | while IFS= read -r line; do echo "::error::$line"; done
+            ERRS=$(echo "$OUT" | tail -n 30 | tr '\n' '|' | cut -c1-3500)
+            echo "::error::TEST_FAIL: $ERRS"
             exit $RC
           fi
 
       - name: Build unsigned iOS app
-        run: flutter build ios --release --no-codesign
+        run: |
+          set +e
+          OUT=$(flutter build ios --release --no-codesign 2>&1)
+          RC=$?
+          echo "$OUT"
+          if [ $RC -ne 0 ]; then
+            ERRS=$(echo "$OUT" | grep -iE "error:|fatal|exception|failed|pod " | tail -n 25 | tr '\n' '|' | cut -c1-3500)
+            if [ -z "$ERRS" ]; then ERRS=$(echo "$OUT" | tail -n 30 | tr '\n' '|' | cut -c1-3500); fi
+            echo "::error::IOS_BUILD_FAIL: $ERRS"
+            exit $RC
+          fi
 
       - name: Package unsigned IPA for sideloading / Xcode signing
         run: |

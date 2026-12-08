@@ -174,7 +174,7 @@ class AiTutorService {
       corrections.add(
           "Present Simple da he/she/it bilan fe'lga -s/-es qo'shiladi (masalan: she works, he goes, she has).");
     }
-    if (RegExp(r'\b(he|she|it)\s+don\'?t\b').hasMatch(lower)) {
+    if (RegExp(r"\b(he|she|it)\s+don'?t\b").hasMatch(lower)) {
       corrections.add(
           "He/she/it uchun inkor shaklda \"don't\" emas, \"doesn't\" ishlatiladi.");
     }
