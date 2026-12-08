@@ -1,5 +1,17 @@
 import 'dart:convert';
 
+class TutorReply {
+  final String englishReply;
+  final String uzbekFeedback;
+  final bool usedOnlineModel;
+
+  const TutorReply({
+    required this.englishReply,
+    required this.uzbekFeedback,
+    required this.usedOnlineModel,
+  });
+}
+
 class AiRoleplay {
   final String roleplayId;
   final String lessonId;

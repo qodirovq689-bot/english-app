@@ -3,17 +3,7 @@ import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:http/http.dart' as http;
 import '../models/roleplay_model.dart';
 
-class TutorReply {
-  final String englishReply;
-  final String uzbekFeedback;
-  final bool usedOnlineModel;
-
-  const TutorReply({
-    required this.englishReply,
-    required this.uzbekFeedback,
-    required this.usedOnlineModel,
-  });
-}
+export '../models/roleplay_model.dart' show TutorReply;
 
 class AiTutorService {
   static const _apiKeyStorageKey = 'ai_tutor_api_key';
